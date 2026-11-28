@@ -37,7 +37,7 @@ Session 6 connects lifetime value to the subscription-fee case. Session 14 exami
 
 ## Measurement, Error Costs, and Reasonable Protection
 
-Sessions 1, 4, 9, and 14 connect measurement traditions, interpretation, inverse power, and evidentiary standards. The electricity case distinguishes weak detection from justified reassurance; the pricing comparison examines whose burdens survive adjustment and pooling. [Evidence standards practice](../07_Labs/Evidence_Standards/README.md) develops the decision argument without treating a synthetic result as observed harm.
+Sessions 1, 4, 9, 10, and 14 connect measurement traditions, interpretation, inverse power, and evidentiary standards. The electricity case distinguishes weak detection from justified reassurance; the pricing comparison examines whose burdens survive adjustment and pooling. Session 10 compares staggered-design power and estimands. Session 14 asks when credible indications of harm justify qualitative investigation before causal attribution. [Evidence standards practice](../07_Labs/Evidence_Standards/README.md) develops the decision argument without treating a synthetic result as observed harm.
 
 ## Training Mixtures and Conditional Service Outcomes
 

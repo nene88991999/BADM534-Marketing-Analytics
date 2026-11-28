@@ -2,20 +2,20 @@
   "verified_on": "2026-11-28",
   "artifacts": {
     "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": {
-      "pages": 738,
-      "sha256": "0c1f0ee5f4d00988320cb207958e54e3d73481d5177c628d421a061afe2eb471"
+      "pages": 751,
+      "sha256": "8b8490887c8cad73e2541fdda6b240aa87b59de024dac49223d7682a15d5d8d9"
     },
     "06_Lecture_Notes/Marketing_Dialectics.pdf": {
-      "pages": 197,
-      "sha256": "e800b37ed20857f9c1de1c63e407834ed1bea5f3bfb971f98a22d0f4f0f9b26b"
+      "pages": 202,
+      "sha256": "f2d856c1f8211bab565d82209fbcf69679d2bfe0e6d17e5dc316be80ee203620"
     },
     "02_Syllabus/Marketing_Analytics_Syllabus.pdf": {
       "pages": 2,
-      "sha256": "9a0e29aea3fb229c4c0eda8d645648fae25c70823397910f5c74aee9d4aa0b46"
+      "sha256": "57c2c63e48a635feea3826fe22d56cf30cf7c2350bfcd3229a37288d1160e6b7"
     },
     "05_Slides/Marketing_Analytics_Lectures.pdf": {
-      "pages": 597,
-      "sha256": "413d155afcfaee650250b72f73bacdb2b9728640d12c0d1d29870d583360696d"
+      "pages": 605,
+      "sha256": "9ff98488916a773740dd13e6d9689fef315aa9641a95048ba38260f0a9ca3669"
     },
     "05_Slides/S01_Marketing_Decisions_and_AI_Coding.pdf": {
       "pages": 38,
@@ -54,8 +54,8 @@
       "sha256": "e54c0a5cb8c9f1ba0d3a55571010b841b886e0530d8cb21eadfa2dcdb347845b"
     },
     "05_Slides/S10_Causal_Comparisons_and_Policy_Evaluation.pdf": {
-      "pages": 31,
-      "sha256": "b5955f049f765a208301f6d8bd5624b42675f8ad3c291bbff98d32cf5a8fda0c"
+      "pages": 35,
+      "sha256": "665dd0962dfe4220865fbe7e4bc950aaa17ed5cecc40bda7c0ba95d431a0f109"
     },
     "05_Slides/S11_Prediction_Validation_and_Marketing_Actions.pdf": {
       "pages": 62,
@@ -70,8 +70,8 @@
       "sha256": "66181463ada004c7e48ca6fb612b3301e4b4324319950d508ce893346e7017cc"
     },
     "05_Slides/S14_Generative_AI_Consumer_Choice_and_Regulation.pdf": {
-      "pages": 143,
-      "sha256": "a48046a117c62a19c6237aeebec963801a2a9a20f50fdd7a56b34ed2945b1644"
+      "pages": 147,
+      "sha256": "1f1b27e7537ea93a9a7cc64814bffc62d74bd27e86baf73c8a1fd213889173f8"
     },
     "05_Slides/S15_Integrated_Decisions_and_Final_Presentations.pdf": {
       "pages": 10,
@@ -81,22 +81,30 @@
   "session_decks": 15,
   "scheduled_minutes_per_meeting": 170,
   "checks": {
-    "matching_full_python_blocks": 138,
-    "new_synthetic_program_executed_with_independent_group_checks": true,
-    "all_15_session_pdfs_compiled": true,
+    "matching_full_python_blocks": 139,
+    "original_synthetic_program_and_independent_checks_passed": true,
+    "changed_student_decks_compiled": [
+      10,
+      14
+    ],
+    "presenter_decks_compiled": [
+      10,
+      14
+    ],
     "unchanged_session_pdf_bytes_preserved": 13,
     "combined_deck_text_matches_sessions": true,
     "all_15_deck_counts_match_sources_and_plan": true,
     "calendar_and_170_minute_allocations_unchanged": true,
-    "local_markdown_links_checked": 1902,
+    "local_markdown_links_checked": 1331,
     "local_markdown_link_failures": 0,
-    "changed_and_neighbor_pages_visually_reviewed": 147,
-    "presenter_pages_visually_reviewed": 8,
-    "new_tikz_figure_reviewed": true,
+    "changed_and_neighbor_pages_visually_reviewed": 93,
+    "presenter_pages_visually_reviewed": 12,
+    "new_tikz_figures_reviewed": 2,
     "final_compile_logs_have_no_overfull_boxes_missing_characters_or_tex_errors": true,
-    "private_folders_and_new_source_originals_excluded": true
+    "private_folders_and_new_source_originals_excluded": true,
+    "source_file_hashes_checked": 15
   },
-  "execution_scope": "Executed the original synthetic sunk-cost salience comparison and its independent group arithmetic checks. Verified all 138 complete note-code listings against their source files and Python syntax. Existing numerical analyses were unchanged and were not rerun. Compiled the notes, syllabus, all 15 student decks, and presenter versions of Sessions 6 and 14. Preserved the original PDF bytes for 13 sessions with unchanged TeX and identical extracted text. No downloaded code or model APIs were executed.",
+  "execution_scope": "Executed the original synthetic staggered-adoption calculation and independent arithmetic checks. Checked all 139 complete note-code listings against their source and Python syntax. Compiled both note volumes, the syllabus, Sessions 10 and 14, and their presenter versions. Reassembled and checked the combined deck against the 15 session PDFs. Other empirical analyses and reference software were not rerun. No actual data-center panel was re-estimated and no model API was called.",
   "reorganization_and_terminology_checks": {
     "slide_folder": "05_Slides",
     "student_slide_pages_visually_rechecked": 12,
@@ -283,7 +291,7 @@
     },
     "execution_scope": "Three original synthetic examples cover observational discount responses, randomized store-level partial pooling, and imposed revenue/profit/complaint objectives. Seven independent tests and saved-output reconciliation passed. Conditional interval coverage was evaluated across 200 samples; the intervals omit nuisance uncertainty and smoothing bias. All new figures and slides were visually reviewed. After shortening two cross-references, the final module endings and four contents pages were rechecked. Historical checks in other fields concern earlier revisions."
   },
-  "latest_revision": "2026-11-28-conciseness-and-sunk-cost-salience",
+  "latest_revision": "2026-11-28-identification-and-consumer-protection",
   "retail_accessibility_checks_2026_11_18": {
     "verified_on": "2026-11-18",
     "artifacts": {
@@ -2525,5 +2533,179 @@
         "sha256": "1e8f7e0c0b21256cde7cfe13e5b62323fe015e07935c8e0e24c76e2a0f7d08c2"
       }
     }
+  },
+  "previous_top_level_verification_before_identification": {
+    "verified_on": "2026-11-28",
+    "checks": {
+      "matching_full_python_blocks": 138,
+      "new_synthetic_program_executed_with_independent_group_checks": true,
+      "all_15_session_pdfs_compiled": true,
+      "unchanged_session_pdf_bytes_preserved": 13,
+      "combined_deck_text_matches_sessions": true,
+      "all_15_deck_counts_match_sources_and_plan": true,
+      "calendar_and_170_minute_allocations_unchanged": true,
+      "local_markdown_links_checked": 1902,
+      "local_markdown_link_failures": 0,
+      "changed_and_neighbor_pages_visually_reviewed": 147,
+      "presenter_pages_visually_reviewed": 8,
+      "new_tikz_figure_reviewed": true,
+      "final_compile_logs_have_no_overfull_boxes_missing_characters_or_tex_errors": true,
+      "private_folders_and_new_source_originals_excluded": true
+    },
+    "execution_scope": "Executed the original synthetic sunk-cost salience comparison and its independent group arithmetic checks. Verified all 138 complete note-code listings against their source files and Python syntax. Existing numerical analyses were unchanged and were not rerun. Compiled the notes, syllabus, all 15 student decks, and presenter versions of Sessions 6 and 14. Preserved the original PDF bytes for 13 sessions with unchanged TeX and identical extracted text. No downloaded code or model APIs were executed.",
+    "latest_revision": "2026-11-28-conciseness-and-sunk-cost-salience"
+  },
+  "identification_and_consumer_protection_2026_11_28": {
+    "scope": "M6 §§6.52–6.55, M9 §9.86, preface, syllabus, Sessions 10 and 14, source guide, synthetic Python, optional inquiry practice, and publication navigation.",
+    "checks": {
+      "matching_full_python_blocks": 139,
+      "original_synthetic_program_and_independent_checks_passed": true,
+      "changed_student_decks_compiled": [
+        10,
+        14
+      ],
+      "presenter_decks_compiled": [
+        10,
+        14
+      ],
+      "unchanged_session_pdf_bytes_preserved": 13,
+      "combined_deck_text_matches_sessions": true,
+      "all_15_deck_counts_match_sources_and_plan": true,
+      "calendar_and_170_minute_allocations_unchanged": true,
+      "local_markdown_links_checked": 1331,
+      "local_markdown_link_failures": 0,
+      "changed_and_neighbor_pages_visually_reviewed": 93,
+      "presenter_pages_visually_reviewed": 12,
+      "new_tikz_figures_reviewed": 2,
+      "final_compile_logs_have_no_overfull_boxes_missing_characters_or_tex_errors": true,
+      "private_folders_and_new_source_originals_excluded": true,
+      "source_file_hashes_checked": 15
+    },
+    "execution_scope": "Executed the original synthetic staggered-adoption calculation and independent arithmetic checks. Checked all 139 complete note-code listings against their source and Python syntax. Compiled both note volumes, the syllabus, Sessions 10 and 14, and their presenter versions. Reassembled and checked the combined deck against the 15 session PDFs. Other empirical analyses and reference software were not rerun. No actual data-center panel was re-estimated and no model API was called.",
+    "visual_review_pages": {
+      "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        37,
+        38,
+        39,
+        205,
+        206,
+        207,
+        323,
+        324,
+        325,
+        327,
+        328,
+        329,
+        390,
+        391,
+        392,
+        393,
+        394,
+        395,
+        396,
+        397,
+        398,
+        473,
+        474,
+        475,
+        531,
+        532,
+        533,
+        538,
+        539,
+        540,
+        721,
+        722,
+        723,
+        724,
+        725,
+        726,
+        727,
+        728,
+        729,
+        737,
+        738,
+        739,
+        751
+      ],
+      "06_Lecture_Notes/Marketing_Dialectics.pdf": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        188,
+        189,
+        190,
+        202
+      ],
+      "05_Slides/S10_Causal_Comparisons_and_Policy_Evaluation.pdf": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "05_Slides/S14_Generative_AI_Consumer_Choice_and_Regulation.pdf": [
+        142,
+        143,
+        144,
+        145,
+        146,
+        147
+      ],
+      "02_Syllabus/Marketing_Analytics_Syllabus.pdf": [
+        1,
+        2
+      ]
+    },
+    "presenter_review_pages": {
+      "05_Slides/build/S10_Causal_Comparisons_and_Policy_Evaluation/presenter_tmp.pdf": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "05_Slides/build/S14_Generative_AI_Consumer_Choice_and_Regulation/presenter_tmp.pdf": [
+        142,
+        143,
+        144,
+        145,
+        146,
+        147
+      ]
+    },
+    "source_scope": "15 reading entries (including separate book chapters); nine newly retrieved private source files and six reused local readings. Selected passages reviewed as recorded in the catalog.",
+    "interpretation": "Conditional precision comparison, sparse-comparison detection loss, delayed-harm counterexample, and a normative argument for investigation before causal attribution. No established net societal effect of the textbook."
   }
 }

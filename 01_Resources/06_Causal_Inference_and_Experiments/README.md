@@ -70,15 +70,15 @@ Research questions, identification, causal diagrams, and research designs.
 
 Applied causal inference and econometric research designs.
 
-**Teaching Use:** Use selected examples to discuss difference-in-differences and observational designs.
+**Teaching Use:** Compare identification, power, and grounds for investigation through the [reading crosswalk](../55_Identification_and_Consumer_Protection/README.md), M6 §§6.52–6.55, and M9 §9.86.
 
 **Conditions and Adaptation:** The current author site presents The Remix; references to the earlier Mixtape edition should be checked against the selected chapter.
 
 **Access and Reuse:** Public web resource; linked services may require an account or payment. Link to the source; redistribution rights not established.
 
-**Local Files:** Annotated link and Finder bookmark only; no full-text or dataset copy saved.
+**Local Files:** Selected first-edition chapters and the Remix staggered-design chapter are saved privately in resource collection 55. Its catalog records edition, retrieval, and inspection.
 
-**Verification:** Source URL retrieved successfully on October 23, 2026.
+**Verification:** Selected chapters reviewed on November 28, 2026; source software was not executed.
 
 ### E04. DoWhy Documentation
 

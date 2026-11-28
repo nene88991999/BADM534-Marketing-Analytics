@@ -1,0 +1,278 @@
+[
+  {
+    "id": "I01",
+    "authors": "Scott Cunningham",
+    "year": 2021,
+    "title": "Causal Inference: The Mixtape, Introduction",
+    "url": "https://mixtape-1ed.netlify.app/01-introduction",
+    "local_path": "local_sources/Cunningham_Book2021_Introduction.html",
+    "version_and_inspection": "First-edition web archive; §§1.1–1.3, institutional knowledge and absent correlations",
+    "access": "Full source file retrieved; selected passages inspected",
+    "checked_on": "2026-11-28",
+    "modules": [
+      "M6",
+      "M9"
+    ],
+    "bytes": 78049,
+    "sha256": "f2f1be704db0109997e396df29fcfb5885195a371e8a7d266b606815f6c1982f",
+    "rights": "Reference copy and extracted text remain local to Dropbox; annotations and links are public."
+  },
+  {
+    "id": "I02",
+    "authors": "Scott Cunningham",
+    "year": 2021,
+    "title": "Causal Inference: The Mixtape, Difference-in-Differences",
+    "url": "https://mixtape-1ed.netlify.app/09-difference_in_differences",
+    "local_path": "local_sources/Cunningham_Book2021_DifferenceInDifferences.html",
+    "version_and_inspection": "First-edition web archive; §§9.3–9.4, inference and pre-trends; §9.6, staggered comparisons",
+    "access": "Full source file retrieved; selected passages inspected",
+    "checked_on": "2026-11-28",
+    "modules": [
+      "M6",
+      "M9"
+    ],
+    "bytes": 502356,
+    "sha256": "19c92f0d5568eb855c0aaa4da144a11e1a9d744cda14fab72c61ad7b70538fe9",
+    "rights": "Reference copy and extracted text remain local to Dropbox; annotations and links are public."
+  },
+  {
+    "id": "I03",
+    "authors": "Scott Cunningham",
+    "year": 2021,
+    "title": "Causal Inference: The Mixtape, Regression Discontinuity",
+    "url": "https://mixtape-1ed.netlify.app/06-regression_discontinuity",
+    "local_path": "local_sources/Cunningham_Book2021_RegressionDiscontinuity.html",
+    "version_and_inspection": "First-edition web archive; local comparisons and bandwidth/inference discussion",
+    "access": "Full source file retrieved; selected passages inspected",
+    "checked_on": "2026-11-28",
+    "modules": [
+      "M6",
+      "M9"
+    ],
+    "bytes": 391073,
+    "sha256": "8918f16f99010f41d556c7dcc7f95602336af5ae03ff6188461d67aa692ea273",
+    "rights": "Reference copy and extracted text remain local to Dropbox; annotations and links are public."
+  },
+  {
+    "id": "I04",
+    "authors": "Scott Cunningham",
+    "year": 2021,
+    "title": "Causal Inference: The Mixtape, Instrumental Variables",
+    "url": "https://mixtape-1ed.netlify.app/07-instrumental_variables",
+    "local_path": "local_sources/Cunningham_Book2021_InstrumentalVariables.html",
+    "version_and_inspection": "First-edition web archive; weak-instrument discussion and complier interpretation",
+    "access": "Full source file retrieved; selected passages inspected",
+    "checked_on": "2026-11-28",
+    "modules": [
+      "M6",
+      "M9"
+    ],
+    "bytes": 308911,
+    "sha256": "d8ad622bbe7cc9f08fa1a815d03972a72edf33489216bf65fe8c00f6591faad1",
+    "rights": "Reference copy and extracted text remain local to Dropbox; annotations and links are public."
+  },
+  {
+    "id": "I05",
+    "authors": "Scott Cunningham",
+    "year": null,
+    "title": "Causal Inference: The Remix, Complex Diff-in-Diff Designs",
+    "url": "https://mixtape.scunning.com/10-complex_diff_in_diff",
+    "local_path": "local_sources/Cunningham_RemixUndated_ComplexDiD.html",
+    "version_and_inspection": "Undated online second edition; §10.12, imputation efficiency and assumptions",
+    "access": "Full source file retrieved; selected passages inspected",
+    "checked_on": "2026-11-28",
+    "modules": [
+      "M6",
+      "M9"
+    ],
+    "bytes": 574945,
+    "sha256": "fcf361e51ff1493508c0ce5100b4b9047224ba00c9947fdba89b92d29f10b48f",
+    "rights": "Reference copy and extracted text remain local to Dropbox; annotations and links are public."
+  },
+  {
+    "id": "I06",
+    "authors": "Andrew Baker; Brantly Callaway; Scott Cunningham; Andrew Goodman-Bacon; Pedro H. C. Sant’Anna",
+    "year": 2026,
+    "title": "Difference-in-Differences Designs: A Practitioner’s Guide",
+    "url": "https://psantanna.com/files/DiD_JEL.pdf",
+    "local_path": "local_sources/Baker_Callaway_Cunningham_Goodman-Bacon_SantAnna_JEL2026.pdf",
+    "version_and_inspection": "Journal of Economic Literature 64(2):498–557; introduction and pp. 538–539",
+    "access": "Full source file retrieved; selected passages inspected",
+    "checked_on": "2026-11-28",
+    "modules": [
+      "M6",
+      "M9"
+    ],
+    "bytes": 1132304,
+    "sha256": "0a384f74511e92a4a954c9e29db0c995fe86b1ce0f74c08ae84c9ac0855e8509",
+    "rights": "Reference copy and extracted text remain local to Dropbox; annotations and links are public."
+  },
+  {
+    "id": "I07",
+    "authors": "Brantly Callaway; Pedro H. C. Sant’Anna",
+    "year": 2021,
+    "title": "Difference-in-Differences with Multiple Time Periods",
+    "url": "https://psantanna.com/files/Callaway_SantAnna_2020.pdf",
+    "local_path": "local_sources/Callaway_SantAnna_WorkingPaper2020.pdf",
+    "version_and_inspection": "Journal of Econometrics 225:200–230; saved author manuscript dated 2020-12-01; §§2–3 on assumptions, group-time effects and aggregation",
+    "access": "Full source file retrieved; selected passages inspected",
+    "checked_on": "2026-11-28",
+    "modules": [
+      "M6",
+      "M9"
+    ],
+    "bytes": 751407,
+    "sha256": "4fdd1e24abbe6aad85f7c3120c178ba378ff1c1ae7f12bc7c90b75473d903feb",
+    "rights": "Reference copy and extracted text remain local to Dropbox; annotations and links are public."
+  },
+  {
+    "id": "I08",
+    "authors": "Kirill Borusyak; Xavier Jaravel; Jann Spiess",
+    "year": 2024,
+    "title": "Revisiting Event-Study Designs: Robust and Efficient Estimation",
+    "url": "https://www.restud.com/wp-content/uploads/2024/01/main.pdf",
+    "local_path": "local_sources/Borusyak_Jaravel_Spiess_WorkingPaper2024.pdf",
+    "version_and_inspection": "January 2024 author version; abstract, introduction, §3.3 static weights and §4.1 efficiency theorem and imputation representation inspected; appendix proofs not reviewed.",
+    "access": "Full source file retrieved; selected passages inspected",
+    "checked_on": "2026-11-28",
+    "modules": [
+      "M6",
+      "M9"
+    ],
+    "bytes": 22889499,
+    "sha256": "0bc727dd1d6a916436e22316f1f9b8b8d745897aae2bacc25a631351b9bef249",
+    "rights": "Reference copy and extracted text remain local to Dropbox; annotations and links are public."
+  },
+  {
+    "id": "I09",
+    "authors": "Jonathan Roth; Pedro H. C. Sant’Anna",
+    "year": 2023,
+    "title": "Efficient Estimation for Staggered Rollout Designs",
+    "url": "https://psantanna.com/files/Roth_SantAnna_Staggered.pdf",
+    "local_path": "local_sources/Roth_SantAnna_JPEMicroeconomics2023.pdf",
+    "version_and_inspection": "Journal of Political Economy Microeconomics 1(4):669–709; saved 2023-05-16 manuscript; abstract and introduction, as-good-as random assignment",
+    "access": "Full source file retrieved; selected passages inspected",
+    "checked_on": "2026-11-28",
+    "modules": [
+      "M6",
+      "M9"
+    ],
+    "bytes": 1751030,
+    "sha256": "b8c4e6bb74f70d89edab0aad7ec0390729498c2089052e9885e9d0124d46db3d",
+    "rights": "Reference copy and extracted text remain local to Dropbox; annotations and links are public."
+  },
+  {
+    "authors": "Jonathan Roth",
+    "year": 2022,
+    "title": "Pretest with Caution: Event-Study Estimates after Testing for Parallel Trends",
+    "url": "https://doi.org/10.1257/aeri.20210236",
+    "inspection_scope": "Introduction and power-calibration discussion, pp. 305–310",
+    "id": "I10",
+    "reused_catalog": "../51_Modern_Power_and_Harm_Bounds/catalog.json",
+    "reused_id": "P04",
+    "local_path": "../51_Modern_Power_and_Harm_Bounds/readings/Roth_AmericanEconomicReviewInsights2022.pdf",
+    "modules": [
+      "M6",
+      "M9"
+    ],
+    "access": "Existing local reading retained; no duplicate download",
+    "rights": "Reference copy remains local; annotations and links are public.",
+    "bytes": 671627,
+    "sha256": "6869c284777a07148fa7481dcee1df69d50736bad0c47b8963d588dbd2605f2e"
+  },
+  {
+    "authors": "Ashesh Rambachan; Jonathan Roth",
+    "year": 2023,
+    "title": "A More Credible Approach to Parallel Trends",
+    "url": "https://doi.org/10.1093/restud/rdad018",
+    "inspection_scope": "Introduction and section 2.4 on relative-magnitude and smoothness restrictions",
+    "id": "I11",
+    "reused_catalog": "../51_Modern_Power_and_Harm_Bounds/catalog.json",
+    "reused_id": "P06",
+    "local_path": "../51_Modern_Power_and_Harm_Bounds/readings/RambachanRoth_ReviewOfEconomicStudies2023.pdf",
+    "modules": [
+      "M6",
+      "M9"
+    ],
+    "access": "Existing local reading retained; no duplicate download",
+    "rights": "Reference copy remains local; annotations and links are public.",
+    "bytes": 916176,
+    "sha256": "2ef3448e51bb946478ad323b8e00fc5de80fcc1b274ec26aa01dfaa9e458b7dc"
+  },
+  {
+    "authors": "Peter Z. Schochet",
+    "year": 2022,
+    "title": "Statistical Power for Estimating Treatment Effects Using Difference-in-Differences and Comparative Interrupted Time Series Estimators With Variation in Treatment Timing",
+    "url": "https://doi.org/10.3102/10769986211070625",
+    "inspection_scope": "Abstract, introduction, design definitions and clustering, printed pp. 5–7",
+    "id": "I12",
+    "reused_catalog": "../51_Modern_Power_and_Harm_Bounds/catalog.json",
+    "reused_id": "P02",
+    "local_path": "../51_Modern_Power_and_Harm_Bounds/readings/Schochet_WorkingPaper2021.pdf",
+    "modules": [
+      "M6",
+      "M9"
+    ],
+    "access": "Existing local reading retained; no duplicate download",
+    "rights": "Reference copy remains local; annotations and links are public.",
+    "bytes": 601009,
+    "sha256": "fa17385615d776c6669cac6d77c4866d60a7c8878be324c76a29cbeb909a74ad"
+  },
+  {
+    "authors": "Charles F. Manski",
+    "year": "2021",
+    "title": "Econometrics for Decision Making: Building Foundations Sketched by Haavelmo and Wald",
+    "url": "https://doi.org/10.3982/ECTA17985",
+    "inspection_scope": "Introduction and §§2.1–2.3 inspected, pp. 2827–2833.",
+    "id": "I13",
+    "reused_catalog": "../47_Evidence_Standards_and_Error_Costs/catalog.json",
+    "reused_id": "E06",
+    "local_path": "../47_Evidence_Standards_and_Error_Costs/readings/02_Decision_Theory_and_Law/Manski_Econometrica2021.pdf",
+    "modules": [
+      "M6",
+      "M9"
+    ],
+    "access": "Existing local reading retained; no duplicate download",
+    "rights": "Reference copy remains local; annotations and links are public.",
+    "bytes": 202569,
+    "sha256": "65461a03329885d5107f0a8ce904d82da2de339334542a8fde6d7baf2d4decfa"
+  },
+  {
+    "authors": "Heather Douglas",
+    "year": "2000",
+    "title": "Inductive Risk and Values in Science",
+    "url": "https://www.stephanieruphy.com/wp-content/uploads/2020/10/Douglas-2000.pdf",
+    "inspection_scope": "Opening argument inspected; original already held in the Data, Truth, and Norms collection.",
+    "id": "I14",
+    "reused_catalog": "../47_Evidence_Standards_and_Error_Costs/catalog.json",
+    "reused_id": "E10",
+    "local_path": "../47_Evidence_Standards_and_Error_Costs/../45_Data_Truth_and_Norms/readings/02_Truth_and_Norms/Douglas_PhilosophyOfScience2000.pdf",
+    "modules": [
+      "M6",
+      "M9"
+    ],
+    "access": "Existing local reading retained; no duplicate download",
+    "rights": "Reference copy remains local; annotations and links are public.",
+    "bytes": 597414,
+    "sha256": "836b037abe61464e773500ee62de3d9e6e9b0eb76d2fb0114658ca92ff0ce44c"
+  },
+  {
+    "authors": "T. M. Scanlon",
+    "year": "1998",
+    "title": "What We Owe to Each Other",
+    "url": "https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf",
+    "inspection_scope": "Existing course excerpt and associated source assessment; no new download.",
+    "id": "I15",
+    "reused_catalog": "../47_Evidence_Standards_and_Error_Costs/catalog.json",
+    "reused_id": "E12",
+    "local_path": "../47_Evidence_Standards_and_Error_Costs/../15_Marketing_Dialectics/07_Stakeholders_and_Reasons/local_sources/Scanlon_HarvardUniversityPress1998_Excerpt.pdf",
+    "modules": [
+      "M6",
+      "M9"
+    ],
+    "access": "Existing local reading retained; no duplicate download",
+    "rights": "Reference copy remains local; annotations and links are public.",
+    "bytes": 118227,
+    "sha256": "babd7ef3fb3d129b81b629e044bc8cca001aea489f7d4d5829145308255540b0"
+  }
+]

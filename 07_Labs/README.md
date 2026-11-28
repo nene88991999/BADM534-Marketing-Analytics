@@ -16,7 +16,7 @@ These public exercises are optional, ungraded practice. Released assignment brie
 | [Digital Service, Geographic Evidence, and Customer Choice](Digital_Usage/README.md) | Assess coverage, maps, geographic comparisons, and customer choice. |
 | [Discount Response Curves and Customer Outcomes](Dose_Response/README.md) | Evaluate overlap, response curves, and intervention intensity. |
 | [Evidence, Authority, and Correction](Evidence_Governance/README.md) | Trace sources, assess claims, and preserve corrections. |
-| [Evidence Standards, Error Costs, and Reasonable Protection](Evidence_Standards/README.md) | Compare errors, individual burdens, and feasible safeguards. |
+| [Evidence Standards, Error Costs, and Reasonable Protection](Evidence_Standards/README.md) | Compare errors, staggered-design detection, qualitative inquiry, and feasible safeguards. |
 | [Network Compression and Predictive Evidence](Graph_Coarsening/README.md) | Preserve population weights and detect label leakage. |
 | [Faster Generation and Correct Customer Service](Inference_Efficiency/README.md) | Compare generation costs with correct customer resolution. |
 | [Cancellation Evidence and Definitions](Ontology_and_Evidence/README.md) | Distinguish cancellation events, definitions, and evidence. |

@@ -15,7 +15,7 @@
 
 Marketing decisions require evidence about customer preferences, behavior, and responses to a firm's actions. The course applies measurement, visualization, regression, conjoint analysis, segmentation, lifetime value, text and network analysis, experiments, causal inference, prediction, and recommendation to product design, acquisition, retention, pricing, and budgets.
 
-Students use AI-assisted Python to specify questions, verify calculations, and interpret results. Marketing Dialectics applies Kantian, Confucian, and Scanlonian reasoning to agency, conflicts of interest, and regulation. Cases include subscription-fee salience, household electricity costs, pricing, and online engagement. Disciplinary history, the phenomena–noumena distinction, and Chicago price theory connect measurement to persons, obligations, and market justification. Students assess objectives, evidence, and the unequal consequences of false alarms and missed harm.
+Students use AI-assisted Python to specify questions, verify calculations, and interpret results. Marketing Dialectics applies Kantian, Confucian, and Scanlonian reasoning to agency, conflicts of interest, and regulation. Cases include subscription-fee salience, household electricity costs, pricing, and online engagement. Disciplinary history, the phenomena–noumena distinction, and Chicago price theory connect measurement to persons, obligations, and market justification. Students assess objectives, evidence, and the unequal consequences of false alarms and missed harm, distinguishing grounds for investigation from proof of causation.
 
 ## Learning Objectives
 
@@ -51,7 +51,7 @@ All meetings are on Wednesdays, 15:30-18:20, in Wohlers Hall, Room 243.
 | 8 | March 10 | M1-M5: Project evidence and midterm discussion/presentations |
 | No Class | March 17 | Spring break |
 | 9 | March 24 | M6: Experiments, research design, incremental value, and unequal error costs |
-| 10 | March 31 | M6: Causal comparisons, project exposure, policy evaluation, and discount responses |
+| 10 | March 31 | M6: Causal comparisons, project exposure, detection power, and evidence for investigation |
 | 11 | April 7 | M7: Prediction, representation quality, training mixtures, and service outcomes |
 | 12 | April 14 | M7: Recommendation systems and customer goals |
 | 13 | April 21 | M8: Adaptive recommendations and marketing budgets |

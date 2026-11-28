@@ -680,11 +680,11 @@
       "modules": "M6",
       "duration_minutes": 170,
       "type": "instruction and applied work",
-      "slides": 31,
+      "slides": 35,
       "companion": "S10_Causal_Comparisons_and_Policy_Evaluation.md",
       "pdf": "S10_Causal_Comparisons_and_Policy_Evaluation.pdf",
       "python_activity": "Compute policy values and diagnose a deliberately unsupported recommendation action.",
-      "application": "Use 20 minutes for discount response, overlap, interval coverage, and pooling; retain 10 minutes for comparison-group and event interpretation. Bad controls, phantom-project exposure, and thoughtful sample design. Distinguish existing bills from project-linked causal evidence. Distinguish evidence for inquiry from proof of a causal effect or legal violation.",
+      "application": "Compare policy values and discount support; select the staggered-adoption comparison for power, target weights, and evidence for inquiry. Connect phantom-project exposure to household records and counterfactuals.",
       "ethics": "Treatment paths, comparison populations, and selection",
       "timing": [
         {
@@ -738,7 +738,8 @@
       ],
       "date": "2027-03-31",
       "bad_controls_practice": "../07_Labs/Bad_Controls/README.md",
-      "evidence_standards_coverage": "Use five minutes within 155–170 for the evidence needed for records, protection, and remedy."
+      "evidence_standards_coverage": "Use five minutes within 155–170 for the evidence needed for records, protection, and remedy.",
+      "identification_coverage": "Select the power comparison within existing worked-example time and the inquiry argument within the existing decision discussion. Extended calculations and source review are optional practice."
     },
     {
       "session": 11,
@@ -976,11 +977,11 @@
       "modules": "M8, M9",
       "duration_minutes": 170,
       "type": "instruction and applied work",
-      "slides": 143,
+      "slides": 147,
       "companion": "S14_Generative_AI_Consumer_Choice_and_Regulation.md",
       "pdf": "S14_Generative_AI_Consumer_Choice_and_Regulation.pdf",
       "python_activity": "Compare synthetic pricing objectives and signal accuracy, then evaluate customer incidence and renewal. Use the optional Digital Usage lab for the complete geographic analysis. Explain the scope of a joint advertising test and the further evidence needed for welfare. Calculate the hypothetical break-even loss for additional review.",
-      "application": "Select recurring cases on subscription-fee salience, pricing, online engagement, and household reassurance. Reconstruct premises, compare Kantian and Scanlonian reasons, and defend a feasible alternative. Connect evidence standards, data access, research responsibility, and regulation to the affected people.",
+      "application": "Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy.",
       "ethics": "Kantian and Confucian conduct; Scanlonian reasons and reasonable rejection; stakeholder standing, public voice, and truthful claims. Pricing authority, antitrust evidence, and access to critical replication. Measurement quality, worthy objectives, and reasonableness across pricing and data-center claims. Whether research under an NDA ought to exist, separating conduct, publication, and public reliance. Responsibility for source evidence and correction; personal burdens and residual profit.",
       "timing": [
         {
@@ -1140,7 +1141,8 @@
         ],
         "resources": "../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md",
         "selection": "Select the null-region figure and price comparison within existing discussion; complete coding and source review are optional ungraded practice."
-      }
+      },
+      "identification_coverage": "Select the power comparison within existing worked-example time and the inquiry argument within the existing decision discussion. Extended calculations and source review are optional practice."
     },
     {
       "session": 15,

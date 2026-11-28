@@ -3140,3 +3140,210 @@ if __name__ == "__main__":
 ```
 
 Run `python3 verify_harm_bounds.py` from the same folder. The [example documentation](../../03_Data_and_Code/Modern_Power/README.md) records the source cells, dependencies, output fields, and distinction between reported-table calculations and full-design inference.
+
+## 6.52 Identification, Detection, and the Cost of Waiting
+
+\noindent A consumer-protection office must decide whether to investigate a fee introduced by firms at different dates. Customers report higher bills, but the available comparisons leave several explanations unresolved. The office can preserve billing records, request explanations, provide a route to contest charges, or wait for stronger evidence. Each choice has consequences while the research continues. A standard for attributing a causal effect therefore needs a separate argument before it becomes a condition for protecting customers.
+
+Three objects matter. **Identification** concerns whether the target effect is determined by the population information and maintained assumptions. **Power** is a test's probability of rejection under a specified alternative and sampling process. **A decision rule** maps available evidence into an action. Identification can hold while a small sample supplies little power; an unidentified point effect can still leave useful bounds, documented mechanisms, or reasons for a reversible safeguard. Evaluating a decision requires its consequences across relevant states, including states outside a convenient fitted model (Manski, 2021, pp. 2827–2832; §6.44).
+
+A demanding design can require narrower comparisons, fewer eligible controls, or less pooling across heterogeneous effects. Those choices can reduce precision. They can also remove comparisons that mask harm or create effects that never occurred. Correcting a downward-biased standard error does not destroy valid information: it reveals that apparent certainty depended on an incorrect sampling model. The morally consequential step occurs when the remaining uncertainty is treated as permission to continue exposure without examining the consequences of waiting.
+
+## 6.53 Staggered Adoption and the Information Available for Detection
+
+\noindent A synthetic fee rollout makes the tradeoff explicit. Early adopters introduce a fee in period 1, late adopters in period 2, and a third cohort remains untreated through period 3. The question concerns the average additional monthly payment per customer across the five treated cohort-period cells. Cohort-time comparisons and their aggregation are standard components of staggered DiD (Callaway and Sant'Anna, 2021, §§2–3, [author version](https://psantanna.com/files/Callaway_SantAnna_2020.pdf)).
+
+### 6.53.1 A Known Sampling Model
+
+\noindent The following assumptions define the original mathematical illustration.
+
+\begin{assumption}[Synthetic Panel]\label{ass:did-detection-panel}
+There are four periods, $t=0,1,2,3$, and cohorts $g=E,L,N$, adopting in periods 1, 2, and after the observation window, respectively. Each treated cohort has 25 markets. The comparison cohort has $n_N$ markets. A market-period outcome is its average monthly fee per customer, in USD. Untreated outcomes have additive market and period effects. Market-period disturbances are independent Gaussian variables with known standard deviation $\sigma=10$. Treatment has no anticipatory or spillover effects.
+\end{assumption}
+
+\begin{assumption}[Effect Paths and Target]\label{ass:did-detection-target}
+The target is the equal-weight average of effects in cells $(E,1)$, $(E,2)$, $(E,3)$, $(L,2)$, and $(L,3)$. The constant-harm case assigns USD 6 to each cell. The delayed-harm case assigns USD 15 to $(E,2)$ and $(E,3)$ and zero to the other three cells. Both targets equal USD 6 per customer-month.
+\end{assumption}
+
+Let $\bar Y_{gt}$ be the mean across markets in cohort $g$ at time $t$, and let $G_g$ be its adoption period. For each treated cell, compare its change from $G_g-1$ with Never's change over the same dates:
+
+$$\widehat{ATT}(g,t)=(\bar Y_{gt}-\bar Y_{g,G_g-1})-(\bar Y_{Nt}-\bar Y_{N,G_g-1}).$$
+
+The aggregate is $\hat\theta_G=\frac{1}{5}\sum_{(g,t)\in\mathcal T}\widehat{ATT}(g,t)$, where $\mathcal T$ contains the five treated cells. Under Assumption \ref{ass:did-detection-panel}, the untreated changes cancel. The estimate targets the mean in Assumption \ref{ass:did-detection-target} without imposing a common effect across cells. Shared baseline observations create covariance between the five comparisons; their standard errors cannot be averaged as though the comparisons were independent.
+
+### 6.53.2 A Conditional Precision Cost
+
+\noindent Write either estimator as a weighted sum of the twelve cohort-period means, $\hat\theta=\sum_{g,t}w_{gt}\bar Y_{gt}$. Independent cell-mean disturbances imply
+
+$$s^2=\sum_{g,t}w_{gt}^2\frac{\sigma^2}{n_g}.$$
+
+The weights incorporate the repeated use of baselines. With 25 markets in every cohort, the aggregate group-time variance is $5.76$, giving $s_G=2.400$. The balanced-panel two-way fixed-effects coefficient has variance $4.8$, giving $s_F=2.191$. Under the constant-effect case, both estimate the same USD 6 target. The pooled specification uses a common-effect restriction, while this group-time estimator permits heterogeneity and uses each cohort’s last untreated baseline. The variance comparison concerns these complete estimators; other heterogeneity-robust weights can use more untreated information.
+
+For a known normal sampling distribution with mean $m$ and standard error $s$, the two-sided five-percent zero-null rejection probability is
+
+$$\Pr(\text{reject zero})=\Phi(-z_{0.975}-m/s)+\Phi(m/s-z_{0.975}).$$
+
+Here $\Phi$ is the standard normal distribution function. When $m$ equals the target, this is power at that target. In the constant-harm case, power is 78.2% for TWFE and 70.5% for the group-time average. The respective probabilities of failing to reject a true USD 6 increase are 21.8% and 29.5%. This is a real detection cost under the stated common-effect benchmark. It does not establish that imposing common effects is appropriate in an observed market.
+
+### 6.53.3 Sparse Comparisons and Delayed Harm
+
+\noindent Holding the target and group-time estimator fixed, reduce the Never cohort from 25 markets to 5. Its smaller sample raises the standard error to 4.157 and lowers power against USD 6 to 30.3%. The zero-effect null survives 69.7% of repetitions despite the positive effect. With 100 comparison markets, power reaches 88.5%. Credible comparison information has direct value for detection.
+
+![Exact normal power in the synthetic staggered panel. Both curves use the same five-cell group-time target and 25 markets in each treated cohort. Reducing the comparison cohort from 25 markets to 5 lowers power against a six-dollar additional monthly fee from 70.5 percent to 30.3 percent.](../figures/M06_did_detection.png)
+
+Removing an ineligible comparison can therefore leave an investigation underpowered. Reinstating that comparison requires defending the assumptions that make it informative. The corresponding obligation is to improve evidence or justify an interim response. The loss of power supplies no claim of safety. When every cohort is already exposed, some later effects lack an untreated comparison altogether; that is a support problem, with a different implication from a small estimated effect. Choices among comparison groups and baseline periods explicitly trade assumptions against precision (Baker et al., 2026, pp. 538–539, [paper](https://psantanna.com/files/DiD_JEL.pdf)).
+
+The delayed-harm case changes the effect path while preserving the USD 6 average. TWFE assigns treatment-effect weights $0.4,0,0,0.3,0.3$ to the five cells in their stated order. It assigns zero weight to both cells containing USD 15 of harm, so its expected coefficient is zero. Its rejection probability is 5.0%, despite the positive target. The group-time mean remains USD 6 with 70.5% power. A narrow interval around the wrong weighted effect offers poor protection to the people excluded by those weights.
+
+This counterexample fixes the scope of the criticism. Flexibility can cost power when restrictions are true; inappropriate restrictions can erase harm when they are false. Efficient imputation methods also seek precision while allowing heterogeneous effects (Borusyak et al., 2024, §§3–4, [paper](https://doi.org/10.1093/restud/rdae007)). Under as-good-as random rollout, additional efficiency gains follow from that stronger assignment premise (Roth and Sant'Anna, 2023, [author version](https://psantanna.com/files/Roth_SantAnna_Staggered.pdf)). Methods must be compared for a common target, defended assumptions, and a calibrated test.
+
+### 6.53.4 Complete Python Calculation
+
+\noindent The program constructs population cell means, estimator weights, exact normal rejection probabilities, comparison-count sensitivity, and the pre-trend illustration in §6.54. Run `python3 did_power.py` from `03_Data_and_Code/Identification_and_Protection/`, followed by `python3 verify_did_power.py`. Outputs are written to `results/`. The independent checks verify nuisance cancellation, target weights, variances, null size, and the delayed-harm case. Known variances make the probabilities exact for this Gaussian construction; an empirical panel needs its actual dependence structure and estimated uncertainty.
+
+Python source: [did_power.py](../../03_Data_and_Code/Identification_and_Protection/did_power.py)
+
+```python
+"""Exact Gaussian power in an original synthetic staggered-adoption panel."""
+
+import csv
+import json
+from fractions import Fraction
+from math import sqrt
+from pathlib import Path
+from statistics import NormalDist
+
+NORMAL = NormalDist()
+GROUPS = ("Early", "Late", "Never")
+PERIODS = range(4)
+ADOPTION = {"Early": 1, "Late": 2, "Never": 4}
+CELLS = [(g, t) for g in GROUPS for t in PERIODS]
+TREATED = [(g, t) for g, t in CELLS if t >= ADOPTION[g]]
+OUT = Path(__file__).resolve().parent / "results"
+
+
+def group_time_weights():
+    """Average five 2x2 effects, each with its own pre-adoption baseline."""
+    weights = dict.fromkeys(CELLS, Fraction(0))
+    for group, time in TREATED:
+        baseline = ADOPTION[group] - 1
+        contrasts = [((group, time), 1), ((group, baseline), -1),
+                     (("Never", time), -1), (("Never", baseline), 1)]
+        for cell, sign in contrasts:
+            weights[cell] += Fraction(sign, len(TREATED))
+    return weights
+
+
+def twfe_weights():
+    """Balanced-panel TWFE weights from double-demeaning treatment."""
+    treatment = {c: Fraction(int(c in TREATED)) for c in CELLS}
+    group_mean = {g: sum(treatment[g, t] for t in PERIODS) / 4 for g in GROUPS}
+    time_mean = {t: sum(treatment[g, t] for g in GROUPS) / 3 for t in PERIODS}
+    grand_mean = sum(treatment.values()) / 12
+    residual = {c: treatment[c] - group_mean[c[0]] - time_mean[c[1]]
+                + grand_mean for c in CELLS}
+    denominator = sum(value * value for value in residual.values())
+    return {cell: value / denominator for cell, value in residual.items()}
+
+
+def distribution(weights, effects, never_markets=25, sigma=10):
+    """Independent cell means have variance sigma^2 / markets in that cohort."""
+    mean = sum(float(weights[c]) * effects.get(c, 0) for c in CELLS)
+    variance = sum(float(w) ** 2 * sigma ** 2
+                   / (never_markets if c[0] == "Never" else 25)
+                   for c, w in weights.items())
+    return mean, sqrt(variance)
+
+
+def rejection_probability(mean, se, alpha=0.05):
+    """Two-sided zero-null z test with known standard error."""
+    critical = NORMAL.inv_cdf(1 - alpha / 2)
+    shift = mean / se
+    return NORMAL.cdf(-critical - shift) + NORMAL.cdf(shift - critical)
+
+
+def write_csv(name, rows):
+    with (OUT / name).open("w", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=list(rows[0]), lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def main():
+    OUT.mkdir(exist_ok=True)
+    methods = {"Constant-effect TWFE": twfe_weights(),
+               "Group-time average": group_time_weights()}
+    scenarios = {"Constant harm": dict.fromkeys(TREATED, 6),
+                 "Delayed harm": {("Early", 2): 15, ("Early", 3): 15}}
+    rows = []
+    for scenario, effects in scenarios.items():
+        target = sum(effects.get(c, 0) for c in TREATED) / len(TREATED)
+        for method, weights in methods.items():
+            mean, se = distribution(weights, effects)
+            probability = rejection_probability(mean, se)
+            rows.append({"scenario": scenario, "method": method,
+                         "target_usd": target, "estimator_mean_usd": mean,
+                         "bias_usd": mean - target, "se_usd": se,
+                         "rejection_probability": probability,
+                         "nonrejection_probability": 1 - probability})
+    write_csv("estimator_comparisons.csv", rows)
+    support = []
+    for n in (5, 10, 25, 100):
+        mean, se = distribution(methods["Group-time average"], scenarios["Constant harm"], n)
+        power = rejection_probability(mean, se)
+        support.append({"never_treated_markets": n, "se_usd": se,
+                        "power_at_six_dollars": power, "nonrejection_probability": 1 - power})
+    write_csv("comparison_support.csv", support)
+    curve = []
+    for step in range(49):
+        effect = step / 4
+        row = {"effect_usd": effect}
+        for n in (5, 25):
+            mean, se = distribution(methods["Group-time average"], dict.fromkeys(TREATED, effect), n)
+            row[f"power_n{n}"] = rejection_probability(mean, se)
+        curve.append(row)
+    write_csv("power_curve.csv", curve)
+    pretests = [{"pretrend_difference_usd": 2, "se_usd": se,
+                 "probability_of_passing_zero_pretrend_test":
+                 1 - rejection_probability(2, se)} for se in (1, 3)]
+    write_csv("pretrend_checks.csv", pretests)
+    write_csv("cell_weights.csv", [
+        {"group": g, "period": t, "treated": int((g, t) in TREATED),
+         "group_time_weight": float(methods["Group-time average"][g, t]),
+         "twfe_weight": float(methods["Constant-effect TWFE"][g, t])}
+        for g, t in CELLS])
+    write_csv("synthetic_cell_means.csv", [
+        {"scenario": name, "group": g, "period": t,
+         "untreated_mean_usd": 100 + GROUPS.index(g) * 10 + 2 * t,
+         "effect_usd": effects.get((g, t), 0),
+         "observed_mean_usd": 100 + GROUPS.index(g) * 10 + 2 * t + effects.get((g, t), 0)}
+        for name, effects in scenarios.items() for g, t in CELLS])
+    summary = {"data_status": "Synthetic population means and known Gaussian sampling variances; no empirical estimates.",
+               "unit": "Market-period average monthly fee per customer, USD.",
+               "markets_per_treated_cohort": 25, "periods": 4, "market_period_noise_sd_usd": 10,
+               "target": "Equal-weight mean effect across the five treated cohort-period cells.",
+               "test": "Two-sided five-percent z test of a zero effect; known variance.",
+               "comparisons": rows, "support": support, "pretests": pretests}
+    (OUT / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")
+    for row in rows:
+        print(f"{row['scenario']} | {row['method']}: mean={row['estimator_mean_usd']:.2f}, "
+              f"SE={row['se_usd']:.3f}, rejection={row['rejection_probability']:.3f}")
+
+
+if __name__ == "__main__":
+    main()
+```
+
+## 6.54 A Passed Design Check Can Reward Noisy Data
+
+\noindent A pre-trend test asks whether observed pre-treatment differences are incompatible with its zero null. Passing it supplies little reassurance when consequential violations are difficult to detect. Selecting analyses because their pretests pass can also distort subsequent estimation and confidence intervals (Roth, 2022, §§II–III, [paper](https://www.jonathandroth.com/assets/files/roth_pretrends_testing.pdf)). This is a distinct source of error from low power in the final treatment-effect test.
+
+The separate scalar illustration holds a true pre-trend difference at USD 2. With standard error USD 1, a two-sided five-percent test fails to reject it in 48.4% of repetitions. Raising the standard error to USD 3 increases that probability to 89.8%. The noisier design more often passes the same diagnostic. These are marginal probabilities for a single normal contrast, without a modeled joint pre/post covariance or a claim to reproduce the published simulations.
+
+A rule that demands insignificant pre-trends and then treats an insignificant treatment effect as evidence of safety can reward the same information weakness twice. First, noise helps the design appear acceptable. Second, noise prevents the final test from resolving the harmful alternative. The remedy is to examine the diagnostic's sensitivity, preserve uncertainty about the causal comparison, and state which effects remain plausible. Sensitivity analysis under explicit departures from parallel trends supplies one route (Rambachan and Roth, 2023, [paper](https://doi.org/10.1093/restud/rdad018)); it does not make every wide interval evidence of harmlessness.
+
+## 6.55 Evidence for Protection While Causation Remains Unresolved
+
+\noindent An office can decline to assert an identified causal effect and still have reasons to preserve records, investigate pass-through, or provide an accessible charge-dispute process. More intrusive actions impose different burdens and need their own justification. A statistical convention governing false rejection does not settle that comparison. Section 6.44 evaluates error costs; M9 §9.86 develops the reasons affected people can demand.
+
+In the electricity case, operating dates may fail to capture preparatory exposure, observed average revenue per MWh differs from a household's bill, and few defensible comparisons can leave material increases unresolved (§§6.34, 6.41–6.43). These conditions constrain a causal claim. They also make reassurance especially demanding. Applying a more sophisticated DiD estimator would leave measurement, treatment timing, and the costs of delayed protection as substantive questions. The claim that households face little harm requires affirmative support for the relevant household burden.

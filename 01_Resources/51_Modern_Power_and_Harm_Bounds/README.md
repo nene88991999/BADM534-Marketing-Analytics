@@ -41,3 +41,7 @@ The folded-normal calculation uses an established scalar testing construction di
 At the paper's residential reference exposure, the one-sided 95% upper bound is $3.491/MWh. Illustrative margins of $1, $2, and $3/MWh are not excluded by the one-sided margin test, TOST, or the scalar folded-normal test. The four-owner estimate also leaves the displayed positive margins unresolved. These are teaching comparisons, with no claim that the chosen margins are validated household tolerances. The source and claim assessment is [here](../41_Statistical_Claims_and_Decisions/CLAIM_ASSESSMENT.md).
 
 The conclusion concerns unsupported reassurance. A sufficiently informative design can establish a bounded small-effect claim. [M9 §9.83](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md) connects this distinction to truthful public communication and reasons owed to exposed people. [Optional practice](../../07_Labs/Statistical_Inference/README.md#modern-power-and-harm-bounds) asks students to specify the missing premise and the feasible response. The [verification record](VERIFICATION.md) identifies completed checks.
+
+## Staggered Designs and the Decision to Investigate
+
+[Identification and consumer protection](../55_Identification_and_Consumer_Protection/README.md) adds exact synthetic power comparisons and a Mixtape reading crosswalk. It separates weak information from invalid precision and changing targets, then connects the results to proportionate qualitative inquiry in M6 §§6.52–6.55 and M9 §9.86.

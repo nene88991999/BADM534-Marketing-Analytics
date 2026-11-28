@@ -8,6 +8,25 @@ This is optional ungraded practice. An authority must decide whether to obtain r
 
 Read M4 §4.30, M6 §§6.44–6.45, and M9 §§9.55–9.59 in the [lecture notes](../../06_Lecture_Notes/README.md). The [historical readings](../../01_Resources/46_Measurement_and_Disciplinary_History/README.md) and [evidence-standards readings](../../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md) include supporting and contrary arguments. The [complete program and calculation](../../03_Data_and_Code/Evidence_Standards/README.md) use only Python's standard library and synthetic inputs.
 
+## Identification and the Cost of Waiting
+
+Read M6 §§6.52–6.55, M9 §9.86, and the [selected causal-inference readings](../../01_Resources/55_Identification_and_Consumer_Protection/README.md). A regulator observes a staggered fee rollout and must decide whether to obtain more records, provide a charge-dispute process, or continue waiting.
+
+```sh
+python3 03_Data_and_Code/Identification_and_Protection/did_power.py
+python3 03_Data_and_Code/Identification_and_Protection/verify_did_power.py
+```
+
+1. Define the five-cell target, market-period observation, adoption dates, and known error distribution. Explain why shared baselines require combining weights before computing variance.
+2. Reconcile the constant-effect precision comparison with the delayed-harm counterexample. Explain which restriction makes pooling useful in the first case and misleading in the second.
+3. Compare 5, 25, and 100 credible comparison markets. State the harmful effect held fixed and the resulting probability of nonrejection. Explain why an excluded market remains relevant to consumer protection even if it is unusable as a control.
+4. Explain why more noise makes the scalar pre-trend test easier to pass. Distinguish this calculation from the joint pre/post selection problem in (Roth, 2022).
+5. Choose one teaching from the M9 crosswalk. Quote or accurately paraphrase its source, then state the additional premise needed to turn it into a rule for action. Keep the textbook's claim and your institutional criticism separate.
+6. Write a Scanlonian argument for a specific interim response, identifying a serious personal burden, the cost of delay, an alternative, and the strongest reasonable objection. Distinguish that response from asserting misconduct or an identified causal effect.
+7. Apply the argument to household electricity costs. Explain what the existing price result leaves unresolved, what billing or project evidence would help, and why a more elaborate estimator alone cannot establish household safety.
+
+Retain both numerical scenarios in the report. A criticism of a method must state when the mechanism operates and when it reverses.
+
 ## Predict Before Calculating
 
 The unit is one hypothetical case before its signal is observed. Ten percent of cases involve the specified harm. Signals have normal distributions with means zero and two, respectively, and variance one in both states. A rule acts when the signal exceeds a cutoff. Correct decisions have zero loss.
@@ -115,3 +134,7 @@ python3 03_Data_and_Code/Heterogeneity_and_Consumer_Protection/harm_elasticity.p
 21. Explain the matched-calibration result. Identify what is preserved in the data and what changes in the rule governing protection.
 22. Compare the proposed interpretation with the HBS overstatement. Identify the shared inference from no detected effect to reassurance, and the different statistical designs. State the evidence needed before claiming that shrinkage explains the actual data-center estimates.
 23. Assess a rule that accepts smaller average estimation error as sufficient reason to withhold protection. Compare the harmed group's objection with the costs of false flags and a reversible safeguard. Cite (Scanlon, 1998, pp. 195–196) and distinguish the source principle from its application.
+
+## Opening an Investigation
+
+Use M9 §9.86.5 and the utility documents in M5 §5.27 to design an inquiry into a canceled data-center project's possible residential cost recovery. Identify the relevant project, tariff, decision dates, requested and approved charges, affected households, and alternative explanations. Preserve contrary cases and inaccessible records. Specify separately the evidence that warrants opening the inquiry, the evidence needed for causal attribution, and the reasons for any proposed interim response. Explain whose account would otherwise be absent from the record and what could change your conclusion.

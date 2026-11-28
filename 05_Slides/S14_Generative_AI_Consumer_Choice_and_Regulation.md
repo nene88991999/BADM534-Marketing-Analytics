@@ -68,6 +68,7 @@ Session 14. M8, M9. 170 minutes.
 - [Evidence, Claims, and Decisions](../03_Data_and_Code/Evidence_Governance/README.md)
 - [Evidence and Correction: Optional Practice](../07_Labs/Evidence_Governance/README.md)
 - [Sunk-Cost Salience: Evidence and Python](../03_Data_and_Code/Sunk_Cost_Salience/README.md)
+- [Identification, Detection, and Consumer Protection](../01_Resources/55_Identification_and_Consumer_Protection/README.md)
 
 ## Slide 1: Generative AI, Consumer Choice, and Regulation
 
@@ -1651,7 +1652,51 @@ A feasible principle permits timely publication of the estimate while preserving
 
 Source: M9, Section 9.85, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md; original teaching example: ../03_Data_and_Code/Evidence_Governance/README.md
 
-## Slide 143: A Decision with Consumer Outcomes
+## Slide 143: Causal Assertion and Protection Require Reasons
+
+A credible concern can justify investigation before a precise causal estimate exists.
+
+**Figure description:** Evidence about a burden leads to two connected judgments: causal assertion and a protective response. Unresolved causal uncertainty enters the comparison of severity, delay, alternatives, and rights. Waiting also allocates consequences.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_identification_and_protection.tex)
+
+An institution can decline to assert a causal effect and still owe a reasonable inquiry. A household’s concern does not become morally relevant only when it fits an event-study design. Separate the threshold for requesting information, the threshold for asserting causation, and the grounds for a remedy. Each action has different burdens. A methodological convention cannot decide which person should bear uncertainty. Decision theory and inductive risk make the consequences of error relevant to the choice; reasonable rejection requires attention to affected persons.
+
+Source: (Manski, 2021; Douglas, 2000; Scanlon, 1998, chapter 5). Reading links: ../01_Resources/55_Identification_and_Consumer_Protection/README.md
+
+## Slide 144: A Methodological Teaching Can Become an Unjustified Rule
+
+- Correlation and causation differ: does that warrant dismissing testimony?
+- Credible comparisons matter: who disappears when support narrows?
+- A local effect has a defined population: whose burden lies outside it?
+
+The first-edition Mixtape teaches distinctions relevant to causal assertions; the extra rules for refusing inquiry require their own premises (Cunningham, 2021, §§1.2–1.3, 9.6, chapters 6–7). Its institutional emphasis and the Remix discussion of efficient imputation also support more informative investigation. The criticism concerns treating a preferred causal design as the exclusive admission requirement for a complaint. Credible records can warrant inquiry while attribution remains unresolved. The full crosswalk connects six teachings to their potential institutional misuse.
+
+Source: First edition: https://mixtape-1ed.netlify.app/ ; Remix §10.12: https://mixtape.scunning.com/10-complex_diff_in_diff ; M9 §9.86. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+
+## Slide 145: Who Bears the Cost of Waiting?
+
+- A credible mechanism threatens a serious personal burden.
+- The demanded test frequently misses that burden.
+- A feasible inquiry or safeguard imposes smaller or reversible burdens.
+- Affected people can reasonably reject an automatic rule of continued exposure.
+
+The maxim is to continue a profitable practice without safeguards until affected people supply a conventionally significant causal estimate. Under the stated premises, that rule makes weak information a burden imposed on the exposed person. The institution ought to adopt the justified response and continue investigating. A serious objection could concern deprivation, blocked access, or false attribution caused by intervention. Compare actual personal consequences rather than treating a corporate accounting loss as itself a person’s injury. The argument applies reasonable rejection; it does not derive a universal p-value cutoff from contractualism.
+
+Source: (Scanlon, 1998, chapter 5; Douglas, 2000). M9 §9.86. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+
+## Slide 146: Investigate the Household Obligation
+
+- Trace commitment, cancellation, approval, and billing dates.
+- Distinguish requested recovery from collected charges.
+- Include household accounts, guarantees, offsets, and contrary cases.
+- State which finding would change the proposed response.
+
+A proposed project can create questions about infrastructure recovery before an operating facility appears in a dataset. Seek tariffs, project records, consumer-counsel filings, billing histories, and appropriately collected household accounts. Document selection and missing records; preserve source context and competing explanations. The selected 2026 utility disclosures motivate mechanisms but do not establish realized effects in the paper’s 2020–2025 panel. Qualitative reporting standards support transparent sampling, reflexivity, analysis, and links to source evidence. A credible concern can warrant this investigation without establishing the causal allegation or the final remedy.
+
+Source: (O’Brien et al., 2014, Table 1). https://doi.org/10.1097/ACM.0000000000000388 ; M5 §5.27; M9 §9.86.5.
+
+## Slide 147: A Decision with Consumer Outcomes
 
 - State the decision, affected people, and evidence.
 - Defend what the actor ought to do, with a normative premise.

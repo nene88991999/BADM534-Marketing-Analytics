@@ -506,7 +506,9 @@ Generated from course.json and the source files identified below. This file cont
     "03_Data_and_Code/Evidence_Governance/AGENTS.md",
     "07_Labs/Evidence_Governance/README.md",
     "01_Resources/15_Marketing_Dialectics/10_Personalization_and_Consumer_Autonomy/README.md",
-    "03_Data_and_Code/Sunk_Cost_Salience/README.md"
+    "03_Data_and_Code/Sunk_Cost_Salience/README.md",
+    "01_Resources/55_Identification_and_Consumer_Protection/README.md",
+    "03_Data_and_Code/Identification_and_Protection/README.md"
   ],
   "publication_note": "Course preparation repository. No public wiki deployed. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -555,12 +557,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-11-28-conciseness-and-sunk-cost-salience",
+    "revision": "2026-11-28-identification-and-consumer-protection",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
-    "figures_count": 169,
-    "pages": 738,
+    "figures_count": 171,
+    "pages": 751,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -595,12 +597,13 @@ Generated from course.json and the source files identified below. This file cont
     "bad_control_examples": "03_Data_and_Code/Bad_Controls/README.md",
     "data_production_examples": "03_Data_and_Code/Data_Production/README.md",
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
-    "python_source_blocks": 138,
+    "python_source_blocks": 139,
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 286,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
     "evidence_governance": "03_Data_and_Code/Evidence_Governance/README.md",
-    "sunk_cost_salience": "03_Data_and_Code/Sunk_Cost_Salience/README.md"
+    "sunk_cost_salience": "03_Data_and_Code/Sunk_Cost_Salience/README.md",
+    "identification_and_protection": "03_Data_and_Code/Identification_and_Protection/README.md"
   },
   "datasets": [
     {
@@ -697,7 +700,7 @@ Generated from course.json and the source files identified below. This file cont
     "author": "Nathan Yang",
     "meetings": 15,
     "minutes_per_meeting": 170,
-    "slides": 597,
+    "slides": 605,
     "art_direction": "05_Slides/ART_DIRECTION.md",
     "artwork_provenance": "05_Slides/assets/PROVENANCE.md",
     "calendar_status": "available; Spring 2027 dates verified against the official academic calendar and course listing",
@@ -790,11 +793,11 @@ Generated from course.json and the source files identified below. This file cont
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 197,
-    "figures_count": 38,
+    "pages": 202,
+    "figures_count": 40,
     "updated_on": "2026-11-28",
     "glossary": "06_Lecture_Notes/Glossary.md",
-    "glossary_terms": 284,
+    "glossary_terms": 286,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters."
   },
   "ai_experimentation_pricing": {
@@ -1276,7 +1279,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-11-27-evidence-claims-and-decisions",
+  "revision": "2026-11-28-identification-and-consumer-protection",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -1988,6 +1991,28 @@ Generated from course.json and the source files identified below. This file cont
     "model_api_calls": 0,
     "upstream_execution": false,
     "scope": "Reported-table reconstruction with authored claim records, fictional human approval, and fictional decision history; diagnostic checking coverage, not estimated AI performance."
+  },
+  "identification_and_protection": {
+    "updated_on": "2026-11-28",
+    "guide": "01_Resources/55_Identification_and_Consumer_Protection/README.md",
+    "catalog": "01_Resources/55_Identification_and_Consumer_Protection/catalog.json",
+    "example": "03_Data_and_Code/Identification_and_Protection/README.md",
+    "verification": "03_Data_and_Code/Identification_and_Protection/VERIFICATION.md",
+    "practice": "07_Labs/Evidence_Standards/README.md",
+    "sections": [
+      "M6 \u00a7\u00a76.52\u20136.55",
+      "M9 \u00a79.86"
+    ],
+    "sessions": [
+      10,
+      14
+    ],
+    "reading_entries": 15,
+    "new_local_source_files": 9,
+    "original_programs": 1,
+    "new_tikz_figures": 2,
+    "new_slides": 8,
+    "scope": "Exact synthetic group-time and TWFE comparisons, source-attributed teaching crosswalk, and philosophical justification for inquiry; no empirical re-estimation or established net societal effect of a textbook."
   }
 }
 ```
@@ -2300,6 +2325,7 @@ Each example guide identifies inputs, provenance, dependencies, commands, output
 | [Earnings Calls: Pricing Communication](03_Data_and_Code/Earnings_Calls/README.md) | M2, M5, M6 | See worked example |
 | [Evidence, Claims, and Decisions](03_Data_and_Code/Evidence_Governance/README.md) | M7, M9 | [Practice](07_Labs/Evidence_Governance/README.md) |
 | [Evidence Thresholds and the Costs of Error](03_Data_and_Code/Evidence_Standards/README.md) | M6 | [Practice](07_Labs/Evidence_Standards/README.md) |
+| [Identification, Detection, and Protection](03_Data_and_Code/Identification_and_Protection/README.md) | M6, M9 | [Practice](07_Labs/Evidence_Standards/README.md#identification-and-the-cost-of-waiting) |
 | [Demand for Generative-AI Subscriptions](03_Data_and_Code/GenAI_Demand/README.md) | M2, M4, M8 | See worked example |
 | [Network Compression and Customer Decisions](03_Data_and_Code/Graph_Coarsening/README.md) | M5, M7 | [Practice](07_Labs/Graph_Coarsening/README.md) |
 | [Heterogeneity and Consumer Protection](03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md) | M4, M6 | [Practice](07_Labs/Evidence_Standards/README.md) |
@@ -2331,6 +2357,8 @@ Each example guide identifies inputs, provenance, dependencies, commands, output
 Use the [resource library](01_Resources/README.md) and [additional module catalog](01_Resources/00_Index/README.md) for readings and access records. Their coverage overlaps. The [resource integration guide](06_Lecture_Notes/RESOURCE_INTEGRATION.md) connects adapted reference notebooks to executed course examples; downloaded outputs alone do not establish execution.
 
 For sunk-cost salience, begin with the [subscription case and publication review](01_Resources/15_Marketing_Dialectics/10_Personalization_and_Consumer_Autonomy/README.md). The other reviewed papers remain optional reading routes with their own evidence and access limits.
+
+[Identification and consumer protection](01_Resources/55_Identification_and_Consumer_Protection/README.md) connects Mixtape readings, staggered-design power, and the justification of qualitative inquiry. The electricity-cost case distinguishes grounds for investigation, causal attribution, and a remedy.
 
 ---
 
@@ -2670,6 +2698,10 @@ The [synthetic valuation examples](Price_Theory_and_Justification/README.md) cal
 
 [Sunk-Cost Salience](Sunk_Cost_Salience/README.md) compares current purchase value with pressure to justify an irrecoverable fee. The exact synthetic program checks spending, contribution, customer surplus, and the affected groups. M9 §9.7 develops the source evidence and ethical argument.
 
+## Identification, Detection, and Consumer Protection
+
+[Staggered-adoption comparisons](Identification_and_Protection/README.md) calculate exact estimator weights, sampling variances, and detection probabilities under a stated synthetic design. The constant-effect case demonstrates a precision cost; the delayed-harm case shows how pooling can conceal the target. Comparison-group scarcity and weak pre-trend diagnostics connect the calculations to [investigation and protection](../07_Labs/Evidence_Standards/README.md#identification-and-the-cost-of-waiting).
+
 ---
 
 ## Source: 06_Lecture_Notes/README.md
@@ -2691,10 +2723,10 @@ Both PDF volumes have linked contents and a glossary. Markdown modules provide s
 | M3 | [Regression, Interpretation, and Marketing Decisions](modules/M03_Regression.md): OLS, controls, omitted variables, transformations, interactions, inference, diagnostics, panels | Rival presence and market demand; message effects by tenure; advertising contribution |
 | M4 | [Product Preferences, Customer Segments, and Lifetime Value](modules/M04_Conjoint_Segmentation_and_CLV.md): conjoint design, logit, willingness to pay, substitution, clustering, scaling, CLV | Bundle cannibalization; nearest-neighbor reversal; nonlinear retention value; segment retention support |
 | M5 | [Text, Social Media, and Customer Networks](modules/M05_Text_Social_and_Network_Analysis.md): text representation, TF-IDF, embeddings, sentiment, topics, annotation, networks | Complaint prevalence and precision; LLM label validation; network brokerage; engagement versus sales |
-| M6 | [Causal Effects and Marketing Experiments](modules/M06_Causal_Inference_and_Experiments.md): estimands, selection, randomization, confidence intervals, power, adjustment, DiD, RD, IV, spillovers, recommendation policy evaluation | Email assignment and profit uncertainty; counterfactual trends; exposure-adjusted recommendation values; MovieLens information effects |
+| M6 | [Causal Effects and Marketing Experiments](modules/M06_Causal_Inference_and_Experiments.md): estimands, selection, randomization, confidence intervals, power, adjustment, DiD, RD, IV, spillovers, recommendation policy evaluation | Email assignment and profit uncertainty; counterfactual trends; exposure-adjusted recommendation values; MovieLens information effects; staggered-design detection |
 | M7 | [Prediction, Machine Learning, and Marketing Actions](modules/M07_Prediction_and_Machine_Learning.md): targets, regularization, trees, ensembles, validation, leakage, metrics, calibration, thresholds, recommender models, ranking, LLM explanations | Rare purchases; coupon targeting; NDCG; food variety and customer goals; goal-weight switches; explanation credibility |
 | M8 | [Current Topics and Integrated Marketing Decisions](modules/M08_Current_Topics_and_Integrated_Decisions.md): adaptive recommendation, customer goals and platform incentives, media carryover and saturation, budget allocation, generative AI evaluation | Sleep-reminder campaign; Netflix personalization; content assessments and attitude experiments; relevance versus variety; marginal returns; AI workflow time |
-| M9 | [Marketing Dialectics](modules/M09_Marketing_Dialectics.md): Kantian critique, respect for persons, conflicting interests, and Confucian conduct | Renewal and intent; advertising effects; personalization; environmental claims; sunk-cost salience; stakeholder reasons; data artifacts |
+| M9 | [Marketing Dialectics](modules/M09_Marketing_Dialectics.md): Kantian critique, respect for persons, conflicting interests, and Confucian conduct | Renewal and intent; advertising effects; personalization; environmental claims; sunk-cost salience; stakeholder reasons; data artifacts; the right to an inquiry |
 
 ## Data and Reproduction
 
@@ -2704,7 +2736,7 @@ M9 §9.7 examines a recommendation to make prepaid subscription fees salient (Iy
 
 ## Measurement Traditions and Evidence for Protection
 
-M6 §§6.33–6.34 develops inverse power (Andrews, 1989); §6.46 examines detection after heterogeneity adjustment. M8 §8.31.1 and M9 §§9.26, 9.83 assess the HBS reassurance and compare human burdens with residual shareholder returns. [Evidence standards practice](../07_Labs/Evidence_Standards/README.md) connects these calculations to reasons for investigation or protection. The [course map](../COURSE_MAP.md#recurring-decisions) supplies the other recurring case routes.
+M6 §§6.52–6.55 separates identification, detection, and grounds for inquiry, with [complete synthetic Python](../03_Data_and_Code/Identification_and_Protection/README.md). M9 §9.86 evaluates causal teachings, reasonable protection, and a household-cost investigation. M6 §§6.33–6.34 develops inverse power (Andrews, 1989); §6.46 examines detection after heterogeneity adjustment. M8 §8.31.1 and M9 §§9.26, 9.83 assess the HBS reassurance and compare human burdens with residual shareholder returns. [Evidence standards practice](../07_Labs/Evidence_Standards/README.md) connects these calculations to reasons for investigation or protection. The [course map](../COURSE_MAP.md#recurring-decisions) supplies the other recurring case routes.
 
 ## Editing and Building
 
@@ -2748,7 +2780,7 @@ The emphasis on measurable outcomes can also influence which goals receive atten
 
 I place this judgment in the reasons people can offer one another (Scanlon, 1998, 2009). A marketing practice should be assessed through principles that those affected could not reasonably reject, considering the burdens and feasible alternatives from their respective positions. Commercial advantage and statistical precision supply some reasons for a decision. Consumers' interests, commitments, and authority over their own lives supply others. A defensible ethical position need not wait for every relevant consideration to acquire a numerical measure. It requires explicit premises, attention to objections, and scrutiny of the factual claims on which it rests.
 
-Standards of evidence also allocate consequences. A demanding threshold can prevent mistaken intervention while leaving people exposed to serious harm. I assess both errors, who bears them, and the available responses. Credible evidence can justify inquiry or proportionate protection before precise causal identification, while factual claims remain subject to scrutiny.
+Standards of evidence also allocate consequences. Marketing has adopted influential methods from economics, including designs for causal identification. I question the further convention that a concern deserves attention only after it satisfies those methods. A demanding threshold can prevent mistaken intervention while leaving people exposed to serious harm, especially when available comparisons have little power. Credible indications of harm should give affected people a place in the inquiry and can justify detailed qualitative investigation before a precise causal estimate exists. Testimony, institutional records, and competing explanations deserve scrutiny on their evidential merits. The threshold for opening an investigation requires its own justification; it need not equal the threshold for asserting causation or imposing a remedy. I assess both errors, who bears them, and the available responses.
 
 The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the limits of allowing empirical observation to define the whole discussion. A behavioral model represents a person under recorded conditions. The person’s standing as a free and morally accountable agent raises further practical questions. I regard noumenal considerations as a reason to resist treating an empirical representation as an exhaustive account of the person; they do not supply hidden quantities for a future model to estimate. Marketing analytics can be technically accomplished while pursuing a purpose that remains morally objectionable. Responsible judgment therefore includes asking when analytical evidence advances the discussion and when the argument requires reasons that measurement alone cannot provide.
 
@@ -3036,9 +3068,9 @@ The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the l
 
 ## I
 
-**Identification.** Whether a target is uniquely determined by the information and assumptions available. Observationally equivalent explanations can leave a target unidentified even with unlimited data from the same observation process. [M9 §9.40.3](modules/M09_Marketing_Dialectics.md#9403-compatibility-identification-and-valuation); [M6 §6.38](modules/M06_Causal_Inference_and_Experiments.md#638-equal-historical-fit-and-different-price-effects).
+**Identification.** Whether a target is uniquely determined by the information and assumptions available. Observationally equivalent explanations can leave a target unidentified even with unlimited data from the same observation process. [M9 §9.40.3](modules/M09_Marketing_Dialectics.md#9403-compatibility-identification-and-valuation); [M6 §6.38](modules/M06_Causal_Inference_and_Experiments.md#638-equal-historical-fit-and-different-price-effects); [M6 §6.52](modules/M06_Causal_Inference_and_Experiments.md#652-identification-detection-and-the-cost-of-waiting).
 
-**Inductive Risk.** The risk of error when evidence supports an inference without determining its truth with certainty. The consequences of accepting or rejecting a claim can matter for evidential standards and decisions about action. [M9 §9.52](modules/M09_Marketing_Dialectics.md#952-truth-warrant-and-the-different-force-of-norms); [M9 §9.58](modules/M09_Marketing_Dialectics.md#958-a-reasonable-principle-for-acting-under-uncertainty).
+**Inductive Risk.** The risk of error when evidence supports an inference without determining its truth with certainty. The consequences of accepting or rejecting a claim can matter for evidential standards and decisions about action. [M9 §9.52](modules/M09_Marketing_Dialectics.md#952-truth-warrant-and-the-different-force-of-norms); [M9 §9.58](modules/M09_Marketing_Dialectics.md#958-a-reasonable-principle-for-acting-under-uncertainty); [M9 §9.86.5](modules/M09_Marketing_Dialectics.md#9865-the-right-to-an-inquiry).
 
 **Information Set.** The facts, signals, records, and tools available to an actor at a specified time. Respecting that boundary is necessary when evaluating forecasts, experiments, agent behavior, or the reasonableness of a past decision. [M1 §1.17](modules/M01_Marketing_Analytics_and_Python.md#117-information-tools-and-a-verified-analysis); [M7 §7.44](modules/M07_Prediction_and_Machine_Learning.md#744-available-information-and-observed-answers).
 
@@ -3479,6 +3511,10 @@ The decks use the supplied 16:9 Beamer format with parchment backgrounds, Illino
 Edit [source/sessions.json](source/sessions.json) and [theme.tex](theme.tex), then use [the build commands](BUILD.md) to refresh LaTeX, Markdown, and PDF together. Follow [AGENTS.md](AGENTS.md) when revising content or using these materials with an assistant.
 
 Markdown companions identify the session and module, learning objectives, slide-number anchors, chart descriptions, definitions, equations, and referenced resources. Record the version in `session_plan.json`; identify omissions when preparing a shorter summary and link related labs when available.
+
+## Identification and Grounds for Investigation
+
+Session 10 compares causal targets, power, pre-trend diagnostics, and sparse comparison groups. Session 14 evaluates a causal-proof requirement through Scanlonian reasons and a qualitative household-cost inquiry. The [reading route](../01_Resources/55_Identification_and_Consumer_Protection/README.md) and [complete Python](../03_Data_and_Code/Identification_and_Protection/README.md) retain both the precision-cost case and the delayed-harm counterexample.
 
 ---
 
@@ -4482,11 +4518,11 @@ The total is 2,550 scheduled minutes (42.5 hours), including 150 minutes of brea
 | 07 | Mar 3 | M5 | [Text, Social Media, and Networks](S07_Text_Social_Media_and_Networks.md) | 170 | 50 |
 | 08 | Mar 10 | M1-M5 | [Project Evidence and Midterm Presentations](S08_Project_Evidence_and_Midterm_Presentations.md) | 170 | 11 |
 | 09 | Mar 24 | M6 | [Experiments and Incremental Value](S09_Experiments_and_Incremental_Value.md) | 170 | 50 |
-| 10 | Mar 31 | M6 | [Causal Comparisons and Policy Evaluation](S10_Causal_Comparisons_and_Policy_Evaluation.md) | 170 | 31 |
+| 10 | Mar 31 | M6 | [Causal Comparisons and Policy Evaluation](S10_Causal_Comparisons_and_Policy_Evaluation.md) | 170 | 35 |
 | 11 | Apr 7 | M7 | [Prediction, Validation, and Marketing Actions](S11_Prediction_Validation_and_Marketing_Actions.md) | 170 | 62 |
 | 12 | Apr 14 | M7 | [Recommendation Systems and Customer Goals](S12_Recommendation_Systems_and_Customer_Goals.md) | 170 | 18 |
 | 13 | Apr 21 | M8 | [Adaptive Recommendations and Marketing Budgets](S13_Adaptive_Recommendations_and_Marketing_Budgets.md) | 170 | 23 |
-| 14 | Apr 28 | M8, M9 | [Generative AI, Consumer Choice, and Regulation](S14_Generative_AI_Consumer_Choice_and_Regulation.md) | 170 | 143 |
+| 14 | Apr 28 | M8, M9 | [Generative AI, Consumer Choice, and Regulation](S14_Generative_AI_Consumer_Choice_and_Regulation.md) | 170 | 147 |
 | 15 | May 5 | M1-M8 | [Integrated Decisions and Final Presentations](S15_Integrated_Decisions_and_Final_Presentations.md) | 170 | 10 |
 
 ## Meeting Activities
@@ -4691,7 +4727,7 @@ The total is 2,550 scheduled minutes (42.5 hours), including 150 minutes of brea
 
 **Python and Evidence:** Compute policy values and diagnose a deliberately unsupported recommendation action.
 
-**Application:** Use 20 minutes for discount response, overlap, interval coverage, and pooling; retain 10 minutes for comparison-group and event interpretation.
+**Application:** Compare policy values and discount support; select the staggered-adoption comparison for power, target weights, and evidence for inquiry. Connect phantom-project exposure to household records and counterfactuals.
 
 **Ethics and Regulation:** Treatment paths, comparison populations, and selection.
 
@@ -4780,7 +4816,7 @@ The total is 2,550 scheduled minutes (42.5 hours), including 150 minutes of brea
 
 **Python and Evidence:** Compare synthetic pricing objectives and signal accuracy, then evaluate customer incidence and renewal. Use the optional Digital Usage lab for the complete geographic analysis. Explain the scope of a joint advertising test and the further evidence needed for welfare. Calculate the hypothetical break-even loss for additional review.
 
-**Application:** Select recurring cases on subscription-fee salience, pricing, online engagement, and household reassurance. Reconstruct premises, compare Kantian and Scanlonian reasons, and defend a feasible alternative. Connect evidence standards, data access, research responsibility, and regulation to the affected people.
+**Application:** Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy.
 
 **Ethics and Regulation:** Kantian and Confucian conduct; Scanlonian reasons and reasonable rejection; stakeholder standing, public voice, and truthful claims.
 
@@ -4935,6 +4971,10 @@ Select the evidence-record slides within the existing application and discussion
 
 Session 6 compares current purchase value and lifetime value. Session 14 evaluates the recommendation to make prepaid fees salient through Kantian respect and Scanlonian reasonable rejection. [M9 §9.7](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#971-paid-commitment-and-the-next-purchase) contains the source evidence, complete synthetic Python, and the alternative of communicating prospective benefits. Both discussions use existing session blocks.
 
+## Identification and the Right to an Inquiry
+
+Session 10 selects the synthetic staggered-design comparison within the existing worked-example block. Session 14 selects the reasons for investigation within the existing uncertainty discussion. The [reading route](../01_Resources/55_Identification_and_Consumer_Protection/README.md) and [optional practice](../07_Labs/Evidence_Standards/README.md#identification-and-the-cost-of-waiting) develop the complete calculation and household investigation. The deck remains a library of alternative cases within the 170-minute meetings.
+
 ---
 
 ## Source: 02_Syllabus/TEACHING_PLAN.md
@@ -4978,7 +5018,7 @@ Session 6 connects lifetime value to the subscription-fee case. Session 14 exami
 
 ## Measurement, Error Costs, and Reasonable Protection
 
-Sessions 1, 4, 9, and 14 connect measurement traditions, interpretation, inverse power, and evidentiary standards. The electricity case distinguishes weak detection from justified reassurance; the pricing comparison examines whose burdens survive adjustment and pooling. [Evidence standards practice](../07_Labs/Evidence_Standards/README.md) develops the decision argument without treating a synthetic result as observed harm.
+Sessions 1, 4, 9, 10, and 14 connect measurement traditions, interpretation, inverse power, and evidentiary standards. The electricity case distinguishes weak detection from justified reassurance; the pricing comparison examines whose burdens survive adjustment and pooling. Session 10 compares staggered-design power and estimands. Session 14 asks when credible indications of harm justify qualitative investigation before causal attribution. [Evidence standards practice](../07_Labs/Evidence_Standards/README.md) develops the decision argument without treating a synthetic result as observed harm.
 
 ## Training Mixtures and Conditional Service Outcomes
 
@@ -5183,6 +5223,10 @@ The [replication collection](../01_Resources/52_Research_Integrity_and_Replicati
 
 M4 §4.15 and M9 §§9.7.1–9.7.3 distinguish current membership benefits from pressure to justify a past payment. The case evaluates the managerial recommendation in (Iyengar, Park, and Yu, 2022, p. 1116), with a separate synthetic spending comparison. Sessions 6 and 14 connect lifetime value to Kantian respect, the member’s reasons for objection, and feasible messages supporting prospective judgment. This is an ethical assessment; it establishes no legal violation or observed welfare loss. [Source Review](../01_Resources/15_Marketing_Dialectics/10_Personalization_and_Consumer_Autonomy/README.md) | [Code and Outputs](../03_Data_and_Code/Sunk_Cost_Salience/README.md)
 
+## Identification and the Burden of Uncertainty
+
+M6 §§6.52–6.55 and M9 §9.86 distinguish standards for a causal assertion, a protective decision, and opening an investigation. The Mixtape crosswalk attributes methodological teachings to their edition and treats the additional rules for institutional action as separate premises. Original synthetic comparisons identify a conditional precision cost, sparse-control power loss, and a necessary case in which flexible comparisons recover harm concealed by pooling. The household exercise uses the source and negative-case procedures in M5 §5.27; it makes no new finding about the historical panel or legal authority to compel records. [Sources](../01_Resources/55_Identification_and_Consumer_Protection/README.md) | [Code](../03_Data_and_Code/Identification_and_Protection/README.md)
+
 ---
 
 ## Source: 03_Data_and_Code/Earnings_Calls/README.md
@@ -5348,7 +5392,7 @@ Executed November 2, 2026 using the supplied snapshot. Four analysis programs an
 
 Marketing decisions require evidence about customer preferences, behavior, and responses to a firm's actions. The course applies measurement, visualization, regression, conjoint analysis, segmentation, lifetime value, text and network analysis, experiments, causal inference, prediction, and recommendation to product design, acquisition, retention, pricing, and budgets.
 
-Students use AI-assisted Python to specify questions, verify calculations, and interpret results. Marketing Dialectics applies Kantian, Confucian, and Scanlonian reasoning to agency, conflicts of interest, and regulation. Cases include subscription-fee salience, household electricity costs, pricing, and online engagement. Disciplinary history, the phenomena–noumena distinction, and Chicago price theory connect measurement to persons, obligations, and market justification. Students assess objectives, evidence, and the unequal consequences of false alarms and missed harm.
+Students use AI-assisted Python to specify questions, verify calculations, and interpret results. Marketing Dialectics applies Kantian, Confucian, and Scanlonian reasoning to agency, conflicts of interest, and regulation. Cases include subscription-fee salience, household electricity costs, pricing, and online engagement. Disciplinary history, the phenomena–noumena distinction, and Chicago price theory connect measurement to persons, obligations, and market justification. Students assess objectives, evidence, and the unequal consequences of false alarms and missed harm, distinguishing grounds for investigation from proof of causation.
 
 ## Learning Objectives
 
@@ -5384,7 +5428,7 @@ All meetings are on Wednesdays, 15:30-18:20, in Wohlers Hall, Room 243.
 | 8 | March 10 | M1-M5: Project evidence and midterm discussion/presentations |
 | No Class | March 17 | Spring break |
 | 9 | March 24 | M6: Experiments, research design, incremental value, and unequal error costs |
-| 10 | March 31 | M6: Causal comparisons, project exposure, policy evaluation, and discount responses |
+| 10 | March 31 | M6: Causal comparisons, project exposure, detection power, and evidence for investigation |
 | 11 | April 7 | M7: Prediction, representation quality, training mixtures, and service outcomes |
 | 12 | April 14 | M7: Recommendation systems and customer goals |
 | 13 | April 21 | M8: Adaptive recommendations and marketing budgets |
@@ -9433,6 +9477,81 @@ if __name__ == "__main__":
     main(parser.parse_args().out)
 ```
 
+## 9.86 Identification as a Condition for Consumer Protection
+
+\noindent An institution can acknowledge a credible possibility of consumer harm while refusing every protective response until a conventionally significant causal estimate appears. When available data are weak, that rule allocates the cost of uncertainty to the people who remain exposed. Calling the rule rigorous supplies no justification for that allocation. A method's success at separating causes does not establish that delayed protection is reasonable.
+
+The strongest objection concerns the authority given to identification. A researcher may reasonably withhold a causal assertion because the comparison is inadequate. A regulator, manager, or platform must still decide how to treat affected people. Converting the first judgment into an automatic decision to continue the practice adds a moral premise: the cost of waiting is acceptable until the research threshold is crossed. That premise requires defense. Econometric decision theory evaluates actions through their consequences across feasible states; inductive-risk arguments likewise make the consequences of error relevant to scientific judgment (Manski, 2021, pp. 2827–2832; Douglas, 2000, pp. 559–563, 577–578).
+
+### 9.86.1 Causal Teaching and the Further Premise
+
+\noindent *Causal Inference: The Mixtape* organizes practical research around causal comparisons (Cunningham, 2021). Its first-edition introduction emphasizes institutional knowledge and explains that a causal relation can exist without an observed correlation. Those commitments support criticism of an insensitive study used to dismiss harm. The following applications concern what happens when a teaching about causal inference is promoted into a broader rule about whose concerns merit action.
+
+| Teaching and Location | Further Rule That Can Harm Consumers | Required Question |
+| --- | --- | --- |
+| Distinguish correlation from causation, §§1.2–1.3 | Dismiss records and testimony unless they identify a causal effect. | What response could those records justify while attribution remains open? |
+| Assess pre-treatment trends, §9.4 | Accept a noisy design because its diagnostic is insignificant. | Could the diagnostic detect a consequential violation? |
+| Account for clustered observations, §9.3 | Treat a larger, correctly calculated interval as reassurance. | Which harmful magnitudes remain unresolved? |
+| Use credible staggered comparisons, §9.6 | Drop exposed units from the research and from protection. | Who loses representation when comparison support narrows? |
+| Estimate near a discontinuity, chapter 6 | Generalize a local result to consumers far from the threshold. | Does the estimated population include the people bearing the burden? |
+| Interpret instrument-induced variation, chapter 7 | Treat a complier effect as a verdict about everyone. | Which customers' outcomes remain outside that effect? |
+
+The decision rules add a requirement beyond the methodological teachings: consumers must meet the standard for a causal assertion before their concerns receive attention. Each rule needs an independent defense. [First-edition readings](https://mixtape-1ed.netlify.app/01-introduction), [DiD](https://mixtape-1ed.netlify.app/09-difference_in_differences), [discontinuity](https://mixtape-1ed.netlify.app/06-regression_discontinuity), [instrumental variables](https://mixtape-1ed.netlify.app/07-instrumental_variables).
+
+The current online *Remix* separately discusses efficiency gains and assumption tradeoffs in staggered designs (Cunningham, n.d., §10.12, [chapter](https://mixtape.scunning.com/10-complex_diff_in_diff)). The newer practitioner guide also treats power and the scarcity of credible comparison units explicitly (Baker et al., 2026, pp. 538–539). These methods can improve detection under appropriate conditions. The moral failure arises when an institution treats its preferred causal design as the exclusive admission requirement for a person's complaint, despite credible grounds for a less burdensome inquiry.
+
+### 9.86.2 Whose Burden Enters the Comparison?
+
+\noindent Identification is a property of a defined causal question under assumptions. A consumer's claim against an avoidable burden does not come into existence only when that property is established. Nor does an event-study coefficient exhaust the morally relevant object: the person may face unwanted payments, uncertain future liabilities, costly exit, or exclusion from the information needed to challenge a decision. Some of these concerns require empirical inquiry. Their significance also depends on duties and reasons that an estimator does not select.
+
+The example in §6.53 shows how narrower use of comparison information can raise the probability of nonrejection from 29.5% to 69.7% despite a fixed positive effect. If protection is available only after rejection, a weak information environment becomes an obstacle imposed on the exposed person. The objection is especially strong when the institution controls access to the records and then demands evidence that outsiders cannot obtain (§§9.60–9.65). A data-access advantage does not create a moral entitlement to let customers bear unresolved risks.
+
+Research selection adds a related concern. Choosing only questions with convenient instruments, narrow thresholds, or unexposed comparison groups can leave pervasive practices understudied. That is a possible consequence of a selection rule, not evidence that every design-based study neglects important problems. Once the rule is specified, its exclusions can be examined: which harms become difficult to publish, whose outcomes are omitted, and which feasible forms of inquiry remain available? The ease of identifying an effect is an inadequate criterion for the importance of a person's complaint.
+
+### 9.86.3 A Maxim That Makes Uncertainty the Consumer's Burden
+
+\noindent Consider the maxim: when a profitable practice plausibly imposes a serious burden, continue it without safeguards until affected people produce a conventionally significant causal estimate. Its practical consequence depends on available information. In a low-power setting, the demanded result may be unlikely even when the burden is real. An institution that chooses this rule needs to explain why affected people should bear that risk and why less burdensome precautions are inadequate.
+
+A Scanlonian application compares principles through the reasons of affected persons (Scanlon, 1998, chapter 5). The argument can be stated through five premises:
+
+1. There is credible evidence of a mechanism and exposure capable of imposing a serious personal burden, although the causal magnitude remains unresolved.
+2. The proposed research threshold often fails to detect effects of that magnitude under relevant conditions.
+3. Continued exposure imposes a burden on particular people while the threshold remains unmet.
+4. A feasible interim response reduces that exposure or improves the ability to contest it, with smaller or reversible burdens on other people.
+5. Statistical convention alone provides no reason why the exposed person's complaint should be subordinated to those smaller burdens.
+
+Under these premises, affected people have a strong reasonable objection to a principle that makes protection depend exclusively on the threshold. The institution ought to adopt the justified interim response and continue investigating. Premises 1 and 4 require substantive evidence: an intervention that causes serious deprivation, blocks a valuable service, or wrongly attributes misconduct can change the comparison. The argument evaluates people's actual burdens; a firm's accounting loss is not itself a person's injury (§9.83).
+
+![Evidence supports two connected judgments: whether a causal assertion is warranted and what response is justified. An unresolved effect enters the comparison of severity, delay, alternatives, and rights. It does not automatically authorize continued exposure.](../figures/M09_identification_and_protection.png)
+
+The Kantian objection concerns allowing an institution's methodological convenience to override the standing of people subjected to its practice. Preserving a person's authority to contest charges or refuse an interaction can be owed even without a population-average estimate of its commercial effect (Kant, 1785, 4:428–430). Conversely, the duty to offer truthful reasons prohibits inventing a harmful effect to support a desirable policy. Respect for persons requires a defensible account of both the evidence and the treatment proposed.
+
+### 9.86.4 The Virtue and Its Limit
+
+\noindent Causal inquiry remains valuable when it identifies mechanisms, distinguishes responsible actors, evaluates remedies, and prevents false accusations. Its moral authority is limited by the decision it informs. A standard designed to protect a causal assertion against error has no automatic priority over a person's claim against continued exposure. The appropriate question is whether that standard, attached to that action, is reasonable given the consequences of both errors.
+
+This distinction also prevents a weak critique of statistical rigor. In the delayed-harm example, the pooled coefficient has expectation zero because it assigns no weight to the cells containing harm. The more flexible comparison recovers the target. Discarding causal discipline would sacrifice a tool that can expose misleading reassurance. The justified criticism targets treating identification, significance, or a particular estimator as a complete moral defense for inaction.
+
+For the electricity case, the failure to exclude consequential household burdens leaves the assurance unsupported. It can justify better billing evidence, inquiry into infrastructure-cost recovery, and an accessible way for households to challenge charges, subject to the actual costs of those responses. For subscription fees, a spending effect cannot decide whether cultivating sunk-cost pressure respects a member's authority to reconsider (§9.7). In both cases, the institution owes reasons for what it does while the empirical question remains open. Continued exposure is a consequential choice, and it ought to be defended as one.
+
+### 9.86.5 The Right to an Inquiry
+
+\noindent A household can have a credible reason to question a charge before a researcher can identify its population-average cause. Suppose a utility announces infrastructure spending for proposed data centers, seeks recovery from residential customers, and later reports that a project has been canceled. The sequence supplies a specific mechanism to investigate. A weak event study of operating facilities would leave that mechanism unresolved, particularly if investment began before opening or if canceled projects never entered the treatment measure. Dismissing the concern solely because it lacks an identified coefficient would allow the dataset's construction to determine whose burden receives attention.
+
+Opening an inquiry requires reasons proportionate to the inquiry's costs. A documented exposure, a plausible institutional mechanism, and a potentially serious burden can justify requests for records, interviews, or examination of a tariff. The possibility must be supported sufficiently to distinguish a concrete concern from an unrestricted conjecture. A causal allegation, a compulsory intervention, and a final remedy involve further evidential and normative requirements. Treating all these decisions as if they shared one significance threshold suppresses the opportunity to obtain the very evidence that stronger conclusions require.
+
+For the household-cost case, organize the inquiry around five questions:
+
+1. **What obligation could reach the household?** Trace proposed capital recovery, customer-class allocation, guarantees, and project cancellation. Distinguish a requested charge from an approved or collected charge.
+2. **Whose records and experiences are missing?** Seek consumer-counsel filings, billing histories, public comments, and accounts from households facing different tariffs. Preserve unavailable sources and explain recruitment or document selection.
+3. **What sequence links the decision to the burden?** Compare commitment, construction, cancellation, regulatory approval, and billing dates. An opening date can follow the economically relevant exposure.
+4. **Which evidence challenges the explanation?** Examine developer guarantees, special tariffs, load-related offsets, alternative cost drivers, and cases in which residential customers were protected. Code these alongside evidence supporting pass-through.
+5. **What can be concluded and what response follows?** Distinguish announced intentions, authorized recovery, realized bills, and a causal counterfactual. Specify the next record or comparison that would change the interpretation.
+
+The source and coding procedures in §5.27 preserve context, divergent cases, and a record of interpretive revision. Qualitative reporting standards emphasize the researcher's role, sampling, context, analysis, and links between findings and source material (O'Brien et al., 2014, Table 1, [standards](https://doi.org/10.1097/ACM.0000000000000388)). These practices allow qualitative inquiry to challenge a reassuring interpretation while remaining open to contrary evidence. The selected 2026 utility disclosures motivate questions about recovery mechanisms; they do not establish realized effects in the paper's earlier 2020–2025 panel.
+
+The affected person's claim is to a reasonable assessment of a credible concern. It is especially difficult to justify refusing such an assessment when the institution controls the necessary information and continued exposure imposes the larger personal burden. Under those conditions, refusing inquiry in the name of causal rigor makes evidential scarcity a privilege for the party that benefits from delay. An institution ought to explain why a feasible investigation would be unreasonable, instead of treating the absence of a preferred estimate as sufficient grounds to close the question.
+
 ---
 
 ## Source: 01_Resources/16_AI_Experimentation_and_Pricing/README.md
@@ -10124,7 +10243,7 @@ These public exercises are optional, ungraded practice. Released assignment brie
 | [Digital Service, Geographic Evidence, and Customer Choice](Digital_Usage/README.md) | Assess coverage, maps, geographic comparisons, and customer choice. |
 | [Discount Response Curves and Customer Outcomes](Dose_Response/README.md) | Evaluate overlap, response curves, and intervention intensity. |
 | [Evidence, Authority, and Correction](Evidence_Governance/README.md) | Trace sources, assess claims, and preserve corrections. |
-| [Evidence Standards, Error Costs, and Reasonable Protection](Evidence_Standards/README.md) | Compare errors, individual burdens, and feasible safeguards. |
+| [Evidence Standards, Error Costs, and Reasonable Protection](Evidence_Standards/README.md) | Compare errors, staggered-design detection, qualitative inquiry, and feasible safeguards. |
 | [Network Compression and Predictive Evidence](Graph_Coarsening/README.md) | Preserve population weights and detect label leakage. |
 | [Faster Generation and Correct Customer Service](Inference_Efficiency/README.md) | Compare generation costs with correct customer resolution. |
 | [Cancellation Evidence and Definitions](Ontology_and_Evidence/README.md) | Distinguish cancellation events, definitions, and evidence. |
@@ -18144,6 +18263,10 @@ The [method crosswalk](../../03_Data_and_Code/Heterogeneity_and_Consumer_Protect
 
 The [philosophical guide](../48_Statistical_Virtues_and_Ontology/README.md) extends the error-cost discussion to the adequacy of the object being estimated. Precision, identification, and unbiasedness remain conditional properties. M9 §§9.66–9.69 asks when their institutional use displaces scrutiny of persons, burdens, and decision rights.
 
+## Identification and Qualitative Inquiry
+
+The [staggered-design extension](../55_Identification_and_Consumer_Protection/README.md) distinguishes the power of a valid test, the population an estimator represents, and the threshold for opening an investigation. M9 §9.86 applies inductive risk and reasonable rejection to the requirement that consumers first produce a significant causal estimate.
+
 ---
 
 ## Source: 03_Data_and_Code/Evidence_Standards/README.md
@@ -18428,6 +18551,25 @@ This is optional ungraded practice. An authority must decide whether to obtain r
 
 Read M4 §4.30, M6 §§6.44–6.45, and M9 §§9.55–9.59 in the [lecture notes](../../06_Lecture_Notes/README.md). The [historical readings](../../01_Resources/46_Measurement_and_Disciplinary_History/README.md) and [evidence-standards readings](../../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md) include supporting and contrary arguments. The [complete program and calculation](../../03_Data_and_Code/Evidence_Standards/README.md) use only Python's standard library and synthetic inputs.
 
+## Identification and the Cost of Waiting
+
+Read M6 §§6.52–6.55, M9 §9.86, and the [selected causal-inference readings](../../01_Resources/55_Identification_and_Consumer_Protection/README.md). A regulator observes a staggered fee rollout and must decide whether to obtain more records, provide a charge-dispute process, or continue waiting.
+
+```sh
+python3 03_Data_and_Code/Identification_and_Protection/did_power.py
+python3 03_Data_and_Code/Identification_and_Protection/verify_did_power.py
+```
+
+1. Define the five-cell target, market-period observation, adoption dates, and known error distribution. Explain why shared baselines require combining weights before computing variance.
+2. Reconcile the constant-effect precision comparison with the delayed-harm counterexample. Explain which restriction makes pooling useful in the first case and misleading in the second.
+3. Compare 5, 25, and 100 credible comparison markets. State the harmful effect held fixed and the resulting probability of nonrejection. Explain why an excluded market remains relevant to consumer protection even if it is unusable as a control.
+4. Explain why more noise makes the scalar pre-trend test easier to pass. Distinguish this calculation from the joint pre/post selection problem in (Roth, 2022).
+5. Choose one teaching from the M9 crosswalk. Quote or accurately paraphrase its source, then state the additional premise needed to turn it into a rule for action. Keep the textbook's claim and your institutional criticism separate.
+6. Write a Scanlonian argument for a specific interim response, identifying a serious personal burden, the cost of delay, an alternative, and the strongest reasonable objection. Distinguish that response from asserting misconduct or an identified causal effect.
+7. Apply the argument to household electricity costs. Explain what the existing price result leaves unresolved, what billing or project evidence would help, and why a more elaborate estimator alone cannot establish household safety.
+
+Retain both numerical scenarios in the report. A criticism of a method must state when the mechanism operates and when it reverses.
+
 ## Predict Before Calculating
 
 The unit is one hypothetical case before its signal is observed. Ten percent of cases involve the specified harm. Signals have normal distributions with means zero and two, respectively, and variance one in both states. A rule acts when the signal exceeds a cutoff. Correct decisions have zero loss.
@@ -18535,6 +18677,10 @@ python3 03_Data_and_Code/Heterogeneity_and_Consumer_Protection/harm_elasticity.p
 21. Explain the matched-calibration result. Identify what is preserved in the data and what changes in the rule governing protection.
 22. Compare the proposed interpretation with the HBS overstatement. Identify the shared inference from no detected effect to reassurance, and the different statistical designs. State the evidence needed before claiming that shrinkage explains the actual data-center estimates.
 23. Assess a rule that accepts smaller average estimation error as sufficient reason to withhold protection. Compare the harmed group's objection with the costs of false flags and a reversible safeguard. Cite (Scanlon, 1998, pp. 195–196) and distinguish the source principle from its application.
+
+## Opening an Investigation
+
+Use M9 §9.86.5 and the utility documents in M5 §5.27 to design an inquiry into a canceled data-center project's possible residential cost recovery. Identify the relevant project, tariff, decision dates, requested and approved charges, affected households, and alternative explanations. Preserve contrary cases and inaccessible records. Specify separately the evidence that warrants opening the inquiry, the evidence needed for causal attribution, and the reasons for any proposed interim response. Explain whose account would otherwise be absent from the record and what could change your conclusion.
 
 ---
 
@@ -19078,6 +19224,10 @@ At the paper's residential reference exposure, the one-sided 95% upper bound is 
 
 The conclusion concerns unsupported reassurance. A sufficiently informative design can establish a bounded small-effect claim. [M9 §9.83](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md) connects this distinction to truthful public communication and reasons owed to exposed people. [Optional practice](../../07_Labs/Statistical_Inference/README.md#modern-power-and-harm-bounds) asks students to specify the missing premise and the feasible response. The [verification record](VERIFICATION.md) identifies completed checks.
 
+## Staggered Designs and the Decision to Investigate
+
+[Identification and consumer protection](../55_Identification_and_Consumer_Protection/README.md) adds exact synthetic power comparisons and a Mixtape reading crosswalk. It separates weak information from invalid precision and changing targets, then connects the results to proportionate qualitative inquiry in M6 §§6.52–6.55 and M9 §9.86.
+
 ---
 
 ## Source: 03_Data_and_Code/Modern_Power/README.md
@@ -19561,6 +19711,89 @@ Independent assertions check cancellation of the past fee, buyer counts, and gro
 The motivating recommendation is to make the prepaid fee salient to encourage purchases (Iyengar, Park, and Yu, 2022, p. 1116), [published paper](https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf). The source studies membership adoption using observational comparisons; it does not randomize the salience message modeled here. Original source files remain in the local resource collection and are excluded from Git.
 
 [M9 §9.7.1](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#971-paid-commitment-and-the-next-purchase) develops the evidence and Kantian argument. [Practice](../../07_Labs/Philosophical_Arguments/README.md#subscription-fees-and-the-authority-to-reconsider) asks whether the maxim respects the customer's authority to reconsider and compares a truthful statement of remaining benefits.
+
+---
+
+## Source: 01_Resources/55_Identification_and_Consumer_Protection/README.md
+
+# Identification and Consumer Protection
+
+A credible causal assertion and a justified protective response require different arguments. Making the first a universal prerequisite for the second can leave consumers exposed while available data are too weak to resolve the effect. The readings support a critique of that decision rule and identify conditions under which stronger causal methods protect consumers from misleading estimates.
+
+## Reading Route
+
+1. Read [M6 §§6.52–6.55](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md#652-identification-detection-and-the-cost-of-waiting) for identification, power, and the synthetic staggered-adoption comparison.
+2. Read [M9 §9.86](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#986-identification-as-a-condition-for-consumer-protection) for the teaching crosswalk, the Kantian and Scanlonian argument, and a qualitative household-cost inquiry.
+3. Run the [Python example](../../03_Data_and_Code/Identification_and_Protection/README.md), retaining both the constant-effect and delayed-harm cases.
+4. Complete the [practice](../../07_Labs/Evidence_Standards/README.md#identification-and-the-cost-of-waiting), including the defense of a specific interim response.
+
+## Book and Edition
+
+The [first-edition archive](https://mixtape-1ed.netlify.app/) contains *Causal Inference: The Mixtape* (Cunningham, 2021). Selected readings are §§1.1–1.3; §§9.3–9.4 and 9.6; and chapters 6–7 on local designs. The current [author site](https://mixtape.scunning.com/) contains *The Remix*, an undated second edition under revision. Its §10.12 discusses efficient imputation and the assumptions behind precision gains. Keep the editions distinct when attributing a teaching.
+
+The course crosswalk separates the book's methodological claims from additional institutional rules under criticism. The argument does not establish the book's net societal effect. That would require evidence about adoption, alternative practices, and downstream decisions.
+
+## Methods, Information, and Error
+
+| Reading | Contribution and Course Use |
+| --- | --- |
+| (Baker et al., 2026), [practitioner's guide](https://psantanna.com/files/DiD_JEL.pdf), especially pp. 538–539 | Compare baseline and control-group assumptions, available information, and precision. |
+| (Callaway and Sant'Anna, 2021), [author version](https://psantanna.com/files/Callaway_SantAnna_2020.pdf), §§2–3 | Define cohort-time effects and aggregate a stated target. The saved manuscript is dated December 2020. |
+| (Roth, 2022), [pretest analysis](https://www.jonathandroth.com/assets/files/roth_pretrends_testing.pdf), §§II–III | Assess low-power diagnostics and selection after a passed pretest. |
+| (Rambachan and Roth, 2023), [sensitivity analysis](https://doi.org/10.1093/restud/rdad018) | Specify departures from parallel trends and examine the resulting uncertainty. |
+| (Borusyak et al., 2024), [efficient imputation](https://doi.org/10.1093/restud/rdae007) | Recognize that heterogeneity-robust methods can also pursue efficiency. |
+| (Roth and Sant'Anna, 2023), [staggered rollout](https://psantanna.com/files/Roth_SantAnna_Staggered.pdf) | Distinguish precision gained under quasi-random assignment from gains available under weaker assumptions. |
+| (Schochet, 2022), [design power](https://doi.org/10.3102/10769986211070625) | State the timing, clustering, and covariance inputs needed for an actual design-power calculation. |
+
+The [modern power collection](../51_Modern_Power_and_Harm_Bounds/README.md) supplies further design and inference readings. A corrected standard error can expose weak information. A new estimand can answer a different question. Neither change is adequately described by counting how many coefficients remain significant.
+
+## Moral and Decision-Theoretic Grounds
+
+The [decision-theory treatment](https://doi.org/10.3982/ECTA17985) evaluates rules through consequences across feasible states (Manski, 2021). [Inductive risk](https://www.stephanieruphy.com/wp-content/uploads/2020/10/Douglas-2000.pdf) connects scientific uncertainty to the consequences of error (Douglas, 2000). [Contractualism](https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf) asks which principles affected persons could reasonably reject (Scanlon, 1998, chapter 5).
+
+Their application here asks who bears delayed protection, who controls evidence access, and what a feasible response would impose on others. A numerical significance threshold supplies no complete answer. The philosophical conclusion is strongest when the threatened burden is serious, the evidence is credible, and the proposed response has smaller or reversible costs.
+
+## Access, Versions, and Verification
+
+The [catalog](catalog.json) records 15 reading entries, including separate book chapters. Nine source files were retrieved into the ignored `local_sources/` folder; six entries reuse existing local readings. These entries are not 15 unique publications. Original copies and extracted text remain in Dropbox. Public files contain annotations, links, original figures, and synthetic teaching code.
+
+Inspection was selective: the catalog identifies passages, versions, hashes, and access. No reference software or empirical replication package was executed. The complete original calculation, independent checks, and output definitions are in the example folder. The data-center panel was not re-estimated.
+
+---
+
+## Source: 03_Data_and_Code/Identification_and_Protection/README.md
+
+# Identification, Detection, and Consumer Protection
+
+A consumer-protection office observes firms introducing a fee at different dates. It wants to detect an increase in customers' monthly payments and decide whether to investigate or protect customers while the effect remains uncertain. The synthetic panel separates the precision of an estimator, its target under heterogeneous effects, and the consequences of withholding action.
+
+## Population and Estimand
+
+There are four periods and three cohorts: Early adopts in period 1, Late in period 2, and Never remains untreated through period 3. Each treated cohort contains 25 markets. The default comparison cohort also contains 25 markets. A market-period outcome is its average monthly fee per customer, in USD. Independent Gaussian market-period errors have known standard deviation 10. Untreated means contain additive cohort and period effects. There is no anticipation or spillover.
+
+The target is the equal-weight mean effect across five treated cohort-period cells. The group-time estimator averages five two-by-two comparisons, each using Never and the adopting cohort's last untreated period. A balanced-panel TWFE coefficient supplies a restricted comparison. All probabilities are calculated analytically from known sampling variances; no random sample or empirical estimate is presented.
+
+## What Changes
+
+| Scenario | Target | TWFE Mean | Group-Time Mean | TWFE Rejection | Group-Time Rejection |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Constant USD 6 effect in each treated cell | 6 | 6 | 6 | 78.2% | 70.5% |
+| USD 15 effect in Early's last two periods; zero elsewhere | 6 | 0 | 6 | 5.0% | 70.5% |
+
+Rejection refers to a two-sided five-percent zero-null test with known variance. The first comparison demonstrates a precision cost for this particular group-time estimator, which permits heterogeneous effects and uses each cohort’s last untreated baseline. Other unbiased weighting schemes can use more untreated information. In the second, TWFE puts zero weight on the cells containing harm and no longer estimates the target. Its narrow interval cannot repair that mismatch. Both cases remain in the outputs because the conditions determine the interpretation.
+
+Reducing the Never cohort from 25 to 5 markets lowers group-time power against USD 6 from 70.5% to 30.3%. Increasing it to 100 raises power to 88.5%. These are changes in available comparison information, not a theorem ranking old and new methods. A separate scalar pre-trend example holds a USD 2 violation fixed and varies its standard error from 1 to 3. Noisy evidence more often passes a zero-pre-trend test.
+
+## Reproduction
+
+```sh
+python3 03_Data_and_Code/Identification_and_Protection/did_power.py
+python3 03_Data_and_Code/Identification_and_Protection/verify_did_power.py
+```
+
+Only Python 3's standard library is required. Paths resolve relative to the program. `results/` contains population cell means, exact estimator weights, estimator comparisons, comparison-count sensitivity, pre-trend probabilities, the power curve, and a JSON summary. The independent checks cover nuisance cancellation, target weights, separately calculated variances, null rejection size, a normal-probability benchmark, and the delayed-harm counterexample.
+
+The program implements an elementary unconditional group-time comparison. It does not reproduce a full software package, bootstrap, unknown-variance cluster correction, or real data-center panel. The [reading guide](../../01_Resources/55_Identification_and_Consumer_Protection/README.md) distinguishes the methodological sources, the synthetic construction, and the philosophical application. Complete Python appears in [M6 §6.53](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md#653-staggered-adoption-and-the-information-available-for-detection); [M9 §9.86](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#986-identification-as-a-condition-for-consumer-protection) develops the argument about protection.
 
 ---
 

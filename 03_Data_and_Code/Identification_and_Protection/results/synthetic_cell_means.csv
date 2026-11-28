@@ -1,0 +1,25 @@
+scenario,group,period,untreated_mean_usd,effect_usd,observed_mean_usd
+Constant harm,Early,0,100,0,100
+Constant harm,Early,1,102,6,108
+Constant harm,Early,2,104,6,110
+Constant harm,Early,3,106,6,112
+Constant harm,Late,0,110,0,110
+Constant harm,Late,1,112,0,112
+Constant harm,Late,2,114,6,120
+Constant harm,Late,3,116,6,122
+Constant harm,Never,0,120,0,120
+Constant harm,Never,1,122,0,122
+Constant harm,Never,2,124,0,124
+Constant harm,Never,3,126,0,126
+Delayed harm,Early,0,100,0,100
+Delayed harm,Early,1,102,0,102
+Delayed harm,Early,2,104,15,119
+Delayed harm,Early,3,106,15,121
+Delayed harm,Late,0,110,0,110
+Delayed harm,Late,1,112,0,112
+Delayed harm,Late,2,114,0,114
+Delayed harm,Late,3,116,0,116
+Delayed harm,Never,0,120,0,120
+Delayed harm,Never,1,122,0,122
+Delayed harm,Never,2,124,0,124
+Delayed harm,Never,3,126,0,126

@@ -39,3 +39,7 @@ The decks use the supplied 16:9 Beamer format with parchment backgrounds, Illino
 Edit [source/sessions.json](source/sessions.json) and [theme.tex](theme.tex), then use [the build commands](BUILD.md) to refresh LaTeX, Markdown, and PDF together. Follow [AGENTS.md](AGENTS.md) when revising content or using these materials with an assistant.
 
 Markdown companions identify the session and module, learning objectives, slide-number anchors, chart descriptions, definitions, equations, and referenced resources. Record the version in `session_plan.json`; identify omissions when preparing a shorter summary and link related labs when available.
+
+## Identification and Grounds for Investigation
+
+Session 10 compares causal targets, power, pre-trend diagnostics, and sparse comparison groups. Session 14 evaluates a causal-proof requirement through Scanlonian reasons and a qualitative household-cost inquiry. The [reading route](../01_Resources/55_Identification_and_Consumer_Protection/README.md) and [complete Python](../03_Data_and_Code/Identification_and_Protection/README.md) retain both the precision-cost case and the delayed-harm counterexample.

@@ -12,6 +12,7 @@ Session 10. M6. 170 minutes.
 - Evaluate exposure, support, confounding, and overlap in policy and discount comparisons.
 - Justify comparison groups, controls, project histories, and sample windows.
 - Distinguish grounds for inquiry from evidence of a causal effect or legal violation.
+- Compare detection under staggered adoption and distinguish reasons for inquiry from a causal assertion.
 
 ## Related Materials
 
@@ -26,6 +27,7 @@ Session 10. M6. 170 minutes.
 - [Optional Research-Design Practice](../07_Labs/Bad_Controls/README.md)
 - [Data, Truth, and Norms](../01_Resources/45_Data_Truth_and_Norms/README.md)
 - [Evidence Standards and Optional Practice](../07_Labs/Evidence_Standards/README.md)
+- [Identification, Detection, and Consumer Protection](../01_Resources/55_Identification_and_Consumer_Protection/README.md)
 
 ## Slide 1: Causal Comparisons and Policy Evaluation
 
@@ -367,7 +369,55 @@ Phantom projects could expose comparison utilities to infrastructure costs befor
 
 Source: ../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md
 
-## Slide 31: Causal-Design Discussion
+## Slide 31: Identification, Detection, and the Decision to Wait
+
+- Identification concerns a causal target under assumptions.
+- Power concerns detection under a specified effect and design.
+- Waiting exposes people to consequences while the effect remains unresolved.
+
+A consumer-protection office observes a staggered fee rollout. It must decide whether to obtain records, offer a way to dispute charges, or wait. A defensible causal assertion and a reasonable decision require separate arguments. Weak information can justify withholding an assertion while strengthening the case for inquiry. Correcting an invalid standard error can expose existing uncertainty; it does not create evidence of safety. The consequence of either error depends on the action and affected people.
+
+Source: M6 §§6.52–6.55. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
+
+## Slide 32: Precision and the Effect Being Estimated
+
+| Synthetic Effect Path | Target | TWFE Mean | Group-Time Mean |
+| --- | --- | --- | --- |
+| Constant USD 6 | 6 | 6 | 6 |
+| Delayed USD 15 in Two Cells | 6 | 0 | 6 |
+
+USD per customer per month. Constant-effect power: 78.2% for TWFE; 70.5% for the group-time average.
+
+Three cohorts have 25 markets each and four periods. Early adopts in period 1, Late in period 2, and Never remains untreated. The target equally weights five treated cohort-period cells. Independent Gaussian market-period noise has known standard deviation USD 10; untreated means contain additive cohort and period effects. The two-sided zero-null test uses a five-percent threshold. With constant effects, pooling has a genuine precision advantage. With harm of USD 15 only in Early’s last two periods, TWFE gives those cells zero treatment-effect weight: its expected coefficient is zero and rejection is 5.0%. The group-time estimator still targets USD 6 with 70.5% power. Both cases are necessary to judge the restriction.
+
+Source: M6 §§6.52–6.55. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
+
+## Slide 33: Sparse Comparisons Leave More Harm Undetected
+
+Synthetic USD 6 effect: power falls from 70.5% to 30.3% when credible comparison markets fall from 25 to 5.
+
+**Figure description:** Two power curves hold the group-time estimator, five-cell target, treated-market counts, and noise distribution fixed. The curve with five Never markets lies below the curve with 25; a vertical reference marks a six-dollar fee increase.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M06_did_detection.tex)
+
+Each treated cohort retains 25 markets. Only the number of Never markets changes. At USD 6, the chance of nonrejection rises from 29.5% to 69.7%. Removing an invalid comparison can reveal inadequate information for detection. Reintroducing it requires defending its comparability; a narrower interval alone supplies no defense. Compare obtaining more evidence, a reversible safeguard, and continued exposure. These are known-variance synthetic calculations, not estimates from the electricity paper. The available comparison population and covariance structure are needed for power in a real design.
+
+Source: (Baker et al., 2026, pp. 538–539). https://psantanna.com/files/DiD_JEL.pdf ; complete Python: ../03_Data_and_Code/Identification_and_Protection/README.md
+
+## Slide 34: A Noisy Diagnostic More Often Passes
+
+| True Pre-Trend Difference | Standard Error | Probability of Passing |
+| --- | --- | --- |
+| USD 2 | USD 1 | 48.4% |
+| USD 2 | USD 3 | 89.8% |
+
+Synthetic scalar diagnostic. Passing means failing to reject zero at the two-sided five-percent level.
+
+The true violation is held fixed. Increasing noise makes an insignificant diagnostic more likely. This calculation concerns a single pre-trend contrast, with a known Gaussian standard error. It is distinct from selecting final effect estimates after a joint pre-trend test. Such selection can distort estimates and coverage when pre- and post-period estimators are related (Roth, 2022). A passed test needs an assessment of which violations it could detect. The next decision is whether the design supports the relevant claim and what further evidence would resolve the uncertainty.
+
+Source: (Roth, 2022), §§II–III. https://www.jonathandroth.com/assets/files/roth_pretrends_testing.pdf ; M6 §6.54.
+
+## Slide 35: Causal-Design Discussion
 
 - What would the treated group have experienced without the policy?
 - Which group or action lacks comparable support?

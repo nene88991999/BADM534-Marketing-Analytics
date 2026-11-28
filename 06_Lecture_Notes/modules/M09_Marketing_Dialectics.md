@@ -3405,3 +3405,78 @@ if __name__ == "__main__":
     parser.add_argument("--out", type=Path, default=HERE / "results")
     main(parser.parse_args().out)
 ```
+
+## 9.86 Identification as a Condition for Consumer Protection
+
+\noindent An institution can acknowledge a credible possibility of consumer harm while refusing every protective response until a conventionally significant causal estimate appears. When available data are weak, that rule allocates the cost of uncertainty to the people who remain exposed. Calling the rule rigorous supplies no justification for that allocation. A method's success at separating causes does not establish that delayed protection is reasonable.
+
+The strongest objection concerns the authority given to identification. A researcher may reasonably withhold a causal assertion because the comparison is inadequate. A regulator, manager, or platform must still decide how to treat affected people. Converting the first judgment into an automatic decision to continue the practice adds a moral premise: the cost of waiting is acceptable until the research threshold is crossed. That premise requires defense. Econometric decision theory evaluates actions through their consequences across feasible states; inductive-risk arguments likewise make the consequences of error relevant to scientific judgment (Manski, 2021, pp. 2827–2832; Douglas, 2000, pp. 559–563, 577–578).
+
+### 9.86.1 Causal Teaching and the Further Premise
+
+\noindent *Causal Inference: The Mixtape* organizes practical research around causal comparisons (Cunningham, 2021). Its first-edition introduction emphasizes institutional knowledge and explains that a causal relation can exist without an observed correlation. Those commitments support criticism of an insensitive study used to dismiss harm. The following applications concern what happens when a teaching about causal inference is promoted into a broader rule about whose concerns merit action.
+
+| Teaching and Location | Further Rule That Can Harm Consumers | Required Question |
+| --- | --- | --- |
+| Distinguish correlation from causation, §§1.2–1.3 | Dismiss records and testimony unless they identify a causal effect. | What response could those records justify while attribution remains open? |
+| Assess pre-treatment trends, §9.4 | Accept a noisy design because its diagnostic is insignificant. | Could the diagnostic detect a consequential violation? |
+| Account for clustered observations, §9.3 | Treat a larger, correctly calculated interval as reassurance. | Which harmful magnitudes remain unresolved? |
+| Use credible staggered comparisons, §9.6 | Drop exposed units from the research and from protection. | Who loses representation when comparison support narrows? |
+| Estimate near a discontinuity, chapter 6 | Generalize a local result to consumers far from the threshold. | Does the estimated population include the people bearing the burden? |
+| Interpret instrument-induced variation, chapter 7 | Treat a complier effect as a verdict about everyone. | Which customers' outcomes remain outside that effect? |
+
+The decision rules add a requirement beyond the methodological teachings: consumers must meet the standard for a causal assertion before their concerns receive attention. Each rule needs an independent defense. [First-edition readings](https://mixtape-1ed.netlify.app/01-introduction), [DiD](https://mixtape-1ed.netlify.app/09-difference_in_differences), [discontinuity](https://mixtape-1ed.netlify.app/06-regression_discontinuity), [instrumental variables](https://mixtape-1ed.netlify.app/07-instrumental_variables).
+
+The current online *Remix* separately discusses efficiency gains and assumption tradeoffs in staggered designs (Cunningham, n.d., §10.12, [chapter](https://mixtape.scunning.com/10-complex_diff_in_diff)). The newer practitioner guide also treats power and the scarcity of credible comparison units explicitly (Baker et al., 2026, pp. 538–539). These methods can improve detection under appropriate conditions. The moral failure arises when an institution treats its preferred causal design as the exclusive admission requirement for a person's complaint, despite credible grounds for a less burdensome inquiry.
+
+### 9.86.2 Whose Burden Enters the Comparison?
+
+\noindent Identification is a property of a defined causal question under assumptions. A consumer's claim against an avoidable burden does not come into existence only when that property is established. Nor does an event-study coefficient exhaust the morally relevant object: the person may face unwanted payments, uncertain future liabilities, costly exit, or exclusion from the information needed to challenge a decision. Some of these concerns require empirical inquiry. Their significance also depends on duties and reasons that an estimator does not select.
+
+The example in §6.53 shows how narrower use of comparison information can raise the probability of nonrejection from 29.5% to 69.7% despite a fixed positive effect. If protection is available only after rejection, a weak information environment becomes an obstacle imposed on the exposed person. The objection is especially strong when the institution controls access to the records and then demands evidence that outsiders cannot obtain (§§9.60–9.65). A data-access advantage does not create a moral entitlement to let customers bear unresolved risks.
+
+Research selection adds a related concern. Choosing only questions with convenient instruments, narrow thresholds, or unexposed comparison groups can leave pervasive practices understudied. That is a possible consequence of a selection rule, not evidence that every design-based study neglects important problems. Once the rule is specified, its exclusions can be examined: which harms become difficult to publish, whose outcomes are omitted, and which feasible forms of inquiry remain available? The ease of identifying an effect is an inadequate criterion for the importance of a person's complaint.
+
+### 9.86.3 A Maxim That Makes Uncertainty the Consumer's Burden
+
+\noindent Consider the maxim: when a profitable practice plausibly imposes a serious burden, continue it without safeguards until affected people produce a conventionally significant causal estimate. Its practical consequence depends on available information. In a low-power setting, the demanded result may be unlikely even when the burden is real. An institution that chooses this rule needs to explain why affected people should bear that risk and why less burdensome precautions are inadequate.
+
+A Scanlonian application compares principles through the reasons of affected persons (Scanlon, 1998, chapter 5). The argument can be stated through five premises:
+
+1. There is credible evidence of a mechanism and exposure capable of imposing a serious personal burden, although the causal magnitude remains unresolved.
+2. The proposed research threshold often fails to detect effects of that magnitude under relevant conditions.
+3. Continued exposure imposes a burden on particular people while the threshold remains unmet.
+4. A feasible interim response reduces that exposure or improves the ability to contest it, with smaller or reversible burdens on other people.
+5. Statistical convention alone provides no reason why the exposed person's complaint should be subordinated to those smaller burdens.
+
+Under these premises, affected people have a strong reasonable objection to a principle that makes protection depend exclusively on the threshold. The institution ought to adopt the justified interim response and continue investigating. Premises 1 and 4 require substantive evidence: an intervention that causes serious deprivation, blocks a valuable service, or wrongly attributes misconduct can change the comparison. The argument evaluates people's actual burdens; a firm's accounting loss is not itself a person's injury (§9.83).
+
+![Evidence supports two connected judgments: whether a causal assertion is warranted and what response is justified. An unresolved effect enters the comparison of severity, delay, alternatives, and rights. It does not automatically authorize continued exposure.](../figures/M09_identification_and_protection.png)
+
+The Kantian objection concerns allowing an institution's methodological convenience to override the standing of people subjected to its practice. Preserving a person's authority to contest charges or refuse an interaction can be owed even without a population-average estimate of its commercial effect (Kant, 1785, 4:428–430). Conversely, the duty to offer truthful reasons prohibits inventing a harmful effect to support a desirable policy. Respect for persons requires a defensible account of both the evidence and the treatment proposed.
+
+### 9.86.4 The Virtue and Its Limit
+
+\noindent Causal inquiry remains valuable when it identifies mechanisms, distinguishes responsible actors, evaluates remedies, and prevents false accusations. Its moral authority is limited by the decision it informs. A standard designed to protect a causal assertion against error has no automatic priority over a person's claim against continued exposure. The appropriate question is whether that standard, attached to that action, is reasonable given the consequences of both errors.
+
+This distinction also prevents a weak critique of statistical rigor. In the delayed-harm example, the pooled coefficient has expectation zero because it assigns no weight to the cells containing harm. The more flexible comparison recovers the target. Discarding causal discipline would sacrifice a tool that can expose misleading reassurance. The justified criticism targets treating identification, significance, or a particular estimator as a complete moral defense for inaction.
+
+For the electricity case, the failure to exclude consequential household burdens leaves the assurance unsupported. It can justify better billing evidence, inquiry into infrastructure-cost recovery, and an accessible way for households to challenge charges, subject to the actual costs of those responses. For subscription fees, a spending effect cannot decide whether cultivating sunk-cost pressure respects a member's authority to reconsider (§9.7). In both cases, the institution owes reasons for what it does while the empirical question remains open. Continued exposure is a consequential choice, and it ought to be defended as one.
+
+### 9.86.5 The Right to an Inquiry
+
+\noindent A household can have a credible reason to question a charge before a researcher can identify its population-average cause. Suppose a utility announces infrastructure spending for proposed data centers, seeks recovery from residential customers, and later reports that a project has been canceled. The sequence supplies a specific mechanism to investigate. A weak event study of operating facilities would leave that mechanism unresolved, particularly if investment began before opening or if canceled projects never entered the treatment measure. Dismissing the concern solely because it lacks an identified coefficient would allow the dataset's construction to determine whose burden receives attention.
+
+Opening an inquiry requires reasons proportionate to the inquiry's costs. A documented exposure, a plausible institutional mechanism, and a potentially serious burden can justify requests for records, interviews, or examination of a tariff. The possibility must be supported sufficiently to distinguish a concrete concern from an unrestricted conjecture. A causal allegation, a compulsory intervention, and a final remedy involve further evidential and normative requirements. Treating all these decisions as if they shared one significance threshold suppresses the opportunity to obtain the very evidence that stronger conclusions require.
+
+For the household-cost case, organize the inquiry around five questions:
+
+1. **What obligation could reach the household?** Trace proposed capital recovery, customer-class allocation, guarantees, and project cancellation. Distinguish a requested charge from an approved or collected charge.
+2. **Whose records and experiences are missing?** Seek consumer-counsel filings, billing histories, public comments, and accounts from households facing different tariffs. Preserve unavailable sources and explain recruitment or document selection.
+3. **What sequence links the decision to the burden?** Compare commitment, construction, cancellation, regulatory approval, and billing dates. An opening date can follow the economically relevant exposure.
+4. **Which evidence challenges the explanation?** Examine developer guarantees, special tariffs, load-related offsets, alternative cost drivers, and cases in which residential customers were protected. Code these alongside evidence supporting pass-through.
+5. **What can be concluded and what response follows?** Distinguish announced intentions, authorized recovery, realized bills, and a causal counterfactual. Specify the next record or comparison that would change the interpretation.
+
+The source and coding procedures in §5.27 preserve context, divergent cases, and a record of interpretive revision. Qualitative reporting standards emphasize the researcher's role, sampling, context, analysis, and links between findings and source material (O'Brien et al., 2014, Table 1, [standards](https://doi.org/10.1097/ACM.0000000000000388)). These practices allow qualitative inquiry to challenge a reassuring interpretation while remaining open to contrary evidence. The selected 2026 utility disclosures motivate questions about recovery mechanisms; they do not establish realized effects in the paper's earlier 2020–2025 panel.
+
+The affected person's claim is to a reasonable assessment of a credible concern. It is especially difficult to justify refusing such an assessment when the institution controls the necessary information and continued exposure imposes the larger personal burden. Under those conditions, refusing inquiry in the name of causal rigor makes evidential scarcity a privilege for the party that benefits from delay. An institution ought to explain why a feasible investigation would be unreasonable, instead of treating the absence of a preferred estimate as sufficient grounds to close the question.

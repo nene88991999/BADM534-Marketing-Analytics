@@ -69,6 +69,7 @@ Each example guide identifies inputs, provenance, dependencies, commands, output
 | [Earnings Calls: Pricing Communication](03_Data_and_Code/Earnings_Calls/README.md) | M2, M5, M6 | See worked example |
 | [Evidence, Claims, and Decisions](03_Data_and_Code/Evidence_Governance/README.md) | M7, M9 | [Practice](07_Labs/Evidence_Governance/README.md) |
 | [Evidence Thresholds and the Costs of Error](03_Data_and_Code/Evidence_Standards/README.md) | M6 | [Practice](07_Labs/Evidence_Standards/README.md) |
+| [Identification, Detection, and Protection](03_Data_and_Code/Identification_and_Protection/README.md) | M6, M9 | [Practice](07_Labs/Evidence_Standards/README.md#identification-and-the-cost-of-waiting) |
 | [Demand for Generative-AI Subscriptions](03_Data_and_Code/GenAI_Demand/README.md) | M2, M4, M8 | See worked example |
 | [Network Compression and Customer Decisions](03_Data_and_Code/Graph_Coarsening/README.md) | M5, M7 | [Practice](07_Labs/Graph_Coarsening/README.md) |
 | [Heterogeneity and Consumer Protection](03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md) | M4, M6 | [Practice](07_Labs/Evidence_Standards/README.md) |
@@ -100,3 +101,5 @@ Each example guide identifies inputs, provenance, dependencies, commands, output
 Use the [resource library](01_Resources/README.md) and [additional module catalog](01_Resources/00_Index/README.md) for readings and access records. Their coverage overlaps. The [resource integration guide](06_Lecture_Notes/RESOURCE_INTEGRATION.md) connects adapted reference notebooks to executed course examples; downloaded outputs alone do not establish execution.
 
 For sunk-cost salience, begin with the [subscription case and publication review](01_Resources/15_Marketing_Dialectics/10_Personalization_and_Consumer_Autonomy/README.md). The other reviewed papers remain optional reading routes with their own evidence and access limits.
+
+[Identification and consumer protection](01_Resources/55_Identification_and_Consumer_Protection/README.md) connects Mixtape readings, staggered-design power, and the justification of qualitative inquiry. The electricity-cost case distinguishes grounds for investigation, causal attribution, and a remedy.

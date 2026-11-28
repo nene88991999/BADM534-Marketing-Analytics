@@ -1,0 +1,89 @@
+{
+  "data_status": "Synthetic population means and known Gaussian sampling variances; no empirical estimates.",
+  "unit": "Market-period average monthly fee per customer, USD.",
+  "markets_per_treated_cohort": 25,
+  "periods": 4,
+  "market_period_noise_sd_usd": 10,
+  "target": "Equal-weight mean effect across the five treated cohort-period cells.",
+  "test": "Two-sided five-percent z test of a zero effect; known variance.",
+  "comparisons": [
+    {
+      "scenario": "Constant harm",
+      "method": "Constant-effect TWFE",
+      "target_usd": 6.0,
+      "estimator_mean_usd": 6.0,
+      "bias_usd": 0.0,
+      "se_usd": 2.1908902300206643,
+      "rejection_probability": 0.7819079987319801,
+      "nonrejection_probability": 0.21809200126801986
+    },
+    {
+      "scenario": "Constant harm",
+      "method": "Group-time average",
+      "target_usd": 6.0,
+      "estimator_mean_usd": 6.000000000000001,
+      "bias_usd": 8.881784197001252e-16,
+      "se_usd": 2.4000000000000004,
+      "rejection_probability": 0.7054180011138005,
+      "nonrejection_probability": 0.2945819988861995
+    },
+    {
+      "scenario": "Delayed harm",
+      "method": "Constant-effect TWFE",
+      "target_usd": 6.0,
+      "estimator_mean_usd": 0.0,
+      "bias_usd": -6.0,
+      "se_usd": 2.1908902300206643,
+      "rejection_probability": 0.05000000000000011,
+      "nonrejection_probability": 0.9499999999999998
+    },
+    {
+      "scenario": "Delayed harm",
+      "method": "Group-time average",
+      "target_usd": 6.0,
+      "estimator_mean_usd": 6.0,
+      "bias_usd": 0.0,
+      "se_usd": 2.4000000000000004,
+      "rejection_probability": 0.7054180011138004,
+      "nonrejection_probability": 0.2945819988861996
+    }
+  ],
+  "support": [
+    {
+      "never_treated_markets": 5,
+      "se_usd": 4.156921938165306,
+      "power_at_six_dollars": 0.3030546257383406,
+      "nonrejection_probability": 0.6969453742616594
+    },
+    {
+      "never_treated_markets": 10,
+      "se_usd": 3.174901573277509,
+      "power_at_six_dollars": 0.47209958079625997,
+      "nonrejection_probability": 0.52790041920374
+    },
+    {
+      "never_treated_markets": 25,
+      "se_usd": 2.4000000000000004,
+      "power_at_six_dollars": 0.7054180011138005,
+      "nonrejection_probability": 0.2945819988861995
+    },
+    {
+      "never_treated_markets": 100,
+      "se_usd": 1.8973665961010275,
+      "power_at_six_dollars": 0.8853791407623516,
+      "nonrejection_probability": 0.11462085923764842
+    }
+  ],
+  "pretests": [
+    {
+      "pretrend_difference_usd": 2,
+      "se_usd": 1,
+      "probability_of_passing_zero_pretrend_test": 0.4839947260238249
+    },
+    {
+      "pretrend_difference_usd": 2,
+      "se_usd": 3,
+      "probability_of_passing_zero_pretrend_test": 0.8977341320091995
+    }
+  ]
+}

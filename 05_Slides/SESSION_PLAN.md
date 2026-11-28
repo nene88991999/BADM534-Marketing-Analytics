@@ -19,11 +19,11 @@ The total is 2,550 scheduled minutes (42.5 hours), including 150 minutes of brea
 | 07 | Mar 3 | M5 | [Text, Social Media, and Networks](S07_Text_Social_Media_and_Networks.md) | 170 | 50 |
 | 08 | Mar 10 | M1-M5 | [Project Evidence and Midterm Presentations](S08_Project_Evidence_and_Midterm_Presentations.md) | 170 | 11 |
 | 09 | Mar 24 | M6 | [Experiments and Incremental Value](S09_Experiments_and_Incremental_Value.md) | 170 | 50 |
-| 10 | Mar 31 | M6 | [Causal Comparisons and Policy Evaluation](S10_Causal_Comparisons_and_Policy_Evaluation.md) | 170 | 31 |
+| 10 | Mar 31 | M6 | [Causal Comparisons and Policy Evaluation](S10_Causal_Comparisons_and_Policy_Evaluation.md) | 170 | 35 |
 | 11 | Apr 7 | M7 | [Prediction, Validation, and Marketing Actions](S11_Prediction_Validation_and_Marketing_Actions.md) | 170 | 62 |
 | 12 | Apr 14 | M7 | [Recommendation Systems and Customer Goals](S12_Recommendation_Systems_and_Customer_Goals.md) | 170 | 18 |
 | 13 | Apr 21 | M8 | [Adaptive Recommendations and Marketing Budgets](S13_Adaptive_Recommendations_and_Marketing_Budgets.md) | 170 | 23 |
-| 14 | Apr 28 | M8, M9 | [Generative AI, Consumer Choice, and Regulation](S14_Generative_AI_Consumer_Choice_and_Regulation.md) | 170 | 143 |
+| 14 | Apr 28 | M8, M9 | [Generative AI, Consumer Choice, and Regulation](S14_Generative_AI_Consumer_Choice_and_Regulation.md) | 170 | 147 |
 | 15 | May 5 | M1-M8 | [Integrated Decisions and Final Presentations](S15_Integrated_Decisions_and_Final_Presentations.md) | 170 | 10 |
 
 ## Meeting Activities
@@ -228,7 +228,7 @@ The total is 2,550 scheduled minutes (42.5 hours), including 150 minutes of brea
 
 **Python and Evidence:** Compute policy values and diagnose a deliberately unsupported recommendation action.
 
-**Application:** Use 20 minutes for discount response, overlap, interval coverage, and pooling; retain 10 minutes for comparison-group and event interpretation.
+**Application:** Compare policy values and discount support; select the staggered-adoption comparison for power, target weights, and evidence for inquiry. Connect phantom-project exposure to household records and counterfactuals.
 
 **Ethics and Regulation:** Treatment paths, comparison populations, and selection.
 
@@ -317,7 +317,7 @@ The total is 2,550 scheduled minutes (42.5 hours), including 150 minutes of brea
 
 **Python and Evidence:** Compare synthetic pricing objectives and signal accuracy, then evaluate customer incidence and renewal. Use the optional Digital Usage lab for the complete geographic analysis. Explain the scope of a joint advertising test and the further evidence needed for welfare. Calculate the hypothetical break-even loss for additional review.
 
-**Application:** Select recurring cases on subscription-fee salience, pricing, online engagement, and household reassurance. Reconstruct premises, compare Kantian and Scanlonian reasons, and defend a feasible alternative. Connect evidence standards, data access, research responsibility, and regulation to the affected people.
+**Application:** Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy.
 
 **Ethics and Regulation:** Kantian and Confucian conduct; Scanlonian reasons and reasonable rejection; stakeholder standing, public voice, and truthful claims.
 
@@ -471,3 +471,7 @@ Select the evidence-record slides within the existing application and discussion
 ## Subscription Fees and Present Judgment
 
 Session 6 compares current purchase value and lifetime value. Session 14 evaluates the recommendation to make prepaid fees salient through Kantian respect and Scanlonian reasonable rejection. [M9 §9.7](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#971-paid-commitment-and-the-next-purchase) contains the source evidence, complete synthetic Python, and the alternative of communicating prospective benefits. Both discussions use existing session blocks.
+
+## Identification and the Right to an Inquiry
+
+Session 10 selects the synthetic staggered-design comparison within the existing worked-example block. Session 14 selects the reasons for investigation within the existing uncertainty discussion. The [reading route](../01_Resources/55_Identification_and_Consumer_Protection/README.md) and [optional practice](../07_Labs/Evidence_Standards/README.md#identification-and-the-cost-of-waiting) develop the complete calculation and household investigation. The deck remains a library of alternative cases within the 170-minute meetings.

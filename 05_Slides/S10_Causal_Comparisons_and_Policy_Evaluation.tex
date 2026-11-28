@@ -425,6 +425,71 @@ M6 §6.43. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments
 
 \url{../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md}}
 \end{frame}
+\begin{frame}{Identification, Detection, and the Decision to Wait}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Identification concerns a causal target under assumptions.
+\item Power concerns detection under a specified effect and design.
+\item Waiting exposes people to consequences while the effect remains unresolved.
+\end{slidebullets}
+\vfill
+\note{A consumer-protection office observes a staggered fee rollout. It must decide whether to obtain records, offer a way to dispute charges, or wait. A defensible causal assertion and a reasonable decision require separate arguments. Weak information can justify withholding an assertion while strengthening the case for inquiry. Correcting an invalid standard error can expose existing uncertainty; it does not create evidence of safety. The consequence of either error depends on the action and affected people.
+
+M6 §§6.52–6.55. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}}
+\end{frame}
+\begin{frame}{Precision and the Effect Being Estimated}
+\usebeamercolor[fg]{normal text}
+\vfill
+\centering
+{\small\begin{tabular}{lrrr}
+\toprule
+Synthetic Effect Path & Target & TWFE Mean & Group-Time Mean \\
+\midrule
+Constant USD 6 & 6 & 6 & 6 \\
+Delayed USD 15 in Two Cells & 6 & 0 & 6 \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+USD per customer per month. Constant-effect power: 78.2\% for TWFE; 70.5\% for the group-time average.
+\vfill
+\note{Three cohorts have 25 markets each and four periods. Early adopts in period 1, Late in period 2, and Never remains untreated. The target equally weights five treated cohort-period cells. Independent Gaussian market-period noise has known standard deviation USD 10; untreated means contain additive cohort and period effects. The two-sided zero-null test uses a five-percent threshold. With constant effects, pooling has a genuine precision advantage. With harm of USD 15 only in Early’s last two periods, TWFE gives those cells zero treatment-effect weight: its expected coefficient is zero and rejection is 5.0\%. The group-time estimator still targets USD 6 with 70.5\% power. Both cases are necessary to judge the restriction.
+
+M6 §§6.52–6.55. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}}
+\end{frame}
+\begin{frame}{Sparse Comparisons Leave More Harm Undetected}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
+\input{../06_Lecture_Notes/figures/M06_did_detection.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Synthetic USD 6 effect: power falls from 70.5\% to 30.3\% when credible comparison markets fall from 25 to 5.\par}
+\note{Each treated cohort retains 25 markets. Only the number of Never markets changes. At USD 6, the chance of nonrejection rises from 29.5\% to 69.7\%. Removing an invalid comparison can reveal inadequate information for detection. Reintroducing it requires defending its comparability; a narrower interval alone supplies no defense. Compare obtaining more evidence, a reversible safeguard, and continued exposure. These are known-variance synthetic calculations, not estimates from the electricity paper. The available comparison population and covariance structure are needed for power in a real design.
+
+(Baker et al., 2026, pp. 538–539). \url{https://psantanna.com/files/DiD_JEL.pdf} ; complete Python: \url{../03_Data_and_Code/Identification_and_Protection/README.md}}
+\end{frame}
+\begin{frame}{A Noisy Diagnostic More Often Passes}
+\usebeamercolor[fg]{normal text}
+\vfill
+\centering
+{\small\begin{tabular}{lrr}
+\toprule
+True Pre-Trend Difference & Standard Error & Probability of Passing \\
+\midrule
+USD 2 & USD 1 & 48.4\% \\
+USD 2 & USD 3 & 89.8\% \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+Synthetic scalar diagnostic. Passing means failing to reject zero at the two-sided five-percent level.
+\vfill
+\note{The true violation is held fixed. Increasing noise makes an insignificant diagnostic more likely. This calculation concerns a single pre-trend contrast, with a known Gaussian standard error. It is distinct from selecting final effect estimates after a joint pre-trend test. Such selection can distort estimates and coverage when pre- and post-period estimators are related (Roth, 2022). A passed test needs an assessment of which violations it could detect. The next decision is whether the design supports the relevant claim and what further evidence would resolve the uncertainty.
+
+(Roth, 2022), §§II–III. \url{https://www.jonathandroth.com/assets/files/roth_pretrends_testing.pdf} ; M6 §6.54.}
+\end{frame}
 \begin{frame}{Causal-Design Discussion}
 \usebeamercolor[fg]{normal text}
 \vfill

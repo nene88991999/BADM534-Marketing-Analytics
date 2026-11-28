@@ -209,3 +209,7 @@ The [synthetic valuation examples](Price_Theory_and_Justification/README.md) cal
 ## Subscription Fees and Current Customer Value
 
 [Sunk-Cost Salience](Sunk_Cost_Salience/README.md) compares current purchase value with pressure to justify an irrecoverable fee. The exact synthetic program checks spending, contribution, customer surplus, and the affected groups. M9 §9.7 develops the source evidence and ethical argument.
+
+## Identification, Detection, and Consumer Protection
+
+[Staggered-adoption comparisons](Identification_and_Protection/README.md) calculate exact estimator weights, sampling variances, and detection probabilities under a stated synthetic design. The constant-effect case demonstrates a precision cost; the delayed-harm case shows how pooling can conceal the target. Comparison-group scarcity and weak pre-trend diagnostics connect the calculations to [investigation and protection](../07_Labs/Evidence_Standards/README.md#identification-and-the-cost-of-waiting).

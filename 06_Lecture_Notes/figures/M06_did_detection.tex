@@ -1,0 +1,10 @@
+\begin{tikzpicture}
+\begin{axis}[xlabel={True Additional Monthly Fee (USD per Customer)},ylabel={Probability of Rejecting Zero},xmin=0,xmax=12,ymin=0,ymax=1,ytick={0,.2,.4,.6,.8,1},grid=major,legend pos=south east,legend style={font=\small,draw=none,fill=white},width=12.6cm,height=6.7cm]
+\addplot[IlliniBlue,thick] table[x=effect_usd,y=power_n25,col sep=comma]{../03_Data_and_Code/Identification_and_Protection/results/power_curve.csv};
+\addlegendentry{25 Comparison Markets}
+\addplot[IlliniOrange,thick,dashed] table[x=effect_usd,y=power_n5,col sep=comma]{../03_Data_and_Code/Identification_and_Protection/results/power_curve.csv};
+\addlegendentry{5 Comparison Markets}
+\addplot[Storm,dotted] coordinates {(6,0) (6,1)};
+\end{axis}
+\node[anchor=north,align=center,font=\small,text=IlliniBlue,text width=12.5cm] at ([yshift=-0.45cm]current bounding box.south) {Synthetic Gaussian panel; 25 markets in each treated cohort.\\Same estimand and estimator; only the comparison cohort's size changes.};
+\end{tikzpicture}

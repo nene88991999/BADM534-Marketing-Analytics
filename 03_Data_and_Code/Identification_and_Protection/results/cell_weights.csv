@@ -1,0 +1,13 @@
+group,period,treated,group_time_weight,twfe_weight
+Early,0,0,-0.6,-0.4
+Early,1,1,0.2,0.4
+Early,2,1,0.2,0.0
+Early,3,1,0.2,0.0
+Late,0,0,0.0,-0.1
+Late,1,0,-0.4,-0.5
+Late,2,1,0.2,0.3
+Late,3,1,0.2,0.3
+Never,0,0,0.6,0.5
+Never,1,0,0.2,0.1
+Never,2,0,-0.4,-0.3
+Never,3,0,-0.4,-0.3

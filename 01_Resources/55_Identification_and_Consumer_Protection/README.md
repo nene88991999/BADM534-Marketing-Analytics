@@ -1,0 +1,42 @@
+# Identification and Consumer Protection
+
+A credible causal assertion and a justified protective response require different arguments. Making the first a universal prerequisite for the second can leave consumers exposed while available data are too weak to resolve the effect. The readings support a critique of that decision rule and identify conditions under which stronger causal methods protect consumers from misleading estimates.
+
+## Reading Route
+
+1. Read [M6 §§6.52–6.55](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md#652-identification-detection-and-the-cost-of-waiting) for identification, power, and the synthetic staggered-adoption comparison.
+2. Read [M9 §9.86](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#986-identification-as-a-condition-for-consumer-protection) for the teaching crosswalk, the Kantian and Scanlonian argument, and a qualitative household-cost inquiry.
+3. Run the [Python example](../../03_Data_and_Code/Identification_and_Protection/README.md), retaining both the constant-effect and delayed-harm cases.
+4. Complete the [practice](../../07_Labs/Evidence_Standards/README.md#identification-and-the-cost-of-waiting), including the defense of a specific interim response.
+
+## Book and Edition
+
+The [first-edition archive](https://mixtape-1ed.netlify.app/) contains *Causal Inference: The Mixtape* (Cunningham, 2021). Selected readings are §§1.1–1.3; §§9.3–9.4 and 9.6; and chapters 6–7 on local designs. The current [author site](https://mixtape.scunning.com/) contains *The Remix*, an undated second edition under revision. Its §10.12 discusses efficient imputation and the assumptions behind precision gains. Keep the editions distinct when attributing a teaching.
+
+The course crosswalk separates the book's methodological claims from additional institutional rules under criticism. The argument does not establish the book's net societal effect. That would require evidence about adoption, alternative practices, and downstream decisions.
+
+## Methods, Information, and Error
+
+| Reading | Contribution and Course Use |
+| --- | --- |
+| (Baker et al., 2026), [practitioner's guide](https://psantanna.com/files/DiD_JEL.pdf), especially pp. 538–539 | Compare baseline and control-group assumptions, available information, and precision. |
+| (Callaway and Sant'Anna, 2021), [author version](https://psantanna.com/files/Callaway_SantAnna_2020.pdf), §§2–3 | Define cohort-time effects and aggregate a stated target. The saved manuscript is dated December 2020. |
+| (Roth, 2022), [pretest analysis](https://www.jonathandroth.com/assets/files/roth_pretrends_testing.pdf), §§II–III | Assess low-power diagnostics and selection after a passed pretest. |
+| (Rambachan and Roth, 2023), [sensitivity analysis](https://doi.org/10.1093/restud/rdad018) | Specify departures from parallel trends and examine the resulting uncertainty. |
+| (Borusyak et al., 2024), [efficient imputation](https://doi.org/10.1093/restud/rdae007) | Recognize that heterogeneity-robust methods can also pursue efficiency. |
+| (Roth and Sant'Anna, 2023), [staggered rollout](https://psantanna.com/files/Roth_SantAnna_Staggered.pdf) | Distinguish precision gained under quasi-random assignment from gains available under weaker assumptions. |
+| (Schochet, 2022), [design power](https://doi.org/10.3102/10769986211070625) | State the timing, clustering, and covariance inputs needed for an actual design-power calculation. |
+
+The [modern power collection](../51_Modern_Power_and_Harm_Bounds/README.md) supplies further design and inference readings. A corrected standard error can expose weak information. A new estimand can answer a different question. Neither change is adequately described by counting how many coefficients remain significant.
+
+## Moral and Decision-Theoretic Grounds
+
+The [decision-theory treatment](https://doi.org/10.3982/ECTA17985) evaluates rules through consequences across feasible states (Manski, 2021). [Inductive risk](https://www.stephanieruphy.com/wp-content/uploads/2020/10/Douglas-2000.pdf) connects scientific uncertainty to the consequences of error (Douglas, 2000). [Contractualism](https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf) asks which principles affected persons could reasonably reject (Scanlon, 1998, chapter 5).
+
+Their application here asks who bears delayed protection, who controls evidence access, and what a feasible response would impose on others. A numerical significance threshold supplies no complete answer. The philosophical conclusion is strongest when the threatened burden is serious, the evidence is credible, and the proposed response has smaller or reversible costs.
+
+## Access, Versions, and Verification
+
+The [catalog](catalog.json) records 15 reading entries, including separate book chapters. Nine source files were retrieved into the ignored `local_sources/` folder; six entries reuse existing local readings. These entries are not 15 unique publications. Original copies and extracted text remain in Dropbox. Public files contain annotations, links, original figures, and synthetic teaching code.
+
+Inspection was selective: the catalog identifies passages, versions, hashes, and access. No reference software or empirical replication package was executed. The complete original calculation, independent checks, and output definitions are in the example folder. The data-center panel was not re-estimated.

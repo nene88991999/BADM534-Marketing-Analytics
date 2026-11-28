@@ -1,0 +1,13 @@
+\begin{tikzpicture}[node distance=1.1cm]
+\node[box,text width=3.1cm] (evidence) at (0,0) {Evidence About a Burden\\Records, mechanisms,\ and comparisons};
+\node[box,text width=3.2cm] (causal) at (5.0,1.2) {Causal Assertion\\Target, assumptions,\ uncertainty, and scope};
+\node[orangebox,text width=3.2cm] (action) at (5.0,-1.3) {Protective Decision\\Severity, delay,\ alternatives, and rights};
+\draw[edge] (evidence.east) -- (causal.west);
+\draw[accent] (evidence.east) -- (action.west);
+\node[box,text width=3.0cm] (unknown) at (10.0,1.2) {Effect Remains Unresolved};
+\node[orangebox,text width=3.0cm] (reasons) at (10.0,-1.3) {Give Reasons for Acting\ or Continuing Exposure};
+\draw[edge] (causal) -- (unknown);
+\draw[accent] (action) -- (reasons);
+\draw[edge,dashed] (unknown.south) -- node[right,font=\scriptsize] {Uncertainty} (reasons.north);
+\node[anchor=north,text width=12cm,align=center,font=\small] at ([yshift=-0.45cm]current bounding box.south) {A threshold for asserting causation does not determine a threshold for protection.\\Waiting allocates risk to people who remain exposed.};
+\end{tikzpicture}
