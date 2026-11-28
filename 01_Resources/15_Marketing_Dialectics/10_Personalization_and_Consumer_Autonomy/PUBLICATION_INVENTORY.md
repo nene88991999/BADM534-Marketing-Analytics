@@ -1,0 +1,100 @@
+# Publication Inventory
+
+The inventory contains 45 bibliographic records and 12 additional conference or work-in-progress leads. Related versions and corrections are separate records. These totals do not measure independent studies or the prevalence of ethical problems.
+
+[Case Assessment](README.md) | [Catalog](catalog.json) | [Search Scope](SEARCH_SCOPE.md)
+
+Cornell identity: Young-Hoon Park, ORCID 0000-0003-1760-3476. The [official CV](https://apps.business.cornell.edu/faculty-research/faculty/vita/yp34) supplies 22 refereed articles, nine other publications, and eight working papers. Publisher and coauthor sources add four records; two publisher correction notices are linked separately.
+
+## Journal Articles
+
+| ID | Publication | Reading Scope | Relevance |
+| --- | --- | --- | --- |
+| J01 | Murat Unal; Young-Hoon Park (2023). [Fewer Clicks, More Purchases](https://doi.org/10.1287/mnsc.2023.4716). Management Science 69(12):7317–7334. | Primary abstract; see R04 for the earlier full text | Which checkout steps support deliberation, and which impose avoidable effort? |
+| J02 | Raghuram Iyengar; Young-Hoon Park; Qi Yu (2022). [The Impact of Subscription Programs on Customer Purchases](https://doi.org/10.1177/00222437221080163). Journal of Marketing Research 59(6):1101–1119. | Selected full-text sections; pp. 1101–1103, 1111–1113, 1116–1117 | Can a firm justify deliberately reinforcing sunk-cost pressure? |
+| J03 | Arun Gopalakrishnan; Young-Hoon Park (2021). [The Impact of Coupons on the Visit-to-Purchase Funnel](https://doi.org/10.1287/mksc.2020.1232). Marketing Science 40(1):48–61. | Primary abstract | Does incremental spending establish that the offer advances customer purposes? |
+| J04 | Valeria Stourm; Scott A. Neslin; Eric T. Bradlow; Els Breugelmans; So Yeon Chun; Pedro Gardete; P. K. Kannan; Praveen Kopalle; Young-Hoon Park; David Restrepo Amariles; Raphael Thomadsen; Yuping Liu-Thompkins; Rajkumar Venkatesan (2020). [Refocusing loyalty programs in the era of big data: a societal lens paradigm](https://doi.org/10.1007/s11002-020-09523-x). Marketing Letters 31:405–418. | Metadata and abstract screened; excluded from the empirical-methodological case selection | Outside the empirical-methodological case selection. |
+| J05 | Chang Hee Park; Young-Hoon Park; David A. Schweidel (2018). [The effects of mobile promotions on customer purchase dynamics](https://doi.org/10.1016/j.ijresmar.2018.05.001). International Journal of Research in Marketing 35(3):453–470. | Primary abstract and publisher introduction/data snippets | Which customer outcomes should constrain a targeting rule that maximizes longer-term revenue? |
+| J06 | Chang Hee Park; Young-Hoon Park (2016). [Investigating Purchase Conversion by Uncovering Online Visit Patterns](https://doi.org/10.1287/mksc.2016.0990). Marketing Science 35(6):894–914. | Primary abstract | When does a well-timed offer assist a chosen purpose, and when does it exploit susceptibility? |
+| J07 | Tat Y. Chan; Young-Hoon Park (2015). [Consumer Search Activities and the Value of Ad Positions in Sponsored Search Advertising](https://doi.org/10.1287/mksc.2015.0903). Marketing Science 34(4):606–623. | Primary abstract | Whose information costs enter the objective used to value an ad position? |
+| J08 | Chang Hee Park; Young-Hoon Park; David A. Schweidel (2014). [A multi-category customer base analysis](https://doi.org/10.1016/j.ijresmar.2013.12.003). International Journal of Research in Marketing 31(3):266–279. | Primary abstract and publisher data/model snippets | Does improved prediction of a basket justify encouraging it? |
+| J09 | Kinshuk Jerath; Liye Ma; Young-Hoon Park (2014). [Consumer Click Behavior at a Search Engine: The Role of Keyword Popularity](https://doi.org/10.1509/jmr.13.0099). Journal of Marketing Research 51(4):480–486. | Primary abstract | What does a click reveal about understanding, and what remains unobserved? |
+| J10 | Hye-Jin Kim; Young-Hoon Park; Eric T. Bradlow; Min Ding (2014). [PIE: A Holistic Preference Concept and Measurement Model](https://doi.org/10.1509/jmr.10.0406). Journal of Marketing Research 51(3):335–351. | Primary abstract | When does a socially elicited preference express a purpose the person can endorse? |
+| J11 | David A. Schweidel; Young-Hoon Park; Zainab Jamal (2014). [A Multiactivity Latent Attrition Model for Customer Base Analysis](https://doi.org/10.1287/mksc.2013.0832). Marketing Science 33(2):273–286. | Primary abstract | What additional argument licenses a retention intervention after predicting departure? |
+| J12 | Young-Hoon Park; Chang Hee Park; Pulak Ghosh (2011). [Modelling member behaviour in on-line user-generated content sites: a semiparametric Bayesian approach](https://research.iimb.ac.in/fac_pubs/746/). Journal of the Royal Statistical Society: Series A 174(4):1051–1069. | Coauthor institutional abstract | When do activity counts cease to represent participants' reasons for using a community? |
+| J13 | Kinshuk Jerath; Liye Ma; Young-Hoon Park; Kannan Srinivasan (2011). [A “Position Paradox” in Sponsored Search Auctions](https://doi.org/10.1287/mksc.1110.0645). Marketing Science 30(4):612–627. | Primary abstract | Can the ranking rule be justified to users who treat position as information? |
+| J14 | Min Ding; Young-Hoon Park; Eric T. Bradlow (2009). [Barter Markets for Conjoint Analysis](https://doi.org/10.1287/mnsc.1090.1003). Management Science 55(6):1003–1017. | Primary abstract | How should participant burdens constrain the pursuit of predictive accuracy? |
+| J15 | Ernan Haruvy; Peter T. L. Popkowski Leszczyc; Octavian Carare; James C. Cox; Eric A. Greenleaf; Wolfgang Jank; Sandy Jap; Young-Hoon Park; Michael H. Rothkopf (2008). [Competition between auctions](https://excen.gsu.edu/workingpapers/GSU_EXCEN_WP_2008-02.pdf). Marketing Letters 19:431–448. | University-hosted working-version abstract and opening scope | Does the institutional comparison include participants' available alternatives? |
+| J16 | Young-Hoon Park; Min Ding; Vithala R. Rao (2008). [Eliciting Preference for Complex Products: A Web-Based Upgrading Method](https://doi.org/10.1509/jmkr.45.5.562). Journal of Marketing Research 45(5):562–574. | Primary abstract | Which elicitation conditions warrant interpreting responses as considered preferences? |
+| J17 | Tat Y. Chan; Vrinda Kadiyali; Young-Hoon Park (2007). [Willingness to Pay and Competition in Online Auctions](https://doi.org/10.1509/jmkr.44.2.324). Journal of Marketing Research 44(2):324–333. | Primary abstract | How do information and alternatives affect the normative interpretation of willingness to pay? |
+| J18 | Eric T. Bradlow; Young-Hoon Park (2007). [Bayesian Estimation of Bid Sequences in Internet Auctions Using a Generalized Record-Breaking Model](https://doi.org/10.1287/mksc.1060.0225). Marketing Science 26(2):218–229. | Primary abstract | Which parts of the representation are observed and which depend on assumptions? |
+| J19 | Vishal Gaur; Young-Hoon Park (2007). [Asymmetric Consumer Learning and Inventory Competition](https://doi.org/10.1287/mnsc.1060.0615). Management Science 53(2):227–240. | Primary abstract | Does the profit-optimal service level exhaust the reasons for reliable service? |
+| J20 | Teck-Hua Ho; Young-Hoon Park; Yong-Pin Zhou (2006). [Incorporating Satisfaction into Customer Value Analysis: Optimal Investment in Lifetime Value](https://doi.org/10.1287/mksc.1050.0158). Marketing Science 25(3):260–277. | Primary abstract | Can a person's claim to respectful service depend entirely on expected repeat spending? |
+| J21 | Young-Hoon Park; Eric T. Bradlow (2005). [An Integrated Model for Bidding Behavior in Internet Auctions: Whether, Who, When, and How Much](https://doi.org/10.1509/jmkr.2005.42.4.470). Journal of Marketing Research 42(4):470–482. | Primary abstract | Which further premises connect willingness to bid with an endorsed purchase? |
+| J22 | Young-Hoon Park; Peter S. Fader (2004). [Modeling Browsing Behavior at Multiple Websites](https://doi.org/10.1287/mksc.1040.0050). Marketing Science 23(3):280–303. | Primary abstract | What authorizes combining behavioral information across contexts? |
+| N01 | Daniel McCarthy; Shin Oblander; Young-Hoon Park; Yeohong Yoon (2026). [Expanding Markets or Capturing Share? The Competitive Effects of Subscriptions on Spending in Restaurant Delivery](https://doi.org/10.1177/00222437261502330). Journal of Marketing Research, accepted manuscript online October 18, 2026. | Primary abstract; earlier version R01 assessed separately | Which additional outcomes are needed to evaluate customer benefit? |
+
+## Reports, Chapters, and Author Projects
+
+| ID | Publication | Reading Scope | Relevance |
+| --- | --- | --- | --- |
+| R01 | Daniel M. McCarthy; Shin Oblander; Young-Hoon Park; Yeohong Yoon (2024). [Expanding Markets or Capturing Share? The Effects of Subscription on Spending and Share-of-Wallet in Restaurant Delivery](https://thearf-org-unified-admin.s3.amazonaws.com/MSI_Report_24-140.pdf). MSI Report 24-140. | Selected full-text sections; introduction and selected conclusion passages | What can spending across competing services reveal about choice? |
+| R02 | Raghuram Iyengar; Young-Hoon Park; Qi Yu (2022). [Your Loyalty Program Might Be Losing You Money](https://hbr.org/2022/04/your-loyalty-program-might-be-losing-you-money). Harvard Business Review, April 4. | Publication metadata and publisher store description | Compare a firm-profit question with a consumer-agency question. |
+| R03 | Arun Gopalakrishnan; Young-Hoon Park (2021). [Retargeting Using Advertising and Promotions](https://www.msi.org/wp-content/uploads/2021/09/MSI_Report_21-133-1.pdf). MSI Report 21-133. | Selected full-text sections; abstract and §4.3–5, PDF pp. 30–32, 34 | Whose negative consequences does the follow-up define and measure? |
+| R04 | Murat Unal; Young-Hoon Park (2020). [Fewer Clicks, More Purchases](https://www.msi.org/wp-content/uploads/2021/01/MSI_Report_21-102.pdf). November 2020 manuscript distributed as MSI Report 21-102 in 2021. | Selected full-text sections; abstract, §5.2, and conclusion; PDF pp. 25–26, 31–32 | What does the returns proxy establish about deliberation? |
+| R05 | Arun Gopalakrishnan; Young-Hoon Park (2019). [The Impact of Coupons in the Search-to-Purchase Funnel: Theory and Empirical Evidence](https://apps.business.cornell.edu/faculty-research/faculty/vita/yp34). MSI Report 19-106. | Bibliographic metadata only; no findings assessed | See the published study assessment. |
+| R06 | Raghuram Iyengar; Young-Hoon Park (2016). [The Impact of Referral Coupons on Customer Behavior and Firm Revenues: Evidence from Field Experiments](https://knowledge.wharton.upenn.edu/wp-content/uploads/2016-06-28-Iyengar-Paper.pdf). May 2016 manuscript; MSI Report 16-123. | Selected full-text sections; abstract, study overview, and discussion; PDF pp. 2–4, 27–31 | Does a referral invitation respect discretion over social relationships? |
+| R07 | Kinshuk Jerath; Liye Ma; Young-Hoon Park (2013). [Consumer Click Behavior at a Web Search Engine: The Role of Keyword Popularity](https://apps.business.cornell.edu/faculty-research/faculty/vita/yp34). MSI Report 13-106. | Bibliographic metadata only; no findings assessed | See the published study assessment. |
+| R08 | Young-Hoon Park; Xin Wang (2009). [Online and Name-Your-Own Auctions: A Literature Review](https://apps.business.cornell.edu/faculty-research/faculty/vita/yp34). In Vithala R. Rao (ed.), Handbook of Research in Pricing, Edward Elgar. | Bibliographic metadata only; no findings assessed | Potential institutional comparison of auction rules; findings require full-text review. |
+| R09 | Young-Hoon Park; Min Ding; Vithala R. Rao (2007). [Understanding Consumer Preferences for Complex Products: A Web-Based Method](https://apps.business.cornell.edu/faculty-research/faculty/vita/yp34). MSI Report 07-103. | Bibliographic metadata only; no findings assessed | See the published study assessment. |
+| N04 | Murat Unal; Young-Hoon Park (2022). [The Impact of Online Product Sampling on Customer Behavior](https://muratunalphd.com/project/impact-of-online-product-sampling/). Author-posted project abstract, August 30, 2022. | Author-posted abstract; no full manuscript located | Does sampling support informed evaluation, and which evidence bears on that claim? |
+
+## Working Papers
+
+| ID | Publication | Reading Scope | Relevance |
+| --- | --- | --- | --- |
+| W01 | Jialie Chen; Arun Gopalakrishnan; Young-Hoon Park (2020). [Coupons along the Conversion Funnel: A Structural Approach](https://apps.business.cornell.edu/faculty-research/faculty/vita/yp34). Working paper listed in Cornell CV. | Bibliographic metadata only; no findings assessed | Which behavioral assumptions connect coupon response to consumer interests? |
+| W02 | Jialie Chen; Young-Hoon Park; Tat Y. Chan (2019). [A Structural Model of Multi-Attribute Information Consumption: An Application to Search Advertising](https://apps.business.cornell.edu/faculty-research/faculty/vita/yp34). Working paper listed in Cornell CV. | Bibliographic metadata only; no findings assessed | Does an information-consumption model distinguish persuasion from informed judgment? |
+| W03 | Taylor Bentley; Tat Y. Chan; Young-Hoon Park (2019). [Position as an Imperfect Signal in Search Advertising: Empirical Implications and Evidence](https://apps.business.cornell.edu/faculty-research/faculty/vita/yp34). Working paper listed in Cornell CV. | Bibliographic metadata only; no findings assessed | How do customers interpret prominence, and what does the platform communicate? |
+| W04 | Raghuram Iyengar; Young-Hoon Park (2017). [Sharable Coupons](https://apps.business.cornell.edu/faculty-research/faculty/vita/yp34). Working paper listed in Cornell CV. | Bibliographic metadata only; no findings assessed | What justifies converting social relationships into distribution channels? |
+| W05 | Xin Wang; Donglei Qiu; Young-Hoon Park (2008). [The Effects of Consumer Perceptions of Price Unfairness on Auctions and Posted Prices for Online Selling](https://apps.business.cornell.edu/faculty-research/faculty/vita/yp34). Working paper listed in Cornell CV. | Bibliographic metadata only; no findings assessed | Does treating perceived unfairness as a demand response address whether prices are fair? |
+| W06 | Young-Hoon Park; Chang Hee Park; Vishal Gaur (2008). [Consumer Learning, Word of Mouth and Quality Competition](https://apps.business.cornell.edu/faculty-research/faculty/vita/yp34). Working paper listed in Cornell CV. | Bibliographic metadata only; no findings assessed | What obligations accompany a firm's influence on consumer learning? |
+| W07 | Tat Y. Chan; Vrinda Kadiyali; Young-Hoon Park (2006). [The Exercise of Buy-It-Now Pricing in Auctions: Seller Revenue Implications](https://apps.business.cornell.edu/faculty-research/faculty/vita/yp34). Working paper listed in Cornell CV. | Bibliographic metadata only; no findings assessed | How do purchase rules affect deliberation and the availability of alternatives? |
+| W08 | Stephen J. Hoch; Alan L. Montgomery; Young-Hoon Park (2002). [Why Private Labels Show Long-Term Market Share Evolution?](https://apps.business.cornell.edu/faculty-research/faculty/vita/yp34). Working paper listed in Cornell CV. | Bibliographic metadata only; no findings assessed | How does a market-share objective relate to the purposes of shoppers? |
+| N02 | Raghuram Iyengar; Young-Hoon Park; Ankit Sisodia (2026). [Customer Prototypicality and the Effectiveness of Segment-Level Personalization: Evidence from a Field Experiment](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6139914). Working paper, January 27, 2026. | Selected full-text sections; abstract and §§4.4–6, pp. 26–30 | What makes a claim of personal recognition truthful? |
+| N03 | Khaled Boughanmi; Raghuram Iyengar; Young-Hoon Park (2025). [Latent Theme-based Decomposition of the Causal Impact of Marketing Interventions](https://faculty.wharton.upenn.edu/wp-content/uploads/2025/08/main_names.pdf). Working paper; 2025 year verified in coauthor CV. | Selected full-text sections; pp. 1–4 and 27–28 | What warrants interpreting a transaction-derived theme as a human need? |
+
+## Correction Notices
+
+| ID | Publication | Reading Scope | Relevance |
+| --- | --- | --- | --- |
+| E01 | Editorial notice (2006). [Erratum for Ho et al., Marketing Science 25 (3) 260–277](https://doi.org/10.1287/mksc.25.5.ii). Marketing Science. | Publisher correction notice | Use with J20; no independent empirical study. |
+| E02 | Chang Hee Park; Young-Hoon Park; David A. Schweidel (2016). [Erratum to “A Multi-category Customer Base Analysis”](https://doi.org/10.1016/j.ijresmar.2016.08.004). International Journal of Research in Marketing 33(3):707. | Publisher correction notice | Use corrected equations in any future implementation. |
+
+## Additional Leads
+
+These titles identify further public records. Full manuscripts were not located in this search, and possible version relationships remain unresolved. No findings are inferred from titles.
+
+| Title | Year | Source and Status |
+| --- | --- | --- |
+| The Impact of Experiential Store on Customer Purchases | 2024–2025 | [Cornell CV](https://apps.business.cornell.edu/faculty-research/faculty/vita/yp34) |
+| Experiment Design for Intervention Timing: The Case of Shopping Cart Conversion | 2025 | [Cornell CV](https://apps.business.cornell.edu/faculty-research/faculty/vita/yp34) |
+| Timing the Offer for Shopping Cart Conversion: Evidence from a Field Experiment | 2025 | [Cornell CV](https://apps.business.cornell.edu/faculty-research/faculty/vita/yp34) |
+| When Do Shopping Cart Interventions Increase Purchases? | 2024 | [Conference abstract; possible relation to R03, not counted as an independent study](https://info.informs.org/hubfs/Program_Archives/ISMS/2024%20MKS.pdf) |
+| How Soon Should Consumer Receive Mobile Coupons: The Role of Recency | 2023 | [Cornell CV](https://apps.business.cornell.edu/faculty-research/faculty/vita/yp34) |
+| Uncovering Successful Narratives in Super Bowl Ads | 2022 | [Cornell CV](https://apps.business.cornell.edu/faculty-research/faculty/vita/yp34) |
+| The Impact of Call Centers on Customer Loyalty | 2022 | [Coauthor CV work in progress; no findings assessed](https://business.rice.edu/sites/default/files/2022-07/Gopalakrishnan.pdf) |
+| Recovering Shopping Cart Abandoners using Mobile Retargeting | 2021 | [Coauthor CV; possible alternate title for R03](https://business.rice.edu/sites/default/files/2022-07/Gopalakrishnan.pdf) |
+| When Do Subscriptions Create Value for Consumers and Firms? A Framework and Evidence from Delivery Programs | 2026 | [Conference abstract; outside the present case selection](https://submissions.mirasmart.com/ISMS2026/Publication/ProgramBook.aspx) |
+| iBundle: A Self-Constructing Approach to Bundle Designs | n.d. | [Older CV work in progress; no findings assessed](https://web-docs.stern.nyu.edu/old_web/emplibrary/YPark%20CV.pdf) |
+| Modeling Box-Office Demand at an Exhibitor Level | n.d. | [Older CV work in progress; no findings assessed](https://web-docs.stern.nyu.edu/old_web/emplibrary/YPark%20CV.pdf) |
+| Customer-Base Analysis in Search Advertising | n.d. | [Older CV work in progress; no findings assessed](https://web-docs.stern.nyu.edu/old_web/emplibrary/YPark%20CV.pdf) |
+
+## Version Corrections
+
+- J06 is volume 35(6), 2016, according to the publisher. The Cornell CV lists volume 36.
+- J09 and J20 follow the publisher titles where the CV wording differs.
+- R04 is dated November 2020 inside the manuscript and was distributed in MSI’s 2021 series. Its sample period differs from J01.
+- N01 is the 2026 journal record. R01 remains a separate 2024 manuscript; estimates are not transferred between versions.
+- N03 is listed as a 2025 working paper in the coauthor CV. The downloaded PDF is undated and identified by its checksum.
+- E01 is an article-classification correction. E02 corrects printed equations. Neither is evidence of misconduct.

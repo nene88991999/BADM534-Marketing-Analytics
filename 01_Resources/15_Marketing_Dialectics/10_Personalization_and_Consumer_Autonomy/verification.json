@@ -1,0 +1,30 @@
+{
+  "verified_on": "2026-11-28",
+  "bibliographic_records": 45,
+  "journal_article_records": 23,
+  "additional_leads": 12,
+  "cv_section_records": 39,
+  "downloaded_research_pdfs": 8,
+  "downloaded_cv_pdfs": 1,
+  "selected_empirical_methodological_full_texts_read": 7,
+  "checks_completed": [
+    "Unique record IDs and valid version cross-references",
+    "PDF signatures, byte lengths, and SHA-256 checksums",
+    "Local Markdown link targets",
+    "Original annotations checked for em dashes",
+    "Societal-perspective paper excluded from recommended cases",
+    "Portable course context regenerated",
+    "Git whitespace validation"
+  ],
+  "replication_executed": false,
+  "power_analysis_executed": false,
+  "public_release": "Original annotations, bibliographic metadata, and source links; no downloaded originals or extracted source texts.",
+  "cv_download": {
+    "file": "Cornell_PublicationCV_2026.pdf",
+    "url": "https://apps.business.cornell.edu/faculty-research/faculty/vita/yp34",
+    "bytes": 359602,
+    "sha256": "5672688e17fd8e88ab43376469752a1356788cd16626cda5e07ee2fd835f2c9a",
+    "pages": 9,
+    "status": "downloaded"
+  }
+}

@@ -70,3 +70,7 @@ The [publication guide](../49_Online_Engagement_and_Agency/README.md) adds exper
 ## Price Theory and the Terms of Choice
 
 [Chicago Price Theory and Moral Justification](../50_Chicago_Price_Theory_and_Moral_Justification/README.md) connects market explanations to Kantian authority, Scanlonian reasonable rejection, the distinction between choice and welfare, and the limits of monetary valuation. M9 §§9.76–9.82 includes original budget and compensation calculations and the strongest economic replies.
+
+## Consumer Purposes and Purchase Optimization
+
+[The empirical and methodological research guide](10_Personalization_and_Consumer_Autonomy/README.md) examines sunk-cost salience, checkout effort, retargeting, latent purchase themes, personalization claims, and sponsored rankings. Its separate publication inventory records versions and reading scope. The philosophical questions concern the premises connecting commercial effects to consumer benefit and the reasons that justify a firm's intervention.
