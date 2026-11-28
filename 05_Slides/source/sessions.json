@@ -473,7 +473,8 @@
       "Distinguish an interest, its measure, and the standard for action.",
       "Distinguish events, records, dataset versions, and copies; assess the meaning of an administrative outcome.",
       "Distinguish reproducible arithmetic from reliable records and preserve evidence needed for independent challenge.",
-      "Preserve source records and explain a superseding correction."
+      "Preserve source records and explain a superseding correction.",
+      "Assess published-table constraints and distinguish numerical discrepancies, unsupported inferences, and public communication responsibilities."
     ],
     "slides": [
       {
@@ -868,6 +869,63 @@
       },
       {
         "kind": "bullets",
+        "title": "What Does a Numerical Contradiction Invalidate?",
+        "bullets": [
+          "Identify the reported quantity and its source page.",
+          "Preserve rounding, units, samples, and the test convention.",
+          "State whether the failure concerns a number, inference, or public claim."
+        ],
+        "notes": "A reporting discrepancy warrants correction of a specific statement. An unsupported inference can fail even if every source number is accurate. These findings do not identify fabrication or intent. The complete exercise retains every nonblank slope/SE pair in Tables 1–7 (Rana et al., 2026).",
+        "source": "M2 §2.37; M6 §6.52; M9 §9.86. ../01_Resources/54_Statistical_Forensics/README.md; ../03_Data_and_Code/Statistical_Forensics/README.md"
+      },
+      {
+        "kind": "figure",
+        "title": "Rounding Cannot Reconcile Every Discrepancy",
+        "figure": "../06_Lecture_Notes/figures/M02_forensic_rounding.tex",
+        "figure_height": 0.68,
+        "caption": "Check the entire rounding envelope before declaring an inconsistency.",
+        "description": "The intervals for 0.261 and 0.28 are disjoint. The p-value envelope around 0.101 remains above 0.10.",
+        "notes": "The coefficient comparison uses Table 2 and the p. 25 narrative. The explicit Wald p-value is on p. 26. Nearest-rounding envelopes include both tie endpoints conservatively. These are two bounded reporting findings, not a rejection of the entire empirical analysis.",
+        "source": "M2 §2.37; M6 §6.52; M9 §9.86. ../01_Resources/54_Statistical_Forensics/README.md; ../03_Data_and_Code/Statistical_Forensics/README.md"
+      },
+      {
+        "kind": "table",
+        "title": "Retain Compatible Results",
+        "headers": [
+          "Check",
+          "Finding"
+        ],
+        "rows": [
+          [
+            "48 coefficient/SE star labels",
+            "Normal-reference compatible"
+          ],
+          [
+            "Table 2 with Student df=40",
+            "Convention needs resolution"
+          ],
+          [
+            "Table 5 combined slopes",
+            "Rounding-compatible"
+          ]
+        ],
+        "caption": "Reported utility-clustered SEs; rounding allowed for each printed entry.",
+        "notes": "The original table notes do not specify the reference distribution. A mismatch under an assumed Student reference cannot be called a reporting error when a normal reference is compatible. The fully interacted Table 5 sums are −0.002 and −0.235, compatible with the prose after rounding. Their SEs need unavailable covariance terms.",
+        "source": "M2 §2.37; M6 §6.52; M9 §9.86. ../01_Resources/54_Statistical_Forensics/README.md; ../03_Data_and_Code/Statistical_Forensics/README.md"
+      },
+      {
+        "kind": "bullets",
+        "title": "A Feasibility Test Needs the Right Data",
+        "bullets": [
+          "Four integer ratings can have mean 2.25 and SD 0.50.",
+          "Mean 2.26 is impossible at the same sample size and precision.",
+          "A regression coefficient has no such integer-response restriction."
+        ],
+        "notes": "The synthetic support is integers 1–4. Exhaustive enumeration finds [2, 2, 2, 3] for the first pair and no sample for mean 2.26 and SD 0.50. Mean 2.25 with SD 0.60 is also impossible. GRIM checks means; joint mean and dispersion restrictions motivate GRIMMER. Reconstruction does not recover original observations (Brown and Heathers, 2017; Anaya, 2016; Allard, 2018; Heathers et al., 2018).",
+        "source": "M2 §2.37; M6 §6.52; M9 §9.86. ../01_Resources/54_Statistical_Forensics/README.md; ../03_Data_and_Code/Statistical_Forensics/README.md"
+      },
+      {
+        "kind": "bullets",
         "title": "Measurement Discussion",
         "bullets": [
           "Could recorded activity rise because low-activity users disappear?",
@@ -893,7 +951,8 @@
       "[Artifact and NDA practice](../07_Labs/Data_Truth_and_Norms/README.md)",
       "[Research-integrity code and data](../03_Data_and_Code/Research_Integrity/README.md)",
       "[Evidence, Claims, and Decisions](../03_Data_and_Code/Evidence_Governance/README.md)",
-      "[Evidence and Correction: Optional Practice](../07_Labs/Evidence_Governance/README.md)"
+      "[Evidence and Correction: Optional Practice](../07_Labs/Evidence_Governance/README.md)",
+      "[Statistical Forensics](../01_Resources/54_Statistical_Forensics/README.md) and [optional practice](../07_Labs/Statistical_Forensics/README.md)."
     ],
     "practice": "Build roster-first summaries; assess missing text, zero-match calls, and selected denominators in the earnings-call case. Compare identical synthetic public releases with opposite population effects.",
     "application": "Compare restaurant coverage and conference-call disclosure using explicitly observed populations."
@@ -5505,7 +5564,8 @@
       "Evaluate marketing mechanisms and documented engagement practices through user purposes, evidence scope, and reasonable alternatives.",
       "Distinguish price-theory predictions, monetary welfare comparisons, and moral justification of the terms of choice.",
       "Evaluate data governance through corporate standing, responsibility, maxims, and the conditions for independent correction.",
-      "Distinguish institutional authority from evidential warrant and assess an affected person’s objection."
+      "Distinguish institutional authority from evidential warrant and assess an affected person’s objection.",
+      "Assess published-table constraints and distinguish numerical discrepancies, unsupported inferences, and public communication responsibilities."
     ],
     "slides": [
       {
@@ -7203,7 +7263,7 @@
           ]
         ],
         "caption": "Utility-average residential price; normal approximation using the reported clustered SE.",
-        "notes": "The coefficient is 0.261 and clustered SE 0.158 in Table 2, column 4 (Rana et al., 2026). Both are multiplied by 100 times 456 divided by 6804 to reproduce the reference-exposure calculation. The source reports 627 utility-year observations and 41 treated utilities in 2020–2025. The source does not measure individual household bills. Nonrejection leaves positive price increases compatible with the interval. Fictional managerial approval adds no missing empirical premise.",
+        "notes": "The coefficient is 0.261 and clustered SE 0.158 in Table 2, column 4 (Rana et al., 2026). Both are multiplied by 100 times 456 divided by 6804 to reproduce the reference-exposure calculation. The source reports 627 utility-quarter observations and 41 treated utilities in 2020–2025. The source does not measure individual household bills. Nonrejection leaves positive price increases compatible with the interval. Fictional managerial approval adds no missing empirical premise.",
         "source": "M9, Section 9.85, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md; original teaching example: ../03_Data_and_Code/Evidence_Governance/README.md"
       },
       {
@@ -7216,6 +7276,52 @@
         ],
         "notes": "A feasible principle permits timely publication of the estimate while preserving its outcome and uncertainty. The desire for a stronger message does not answer the resident’s objection on these stipulated facts. Formulate a maxim through circumstance, action, and end. Respect for persons concerns their capacity to judge the reasons offered (Kant, 1785, 4:429). Retained records clarify responsibility across distributed work (Nissenbaum, 1996).",
         "source": "M9, Section 9.85, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md; original teaching example: ../03_Data_and_Code/Evidence_Governance/README.md"
+      },
+      {
+        "kind": "table",
+        "title": "Three Premises the Tables Do Not Supply",
+        "headers": [
+          "Proposed Inference",
+          "Missing Premise"
+        ],
+        "rows": [
+          [
+            "Subgroup nonrejection → no increase",
+            "A bound excluding relevant increases"
+          ],
+          [
+            "96% remainder → named causes",
+            "An identified causal decomposition"
+          ],
+          [
+            "Utility average → household burden",
+            "Evidence about individual incidence"
+          ]
+        ],
+        "caption": "A specific failed premise warrants a specific correction.",
+        "notes": "Table 4 gives a positive, imprecise subgroup estimate. Table A.4 supports an arithmetic growth comparison, with no allocation of the residual among named causes. The synthetic bill example shows the same utility average with different household burdens. The preferred overall residential result is positive and remains part of the assessment (Rana et al., 2026).",
+        "source": "M2 §2.37; M6 §6.52; M9 §9.86. ../01_Resources/54_Statistical_Forensics/README.md; ../03_Data_and_Code/Statistical_Forensics/README.md"
+      },
+      {
+        "kind": "figure",
+        "title": "Public Reassurance and the Risk of Harm",
+        "figure": "../06_Lecture_Notes/figures/M09_public_reassurance.tex",
+        "figure_height": 0.67,
+        "caption": "The inferential failure is established; downstream effects require evidence.",
+        "description": "A solid arrow marks the unsupported move from an uncertain subgroup estimate to categorical reassurance. Dashed arrows show possible reduced scrutiny and household burdens. A correction preserves the supported estimate.",
+        "notes": "The HBS historical subgroup assurance exceeds its source table (Kost, 2026). Later discussion of future prices does not fix that historical claim. General health-communication evidence motivates examining institutional amplification, but supplies no HBS-specific causal effect (Sumner et al., 2014; Bratton et al., 2019). Trace actual reliance through dated hearings, decisions, or documents before attributing realized harm.",
+        "source": "M2 §2.37; M6 §6.52; M9 §9.86. ../01_Resources/54_Statistical_Forensics/README.md; ../03_Data_and_Code/Statistical_Forensics/README.md"
+      },
+      {
+        "kind": "bullets",
+        "title": "What the Institution Ought to Correct",
+        "bullets": [
+          "Preserve the positive overall result and subgroup uncertainty.",
+          "State the difference between utility prices and household burdens.",
+          "Compare residents’ objections with a feasible, accurate public statement."
+        ],
+        "notes": "The ontology criticism concerns the omitted objects needed for reassurance, including individual incidence, affordability, and later liabilities. It does not make household bills unknowable. A principle permitting unsupported categorical reassurance is reasonably objectionable when timely, accurate communication remains feasible (Scanlon, 1998, chapter 5). The consequences of mistaken assurance bear on the care required in interpretation (Douglas, 2000). Institutional authority adds no missing evidence.",
+        "source": "M2 §2.37; M6 §6.52; M9 §9.86. ../01_Resources/54_Statistical_Forensics/README.md; ../03_Data_and_Code/Statistical_Forensics/README.md"
       },
       {
         "kind": "bullets",
@@ -7278,7 +7384,8 @@
       "[Corporate standing and Kilts policies](../01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/README.md)",
       "[Replication case and source statuses](../01_Resources/52_Research_Integrity_and_Replication/README.md)",
       "[Evidence, Claims, and Decisions](../03_Data_and_Code/Evidence_Governance/README.md)",
-      "[Evidence and Correction: Optional Practice](../07_Labs/Evidence_Governance/README.md)"
+      "[Evidence and Correction: Optional Practice](../07_Labs/Evidence_Governance/README.md)",
+      "[Statistical Forensics](../01_Resources/54_Statistical_Forensics/README.md) and [optional practice](../07_Labs/Statistical_Forensics/README.md)."
     ],
     "practice": "Defend a recommendation using factual and normative premises, an affected person's strongest objection, and a feasible alternative. Extended numerical and philosophical cases are optional practice.",
     "application": "Evaluate customer outcomes, public claims, and institutional duties through Kantian, Confucian, and Scanlonian arguments. Compare stakeholder reasons and opportunities to contest evidence. Personalized pricing, demand completions, Dubé mobile targeting, and antitrust proof with Scanlonian reasons. Compare rational acceptance with reasonable rejection across pricing and infrastructure reassurance, holding factual estimates fixed. Evaluate the HBS overstatement by reconstructing Table 4 uncertainty and a justified harm threshold. Compare engagement mechanisms and documented industry uses through authority to stop and reasonable alternatives. Examine market permission through compensation, constrained consent, agency, transaction costs, and unequal error burdens. Compare zero-null power, harm margins, and unsupported household reassurance."

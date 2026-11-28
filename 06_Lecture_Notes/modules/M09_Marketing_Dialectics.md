@@ -3001,7 +3001,7 @@ The distinction connects to the artifactual account of data. Organizational prac
 
 ### 9.85.2 A Valid Record of an Unsupported Assurance
 
-\noindent Consider a fictional communications manager deciding whether to publish a categorical assurance that data centers cause no household harm. The empirical input is the reported utility-average residential-price regression for 2020–2025: coefficient 0.261, clustered standard error 0.158, 627 utility-year observations, and 41 treated utilities (Rana et al., 2026, Table 2, column 4). These are the paper's reported quantities. The eight claim records and managerial approvals below are constructed examples.
+\noindent Consider a fictional communications manager deciding whether to publish a categorical assurance that data centers cause no household harm. The empirical input is the reported utility-average residential-price regression for 2020–2025: coefficient 0.261, clustered standard error 0.158, 627 utility-quarter observations, and 41 treated utilities (Rana et al., 2026, Table 2, column 4). These are the paper's reported quantities. The eight claim records and managerial approvals below are constructed examples.
 
 To express the coefficient at the paper's reference exposure, multiply the estimate and standard error by the ratio-of-means scaling used in the course reconstruction:
 
@@ -3274,3 +3274,30 @@ if __name__ == "__main__":
     parser.add_argument("--out", type=Path, default=HERE / "results")
     main(parser.parse_args().out)
 ```
+
+
+## 9.86 Table Forensics, Ontological Scope, and Public Reassurance
+
+### 9.86.1 The Premise That Publicity Adds
+
+\noindent An institution deciding how to publicize an empirical study also decides which uncertainty its audience will see. The HBS coverage presents the four-owner data-center subgroup as having caused no consumer electricity cost increase, while the underlying estimate leaves positive effects unresolved. The article also reports a positive overall residential result and qualifies future price predictions [(Kost, 2026)](https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple). Those features preserve useful information but do not repair the categorical historical subgroup assurance.
+
+The defective inference can be stated precisely. The empirical premise is that a test did not reject a zero subgroup slope. The additional premise is that nonrejection establishes an absence of a relevant increase. The conclusion is reassurance about consumer costs. The additional premise is false: the reported interval includes positive price effects, and the test supplies no economically justified threshold. The public conclusion therefore lacks the support attributed to the table. The direct comparison between developer groups also falls above the source's stated 10% cutoff. Correcting that inference requires no allegation of fabricated observations or deceptive intent.
+
+### 9.86.2 When the Measured Object Displaces the Person
+
+\noindent Ontological adequacy concerns what must be represented for the claim to be about its purported object. Utility-average revenue per MWh describes an aggregate payment rate. A household burden additionally depends on the bill, consumption needs, resources, future liabilities, and available alternatives. The equal-average construction in §2.37.3 gives the same published aggregate to two populations with different largest bill increases. It proves that the aggregate alone leaves incidence unidentified.
+
+The failure arises when an institution treats that narrower object as sufficient grounds for reassurance about the wider one. A precisely estimated utility average would still require a bridge to household burdens. This is a failure of representation and scope, rather than a claim that bills are unknowable. The persons bearing an unmeasured burden retain standing to ask for an explanation. Their objection does not disappear because the published dataset was constructed around a more convenient outcome.
+
+![A published price estimate can be followed by an unsupported assurance. Any further effects on scrutiny, safeguards, and household losses are possible mechanisms requiring their own evidence. A separate correction preserves the supported result and unresolved household question.](../figures/M09_public_reassurance.png)
+
+### 9.86.3 Harm, Institutional Authority, and the Duty to Correct
+
+\noindent Overstated reassurance can redirect attention away from cost guarantees and rights to challenge later charges. An academic institution's authority may make the assurance influential even when residents have relevant experience and little access to the underlying records. The mechanism is consequential: an unresolved risk may be treated as settled before affected people obtain an adequate answer. The table-to-claim gap is established in this case; changes in beliefs, safeguards, decisions, and actual household losses caused by the article require separate evidence.
+
+Institutional science communication is a substantive part of research responsibility. Observational studies of health news find that exaggeration in academic communications is associated with exaggeration in subsequent reporting [(Sumner et al., 2014)](https://doi.org/10.1136/bmj.g7015); [(Bratton et al., 2019)](https://doi.org/10.12688/wellcomeopenres.15486.2). That evidence motivates scrutiny of how a finding travels. It does not establish what this HBS article caused. The risks of an erroneous assurance nevertheless bear on the care required in interpreting evidence [(Douglas, 2000)](https://doi.org/10.1086/392855).
+
+A contractualist argument compares two feasible communication principles. One permits a categorical assurance whenever a favorable subgroup test fails to reject zero. The other requires the measured outcome, relevant uncertainty, and unresolved burdens to remain visible. A resident can reasonably object to the first principle because it exposes their interests to an unsupported declaration and makes challenge harder. Researchers and readers have reasons for timely, accessible communication, which the second principle can accommodate. Under those conditions, the institution ought to correct the assurance and retain the supported result [(Scanlon, 1998, chapter 5, §§1–3)](https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf).
+
+The corresponding maxim concerns what the communicator does when empirical precision is limited: preserve the distinction between what was measured, what remains unresolved, and what affected people need to judge. Institutional prestige supplies no missing empirical premise. A reasoned criticism must observe the same obligation by preserving the paper's positive findings and separating demonstrated inferential failures from allegations about motives or realized harm.

@@ -156,6 +156,8 @@
 
 **Data Dictionary.** Documentation of variables, units, allowable values, missing-value conventions, and observation units. It supports consistent use of a file but must be reconciled with the records and collection process. [M1 §1.8](modules/M01_Marketing_Analytics_and_Python.md#18-mhealth-from-food-entries-to-a-decision-table).
 
+**Data Forensics.** Examination of records and reported statistics for consistency, feasibility, provenance, and anomalous patterns under specified conditions. A finding identifies a particular discrepancy or investigative question; attribution of misconduct requires further evidence. [M2 §2.37](modules/M02_Customer_Data_and_Visualization.md#237-statistical-forensics-from-published-tables).
+
 **Data Leakage.** Use of information during training or evaluation that would be unavailable at the intended prediction time or would improperly reveal evaluation outcomes. Leakage can produce strong reported performance that fails under actual deployment. [M7 §7.4](modules/M07_Prediction_and_Machine_Learning.md#74-validation-cross-validation-and-leakage).
 
 **Data Lineage.** The documented path from source records through extracts, joins, transformations, and released outputs. Preserving lineage allows a critic to connect a reported quantity to the decisions that produced it. [M2 §2.30](modules/M02_Customer_Data_and_Visualization.md#230-data-have-a-production-history); [M9 §9.65.7](modules/M09_Marketing_Dialectics.md#9657-responsibility-for-the-artifact-and-its-uses).
@@ -259,6 +261,10 @@
 **Graph.** A representation of entities as nodes and specified relationships as edges. The meaning of an edge, the included population, and the direction or weight of a relation determine which substantive questions the graph can answer. [M5 §5.7](modules/M05_Text_Social_and_Network_Analysis.md#57-networks-connections-reach-and-brokerage); [M5 §5.25](modules/M05_Text_Social_and_Network_Analysis.md#525-attributed-claims-and-graph-relationships).
 
 **Graph Coarsening.** Reducing a graph by grouping or aggregating nodes while seeking to preserve selected properties. A good compression score does not establish that customer access or predictive conclusions survive the transformation. [M5 §5.24](modules/M05_Text_Social_and_Network_Analysis.md#524-compressing-a-network-and-preserving-customer-access); [M7 §7.38](modules/M07_Prediction_and_Machine_Learning.md#738-network-compression-label-purity-and-predictive-evidence).
+
+**GRIM.** A check of whether an unweighted mean of integer-valued observations is compatible with the stated sample size and rounding. Weighted or continuous outcomes require different restrictions. [M2 §2.37.2](modules/M02_Customer_Data_and_Visualization.md#2372-which-summary-statistics-are-possible).
+
+**GRIMMER.** A family of checks on the feasibility of reported variability for integer data, including joint restrictions involving means, squared sums, sample size, and rounding. [M2 §2.37.2](modules/M02_Customer_Data_and_Visualization.md#2372-which-summary-statistics-are-possible).
 
 **Ground Truth.** The reference used to judge a prediction or label. In an empirical application, that reference has its own collection rules, uncertainty, and possible error; the label alone supplies no guarantee of truth. [M5 §5.20](modules/M05_Text_Social_and_Network_Analysis.md#520-evaluate-the-grader-and-justify-the-rubric); [M7 §7.26](modules/M07_Prediction_and_Machine_Learning.md#726-evaluation-coverage-and-the-costs-of-grading-errors).
 
@@ -523,6 +529,8 @@
 **Role Responsibility.** Duties attached to an actor's position and authority, such as preserving source records or correcting a public statement. Performance is assessed against what the role required and what the person could reasonably know and do. [M9 §9.65.7](modules/M09_Marketing_Dialectics.md#9657-responsibility-for-the-artifact-and-its-uses).
 
 **Root Mean Squared Error (RMSE).** The square root of the average squared prediction error over a specified sample. It has the outcome's units and gives larger errors more influence than mean absolute error. [M7 §7.2](modules/M07_Prediction_and_Machine_Learning.md#72-baselines-loss-functions-and-regularization).
+
+**Rounding Envelope.** The range of unrounded values compatible with a displayed number under a stated rounding rule. Disjoint envelopes can establish a reporting discrepancy when two numbers purport to describe the same quantity. [M2 §2.37.1](modules/M02_Customer_Data_and_Visualization.md#2371-rounding-test-conventions-and-reporting-errors).
 
 ## S
 

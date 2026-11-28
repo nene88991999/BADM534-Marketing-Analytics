@@ -3134,3 +3134,23 @@ if __name__ == "__main__":
 ```
 
 Run `python3 verify_harm_bounds.py` from the same folder. The [example documentation](../../03_Data_and_Code/Modern_Power/README.md) records the source cells, dependencies, output fields, and distinction between reported-table calculations and full-design inference.
+
+
+## 6.52 What a Table Can Invalidate
+
+\noindent A regulator considering cost-allocation guarantees needs evidence about the burden left with households. The data-center tables permit direct assessment of several premises offered in that discussion. A finding can invalidate a particular inference even when the underlying observations remain unchallenged. The complete table transcription and Python calculations appear in §2.37.5.
+
+The preferred four-owner coefficient is 0.158 with SE 0.160, measured in dollars per MWh per exposure percentage point. A normal 95% interval is approximately [−0.156, 0.472]. The claim that a zero-null nonrejection establishes no price increase fails because positive effects remain within the interval. The comparison with other owners also requires a direct contrast. With printed SEs 0.160 and 0.477, covariance feasibility permits the SE of the difference to range from 0.317 to 0.637. Separate stars therefore cannot replace the reported Wald test, whose p-value is 0.101 (Rana et al., 2026, Table 4; Gelman and Stern, 2006).
+
+A second failed inference assigns the remainder of observed price growth to named causes. The reported residential price endpoints are 123.59 and 166.85 dollars per MWh. The reference increment of 1.749 divided by their difference is 4.04%. Subtracting that share yields 95.96%, without identifying how much came from fuel, inflation, modernization, or other sources. The subtraction is an accounting comparison; a causal allocation requires additional identified quantities. A ratio of reported mean capacity to reported mean peak demand also defines a reference exposure, which need not equal the mean of utility-specific exposure ratios.
+
+A third failed inference uses an insignificant sales effect to distinguish cost mechanisms. The sales slope of 291 with SE 493 leaves an approximate normal interval [−675, 1257] quarterly MWh per added MW. Positive consumption remains unresolved. Cost per MWh additionally divides total cost by sales. For positive cost $C$ and sales $Q$ measured over the same utility-period, their exact proportional relation is
+
+$$
+\log(C_1/Q_1)-\log(C_0/Q_0)
+=\log C_1-\log C_0-\bigl(\log Q_1-\log Q_0\bigr).
+$$
+
+The identity clarifies why a cost-ratio change cannot be interpreted as a total-cost change without reconciling sales. The separate published regressions use different utility samples and provide no joint channel decomposition. This defeats an inference from sales insignificance to an identified infrastructure mechanism. Institutional records can still support that mechanism as a hypothesis for further investigation.
+
+The preferred overall residential estimate is positive, and the paper recognizes a residential spillover. A defensible assessment retains that finding while correcting the unsupported extensions. The numerical discrepancies, the unresolved positive subgroup effect, and the missing measurement premises have distinct consequences. None of them alone establishes that every causal estimate in the study is false.

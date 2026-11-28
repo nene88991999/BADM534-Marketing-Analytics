@@ -1,8 +1,8 @@
 # Lecture Notes
 
-**By Nathan Yang. Updated November 27, 2026.** These notes cover all eight topic families in the supplied Spring 2026 sample syllabus and integrate AI-assisted coding throughout. The [syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) and Spring 2027 meeting calendar are available. Assessment rules and course-wide AI policy remain pending.
+**By Nathan Yang. Updated November 28, 2026.** These notes cover all eight topic families in the supplied Spring 2026 sample syllabus and integrate AI-assisted coding throughout. The [syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) and Spring 2027 meeting calendar are available. Assessment rules and course-wide AI policy remain pending.
 
-Read the [complete PDF](Marketing_Analytics_Lecture_Notes.pdf), with a linked table of contents immediately after the title page, followed by the [Preface](Preface.md), or open a Markdown module below. The preface connects competence in analytical tools to philosophical reasoning about purposes, obligations, and the limits of measurement. The notes contain 167 original TikZ figures, recurring mHealth cases across M1–M8, worked synthetic cases, complete Python programs, practice questions, and source links. An alphabetized [Glossary of Terms](Glossary.md) at the end defines 283 analytical, computational, and philosophical terms and links them to the relevant sections. The [Marketing Dialectics volume](Marketing_Dialectics.pdf) also opens with a table of contents and ends with the same glossary. Markdown files provide searchable text and figure descriptions for students and LLMs. The PDF contains vector figures; the Markdown pages display PNG previews generated from the same TikZ sources.
+Read the [complete PDF](Marketing_Analytics_Lecture_Notes.pdf), with a linked table of contents immediately after the title page, followed by the [Preface](Preface.md), or open a Markdown module below. The preface connects competence in analytical tools to philosophical reasoning about purposes, obligations, and the limits of measurement. The notes contain 169 original TikZ figures, recurring mHealth cases across M1–M8, worked synthetic cases, complete Python programs, practice questions, and source links. An alphabetized [Glossary of Terms](Glossary.md) at the end defines 287 analytical, computational, and philosophical terms and links them to the relevant sections. The [Marketing Dialectics volume](Marketing_Dialectics.pdf) also opens with a table of contents and ends with the same glossary. Markdown files provide searchable text and figure descriptions for students and LLMs. The PDF contains vector figures; the Markdown pages display PNG previews generated from the same TikZ sources.
 
 ## Modules and Syllabus Coverage
 
@@ -78,7 +78,7 @@ The [GenAI demand cases](../03_Data_and_Code/GenAI_Demand/README.md) add public-
 
 The [15 session decks](../05_Slides/README.md) cover the eight core modules and Marketing Dialectics with a 170-minute plan for each meeting. Ethics and regulation are integrated in M1 §1.11, M2 §2.18, M3 §3.13, M4 §4.15, M5 §5.13, M6 §6.17, M7 §7.19, and M8 §§8.14–8.15. The [primary-source guide](ETHICS_AND_REGULATION.md) records the legal scope and status checked on November 2, 2026.
 
-The retention-procedure example separates firm profit, customer value, and combined surplus under stated fixed stakes. Its complete Python program generates the figure's aggregate table and independently checks expected monetary changes. The notes contain 137 matching Python source blocks.
+The retention-procedure example separates firm profit, customer value, and combined surplus under stated fixed stakes. Its complete Python program generates the figure's aggregate table and independently checks expected monetary changes. The notes contain 138 matching Python source blocks.
 
 ## Earnings-Call Pricing Communication
 
@@ -275,3 +275,7 @@ Sessions 2 and 14 include these cases within their existing measurement and ethi
 M1 §1.25, M2 §2.36, M5 §5.30, M7 §7.49, and M9 §9.85 connect source preservation to claim support, checking coverage, authority, and reasonable objection. An original eight-case example reconstructs a reported electricity-price result and demonstrates an unsupported sentence that passes correct metadata checks. The complete Python, six tests, two editable TikZ figures, and optional exercise accompany selected discussion in Sessions 1, 2, 7, 11, and 14.
 
 See the [resource guide](../01_Resources/53_Evidence_Governance/README.md), [program and results](../03_Data_and_Code/Evidence_Governance/README.md), and [optional practice](../07_Labs/Evidence_Governance/README.md). The diagnostic cases are authored examples, with no model calls or execution of upstream code.
+
+## Statistical Forensics and Public Reassurance
+
+M2 §2.37 contains a complete Python assessment of all 48 slope/SE pairs in the data-center paper’s Tables 1–7. M6 §6.52 distinguishes numerical constraints from invalid channel and household inferences. M9 §9.86 connects these findings to ontological scope, the HBS assurance, and reasons for correction. Two editable TikZ figures and four glossary entries accompany the [23-source collection](../01_Resources/54_Statistical_Forensics/README.md), [code and results](../03_Data_and_Code/Statistical_Forensics/README.md), and [optional practice](../07_Labs/Statistical_Forensics/README.md).

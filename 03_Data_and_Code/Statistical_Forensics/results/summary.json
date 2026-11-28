@@ -1,0 +1,66 @@
+{
+  "contrast": {
+    "difference": 0.884,
+    "se_min": 0.31699999999999995,
+    "se_max": 0.637,
+    "normal_p_min": 0.005292928751620188,
+    "normal_p_max": 0.1652116307710562,
+    "reported_wald_p": 0.101,
+    "reported_p_rounding": [
+      0.1005,
+      0.1015
+    ]
+  },
+  "arithmetic": {
+    "reference_exposure_pp": 6.701940035273369,
+    "reference_price_change": 1.7492063492063492,
+    "observed_growth": 43.25999999999999,
+    "reference_share_percent": 4.043472836815418,
+    "unallocated_remainder_percent": 95.95652716318457,
+    "table_text_rounding_overlap": false,
+    "all_residential_columns_positive": false,
+    "table5_combined_MW": -0.002,
+    "table5_combined_ratio": -0.235,
+    "cost_utilities": 22,
+    "sales_utilities": 42,
+    "cost_observations": 377,
+    "sales_observations": 648
+  },
+  "synthetic_feasibility": [
+    {
+      "scenario": "synthetic integer sample",
+      "n": 4,
+      "mean": "2.25",
+      "sd": "0.50",
+      "solutions": 1,
+      "example": [
+        2,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "scenario": "synthetic integer sample",
+      "n": 4,
+      "mean": "2.26",
+      "sd": "0.50",
+      "solutions": 0,
+      "example": null
+    },
+    {
+      "scenario": "synthetic integer sample",
+      "n": 4,
+      "mean": "2.25",
+      "sd": "0.60",
+      "solutions": 0,
+      "example": null
+    }
+  ],
+  "coefficient_rows": 48,
+  "normal_incompatible": [],
+  "student_incompatible": [
+    "T2_C4"
+  ],
+  "inference_scope": "Rounded published summaries; normal and G-1 Student references are sensitivity assumptions, not a re-estimation of the original design."
+}

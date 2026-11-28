@@ -92,7 +92,7 @@
       "modules": "M2",
       "duration_minutes": 170,
       "type": "instruction and applied work",
-      "slides": 36,
+      "slides": 40,
       "companion": "S02_Customer_Data_and_Measurement.md",
       "pdf": "S02_Customer_Data_and_Measurement.pdf",
       "python_activity": "Build roster-first summaries; assess missing text, zero-match calls, and selected denominators in the earnings-call case. Assess the synthetic cancellation queue, exclusion reasons, and fixed subscription denominator. Use the optional Digital Usage lab for the complete geographic analysis. Optional synthetic disclosure comparison and bounds in M2 §2.31.",
@@ -158,7 +158,16 @@
       "digital_usage_minutes": 8,
       "ai_augmented_learning_coverage": "Use minutes 148–155 for a prediction and bill calculation; extend percentages in optional practice.",
       "evidence_standards_coverage": "Use five minutes of measurement discussion for the interest, its representation, and the action standard.",
-      "artifact_coverage": "Use minutes 155–170 for dataset origin, identity, and the synthetic retention/request comparison; full code and selective-release extensions remain optional practice."
+      "artifact_coverage": "Use minutes 155–170 for dataset origin, identity, and the synthetic retention/request comparison; full code and selective-release extensions remain optional practice.",
+      "statistical_forensics": {
+        "sections": [
+          "M2 §2.37",
+          "M6 §6.52",
+          "M9 §9.86"
+        ],
+        "resources": "../01_Resources/54_Statistical_Forensics/README.md",
+        "selection": "Select one table check and one claim assessment within existing discussion time. Remaining examples support optional practice."
+      }
     },
     {
       "session": 3,
@@ -976,7 +985,7 @@
       "modules": "M8, M9",
       "duration_minutes": 170,
       "type": "instruction and applied work",
-      "slides": 144,
+      "slides": 147,
       "companion": "S14_Generative_AI_Consumer_Choice_and_Regulation.md",
       "pdf": "S14_Generative_AI_Consumer_Choice_and_Regulation.pdf",
       "python_activity": "Compare synthetic pricing objectives and signal accuracy, then evaluate customer incidence and renewal. Use the optional Digital Usage lab for the complete geographic analysis. Explain the scope of a joint advertising test and the further evidence needed for welfare. Calculate the hypothetical break-even loss for additional review.",
@@ -1140,6 +1149,15 @@
         ],
         "resources": "../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md",
         "selection": "Select the null-region figure and price comparison within existing discussion; complete coding and source review are optional ungraded practice."
+      },
+      "statistical_forensics": {
+        "sections": [
+          "M2 §2.37",
+          "M6 §6.52",
+          "M9 §9.86"
+        ],
+        "resources": "../01_Resources/54_Statistical_Forensics/README.md",
+        "selection": "Select one table check and one claim assessment within existing discussion time. Remaining examples support optional practice."
       }
     },
     {

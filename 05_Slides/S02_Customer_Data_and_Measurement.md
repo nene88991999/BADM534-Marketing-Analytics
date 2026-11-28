@@ -17,6 +17,7 @@ Session 02. M2. 170 minutes.
 - Distinguish events, records, dataset versions, and copies; assess the meaning of an administrative outcome.
 - Distinguish reproducible arithmetic from reliable records and preserve evidence needed for independent challenge.
 - Preserve source records and explain a superseding correction.
+- Assess published-table constraints and distinguish numerical discrepancies, unsupported inferences, and public communication responsibilities.
 
 ## Related Materials
 
@@ -35,6 +36,7 @@ Session 02. M2. 170 minutes.
 - [Research-integrity code and data](../03_Data_and_Code/Research_Integrity/README.md)
 - [Evidence, Claims, and Decisions](../03_Data_and_Code/Evidence_Governance/README.md)
 - [Evidence and Correction: Optional Practice](../07_Labs/Evidence_Governance/README.md)
+- [Statistical Forensics](../01_Resources/54_Statistical_Forensics/README.md) and [optional practice](../07_Labs/Statistical_Forensics/README.md).
 
 ## Slide 1: Customer Data and Measurement
 
@@ -431,7 +433,53 @@ The original program creates a fictional decision, rejects an overwrite through 
 
 Source: M2, Section 2.36. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md; M9, Section 9.85, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md; original teaching example: ../03_Data_and_Code/Evidence_Governance/README.md
 
-## Slide 36: Measurement Discussion
+## Slide 36: What Does a Numerical Contradiction Invalidate?
+
+- Identify the reported quantity and its source page.
+- Preserve rounding, units, samples, and the test convention.
+- State whether the failure concerns a number, inference, or public claim.
+
+A reporting discrepancy warrants correction of a specific statement. An unsupported inference can fail even if every source number is accurate. These findings do not identify fabrication or intent. The complete exercise retains every nonblank slope/SE pair in Tables 1–7 (Rana et al., 2026).
+
+Source: M2 §2.37; M6 §6.52; M9 §9.86. ../01_Resources/54_Statistical_Forensics/README.md; ../03_Data_and_Code/Statistical_Forensics/README.md
+
+## Slide 37: Rounding Cannot Reconcile Every Discrepancy
+
+Check the entire rounding envelope before declaring an inconsistency.
+
+**Figure description:** The intervals for 0.261 and 0.28 are disjoint. The p-value envelope around 0.101 remains above 0.10.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M02_forensic_rounding.tex)
+
+The coefficient comparison uses Table 2 and the p. 25 narrative. The explicit Wald p-value is on p. 26. Nearest-rounding envelopes include both tie endpoints conservatively. These are two bounded reporting findings, not a rejection of the entire empirical analysis.
+
+Source: M2 §2.37; M6 §6.52; M9 §9.86. ../01_Resources/54_Statistical_Forensics/README.md; ../03_Data_and_Code/Statistical_Forensics/README.md
+
+## Slide 38: Retain Compatible Results
+
+| Check | Finding |
+| --- | --- |
+| 48 coefficient/SE star labels | Normal-reference compatible |
+| Table 2 with Student df=40 | Convention needs resolution |
+| Table 5 combined slopes | Rounding-compatible |
+
+Reported utility-clustered SEs; rounding allowed for each printed entry.
+
+The original table notes do not specify the reference distribution. A mismatch under an assumed Student reference cannot be called a reporting error when a normal reference is compatible. The fully interacted Table 5 sums are −0.002 and −0.235, compatible with the prose after rounding. Their SEs need unavailable covariance terms.
+
+Source: M2 §2.37; M6 §6.52; M9 §9.86. ../01_Resources/54_Statistical_Forensics/README.md; ../03_Data_and_Code/Statistical_Forensics/README.md
+
+## Slide 39: A Feasibility Test Needs the Right Data
+
+- Four integer ratings can have mean 2.25 and SD 0.50.
+- Mean 2.26 is impossible at the same sample size and precision.
+- A regression coefficient has no such integer-response restriction.
+
+The synthetic support is integers 1–4. Exhaustive enumeration finds [2, 2, 2, 3] for the first pair and no sample for mean 2.26 and SD 0.50. Mean 2.25 with SD 0.60 is also impossible. GRIM checks means; joint mean and dispersion restrictions motivate GRIMMER. Reconstruction does not recover original observations (Brown and Heathers, 2017; Anaya, 2016; Allard, 2018; Heathers et al., 2018).
+
+Source: M2 §2.37; M6 §6.52; M9 §9.86. ../01_Resources/54_Statistical_Forensics/README.md; ../03_Data_and_Code/Statistical_Forensics/README.md
+
+## Slide 40: Measurement Discussion
 
 - Could recorded activity rise because low-activity users disappear?
 - Would deleting unmatched days change the target population?

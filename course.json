@@ -3,7 +3,7 @@
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-11-27",
+  "updated_on": "2026-11-28",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -174,6 +174,13 @@
       "id": "evidence-governance",
       "title": "Evidence, Authority, and Correction",
       "path": "07_Labs/Evidence_Governance/README.md",
+      "status": "available as public optional ungraded practice",
+      "graded": false
+    },
+    {
+      "id": "statistical-forensics",
+      "title": "Published Tables and Public Reassurance",
+      "path": "07_Labs/Statistical_Forensics/README.md",
       "status": "available as public optional ungraded practice",
       "graded": false
     }
@@ -495,12 +502,16 @@
     "01_Resources/53_Evidence_Governance/README.md",
     "03_Data_and_Code/Evidence_Governance/README.md",
     "03_Data_and_Code/Evidence_Governance/AGENTS.md",
-    "07_Labs/Evidence_Governance/README.md"
+    "07_Labs/Evidence_Governance/README.md",
+    "01_Resources/54_Statistical_Forensics/README.md",
+    "01_Resources/54_Statistical_Forensics/CASE_ASSESSMENT.md",
+    "03_Data_and_Code/Statistical_Forensics/README.md",
+    "07_Labs/Statistical_Forensics/README.md"
   ],
   "publication_note": "Course preparation repository. No public wiki deployed. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-11-27",
+    "updated_on": "2026-11-28",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -544,12 +555,12 @@
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-11-27-evidence-claims-and-decisions",
+    "revision": "2026-11-28-statistical-forensics",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
-    "figures_count": 167,
-    "pages": 734,
+    "figures_count": 169,
+    "pages": 742,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -584,11 +595,12 @@
     "bad_control_examples": "03_Data_and_Code/Bad_Controls/README.md",
     "data_production_examples": "03_Data_and_Code/Data_Production/README.md",
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
-    "python_source_blocks": 137,
+    "python_source_blocks": 138,
     "glossary": "06_Lecture_Notes/Glossary.md",
-    "glossary_terms": 283,
+    "glossary_terms": 287,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
-    "evidence_governance": "03_Data_and_Code/Evidence_Governance/README.md"
+    "evidence_governance": "03_Data_and_Code/Evidence_Governance/README.md",
+    "statistical_forensics": "03_Data_and_Code/Statistical_Forensics/README.md"
   },
   "datasets": [
     {
@@ -676,7 +688,7 @@
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
   "lectures": {
     "status": "available",
-    "updated_on": "2026-11-27",
+    "updated_on": "2026-11-28",
     "index": "05_Slides/README.md",
     "combined_pdf": "05_Slides/Marketing_Analytics_Lectures.pdf",
     "session_plan": "05_Slides/SESSION_PLAN.md",
@@ -685,7 +697,7 @@
     "author": "Nathan Yang",
     "meetings": 15,
     "minutes_per_meeting": 170,
-    "slides": 596,
+    "slides": 603,
     "art_direction": "05_Slides/ART_DIRECTION.md",
     "artwork_provenance": "05_Slides/assets/PROVENANCE.md",
     "calendar_status": "available; Spring 2027 dates verified against the official academic calendar and course listing",
@@ -773,16 +785,16 @@
     "resources": "01_Resources/15_Marketing_Dialectics/README.md",
     "catalog": "01_Resources/15_Marketing_Dialectics/catalog.json",
     "example": "03_Data_and_Code/Marketing_Dialectics/README.md",
-    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction",
+    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction; published-table forensics, ontological scope, institutional publicity, and the duty to correct unsupported reassurance",
     "source_records": 41,
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 193,
-    "figures_count": 37,
-    "updated_on": "2026-11-27",
+    "pages": 195,
+    "figures_count": 38,
+    "updated_on": "2026-11-28",
     "glossary": "06_Lecture_Notes/Glossary.md",
-    "glossary_terms": 283,
+    "glossary_terms": 287,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters."
   },
   "ai_experimentation_pricing": {
@@ -1264,7 +1276,7 @@
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-11-27-evidence-claims-and-decisions",
+  "revision": "2026-11-28-statistical-forensics",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -1968,5 +1980,23 @@
     "model_api_calls": 0,
     "upstream_execution": false,
     "scope": "Reported-table reconstruction with authored claim records, fictional human approval, and fictional decision history; diagnostic checking coverage, not estimated AI performance."
+  },
+  "statistical_forensics": {
+    "resources": "01_Resources/54_Statistical_Forensics/README.md",
+    "catalog": "01_Resources/54_Statistical_Forensics/catalog.json",
+    "case_assessment": "01_Resources/54_Statistical_Forensics/CASE_ASSESSMENT.md",
+    "code": "03_Data_and_Code/Statistical_Forensics/README.md",
+    "practice": "07_Labs/Statistical_Forensics/README.md",
+    "sections": [
+      "M2 §2.37",
+      "M6 §6.52",
+      "M9 §9.86"
+    ],
+    "reported_rows": 48,
+    "methodological_scope": "Rounded published summaries, explicitly synthetic counterexamples, and a specific assessment of public claim support; no raw-panel re-estimation or finding of fabrication.",
+    "verification": "03_Data_and_Code/Statistical_Forensics/VERIFICATION.md",
+    "sources": 23,
+    "licensed_pdfs": 2,
+    "independent_tests_passed": 6
   }
 }

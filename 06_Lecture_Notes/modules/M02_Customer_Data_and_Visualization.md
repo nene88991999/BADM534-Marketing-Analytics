@@ -2664,3 +2664,222 @@ Use separate identifiers for the source, the transformation, the claim, and the 
 The Python example in M9 §9.85.5 creates a fictional accepted decision and attempts to overwrite it through a function using exclusive file creation. The attempt fails. A second decision then withdraws the reassurance, identifies the earlier decision through `supersedes`, and retains the reason for correction. Both records remain available. This behavior is enforced within the example's function; a deployed system also needs permissions that prevent another writer from bypassing the function.
 
 Preservation supports responsibility because a misleading interpretation can continue to influence reports after its source file changes. The analyst should identify the dependent claims, communicate the correction to their users, and retain the earlier source and reasoning. A valid historical record of an approval establishes that the approval occurred. It does not convert the approved assertion into a reliable description of the world. The distinction follows from separating the creation of an institutional artifact from the truth of what it represents (Thomasson, 2003; see M9 §9.60).
+
+
+## 2.37 Statistical Forensics from Published Tables
+
+\noindent A resident deciding whether to challenge a proposed electricity arrangement may have access to a published paper and its publicity while the underlying utility panel remains unavailable. The tables still impose restrictions on a defensible conclusion. Reported coefficients must agree with the narrative, uncertainty must accompany the comparison being made, and the measured outcome must represent the burden invoked in public discussion. Each failed restriction identifies a particular correction or further evidentiary requirement.
+
+### 2.37.1 Rounding, Test Conventions, and Reporting Errors
+
+\noindent A displayed number represents a set of possible unrounded values. For nearest rounding to $d$ decimal places, a conservative envelope for displayed $x$ is
+
+$$
+I(x,d)=[x-\tfrac12 10^{-d},\ x+\tfrac12 10^{-d}].
+$$
+
+The envelope includes both tie endpoints to avoid falsely flagging a value because the author's tie rule is unknown. Two entries purporting to report the same estimate are inconsistent under this rule when their envelopes do not intersect. A p-value reconstruction also needs the test family, tails, reference distribution, and any corrections. Automated extraction cannot establish those conditions from an isolated number [(Nuijten et al., 2016)](https://doi.org/10.3758/s13428-015-0664-2); [(Schmidt, 2017)](https://arxiv.org/abs/1610.01010v8).
+
+The data-center paper reports a residential slope of 0.261 in Table 2, column 4, but uses 0.28 for the earlier-window comparison on p. 25. The envelopes [0.2605, 0.2615] and [0.275, 0.285] are disjoint. Ordinary rounding does not explain the discrepancy. Page 26 describes a Wald p-value of 0.101 as marginally significant despite the table's $p<0.10$ convention. Its entire envelope [0.1005, 0.1015] lies above that threshold (Rana et al., 2026). These findings require correction of the corresponding statements; neither establishes fabrication.
+
+![Rounding leaves the table coefficient and the narrative coefficient in disjoint intervals. The reported contrast p-value also remains above the stated threshold throughout its rounding envelope.](../figures/M02_forensic_rounding.png)
+
+Every one of the 48 nonblank coefficient/SE pairs in Tables 1–7 has a star category compatible with a normal reference after allowing displayed rounding. The preferred residential coefficient is one example where the reference matters: its star is compatible with the normal calculation and incompatible with a Student reference using 40 degrees of freedom. The source specifies clustered SEs without specifying that Student reference in its table notes. This is a request to resolve the test convention, rather than a demonstrated star error. Retaining compatible cases prevents a collection of selected flags from masquerading as a complete assessment.
+
+### 2.37.2 Which Summary Statistics Are Possible?
+
+\noindent Suppose four respondents choose integer ratings from 1 to 4. An unweighted mean of 2.25 is feasible because the responses can sum to 9. A mean reported as 2.26 to two decimals is infeasible: multiplying its rounding envelope by four gives [9.02, 9.06], which contains no integer. This is the principle behind GRIM [(Brown and Heathers, 2017)](https://doi.org/10.1177/1948550616673876).
+
+The sample SD adds a joint restriction. With mean $\bar x$, sample size $n$, and sample SD $s$, the sum of squared observations satisfies
+
+$$
+\sum_i x_i^2=(n-1)s^2+n\bar x^2.
+$$
+
+For integer responses, both the sum and sum of squares must be integers with the same parity because $x_i^2-x_i$ is even. Their feasibility also depends on the response bounds. These restrictions motivate GRIMMER and its analytic formulation [(Anaya, 2016)](https://peerj.com/preprints/2400/); [(Allard, 2018)](https://aurelienallard.netlify.app/post/anaytic-grimmer-possibility-standard-deviations/). In the synthetic four-person example, mean 2.25 and SD 0.50 are compatible with [2, 2, 2, 3], while SD 0.60 is incompatible with every possible bounded sample at that mean and displayed precision.
+
+A reconstruction supplies possible observations; it does not identify the original sample [(Heathers et al., 2018)](https://doi.org/10.7287/peerj.preprints.26968v1). Exhaustive enumeration establishes feasibility for this small example. Revenue-per-MWh outcomes, weighted aggregates, and regression coefficients require their own constraints. Applying the integer-mean test to those continuous or weighted quantities would create an invalid criticism.
+
+### 2.37.3 Cross-Table Consistency and the Missing Object
+
+\noindent The data-center regression rows are utility-quarters, with utilities as sampling clusters. Table 2's preferred residential regression uses 41 utilities and 627 observations; the 2020–2025 cost regression uses 22 and 377; the sales regression uses 42 and 648. These samples answer different comparisons. The difference in coverage is relevant when a mechanism claim combines the cost and sales results.
+
+A household bill is also a different object from utility revenue divided by electricity sales. In a synthetic example, two households each consume one MWh and initially pay 100 dollars. Subsequent bills of 102 and 102 dollars produce the same utility price as bills of 150 and 54 dollars: both averages are 102 dollars per MWh. The largest household bill increase is 2 dollars in the first case and 50 dollars in the second. The same aggregate table therefore permits markedly different incidence. An assertion about household burdens requires evidence that distinguishes these possibilities.
+
+### 2.37.4 Anomaly Detection Requires Its Own Research Design
+
+\noindent Implausibly regular dispersions and repeated patterns can justify investigation when their generating process is specified [(Simonsohn, 2013)](https://doi.org/10.1177/0956797613480366). Baseline balance tests depend on randomization, variable dependence, and blocking [(Carlisle, 2017)](https://doi.org/10.1111/anae.13938); [(Mascha et al., 2017)](https://pubmed.ncbi.nlm.nih.gov/28786843/). Synthetic controls deliberately select donor weights for close pre-treatment fit. Their balance cannot be judged against an unrelated simple-randomization null.
+
+Digit tests likewise require a justified reference distribution. Pooling every number in a regression table mixes observations, estimates, counts, and transformations. A Benford test on that mixture would lack an established null. Numeric range alone does not settle eligibility [(Hill, 2020)](https://arxiv.org/abs/2011.13015). A valid forensic conclusion states the anomalous pattern and the explanations still requiring investigation. Attribution of intent needs separate evidence.
+
+### 2.37.5 Complete Python Assessment
+
+\noindent The input preserves all 48 coefficient/SE entries in Tables 1–7 as decimal strings, alongside their pages, columns, units, samples, and printed stars. Run the program from `03_Data_and_Code/Statistical_Forensics` with Python 3.10 or later and SciPy. It writes rounding-aware checks for every entry, selected uncertainty intervals, covariance bounds, arithmetic comparisons, and explicitly synthetic feasibility and household examples. The original panel is not used. The covariance bounds vary correlation over its feasible range while holding the printed marginal SEs fixed; they do not estimate the original covariance.
+
+Python source: [table_checks.py](../../03_Data_and_Code/Statistical_Forensics/table_checks.py)
+
+```python
+"""Reconstruct checks from rounded published entries and synthetic counterexamples."""
+from pathlib import Path
+from decimal import Decimal
+from itertools import combinations_with_replacement
+import csv
+import hashlib
+import json
+import math
+from statistics import NormalDist
+
+from scipy.stats import t
+
+HERE = Path(__file__).resolve().parent
+NORMAL = NormalDist()
+
+
+def interval(text):
+    """Closed rounding envelope; including both ties avoids false flags."""
+    number = Decimal(text)
+    half = Decimal(10) ** number.as_tuple().exponent / 2
+    return float(number - half), float(number + half)
+
+
+def overlaps(a, b):
+    return max(a[0], b[0]) <= min(a[1], b[1])
+
+
+def ratio_bounds(coefficient, standard_error):
+    blo, bhi = interval(coefficient)
+    slo, shi = interval(standard_error)
+    if slo <= 0:
+        raise ValueError("Positive standard-error envelope required")
+    low_abs = 0 if blo <= 0 <= bhi else min(abs(blo), abs(bhi))
+    return low_abs / shi, max(abs(blo), abs(bhi)) / slo
+
+
+def p_envelope(coefficient, standard_error, df=None):
+    low, high = ratio_bounds(coefficient, standard_error)
+    tail = (lambda z: math.erfc(z / math.sqrt(2))) if df is None else (
+        lambda z: 2 * t.sf(z, df))
+    return float(tail(high)), float(tail(low))
+
+
+def star_possible(p_range, stars):
+    # Three stars: p<.01; two: .01<=p<.05; one: .05<=p<.10.
+    low, high = {0: (.10, 1.01), 1: (.05, .10),
+                 2: (.01, .05), 3: (0, .01)}[int(stars)]
+    return p_range[0] < high and p_range[1] >= low
+
+
+def interval_estimate(coefficient, standard_error):
+    b, se = float(coefficient), float(standard_error)
+    z = NORMAL.inv_cdf(.975)
+    blo, bhi = interval(coefficient)
+    _, shi = interval(standard_error)
+    return {"estimate": b, "se": se, "lower95": b - z * se,
+            "upper95": b + z * se,
+            "rounding_outer_lower95": blo - z * shi,
+            "rounding_outer_upper95": bhi + z * shi}
+
+
+def feasible_samples(n, low, high, mean, sd):
+    """Exhaustive feasibility for small synthetic integer samples only."""
+    if n > 8 or high - low > 7:
+        raise ValueError("This teaching enumeration is deliberately bounded")
+    mean_bounds, sd_bounds = interval(mean), interval(sd)
+    solutions = []
+    for values in combinations_with_replacement(range(low, high + 1), n):
+        m = sum(values) / n
+        s = math.sqrt(sum((x - m) ** 2 for x in values) / (n - 1))
+        if mean_bounds[0] <= m <= mean_bounds[1] and sd_bounds[0] <= s <= sd_bounds[1]:
+            solutions.append(values)
+    return solutions
+
+
+def save_csv(path, rows):
+    with path.open("w", newline="", encoding="utf-8") as stream:
+        writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def digest(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def main():
+    output = HERE / "results"
+    output.mkdir(exist_ok=True)
+    source = HERE / "data" / "reported_coefficients.csv"
+    with source.open(newline="", encoding="utf-8") as stream:
+        entries = list(csv.DictReader(stream))
+    checks = []
+    for row in entries:
+        normal = p_envelope(row["coefficient"], row["standard_error"])
+        student = p_envelope(row["coefficient"], row["standard_error"],
+                             int(row["utilities"]) - 1)
+        checks.append({**row, "normal_p_min": normal[0], "normal_p_max": normal[1],
+                       "normal_stars_compatible": star_possible(normal, row["stars"]),
+                       "student_p_min": student[0], "student_p_max": student[1],
+                       "student_stars_compatible": star_possible(student, row["stars"])})
+    save_csv(output / "coefficient_checks.csv", checks)
+    by_id = {row["id"]: row for row in entries}
+    intervals = []
+    for key in ("T2_C4", "T4_C4_cloud", "T4_C4_other", "T7_C1"):
+        row = by_id[key]
+        intervals.append({"id": key, "units": row["units"],
+                          **interval_estimate(row["coefficient"], row["standard_error"])})
+    save_csv(output / "reported_intervals.csv", intervals)
+
+    # A difference needs its covariance. These are bounds, not a fitted covariance.
+    difference = 1.042 - .158
+    se_min, se_max = abs(.477 - .160), .477 + .160
+    contrast = {"difference": difference, "se_min": se_min, "se_max": se_max,
+                "normal_p_min": math.erfc(difference / se_min / math.sqrt(2)),
+                "normal_p_max": math.erfc(difference / se_max / math.sqrt(2)),
+                "reported_wald_p": .101, "reported_p_rounding": interval("0.101")}
+    exposure = 100 * 456 / 6804
+    price_growth = 166.85 - 123.59
+    arithmetic = {"reference_exposure_pp": exposure,
+                  "reference_price_change": .261 * exposure,
+                  "observed_growth": price_growth,
+                  "reference_share_percent": 100 * .261 * exposure / price_growth,
+                  "unallocated_remainder_percent": 100 * (1 - .261 * exposure / price_growth),
+                  "table_text_rounding_overlap": overlaps(interval("0.261"), interval("0.28")),
+                  "all_residential_columns_positive": all(
+                      float(row["coefficient"]) > 0 for row in entries if row["table"] == "2"),
+                  "table5_combined_MW": .028 - .005 - .010 - .015,
+                  "table5_combined_ratio": 1.326 - .675 - .365 - .521,
+                  "cost_utilities": 22, "sales_utilities": 42,
+                  "cost_observations": 377, "sales_observations": 648}
+    synthetic = []
+    for mean, sd in (("2.25", "0.50"), ("2.26", "0.50"), ("2.25", "0.60")):
+        solutions = feasible_samples(4, 1, 4, mean, sd)
+        synthetic.append({"scenario": "synthetic integer sample", "n": 4,
+                          "mean": mean, "sd": sd, "solutions": len(solutions),
+                          "example": list(solutions[0]) if solutions else None})
+    # Equal utility averages coexist with different household bills.
+    bills = [{"scenario": "synthetic equal incidence", "household_1_bill": 102,
+              "household_2_bill": 102, "MWh_per_household": 1},
+             {"scenario": "synthetic unequal incidence", "household_1_bill": 150,
+              "household_2_bill": 54, "MWh_per_household": 1}]
+    for row in bills:
+        row["total_revenue"] = row["household_1_bill"] + row["household_2_bill"]
+        row["utility_price"] = row["total_revenue"] / (2 * row["MWh_per_household"])
+        row["largest_bill_change_from_100"] = max(row["household_1_bill"], row["household_2_bill"]) - 100
+    save_csv(output / "synthetic_household_incidence.csv", bills)
+    result = {"contrast": contrast, "arithmetic": arithmetic, "synthetic_feasibility": synthetic,
+              "coefficient_rows": len(entries),
+              "normal_incompatible": [r["id"] for r in checks if not r["normal_stars_compatible"]],
+              "student_incompatible": [r["id"] for r in checks if not r["student_stars_compatible"]],
+              "inference_scope": "Rounded published summaries; normal and G-1 Student references are sensitivity assumptions, not a re-estimation of the original design."}
+    (output / "summary.json").write_text(json.dumps(result, indent=2) + "\n")
+    outputs = ["coefficient_checks.csv", "reported_intervals.csv", "synthetic_household_incidence.csv", "summary.json"]
+    manifest = {"input_sha256": digest(source), "program_sha256": digest(__file__),
+                "outputs": {name: digest(output / name) for name in outputs},
+                "raw_panel_used": False, "upstream_code_executed": False}
+    (output / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
+    print(json.dumps(result, indent=2))
+
+
+if __name__ == "__main__":
+    main()
+```
