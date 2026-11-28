@@ -12,7 +12,7 @@ Generated from course.json and the source files identified below. This file cont
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-11-27",
+  "updated_on": "2026-11-28",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -509,7 +509,7 @@ Generated from course.json and the source files identified below. This file cont
   "publication_note": "Course preparation repository. No public wiki deployed. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-11-27",
+    "updated_on": "2026-11-28",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -553,12 +553,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-11-27-evidence-claims-and-decisions",
+    "revision": "2026-11-28-inverse-power-and-personal-burdens",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
-    "figures_count": 167,
-    "pages": 734,
+    "figures_count": 168,
+    "pages": 739,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -595,7 +595,7 @@ Generated from course.json and the source files identified below. This file cont
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
     "python_source_blocks": 137,
     "glossary": "06_Lecture_Notes/Glossary.md",
-    "glossary_terms": 283,
+    "glossary_terms": 284,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
     "evidence_governance": "03_Data_and_Code/Evidence_Governance/README.md"
   },
@@ -685,7 +685,7 @@ Generated from course.json and the source files identified below. This file cont
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
   "lectures": {
     "status": "available",
-    "updated_on": "2026-11-27",
+    "updated_on": "2026-11-28",
     "index": "05_Slides/README.md",
     "combined_pdf": "05_Slides/Marketing_Analytics_Lectures.pdf",
     "session_plan": "05_Slides/SESSION_PLAN.md",
@@ -694,7 +694,7 @@ Generated from course.json and the source files identified below. This file cont
     "author": "Nathan Yang",
     "meetings": 15,
     "minutes_per_meeting": 170,
-    "slides": 596,
+    "slides": 598,
     "art_direction": "05_Slides/ART_DIRECTION.md",
     "artwork_provenance": "05_Slides/assets/PROVENANCE.md",
     "calendar_status": "available; Spring 2027 dates verified against the official academic calendar and course listing",
@@ -782,16 +782,16 @@ Generated from course.json and the source files identified below. This file cont
     "resources": "01_Resources/15_Marketing_Dialectics/README.md",
     "catalog": "01_Resources/15_Marketing_Dialectics/catalog.json",
     "example": "03_Data_and_Code/Marketing_Dialectics/README.md",
-    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction",
+    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction; direct human claims, residual shareholder returns under fixed payments, and reasonable evidentiary principles for unequal burdens",
     "source_records": 41,
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 193,
-    "figures_count": 37,
-    "updated_on": "2026-11-27",
+    "pages": 197,
+    "figures_count": 38,
+    "updated_on": "2026-11-28",
     "glossary": "06_Lecture_Notes/Glossary.md",
-    "glossary_terms": 283,
+    "glossary_terms": 284,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters."
   },
   "ai_experimentation_pricing": {
@@ -1489,8 +1489,8 @@ Generated from course.json and the source files identified below. This file cont
     "scope": "Original synthetic experiments and decision examples; reported-table normal-approximation calculations; philosophical critique. No utility-panel replication, verified corporate X post, or established downstream harm.",
     "public_communication": "01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md",
     "related_philosophical_arguments": "philosophical_arguments",
-    "public_communication_updated_on": "2026-11-27",
-    "public_communication_focus": "Documented inferential and reporting errors in the paper and categorical HBS reassurance; a defended obligation to correct unsupported public claims, distinct from allegations about intent or realized injury.",
+    "public_communication_updated_on": "2026-11-28",
+    "public_communication_focus": "Inverse power and the failure to exclude consequential price increases; distinction between weak detection and economic reassurance, linked to controls and pooling in pricing investigations.",
     "public_communication_review": "01_Resources/41_Statistical_Claims_and_Decisions/HBS_REVIEW.md"
   },
   "logic_and_inverse_power": {
@@ -1516,7 +1516,15 @@ Generated from course.json and the source files identified below. This file cont
     "new_tests_passed": 8,
     "matching_python_blocks": 113,
     "fresh_result_exports": 5,
-    "fresh_figure_exports": 2
+    "fresh_figure_exports": 2,
+    "updated_on": "2026-11-28",
+    "teaching_focus": "Detection of specified harmful effects before interpreting nonrejection; pooled electricity and four-developer slope kept separate; controls, estimand changes, and pooling in pricing investigations.",
+    "cross_case_sections": [
+      "M6 \u00a76.46.4",
+      "M8 \u00a78.31.1",
+      "M9 \u00a7\u00a79.26, 9.83\u20139.83.4"
+    ],
+    "philosophical_focus": "Direct human claims, derivative corporate protections, residual profit after workers and suppliers are paid, and reasonable rejection of error rules that impose serious consumer burdens to preserve surplus returns."
   },
   "institutional_exposure": {
     "implemented_on": "2026-11-26",
@@ -2602,6 +2610,8 @@ M4 §4.32 and M9 §§9.76–9.82 connect monetary valuation, rational addiction,
 
 [M6 §§6.47–6.51](06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md) connect zero-null power, positive harm margins, equivalence, and bias sensitivity through published electricity-price estimates. [M9 §9.83](06_Lecture_Notes/modules/M09_Marketing_Dialectics.md) examines the justification for public reassurance. The [readings](01_Resources/51_Modern_Power_and_Harm_Bounds/README.md), [complete price calculations](03_Data_and_Code/Modern_Power/README.md), and [optional practice](07_Labs/Statistical_Inference/README.md#modern-power-and-harm-bounds) accompany selected slides in Sessions 9 and 14.
 
+Begin the electricity comparison with inverse power in M6 §6.34. Section 6.46.4 connects weak detection to controls and pooling in pricing investigations. M9 §§9.83.1–9.83.4 compare serious consumer burdens with residual shareholder returns when wages, supplier payments, and operations remain fixed. The [optional argument exercise](07_Labs/Philosophical_Arguments/README.md#consumer-harm-and-residual-profit) asks students to defend a principle and identify changes in incidence that would alter its justification.
+
 ## Data Artifacts, Responsibility, and Independent Scrutiny
 
 M9 §§9.60.3, 9.63.4–9.63.5, and 9.65.2–9.65.8 connect dataset creation to corporate standing, NDA terms, responsibility, and maxims. The [Kilts policy case](01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/KILTS_CASE.md) separates documented restrictions from claims about suppression. M2 §2.35 supplies a complete Python assessment of the public insurance artifact; M9 §9.84 examines replication, correction, and the distinction between unreliable evidence and personal culpability. The [research-integrity sources](01_Resources/52_Research_Integrity_and_Replication/README.md) record publication statuses as of November 27, 2026.
@@ -2998,9 +3008,9 @@ The [synthetic valuation examples](Price_Theory_and_Justification/README.md) cal
 
 # Lecture Notes
 
-**By Nathan Yang. Updated November 27, 2026.** These notes cover all eight topic families in the supplied Spring 2026 sample syllabus and integrate AI-assisted coding throughout. The [syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) and Spring 2027 meeting calendar are available. Assessment rules and course-wide AI policy remain pending.
+**By Nathan Yang. Updated November 28, 2026.** These notes cover all eight topic families in the supplied Spring 2026 sample syllabus and integrate AI-assisted coding throughout. The [syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) and Spring 2027 meeting calendar are available. Assessment rules and course-wide AI policy remain pending.
 
-Read the [complete PDF](Marketing_Analytics_Lecture_Notes.pdf), with a linked table of contents immediately after the title page, followed by the [Preface](Preface.md), or open a Markdown module below. The preface connects competence in analytical tools to philosophical reasoning about purposes, obligations, and the limits of measurement. The notes contain 167 original TikZ figures, recurring mHealth cases across M1–M8, worked synthetic cases, complete Python programs, practice questions, and source links. An alphabetized [Glossary of Terms](Glossary.md) at the end defines 283 analytical, computational, and philosophical terms and links them to the relevant sections. The [Marketing Dialectics volume](Marketing_Dialectics.pdf) also opens with a table of contents and ends with the same glossary. Markdown files provide searchable text and figure descriptions for students and LLMs. The PDF contains vector figures; the Markdown pages display PNG previews generated from the same TikZ sources.
+Read the [complete PDF](Marketing_Analytics_Lecture_Notes.pdf), with a linked table of contents immediately after the title page, followed by the [Preface](Preface.md), or open a Markdown module below. The preface connects competence in analytical tools to philosophical reasoning about purposes, obligations, and the limits of measurement. The notes contain 168 original TikZ figures, recurring mHealth cases across M1–M8, worked synthetic cases, complete Python programs, practice questions, and source links. An alphabetized [Glossary of Terms](Glossary.md) at the end defines 284 analytical, computational, and philosophical terms and links them to the relevant sections. The [Marketing Dialectics volume](Marketing_Dialectics.pdf) also opens with a table of contents and ends with the same glossary. Markdown files provide searchable text and figure descriptions for students and LLMs. The PDF contains vector figures; the Markdown pages display PNG previews generated from the same TikZ sources.
 
 ## Modules and Syllabus Coverage
 
@@ -3014,11 +3024,13 @@ Read the [complete PDF](Marketing_Analytics_Lecture_Notes.pdf), with a linked ta
 | M6 | [Causal Effects and Marketing Experiments](modules/M06_Causal_Inference_and_Experiments.md): estimands, selection, randomization, confidence intervals, power, adjustment, DiD, RD, IV, spillovers, recommendation policy evaluation | Email assignment and profit uncertainty; counterfactual trends; exposure-adjusted recommendation values; MovieLens information effects |
 | M7 | [Prediction, Machine Learning, and Marketing Actions](modules/M07_Prediction_and_Machine_Learning.md): targets, regularization, trees, ensembles, validation, leakage, metrics, calibration, thresholds, recommender models, ranking, LLM explanations | Rare purchases; coupon targeting; NDCG; food variety and customer goals; goal-weight switches; explanation credibility |
 | M8 | [Current Topics and Integrated Marketing Decisions](modules/M08_Current_Topics_and_Integrated_Decisions.md): adaptive recommendation, customer goals and platform incentives, media carryover and saturation, budget allocation, generative AI evaluation | Sleep-reminder campaign; Netflix personalization; content assessments and attitude experiments; relevance versus variety; marginal returns; AI workflow time |
-| M9 | [Marketing Dialectics](modules/M09_Marketing_Dialectics.md): Kantian critique, respect for persons, conflicting interests, and Confucian conduct | Renewal and intent; advertising effects; personalization; environmental claims; 37 editable TikZ figures |
+| M9 | [Marketing Dialectics](modules/M09_Marketing_Dialectics.md): Kantian critique, respect for persons, conflicting interests, and Confucian conduct | Renewal and intent; advertising effects; personalization; environmental claims; 38 editable TikZ figures |
 
 The sequence follows the historical syllabus’s topic families, with current dates and requirements supplied by the released syllabus. Published research motivates selected cases, while empirical mHealth results, simulations, and synthetic examples retain their own assumptions and interpretations.
 
 ## Data, Code, and Numerical Checks
+
+M6 §§6.33–6.34 use inverse power (Andrews, 1989) to assess the electricity paper's ability to detect specified price increases. M8 §8.31.1 and M9 §§9.26, 9.83 connect weak detection to the unsupported HBS reassurance. M6 §6.46.4 links this inference to controls and pooling in pricing investigations, separating precision, estimand, and decision-rule changes. M9 §§9.83.1–9.83.4 develops the Scanlonian comparison of serious human burdens and residual shareholder returns, with a new editable diagram. The complete existing programs and their numerical outputs accompany the statistical comparisons.
 
 The [Lecture Examples](../03_Data_and_Code/Lecture_Examples/README.md) folder contains small synthetic CSV files, a data dictionary, and a Python script that reproduces the central numerical calculations. It covers all eight modules and uses only the standard library. It has been executed successfully; its output is saved as JSON.
 
@@ -3662,6 +3674,8 @@ The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the l
 
 **Moral Agency.** The capacity of an actor to bear moral obligations and answer for choices. Arguments that an organization can bear duties do not by themselves establish that it has all the moral protections of a human person. [M9 §9.65.2](modules/M09_Marketing_Dialectics.md#9652-corporate-duties-and-human-protections).
 
+**Moral Patiency.** Being owed moral consideration or protection for one's own sake. It differs from the capacity to bear duties; its application helps distinguish a person's serious burden from a corporation's loss of residual profit. [M9 §9.83.1](modules/M09_Marketing_Dialectics.md#9831-human-burdens-and-corporate-losses).
+
 **Moral Standing.** The status of having interests or claims that count directly in moral evaluation. It is distinct from legal personhood and from the capacity to make morally responsible choices. [M9 §9.65.2](modules/M09_Marketing_Dialectics.md#9652-corporate-duties-and-human-protections).
 
 **Multiple Testing.** Examining several hypotheses or outcomes within a research process. Interpreting selected significant findings requires attention to the family of comparisons, selection rules, and the error criterion being controlled. [M6 §6.30](modules/M06_Causal_Inference_and_Experiments.md#630-store-assignment-and-false-discoveries).
@@ -3978,7 +3992,7 @@ By Nathan Yang
 
 Fifteen session decks cover the eight core modules and Marketing Dialectics, with AI-assisted coding, recurring data cases, ethics, and regulation. Each meeting has a proposed 170-minute plan. The sequence has 13 instructional meetings and two provisional presentation meetings, with no guest speakers. The [Spring 2027 syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) and dated session plan are available; assessment policies remain pending.
 
-The combined deck contains 596 slides. Read the [combined deck](Marketing_Analytics_Lectures.pdf), the [session plan](SESSION_PLAN.md), or a session below. Each PDF has editable LaTeX and a complete Markdown companion with projected text, code, equations, figure descriptions, and substantive presenter notes.
+The combined deck contains 598 slides. Read the [combined deck](Marketing_Analytics_Lectures.pdf), the [session plan](SESSION_PLAN.md), or a session below. Each PDF has editable LaTeX and a complete Markdown companion with projected text, code, equations, figure descriptions, and substantive presenter notes.
 
 ## Session Decks
 
@@ -4001,6 +4015,8 @@ The combined deck contains 596 slides. Read the [combined deck](Marketing_Analyt
 | 15 | Integrated Decisions and Final Presentations | [Slides](S15_Integrated_Decisions_and_Final_Presentations.pdf) | [Companion](S15_Integrated_Decisions_and_Final_Presentations.md) | [Source](S15_Integrated_Decisions_and_Final_Presentations.tex) |
 
 ## Related Materials
+
+Sessions 9 and 14 connect inverse power (Andrews, 1989) to the electricity case and to harm detection after heterogeneity adjustment. Two further slides examine human claims and residual profits after workers and suppliers are paid. Five existing slides emphasize the consequences of weak sensitivity, preserve the pooled and subgroup units, and distinguish controls from the synthetic pooling example. Full explanations and Python remain in M6 §§6.33–6.34, 6.46 and the linked example folders.
 
 - [Full lecture notes](../06_Lecture_Notes/README.md), including complete code for empirical examples.
 - [Small runnable session calculations](../03_Data_and_Code/Lecture_Examples/session_examples.py) and [executed results](../03_Data_and_Code/Lecture_Examples/session_calculations.json).
@@ -4831,7 +4847,9 @@ The [2018–2026 collection](../01_Resources/51_Modern_Power_and_Harm_Bounds/REA
 
 ## Categorical Reassurance and Research Responsibility
 
-M6 §6.49, M8 §§8.31–8.31.1, and M9 §9.83 identify the HBS no-increase assertion as statistically unsupported and misleading. The critique separately addresses the paper's affordability interpretation, residual attribution, and direct-test significance convention. The [claim guide](../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md) connects the documented errors to a reasoned obligation to correct them.
+M6 §§6.33–6.34, M8 §§8.31–8.31.1, and M9 §9.83 use inverse power (Andrews, 1989) to assess the weak sensitivity behind the HBS no-increase assurance. M6 §6.46.4 connects information limits to controls and hierarchical pooling in pricing investigations. The [claim guide](../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md) connects the unsupported interpretations to a reasoned obligation to correct them.
+
+M9 §§9.83.1–9.83.4 compare direct human claims with corporate losses whose importance depends on the people affected. A fixed-payment example holds wages, supplier payments, operations, and financing commitments constant while residual returns fall. One editable TikZ diagram, two Session 14 slides, and an [optional argument exercise](../07_Labs/Philosophical_Arguments/README.md#consumer-harm-and-residual-profit) connect the accounting comparison to reasonable rejection, unequal burdens, and proportionate inquiry. The argument draws on the existing corporate-standing and stakeholder readings.
 
 ## Data Artifacts, Responsibility, and Independent Scrutiny
 
@@ -5397,7 +5415,7 @@ The total is 2,550 scheduled minutes (42.5 hours), including 150 minutes of brea
 
 **Python and Evidence:** Reproduce experiment calculations and specify purchase, return, and cancellation outcomes. Compare customer-row and store-mean tests under a known zero effect. Calculate prompt effects on additive and proportional-failure scales.
 
-**Application:** Compare fixed and adaptive research designs, treatment effects, AI-generated proposals, and customer outcomes. Interpret the information-by-feedback interaction at a fixed model version. Store assignment, shared shocks, false positives, and Monte Carlo uncertainty. A workflow comparison changes the opportunity to execute, revise, and verify. Statistical detection versus profit, table-based power, and unsupported mechanism interpretations. Inverse power (Andrews, 1989) and nuisance-parameter sensitivity. Compare observationally equivalent price models and specify the randomized cells that distinguish them.
+**Application:** Compare fixed and adaptive research designs, treatment effects, AI-generated proposals, and customer outcomes. Interpret the information-by-feedback interaction at a fixed model version. Store assignment, shared shocks, false positives, and Monte Carlo uncertainty. A workflow comparison changes the opportunity to execute, revise, and verify. Statistical detection versus profit, table-based power, and unsupported mechanism interpretations. Inverse power (Andrews, 1989), specified harmful alternatives, and the information required before interpreting nonrejection as reassurance. Compare observationally equivalent price models and specify the randomized cells that distinguish them.
 
 **Ethics and Regulation:** Defensible treatment designs and informed customer choice; meaningful harms left unresolved by a weak test.
 
@@ -5507,7 +5525,7 @@ The total is 2,550 scheduled minutes (42.5 hours), including 150 minutes of brea
 
 **Python and Evidence:** Compare synthetic pricing objectives and signal accuracy, then evaluate customer incidence and renewal. Use the optional Digital Usage lab for the complete geographic analysis. Explain the scope of a joint advertising test and the further evidence needed for welfare. Calculate the hypothetical break-even loss for additional review.
 
-**Application:** Evaluate customer outcomes, public claims, and institutional duties through Kantian, Confucian, and Scanlonian arguments. Compare stakeholder reasons and opportunities to contest evidence. Personalized pricing, demand completions, mobile targeting (Dubé et al., 2017), and antitrust proof with Scanlonian reasons. Compare rational acceptance with reasonable rejection across pricing and infrastructure reassurance, holding factual estimates fixed. Test definitions, counterfactual premises, welfare valuations, and the strongest reply to an electricity or pricing criticism. Examine the worth of the objective, empirical representation, and Kantian limits alongside practical justification. Assess the ontological spectrum and critiques of empiricism through a selected case; extended source comparisons remain optional practice. Evaluate the HBS overstatement by reconstructing Table 4 uncertainty and a justified harm threshold.
+**Application:** Evaluate customer outcomes, public claims, and institutional duties through Kantian, Confucian, and Scanlonian arguments. Compare stakeholder reasons and opportunities to contest evidence. Personalized pricing, demand completions, mobile targeting (Dubé et al., 2017), and antitrust proof with Scanlonian reasons. Compare rational acceptance with reasonable rejection across pricing and infrastructure reassurance, holding factual estimates fixed. Test definitions, counterfactual premises, welfare valuations, and the strongest reply to an electricity or pricing criticism. Examine the worth of the objective, empirical representation, and Kantian limits alongside practical justification. Assess the ontological spectrum and critiques of empiricism through a selected case; extended source comparisons remain optional practice. Evaluate the HBS overstatement using inverse power and a justified harm threshold; connect weak detection to controls and pooling in pricing investigations. Compare human burdens with residual shareholder returns under fixed payments and operations.
 
 **Ethics and Regulation:** Kantian and Confucian conduct; Scanlonian reasons and reasonable rejection; stakeholder standing, public voice, and truthful claims.
 
@@ -7705,7 +7723,7 @@ if __name__ == "__main__":
 
 \noindent A public authority deciding whether to approve a data-center connection must determine who bears its costs, which risks remain unresolved, and which safeguards protect affected households. A research result can influence that decision through its public interpretation. Calling an uncertain effect harmless can weaken the case for financial guarantees, transparent cost allocation, or subsequent review. These are potential consequences of misleading reassurance; attributing an actual approval or household loss to this paper would require evidence connecting the communication to the decision and its outcomes.
 
-The HBS Working Knowledge coverage supplies an example of overstatement by attributing no consumer electricity-cost increase to four large developers [(Kost, 2026)](https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple). Table 4 reports an uncertain positive coefficient for those firms and a direct developer-difference test with $p=0.101$ [(Rana et al., 2026)](../../01_Resources/41_Statistical_Claims_and_Decisions/RanaKapsNetessine_WorkingPaper2026.pdf). Nonrejection alone supplies no substantive conclusion of harmlessness. The article acknowledges future uncertainty, while its categorical historical claim still exceeds the reported evidence. The bounds and missing-premise exercise in §8.31.1 identify the inferential failure precisely.
+The HBS Working Knowledge coverage supplies an example of overstatement by attributing no consumer electricity-cost increase to four large developers [(Kost, 2026)](https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple). Table 4 reports an uncertain positive coefficient for those firms [(Rana et al., 2026)](../../01_Resources/41_Statistical_Claims_and_Decisions/RanaKapsNetessine_WorkingPaper2026.pdf). Inverse power shows that the reported precision requires a positive slope of 0.448 dollars/MWh per exposure percentage point for 80% detection under the fixed Gaussian approximation (Andrews, 1989; §6.34). Weak evidence against zero leaves smaller positive effects difficult to detect. The article's categorical historical reassurance gives that uncertainty an economic meaning it does not support. Its acknowledgment of future uncertainty leaves the historical inference unsupported. The bounds and missing-premise exercise in §8.31.1 identify the failure precisely.
 
 ### 9.26.1 What Exists in the Analysis and What the Claim Requires
 
@@ -9852,13 +9870,65 @@ The corresponding strongest reply is that economic analysis can reveal shortages
 
 \noindent A household asked to accept an infrastructure commitment is entitled to reasons addressing the burden it may bear. A researcher or institution that offers a categorical assurance assumes an obligation to support that assurance. In the electricity case, the reported subgroup estimate leaves positive price effects unresolved, while the public interpretation presents an absence of consumer cost increases. The inferential failure is established by comparing the claim with the reported uncertainty. Under a principle requiring consequential assurances to be justified to those exposed, publishing that reassurance is ethically objectionable.
 
-The [HBS claim](https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple) and the paper's own affordability interpretation require separate accountability (Kost, 2026; Rana et al., 2026). The public categorical denial suppresses the uncertainty that remains in the subgroup estimate. The paper's move from an average price effect to a judgment about affordability leaves household incidence and acceptable burdens unestablished. Its attribution of the residual price growth to named causes adds an unsupported causal interpretation. Sections 8.31–8.31.1 identify these errors directly. The numerical comparisons in §§6.47–6.51 show which specified price increases remain unresolved.
+The [HBS claim](https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple) and the paper's own affordability interpretation require separate accountability (Kost, 2026; Rana et al., 2026). The central inferential failure is the conversion of weak evidence into reassurance about economic harm. Inverse power makes the information limit explicit: the four-developer slope needs a departure of 0.314 for 50% power and 0.448 for 80% power, in dollars/MWh per exposure point under the stated approximation (Andrews, 1989; §6.34). The realized positive upper bound separately shows that positive price effects remain unresolved. The paper's move from an average price effect to a judgment about affordability also leaves household incidence and acceptable burdens unestablished. Sections 8.31–8.31.1 connect these failures to the public claim; §§6.47–6.51 provide the supplementary margin comparisons.
 
 A Scanlonian argument compares a principle permitting this reassurance with a feasible principle requiring a supported, bounded statement (Scanlon, 1998, chapter 5). Residents can reasonably object to being asked to accept an unresolved exposure on the authority of a stronger scientific claim than the evidence warrants. The institution can communicate the estimate, disclose the remaining cost range, and identify a proportionate inquiry. Those alternatives preserve the contribution of the research while avoiding unsupported certainty. A desire to attract attention, simplify a message, or promote development supplies no adequate answer to the resident's objection.
+
+The same obligation applies when an investigation of possible price gouging adds controls for consumer heterogeneity. If adjustment leaves little information about a consequential charge, nonrejection supplies no justification for treating the complaint as disproved. If pooling narrows intervals while lowering detection for an exposed subgroup, an average precision criterion leaves that group's reasons unanswered (§6.46.4). A reasonable evidentiary principle requires a justified model and an explicit assessment of what the resulting procedure can detect. Consumers can object to a rule that demands increasingly difficult proof of their losses while allowing firms to obtain reassurance from the resulting uncertainty. The justification for further records or a reversible safeguard depends on its burdens and alternatives; factual allegations still require supporting evidence (Scanlon, 1998, chapter 5).
 
 This argument locates the ethical failure in the communication and its justification. It does not require proof that the unmeasured harm occurred. Requiring residents to establish a final causal loss before challenging unsupported reassurance would reverse the burden of substantiating the published assertion. A request for billing records, prospective monitoring, or a reversible cost guarantee can require a different evidentiary standard from a final penalty. The costs of each response still require comparison, but uncertainty gives the institution no entitlement to declare an exposed group unharmed.
 
 Kantian respect for persons requires preserving their capacity to judge the reasons offered for a decision (Kant, 1785, second section). Presenting an unresolved burden as absent deprives the public statement of a premise essential to that judgment. Institutional authority magnifies the responsibility to communicate the premise accurately. The justified remedy is to correct the categorical statement, revise the unsupported affordability and residual-attribution interpretations, and state the remaining empirical questions. Findings of deliberate deception or a particular downstream injury would require further evidence; the demonstrated interpretive errors already warrant correction.
+
+### 9.83.1 Human Burdens and Corporate Losses
+
+\noindent An investigator deciding whether to seek records, require a cost guarantee, or close a pricing complaint must identify whose interests each response affects. A consumer can experience deprivation, dependence, anxiety, and a loss of control over essential expenditure. Those burdens attach to a person whose life can go worse. A corporation's lower profit records a change in an institutional and financial position. Its moral significance requires an account of the interests affected by that change. Giving the two quantities the common label *harm* leaves this difference unexplained.
+
+Moral agency concerns responsibility for choices; moral patiency concerns being owed protection for one's own sake. A corporation's capacity to make decisions and bear duties supplies no automatic equivalence with a person's capacity to suffer or pursue a life. The distinction supports a stronger basis for protecting people against serious injury than for preserving an organization's profitability as an end in itself (Hess, 2013; Kelley, 2025). Human interests also include judgment, consent, and the ability to demand reasons, so the argument extends beyond experienced pain. These distinctions bear on the justification of an evidentiary rule. An accounting category alone cannot settle that rule.
+
+Corporate protections can have a derivative justification. Rights attached to an organization may protect the interests of people who rely on it (Pasternak, 2017, §§II–III). The investigator should therefore ask which people face which losses, how serious those losses are, and whether another response can avoid them. A corporation can invoke employees, suppliers, or customers only through a supported account of how the proposed action reaches them. The existence of those stakeholders does not establish that every reduction in profit injures them.
+
+\Needspace{12\baselineskip}
+
+### 9.83.2 Residual Profit After Workers and Suppliers Are Paid
+
+\noindent Consider a price reduction that returns part of a firm's residual earnings to consumers. For one accounting period, write
+
+$$\pi=R-W-V-O,$$
+
+where $\pi$ is profit, $R$ is revenue, $W$ is wage expense, $V$ is expense for purchased inputs and services, and $O$ collects the remaining recognized expenses. All quantities are dollars for the same period, with no item counted twice. Profit is the residual after these expenses. Expense recognition alone need not establish cash payment, so the comparison specifies payment separately.
+
+\begin{assumption}[Fixed Payments and Operations]\label{ass:residual-profit}
+All wage, supplier, and other obligations are paid when due. A price reduction leaves quantities, quality, employment, service reliability, and the expense amounts $W$, $V$, and $O$ unchanged over the comparison period. The firm meets its financing and liquidity commitments. The reduction in residual profit falls on a small group of wealthy, diversified shareholders and does not threaten their basic needs or important life plans. Effects on later investment and other periods are held outside this comparison.
+\end{assumption}
+
+Under Assumption \ref{ass:residual-profit}, the profit change is $\Delta\pi=\Delta R$. With quantities fixed, consumers retain $-\Delta R$ dollars when revenue falls. Workers and vendors receive the same payments under both policies. Counting the shareholders' lower residual and an additional hypothetical loss to those already-paid parties would introduce a consequence that the assumed comparison does not contain. Payment establishes performance of the specified financial obligations; whether employment conditions or the original contracts are fair remains a separate question.
+
+The shareholders still have interests as people. Their objection here concerns a reduction in surplus returns, while a consumer's objection can concern an essential payment, dependence on a seller, or an avoidable restriction on choice. Equal dollar changes need not create equally strong complaints. A wealthy shareholder's modest loss of discretionary income supplies a weak reason for exposing a financially constrained customer to a serious burden. The shareholder's position requires justification through the importance of the affected interest and any relevant entitlement. A prior expectation of continued revenue does not by itself establish a moral entitlement to preserve a harmful practice.
+
+A small number of shareholders does not make their losses morally meaningless. Contractualist reasoning compares the reasons of individual people, including people in a minority; headcount alone supplies no criterion for dismissing a claim (Scanlon, 1998, chapter 5). The force of the present comparison comes from the mild shareholder burden, the serious consumer burden, and the availability of an alternative that preserves the firm's payments and operations. If a policy threatens an employee's livelihood, a small owner's subsistence, or an essential service, the affected person's stronger complaint changes the comparison. Those consequences require evidence and a revised account of who bears the loss.
+
+### 9.83.3 Principles for Error When Human Interests Are Unequal
+
+\noindent Compare two principles for investigating a credible consumer complaint. One permits continued exposure and public reassurance until consumers produce a precisely identified harmful effect after an extensive adjustment for heterogeneity. The other requires a justified model, an assessment of sensitivity to consequential harms, and proportionate inquiry or reversible protection when serious exposure remains unresolved. Both principles permit accurate statements of uncertainty. They differ in who must bear that uncertainty and what support is required before the complaint is closed.
+
+The consumer's objection to the first principle concerns the possible burden, the inability to obtain decisive evidence, and the loss of a meaningful opportunity to contest the practice. Under Assumption \ref{ass:residual-profit}, the strongest shareholder objection to a limited protective response concerns forgone surplus returns. A principle requiring consumers to accept a serious avoidable burden merely to preserve those returns can reasonably be rejected. The comparison gives the consumer's reasons priority without treating the firm's revenue objective as a separate person with an additional complaint. It also prevents the same financial interest from being counted once as harm to the firm and again as harm to its owners.
+
+The statistical analysis informs the factual premises. Inverse power asks whether the procedure could detect a specified harmful alternative (Andrews, 1989; §6.34). An increase in missed-harm probability becomes morally important through the people left exposed and the available response. A lower false-flag rate can benefit shareholders while imposing a more consequential burden on consumers if the decision rule withholds protection whenever evidence is weak. The pooling example in §6.46 supplies a constructed case with both error rates reported. Its average estimation improvement does not answer whose complaint against the decision rule is stronger.
+
+The appropriate evidentiary standard depends on the action. A confidential records request, a prospective guarantee, a public factual allegation, and a final sanction impose different burdens. Credible evidence of serious exposure can justify the first two before it justifies the latter two. Reasons for truthful communication and fair treatment remain relevant even when a firm's financial loss would be modest. The moral priority of protecting people does not turn an uncertain proposition into an established fact. It changes the justification required for waiting, investigating, or protecting while uncertainty remains.
+
+![Human burdens supply direct claims for protection. A corporate loss requires identifying the people and interests it affects. When payments and operations remain fixed, lower residual profit falls on shareholders. Compare the severity and legitimacy of each person's objection and feasible alternatives before choosing a response.](../figures/M09_human_burdens_and_corporate_losses.png)
+
+### 9.83.4 Applying the Argument to Electricity and Pricing
+
+\noindent In the electricity case, weak sensitivity leaves specified positive price effects unresolved. Residents can reasonably ask why that uncertainty should support reassurance rather than a request for cost-allocation records, monitoring, or a developer guarantee. A developer's objection based on lower residual profit needs the incidence analysis in §9.83.2. A university's concern about embarrassment from correcting an overstated claim likewise needs a reason stronger than preserving institutional prestige. Accurate correction protects the public's ability to judge the evidence and the institution's legitimate role in supplying it. The specific cost and feasibility of a safeguard remain part of the decision.
+
+In a pricing investigation, extensive controls may leave little variation identifying the proposed charge, while hierarchical pooling may weaken detection of a harmed subgroup under the selected rule (§6.46.4). Treating the resulting inconclusiveness as grounds for dismissal privileges the firm's continued receipts over a consumer's unresolved exposure. The investigator ought to justify the adjustment, disclose the information limit, identify who receives the residual profit, and evaluate a feasible response. These steps preserve careful empirical reasoning while making its institutional consequences answerable to the people affected.
+
+A serious objection holds that corporate agency itself can ground moral consideration (Silver, 2019). Even granting that view, it supplies no general priority for preserving profit over preventing grave burdens to people. A claimed protection still needs a reason addressed to those who would bear its costs. Corporate continuity can be valuable because it sustains cooperation, employment, services, and legitimate expectations. Under the fixed-payment comparison, those functions continue. The remaining defense concerns surplus returns, whose preservation alone cannot justify exposing a person to serious avoidable harm.
+
+**Discussion.** State the strongest individual complaint under each proposed principle. Identify whether a claimed corporate loss reaches wages, supplier payments, essential services, or only residual returns. Explain what evidence would change that classification. Then defend a response to the unresolved harm, distinguishing the reasons to investigate from the evidence required to assert that wrongdoing occurred.
 
 ## 9.84 Misleading Research, Replication, and Correction
 
@@ -15607,6 +15677,8 @@ python3 03_Data_and_Code/Statistical_Inference/build_logic_figures.py
 
 Run from the repository root with the existing NumPy, pandas, and SciPy environment. `andrews_inverse_power.py` uses the inverse-power approach (Andrews, 1989) to invert noncentral chi-squared power at fixed covariance. It exports scalar thresholds, assumed precision scenarios, and an explicitly synthetic two-outcome comparison. Full code is in M6 §6.34. `logical_counterexamples.py` uses exact rational arithmetic to construct historical agreement with future divergence and cost-ratio counterexamples; full code is in M9 §9.27. Its outputs are synthetic, with no utility observations. The figure builder maps those tables into two editable Illinois-color TikZ sources. See the [argument assessment](../../01_Resources/41_Statistical_Claims_and_Decisions/ARGUMENT_ASSESSMENT.md).
 
+For the electricity case, read the inverse-power thresholds together with `data_center_power.csv` and `data_center_estimates.csv`. The first gives departures needed for specified detection probabilities, the second evaluates specified price increases, and the third retains realized intervals and upper bounds. The pooled $2/MWh comparison has 47.2% power; the four-owner slope separately needs 0.448 dollars/MWh per exposure point for 80% power. M6 §6.46.4 connects these information requirements to the [pricing and pooling example](../Heterogeneity_and_Consumer_Protection/README.md). A wider standard error, subgroup shrinkage, and a changed estimand require distinct diagnoses.
+
 ## Institutional Exposure and Household Costs
 
 Run `python3 03_Data_and_Code/Statistical_Inference/institutional_exposure.py`, then `python3 03_Data_and_Code/Statistical_Inference/build_logic_figures.py`. The first program creates four synthetic CSV tables covering matched price/bill denominators, operating additions and cancelled-project costs, a weighted two-period comparison, and annual cost recovery. Full source appears in M6 §6.35. The four-dollar comparison gap and eight-dollar unprotected recovery example follow imposed inputs; neither estimates an actual utility effect. Read the [institutional assessment](../../01_Resources/41_Statistical_Claims_and_Decisions/INSTITUTIONAL_ASSESSMENT.md) for project states, source dates, and the additional records needed to evaluate the paper.
@@ -15828,11 +15900,12 @@ Use the [electricity paper and companion](../../01_Resources/41_Statistical_Clai
 Assess the unsupported categorical HBS reassurance [(Kost, 2026)](https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple) using M8 §8.31.1 and the [public-communication guide](../../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md). The central question is when the label “statistically insignificant” supplies no substantive conclusion about harm.
 
 1. Record the exact reassurance, speaker, date, population, and period. Locate the future-price qualification and explain whether it resolves the historical claim.
-2. Reconstruct Table 4's four-developer interval with `data_center_claims.py`. State its units and explain why a positive estimate with this uncertainty supports neither categorical harmlessness nor proof of harm. Use the direct equality test to assess the developer contrast.
-3. Supply the missing premise for a small-harm claim: a justified threshold, adequate precision, and a research design that measures the relevant burden. Explain why a precise estimate near zero and an imprecise estimate can both be insignificant while supporting different decisions. Distinguish a test's size, power against a specified alternative, and its realized p-value.
+2. Run `andrews_inverse_power.py` and reconstruct Table 4's four-developer interval with `data_center_claims.py`. Explain the subgroup's 0.314 and 0.448 detection thresholds for 50% and 80% power, preserving dollars/MWh per exposure-point units. Distinguish those thresholds from its realized one-sided upper bound of 0.421.
+3. For the separate pooled reference comparison, use `data_center_claims.py` to explain why a true $2/MWh increase produces nonrejection in 52.8% of repeated samples under the fixed Gaussian approximation. Supply the missing premise for a small-harm claim: a justified threshold, adequate precision, and a design measuring the relevant burden. Explain why weak information cannot substantiate categorical reassurance, and why the calculation does not establish which effect actually occurred.
 4. Compare the HBS interpretation with the other two linked readings. Separate headline, body, and qualifications. Identify which wording preserves the distinction between nonrejection and absence, and justify any criticism using the original table.
 5. Write a replacement statement that preserves the estimate, uncertainty, and scope. A supported starting point is: “The reported four-developer estimate is positive and imprecise; the analysis leaves positive price effects unresolved.” Explain the remaining distinction between average residential prices and household bills.
 6. State a principle for university research communication and a household's strongest reasonable objection to it. Answer: “What justification does a university owe residents before using its authority to reassure them about costs that its evidence leaves unresolved?” Explain what the institution ought to disclose or correct and why that response addresses the objection.
+7. Apply the same argument to an investigation of possible price gouging (§6.46.4). Separate loss of precision after controls, a changed estimand after conditioning on a response to pricing, and subgroup shrinkage under the posterior rule. For each, identify the proposed harm, justify the adjustment, and explain what detection or bound would support dismissing the complaint. Use the existing pooling example to compare harmed-group detection and actual false-flag rates; identify why its results are synthetic.
 
 A corporate dissemination claim requires a specific verified corporate statement. Distinguish the harm a misleading inference could cause from observed consequences established by evidence of the communication's use.
 
@@ -15972,6 +16045,8 @@ The [programs](../../03_Data_and_Code/Statistical_Inference/README.md) reproduce
 ## Logical Arguments and Inverse Power
 
 The [argument record](ARGUMENT_ASSESSMENT.md) connects the paper's claims to missing premises, counterexamples, and narrower supported conclusions. M9 §9.27 develops validity, soundness, quantifiers, extrapolation, and authority. M6 §6.34 implements [the inverse-power approach (Andrews, 1989)](https://doi.org/10.2307/1913623), with scalar thresholds and a synthetic joint-test example. Complete Python, aggregate outputs, and two editable TikZ figures accompany the notes.
+
+The main electricity comparison asks whether the test could detect a consequential increase before interpreting nonrejection as reassurance. At the pooled reference exposure, a true $2/MWh increase produces nonrejection in 52.8% of repetitions under the fixed Gaussian approximation. The four-developer slope has separate 50% and 80% detection thresholds of 0.314 and 0.448 dollars/MWh per exposure point. M8 §8.31.1 applies those information limits to the categorical HBS claim. M6 §6.46.4 connects the same question to controls and pooling in pricing investigations, distinguishing lost precision, a changed estimand, and subgroup shrinkage. Adjustment can change precision in either direction [(Freedman, 2008)](https://stat-www.berkeley.edu/~census/neyregr.pdf); its causal role must be justified before interpreting the result (Cinelli et al., 2024).
 
 ## Institutional Exposure and Household Bills
 
@@ -16277,6 +16352,10 @@ The [supplemental catalog](catalog.json) contains 12 records. Four PDFs are save
 
 The remaining eight records were assessed through primary publisher or author abstracts. The institutional epistemic-justice article was unavailable in full text (Anderson, 2012). The catalog states the extent read for each source. Summaries omit full arguments, objections, bibliographies, and source formatting. No annotation represents an unread full text as reviewed.
 
+## Human Burdens and Residual Returns
+
+[M9 §§9.83.1–9.83.4](../../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9831-human-burdens-and-corporate-losses) compares principles for investigating unresolved consumer harm. Direct human claims, corporate agency, and derivative protections remain distinct. The fixed-payment example separates lower residual profit from worker and supplier losses and asks whose reasons can justify waiting for more precise evidence. The [corporate-standing readings](../../45_Data_Truth_and_Norms/06_Corporate_Standing/README.md) supply supporting arguments and a substantive objection.
+
 ---
 
 ## Source: 07_Labs/Philosophical_Arguments/README.md
@@ -16437,6 +16516,10 @@ For engagement or restricted data, identify the person's purpose or the relevant
 
 A successful argument identifies a consequential omission and supports it. A list of philosophical names, an accusation about motives, or the assertion that every abstraction is defective leaves the argument incomplete.
 
+## Consumer Harm and Residual Profit
+
+Read M9 §§9.83.1–9.83.4. Suppose a limited protective response reduces the surplus returns of a few wealthy, diversified shareholders while wages, vendor payments, quantities, and operations remain fixed. Explain the accounting identity and identify the strongest individual objection to protection and to inaction. Defend the priority you assign to serious consumer burdens. Then change one condition so that an employee's livelihood or an essential service is threatened, and explain how the affected person's complaint changes the comparison. Distinguish a request for records, a reversible safeguard, a factual accusation, and a final sanction. Tie the evidentiary problem to inverse power in §6.34 and to heterogeneity adjustment in §6.46.4.
+
 ---
 
 ## Source: 01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md
@@ -16449,18 +16532,19 @@ A research finding can influence policy through the public interpretation attach
 
 The categorical no-increase claim in [HBS Working Knowledge](https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple) is statistically unsupported and misleading (Kost, 2026). M8 §8.31 preserves two short excerpts and their context. A warning about future prices cannot establish the historical absence asserted for the developer subgroup.
 
-The inference fails on the paper's own numbers. Table 4, column 4 uses 627 observations from 41 treated utilities and reports a coefficient of 0.158 with clustered SE 0.160. The units are USD/MWh of average residential price per percentage point of capacity exposure. Under the fixed Gaussian approximation, the 95% interval is [-0.156, 0.472] and the one-sided 95% upper bound is 0.421. The [retained price comparisons](../../03_Data_and_Code/Modern_Power/README.md) fail to exclude the illustrative positive margins. None establishes a categorical absence of a price effect.
+The inference fails on the paper's own numbers. Table 4, column 4 uses 627 observations from 41 treated utilities and reports a coefficient of 0.158 with clustered SE 0.160. The units are USD/MWh of average residential price per percentage point of capacity exposure. Under the fixed Gaussian approximation, inverse power requires a departure of 0.314 for 50% detection and 0.448 for 80% detection (Andrews, 1989; M6 §6.34). Weak sensitivity leaves consequential alternatives unresolved. The realized 95% interval is [-0.156, 0.472] and the one-sided 95% upper bound is 0.421. The [retained price comparisons](../../03_Data_and_Code/Modern_Power/README.md) fail to exclude the illustrative positive margins. None establishes a categorical absence of a price effect.
 
 | Claim or Reporting Choice | Evidence | Demonstrated Defect |
 | --- | --- | --- |
 | Categorical absence for the four-developer group in public coverage | Positive estimate and substantial uncertainty in Table 4 | A zero-null nonrejection is presented as an absence of an increase |
 | Affordability reassurance in the paper's abstract | Average price outcome and a reference effect equal to 4% of observed price growth | The ratio supplies neither a household-harm tolerance nor household incidence |
 | Page 3 attribution of 96% of the rise to inflation, fuel, and grid costs | Subtraction of the estimated data-center share | An arithmetic residual does not identify the named causes |
-| Developer contrast described as marginally significant on p. 26 | Direct Wald p=0.101; table convention p<0.10 | The reported test does not meet the displayed significance convention |
 
 The [unchanged paper](RanaKapsNetessine_WorkingPaper2026.pdf) contains positive overall findings and uses cautious detection language for the subgroup in some passages (Rana et al., 2026). The criticism identifies the stronger interpretations and the public categorical claim. It does not attribute every phrase in the article to the paper's authors.
 
 M9 §9.83 defends a normative conclusion: an institution ought to correct a consequential assurance whose evidentiary premise fails. The critic does not have to establish a realized loss before identifying that failure. The case establishes errors in interpretation and a reasoned objection to issuing the assurance. It establishes no finding of deliberate deception, coordinated corporate dissemination, or a specific injury caused by the article.
+
+M9 §§9.83.1–9.83.4 compare serious personal burdens with corporate losses through the people who bear them. Under the stated fixed-payment comparison, workers and vendors remain paid while a limited protective response reduces wealthy shareholders' residual returns. The principle governing uncertainty requires justification to each affected person. Lower detection after a justified heterogeneity adjustment can motivate further inquiry; it supplies no automatic reason to dismiss an unresolved consumer complaint.
 
 ## Compare Public Interpretations
 
@@ -19469,6 +19553,8 @@ The [results guide](results/README.md) identifies each table and denominator. [V
 
 ## Precision and Missed Harm
 
+M6 §6.46.4 connects this example to [inverse power and the electricity case](../Statistical_Inference/README.md#inverse-power-and-logical-counterexamples). A pricing investigation should identify whether controls reduce precision, condition away part of a total effect, or impose pooling that changes subgroup detection under the selected rule. The scalar inverse-power calculation holds frequentist test size fixed; the pooling example's actual false-flag rate changes with the posterior rule. Both comparisons expose why weak detection alone cannot justify reassuring consumers that the proposed harm is absent.
+
 Run `python3 03_Data_and_Code/Heterogeneity_and_Consumer_Protection/harm_elasticity.py` for the separate synthetic example in M6 §6.46. Partial pooling narrows posterior standard deviation from 1 to 0.5345 and lowers population-average MSE from 1 to 0.2857, while detection of the harmed group falls from 63.88% to 14.07% under a fixed one-sided posterior-credibility rule. Actual false-flag rates fall from 5% to 0.1045%. The harmed subgroup's MSE increases to 2.1224.
 
 This is a precision comparison, with a population that includes ten percent harmed groups and a normal working prior. It is not bias reduction within the harmed group or an empirical harm finding in the retail data. The positive precision elasticity is 0.3999 at the pooled endpoint. Matching the actual false-positive rates recovers the same detection because the score transformation preserves information. These checks identify the joint role of pooling and the institutional decision rule.
@@ -19986,6 +20072,10 @@ The [catalog](../catalog.json) records versions, access scope, and local origina
 State the circumstance, action, and end before judging a data practice. Evaluate universalization and respect for humanity separately from reasonable rejection (Kant, 1785, 4:400n, 4:421–429; Scanlon, 1998, chapter 5). Relevant source readings are already held in [Marketing Dialectics](../../15_Marketing_Dialectics/README.md). A hypothetical maxim supplies a philosophical comparison; attributing an actual purpose requires evidence about the actor's choices.
 
 Responsibility for creation, access, assertion, and repair is the course's application of these philosophical arguments. The creation of an artifact does not by itself prove moral fault, and an NDA does not by itself prove suppression. The material specifies the further premises and evidence required.
+
+## Consumer Protection and Residual Profit
+
+[M9 §§9.83.1–9.83.4](../../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9831-human-burdens-and-corporate-losses) applies these distinctions to evidence standards. The hypothetical comparison holds wages, supplier payments, and operations fixed; lower residual profit falls on wealthy, diversified shareholders. The argument compares their actual individual claims with serious consumer burdens. Shareholder count alone does not determine moral weight. The institution must establish any further consequences for workers, suppliers, or services before invoking them.
 
 ---
 

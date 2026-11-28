@@ -6,18 +6,19 @@ A research finding can influence policy through the public interpretation attach
 
 The categorical no-increase claim in [HBS Working Knowledge](https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple) is statistically unsupported and misleading (Kost, 2026). M8 §8.31 preserves two short excerpts and their context. A warning about future prices cannot establish the historical absence asserted for the developer subgroup.
 
-The inference fails on the paper's own numbers. Table 4, column 4 uses 627 observations from 41 treated utilities and reports a coefficient of 0.158 with clustered SE 0.160. The units are USD/MWh of average residential price per percentage point of capacity exposure. Under the fixed Gaussian approximation, the 95% interval is [-0.156, 0.472] and the one-sided 95% upper bound is 0.421. The [retained price comparisons](../../03_Data_and_Code/Modern_Power/README.md) fail to exclude the illustrative positive margins. None establishes a categorical absence of a price effect.
+The inference fails on the paper's own numbers. Table 4, column 4 uses 627 observations from 41 treated utilities and reports a coefficient of 0.158 with clustered SE 0.160. The units are USD/MWh of average residential price per percentage point of capacity exposure. Under the fixed Gaussian approximation, inverse power requires a departure of 0.314 for 50% detection and 0.448 for 80% detection (Andrews, 1989; M6 §6.34). Weak sensitivity leaves consequential alternatives unresolved. The realized 95% interval is [-0.156, 0.472] and the one-sided 95% upper bound is 0.421. The [retained price comparisons](../../03_Data_and_Code/Modern_Power/README.md) fail to exclude the illustrative positive margins. None establishes a categorical absence of a price effect.
 
 | Claim or Reporting Choice | Evidence | Demonstrated Defect |
 | --- | --- | --- |
 | Categorical absence for the four-developer group in public coverage | Positive estimate and substantial uncertainty in Table 4 | A zero-null nonrejection is presented as an absence of an increase |
 | Affordability reassurance in the paper's abstract | Average price outcome and a reference effect equal to 4% of observed price growth | The ratio supplies neither a household-harm tolerance nor household incidence |
 | Page 3 attribution of 96% of the rise to inflation, fuel, and grid costs | Subtraction of the estimated data-center share | An arithmetic residual does not identify the named causes |
-| Developer contrast described as marginally significant on p. 26 | Direct Wald p=0.101; table convention p<0.10 | The reported test does not meet the displayed significance convention |
 
 The [unchanged paper](RanaKapsNetessine_WorkingPaper2026.pdf) contains positive overall findings and uses cautious detection language for the subgroup in some passages (Rana et al., 2026). The criticism identifies the stronger interpretations and the public categorical claim. It does not attribute every phrase in the article to the paper's authors.
 
 M9 §9.83 defends a normative conclusion: an institution ought to correct a consequential assurance whose evidentiary premise fails. The critic does not have to establish a realized loss before identifying that failure. The case establishes errors in interpretation and a reasoned objection to issuing the assurance. It establishes no finding of deliberate deception, coordinated corporate dissemination, or a specific injury caused by the article.
+
+M9 §§9.83.1–9.83.4 compare serious personal burdens with corporate losses through the people who bear them. Under the stated fixed-payment comparison, workers and vendors remain paid while a limited protective response reduces wealthy shareholders' residual returns. The principle governing uncertainty requires justification to each affected person. Lower detection after a justified heterogeneity adjustment can motivate further inquiry; it supplies no automatic reason to dismiss an unresolved consumer complaint.
 
 ## Compare Public Interpretations
 

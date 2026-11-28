@@ -1,7 +1,7 @@
 {
   "title": "Marketing Analytics",
   "author": "Nathan Yang",
-  "updated_on": "2026-11-27",
+  "updated_on": "2026-11-28",
   "status": "Spring 2027 meeting calendar; assessment and presentation requirements pending",
   "basis": "Course Explorer section A (CRN 77732) and the amended Senate 2026-2027 academic calendar; 15 Wednesday meetings excluding spring break",
   "guest_speakers": false,
@@ -605,7 +605,7 @@
       "companion": "S09_Experiments_and_Incremental_Value.md",
       "pdf": "S09_Experiments_and_Incremental_Value.pdf",
       "python_activity": "Reproduce experiment calculations and specify purchase, return, and cancellation outcomes. Compare customer-row and store-mean tests under a known zero effect. Calculate prompt effects on additive and proportional-failure scales. Compare naive and population-weighted pricing contrasts under unequal exposure. Compare exact normal error probabilities and expected loss under two opposing cost specifications.",
-      "application": "Compare fixed and adaptive research designs, treatment effects, AI-generated proposals, and customer outcomes. Interpret the information-by-feedback interaction at a fixed model version. Store assignment, shared shocks, false positives, and Monte Carlo uncertainty. A workflow comparison changes the opportunity to execute, revise, and verify. Statistical detection versus profit, table-based power, and unsupported mechanism interpretations. Inverse power (Andrews, 1989) and nuisance-parameter sensitivity. Compare observationally equivalent price models and specify the randomized cells that distinguish them. Compare Type I and Type II errors under explicit, asymmetric loss specifications.",
+      "application": "Compare fixed and adaptive research designs, treatment effects, AI-generated proposals, and customer outcomes. Interpret the information-by-feedback interaction at a fixed model version. Store assignment, shared shocks, false positives, and Monte Carlo uncertainty. A workflow comparison changes the opportunity to execute, revise, and verify. Statistical detection versus profit, table-based power, and unsupported mechanism interpretations. Inverse power (Andrews, 1989), specified harmful alternatives, and the information required before interpreting nonrejection as reassurance. Compare observationally equivalent price models and specify the randomized cells that distinguish them. Compare Type I and Type II errors under explicit, asymmetric loss specifications.",
       "ethics": "Defensible treatment designs and informed customer choice; meaningful harms left unresolved by a weak test. Compare the individual reasons for accepting experimental risk.",
       "timing": [
         {
@@ -976,12 +976,12 @@
       "modules": "M8, M9",
       "duration_minutes": 170,
       "type": "instruction and applied work",
-      "slides": 144,
+      "slides": 146,
       "companion": "S14_Generative_AI_Consumer_Choice_and_Regulation.md",
       "pdf": "S14_Generative_AI_Consumer_Choice_and_Regulation.pdf",
       "python_activity": "Compare synthetic pricing objectives and signal accuracy, then evaluate customer incidence and renewal. Use the optional Digital Usage lab for the complete geographic analysis. Explain the scope of a joint advertising test and the further evidence needed for welfare. Calculate the hypothetical break-even loss for additional review.",
-      "application": "Evaluate customer outcomes, public claims, and institutional duties through Kantian, Confucian, and Scanlonian arguments. Compare stakeholder reasons and opportunities to contest evidence. Personalized pricing, demand completions, Dubé mobile targeting, and antitrust proof with Scanlonian reasons. Compare rational acceptance with reasonable rejection across pricing and infrastructure reassurance, holding factual estimates fixed. Evaluate the HBS overstatement by reconstructing Table 4 uncertainty and a justified harm threshold. Compare engagement mechanisms and documented industry uses through authority to stop and reasonable alternatives. Examine market permission through compensation, constrained consent, agency, transaction costs, and unequal error burdens. Assess data artifacts, independent scrutiny, responsibility, and maxims using the replication and confidentiality cases. Assess authority, evidential warrant, reasonable objection, and correction.",
-      "ethics": "Kantian and Confucian conduct; Scanlonian reasons and reasonable rejection; stakeholder standing, public voice, and truthful claims. Reasonable rejection, pricing authority, antitrust evidence, and access to critical replication.; measurement quality, worthy objectives, and reasonableness across pricing and data-center claims Assess whether research under an NDA ought to exist, separating conduct, publication, and public reliance.; responsibility for source evidence and correction",
+      "application": "Evaluate customer outcomes, public claims, and institutional duties through Kantian, Confucian, and Scanlonian arguments. Compare stakeholder reasons and opportunities to contest evidence. Personalized pricing, demand completions, mobile targeting (Dubé et al., 2017), and antitrust proof with Scanlonian reasons. Compare rational acceptance with reasonable rejection across pricing and infrastructure reassurance, holding factual estimates fixed. Evaluate the HBS overstatement using inverse power and a justified harm threshold; connect weak detection to controls and pooling in pricing investigations. Compare engagement mechanisms and documented industry uses through authority to stop and reasonable alternatives. Examine market permission through compensation, constrained consent, agency, transaction costs, and unequal error burdens. Assess data artifacts, independent scrutiny, responsibility, and maxims using the replication and confidentiality cases. Assess authority, evidential warrant, reasonable objection, and correction. Compare human burdens with residual shareholder returns under fixed payments and operations.",
+      "ethics": "Kantian and Confucian conduct; Scanlonian reasons and reasonable rejection; stakeholder standing, public voice, and truthful claims. Pricing authority, antitrust evidence, and access to critical replication. Measurement quality, worthy objectives, and reasonableness across pricing and data-center claims. Whether research under an NDA ought to exist, separating conduct, publication, and public reliance. Responsibility for source evidence and correction; personal burdens and residual profit.",
       "timing": [
         {
           "start_minute": 0,

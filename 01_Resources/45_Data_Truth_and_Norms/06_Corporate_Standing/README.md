@@ -25,3 +25,7 @@ The [catalog](../catalog.json) records versions, access scope, and local origina
 State the circumstance, action, and end before judging a data practice. Evaluate universalization and respect for humanity separately from reasonable rejection (Kant, 1785, 4:400n, 4:421–429; Scanlon, 1998, chapter 5). Relevant source readings are already held in [Marketing Dialectics](../../15_Marketing_Dialectics/README.md). A hypothetical maxim supplies a philosophical comparison; attributing an actual purpose requires evidence about the actor's choices.
 
 Responsibility for creation, access, assertion, and repair is the course's application of these philosophical arguments. The creation of an artifact does not by itself prove moral fault, and an NDA does not by itself prove suppression. The material specifies the further premises and evidence required.
+
+## Consumer Protection and Residual Profit
+
+[M9 §§9.83.1–9.83.4](../../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9831-human-burdens-and-corporate-losses) applies these distinctions to evidence standards. The hypothetical comparison holds wages, supplier payments, and operations fixed; lower residual profit falls on wealthy, diversified shareholders. The argument compares their actual individual claims with serious consumer burdens. Shareholder count alone does not determine moral weight. The institution must establish any further consequences for workers, suppliers, or services before invoking them.

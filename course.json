@@ -3,7 +3,7 @@
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-11-27",
+  "updated_on": "2026-11-28",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -500,7 +500,7 @@
   "publication_note": "Course preparation repository. No public wiki deployed. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-11-27",
+    "updated_on": "2026-11-28",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -544,12 +544,12 @@
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-11-27-evidence-claims-and-decisions",
+    "revision": "2026-11-28-inverse-power-and-personal-burdens",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
-    "figures_count": 167,
-    "pages": 734,
+    "figures_count": 168,
+    "pages": 739,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -586,7 +586,7 @@
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
     "python_source_blocks": 137,
     "glossary": "06_Lecture_Notes/Glossary.md",
-    "glossary_terms": 283,
+    "glossary_terms": 284,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
     "evidence_governance": "03_Data_and_Code/Evidence_Governance/README.md"
   },
@@ -676,7 +676,7 @@
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
   "lectures": {
     "status": "available",
-    "updated_on": "2026-11-27",
+    "updated_on": "2026-11-28",
     "index": "05_Slides/README.md",
     "combined_pdf": "05_Slides/Marketing_Analytics_Lectures.pdf",
     "session_plan": "05_Slides/SESSION_PLAN.md",
@@ -685,7 +685,7 @@
     "author": "Nathan Yang",
     "meetings": 15,
     "minutes_per_meeting": 170,
-    "slides": 596,
+    "slides": 598,
     "art_direction": "05_Slides/ART_DIRECTION.md",
     "artwork_provenance": "05_Slides/assets/PROVENANCE.md",
     "calendar_status": "available; Spring 2027 dates verified against the official academic calendar and course listing",
@@ -773,16 +773,16 @@
     "resources": "01_Resources/15_Marketing_Dialectics/README.md",
     "catalog": "01_Resources/15_Marketing_Dialectics/catalog.json",
     "example": "03_Data_and_Code/Marketing_Dialectics/README.md",
-    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction",
+    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction; direct human claims, residual shareholder returns under fixed payments, and reasonable evidentiary principles for unequal burdens",
     "source_records": 41,
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 193,
-    "figures_count": 37,
-    "updated_on": "2026-11-27",
+    "pages": 197,
+    "figures_count": 38,
+    "updated_on": "2026-11-28",
     "glossary": "06_Lecture_Notes/Glossary.md",
-    "glossary_terms": 283,
+    "glossary_terms": 284,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters."
   },
   "ai_experimentation_pricing": {
@@ -1480,8 +1480,8 @@
     "scope": "Original synthetic experiments and decision examples; reported-table normal-approximation calculations; philosophical critique. No utility-panel replication, verified corporate X post, or established downstream harm.",
     "public_communication": "01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md",
     "related_philosophical_arguments": "philosophical_arguments",
-    "public_communication_updated_on": "2026-11-27",
-    "public_communication_focus": "Documented inferential and reporting errors in the paper and categorical HBS reassurance; a defended obligation to correct unsupported public claims, distinct from allegations about intent or realized injury.",
+    "public_communication_updated_on": "2026-11-28",
+    "public_communication_focus": "Inverse power and the failure to exclude consequential price increases; distinction between weak detection and economic reassurance, linked to controls and pooling in pricing investigations.",
     "public_communication_review": "01_Resources/41_Statistical_Claims_and_Decisions/HBS_REVIEW.md"
   },
   "logic_and_inverse_power": {
@@ -1507,7 +1507,15 @@
     "new_tests_passed": 8,
     "matching_python_blocks": 113,
     "fresh_result_exports": 5,
-    "fresh_figure_exports": 2
+    "fresh_figure_exports": 2,
+    "updated_on": "2026-11-28",
+    "teaching_focus": "Detection of specified harmful effects before interpreting nonrejection; pooled electricity and four-developer slope kept separate; controls, estimand changes, and pooling in pricing investigations.",
+    "cross_case_sections": [
+      "M6 §6.46.4",
+      "M8 §8.31.1",
+      "M9 §§9.26, 9.83–9.83.4"
+    ],
+    "philosophical_focus": "Direct human claims, derivative corporate protections, residual profit after workers and suppliers are paid, and reasonable rejection of error rules that impose serious consumer burdens to preserve surplus returns."
   },
   "institutional_exposure": {
     "implemented_on": "2026-11-26",

@@ -4,7 +4,7 @@ By Nathan Yang
 
 Fifteen session decks cover the eight core modules and Marketing Dialectics, with AI-assisted coding, recurring data cases, ethics, and regulation. Each meeting has a proposed 170-minute plan. The sequence has 13 instructional meetings and two provisional presentation meetings, with no guest speakers. The [Spring 2027 syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) and dated session plan are available; assessment policies remain pending.
 
-The combined deck contains 596 slides. Read the [combined deck](Marketing_Analytics_Lectures.pdf), the [session plan](SESSION_PLAN.md), or a session below. Each PDF has editable LaTeX and a complete Markdown companion with projected text, code, equations, figure descriptions, and substantive presenter notes.
+The combined deck contains 598 slides. Read the [combined deck](Marketing_Analytics_Lectures.pdf), the [session plan](SESSION_PLAN.md), or a session below. Each PDF has editable LaTeX and a complete Markdown companion with projected text, code, equations, figure descriptions, and substantive presenter notes.
 
 ## Session Decks
 
@@ -27,6 +27,8 @@ The combined deck contains 596 slides. Read the [combined deck](Marketing_Analyt
 | 15 | Integrated Decisions and Final Presentations | [Slides](S15_Integrated_Decisions_and_Final_Presentations.pdf) | [Companion](S15_Integrated_Decisions_and_Final_Presentations.md) | [Source](S15_Integrated_Decisions_and_Final_Presentations.tex) |
 
 ## Related Materials
+
+Sessions 9 and 14 connect inverse power (Andrews, 1989) to the electricity case and to harm detection after heterogeneity adjustment. Two further slides examine human claims and residual profits after workers and suppliers are paid. Five existing slides emphasize the consequences of weak sensitivity, preserve the pooled and subgroup units, and distinguish controls from the synthetic pooling example. Full explanations and Python remain in M6 §§6.33–6.34, 6.46 and the linked example folders.
 
 - [Full lecture notes](../06_Lecture_Notes/README.md), including complete code for empirical examples.
 - [Small runnable session calculations](../03_Data_and_Code/Lecture_Examples/session_examples.py) and [executed results](../03_Data_and_Code/Lecture_Examples/session_calculations.json).

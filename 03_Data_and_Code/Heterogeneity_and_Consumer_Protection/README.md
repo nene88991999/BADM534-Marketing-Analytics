@@ -39,6 +39,8 @@ The [results guide](results/README.md) identifies each table and denominator. [V
 
 ## Precision and Missed Harm
 
+M6 §6.46.4 connects this example to [inverse power and the electricity case](../Statistical_Inference/README.md#inverse-power-and-logical-counterexamples). A pricing investigation should identify whether controls reduce precision, condition away part of a total effect, or impose pooling that changes subgroup detection under the selected rule. The scalar inverse-power calculation holds frequentist test size fixed; the pooling example's actual false-flag rate changes with the posterior rule. Both comparisons expose why weak detection alone cannot justify reassuring consumers that the proposed harm is absent.
+
 Run `python3 03_Data_and_Code/Heterogeneity_and_Consumer_Protection/harm_elasticity.py` for the separate synthetic example in M6 §6.46. Partial pooling narrows posterior standard deviation from 1 to 0.5345 and lowers population-average MSE from 1 to 0.2857, while detection of the harmed group falls from 63.88% to 14.07% under a fixed one-sided posterior-credibility rule. Actual false-flag rates fall from 5% to 0.1045%. The harmed subgroup's MSE increases to 2.1224.
 
 This is a precision comparison, with a population that includes ten percent harmed groups and a normal working prior. It is not bias reduction within the harmed group or an empirical harm finding in the retail data. The positive precision elasticity is 0.3999 at the pooled endpoint. Matching the actual false-positive rates recovers the same detection because the score transformation preserves information. These checks identify the joint role of pooling and the institutional decision rule.

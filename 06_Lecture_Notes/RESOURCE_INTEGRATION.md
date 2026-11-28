@@ -294,7 +294,9 @@ The [2018–2026 collection](../01_Resources/51_Modern_Power_and_Harm_Bounds/REA
 
 ## Categorical Reassurance and Research Responsibility
 
-M6 §6.49, M8 §§8.31–8.31.1, and M9 §9.83 identify the HBS no-increase assertion as statistically unsupported and misleading. The critique separately addresses the paper's affordability interpretation, residual attribution, and direct-test significance convention. The [claim guide](../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md) connects the documented errors to a reasoned obligation to correct them.
+M6 §§6.33–6.34, M8 §§8.31–8.31.1, and M9 §9.83 use inverse power (Andrews, 1989) to assess the weak sensitivity behind the HBS no-increase assurance. M6 §6.46.4 connects information limits to controls and hierarchical pooling in pricing investigations. The [claim guide](../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md) connects the unsupported interpretations to a reasoned obligation to correct them.
+
+M9 §§9.83.1–9.83.4 compare direct human claims with corporate losses whose importance depends on the people affected. A fixed-payment example holds wages, supplier payments, operations, and financing commitments constant while residual returns fall. One editable TikZ diagram, two Session 14 slides, and an [optional argument exercise](../07_Labs/Philosophical_Arguments/README.md#consumer-harm-and-residual-profit) connect the accounting comparison to reasonable rejection, unequal burdens, and proportionate inquiry. The argument draws on the existing corporate-standing and stakeholder readings.
 
 ## Data Artifacts, Responsibility, and Independent Scrutiny
 

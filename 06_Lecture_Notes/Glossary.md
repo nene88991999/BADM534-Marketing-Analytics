@@ -364,6 +364,8 @@
 
 **Moral Agency.** The capacity of an actor to bear moral obligations and answer for choices. Arguments that an organization can bear duties do not by themselves establish that it has all the moral protections of a human person. [M9 §9.65.2](modules/M09_Marketing_Dialectics.md#9652-corporate-duties-and-human-protections).
 
+**Moral Patiency.** Being owed moral consideration or protection for one's own sake. It differs from the capacity to bear duties; its application helps distinguish a person's serious burden from a corporation's loss of residual profit. [M9 §9.83.1](modules/M09_Marketing_Dialectics.md#9831-human-burdens-and-corporate-losses).
+
 **Moral Standing.** The status of having interests or claims that count directly in moral evaluation. It is distinct from legal personhood and from the capacity to make morally responsible choices. [M9 §9.65.2](modules/M09_Marketing_Dialectics.md#9652-corporate-duties-and-human-protections).
 
 **Multiple Testing.** Examining several hypotheses or outcomes within a research process. Interpreting selected significant findings requires attention to the family of comparisons, selection rules, and the error criterion being controlled. [M6 §6.30](modules/M06_Causal_Inference_and_Experiments.md#630-store-assignment-and-false-discoveries).

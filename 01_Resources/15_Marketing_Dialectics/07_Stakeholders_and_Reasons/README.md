@@ -37,3 +37,7 @@ The hypothetical Harvard/Wharton headline in M9 is a discussion example. The ver
 The [supplemental catalog](catalog.json) contains 12 records. Four PDFs are saved locally in Dropbox: a contractualism excerpt (Scanlon, 1998), two lectures (Scanlon, 2009), and a stakeholder article (Goodpaster, 1991). Their original notices remain intact. Public redistribution rights have not been established, so the PDFs are excluded from Git; the public catalog retains links and hashes.
 
 The remaining eight records were assessed through primary publisher or author abstracts. The institutional epistemic-justice article was unavailable in full text (Anderson, 2012). The catalog states the extent read for each source. Summaries omit full arguments, objections, bibliographies, and source formatting. No annotation represents an unread full text as reviewed.
+
+## Human Burdens and Residual Returns
+
+[M9 §§9.83.1–9.83.4](../../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9831-human-burdens-and-corporate-losses) compares principles for investigating unresolved consumer harm. Direct human claims, corporate agency, and derivative protections remain distinct. The fixed-payment example separates lower residual profit from worker and supplier losses and asks whose reasons can justify waiting for more precise evidence. The [corporate-standing readings](../../45_Data_Truth_and_Norms/06_Corporate_Standing/README.md) supply supporting arguments and a substantive objection.

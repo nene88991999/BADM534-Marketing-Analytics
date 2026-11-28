@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=1cm,y=1cm,
+ humanbox/.style={draw=IlliniBlue,rounded corners,align=center,text width=4.9cm,minimum height=1.3cm,font=\small},
+ firmbox/.style={draw=IlliniOrange,rounded corners,align=center,text width=4.9cm,minimum height=1.3cm,font=\small},
+ comparebox/.style={draw=IlliniBlue,very thick,rounded corners,align=center,text width=11.2cm,minimum height=1.2cm,font=\small},
+ arrow/.style={-{Latex[length=2mm]},thick,IlliniBlue}]
+\node[humanbox] (human) at (0,0) {\textbf{Human Burden}\\Health, Essential Expenditure,\\Agency, and Dependence};
+\node[firmbox] (firm) at (6.3,0) {\textbf{Corporate Loss}\\Lower Residual Profit\\Identify Its Recipients};
+\node[firmbox,minimum height=1.65cm] (incidence) at (6.3,-2.1) {\textbf{Payments and Operations}\\\textbf{Remain Fixed?}\\Yes: Shareholder Returns\\No: Trace Effects on People};
+\node[comparebox] (compare) at (3.15,-4.2) {\textbf{Compare Each Person's Reasons}\\Severity, Resources, Rights, and Feasible Alternatives};
+\node[comparebox,draw=IlliniOrange] (action) at (3.15,-6.1) {\textbf{Choose a Justified Response}\\Proportionate Inquiry or Protection; Accurate Claims and Review};
+\draw[arrow] (firm.south) -- (incidence.north);
+\draw[arrow] (human.south) -- ([xshift=-3.15cm]compare.north);
+\draw[arrow] (incidence.south) -- ([xshift=3.15cm]compare.north);
+\draw[arrow] (compare.south) -- (action.north);
+\end{tikzpicture}

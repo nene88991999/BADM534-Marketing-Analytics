@@ -2053,5 +2053,104 @@
     "matching_python_listings": 135,
     "numerical_calculations": "Inputs, programs, and saved numerical results unchanged; new review concerns interpretation and communication.",
     "compilation": "All affected PDFs built; no overfull boxes or error messages."
+  },
+  "inverse_power_and_personal_burdens_2026_11_28": {
+    "verified_on": "2026-11-28",
+    "artifacts": {
+      "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": {
+        "pages": 739,
+        "sha256": "31ca2ea9bc8981bd369a5d0f3d2d245f56fd63cb3a5e34e83f03ec736455c411"
+      },
+      "06_Lecture_Notes/Marketing_Dialectics.pdf": {
+        "pages": 197,
+        "sha256": "11c4c0fa182fe19d68cb534f4d69f00db01ed209a20a160c3bc8266d9537b3ca"
+      },
+      "05_Slides/S09_Experiments_and_Incremental_Value.pdf": {
+        "pages": 50,
+        "sha256": "e54c0a5cb8c9f1ba0d3a55571010b841b886e0530d8cb21eadfa2dcdb347845b"
+      },
+      "05_Slides/S14_Generative_AI_Consumer_Choice_and_Regulation.pdf": {
+        "pages": 146,
+        "sha256": "fef2bd8a957fd58c27c7f336273fe04fcbc75139605c3617802473fd2ede7487"
+      },
+      "05_Slides/Marketing_Analytics_Lectures.pdf": {
+        "pages": 598,
+        "sha256": "68f4a084ed41e36cb27ea239079e262168fa9c94fd97ee8050014b0b16208867"
+      }
+    },
+    "visual_review": {
+      "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": [
+        1,
+        12,
+        338,
+        342,
+        343,
+        379,
+        380,
+        381,
+        544,
+        545,
+        585,
+        586,
+        698,
+        699,
+        700,
+        701,
+        702,
+        703,
+        704,
+        729,
+        730,
+        731
+      ],
+      "06_Lecture_Notes/Marketing_Dialectics.pdf": [
+        1,
+        4,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        188,
+        189
+      ],
+      "05_Slides/S09_Experiments_and_Incremental_Value.pdf": [
+        14,
+        16
+      ],
+      "05_Slides/S14_Generative_AI_Consumer_Choice_and_Regulation.pdf": [
+        54,
+        61,
+        69,
+        70,
+        71,
+        72,
+        125,
+        126
+      ]
+    },
+    "figure_preview": "06_Lecture_Notes/figures/M09_human_burdens_and_corporate_losses.png",
+    "visually_reviewed_pdf_pages": 42,
+    "matching_python_listings": 137,
+    "existing_tests_passed": {
+      "logic_and_power": 8,
+      "data_center_claims": 5,
+      "heterogeneity_reanalysis": 7
+    },
+    "regenerated_tables_matching_saved_values": 9,
+    "comparison_tolerance": {
+      "rtol": 1e-11,
+      "atol": 1e-11
+    },
+    "pooling_checks": "Independent integration, finite-difference elasticity, documented conditional update, and matched-size calibration passed; saved weight comparisons reproduced.",
+    "new_figures": 1,
+    "referenced_tikz_figures": 168,
+    "glossary_terms": 284,
+    "all_15_deck_counts_match_sources_and_plan": true,
+    "all_meetings_remain_170_minutes": true,
+    "compilation": "All five affected PDFs built. No overfull boxes or unresolved references in the revised notes or new diagram. Session 14 retains an existing 1.16-point overfull warning in the unchanged confidentiality figure.",
+    "execution_scope": "Existing fixed-Gaussian calculations from published estimates and original synthetic pooling comparisons. No utility-panel replication, new empirical harm estimate, or execution of third-party source code.",
+    "normative_scope": "A stated fixed-payment hypothetical and an individual-complaint comparison. Shareholder headcount alone does not determine moral weight; wider incidence requires evidence."
   }
 }

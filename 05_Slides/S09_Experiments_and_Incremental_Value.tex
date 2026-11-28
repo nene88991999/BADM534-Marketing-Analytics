@@ -184,10 +184,10 @@ M6, Section 6.5, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mod
 \end{adjustbox}
 \endgroup
 \par\medskip
-{\small Sensitivity from the reported residential standard error.\par}
-\note{Table 2 column 4 gives slope 0.261 and clustered SE 0.158. The reference exposure is 100(456/6804)=6.70194 pp, a ratio of reported means. Its scaled estimate is USD 1.749 and SE USD 1.059 per MWh. The one-sided 95\% upper bound is USD 3.49. Normal-approximation sensitivity holds reported precision fixed; it does not replicate the synthetic-control estimator or prove the true effect is positive.
+{\small A true USD 2/MWh increase escapes detection in 52.8\% of repetitions under the stated approximation.\par}
+\note{Table 2 column 4 gives slope 0.261 and clustered SE 0.158. The reference exposure is 100(456/6804)=6.70194 pp, a ratio of reported means. Its scaled estimate is USD 1.749 and SE USD 1.059 per MWh. The one-sided 95\% upper bound is USD 3.49. Normal-approximation sensitivity holds reported precision fixed; it does not replicate the synthetic-control estimator or prove the true effect is positive. Inverse power gives the economic scale of the test's information limit (Andrews, 1989). Failure to detect these specified increases cannot substantiate a claim of negligible costs.
 
-M6 §§6.32–6.33. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}}
+M6 §§6.33–6.34. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}}
 \end{frame}
 \begin{frame}{Check the Interpretation Against the Table}
 \usebeamercolor[fg]{normal text}
@@ -206,12 +206,12 @@ M6 §§6.32–6.33. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Ex
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
-\item Invert power at specified alternatives and a fixed test size.
-\item Reference precision: USD 2.08/MWh for 50\% power; USD 2.97 for 80\%.
-\item Detection thresholds and confidence bounds answer different questions.
+\item A true USD 2/MWh increase escapes detection in 52.8\% of repetitions.
+\item Inverse power: USD 2.08/MWh for 50\% detection; USD 2.97 for 80\%.
+\item Weak sensitivity supplies no assurance that a consequential increase is absent.
 \end{slidebullets}
 \vfill
-\note{Inverse-power functions identify departures from the null that attain a specified rejection probability (Andrews, 1989). The course uses a fixed normal/Wald approximation, preserving the published clustered SE. The residential reference exposure is a ratio of reported means. The 95\% detection threshold is USD 3.82/MWh; the realized estimate instead supplies a one-sided 95\% upper confidence bound of USD 3.49/MWh. Low power leaves alternatives unresolved and does not establish the true effect. Model covariance, nuisance parameters, direction, and the testing procedure must be specified. The complete program is andrews\_inverse\_power.py.
+\note{Inverse-power functions identify departures from the null that attain a specified rejection probability (Andrews, 1989). These values use Table 2's fixed Gaussian/Wald approximation, a two-sided 5\% test, and the published clustered SE scaled to the reference exposure. The realized one-sided 95\% upper bound is separately USD 3.49/MWh. Power does not identify the true effect or the sole cause of nonrejection. Table 4's four-developer slope has separate units and SE: it needs 0.314 USD/MWh per exposure point for 50\% detection and 0.448 for 80\%. Do not interpret the pooled exposure as the subgroup mean. The complete program is andrews\_inverse\_power.py. In pricing investigations, valid controls that reduce precision raise the detectable effect; pooling and changes in the estimand require separate assessments (§6.46.4).
 
 M6 §6.34. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}}
 \end{frame}

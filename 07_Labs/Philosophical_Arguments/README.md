@@ -153,3 +153,7 @@ For pooling, use the complete program in M6 §6.46 and [the source crosswalk](..
 For engagement or restricted data, identify the person's purpose or the relevant term of the agreement. A hypothetical restriction illustrates a possibility; it supplies no allegation about an actual sponsor. Explain how the goal or available evidence would change under a feasible alternative.
 
 A successful argument identifies a consequential omission and supports it. A list of philosophical names, an accusation about motives, or the assertion that every abstraction is defective leaves the argument incomplete.
+
+## Consumer Harm and Residual Profit
+
+Read M9 §§9.83.1–9.83.4. Suppose a limited protective response reduces the surplus returns of a few wealthy, diversified shareholders while wages, vendor payments, quantities, and operations remain fixed. Explain the accounting identity and identify the strongest individual objection to protection and to inaction. Defend the priority you assign to serious consumer burdens. Then change one condition so that an employee's livelihood or an essential service is threatened, and explain how the affected person's complaint changes the comparison. Distinguish a request for records, a reversible safeguard, a factual accusation, and a final sanction. Tie the evidentiary problem to inverse power in §6.34 and to heterogeneity adjustment in §6.46.4.

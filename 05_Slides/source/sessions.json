@@ -3235,10 +3235,10 @@
         "kind": "figure",
         "title": "Price Increases the Test Could Miss",
         "figure": "../06_Lecture_Notes/figures/M06_data_center_power.tex",
-        "caption": "Sensitivity from the reported residential standard error.",
+        "caption": "A true USD 2/MWh increase escapes detection in 52.8% of repetitions under the stated approximation.",
         "description": "The power curve reaches 15.7% at USD 1/MWh, 47.2% at USD 2/MWh, and 80% around USD 2.97/MWh.",
-        "notes": "Table 2 column 4 gives slope 0.261 and clustered SE 0.158. The reference exposure is 100(456/6804)=6.70194 pp, a ratio of reported means. Its scaled estimate is USD 1.749 and SE USD 1.059 per MWh. The one-sided 95% upper bound is USD 3.49. Normal-approximation sensitivity holds reported precision fixed; it does not replicate the synthetic-control estimator or prove the true effect is positive.",
-        "source": "M6 §§6.32–6.33. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md"
+        "notes": "Table 2 column 4 gives slope 0.261 and clustered SE 0.158. The reference exposure is 100(456/6804)=6.70194 pp, a ratio of reported means. Its scaled estimate is USD 1.749 and SE USD 1.059 per MWh. The one-sided 95% upper bound is USD 3.49. Normal-approximation sensitivity holds reported precision fixed; it does not replicate the synthetic-control estimator or prove the true effect is positive. Inverse power gives the economic scale of the test's information limit (Andrews, 1989). Failure to detect these specified increases cannot substantiate a claim of negligible costs.",
+        "source": "M6 §§6.33–6.34. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md"
       },
       {
         "kind": "bullets",
@@ -3255,11 +3255,11 @@
         "kind": "bullets",
         "title": "Which Departures Would the Test Detect?",
         "bullets": [
-          "Invert power at specified alternatives and a fixed test size.",
-          "Reference precision: USD 2.08/MWh for 50% power; USD 2.97 for 80%.",
-          "Detection thresholds and confidence bounds answer different questions."
+          "A true USD 2/MWh increase escapes detection in 52.8% of repetitions.",
+          "Inverse power: USD 2.08/MWh for 50% detection; USD 2.97 for 80%.",
+          "Weak sensitivity supplies no assurance that a consequential increase is absent."
         ],
-        "notes": "Inverse-power functions identify departures from the null that attain a specified rejection probability (Andrews, 1989). The course uses a fixed normal/Wald approximation, preserving the published clustered SE. The residential reference exposure is a ratio of reported means. The 95% detection threshold is USD 3.82/MWh; the realized estimate instead supplies a one-sided 95% upper confidence bound of USD 3.49/MWh. Low power leaves alternatives unresolved and does not establish the true effect. Model covariance, nuisance parameters, direction, and the testing procedure must be specified. The complete program is andrews_inverse_power.py.",
+        "notes": "Inverse-power functions identify departures from the null that attain a specified rejection probability (Andrews, 1989). These values use Table 2's fixed Gaussian/Wald approximation, a two-sided 5% test, and the published clustered SE scaled to the reference exposure. The realized one-sided 95% upper bound is separately USD 3.49/MWh. Power does not identify the true effect or the sole cause of nonrejection. Table 4's four-developer slope has separate units and SE: it needs 0.314 USD/MWh per exposure point for 50% detection and 0.448 for 80%. Do not interpret the pooled exposure as the subgroup mean. The complete program is andrews_inverse_power.py. In pricing investigations, valid controls that reduce precision raise the detectable effect; pooling and changes in the estimand require separate assessments (§6.46.4).",
         "source": "M6 §6.34. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md"
       },
       {
@@ -6151,11 +6151,11 @@
         "kind": "bullets",
         "title": "The HBS No-Increase Claim is Misleading",
         "bullets": [
-          "The categorical claim removes uncertainty that Table 4 leaves unresolved.",
-          "An insignificant coefficient does not establish an absence of a price increase.",
-          "The claim warrants correction; a future-price caveat does not justify it."
+          "Weak detection does not establish small economic costs.",
+          "The four-developer estimate leaves positive price increases unresolved.",
+          "The categorical historical reassurance warrants correction."
         ],
-        "notes": "The public categorical claim is documented in M8 §8.31 (Kost, 2026). The underlying residential specification uses 627 observations from 41 treated utilities. The four-developer slope is 0.158 with clustered SE 0.160 in USD/MWh per capacity-exposure percentage point. Its fixed-normal 95% interval is [-0.156, 0.472] and its one-sided upper bound is 0.421 (Rana et al., 2026, Table 4). The inference from nonrejection to absence is invalid. Correcting the claim does not require first proving a household loss. The article also reports positive overall effects; the target is its categorical subgroup reassurance. M8 §8.31.1 and M9 §9.83.",
+        "notes": "The categorical subgroup claim is documented in M8 §8.31 (Kost, 2026). Table 4 reports 0.158 with utility-clustered SE 0.160 in USD/MWh per capacity-exposure point, using 627 utility-quarter observations from 41 treated utilities (Rana et al., 2026). Inverse power at a two-sided 5% test requires departures of 0.314 for 50% detection and 0.448 for 80% under the fixed Gaussian approximation (Andrews, 1989). The realized one-sided 95% upper bound is 0.421 in the same units. These are distinct quantities; neither establishes absence of a positive effect. The article's positive overall result and future-price qualification remain part of the record. The error is converting weak evidence into categorical reassurance, without first excluding a justified harm margin. M6 §6.34, M8 §8.31.1, and M9 §9.83.",
         "source": "(Kost, 2026): https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple ; (Rana et al., 2026, Table 4); (Zhao, 2026): https://www.theenergymag.com/news/market-news/data-center-add-little-home-power-cost-study ; M8 §8.31.1 and M9 §9.26. ../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md"
       },
       {
@@ -6224,14 +6224,14 @@
       },
       {
         "kind": "bullets",
-        "title": "The Paper Also Exceeds Its Own Evidence",
+        "title": "Detection and Reassurance Across Two Cases",
         "bullets": [
-          "Four percent of historical price growth is no affordability threshold.",
-          "The remaining 96% does not identify inflation, fuel, or grid costs.",
-          "The reported developer-difference p=0.101 exceeds the stated 10% cutoff."
+          "Electricity: reported precision leaves positive price effects unresolved.",
+          "Pricing: adjustment or pooling can weaken detection of a harmed group.",
+          "Assess specified harms before using nonrejection to reassure consumers."
         ],
-        "notes": "The paper itself connects average price findings to affordability in the abstract, assigns the residual price rise to named causes on page 3, and labels the direct Wald comparison marginally significant on page 26 (Rana et al., 2026). A subtraction does not estimate the contributions of those causes. A share of total historical price growth does not specify a household's acceptable burden. The reported direct test does not meet the table's p<0.10 convention. These are specific defects in interpretation and reporting. The paper's positive overall results and more qualified detection wording remain part of the record. M8 §§8.31–8.31.1.",
-        "source": "M9 §9.27. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+        "notes": "The common issue is whether the procedure could reliably detect a consequential burden. Inverse power expresses that question in economic units (Andrews, 1989). A pricing investigation must justify controls: redundant controls can reduce residual pricing variation, post-treatment controls can remove part of the total effect, and hierarchical pooling can shrink a subgroup signal. These are distinct mechanisms. The synthetic pooling example applies the conditional update documented in bayesm (Rossi, 2025) with a fixed posterior-credibility rule; actual false-flag rates differ. It is not a replication finding of consumer harm. Necessary confounders retain their role. If valid adjustment leaves the comparison weak, uncertainty remains a reason for proportionate inquiry, not a finding that consumers are unharmed. Residents and customers can reasonably challenge reassurance whose evidential premise fails (Scanlon, 1998, chapter 5). M6 §§6.34, 6.46.4 and M9 §9.83.",
+        "source": "M6 §§6.34, 6.46.4; M9 §9.83. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md ; ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md"
       },
       {
         "kind": "figure",
@@ -6316,6 +6316,25 @@
         ],
         "notes": "The duty to substantiate a public claim belongs to the party making it. Requiring residents to prove a final causal loss before they can challenge an unsupported assurance reverses that burden. A Scanlonian argument compares the reasons for permitting the assurance with a feasible principle requiring an accurate, bounded statement (Scanlon, 1998, chapter 5). The conclusion concerns a communication whose premise fails; proof of actual reliance or injury is a separate question. A records request, prospective monitoring, and a final penalty impose different burdens and need distinct justification. M9 §9.83.",
         "source": "(Kost, 2026): https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple ; M9 §§9.30–9.32. ../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md"
+      },
+      {
+        "kind": "equation",
+        "title": "Lower Profit After Workers and Vendors Are Paid",
+        "intro": "For one period, hold payments, quantities, quality, and operations fixed.",
+        "equation": "\\pi=R-W-V-O,\\qquad \\Delta\\pi=\\Delta R",
+        "interpretation": "A lower residual falls on profit recipients; wages and vendor payments remain covered.",
+        "notes": "Revenue R, wages W, purchased-input expenses V, and other recognized expenses O use the same dollar period with no double counting. The hypothetical comparison stipulates actual timely payment, fixed quantities and operations, and fulfilled financial commitments. Lower price revenue reduces residual profit and leaves consumers with the corresponding dollars. Accounting expense recognition alone need not establish payment, which is why payment is stipulated. Suppose the residual loss affects surplus returns of a few wealthy, diversified shareholders without threatening important life plans. Their mild financial complaint supplies little reason to expose consumers to serious avoidable harm. Small headcount alone does not erase shareholder standing. Claims of job losses, vendor losses, or investment reductions need their own mechanism and evidence. M9 §9.83.2.",
+        "source": "M9 §§9.83.1–9.83.4. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+      },
+      {
+        "kind": "figure",
+        "title": "Whose Loss Supplies a Reason?",
+        "figure": "../06_Lecture_Notes/figures/M09_human_burdens_and_corporate_losses.tex",
+        "figure_height": 0.73,
+        "caption": "Compare personal burdens and feasible alternatives before deciding who bears uncertainty.",
+        "description": "A human burden enters the comparison directly. A corporate loss first requires identifying its recipients and whether payments and operations remain fixed. The paths meet at an assessment of each person's reasons, then a justified response with accurate claims and review.",
+        "notes": "Moral agency, moral patiency, and legal personality answer distinct questions (Hess, 2013; Kelley, 2025). Corporate protections can rest on individual interests (Pasternak, 2017). Under the fixed-payment case, the remaining objection concerns shareholder surplus, with no additional hypothetical worker or supplier loss. Compare serious consumer burdens with each shareholder's actual complaint and legitimate expectations (Scanlon, 1998, chapter 5). Do not count the same loss twice as corporate harm and shareholder harm. Stronger corporate-standing accounts remain an objection to consider (Silver, 2019), but do not establish priority for profit over serious personal injury. Inverse power informs which harms remain difficult to detect; it does not choose the moral response. Records requests, reversible safeguards, accusations, and sanctions require different justifications. M9 §§9.83.1–9.83.4.",
+        "source": "../01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/README.md ; ../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md"
       },
       {
         "kind": "bullets",
@@ -6975,7 +6994,7 @@
           ]
         ],
         "caption": "Fixed one-sided 95% posterior rule; ten percent of groups face a true burden of two units.",
-        "notes": "The scalar conditional update is exactly the hierarchical normal-regression step documented in bayesm (Rossi, 2025); M4 §4.31.4 maps it to the source. The working prior is centered on zero with variance .4, giving weight 2/7. Signal variance is one. The two-point synthetic population differs from the normal working prior. Average MSE improves even as the harmed group has worse MSE and less detection. Actual false-positive rates differ; matched-size recalibration restores the same detection because scaling the score preserves information. This identifies a methodological and institutional failure mode, not an empirical loss in the retail study or a universal effect of adding heterogeneity. Partial-pooling algebra: (Gelman et al., 2012, pp. 196–198).",
+        "notes": "The scalar conditional update is exactly the hierarchical normal-regression step documented in bayesm (Rossi, 2025); M4 §4.31.4 maps it to the source. The working prior is centered on zero with variance .4, giving weight 2/7. Signal variance is one. The two-point synthetic population differs from the normal working prior. Average MSE improves even as the harmed group has worse MSE and less detection. Actual false-positive rates differ; matched-size recalibration restores the same detection because scaling the score preserves information. This identifies a methodological and institutional failure mode, not an empirical loss in the retail study or a universal effect of adding heterogeneity. Partial-pooling algebra: (Gelman et al., 2012, pp. 196–198). Compare this decision rule with the inverse-power assessment in M6 §6.34. Both require sensitivity to a specified harmful alternative. The pooling example changes the rule's repeated-sample false-flag rate; the electricity calculation holds a frequentist test size fixed. The connection is the unsupported conversion of weak detection into reassurance.",
         "source": "M6 §6.46. ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md"
       },
       {

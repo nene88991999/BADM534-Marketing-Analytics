@@ -14,7 +14,7 @@
 \noindent{\color{IlliniOrange}\rule{\textwidth}{2pt}}\par
 \vspace{.7cm}
 {\large By Nathan Yang\par}
-{\large November 27, 2026\par}
+{\large November 28, 2026\par}
 \end{titlepage}
 \pagenumbering{roman}
 \hypersetup{pageanchor=true}
@@ -18405,13 +18405,16 @@ finite-sample power for the full synthetic-control estimator require the
 underlying observations and procedure. The reported standard errors
 already account for utility clustering.
 
-At \(d=1\), power is 15.7\%; at \(d=2\), it is 47.2\%. An experiment
-with this assumed precision would fail to reject in about 84\% and 53\%
-of repetitions even if those positive effects were true. About
-\$2.97/MWh is required for 80\% power. This minimum detectable effect
-describes the sensitivity of the test. It is not a bound on the effect
-that actually occurred. The illustrative \$1 and \$2 thresholds should
-be justified against household burdens before guiding a real policy
+At \(d=1\), power is 15.7\%; at \(d=2\), it is 47.2\%. A test with this
+assumed precision would fail to reject in 84.3\% and 52.8\% of
+repetitions even if those positive effects were true. An insignificant
+result is therefore a common outcome when either increase is present.
+Treating that outcome as reassurance converts limited information into
+an economic conclusion the test has not established. About \$2.97/MWh is
+required for 80\% power. This minimum detectable effect describes the
+sensitivity of the test; it supplies no bound on the effect that
+actually occurred. The illustrative \$1 and \$2 thresholds require
+justification against household burdens before guiding a real policy
 decision.
 
 \begin{figure}[htbp]
@@ -18652,7 +18655,9 @@ inverse-power approach starts with a desired probability of rejection
 and calculates the departures from the null that attain it. This retains
 the economic units lost when a result is summarized by a t-statistic
 alone. Two studies can have the same t-statistic and very different
-abilities to detect a consequential price increase.
+abilities to detect a consequential price increase. A weak test result
+therefore needs an assessment of the information available for the
+decision before it can support an economic interpretation
 \href{https://doi.org/10.2307/1913623}{(Andrews, 1989)};
 \href{https://cowles.yale.edu/sites/default/files/2022-08/d0800.pdf}{Cowles
 version, §§1--3}.
@@ -18723,10 +18728,22 @@ at That Departure \\
 An increase of roughly \$2.08/MWh would still escape detection in half
 of repeated samples under this assumed precision. The usual 80\% minimum
 detectable effect is one point on this inverse-power function. The
-four-owner slope separately requires a departure of 0.448 dollars/MWh
-per exposure percentage point for 80\% power; the sales slope requires
-1,381 quarterly MWh per added MW. Their different units and estimands
-must remain explicit.
+available information has little ability to distinguish zero from the
+illustrative \$1 and \$2 increases in §6.33. Calling the resulting weak
+evidence an economically meaningful absence of harm gives insufficient
+precision the force of a substantive finding.
+
+The four-owner slope underlying the HBS reassurance requires a separate
+calculation. Its reported standard error of 0.160 implies a departure of
+0.314 dollars/MWh per exposure percentage point for 50\% power and 0.448
+for 80\% power. Positive slopes below those thresholds have lower
+detection probabilities under the same fixed Gaussian approximation. The
+subgroup's realized one-sided 95\% upper bound is 0.421 in these slope
+units. The reported evidence therefore leaves positive increases
+unresolved. The pooled reference exposure is not the subgroup's observed
+average exposure, so converting these slopes into a typical household
+charge requires further information. The sales slope separately requires
+1,381 quarterly MWh per added MW for 80\% power.
 
 The realized residential estimate instead supplies a one-sided 95\%
 upper confidence bound of \$3.49/MWh. That bound depends on the estimate
@@ -20828,23 +20845,55 @@ the relevant reasons of all affected people
 \subsection{Heterogeneity and the Meaning of No
 Evidence}\label{M06-heterogeneity-and-the-meaning-of-no-evidence}}
 
-\noindent \noindent Stronger pooling around a low mean can make evidence of
-subgroup harm harder to obtain under the posterior rule. Increasing the
-prior variance \(\tau^2\) weakens that pooling. More flexible
-heterogeneity, more controls, and stronger pooling are distinct changes.
-A critique must identify which change moved the estimate, uncertainty,
-or estimand, rather than infer an enforcement bias from the label
-\emph{heterogeneity}.
+\noindent \noindent An investigation of possible price gouging needs to specify
+the additional charge, affected consumers, comparison price, and time
+horizon before choosing a model of consumer differences. Heterogeneity
+adjustment should then be assessed by how it changes the evidence about
+that charge. In a valid linear specification, additional controls can
+absorb much of the pricing-policy variation without a comparable
+reduction in residual outcome variation. The resulting loss of precision
+raises the effect needed for reliable detection. The inverse-power
+comparison in §6.34 makes this cost explicit: for the same estimand,
+fixed test size, and target power, the detectable departure rises
+proportionally with the standard error (Andrews, 1989). The effect of
+adjustment on precision depends on the specification and design
+\href{https://stat-www.berkeley.edu/~census/neyregr.pdf}{(Freedman,
+2008)}.
 
-The data-center case raises the related interpretive issue: an
-insignificant result leaves the proposed harm unresolved unless the
-estimate, uncertainty, outcome, and design support an informative bound.
-The HBS coverage in §8.31.1 overstates what the reported uncertainty
-establishes. The partial-pooling example supplies a separate mechanism
-for fewer detected harms; it does not establish that this mechanism
-generated the data-center paper's results. In both cases, moving from no
-detected effect to public reassurance requires a premise that
-statistical nonrejection does not supply.
+Controls can also change the question. Conditioning on purchasing
+reductions caused by a price increase can remove part of the response
+through which that increase harms consumers. A small conditional effect
+then leaves the total burden unresolved. The role and timing of each
+control therefore need a causal argument (§§6.40--6.42; Cinelli et al.,
+2024). Required confounders retain their justification even when
+adjustment reduces precision. If the available data cannot support an
+informative comparison after valid adjustment, the investigation has an
+information problem. Dropping a necessary control to obtain significance
+would leave the causal claim unsupported.
+
+Hierarchical pooling creates a different detection problem. The
+conditional update above draws noisy estimates toward the population
+mean; under the fixed posterior-credibility rule, stronger pooling
+toward a low mean makes subgroup harm harder to flag even as posterior
+intervals narrow. Increasing the prior variance \(\tau^2\) weakens that
+pooling. The method is linked directly to hierarchical regression in
+§4.31.4 (Rossi, 2025). Its actual false-flag rate changes with pooling,
+so a fair comparison must report that rate alongside detection. The
+example concerns the estimator and the institution's decision rule
+together. Its synthetic harms establish no wrongdoing in the retail
+data.
+
+The electricity and pricing examples share a consequential inferential
+failure: a result too weak to resolve the proposed harm is used to
+justify reassurance. In the electricity case, the reported precision
+leaves positive price increases unresolved. In the pricing case,
+excessive or inappropriate adjustment can reduce identifying variation,
+change the estimand, or suppress a subgroup signal through pooling. Each
+mechanism requires its own evidence. An investigator should report
+sensitivity to specified harmful alternatives, retain a justified
+adjustment set, and distinguish grounds for further inquiry from grounds
+for dismissing a consumer complaint. Uncertainty about harm does not
+itself justify transferring the unresolved risk to consumers (§9.83).
 
 \hypertarget{M06-complete-python-calculation}{%
 \subsection{Complete Python
@@ -30260,18 +30309,25 @@ does not establish an absence of positive price effects. The
 reconstruction in §6.33 and margin tests in §§6.47--6.51 retain the
 outcome and units.
 
-Three failures explain why the categorical reassurance warrants
-correction. First, a test of \(H_0:\theta=0\) can fail to reject while
-leaving increases that matter to households unresolved. A claim of
-negligible effects requires a justified margin and evidence excluding
-larger effects. Second, an average revenue-per-MWh outcome does not
-identify household bills, income burdens, or the distribution of losses.
-Third, different significance labels across developer groups do not
-establish a difference between them. The paper's direct equality test
-reports \(p=0.101\), which exceeds its stated 10\% cutoff, despite the
-text describing the comparison as marginally significant (Rana et al.,
-2026, Table 4 and p.~26). The distinction between significance and
-economic meaning applies to this comparison as well.
+Inverse power identifies the substantive weakness behind this
+reassurance (Andrews, 1989). With the subgroup's reported precision, a
+positive slope of 0.314 dollars/MWh per exposure point would escape
+detection in half of repeated samples; 80\% power requires 0.448 in the
+same units. The separate pooled comparison has only 15.7\% power against
+an illustrative \$1/MWh increase and 47.2\% against \$2/MWh at the
+paper's reference exposure (§§6.33--6.34). Those calculations expose
+limited sensitivity to specified positive effects. A weak result
+produced by such an information limit cannot substantiate an absence of
+economically meaningful costs. Power does not identify the true effect
+or establish the sole cause of the observed nonrejection.
+
+A negligible-cost claim needs a justified harm threshold and evidence
+excluding larger effects. The subgroup's positive upper bound leaves
+that burden unmet for smaller positive margins. Its outcome also
+averages residential revenue per MWh, leaving household bills, income
+burdens, and the distribution of losses unresolved. The pooled and
+subgroup calculations retain separate exposure definitions; neither
+supplies a household-specific cost estimate.
 
 The role of the 4\% figure is also limited. It divides the reference
 residential estimate by the observed historical rise in prices. A large
@@ -32755,13 +32811,17 @@ by attributing no consumer electricity-cost increase to four large
 developers
 \href{https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple}{(Kost,
 2026)}. Table 4 reports an uncertain positive coefficient for those
-firms and a direct developer-difference test with \(p=0.101\)
+firms
 \href{../01_Resources/41_Statistical_Claims_and_Decisions/RanaKapsNetessine_WorkingPaper2026.pdf}{(Rana
-et al., 2026)}. Nonrejection alone supplies no substantive conclusion of
-harmlessness. The article acknowledges future uncertainty, while its
-categorical historical claim still exceeds the reported evidence. The
-bounds and missing-premise exercise in §8.31.1 identify the inferential
-failure precisely.
+et al., 2026)}. Inverse power shows that the reported precision requires
+a positive slope of 0.448 dollars/MWh per exposure percentage point for
+80\% detection under the fixed Gaussian approximation (Andrews, 1989;
+§6.34). Weak evidence against zero leaves smaller positive effects
+difficult to detect. The article's categorical historical reassurance
+gives that uncertainty an economic meaning it does not support. Its
+acknowledgment of future uncertainty leaves the historical inference
+unsupported. The bounds and missing-premise exercise in §8.31.1 identify
+the failure precisely.
 
 \hypertarget{M09-what-exists-in-the-analysis-and-what-the-claim-requires}{%
 \subsection{What Exists in the Analysis and What the Claim
@@ -39891,14 +39951,17 @@ is ethically objectionable.
 The
 \href{https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple}{HBS
 claim} and the paper's own affordability interpretation require separate
-accountability (Kost, 2026; Rana et al., 2026). The public categorical
-denial suppresses the uncertainty that remains in the subgroup estimate.
-The paper's move from an average price effect to a judgment about
-affordability leaves household incidence and acceptable burdens
-unestablished. Its attribution of the residual price growth to named
-causes adds an unsupported causal interpretation. Sections 8.31--8.31.1
-identify these errors directly. The numerical comparisons in
-§§6.47--6.51 show which specified price increases remain unresolved.
+accountability (Kost, 2026; Rana et al., 2026). The central inferential
+failure is the conversion of weak evidence into reassurance about
+economic harm. Inverse power makes the information limit explicit: the
+four-developer slope needs a departure of 0.314 for 50\% power and 0.448
+for 80\% power, in dollars/MWh per exposure point under the stated
+approximation (Andrews, 1989; §6.34). The realized positive upper bound
+separately shows that positive price effects remain unresolved. The
+paper's move from an average price effect to a judgment about
+affordability also leaves household incidence and acceptable burdens
+unestablished. Sections 8.31--8.31.1 connect these failures to the
+public claim; §§6.47--6.51 provide the supplementary margin comparisons.
 
 A Scanlonian argument compares a principle permitting this reassurance
 with a feasible principle requiring a supported, bounded statement
@@ -39910,6 +39973,21 @@ identify a proportionate inquiry. Those alternatives preserve the
 contribution of the research while avoiding unsupported certainty. A
 desire to attract attention, simplify a message, or promote development
 supplies no adequate answer to the resident's objection.
+
+The same obligation applies when an investigation of possible price
+gouging adds controls for consumer heterogeneity. If adjustment leaves
+little information about a consequential charge, nonrejection supplies
+no justification for treating the complaint as disproved. If pooling
+narrows intervals while lowering detection for an exposed subgroup, an
+average precision criterion leaves that group's reasons unanswered
+(§6.46.4). A reasonable evidentiary principle requires a justified model
+and an explicit assessment of what the resulting procedure can detect.
+Consumers can object to a rule that demands increasingly difficult proof
+of their losses while allowing firms to obtain reassurance from the
+resulting uncertainty. The justification for further records or a
+reversible safeguard depends on its burdens and alternatives; factual
+allegations still require supporting evidence (Scanlon, 1998, chapter
+5).
 
 This argument locates the ethical failure in the communication and its
 justification. It does not require proof that the unmeasured harm
@@ -39932,6 +40010,197 @@ state the remaining empirical questions. Findings of deliberate
 deception or a particular downstream injury would require further
 evidence; the demonstrated interpretive errors already warrant
 correction.
+
+\hypertarget{M09-human-burdens-and-corporate-losses}{%
+\subsection{Human Burdens and Corporate
+Losses}\label{M09-human-burdens-and-corporate-losses}}
+
+\noindent \noindent An investigator deciding whether to seek records, require a
+cost guarantee, or close a pricing complaint must identify whose
+interests each response affects. A consumer can experience deprivation,
+dependence, anxiety, and a loss of control over essential expenditure.
+Those burdens attach to a person whose life can go worse. A
+corporation's lower profit records a change in an institutional and
+financial position. Its moral significance requires an account of the
+interests affected by that change. Giving the two quantities the common
+label \emph{harm} leaves this difference unexplained.
+
+Moral agency concerns responsibility for choices; moral patiency
+concerns being owed protection for one's own sake. A corporation's
+capacity to make decisions and bear duties supplies no automatic
+equivalence with a person's capacity to suffer or pursue a life. The
+distinction supports a stronger basis for protecting people against
+serious injury than for preserving an organization's profitability as an
+end in itself (Hess, 2013; Kelley, 2025). Human interests also include
+judgment, consent, and the ability to demand reasons, so the argument
+extends beyond experienced pain. These distinctions bear on the
+justification of an evidentiary rule. An accounting category alone
+cannot settle that rule.
+
+Corporate protections can have a derivative justification. Rights
+attached to an organization may protect the interests of people who rely
+on it (Pasternak, 2017, §§II--III). The investigator should therefore
+ask which people face which losses, how serious those losses are, and
+whether another response can avoid them. A corporation can invoke
+employees, suppliers, or customers only through a supported account of
+how the proposed action reaches them. The existence of those
+stakeholders does not establish that every reduction in profit injures
+them.
+
+\Needspace{12\baselineskip}
+
+\hypertarget{M09-residual-profit-after-workers-and-suppliers-are-paid}{%
+\subsection{Residual Profit After Workers and Suppliers Are
+Paid}\label{M09-residual-profit-after-workers-and-suppliers-are-paid}}
+
+\noindent \noindent Consider a price reduction that returns part of a firm's
+residual earnings to consumers. For one accounting period, write
+
+\[\pi=R-W-V-O,\]
+
+where \(\pi\) is profit, \(R\) is revenue, \(W\) is wage expense, \(V\)
+is expense for purchased inputs and services, and \(O\) collects the
+remaining recognized expenses. All quantities are dollars for the same
+period, with no item counted twice. Profit is the residual after these
+expenses. Expense recognition alone need not establish cash payment, so
+the comparison specifies payment separately.
+
+\begin{assumption}[Fixed Payments and Operations]\label{ass:residual-profit}
+All wage, supplier, and other obligations are paid when due. A price reduction leaves quantities, quality, employment, service reliability, and the expense amounts $W$, $V$, and $O$ unchanged over the comparison period. The firm meets its financing and liquidity commitments. The reduction in residual profit falls on a small group of wealthy, diversified shareholders and does not threaten their basic needs or important life plans. Effects on later investment and other periods are held outside this comparison.
+\end{assumption}
+
+Under Assumption \ref{ass:residual-profit}, the profit change is
+\(\Delta\pi=\Delta R\). With quantities fixed, consumers retain
+\(-\Delta R\) dollars when revenue falls. Workers and vendors receive
+the same payments under both policies. Counting the shareholders' lower
+residual and an additional hypothetical loss to those already-paid
+parties would introduce a consequence that the assumed comparison does
+not contain. Payment establishes performance of the specified financial
+obligations; whether employment conditions or the original contracts are
+fair remains a separate question.
+
+The shareholders still have interests as people. Their objection here
+concerns a reduction in surplus returns, while a consumer's objection
+can concern an essential payment, dependence on a seller, or an
+avoidable restriction on choice. Equal dollar changes need not create
+equally strong complaints. A wealthy shareholder's modest loss of
+discretionary income supplies a weak reason for exposing a financially
+constrained customer to a serious burden. The shareholder's position
+requires justification through the importance of the affected interest
+and any relevant entitlement. A prior expectation of continued revenue
+does not by itself establish a moral entitlement to preserve a harmful
+practice.
+
+A small number of shareholders does not make their losses morally
+meaningless. Contractualist reasoning compares the reasons of individual
+people, including people in a minority; headcount alone supplies no
+criterion for dismissing a claim (Scanlon, 1998, chapter 5). The force
+of the present comparison comes from the mild shareholder burden, the
+serious consumer burden, and the availability of an alternative that
+preserves the firm's payments and operations. If a policy threatens an
+employee's livelihood, a small owner's subsistence, or an essential
+service, the affected person's stronger complaint changes the
+comparison. Those consequences require evidence and a revised account of
+who bears the loss.
+
+\hypertarget{M09-principles-for-error-when-human-interests-are-unequal}{%
+\subsection{Principles for Error When Human Interests Are
+Unequal}\label{M09-principles-for-error-when-human-interests-are-unequal}}
+
+\noindent \noindent Compare two principles for investigating a credible consumer
+complaint. One permits continued exposure and public reassurance until
+consumers produce a precisely identified harmful effect after an
+extensive adjustment for heterogeneity. The other requires a justified
+model, an assessment of sensitivity to consequential harms, and
+proportionate inquiry or reversible protection when serious exposure
+remains unresolved. Both principles permit accurate statements of
+uncertainty. They differ in who must bear that uncertainty and what
+support is required before the complaint is closed.
+
+The consumer's objection to the first principle concerns the possible
+burden, the inability to obtain decisive evidence, and the loss of a
+meaningful opportunity to contest the practice. Under Assumption
+\ref{ass:residual-profit}, the strongest shareholder objection to a
+limited protective response concerns forgone surplus returns. A
+principle requiring consumers to accept a serious avoidable burden
+merely to preserve those returns can reasonably be rejected. The
+comparison gives the consumer's reasons priority without treating the
+firm's revenue objective as a separate person with an additional
+complaint. It also prevents the same financial interest from being
+counted once as harm to the firm and again as harm to its owners.
+
+The statistical analysis informs the factual premises. Inverse power
+asks whether the procedure could detect a specified harmful alternative
+(Andrews, 1989; §6.34). An increase in missed-harm probability becomes
+morally important through the people left exposed and the available
+response. A lower false-flag rate can benefit shareholders while
+imposing a more consequential burden on consumers if the decision rule
+withholds protection whenever evidence is weak. The pooling example in
+§6.46 supplies a constructed case with both error rates reported. Its
+average estimation improvement does not answer whose complaint against
+the decision rule is stronger.
+
+The appropriate evidentiary standard depends on the action. A
+confidential records request, a prospective guarantee, a public factual
+allegation, and a final sanction impose different burdens. Credible
+evidence of serious exposure can justify the first two before it
+justifies the latter two. Reasons for truthful communication and fair
+treatment remain relevant even when a firm's financial loss would be
+modest. The moral priority of protecting people does not turn an
+uncertain proposition into an established fact. It changes the
+justification required for waiting, investigating, or protecting while
+uncertainty remains.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/M09_human_burdens_and_corporate_losses.tex}
+\caption{Human burdens supply direct claims for protection. A corporate loss requires identifying the people and interests it affects. When payments and operations remain fixed, lower residual profit falls on shareholders. Compare the severity and legitimacy of each person’s objection and feasible alternatives before choosing a response.}\label{fig:M09_human_burdens_and_corporate_losses}
+\end{figure}
+
+\hypertarget{M09-applying-the-argument-to-electricity-and-pricing}{%
+\subsection{Applying the Argument to Electricity and
+Pricing}\label{M09-applying-the-argument-to-electricity-and-pricing}}
+
+\noindent \noindent In the electricity case, weak sensitivity leaves specified
+positive price effects unresolved. Residents can reasonably ask why that
+uncertainty should support reassurance rather than a request for
+cost-allocation records, monitoring, or a developer guarantee. A
+developer's objection based on lower residual profit needs the incidence
+analysis in §9.83.2. A university's concern about embarrassment from
+correcting an overstated claim likewise needs a reason stronger than
+preserving institutional prestige. Accurate correction protects the
+public's ability to judge the evidence and the institution's legitimate
+role in supplying it. The specific cost and feasibility of a safeguard
+remain part of the decision.
+
+In a pricing investigation, extensive controls may leave little
+variation identifying the proposed charge, while hierarchical pooling
+may weaken detection of a harmed subgroup under the selected rule
+(§6.46.4). Treating the resulting inconclusiveness as grounds for
+dismissal privileges the firm's continued receipts over a consumer's
+unresolved exposure. The investigator ought to justify the adjustment,
+disclose the information limit, identify who receives the residual
+profit, and evaluate a feasible response. These steps preserve careful
+empirical reasoning while making its institutional consequences
+answerable to the people affected.
+
+A serious objection holds that corporate agency itself can ground moral
+consideration (Silver, 2019). Even granting that view, it supplies no
+general priority for preserving profit over preventing grave burdens to
+people. A claimed protection still needs a reason addressed to those who
+would bear its costs. Corporate continuity can be valuable because it
+sustains cooperation, employment, services, and legitimate expectations.
+Under the fixed-payment comparison, those functions continue. The
+remaining defense concerns surplus returns, whose preservation alone
+cannot justify exposing a person to serious avoidable harm.
+
+\textbf{Discussion.} State the strongest individual complaint under each
+proposed principle. Identify whether a claimed corporate loss reaches
+wages, supplier payments, essential services, or only residual returns.
+Explain what evidence would change that classification. Then defend a
+response to the unresolved harm, distinguishing the reasons to
+investigate from the evidence required to assert that wrongdoing
+occurred.
 
 \Needspace{8\baselineskip}
 
@@ -42235,6 +42504,14 @@ bear duties do not by themselves establish that it has all the moral
 protections of a human person.
 \hyperref[M09-corporate-duties-and-human-protections]{M9
 §9.65.2}.
+
+\Needspace{4\baselineskip}
+\noindent\textbf{Moral Patiency.} Being owed moral consideration or protection
+for one's own sake. It differs from the capacity to bear duties; its
+application helps distinguish a person's serious burden from a
+corporation's loss of residual profit.
+\hyperref[M09-human-burdens-and-corporate-losses]{M9
+§9.83.1}.
 
 \Needspace{4\baselineskip}
 \noindent\textbf{Moral Standing.} The status of having interests or claims that
