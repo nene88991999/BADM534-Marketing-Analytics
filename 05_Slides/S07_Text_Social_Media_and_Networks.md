@@ -8,17 +8,12 @@ Session 07. M5. 170 minutes.
 
 ## Learning Objectives
 
-- Define a text construct and evaluate labels on the deployment population.
-- Distinguish prevalence, text exposure, retrieval, and substantive interpretation.
-- Explain network reach and brokerage without inferring influence from correlation.
-- Distinguish citation presence from support using a controlled source comparison.
-- Trace how anchors, similarities, and persona weighting determine a text-based rating.
-- Compare feature preservation, group weighting, and access at original network origins.
-- Distinguish recorded-category agreement from the compatibility of a replacement text representation.
-- Use contextual coding, negative cases, and source comparison to assess utility cost-recovery claims.
-- Use credible qualitative mechanisms to justify proportionate inquiry.
-- Distinguish engagement evidence, user endorsement, unwanted continuation, and documented research use.
-- Distinguish a preserved call passage, its coding, and a claim about household costs.
+- Define text constructs and evaluate labels on the deployment population.
+- Separate prevalence, retrieval, exposure, and evidential support.
+- Evaluate text representations, rating construction, and persona weights.
+- Preserve population weights when interpreting network reach and compression.
+- Use contextual coding and negative cases to assess utility disclosures.
+- Distinguish engagement, endorsement, and documented commercial use.
 
 ## Related Materials
 

@@ -8,12 +8,10 @@ Session 13. M8. 170 minutes.
 
 ## Learning Objectives
 
-- Trace how recommendations affect future training data.
-- Evaluate list objectives and customer goals.
-- Allocate a fixed marketing budget using marginal response.
-- Assess forecast coverage after demand changes and respect delayed outcome information.
-- Distinguish estimated response uncertainty from the choice and justification of an objective.
-- Match evidence and procedural safeguards to investigation, protection, or remedy.
+- Trace recommendation feedback and evaluate list objectives against customer goals.
+- Allocate budgets through marginal response and assess forecasts after demand changes.
+- Distinguish response uncertainty from justification of the objective.
+- Match evidence and safeguards to investigation, protection, or remedy.
 
 ## Related Materials
 

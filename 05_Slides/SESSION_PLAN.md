@@ -15,7 +15,7 @@ The total is 2,550 scheduled minutes (42.5 hours), including 150 minutes of brea
 | 03 | Feb 3 | M2 | [Visualization and Data Quality](S03_Visualization_and_Data_Quality.md) | 170 | 27 |
 | 04 | Feb 10 | M3 | [Regression and Marketing Interpretation](S04_Regression_and_Marketing_Interpretation.md) | 170 | 30 |
 | 05 | Feb 17 | M4 | [Conjoint and Product Design](S05_Conjoint_and_Product_Design.md) | 170 | 35 |
-| 06 | Feb 24 | M4 | [Segmentation and Customer Lifetime Value](S06_Segmentation_and_Customer_Lifetime_Value.md) | 170 | 31 |
+| 06 | Feb 24 | M4 | [Segmentation and Customer Lifetime Value](S06_Segmentation_and_Customer_Lifetime_Value.md) | 170 | 33 |
 | 07 | Mar 3 | M5 | [Text, Social Media, and Networks](S07_Text_Social_Media_and_Networks.md) | 170 | 50 |
 | 08 | Mar 10 | M1-M5 | [Project Evidence and Midterm Presentations](S08_Project_Evidence_and_Midterm_Presentations.md) | 170 | 11 |
 | 09 | Mar 24 | M6 | [Experiments and Incremental Value](S09_Experiments_and_Incremental_Value.md) | 170 | 50 |
@@ -23,7 +23,7 @@ The total is 2,550 scheduled minutes (42.5 hours), including 150 minutes of brea
 | 11 | Apr 7 | M7 | [Prediction, Validation, and Marketing Actions](S11_Prediction_Validation_and_Marketing_Actions.md) | 170 | 62 |
 | 12 | Apr 14 | M7 | [Recommendation Systems and Customer Goals](S12_Recommendation_Systems_and_Customer_Goals.md) | 170 | 18 |
 | 13 | Apr 21 | M8 | [Adaptive Recommendations and Marketing Budgets](S13_Adaptive_Recommendations_and_Marketing_Budgets.md) | 170 | 23 |
-| 14 | Apr 28 | M8, M9 | [Generative AI, Consumer Choice, and Regulation](S14_Generative_AI_Consumer_Choice_and_Regulation.md) | 170 | 144 |
+| 14 | Apr 28 | M8, M9 | [Generative AI, Consumer Choice, and Regulation](S14_Generative_AI_Consumer_Choice_and_Regulation.md) | 170 | 143 |
 | 15 | May 5 | M1-M8 | [Integrated Decisions and Final Presentations](S15_Integrated_Decisions_and_Final_Presentations.md) | 170 | 10 |
 
 ## Meeting Activities
@@ -144,7 +144,7 @@ The total is 2,550 scheduled minutes (42.5 hours), including 150 minutes of brea
 
 **Python and Evidence:** Fit customer segments or research-mechanism clusters; assess stability and reproduce lifetime value. CPU algorithm comparison is optional follow-up practice. Use the optional Digital Usage lab for the complete geographic analysis.
 
-**Application:** Use 15 minutes for weighted centers, final labels, and computational comparisons; retain 15 minutes for customer retention definitions. Digital-usage comparisons distinguish geographic activity from individual service needs.
+**Application:** Use 15 minutes for weighted centers, final labels, and computational comparisons. In the retention block, compare lifetime value with current customer value and sunk-cost salience. Geographic usage remains distinct from individual service needs.
 
 **Ethics and Regulation:** Retention, consumer agency, and effective cancellation.
 
@@ -317,7 +317,7 @@ The total is 2,550 scheduled minutes (42.5 hours), including 150 minutes of brea
 
 **Python and Evidence:** Compare synthetic pricing objectives and signal accuracy, then evaluate customer incidence and renewal. Use the optional Digital Usage lab for the complete geographic analysis. Explain the scope of a joint advertising test and the further evidence needed for welfare. Calculate the hypothetical break-even loss for additional review.
 
-**Application:** Evaluate customer outcomes, public claims, and institutional duties through Kantian, Confucian, and Scanlonian arguments. Compare stakeholder reasons and opportunities to contest evidence. Personalized pricing, demand completions, mobile targeting (Dubé et al., 2017), and antitrust proof with Scanlonian reasons. Compare rational acceptance with reasonable rejection across pricing and infrastructure reassurance, holding factual estimates fixed. Test definitions, counterfactual premises, welfare valuations, and the strongest reply to an electricity or pricing criticism. Examine the worth of the objective, empirical representation, and Kantian limits alongside practical justification. Assess the ontological spectrum and critiques of empiricism through a selected case; extended source comparisons remain optional practice. Evaluate the HBS overstatement using inverse power and a justified harm threshold; connect weak detection to controls and pooling in pricing investigations. Compare human burdens with residual shareholder returns under fixed payments and operations.
+**Application:** Select recurring cases on subscription-fee salience, pricing, online engagement, and household reassurance. Reconstruct premises, compare Kantian and Scanlonian reasons, and defend a feasible alternative. Connect evidence standards, data access, research responsibility, and regulation to the affected people.
 
 **Ethics and Regulation:** Kantian and Confucian conduct; Scanlonian reasons and reasonable rejection; stakeholder standing, public voice, and truthful claims.
 
@@ -467,3 +467,7 @@ Sessions 2 and 14 include these cases within their existing measurement and ethi
 ## Source Records and Reasoned Decisions
 
 Select the evidence-record slides within the existing application and discussion blocks in Sessions 1, 2, 7, and 11. Session 14 uses the authority diagram, reported-price table, and reasonable-objection discussion within its existing ethics allocation. The [optional 25–35 minute exercise](../07_Labs/Evidence_Governance/README.md) can replace another application or be used independently. Slide banks provide alternative cases within the 170-minute meetings; no additional meeting or graded requirement is introduced.
+
+## Subscription Fees and Present Judgment
+
+Session 6 compares current purchase value and lifetime value. Session 14 evaluates the recommendation to make prepaid fees salient through Kantian respect and Scanlonian reasonable rejection. [M9 §9.7](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#971-paid-commitment-and-the-next-purchase) contains the source evidence, complete synthetic Python, and the alternative of communicating prospective benefits. Both discussions use existing session blocks.

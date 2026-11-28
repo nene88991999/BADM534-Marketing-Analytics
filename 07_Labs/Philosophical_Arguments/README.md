@@ -31,6 +31,18 @@ Choose one specific decision: a cancellation step, mHealth targeting, a pricing 
 
 The normative premise is a proposed course application of contractualism (Scanlon, 1998). Its justification remains open to challenge. It is not a legal determination.
 
+## Subscription Fees and the Authority to Reconsider
+
+Read M9 §§9.7.1–9.7.3 and the [source assessment](../../01_Resources/15_Marketing_Dialectics/10_Personalization_and_Consumer_Autonomy/README.md#paid-commitment-and-the-authority-to-reconsider). Focus on the recommendation concerning fee salience (Iyengar, Park, and Yu, 2022, p. 1116).
+
+1. Separate the membership comparison, mechanism evidence, and untested salience recommendation. Explain why the residual noneconomic component is not itself a measure of irrationality.
+2. Run the [synthetic program](../../03_Data_and_Code/Sunk_Cost_Salience/README.md). Verify that the fee cancels, identify the extra buyers, and reconcile the USD 250 increase in contribution with the USD 250 loss of customer surplus.
+3. State the firm's maxim. Explain whether making difficulty in reconsidering the means of obtaining revenue respects the person as an end (Kant, 1785, 4:428–430). A truthful reminder need not involve deception; specify the actual objection.
+4. Compare the member's reasons for rejecting pressure with the firm's reasons for retaining it (Scanlon, 1998, chapter 5). Identify a feasible message focused on current benefits and the option to decline.
+5. Give the strongest reply: a member deliberately requests commitment support, or a reminder supplies useful information. State what evidence would distinguish these circumstances and how it would change the recommendation.
+
+Write a conclusion using “ought,” with its factual and normative premises. Keep the synthetic loss separate from findings about the published study.
+
 ## Recurring Cases
 
 | Course Connection | Philosophical Question | Evidence and Alternative |

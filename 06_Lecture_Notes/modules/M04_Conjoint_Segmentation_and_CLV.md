@@ -1,6 +1,6 @@
 # M4. Product Preferences, Customer Segments, and Lifetime Value
 
-A subscription retailer must choose a product bundle, decide whom to serve, and determine how much to spend acquiring or retaining customers. These decisions depend on one another because a feature that attracts one segment may be costly to deliver, while a segment with high initial spending may have low retention. Conjoint analysis estimates tradeoffs among product attributes, clustering summarizes patterns of similarity, and customer lifetime value translates future behavior into expected contribution. Together, these comparisons connect the proposed offer to the customers it attracts and the contribution they may generate.
+A subscription retailer chooses a bundle, customers to serve, and acquisition or retention spending. These decisions interact: an attractive feature may be costly, and high initial spending may coexist with low retention. Conjoint analysis estimates attribute tradeoffs, clustering describes similarity, and lifetime value translates future behavior into expected contribution.
 
 ## 4.1 Product Design Requires Tradeoffs
 
@@ -222,7 +222,7 @@ print(json.dumps(result, indent=2))
 
 ## 4.12 Python Calculations for the Synthetic Cases
 
-Run the program below to write the synthetic examples to CSV and reproduce their calculations. Keep the script beside `example_helpers.py` in `03_Data_and_Code/Lecture_Examples`; the separate mHealth programs reproduce the observed-data results.
+Run the program with `example_helpers.py` beside it in `03_Data_and_Code/Lecture_Examples`. It writes the synthetic CSV inputs and reproduces the calculations.
 
 Python source: [m04_synthetic.py](../../03_Data_and_Code/Lecture_Examples/m04_synthetic.py). From its directory, run `python m04_synthetic.py`.
 
@@ -551,6 +551,8 @@ A useful comparison holds the final offer fixed and varies the preceding interac
 The segmentation decision also has distributional consequences. A cluster defined by earlier spending and visits describes behavioral similarity. It does not establish an intrinsic customer type or a justification for restricting access to an essential service. Compare the proposed treatment with customers' needs and the consequences of errors. When a segment receives an offer, record who can obtain it, who is excluded, and whether the exclusion follows the firm's stated objective.
 
 In a conjoint task, price components and cancellation conditions are product attributes when they affect the customer's actual choice. Omitting a mandatory payment from the described price changes the offer respondents evaluate. The FTC fee rule's current coverage includes live-event tickets and short-term lodging; applying it requires the covered transaction and required components. Its scope should be checked in the [FTC's rule guidance](https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions).
+
+A prepaid fee can also raise spending by creating pressure to justify an irrecoverable payment. The recommendation to make that fee salient (Iyengar, Park, and Yu, 2022, p. 1116) therefore requires a different evaluation from improving current benefits. The [complete comparison in §9.7](M09_Marketing_Dialectics.md#971-paid-commitment-and-the-next-purchase) holds current value fixed, reproduces spending and surplus in Python, and assesses the firm’s maxim. Higher lifetime value alone leaves that justification unresolved.
 
 ## 4.16 AI Services, Buyer Burden, and the Outside Option
 

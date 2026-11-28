@@ -8,15 +8,11 @@ Session 05. M4. 170 minutes.
 
 ## Learning Objectives
 
-- Design choice tasks that identify attribute tradeoffs.
-- Compute logit probabilities and willingness to pay.
-- Separate new-product share from incremental category demand.
-- Evaluate a synthetic concept screen using distribution fit, shortlist errors, and independent human outcomes.
+- Design choice tasks and calculate probabilities, willingness to pay, and incremental demand.
+- Evaluate synthetic concept screens against independent human outcomes.
 - Allocate human and synthetic responses at a common accuracy target.
-- Separate better demand information from joint pricing when evaluating customer surplus.
-- Explain why identical product rankings can leave the sign of a welfare change unresolved.
-- Assess demand restrictions without assuming a direction of markup bias from integration.
-- Distinguish price-theory predictions, monetary welfare comparisons, and moral justification of the terms of choice.
+- Assess heterogeneous demand, welfare assumptions, and competing pricing objectives.
+- Distinguish predicted acceptance, monetary welfare, and justified terms of exchange.
 
 ## Related Materials
 

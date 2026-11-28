@@ -8,21 +8,13 @@ Session 11. M7. 170 minutes.
 
 ## Learning Objectives
 
-- Design a holdout that matches deployment and prevents leakage.
-- Compare ranking, calibration, and decision costs.
-- Assess coverage and missing future labels in an availability forecast.
-- Compare identical rankings with different probability losses and demand forecasts.
-- Construct prediction intervals and label sets; compare marginal coverage with segment and routing outcomes.
-- Evaluate grader coverage and asymmetric error costs against explicit reference judgments.
-- Separate anomaly detection, variable localization, event timing, and evidence for a diagnosis.
-- Distinguish token verification, generation cost, answer correctness, and correct request resolution.
-- Explain how training mixtures change feature attribution and evaluate outcomes by service context and checkpoint rule.
-- Evaluate omitted auxiliary bias separately from sampling variance.
-- Distinguish oracle group purity from held-out prediction and detect label use during preprocessing.
-- Compare reconstruction, component errors, feature interpretation, and decision outcomes.
-- Compare geometric similarity, classifier compatibility, coordinate alignment, and retraining on the same descriptions.
-- Evaluate prediction thresholds through customer error costs and reasons.
-- Identify unsupported conclusions accepted by a record checker.
+- Match holdouts to deployment and prevent temporal, customer, and label leakage.
+- Compare ranking, calibration, prediction coverage, and decision costs.
+- Evaluate reference labels, missing outcomes, and grader errors.
+- Separate anomaly detection and localization from evidence for a diagnosis.
+- Compare computational cost, source mixtures, bias, and correct customer resolution.
+- Assess representations through reconstruction, alignment, and downstream outcomes.
+- Identify unsupported conclusions that pass record checks.
 
 ## Related Materials
 

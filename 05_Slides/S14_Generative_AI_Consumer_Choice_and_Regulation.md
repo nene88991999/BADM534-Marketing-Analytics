@@ -8,33 +8,13 @@ Session 14. M8, M9. 170 minutes.
 
 ## Learning Objectives
 
-- Assess AI demand measurements and workflow claims.
-- Explain why a commercial objective can conflict with customer interests.
-- Map a marketing decision to the relevant evidence, jurisdiction, and rule status.
-- Examine the premises connecting commercial results to customer-benefit claims.
-- Compare Kantian, institutional, and Confucian reasons for a marketing recommendation.
-- Evaluate AI experimentation and personalized pricing through evidence, Kantian duties, and current policy scope.
-- Distinguish a pricing allegation, an observed outcome, a model implication, and an ethical justification.
-- Construct an ought conclusion from supported factual premises and a defended normative principle.
-- Compare stakeholder reasons, including those of people with limited influence over public discussion.
-- Assess demand assumptions, feasible pricing alternatives, and individual burdens.
-- Connect a specified antitrust claim to evidence and Scanlonian institutional reasons.
-- Distinguish instrumental rationality, reliable measurement, and reasonable justification of an objective.
-- Compare the moral premises in personalized pricing, dynamic-pricing communication, and data-center reassurance.
-- Assess validity, premise support, and reasonable justification symmetrically for a claim and its criticism.
-- Evaluate the worth of the objective and distinguish empirical representation from the practical standing of affected people.
-- Assess a case interpretation using ontological scope, empirical evidence, and philosophical reasons.
-- Assess conflicts of interest through duties, consumer purposes, and reasons for a feasible alternative.
-- Defend the empirical and moral premises behind reassurance to affected households.
-- Distinguish truth, evidential warrant, and the norms governing disclosure and public justification.
-- Evaluate evidentiary standards through conceptual engineering, error costs, and reasonable objections.
-- Evaluate whether restricted research ought to be conducted, published, or used to justify public action.
-- Explain when statistical insignificance supplies no substantive conclusion about harm, using a public claim and its underlying uncertainty.
-- Evaluate how hierarchical pooling and a protection rule can reduce detection of a minority burden.
-- Evaluate marketing mechanisms and documented engagement practices through user purposes, evidence scope, and reasonable alternatives.
-- Distinguish price-theory predictions, monetary welfare comparisons, and moral justification of the terms of choice.
-- Evaluate data governance through corporate standing, responsibility, maxims, and the conditions for independent correction.
-- Distinguish institutional authority from evidential warrant and assess an affected person’s objection.
+- Assess AI-demand measurements, workflow claims, and their evidential scope.
+- Reconstruct a recommendation through factual premises, a normative principle, and a strong objection.
+- Apply Kantian, Confucian, and Scanlonian reasoning to subscription fees, pricing, engagement, and household reassurance.
+- Compare affected people's reasons, including those with limited influence or access to evidence.
+- Evaluate controls, pooling, uncertainty, and unequal error costs before asserting absence of harm.
+- Assess data artifacts, confidentiality, research responsibility, and independent correction.
+- Distinguish ethical justification, legal elements, jurisdiction, and current rule status.
 
 ## Related Materials
 
@@ -87,6 +67,7 @@ Session 14. M8, M9. 170 minutes.
 - [Replication case and source statuses](../01_Resources/52_Research_Integrity_and_Replication/README.md)
 - [Evidence, Claims, and Decisions](../03_Data_and_Code/Evidence_Governance/README.md)
 - [Evidence and Correction: Optional Practice](../07_Labs/Evidence_Governance/README.md)
+- [Sunk-Cost Salience: Evidence and Python](../03_Data_and_Code/Sunk_Cost_Salience/README.md)
 
 ## Slide 1: Generative AI, Consumer Choice, and Regulation
 
@@ -327,18 +308,7 @@ Negative and positive noumena have distinct roles within the limits of human the
 
 Source: M1 §1.20 and M9 §9.41. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 23: A Measurable Objective Still Needs a Justification
-
-- Predicting acceptance leaves consent and authority to be examined.
-- Fitting heterogeneity leaves the person’s reasons to be considered.
-- An average outcome leaves particular obligations to be justified.
-- Defend which end the firm ought to pursue or abandon.
-
-Examine the specific pricing and data-center arguments. Preserve their actual welfare results and safeguards. The criticism concerns a transition from empirical success to a complete account of welfare or permission. Kantian respect and Scanlonian reasonable rejection offer distinct practical arguments. Neither institutional affiliation nor ease of computation settles their validity. The analytical task begins with ends and authority, then uses evidence to evaluate consequences and alternatives.
-
-Source: M1 §1.20 and M9 §9.41. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
-
-## Slide 24: A Spectrum of Ontological Adequacy
+## Slide 23: A Spectrum of Ontological Adequacy
 
 Assess the scope of an interpretation and the objects its decision requires.
 
@@ -350,7 +320,7 @@ A small model can answer a narrow question well. Ontological laziness occurs whe
 
 Source: M9 §9.42. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 25: Measure and Claim in the Electricity Case
+## Slide 24: Measure and Claim in the Electricity Case
 
 | Recorded Object | Further Question |
 | --- | --- |
@@ -365,7 +335,7 @@ The paper explicitly measures realized revenue per MWh and explains its choice. 
 
 Source: M9 §9.42.4. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md https://doi.org/10.1017/S0003055401003100
 
-## Slide 26: Philosophical Objections to Reduction
+## Slide 25: Philosophical Objections to Reduction
 
 | Argument | Question for the Analysis |
 | --- | --- |
@@ -380,7 +350,7 @@ The arguments concern the grounds of observational knowledge (Sellars, 1956), st
 
 Source: M9 §9.43 and its primary-source links. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 27: Marketing Dialectics: Examine the Premise
+## Slide 26: Marketing Dialectics: Examine the Premise
 
 - State the claim, its evidence, and the premise connecting them.
 - Examine the demand for a complete explanation.
@@ -390,7 +360,7 @@ Transcendental dialectic concerns metaphysical cognition (Kant, 1781/1787). Thes
 
 Source: Marketing Dialectics, §§9.1–9.3. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 28: Definitions Can Predetermine a Claim
+## Slide 27: Definitions Can Predetermine a Claim
 
 - Does cancellation mean a request or a completed action?
 - Does predicted acceptance establish permission?
@@ -401,7 +371,7 @@ M9 §9.19 connects Kantian examination of an inference to the conditions support
 
 Source: M9 §9.19. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 29: Authority and the Customer’s Requested Outcome
+## Slide 28: Authority and the Customer’s Requested Outcome
 
 - A customer asks to cancel.
 - The firm requires a retention survey before accepting the request.
@@ -412,7 +382,7 @@ Technical permission, company authority, customer authorization, and ethical jus
 
 Source: (Li et al., 2026, §§8–9). Original course applications: ../01_Resources/35_Agent_Workflow_Evaluation/README.md ../03_Data_and_Code/Agent_Workflows/README.md
 
-## Slide 30: Commercial Results and Customer Claims
+## Slide 29: Commercial Results and Customer Claims
 
 Causal, measurement, and ethical questions have different premises.
 
@@ -424,7 +394,41 @@ A randomized intervention can establish incremental purchases without establishi
 
 Source: Marketing Dialectics, §§9.1, 9.4. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 31: Advertising Response and Customer Reasons
+## Slide 30: Making a Prepaid Fee Salient
+
+- A membership study recommends emphasizing the up-front fee to encourage purchases.
+- The recommendation follows evidence consistent with sunk costs.
+- The annual program also supplied real benefits and restricted early termination.
+- Membership effects were studied; the salience message was not separately randomized.
+
+The managerial recommendation appears on p. 1116 (Iyengar, Park, and Yu, 2022). The observational analysis combines difference-in-differences and generalized random forests. Roughly two-thirds of spending growth is assigned to a residual noneconomic component, which does not directly measure irrationality. Mechanism analyses examine sunk costs and positive affect. The paper also recognizes possible switching frictions and concentration. The ethical assessment targets the specific recommendation to cultivate sunk-cost pressure.
+
+Source: M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf
+
+## Slide 31: Support Judgment or Intensify Sunk-Cost Pressure?
+
+The past fee cancels from prospective value. Making it salient can still change the decision.
+
+**Figure description:** An irrecoverable fee branches into two comparisons. The upper path assesses present benefits and price; the lower path makes past expenditure a reason to spend again. The moral question concerns the means by which the firm obtains another sale.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_sunk_cost_salience.tex)
+
+The synthetic example in Session 6 raises contribution by USD 250 and lowers customer surplus by USD 250 under its imposed rule. The Kantian concern attaches to making difficulty in reconsidering commercially useful (Kant, 1785, 4:428–430). A truthful reminder can create that pressure without lying. Universalization requires an argument about a specified maxim; an undesirable response alone establishes no contradiction.
+
+Source: M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf
+
+## Slide 32: A Principle the Member Can Challenge
+
+- Maxim: emphasize an irrecoverable payment to obtain further spending through pressure to justify it.
+- Objection: the member bears unwanted expenditure for additional margin.
+- Alternative: show current prices, remaining benefits, spending totals, and a clear option to decline.
+- Chosen commitment benefits require evidence of the member’s purpose.
+
+Compare the individual reasons for rejecting each principle (Scanlon, 1998, chapter 5). The firm’s foregone margin must be connected to actual human burdens; it does not automatically outweigh the member’s complaint. Deliberately requested reminders or useful information can support a different maxim. The firm ought to support prospective judgment and avoid cultivating sunk-cost pressure. M9 §9.7.3 develops the premise and strongest reply.
+
+Source: M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf
+
+## Slide 33: Advertising Response and Customer Reasons
 
 - A joint test concerns whether any advertising coefficient differs from zero.
 - Loan take-up leaves comprehension and borrower outcomes unresolved.
@@ -434,7 +438,7 @@ The public P-Bench task describes a randomized consumer-credit advertising exper
 
 Source: M9 §9.24. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 32: Self-Interest Creates a Burden of Justification
+## Slide 34: Self-Interest Creates a Burden of Justification
 
 A reason for scrutiny is distinct from evidence of misconduct.
 
@@ -446,7 +450,7 @@ Institutional checks can be designed to work under private-interest pursuit with
 
 Source: Marketing Dialectics, §9.10. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 33: Commercial Rewards and Analytical Judgment
+## Slide 35: Commercial Rewards and Analytical Judgment
 
 Specify the responsibility that a competing interest threatens.
 
@@ -458,7 +462,7 @@ Commercial incentives can shape which outcomes are collected before they affect 
 
 Source: M9 §9.45. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 34: Reward Learning and the Scope of Evidence
+## Slide 36: Reward Learning and the Scope of Evidence
 
 - Posting studies and reward experiments inform behavior.
 - Behavioral records do not measure dopamine release.
@@ -469,7 +473,7 @@ Posting behavior responds to experimentally varied social rewards (Lindström et
 
 Source: M9 §9.46 and its source links. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 35: Published Mechanisms Behind Continued Use
+## Slide 37: Published Mechanisms Behind Continued Use
 
 - Similar content sequences can sustain further viewing.
 - Uncertainty can sustain repetition while reducing entry.
@@ -479,7 +483,7 @@ The sequence result depends on similarity and timing; identical content can sati
 
 Source: ../01_Resources/49_Online_Engagement_and_Agency/README.md
 
-## Slide 36: A Streak Can Become a Separate Goal
+## Slide 38: A Streak Can Become a Separate Goal
 
 - A company report explicitly cites logged-streak research.
 - An earlier company experiment raised retention.
@@ -490,7 +494,7 @@ The 2023 company report cites the online 2022 version of the article published i
 
 Source: ../01_Resources/49_Online_Engagement_and_Agency/README.md
 
-## Slide 37: Whose Value Does Gamification Measure?
+## Slide 39: Whose Value Does Gamification Measure?
 
 - Provider value includes completing client surveys.
 - A game-performance proxy represents flow.
@@ -501,7 +505,7 @@ The market-research app study distinguishes game activity from business-serving 
 
 Source: ../01_Resources/49_Online_Engagement_and_Agency/README.md
 
-## Slide 38: Commercial Rewards Around Continued Viewing
+## Slide 40: Commercial Rewards Around Continued Viewing
 
 - A 2019 launch rewarded extended viewing with an ad benefit or offer.
 - The deployment record leaves academic adoption unresolved.
@@ -511,7 +515,7 @@ The company launch establishes historical commercial reinforcement around binge 
 
 Source: ../01_Resources/49_Online_Engagement_and_Agency/README.md
 
-## Slide 39: From Engagement Evidence to a Justified Action
+## Slide 41: From Engagement Evidence to a Justified Action
 
 Each connection requires evidence or a defended normative premise.
 
@@ -523,7 +527,7 @@ A claim about clinical addiction requires appropriate clinical evidence. Ethical
 
 Source: ../01_Resources/49_Online_Engagement_and_Agency/README.md
 
-## Slide 40: Design Risk and a Reasonable Alternative
+## Slide 42: Design Risk and a Reasonable Alternative
 
 - EU notice, February 6, 2026: preliminary TikTok design findings.
 - Compare a user-chosen boundary with unrestricted continuation.
@@ -533,7 +537,7 @@ The European Commission notice concerns the DSA, including minors and vulnerable
 
 Source: ../01_Resources/49_Online_Engagement_and_Agency/README.md
 
-## Slide 41: Reasons for Honoring a Stopping Instruction
+## Slide 43: Reasons for Honoring a Stopping Instruction
 
 Defend the factual and normative premises, then compare objections.
 
@@ -545,7 +549,7 @@ State the principle permitting a firm to override a boundary for revenue and com
 
 Source: M9 §9.47. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 42: A Synthetic Feed Decision
+## Slide 44: A Synthetic Feed Decision
 
 - Fixed population: 1,000 adult user-days per design.
 - Endless feed: USD 0.314 contribution; 85.6% goal completion.
@@ -556,7 +560,7 @@ The constructed population contains 800 leisure and 200 time-limited users. Unde
 
 Source: M9 §9.48. ../03_Data_and_Code/Conflicts_of_Interest/README.md
 
-## Slide 43: Justify the Practice Before Ranking Its Performance
+## Slide 45: Justify the Practice Before Ranking Its Performance
 
 A commercial ranking also needs a justified set of permissible actions.
 
@@ -568,7 +572,7 @@ Kantian duties cannot automatically be replaced by a finite penalty in an object
 
 Source: Marketing Dialectics, Sections 9.16–9.17. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 44: Confucian Perspectives: Profit and Responsibility
+## Slide 46: Confucian Perspectives: Profit and Responsibility
 
 - Evaluate how profit is obtained and which relationships sustain it.
 - A trusted adviser or customer-care role carries standards of conduct.
@@ -578,7 +582,7 @@ The Analects (Confucius, 2015, 4.5, 4.16) places righteousness in the evaluation
 
 Source: Marketing Dialectics, §§9.11.1–9.11.2. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 45: Truthful Challenge and Cultivated Judgment
+## Slide 47: Truthful Challenge and Cultivated Judgment
 
 - Harmony can include reasoned disagreement.
 - Learning and reflection should discipline an AI-generated answer.
@@ -588,7 +592,7 @@ The Analects (Confucius, 2015, 13.23, 14.22, 2.15) supports discussion of truthf
 
 Source: Marketing Dialectics, §§9.11.3–9.11.4. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 46: Synthetic Personas and Actual Consumers
+## Slide 48: Synthetic Personas and Actual Consumers
 
 - Generated reactions can inform hypotheses about product needs.
 - Claims about customer preferences require evidence from the relevant people.
@@ -598,7 +602,7 @@ M9 §9.18.4 examines whose judgments a firm claims to represent. Kantian respect
 
 Source: Marketing Dialectics §9.18.4. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 47: Agreement and Independent Reasons
+## Slide 49: Agreement and Independent Reasons
 
 - Identify shared data, labels, and objectives behind agreement.
 - Check the claim against evidence with a justified reference.
@@ -609,7 +613,7 @@ Several models can agree because they share conventions and information. In mHea
 
 Source: M9 §9.21. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 48: Demand Information and Consumer Surplus
+## Slide 50: Demand Information and Consumer Surplus
 
 | Objective | Signal $r$ | Profit | Consumer Surplus |
 | --- | --- | --- | --- |
@@ -624,7 +628,7 @@ Holding the objective fixed while improving the demand signal can reduce consume
 
 Source: Original synthetic model. M4 Section 4.26. ../03_Data_and_Code/Pricing_Competition/README.md
 
-## Slide 49: A Choice Procedure Can Change Renewal
+## Slide 51: A Choice Procedure Can Change Renewal
 
 - A direct offer and an offer preceded by questions can produce different choices.
 - The customer still makes the final selection.
@@ -634,7 +638,7 @@ Questions, defaults, or retention prompts can precede a fixed target decision. T
 
 Source: M8, Section 8.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md
 
-## Slide 50: Opposed Interests
+## Slide 52: Opposed Interests
 
 Suppose renewal yields firm margin $\nu>0$ and costs the customer $\sigma>0$ relative to declining.
 
@@ -648,7 +652,7 @@ This conditional comparison holds the offer, monetary values, and relevant respo
 
 Source: M8, Section 8.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md
 
-## Slide 51: Profit and Customer Value Can Move Oppositely
+## Slide 53: Profit and Customer Value Can Move Oppositely
 
 Synthetic probabilities and fixed stakes. Direct renewal is 20%.
 
@@ -660,7 +664,7 @@ The direct-choice benchmark is distinct from the consumer-preferred procedure. R
 
 Source: M8, Section 8.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md
 
-## Slide 52: Experimentation Selects the Commercial Winner
+## Slide 54: Experimentation Selects the Commercial Winner
 
 - A fixed set of procedures has stable renewal probabilities.
 - Independent randomized samples estimate each probability.
@@ -670,7 +674,7 @@ The result requires common fixed stakes, a fixed catalog chosen before the exper
 
 Source: M8, Section 8.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md
 
-## Slide 53: Evidence for a Small Cancellation Burden
+## Slide 55: Evidence for a Small Cancellation Burden
 
 Hypothetical summary statistics and prespecified five-second bounds.
 
@@ -682,7 +686,7 @@ Two one-sided tests at 5% require the 90% t interval within both bounds. A six-s
 
 Source: M9 §§9.25–9.26. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 54: The HBS No-Increase Claim is Misleading
+## Slide 56: The HBS No-Increase Claim is Misleading
 
 - Weak detection does not establish small economic costs.
 - The four-developer estimate leaves positive price increases unresolved.
@@ -692,7 +696,7 @@ The categorical subgroup claim is documented in M8 §8.31 (Kost, 2026). Table 4 
 
 Source: (Kost, 2026): https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple ; (Rana et al., 2026, Table 4); (Zhao, 2026): https://www.theenergymag.com/news/market-news/data-center-add-little-home-power-cost-study ; M8 §8.31.1 and M9 §9.26. ../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md
 
-## Slide 55: The Same Average Can Conceal Unequal Burdens
+## Slide 57: The Same Average Can Conceal Unequal Burdens
 
 Synthetic monthly cost allocations; fixed use and population.
 
@@ -704,27 +708,17 @@ Both scenarios add USD 2,000 to bills for 1,000 households using one MWh each. D
 
 Source: M9 §§9.25–9.26. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 56: Ontology, Evidence, and Justification
-
-- Ontology: distinguish utilities, households, ownership, contracts, and authority.
-- Evidence: identify which claims the estimates and bounds support.
-- Justification: explain why affected people may bear the remaining risk.
-
-A narrow price study can be valid within its scope. The category error occurs when its aggregate becomes a complete account of household harm or agency. Four named owners versus other owners is not automatically cloud provision versus colocation. Functional assessment of concepts asks whether categories serve the decision (Thomasson, 2025). Compliance with a rule, endorsement of its reasons, and authorization remain distinct.
-
-Source: M9 §§9.25–9.26. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
-
-## Slide 57: Respect for Persons Requires Honest Uncertainty
+## Slide 58: Respect for Persons Requires Honest Uncertainty
 
 - An interested party owes reasons for imposing costs on others.
 - An insensitive test cannot certify safety through nonrejection.
 - Preserve opportunities to challenge evidence and obtain review.
 
-Kantian universalization examines a rule that advertises safety whenever a test fails to reject, regardless of sensitivity. Such a practice rewards weak measurement and undermines evidentiary trust. The humanity formulation treats households as persons capable of judgment. Confucian trustworthiness requires descriptions that match conduct and a responsible response to inconvenient findings. Self-interest motivates substantiation; it does not establish guilt or deliberate deception.
+A rule advertising safety whenever a test fails to reject rewards insensitive measurement. Kantian respect concerns the household’s ability to assess the offered reasons; Confucian trustworthiness requires descriptions that match evidence and correction when they fail. Self-interest motivates scrutiny without establishing deliberate deception.
 
 Source: M9 §§9.25–9.26. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 58: Validity Leaves the Premises Open to Challenge
+## Slide 59: Validity Leaves the Premises Open to Challenge
 
 - Suppose every revenue gain justified adoption.
 - A proven revenue gain would then support adoption.
@@ -735,7 +729,7 @@ The conditional deduction is valid, while soundness also requires true premises.
 
 Source: M9 §9.40. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 59: Preserve Meaning Through the Argument
+## Slide 60: Preserve Meaning Through the Argument
 
 - A purchase is evidence of a transaction.
 - Consent requires an account of information and authority.
@@ -746,7 +740,7 @@ Terms must keep their meanings across premises and conclusion. Willingness to pa
 
 Source: M9 §9.40. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 60: A Counterexample Must Preserve the Premises
+## Slide 61: A Counterexample Must Preserve the Premises
 
 Assess the original recommendation and its criticism through the same five steps.
 
@@ -758,7 +752,7 @@ Use the exact source passage. A construction can demonstrate that an inference f
 
 Source: M9 §9.40. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 61: Detection and Reassurance Across Two Cases
+## Slide 62: Detection and Reassurance Across Two Cases
 
 - Electricity: reported precision leaves positive price effects unresolved.
 - Pricing: adjustment or pooling can weaken detection of a harmed group.
@@ -768,7 +762,7 @@ The common issue is whether the procedure could reliably detect a consequential 
 
 Source: M6 §§6.34, 6.46.4; M9 §9.83. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md ; ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md
 
-## Slide 62: Historical Agreement Leaves Future Costs Open
+## Slide 63: Historical Agreement Leaves Future Costs Open
 
 A synthetic capacity threshold changes extrapolation while preserving historical responses.
 
@@ -780,7 +774,7 @@ The construction gives both accounts exact agreement throughout the historical s
 
 Source: M9 §9.27. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 63: What Ought the Firm Do?
+## Slide 64: What Ought the Firm Do?
 
 - Identical bills can coexist with different opportunities to challenge a decision.
 - State the factual premises and the principle governing affected people.
@@ -790,7 +784,7 @@ Payment records conduct under available conditions. Endorsement, permission, and
 
 Source: M9 §§9.27–9.32. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 64: Flat Average Prices Can Accompany Higher Bills
+## Slide 65: Flat Average Prices Can Accompany Higher Bills
 
 - Average bill equals average revenue per MWh times mean use.
 - Synthetic fixed population: USD 100/MWh with bills rising from USD 100 to USD 110.
@@ -800,7 +794,7 @@ The example holds 1,000 customer accounts fixed and raises monthly sales from 1,
 
 Source: M2 §2.28.1 and M6 §6.35. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 65: Project Status Does Not Settle Responsibility
+## Slide 66: Project Status Does Not Settle Responsibility
 
 - Investment can create obligations before a center operates.
 - Cancellation may leave costs, developer guarantees, and a recovery decision.
@@ -810,7 +804,7 @@ A utility with zero operating additions can still be exposed to project-related 
 
 Source: M9 §9.27.6 and institutional assessment. ../01_Resources/41_Statistical_Claims_and_Decisions/INSTITUTIONAL_ASSESSMENT.md
 
-## Slide 66: From Premises to an Ought Conclusion
+## Slide 67: From Premises to an Ought Conclusion
 
 Facts and a defended principle jointly support a conditional recommendation.
 
@@ -822,7 +816,7 @@ The hypothetical customer has made a verified cancellation request, and a secure
 
 Source: M9 §§9.30–9.32; selected readings on reasons and stakeholder obligations. ../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md
 
-## Slide 67: Compare Reasons for Rejecting Each Principle
+## Slide 68: Compare Reasons for Rejecting Each Principle
 
 Compare affected positions and feasible alternatives; answer the strongest objection.
 
@@ -834,7 +828,7 @@ Reasonable rejection is a judgment about reasons under principles of general reg
 
 Source: M9 §§9.30–9.32; selected readings on reasons and stakeholder obligations. ../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md
 
-## Slide 68: Stakeholders Beyond the Firm
+## Slide 69: Stakeholders Beyond the Firm
 
 - Identify people affected even when they are absent from the dataset.
 - Separate managerial attention from the justification of a duty.
@@ -844,7 +838,7 @@ Descriptive, instrumental, and normative uses of stakeholder theory require diff
 
 Source: M9 §§9.30–9.32; selected readings on reasons and stakeholder obligations. ../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md
 
-## Slide 69: Residents Ought Not Have to Disprove Unsupported Reassurance
+## Slide 70: Residents Ought Not Have to Disprove Unsupported Reassurance
 
 - The institution must substantiate the assurance it publishes.
 - An exposed household can reasonably reject unsupported certainty.
@@ -854,7 +848,7 @@ The duty to substantiate a public claim belongs to the party making it. Requirin
 
 Source: (Kost, 2026): https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple ; M9 §§9.30–9.32. ../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md
 
-## Slide 70: Lower Profit After Workers and Vendors Are Paid
+## Slide 71: Lower Profit After Workers and Vendors Are Paid
 
 For one period, hold payments, quantities, quality, and operations fixed.
 
@@ -868,7 +862,7 @@ Revenue R, wages W, purchased-input expenses V, and other recognized expenses O 
 
 Source: M9 §§9.83.1–9.83.4. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 71: Whose Loss Supplies a Reason?
+## Slide 72: Whose Loss Supplies a Reason?
 
 Compare personal burdens and feasible alternatives before deciding who bears uncertainty.
 
@@ -880,7 +874,7 @@ Moral agency, moral patiency, and legal personality answer distinct questions (H
 
 Source: ../01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/README.md ; ../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md
 
-## Slide 72: Mechanism Evidence and Public Reassurance
+## Slide 73: Mechanism Evidence and Public Reassurance
 
 - Calls and filings document recovery plans and competing claims.
 - The electricity paper itself permits recovery and positive spillovers.
@@ -890,7 +884,7 @@ New 2026 disclosures raise questions about future costs and allocations beyond t
 
 Source: M5 §5.27. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md M9 §9.33. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 73: Whose Account of Affordability is Missing?
+## Slide 74: Whose Account of Affordability is Missing?
 
 - Investor calls give management and financial analysts a structured voice.
 - Household experience and authority require additional sources.
@@ -900,7 +894,7 @@ Distinguish a factual recovery plan from the normative claim that affected peopl
 
 Source: M9 §9.33. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 74: When Ought a Research Claim Be Published?
+## Slide 75: When Ought a Research Claim Be Published?
 
 - Identify the evidence worth preserving and the interpretation needing support.
 - Compare a corrected release, further review, and rejection of the proposed version.
@@ -910,7 +904,7 @@ A paper need not be released in a form that attaches unsupported reassurance to 
 
 Source: M9 §§9.28–9.30. ../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md
 
-## Slide 75: Favorable Framing and Justified Acceptance
+## Slide 76: Favorable Framing and Justified Acceptance
 
 - Pricing language may emphasize discounts, flexibility, or convenience.
 - Research coverage may emphasize reassurance about consumer costs.
@@ -920,7 +914,7 @@ The verified Wendy's February 27, 2024 statement describes intended digital-boar
 
 Source: M9 §9.31. ../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md
 
-## Slide 76: A Cancellation Evaluation
+## Slide 77: A Cancellation Evaluation
 
 - Include a direct-cancellation comparison.
 - Record whether optional retention content can be refused before exposure.
@@ -930,7 +924,7 @@ An effective refusal path and an independent value measure reveal dimensions hid
 
 Source: M8, Section 8.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md
 
-## Slide 77: Same Renewal, Different Customer Intent
+## Slide 78: Same Renewal, Different Customer Intent
 
 Synthetic populations: 1,000 customers each, one renewal month.
 
@@ -942,7 +936,7 @@ Intent is stipulated before billing. All-customer unwanted shares are 2% and 30%
 
 Source: Marketing Dialectics, §9.5. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 78: A Welfare Comparison
+## Slide 79: A Welfare Comparison
 
 Synthetic stakes distinguish profit from customer value.
 
@@ -961,7 +955,7 @@ The combined change is 0.40 dollars per potential customer in this example. The 
 
 Source: M8, Section 8.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md
 
-## Slide 79: Coding Exercise: A Marketing Evaluation
+## Slide 80: Coding Exercise: A Marketing Evaluation
 
 - Reproduce the two populations with identical billed renewal.
 - Keep unknown intent separate and compare the relevant denominators.
@@ -971,7 +965,7 @@ Run ../03_Data_and_Code/Marketing_Dialectics/evaluate_retention.py. The full pro
 
 Source: ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 80: Federal Cancellation Policy: Current Status
+## Slide 81: Federal Cancellation Policy: Current Status
 
 - July 2025: the Eighth Circuit vacated the 2024 FTC rule.
 - February 2026: the FTC restored the earlier prenotification rule.
@@ -981,7 +975,7 @@ Checked November 5, 2026. The court identified a procedural deficiency. The Marc
 
 Source: ../01_Resources/13_Consumer_Agency_and_Recent_Research/Policy/README.md
 
-## Slide 81: Cancellation Rules Differ by Jurisdiction
+## Slide 82: Cancellation Rules Differ by Jurisdiction
 
 - California strengthened its Automatic Renewal Law on July 1, 2025.
 - New York City's separate rule took effect October 1, 2026.
@@ -991,7 +985,7 @@ California guidance describes online cancellation without obstruction for online
 
 Source: ../01_Resources/13_Consumer_Agency_and_Recent_Research/Policy/README.md
 
-## Slide 82: Research Frequency and Policy Importance
+## Slide 83: Research Frequency and Policy Importance
 
 - Social influence leads the selected literature clusters.
 - Exit friction can affect many customers even with few papers in the sample.
@@ -1001,7 +995,7 @@ Journal counts give each paper equal weight and do not measure market exposure o
 
 Source: ../03_Data_and_Code/Consumer_Agency_Literature/README.md
 
-## Slide 83: Pricing, Reviews, and Delivery
+## Slide 84: Pricing, Reviews, and Delivery
 
 - Price-display rules require attention to the covered industry.
 - Reviews presented as customer experiences require truthful provenance.
@@ -1011,7 +1005,7 @@ The FTC fee rule covers live-event tickets and short-term lodging. Its review ru
 
 Source: Primary-source scope and status record: ../06_Lecture_Notes/ETHICS_AND_REGULATION.md.
 
-## Slide 84: Pricing Language and Regulatory Evidence
+## Slide 85: Pricing Language and Regulatory Evidence
 
 - Shelf infrastructure, price rules, and consumer effects are separate objects.
 - The FTC's January 2025 report describes research on pricing intermediaries.
@@ -1021,7 +1015,7 @@ The US FTC Section 6(b) staff research summaries report preliminary findings. Th
 
 Source: M8, Section 8.16. FTC, January 2025, pp. 1–3. https://www.ftc.gov/system/files/ftc_gov/pdf/p246202_surveillancepricing6bstudy_researchsummaries_redacted.pdf
 
-## Slide 85: Personalized Pricing: Policy Status
+## Slide 86: Personalized Pricing: Policy Status
 
 - FTC: August 2026 proposal; October 2026 information-gathering inquiry.
 - New York: disclosure law in effect; broader restrictions await enactment.
@@ -1031,7 +1025,7 @@ Checked November 6, 2026. The FTC proposal cites the personalized-pricing study 
 
 Source: ../01_Resources/16_AI_Experimentation_and_Pricing/02_Policy/README.md
 
-## Slide 86: Environmental Claims: Two Different Decisions
+## Slide 87: Environmental Claims: Two Different Decisions
 
 - 2023 Shell ads: the ASA upheld the overall-impression complaint.
 - 2025 Shell ad: the ASA accepted the contextualized communication.
@@ -1041,7 +1035,7 @@ UK ASA, June 7, 2023: omitted context about the balance of business activities m
 
 Source: Marketing Dialectics, §9.8. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 87: A Product Fact and a Portfolio Impression
+## Slide 88: A Product Fact and a Portfolio Impression
 
 The scope of the conclusion determines the evidence required.
 
@@ -1053,7 +1047,7 @@ A true statement about one product can be insufficient to support a broader impr
 
 Source: Marketing Dialectics, §9.8. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 88: Digital Service and Feasible Customer Choice
+## Slide 89: Digital Service and Feasible Customer Choice
 
 - Offer assistance while preserving a usable alternative.
 - Measure completion, customer time, and firm cost on a fixed roster.
@@ -1063,7 +1057,7 @@ An optional assistance intervention can expand feasible choices. A mandatory app
 
 Source: (Pereira et al., 2026); original course calculations. ../01_Resources/38_Digital_Usage_and_Inclusion/README.md
 
-## Slide 89: Evidence and Authority to Classify a Customer
+## Slide 90: Evidence and Authority to Classify a Customer
 
 - Kantian critique examines the move from area activity to individual ability.
 - Respect for persons requires reasons for restrictions and usable correction.
@@ -1073,7 +1067,7 @@ A stable cluster does not authorize a firm to remove an individual’s options. 
 
 Source: (Pereira et al., 2026); original course calculations. ../01_Resources/38_Digital_Usage_and_Inclusion/README.md
 
-## Slide 90: Reliable Measurement and a Worthy Objective
+## Slide 91: Reliable Measurement and a Worthy Objective
 
 Unbiasedness and precision support factual premises. The goal and treatment of people require reasons.
 
@@ -1085,7 +1079,7 @@ Statistical unbiasedness concerns an estimator across repetitions of a specified
 
 Source: ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 91: Rational Acceptance and Reasonable Objection
+## Slide 92: Rational Acceptance and Reasonable Objection
 
 - Instrumental rationality: an effective choice for a selected aim.
 - Reasonableness: a principle justified through affected people’s reasons.
@@ -1094,16 +1088,6 @@ Source: ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 Suppose an urgently dependent customer accepts a surcharge that a seller predicts exactly. The seller and customer can each act effectively for their immediate aims while the rule faces an objection to avoidable exploitation. Examine the feasible lower offer, the seller’s costs and risks, and the reasons of other affected people. Instrumental rationality is one sense of rationality; broader rational thought can include morality. Reasonableness is neither majority preference nor an unconditional veto. State what fact or reason would change the conclusion.
 
 Source: (Scanlon, 1998, chapter 5, §2, pp. 191–194). https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf
-
-## Slide 92: Pricing and Public Reassurance
-
-- Personalized prices: predicted acceptance and authority to impose a burden.
-- Dynamic pricing: discount claims, full price paths, and usable alternatives.
-- Data centers: average-price evidence, household exposure, and a voice in allocation.
-
-The practices share a need to justify consequential treatment to affected people. Personalization uses customer information; dynamic pricing can change a common price over time. Wendy’s documented statement concerns its announced policy, with implementation requiring evidence. The data-center case retains the criticisms of inference and public interpretation. Even exact knowledge of a narrow historical effect would leave future cost recovery, household bills, failed projects, and participation unresolved. Nearby residents, utility customers, and eventual cost bearers are distinct populations. Compare a rule allowing favorable evidence to close debate with proportionate substantiation and answers to material objections. Similarities do not establish identical harms or motives.
-
-Source: M9 §§9.26, 9.31–9.34 and M5 §5.27. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
 ## Slide 93: Same Tested Demand, Opposite Welfare Signs
 
@@ -1209,18 +1193,7 @@ The hypothetical remedy separates useful independent forecasting from a proved r
 
 Source: ../01_Resources/16_AI_Experimentation_and_Pricing/ANTITRUST_AND_REASONS.md https://www.justice.gov/atr/case/us-and-plaintiff-states-v-realpage-inc
 
-## Slide 102: Name What Would Change the Conclusion
-
-- New randomized cells can distinguish response models.
-- Independent valuations can narrow welfare disagreement.
-- Matched household evidence can support a narrower reassurance claim.
-- A serious objection can change the proposed principle.
-
-Scientific criticism remains open to correction. For electricity claims, informative uncertainty bounds, a credible comparison, household outcomes, and documented recovery protections could support reassurance within their scope. For pricing, evidence about feasible alternatives and legitimate operating needs can change the moral assessment. Reasonable rejection concerns reasons from affected positions, not a vote or commercial acceptance alone.
-
-Source: M9 §9.40. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
-
-## Slide 103: Personalization and the Learner’s Authority
+## Slide 102: Personalization and the Learner’s Authority
 
 - Keep the source argument and consequential assumptions accessible.
 - Allow a learner to change representations and challenge the conclusion.
@@ -1230,7 +1203,7 @@ A student can reasonably object to an explanation that hides the premise on whic
 
 Source: M9, Section 9.44, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 104: Whose Burdens Survive the Sample Restriction?
+## Slide 103: Whose Burdens Survive the Sample Restriction?
 
 The affected population retains its standing when records are incomplete.
 
@@ -1242,7 +1215,7 @@ The proposed Scanlonian objection concerns an unexamined burden and the evidence
 
 Source: ../01_Resources/44_Bad_Controls_and_Project_Exposure/README.md
 
-## Slide 105: Thoughtful Design Gives Reasons for the Comparison
+## Slide 104: Thoughtful Design Gives Reasons for the Comparison
 
 - A precise selected-population result does not settle the full burden.
 - Identify the missing empirical premise and the household’s objection.
@@ -1252,7 +1225,7 @@ In the synthetic savings scenario, the operating-project effect is minus 2 dolla
 
 Source: ../03_Data_and_Code/Bad_Controls/README.md
 
-## Slide 106: Created Records and Reasons Owed to People
+## Slide 105: Created Records and Reasons Owed to People
 
 Creation, evidential warrant, and justification require different premises.
 
@@ -1264,7 +1237,7 @@ The artifactual application asks who designed the record and what practices gove
 
 Source: M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 107: Truth, Evidence, and Permission
+## Slide 106: Truth, Evidence, and Permission
 
 A correct record supports neither a causal attribution nor a policy on its own.
 
@@ -1276,7 +1249,7 @@ Ask students to supply the missing premise at each arrow. Logical validity does 
 
 Source: M9 §§9.51–9.54. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 108: Who Ought to Produce the Evidence?
+## Slide 107: Who Ought to Produce the Evidence?
 
 - Residents may bear a burden while institutions control the relevant records.
 - A reasonable principle provides proportionate scrutiny and privacy protection.
@@ -1286,7 +1259,7 @@ Develop the contractualist premises (Scanlon, 1998): material burden, informatio
 
 Source: M9 §§9.51–9.54. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 109: How Agreements Can Shape the Public Record
+## Slide 108: How Agreements Can Shape the Public Record
 
 Identify actual terms: access, permitted analysis, and publication are separate gates.
 
@@ -1298,7 +1271,7 @@ An NDA may concern confidentiality alone; a data-use or research agreement may a
 
 Source: M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 110: One History, Three Research Agreements
+## Slide 109: One History, Three Research Agreements
 
 | Hypothetical Agreement | Access | Public Scrutiny |
 | --- | --- | --- |
@@ -1312,7 +1285,7 @@ Under A, researchers may publish nonidentifying aggregates after a bounded revie
 
 Source: M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 111: Should Research Under an NDA Exist?
+## Slide 110: Should Research Under an NDA Exist?
 
 - Separate conducting, publishing, and relying on the study.
 - Defend terms that justify proceeding, renegotiating, or refusing.
@@ -1322,7 +1295,7 @@ Give the strongest argument for useful inquiry under confidentiality and the str
 
 Source: M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 112: Corporate Agency and Human Protections
+## Slide 111: Corporate Agency and Human Protections
 
 - Legal personhood, moral agency, and moral standing are distinct.
 - Corporate protection requires a defended interest.
@@ -1332,7 +1305,7 @@ The corporate-rights argument can rest on interests of people and legitimate pub
 
 Source: M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 113: Justifying Confidentiality
+## Slide 112: Justifying Confidentiality
 
 Specify the protected interest and compare feasible scrutiny.
 
@@ -1344,17 +1317,17 @@ Human privacy can justify protected access. A commercial interest requires its o
 
 Source: M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 114: Confidentiality and Corporate Accountability
+## Slide 113: Confidentiality and Corporate Accountability
 
 - The Kilts policies distinguish panelist and corporate confidentiality.
 - Specified contentious research requires corporate masking.
 - Access and use rules affect who can challenge a finding.
 
-The public policy and advisory guidance checked November 27, 2026 document the restrictions. Accepted project terms govern. M9 §9.65.5 and the policy guide distinguish review authority from an established adverse-result veto. The normative comparison concerns participation, privacy, and accountability. ../01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/KILTS_CASE.md
+The public policy and advisory guidance checked November 27, 2026 document the restrictions. Accepted project terms govern. M9 §9.65.5 and the policy guide distinguish review authority from an established adverse-result veto. The normative comparison concerns participation, privacy, and accountability.
 
-Source: M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+Source: M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md ../01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/KILTS_CASE.md
 
-## Slide 115: How Much Reliance Does the Claim Deserve?
+## Slide 114: How Much Reliance Does the Claim Deserve?
 
 - Identify the actual access and publication rights.
 - Separate same-input reproduction, independent reanalysis, and new-data replication.
@@ -1364,7 +1337,7 @@ An NDA label alone proves neither suppression nor falsity. Absence of a disclose
 
 Source: M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 116: Responsibility for a Data Artifact
+## Slide 115: Responsibility for a Data Artifact
 
 Allocate duties to actors with knowledge and control.
 
@@ -1376,7 +1349,7 @@ The problem of many hands makes responsibility difficult to assign without makin
 
 Source: M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 117: From a Maxim to an Ought Conclusion
+## Slide 116: From a Maxim to an Ought Conclusion
 
 State the circumstance, action, and end.
 
@@ -1388,7 +1361,7 @@ A maxim should faithfully describe the actual rule of action (Kant, 1785, 4:400n
 
 Source: M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 118: A Maxim of Scholarly Reassurance
+## Slide 117: A Maxim of Scholarly Reassurance
 
 - Suppose adverse evidence is withheld to obtain public trust.
 - The claim of independence relies on concealing the operative rule.
@@ -1398,7 +1371,7 @@ This hypothetical exposes the reasons governing the practice. It attributes no u
 
 Source: M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 119: Replication and Research Integrity
+## Slide 118: Replication and Research Integrity
 
 - A coefficient can be reproduced from unreliable records.
 - A failed replication alone does not establish fraud.
@@ -1408,7 +1381,7 @@ The signing paper was retracted in 2021. The self-concept paper received a 2024 
 
 Source: M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 120: The Record and the Responsibility
+## Slide 119: The Record and the Responsibility
 
 - The public insurance artifact enabled independent inspection.
 - Workbook patterns require investigation of provenance and process.
@@ -1418,7 +1391,7 @@ The complete independent Python assessment is in M2 §2.35. The author’s 2024 
 
 Source: M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 121: How Correction Becomes Possible
+## Slide 120: How Correction Becomes Possible
 
 Access, investigation, response, and institutional action work together.
 
@@ -1430,7 +1403,7 @@ Openness makes criticism possible without guaranteeing that it occurs promptly. 
 
 Source: M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 122: The Harm of an Unreliable Recommendation
+## Slide 121: The Harm of an Unreliable Recommendation
 
 - An attractive intervention can displace effective safeguards.
 - Affected people deserve reasons they can contest.
@@ -1440,7 +1413,7 @@ These are mechanisms of potential downstream harm; the integrity cases do not es
 
 Source: M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 123: Evidentiary Standards Allocate Uncertainty
+## Slide 122: Evidentiary Standards Allocate Uncertainty
 
 A definition of harm and a decision rule determine which concerns receive a response.
 
@@ -1452,7 +1425,7 @@ Conceptual engineering asks how concepts organize attention and responses (Hasla
 
 Source: ../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md
 
-## Slide 124: The Critical Claim Must Name the Asymmetry
+## Slide 123: The Critical Claim Must Name the Asymmetry
 
 - Can a firm act on forecasts while customers need precise causal proof for protection?
 - Who bears the consequences while that proof remains unavailable?
@@ -1462,7 +1435,7 @@ The criticism is strongest when it specifies the rule, the action, access to evi
 
 Source: ../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md
 
-## Slide 125: A Possible Explanation Does Not Grant Permission
+## Slide 124: A Possible Explanation Does Not Grant Permission
 
 Model fit, empirical attribution, and permissible action require different premises.
 
@@ -1474,7 +1447,7 @@ The modal analysis distinguishes model-relative possibility from an empirical cl
 
 Source: M9 §§9.57.1–9.57.3. ../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md
 
-## Slide 126: Greater Precision Can Conceal a Minority Burden
+## Slide 125: Greater Precision Can Conceal a Minority Burden
 
 | Synthetic Comparison | Unpooled | Pooled |
 | --- | --- | --- |
@@ -1490,7 +1463,7 @@ The scalar conditional update is exactly the hierarchical normal-regression step
 
 Source: M6 §6.46. ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md
 
-## Slide 127: Who Pays for the More Precise Rule?
+## Slide 126: Who Pays for the More Precise Rule?
 
 At the pooled endpoint, a 1% precision increase raises synthetic missed-harm loss by about 0.40% locally.
 
@@ -1502,7 +1475,7 @@ The precision elasticity is .3999 at weight 2/7. Among 10,000 consumers, ten per
 
 Source: M6 §6.46; M9 §§9.57.5–9.57.6. ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md
 
-## Slide 128: Build an Argument for Action Under Uncertainty
+## Slide 127: Build an Argument for Action Under Uncertainty
 
 An ought conclusion requires supported factual premises and a defended principle.
 
@@ -1514,7 +1487,7 @@ A person’s interests extend beyond a dataset. Credible institutional evidence 
 
 Source: ../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md
 
-## Slide 129: Evaluate the Strongest Reply
+## Slide 128: Evaluate the Strongest Reply
 
 - False condemnation can harm livelihood, useful services, and fair procedures.
 - Missed harm can persist when entry, exit, or public challenge is difficult.
@@ -1524,7 +1497,7 @@ The influential argument that precedent makes false positives persistent while e
 
 Source: ../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md
 
-## Slide 130: Statistical Virtues and Ontological Adequacy
+## Slide 129: Statistical Virtues and Ontological Adequacy
 
 Better estimation can leave the target and its omitted relations unchanged.
 
@@ -1532,31 +1505,11 @@ Better estimation can leave the target and its omitted relations unchanged.
 
 [Editable TikZ](../06_Lecture_Notes/figures/M09_statistical_virtues_and_ontology.tex)
 
-Ontological laziness occurs when a convenient representation replaces the relevant object without defending the substitution. Narrower uncertainty does not by itself establish movement toward a more adequate account. A small model can support a justified narrow claim. An allegation of inadequacy must identify a consequential omitted relation and answer the strongest reply. The distinction draws on abstraction and ontology while preserving the separate roles of evidence and practical justification (Whitehead, 1925; Bhaskar, 2007; Scanlon, 1998).
+Ontological laziness occurs when a convenient representation replaces the relevant object without defending the substitution. Identify the consequential omission: household incidence behind average prices, a minority burden behind population MSE, or customer purposes behind activity. Every model abstracts, so the criticism must explain why this omission changes the claim. A narrow result can remain useful. Empirical representation and practical justification retain separate roles (Whitehead, 1925; Bhaskar, 2007; Scanlon, 1998). Constructive empiricism also separates observability from existence (van Fraassen, 1980, pp. 18–19).
 
 Source: ../01_Resources/48_Statistical_Virtues_and_Ontology/README.md
 
-## Slide 131: Which Object Disappears from the Argument?
-
-- Electricity: an average unit price is used to reassure about household burdens.
-- Pooling: an overall error criterion is used to settle a minority group’s protection.
-- Engagement: recorded activity becomes the definition of customer benefit.
-
-These are specific extensions to assess. The electricity comparison retains the HBS caveat and the study’s positive estimates. The pooling case is synthetic and uses the exact conditional update documented in M4 §4.31.4; population MSE, harmed-group risk, and false flags all remain reported. Engagement supplies a possible value-capture mechanism, not an empirical finding about a particular platform. The philosophical objection names the missing relation and explains how it affects interpretation or action. M9 §9.68.
-
-Source: ../01_Resources/48_Statistical_Virtues_and_Ontology/README.md
-
-## Slide 132: An Omission Must Matter to the Claim
-
-- Name the object, its representation, and the consequential omission.
-- Explain why the statistical virtue does not repair that omission.
-- Defend an ought conclusion and answer the strongest reasonable objection.
-
-Every model abstracts, and rigorous estimation can protect people from arbitrary claims. This strongest reply requires a critic to identify why the particular omission matters. Observability is also distinct from existence in a serious empiricist account (van Fraassen, 1980, pp. 18–19). The critique is strongest when a narrow result receives authority over a broader dispute. Reasons for a safeguard require evidence, feasible alternatives, and attention to the burdens of both action and inaction (Scanlon, 1998). M9 §9.69.
-
-Source: ../01_Resources/48_Statistical_Virtues_and_Ontology/README.md
-
-## Slide 133: Price Theory and the Moral Premise
+## Slide 130: Price Theory and the Moral Premise
 
 - Explain behavior under specified budgets and institutions.
 - Trace price, output, and cost incidence beyond the immediate transaction.
@@ -1566,7 +1519,7 @@ The introductory account emphasizes applied market analysis (Jaffe et al., 2018)
 
 Source: ../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md
 
-## Slide 134: From Predicted Conduct to a Justified Principle
+## Slide 131: From Predicted Conduct to a Justified Principle
 
 The terms of choice also require justification.
 
@@ -1578,7 +1531,7 @@ Budgets, information, and rights influence observed behavior. The same instituti
 
 Source: ../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md
 
-## Slide 135: Rational Addiction and the Authority to Stop
+## Slide 132: Rational Addiction and the Authority to Stop
 
 - Intertemporal consistency defines rationality within the model.
 - Predictable continuation can coexist with an objection to the design.
@@ -1588,7 +1541,7 @@ Dynamic complementarity can explain persistence and quitting (Becker and Murphy,
 
 Source: ../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md
 
-## Slide 136: Potential Compensation Leaves Actual Losses
+## Slide 133: Potential Compensation Leaves Actual Losses
 
 - Synthetic project: firm gains USD 140; 100 residents each lose USD 1.
 - Paying each resident USD 1 leaves the firm with USD 40.
@@ -1598,7 +1551,7 @@ These are one-period dollar changes with zero transfer cost and no other consequ
 
 Source: ../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md
 
-## Slide 137: Acceptance Under Dependency Leaves an Objection
+## Slide 134: Acceptance Under Dependency Leaves an Objection
 
 - An available deal can be the person’s best option.
 - The rule creating those options can still be reasonably rejected.
@@ -1608,7 +1561,7 @@ The water-rights argument separates strategic acceptance from reasonable justifi
 
 Source: ../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md
 
-## Slide 138: Who Can Bargain Over Infrastructure Exposure?
+## Slide 135: Who Can Bargain Over Infrastructure Exposure?
 
 - Identify rights, records, negotiating costs, and enforcement.
 - Trace canceled-project commitments and actual recovery decisions.
@@ -1618,7 +1571,7 @@ The social-cost analysis explicitly examines positive transaction costs and call
 
 Source: ../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md
 
-## Slide 139: Who Bears the Cost of Waiting?
+## Slide 136: Who Bears the Cost of Waiting?
 
 - Assess entry barriers and the expected duration of exposure.
 - Distinguish a records request, a safeguard, and a final penalty.
@@ -1628,7 +1581,7 @@ The historical error-cost argument contrasts persistent legal errors with market
 
 Source: ../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md
 
-## Slide 140: Grant the Estimate and Examine the Ought Claim
+## Slide 137: Grant the Estimate and Examine the Ought Claim
 
 - Assume the prediction or aggregate gain is exactly right.
 - Identify the person whose agency or burden remains unaddressed.
@@ -1638,7 +1591,7 @@ Effectiveness at inducing activity leaves the worth of the activity open (Knight
 
 Source: ../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md
 
-## Slide 141: The Reported Numbers Fail to Support the Assurance
+## Slide 138: The Reported Numbers Fail to Support the Assurance
 
 | Margin | Power vs. Zero | Margin p | Folded p |
 | --- | --- | --- | --- |
@@ -1652,7 +1605,7 @@ All three illustrative positive margins remain unresolved under the one-sided ma
 
 Source: ../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple
 
-## Slide 142: Unsupported Assurance is a Failure of Research Responsibility
+## Slide 139: Unsupported Assurance is a Failure of Research Responsibility
 
 - A consequential assurance requires reasons addressing those exposed.
 - A supported, bounded statement is a feasible alternative.
@@ -1662,7 +1615,7 @@ Under the defended principle, issuing categorical reassurance without the requir
 
 Source: ../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md
 
-## Slide 143: Authority and Evidential Warrant
+## Slide 140: Authority and Evidential Warrant
 
 Internal approval leaves the affected person’s objection open.
 
@@ -1674,7 +1627,7 @@ Authority determines who may publish; evidence determines what is supported. Com
 
 Source: M9, Section 9.85, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md; original teaching example: ../03_Data_and_Code/Evidence_Governance/README.md
 
-## Slide 144: What the Price Table Supports
+## Slide 141: What the Price Table Supports
 
 | Reported-Table Reconstruction | Result |
 | --- | --- |
@@ -1688,7 +1641,7 @@ The coefficient is 0.261 and clustered SE 0.158 in Table 2, column 4 (Rana et al
 
 Source: M9, Section 9.85, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md; original teaching example: ../03_Data_and_Code/Evidence_Governance/README.md
 
-## Slide 145: A Reasonable Challenge and a Visible Correction
+## Slide 142: A Reasonable Challenge and a Visible Correction
 
 - State the household’s strongest objection and the institution’s reply.
 - Compare categorical reassurance with a supported, bounded statement.
@@ -1698,7 +1651,7 @@ A feasible principle permits timely publication of the estimate while preserving
 
 Source: M9, Section 9.85, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md; original teaching example: ../03_Data_and_Code/Evidence_Governance/README.md
 
-## Slide 146: A Decision with Consumer Outcomes
+## Slide 143: A Decision with Consumer Outcomes
 
 - State the decision, affected people, and evidence.
 - Defend what the actor ought to do, with a normative premise.

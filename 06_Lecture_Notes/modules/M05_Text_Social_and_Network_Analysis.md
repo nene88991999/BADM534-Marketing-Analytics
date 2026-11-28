@@ -214,7 +214,7 @@ print(json.dumps(result, indent=2))
 
 ## 5.11 Python Calculations for the Synthetic Cases
 
-Run the program below to write the synthetic examples to CSV and reproduce their calculations. Keep the script beside `example_helpers.py` in `03_Data_and_Code/Lecture_Examples`; the separate mHealth programs reproduce the observed-data results.
+Run the program with `example_helpers.py` beside it in `03_Data_and_Code/Lecture_Examples`. It writes the synthetic CSV inputs and reproduces the calculations.
 
 Python source: [m05_synthetic.py](../../03_Data_and_Code/Lecture_Examples/m05_synthetic.py). From its directory, run `python m05_synthetic.py`.
 
@@ -2064,12 +2064,12 @@ A claim that a company uses a published insight needs a documented connection, w
 
 ## 5.30 Source Passages, Coding, and the Scope of a Claim
 
-\noindent A regulator assessing electricity costs needs to distinguish a utility's statement about infrastructure financing from evidence of a realized household bill increase. Text analysis can make the financing mechanism visible, but the interpretation depends on the speaker, date, customer class, regulatory setting, and qualifications in the surrounding exchange. A short passage extracted by an assistant can lose the very condition that determines who pays.
+\noindent A utility's account of infrastructure financing can reveal a mechanism without establishing a realized household bill increase. Interpretation depends on speaker, date, customer class, regulatory setting, and surrounding qualifications. An extracted passage can omit the condition that determines who pays.
 
-For each boxed call excerpt in §5.27, preserve the issuer, call date, speaker, source location, and exact passage. Store the coding decision separately: for example, a proposed investment enters a rate base, recovery depends on regulatory approval, or a large customer faces a specific tariff. Then write the substantive inference in a third record. A passage supporting possible residential exposure warrants investigation of the relevant tariff and recovery process. A conclusion about realized household costs needs evidence connecting that process to the household and period at issue.
+For each boxed excerpt in §5.27, retain issuer, date, speaker, location, and exact wording. Store the code and substantive inference separately. A code might identify rate-base investment, regulatory approval, or a dedicated tariff. Evidence of possible residential exposure warrants examining recovery; realized household costs require linkage to the relevant households and periods.
 
-The three records make disagreement productive. A second reader can agree that a passage is transcribed accurately while disputing the assigned code or the inference drawn from it. Search the surrounding text and other disclosures for conditions that narrow or oppose the interpretation, and retain disagreements with their reasons. These practices extend the codebook, contextual reading, and negative-case assessment in §5.27. A dictionary match or a valid source identifier supplies no automatic judgment about what the passage entails.
+Separate records let readers agree on transcription while disputing a code or inference. Examine surrounding text and opposing disclosures, retaining disagreements and their reasons. The codebook and negative-case procedures in §5.27 make this comparison reproducible.
 
-The recurring data-center case also requires chronology. The later utility disclosures in §5.27 can establish that executives discuss mechanisms by which investment may reach customer costs. Their timing and selection do not identify the realized treatment effect in the earlier 2020–2025 panel. Connect each claim to the period and institutional process it actually addresses. A defensible synthesis can motivate inquiry into missing mechanisms while preserving that distinction.
+The later disclosures in §5.27 document discussed recovery mechanisms. Their timing and selection do not identify effects in the earlier 2020–2025 panel. Use them to motivate inquiry into institutional pathways, with each claim tied to its actual period.
 
 **Worked interpretation.** Select a preserved passage, write the narrowest supported claim, and identify the additional premise required to assert a household bill increase. Give that premise its own source field or mark it unresolved. An internally approved summary with the unresolved premise still leaves the stronger inference unsupported. M9 §9.85.5 gives a runnable comparison of source checks and claim support.

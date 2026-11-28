@@ -4,6 +4,8 @@ A retailer can increase purchases by reducing checkout effort, reminding custome
 
 [Publication Inventory](PUBLICATION_INVENTORY.md) | [Machine-Readable Catalog](catalog.json) | [Search Scope and Access](SEARCH_SCOPE.md) | [Marketing Dialectics](../README.md)
 
+The primary course case is **sunk-cost salience**, developed in [M9 §9.7](../../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#971-paid-commitment-and-the-next-purchase), with [complete synthetic Python](../../../03_Data_and_Code/Sunk_Cost_Salience/README.md) and [argument practice](../../../07_Labs/Philosophical_Arguments/README.md#subscription-fees-and-the-authority-to-reconsider). The remaining cases supply optional comparisons.
+
 ## Priority Cases
 
 | Decision | Source | Question for Kantian Scrutiny |
@@ -65,7 +67,7 @@ An embedding represents recorded behavior within a model. A person retains purpo
 
 ## Sponsored Rankings and Control of Information
 
-A model of sponsored-search auctions shows conditions under which a lower-quality firm obtains a higher position while a higher-quality firm receives more clicks. It also identifies a possible incentive for a search engine to favor the former firm's bid in order to increase clicks. The empirical application examines patterns in Korean search-engine data (Jerath et al., 2011). [Published Record](https://doi.org/10.1287/mksc.1110.0645)
+A model of sponsored-search auctions shows conditions under which a lower-quality firm obtains a higher position while a higher-quality firm receives more clicks. It also identifies a possible incentive for a search engine to favor the former firm's bid to increase clicks. The empirical application examines patterns in Korean search-engine data (Jerath et al., 2011). [Published Record](https://doi.org/10.1287/mksc.1110.0645)
 
 The model exposes an incentive that students can evaluate without attributing an endorsed maxim to its authors. When people use prominence to infer relevance or quality, a platform's revenue objective can shape the information environment in which they choose. The Kantian assessment asks whether users can understand the basis of ordering and whether the platform relies on a mistaken inference to obtain their participation. Clear sponsorship labels and an accessible explanation of ranking criteria are relevant alternatives. The model's conditions should govern any claim about when the conflict occurs.
 
@@ -86,7 +88,7 @@ Primary links, reading scope, and publication versions for these records appear 
 
 Kantian scrutiny begins with the proposed action and the reasons for undertaking it. The formula of humanity requires treating persons as ends, and the autonomy formulation concerns rational self-legislation. Neither is equivalent to maximizing recorded satisfaction or honoring every immediate desire. Ordinary exchange uses other people's services while remaining compatible with respect when their purposes and informed participation also constrain its terms (Kant, 1785, 4:428–436, 4:440).
 
-1. **State the maxim.** Identify the action, circumstance, and end. For example: make a prepaid fee salient when customers can still decide whether to buy again, in order to increase spending through their wish to recover that fee.
+1. **State the maxim.** Identify the action, circumstance, and end. For example: make a prepaid fee salient when customers can still decide whether to buy again, to increase spending through their wish to recover that fee.
 2. **State the empirical premise.** Identify the measured behavior, comparison, time window, and mechanism evidence. Separate a response estimate from an explanation of why the response occurred.
 3. **Identify the additional premise.** Explain what must be true to move from purchase growth to customer benefit, from a model theme to a need, or from nonrejection to reassurance.
 4. **Examine respect and universal justification.** Ask whether the person can understand and participate in the practice's purpose as a rational agent, and whether the maxim could govern dealings among persons who retain equal authority over their ends. Explain the objection rather than treating an unfavorable outcome as a self-evident contradiction.

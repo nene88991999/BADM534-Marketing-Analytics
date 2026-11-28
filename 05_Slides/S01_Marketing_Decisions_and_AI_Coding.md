@@ -8,15 +8,10 @@ Session 01. M1. 170 minutes.
 
 ## Learning Objectives
 
-- Specify an action, observation unit, information set, and outcome horizon.
-- Translate a small marketing calculation into readable Python.
-- Verify generated code using identities and counterexamples.
-- Distinguish a definition, an inference, a validation condition, and source evidence.
-- Reconstruct a recommendation through its premises, a counterexample, and a condition for revision.
-- Evaluate the worth of the objective and distinguish empirical representation from the practical standing of affected people.
-- Identify incentives and duties that shape the analytical question.
-- Explain how disciplinary institutions shape the choice of analytical questions.
-- Trace a recommendation through sources, claims, and reasons for action.
+- Specify the decision, observation unit, information, and outcome horizon.
+- Implement Python and verify results through identities and counterexamples.
+- Trace recommendations through sources, premises, and reasons for revision.
+- Evaluate how incentives and disciplinary traditions shape objectives and whose purposes they serve.
 
 ## Related Materials
 

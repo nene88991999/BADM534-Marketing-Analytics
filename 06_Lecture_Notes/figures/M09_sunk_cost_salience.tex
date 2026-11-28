@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[box,text width=3.2cm] (past) at (0,0) {Fee already paid\\Irrecoverable under\\either current choice};
+\node[box,text width=3.6cm] (present) at (4.8,1.8) {Prospective comparison\\Current benefits, price,\\and the option to decline};
+\node[orangebox,text width=3.6cm] (pressure) at (4.8,-1.4) {Sunk-cost pressure\\Spend again to justify\\the earlier payment};
+\node[box,text width=3.0cm] (choice) at (9.6,1.8) {Purchase serves\\a current purpose};
+\node[orangebox,text width=3.0cm] (sales) at (9.6,-1.4) {More spending can\\leave the customer\\worse off};
+\draw[edge] (past.north) |- node[above,pos=.72,font=\scriptsize] {Fee cancels} (present.west);
+\draw[accent] (past.south) |- node[below,pos=.72,font=\scriptsize] {Fee made salient} (pressure.west);
+\draw[edge] (present) -- (choice);
+\draw[accent] (pressure) -- (sales);
+\node[align=center,text width=12.5cm,font=\small] at (4.8,-3.2) {Moral question: does the firm support the person's present judgment,\\or make difficulty in reconsidering the means of obtaining revenue?};
+\end{tikzpicture}

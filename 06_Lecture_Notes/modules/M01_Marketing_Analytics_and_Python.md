@@ -8,7 +8,7 @@ A managerial objective also requires justification. Before optimizing a response
 
 Consider a subscription service deciding whether to offer a renewal discount using account tenure, past payments, recent use, and prior contacts. A descriptive analysis reports renewal rates by tenure, while a predictive analysis estimates renewal probabilities under the conditions represented in the training data. The offer decision requires a further comparison: a causal analysis estimates how the offer changes renewal, and a decision analysis combines that change with margins, contact costs, and operational constraints. These analyses can use overlapping data while answering different questions.
 
-The timing of the decision determines what information is available. If an account must be selected on Monday morning, a support call made on Wednesday cannot be a predictor for that selection. A variable can be strongly associated with an outcome and still be unusable at the decision time. Write down a forecast origin, an outcome window, and a feature window before constructing a table. An account-week table and an account-lifetime table support different forecasts because their rows and time horizons differ.
+A Monday selection can use only information available by Monday; a Wednesday support call is unavailable even if it predicts renewal well. Define the forecast origin, feature window, and outcome window before constructing the table. Account-week and account-lifetime rows support different comparisons.
 
 For a renewal offer, a useful decision quantity is incremental expected contribution:
 
@@ -422,7 +422,7 @@ if __name__ == "__main__":
 
 ## 1.9 Python Calculations for the Synthetic Cases
 
-Run the program below to write the synthetic examples to CSV and reproduce their calculations. Keep the script beside `example_helpers.py` in `03_Data_and_Code/Lecture_Examples`; the separate mHealth programs reproduce the observed-data results.
+Run the program with `example_helpers.py` beside it in `03_Data_and_Code/Lecture_Examples`. It writes the synthetic CSV inputs and reproduces the calculations.
 
 Python source: [example_helpers.py](../../03_Data_and_Code/Lecture_Examples/example_helpers.py). From its directory, run `python example_helpers.py`.
 
@@ -1190,13 +1190,13 @@ The fallacy of misplaced concreteness concerns granting an abstraction the stand
 
 ## 1.25 Sources, Claims, and Decisions in an AI Workflow
 
-\noindent Before publishing a recommendation prepared with AI, a manager needs to know which observation supports each consequential claim and why that claim warrants the proposed action. An assistant can produce a plausible account by combining a table, a public statement, and a managerial instruction. Those inputs have different roles. The table records an estimate, the public statement interprets it, and the instruction authorizes work. Keeping the roles visible makes it possible to challenge an inference without erasing its source.
+\noindent Before publishing an AI-assisted recommendation, identify the evidence for each consequential claim and the reasons for acting on it. A table records an estimate, a public statement interprets it, and a managerial instruction authorizes work. Keeping these roles separate allows an inference to be challenged without erasing its source.
 
-A useful record system separates preserved evidence, generated interpretations, and accepted decisions. Each interpretation points to a dated source and the calculation used; each decision records its reasons and any earlier decision it supersedes. This separation adapts a repository protocol that assigns different write permissions to source and derived records [(JustinTSmith, 2026)](https://github.com/JustinTSmith/Agent-Epistemic-Engine/tree/ae6ad9296c5a85b787978b121d76408197d5c3da). The authority to set an organizational requirement does not make the requirement's empirical premise true. A source reference establishes traceability, while support for the sentence requires an additional assessment.
+Preserve evidence, interpretations, and decisions separately. Interpretations point to dated sources and calculations; decisions state reasons and any superseded decision. This adapts a protocol with distinct write permissions for source and derived records [(JustinTSmith, 2026)](https://github.com/JustinTSmith/Agent-Epistemic-Engine/tree/ae6ad9296c5a85b787978b121d76408197d5c3da). Traceability establishes where a claim came from. Its evidential support still requires assessment.
 
 ![Sources, Claims, and Decisions](../figures/M01_evidence_records.png)
 
-**Figure description.** A source record leads to an analytical claim through a question about evidential support. The claim leads to a decision through a separate question about justification. The source retains its passage, table, and version; the claim retains its units and uncertainty; the decision retains the affected person's reasons and conditions for revision. A correction preserves the earlier record and identifies the reason for change.
+**Figure description.** Evidence supports a claim through an inference; reasons support a decision. The record preserves source passages and versions, outcome units and uncertainty, affected people's objections, and conditions for revision. Corrections retain the earlier decision.
 
 Consider a communication about household electricity costs. A utility-price coefficient, a sentence asserting no household harm, and a manager's approval of that sentence can all be stored correctly. Their presence leaves two substantive questions: whether the estimate supports the sentence and whether the institution ought to publish it. M9 §9.85 reconstructs the reported estimate and compares eight authored claims. The complete Python program in §9.85.5 verifies references and numbers while exposing a claim that passes those checks with misleading prose.
 

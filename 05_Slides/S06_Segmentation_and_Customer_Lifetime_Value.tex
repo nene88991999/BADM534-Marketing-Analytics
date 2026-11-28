@@ -218,6 +218,41 @@ assert abs(closed - finite) < 1e-8
 
 M4, Section 4.7, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}}
 \end{frame}
+\begin{frame}{The Fee is Paid Under Either Choice}
+\usebeamercolor[fg]{normal text}
+\noindent A member deciding whether to buy again compares current benefits with the net price.
+\medskip
+\[
+\Delta u=(v-p-F)-(-F)=v-p
+\]
+\medskip
+\noindent The irrecoverable fee F cancels. Discounts and other prospective benefits remain relevant.
+\note{Here v is current purchase value, p is the price after membership benefits, and F is the past fee, all in dollars. Current value incorporates other benefits and burdens. A reminder can convey useful information about remaining benefits or instead encourage spending to justify the fee. Deliberately chosen commitment benefits would change current value and require a different comparison.
+
+M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md} \url{https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf}}
+\end{frame}
+\begin{frame}{More Spending Can Reduce Current Customer Value}
+\usebeamercolor[fg]{normal text}
+\vfill
+\centering
+{\small\begin{tabular}{lrr}
+\toprule
+Outcome & Prospective Value & Fee Salience \\
+\midrule
+Buyers, out of 100 & 50 & 100 \\
+Spending (USD) & 1,250 & 2,500 \\
+Contribution (USD) & 250 & 500 \\
+Customer surplus (USD) & 325 & 75 \\
+Negative-surplus buyers & 0 & 50 \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+Synthetic comparison: salience changes the choice score while current value stays fixed.
+\vfill
+\note{Four groups contain 25 customers each, with current values of USD 18, 22, 28, and 35. The price after benefits is USD 25 and marginal cost is USD 20. Each has paid an irrecoverable USD 40 fee. The salience rule adds an imposed USD 10 pressure term to the purchase score without adding value. The extra buyers lose USD 7 or USD 3 each. The arithmetic demonstrates the consequence of that assumption; it estimates no salience effect or welfare loss in the published study. Complete Python and independent group checks appear in M9 §9.7.2.
+
+M4 §4.15 and M9 §9.7.2. \url{../03_Data_and_Code/Sunk_Cost_Salience/README.md}}
+\end{frame}
 \begin{frame}{Cancellation and a Logging Gap}
 \usebeamercolor[fg]{normal text}
 \vfill

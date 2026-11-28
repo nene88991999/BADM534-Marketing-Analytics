@@ -269,7 +269,7 @@ print(json.dumps(result, indent=2))
 
 ## 6.14 Python Calculations for the Synthetic Cases
 
-Run the program below to write the synthetic examples to CSV and reproduce their calculations. Keep the script beside `example_helpers.py` in `03_Data_and_Code/Lecture_Examples`; the separate mHealth programs reproduce the observed-data results.
+Run the program with `example_helpers.py` beside it in `03_Data_and_Code/Lecture_Examples`. It writes the synthetic CSV inputs and reproduces the calculations.
 
 Python source: [m06_synthetic.py](../../03_Data_and_Code/Lecture_Examples/m06_synthetic.py). From its directory, run `python m06_synthetic.py`.
 

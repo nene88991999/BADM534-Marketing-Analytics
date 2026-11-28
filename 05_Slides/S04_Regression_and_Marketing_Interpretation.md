@@ -8,12 +8,10 @@ Session 04. M3. 170 minutes.
 
 ## Learning Objectives
 
-- Interpret coefficients with units and conditioning.
-- Diagnose omitted variables, interactions, and dependence.
-- Reproduce an association while preserving its time and sample definitions.
-- Distinguish a primary response coefficient from source bias.
-- Justify controls and sample restrictions through a causal structure.
-- Separate estimator properties from the consequences of a decision rule.
+- Interpret regression coefficients with units, conditioning, and uncertainty.
+- Assess omitted variables, interactions, dependence, and source bias.
+- Justify controls and sample restrictions through the causal comparison.
+- Distinguish estimator properties from the consequences of acting on estimates.
 
 ## Related Materials
 

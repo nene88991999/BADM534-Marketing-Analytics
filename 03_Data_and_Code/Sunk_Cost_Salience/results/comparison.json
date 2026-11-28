@@ -1,0 +1,23 @@
+{
+  "prospective_value": {
+    "buyers": 50,
+    "negative_surplus_buyers": 0,
+    "spending_usd": 1250,
+    "contribution_usd": 250,
+    "customer_surplus_usd": 325
+  },
+  "fee_salience": {
+    "buyers": 100,
+    "negative_surplus_buyers": 50,
+    "spending_usd": 2500,
+    "contribution_usd": 500,
+    "customer_surplus_usd": 75
+  },
+  "change": {
+    "buyers": 50,
+    "negative_surplus_buyers": 50,
+    "spending_usd": 1250,
+    "contribution_usd": 250,
+    "customer_surplus_usd": -250
+  }
+}

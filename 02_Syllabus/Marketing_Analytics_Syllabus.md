@@ -15,7 +15,7 @@
 
 Marketing decisions require evidence about customer preferences, behavior, and responses to a firm's actions. The course applies measurement, visualization, regression, conjoint analysis, segmentation, lifetime value, text and network analysis, experiments, causal inference, prediction, and recommendation to product design, acquisition, retention, pricing, and budgets.
 
-Students use AI-assisted Python to specify questions, verify calculations, and interpret results. Marketing Dialectics applies Kantian, Confucian, and Scanlonian philosophy to agency, conflicts of interest, and regulation. Disciplinary history and the phenomena–noumena distinction (Kant, 1781/1787) connect measurement to persons and obligations. Chicago price theory supplies cases on willingness to pay, rational addiction, compensation, and market justification. Students assess objectives, evidentiary standards, false alarms, and missed harm, applying the same standards to claims and criticisms.
+Students use AI-assisted Python to specify questions, verify calculations, and interpret results. Marketing Dialectics applies Kantian, Confucian, and Scanlonian reasoning to agency, conflicts of interest, and regulation. Cases include subscription-fee salience, household electricity costs, pricing, and online engagement. Disciplinary history, the phenomena–noumena distinction, and Chicago price theory connect measurement to persons, obligations, and market justification. Students assess objectives, evidence, and the unequal consequences of false alarms and missed harm.
 
 ## Learning Objectives
 
@@ -29,7 +29,7 @@ Students use AI-assisted Python to specify questions, verify calculations, and i
 
 ## Class Format and Materials
 
-Meetings combine instructor-led explanations, worked examples, Python, and discussion. Students predict results, inspect equations and code, and defend or revise conclusions. The 15 meetings last 170 minutes each and include two project discussion and presentation sessions; presentation requirements will be specified separately.
+Meetings combine explanation, worked examples, Python, and discussion. Students predict results, inspect code, and defend or revise conclusions. The 15 meetings last 170 minutes each, including two project discussion and presentation sessions whose requirements will be specified separately.
 
 The [course repository](https://github.com/nene88991999/BADM534-Marketing-Analytics) provides [lecture notes](../06_Lecture_Notes/README.md), [session slides](../05_Slides/README.md), and [data with runnable Python](../03_Data_and_Code/README.md). Markdown companions support search and LLM use. Resource recommendations provide background; assigned readings will be identified separately.
 

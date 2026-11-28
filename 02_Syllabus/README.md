@@ -22,50 +22,6 @@ Edit `Marketing_Analytics_Syllabus.md`, then run `python build_syllabus.py` with
 
 Update the meeting fields and release pointers in [course.json](../course.json), the [structured session plan](../05_Slides/session_plan.json), and the [teaching plan](TEACHING_PLAN.md) when logistics or dates change. Regenerate the portable LLM context from reviewed sources. The original sample syllabus and templates remain in the instructor's Dropbox folder.
 
-## Training Sources and Customer Service
+## Topic and Case Selection
 
-The course outline includes training-source mixtures and conditional service outcomes within the April 7 prediction meeting. The [teaching plan](TEACHING_PLAN.md#training-mixtures-and-conditional-service-outcomes) links the fifteen-minute comparison to complete code and optional practice.
-
-## Synthetic Consumer Research
-
-The course outline includes concept screening in the February 17 product-design meeting. Text measurement follows on March 3, with consumer representation discussed on April 28. The [worked examples](../03_Data_and_Code/Synthetic_Consumers/README.md) and [optional practice](../07_Labs/Synthetic_Consumers/README.md) preserve the distinction between synthetic calculations and human validation.
-
-## Network Compression Coverage
-
-The syllabus includes network compression and retail access in Meeting 7 and label leakage within prediction in Meeting 11. The [session plan](../05_Slides/SESSION_PLAN.md) allocates the examples within existing 170-minute meetings. The [optional lab](../07_Labs/Graph_Coarsening/README.md) has no graded requirement.
-
-## Definitions and Evidence in the Course Outline
-
-The syllabus includes cancellation evidence and representation quality, with corresponding activities in Sessions 1, 2, 11, and 14. Detailed calculations are available in the lecture notes and two optional ungraded labs.
-
-## Representation Alignment Coverage
-
-The worked examples include replacement text features and classifier compatibility in Sessions 7 and 11, followed by model agreement and independent reasons in Session 14. The [optional lab](../07_Labs/Representation_Alignment/README.md) develops the numerical comparison.
-
-## Pricing Systems and Customer Choice
-
-The syllabus includes shared pricing systems and the Wendy's dispute among its cases. Sessions 5 and 14 connect an original synthetic pricing model to source evidence and Kantian and Confucian evaluation. The [optional lab](../07_Labs/Pricing_Competition/README.md) provides the full Python exercise.
-
-## Digital Usage and Customer Access
-
-The geographic usage case connects measurement, maps, conditional regression, segmentation, and meaningful customer choice in Sessions 2, 3, 4, 6, and 14. The [optional ungraded lab](../07_Labs/Digital_Usage/README.md) provides complete code and public inputs.
-
-## Statistical Evidence
-
-The course description's AI-workflow objective includes statistical design and uncertainty. Sessions 1, 4, 9, and 14 connect these topics to coding, mHealth, store experiments, and advertising claims. [Optional practice](../07_Labs/Statistical_Inference/README.md) is ungraded.
-
-## Coding-Workflow Coverage
-
-The learning objectives and class-format description include output completeness, silent numerical errors, independent checks, and review costs. The [session plan](../05_Slides/SESSION_PLAN.md) integrates these comparisons into the existing meetings. The longer [workflow lab](../07_Labs/Agent_Workflows/README.md) remains optional and ungraded.
-
-## Evidence and the Recurring Electricity Case
-
-Sessions 4, 9, and 14 connect p-values, meaningful-effect bounds, economic thresholds, and household agency within existing worked-comparison and ethics blocks. The data-center case recurs in measurement, inference, public communication, and Marketing Dialectics. The [complete optional lab](../07_Labs/Statistical_Inference/README.md) supplies longer calculations and a table-based critique.
-
-## Measurement Traditions and Evidence for Action
-
-The syllabus includes disciplinary history, heterogeneous demand, unequal error costs, and evidentiary standards within the existing meetings. The [teaching plan](TEACHING_PLAN.md#measurement-error-costs-and-reasonable-protection) identifies the selected discussions; the [new practice](../07_Labs/Evidence_Standards/README.md) remains optional and ungraded.
-
-## Price Theory and Moral Justification
-
-The course description includes willingness to pay, rational addiction, compensation, and market justification. Sessions 5 and 14 select these comparisons within their existing allocations. The [reading guide](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md) connects the economic arguments to Kantian and Scanlonian assessments; the [teaching plan](TEACHING_PLAN.md#chicago-price-theory-and-moral-justification) identifies the corresponding notes, code, and optional practice.
+The [teaching plan](TEACHING_PLAN.md) allocates cases within the confirmed meetings. The [course map](../COURSE_MAP.md) links all worked examples, readings, and optional practice, including subscription-fee salience, household electricity costs, pricing, and AI-assisted analysis.

@@ -5,15 +5,10 @@
     "stem": "S01_Marketing_Decisions_and_AI_Coding",
     "module": "M1",
     "objectives": [
-      "Specify an action, observation unit, information set, and outcome horizon.",
-      "Translate a small marketing calculation into readable Python.",
-      "Verify generated code using identities and counterexamples.",
-      "Distinguish a definition, an inference, a validation condition, and source evidence.",
-      "Reconstruct a recommendation through its premises, a counterexample, and a condition for revision.",
-      "Evaluate the worth of the objective and distinguish empirical representation from the practical standing of affected people.",
-      "Identify incentives and duties that shape the analytical question.",
-      "Explain how disciplinary institutions shape the choice of analytical questions.",
-      "Trace a recommendation through sources, claims, and reasons for action."
+      "Specify the decision, observation unit, information, and outcome horizon.",
+      "Implement Python and verify results through identities and counterexamples.",
+      "Trace recommendations through sources, premises, and reasons for revision.",
+      "Evaluate how incentives and disciplinary traditions shape objectives and whose purposes they serve."
     ],
     "slides": [
       {
@@ -465,15 +460,10 @@
     "stem": "S02_Customer_Data_and_Measurement",
     "module": "M2",
     "objectives": [
-      "Construct customer metrics with explicit populations and denominators.",
-      "Separate missing observations, zeros, and unmatched keys.",
-      "Assess changing coverage in mHealth, McBroken, and earnings-call records.",
-      "Preserve requests, confirmations, unknown states, and the reporting cutoff.",
-      "Trace data production and identify the effect of selective access on population claims.",
-      "Distinguish an interest, its measure, and the standard for action.",
-      "Distinguish events, records, dataset versions, and copies; assess the meaning of an administrative outcome.",
-      "Distinguish reproducible arithmetic from reliable records and preserve evidence needed for independent challenge.",
-      "Preserve source records and explain a superseding correction."
+      "Define populations, denominators, cutoffs, and administrative events.",
+      "Distinguish missing values, zeros, unmatched records, and changing coverage.",
+      "Trace recording and access rules from events to released claims.",
+      "Preserve corrections and assess reliability independently of reproducible arithmetic."
     ],
     "slides": [
       {
@@ -1219,12 +1209,10 @@
     "stem": "S04_Regression_and_Marketing_Interpretation",
     "module": "M3",
     "objectives": [
-      "Interpret coefficients with units and conditioning.",
-      "Diagnose omitted variables, interactions, and dependence.",
-      "Reproduce an association while preserving its time and sample definitions.",
-      "Distinguish a primary response coefficient from source bias.",
-      "Justify controls and sample restrictions through a causal structure.",
-      "Separate estimator properties from the consequences of a decision rule."
+      "Interpret regression coefficients with units, conditioning, and uncertainty.",
+      "Assess omitted variables, interactions, dependence, and source bias.",
+      "Justify controls and sample restrictions through the causal comparison.",
+      "Distinguish estimator properties from the consequences of acting on estimates."
     ],
     "slides": [
       {
@@ -1594,15 +1582,11 @@
     "stem": "S05_Conjoint_and_Product_Design",
     "module": "M4",
     "objectives": [
-      "Design choice tasks that identify attribute tradeoffs.",
-      "Compute logit probabilities and willingness to pay.",
-      "Separate new-product share from incremental category demand.",
-      "Evaluate a synthetic concept screen using distribution fit, shortlist errors, and independent human outcomes.",
+      "Design choice tasks and calculate probabilities, willingness to pay, and incremental demand.",
+      "Evaluate synthetic concept screens against independent human outcomes.",
       "Allocate human and synthetic responses at a common accuracy target.",
-      "Separate better demand information from joint pricing when evaluating customer surplus.",
-      "Explain why identical product rankings can leave the sign of a welfare change unresolved.",
-      "Assess demand restrictions without assuming a direction of markup bias from integration.",
-      "Distinguish price-theory predictions, monetary welfare comparisons, and moral justification of the terms of choice."
+      "Assess heterogeneous demand, welfare assumptions, and competing pricing objectives.",
+      "Distinguish predicted acceptance, monetary welfare, and justified terms of exchange."
     ],
     "slides": [
       {
@@ -2042,11 +2026,10 @@
     "stem": "S06_Segmentation_and_Customer_Lifetime_Value",
     "module": "M4",
     "objectives": [
-      "Define similarity using economically meaningful customer features.",
-      "Evaluate segment stability and future outcomes.",
-      "Calculate lifetime value with consistent timing and distinguish retention concepts.",
-      "Compare clustering cost and final-center consistency with a common evaluation population.",
-      "Separate integrated response estimates, conditional pooling, and evidence about consumer burdens."
+      "Define similarity, evaluate segment stability, and compare clustering cost and final labels.",
+      "Calculate lifetime value with consistent timing and explicit retention events.",
+      "Distinguish integrated response estimates, pooling, and evidence about consumer burdens.",
+      "Compare current purchase value with pressure to justify an irrecoverable subscription fee."
     ],
     "slides": [
       {
@@ -2215,6 +2198,54 @@
         "check": "Both calculations give approximately 178.57 dollars.",
         "notes": "Matching the two expressions checks the payment convention and arithmetic. It does not establish constant retention as a valid model of a real relationship.",
         "source": "M4, Section 4.7, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md"
+      },
+      {
+        "kind": "equation",
+        "title": "The Fee is Paid Under Either Choice",
+        "intro": "A member deciding whether to buy again compares current benefits with the net price.",
+        "equation": "\\Delta u=(v-p-F)-(-F)=v-p",
+        "interpretation": "The irrecoverable fee F cancels. Discounts and other prospective benefits remain relevant.",
+        "notes": "Here v is current purchase value, p is the price after membership benefits, and F is the past fee, all in dollars. Current value incorporates other benefits and burdens. A reminder can convey useful information about remaining benefits or instead encourage spending to justify the fee. Deliberately chosen commitment benefits would change current value and require a different comparison.",
+        "source": "M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf"
+      },
+      {
+        "kind": "table",
+        "title": "More Spending Can Reduce Current Customer Value",
+        "headers": [
+          "Outcome",
+          "Prospective Value",
+          "Fee Salience"
+        ],
+        "rows": [
+          [
+            "Buyers, out of 100",
+            "50",
+            "100"
+          ],
+          [
+            "Spending (USD)",
+            "1,250",
+            "2,500"
+          ],
+          [
+            "Contribution (USD)",
+            "250",
+            "500"
+          ],
+          [
+            "Customer surplus (USD)",
+            "325",
+            "75"
+          ],
+          [
+            "Negative-surplus buyers",
+            "0",
+            "50"
+          ]
+        ],
+        "caption": "Synthetic comparison: salience changes the choice score while current value stays fixed.",
+        "notes": "Four groups contain 25 customers each, with current values of USD 18, 22, 28, and 35. The price after benefits is USD 25 and marginal cost is USD 20. Each has paid an irrecoverable USD 40 fee. The salience rule adds an imposed USD 10 pressure term to the purchase score without adding value. The extra buyers lose USD 7 or USD 3 each. The arithmetic demonstrates the consequence of that assumption; it estimates no salience effect or welfare loss in the published study. Complete Python and independent group checks appear in M9 §9.7.2.",
+        "source": "M4 §4.15 and M9 §9.7.2. ../03_Data_and_Code/Sunk_Cost_Salience/README.md"
       },
       {
         "kind": "bullets",
@@ -2393,7 +2424,8 @@
       "[Clustering Optimization and Sources](../01_Resources/23_Clustering_Optimization/README.md)",
       "[Optional Clustering Practice](../07_Labs/Clustering_Optimization/README.md)",
       "[Digital Usage and Customer Access](../03_Data_and_Code/Digital_Usage/README.md)",
-      "[Released Data and Method Correspondence](../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md)"
+      "[Released Data and Method Correspondence](../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md)",
+      "[Subscription Fees and the Next Purchase](../03_Data_and_Code/Sunk_Cost_Salience/README.md)"
     ],
     "practice": "Fit earlier-period segments and independently reproduce lifetime value; optional CPU clustering comparison and final-label checks.",
     "application": "Use 15 minutes for weighted centers, final labels, and computational comparisons; retain 15 minutes for customer retention definitions."
@@ -2404,17 +2436,12 @@
     "stem": "S07_Text_Social_Media_and_Networks",
     "module": "M5",
     "objectives": [
-      "Define a text construct and evaluate labels on the deployment population.",
-      "Distinguish prevalence, text exposure, retrieval, and substantive interpretation.",
-      "Explain network reach and brokerage without inferring influence from correlation.",
-      "Distinguish citation presence from support using a controlled source comparison.",
-      "Trace how anchors, similarities, and persona weighting determine a text-based rating.",
-      "Compare feature preservation, group weighting, and access at original network origins.",
-      "Distinguish recorded-category agreement from the compatibility of a replacement text representation.",
-      "Use contextual coding, negative cases, and source comparison to assess utility cost-recovery claims.",
-      "Use credible qualitative mechanisms to justify proportionate inquiry.",
-      "Distinguish engagement evidence, user endorsement, unwanted continuation, and documented research use.",
-      "Distinguish a preserved call passage, its coding, and a claim about household costs."
+      "Define text constructs and evaluate labels on the deployment population.",
+      "Separate prevalence, retrieval, exposure, and evidential support.",
+      "Evaluate text representations, rating construction, and persona weights.",
+      "Preserve population weights when interpreting network reach and compression.",
+      "Use contextual coding and negative cases to assess utility disclosures.",
+      "Distinguish engagement, endorsement, and documented commercial use."
     ],
     "slides": [
       {
@@ -3089,13 +3116,11 @@
     "stem": "S09_Experiments_and_Incremental_Value",
     "module": "M6",
     "objectives": [
-      "Define a treatment, assignment unit, outcome, and estimand.",
-      "Calculate an intention-to-treat effect, uncertainty, and contribution.",
-      "Plan power and use prior outcomes to improve precision.",
-      "Explain the information conditions supporting a fixed research allocation.",
-      "Separate correct weighting of a pricing experiment from a justified allocation of customer exposure.",
-      "Distinguish historical model fit from identification and specify evidence that separates competing mechanisms.",
-      "Compare Type I and Type II errors under explicit, asymmetric loss specifications."
+      "Define treatment, assignment, outcomes, and the estimand.",
+      "Calculate assignment effects, uncertainty, and incremental contribution.",
+      "Plan power, improve precision with prior information, and justify research allocation.",
+      "Distinguish historical fit, identification, and evidence separating mechanisms.",
+      "Compare customer exposure and the consequences of false alarms and missed harm."
     ],
     "slides": [
       {
@@ -3718,12 +3743,10 @@
     "stem": "S10_Causal_Comparisons_and_Policy_Evaluation",
     "module": "M6",
     "objectives": [
-      "Explain the identifying comparison in difference-in-differences, RD, and IV.",
-      "Evaluate a policy under selected exposure and support restrictions.",
-      "Assess whether a comparison group is suitable for the McBroken policy question.",
-      "Estimate and assess a nonlinear discount response with explicit confounding and overlap conditions.",
-      "Distinguish covariate adjustment, project exposure, and the population represented by a convenient sample.",
-      "Distinguish evidence for inquiry from proof of a causal effect or legal violation."
+      "Explain identification in difference-in-differences, regression discontinuity, and instrumental variables.",
+      "Evaluate exposure, support, confounding, and overlap in policy and discount comparisons.",
+      "Justify comparison groups, controls, project histories, and sample windows.",
+      "Distinguish grounds for inquiry from evidence of a causal effect or legal violation."
     ],
     "slides": [
       {
@@ -4081,21 +4104,13 @@
     "stem": "S11_Prediction_Validation_and_Marketing_Actions",
     "module": "M7",
     "objectives": [
-      "Design a holdout that matches deployment and prevents leakage.",
-      "Compare ranking, calibration, and decision costs.",
-      "Assess coverage and missing future labels in an availability forecast.",
-      "Compare identical rankings with different probability losses and demand forecasts.",
-      "Construct prediction intervals and label sets; compare marginal coverage with segment and routing outcomes.",
-      "Evaluate grader coverage and asymmetric error costs against explicit reference judgments.",
-      "Separate anomaly detection, variable localization, event timing, and evidence for a diagnosis.",
-      "Distinguish token verification, generation cost, answer correctness, and correct request resolution.",
-      "Explain how training mixtures change feature attribution and evaluate outcomes by service context and checkpoint rule.",
-      "Evaluate omitted auxiliary bias separately from sampling variance.",
-      "Distinguish oracle group purity from held-out prediction and detect label use during preprocessing.",
-      "Compare reconstruction, component errors, feature interpretation, and decision outcomes.",
-      "Compare geometric similarity, classifier compatibility, coordinate alignment, and retraining on the same descriptions.",
-      "Evaluate prediction thresholds through customer error costs and reasons.",
-      "Identify unsupported conclusions accepted by a record checker."
+      "Match holdouts to deployment and prevent temporal, customer, and label leakage.",
+      "Compare ranking, calibration, prediction coverage, and decision costs.",
+      "Evaluate reference labels, missing outcomes, and grader errors.",
+      "Separate anomaly detection and localization from evidence for a diagnosis.",
+      "Compare computational cost, source mixtures, bias, and correct customer resolution.",
+      "Assess representations through reconstruction, alignment, and downstream outcomes.",
+      "Identify unsupported conclusions that pass record checks."
     ],
     "slides": [
       {
@@ -5163,12 +5178,10 @@
     "stem": "S13_Adaptive_Recommendations_and_Marketing_Budgets",
     "module": "M8",
     "objectives": [
-      "Trace how recommendations affect future training data.",
-      "Evaluate list objectives and customer goals.",
-      "Allocate a fixed marketing budget using marginal response.",
-      "Assess forecast coverage after demand changes and respect delayed outcome information.",
-      "Distinguish estimated response uncertainty from the choice and justification of an objective.",
-      "Match evidence and procedural safeguards to investigation, protection, or remedy."
+      "Trace recommendation feedback and evaluate list objectives against customer goals.",
+      "Allocate budgets through marginal response and assess forecasts after demand changes.",
+      "Distinguish response uncertainty from justification of the objective.",
+      "Match evidence and safeguards to investigation, protection, or remedy."
     ],
     "slides": [
       {
@@ -5479,33 +5492,13 @@
     "stem": "S14_Generative_AI_Consumer_Choice_and_Regulation",
     "module": "M8, M9",
     "objectives": [
-      "Assess AI demand measurements and workflow claims.",
-      "Explain why a commercial objective can conflict with customer interests.",
-      "Map a marketing decision to the relevant evidence, jurisdiction, and rule status.",
-      "Examine the premises connecting commercial results to customer-benefit claims.",
-      "Compare Kantian, institutional, and Confucian reasons for a marketing recommendation.",
-      "Evaluate AI experimentation and personalized pricing through evidence, Kantian duties, and current policy scope.",
-      "Distinguish a pricing allegation, an observed outcome, a model implication, and an ethical justification.",
-      "Construct an ought conclusion from supported factual premises and a defended normative principle.",
-      "Compare stakeholder reasons, including those of people with limited influence over public discussion.",
-      "Assess demand assumptions, feasible pricing alternatives, and individual burdens.",
-      "Connect a specified antitrust claim to evidence and Scanlonian institutional reasons.",
-      "Distinguish instrumental rationality, reliable measurement, and reasonable justification of an objective.",
-      "Compare the moral premises in personalized pricing, dynamic-pricing communication, and data-center reassurance.",
-      "Assess validity, premise support, and reasonable justification symmetrically for a claim and its criticism.",
-      "Evaluate the worth of the objective and distinguish empirical representation from the practical standing of affected people.",
-      "Assess a case interpretation using ontological scope, empirical evidence, and philosophical reasons.",
-      "Assess conflicts of interest through duties, consumer purposes, and reasons for a feasible alternative.",
-      "Defend the empirical and moral premises behind reassurance to affected households.",
-      "Distinguish truth, evidential warrant, and the norms governing disclosure and public justification.",
-      "Evaluate evidentiary standards through conceptual engineering, error costs, and reasonable objections.",
-      "Evaluate whether restricted research ought to be conducted, published, or used to justify public action.",
-      "Explain when statistical insignificance supplies no substantive conclusion about harm, using a public claim and its underlying uncertainty.",
-      "Evaluate how hierarchical pooling and a protection rule can reduce detection of a minority burden.",
-      "Evaluate marketing mechanisms and documented engagement practices through user purposes, evidence scope, and reasonable alternatives.",
-      "Distinguish price-theory predictions, monetary welfare comparisons, and moral justification of the terms of choice.",
-      "Evaluate data governance through corporate standing, responsibility, maxims, and the conditions for independent correction.",
-      "Distinguish institutional authority from evidential warrant and assess an affected person’s objection."
+      "Assess AI-demand measurements, workflow claims, and their evidential scope.",
+      "Reconstruct a recommendation through factual premises, a normative principle, and a strong objection.",
+      "Apply Kantian, Confucian, and Scanlonian reasoning to subscription fees, pricing, engagement, and household reassurance.",
+      "Compare affected people's reasons, including those with limited influence or access to evidence.",
+      "Evaluate controls, pooling, uncertainty, and unequal error costs before asserting absence of harm.",
+      "Assess data artifacts, confidentiality, research responsibility, and independent correction.",
+      "Distinguish ethical justification, legal elements, jurisdiction, and current rule status."
     ],
     "slides": [
       {
@@ -5752,18 +5745,6 @@
         "source": "M1 §1.20 and M9 §9.41. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
       },
       {
-        "kind": "bullets",
-        "title": "A Measurable Objective Still Needs a Justification",
-        "bullets": [
-          "Predicting acceptance leaves consent and authority to be examined.",
-          "Fitting heterogeneity leaves the person’s reasons to be considered.",
-          "An average outcome leaves particular obligations to be justified.",
-          "Defend which end the firm ought to pursue or abandon."
-        ],
-        "notes": "Examine the specific pricing and data-center arguments. Preserve their actual welfare results and safeguards. The criticism concerns a transition from empirical success to a complete account of welfare or permission. Kantian respect and Scanlonian reasonable rejection offer distinct practical arguments. Neither institutional affiliation nor ease of computation settles their validity. The analytical task begins with ends and authority, then uses evidence to evaluate consequences and alternatives.",
-        "source": "M1 §1.20 and M9 §9.41. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
-      },
-      {
         "kind": "figure",
         "title": "A Spectrum of Ontological Adequacy",
         "figure": "../06_Lecture_Notes/figures/M09_ontological_spectrum.tex",
@@ -5875,6 +5856,39 @@
         "description": "Separate paths connect a practice to commercial effects and customer outcomes. A judgment about the practice also requires an ethical principle.",
         "notes": "A randomized intervention can establish incremental purchases without establishing informed choice or customer benefit. The humanity formulation (Kant, 1785) supplies a distinct ethical question about treatment of persons.",
         "source": "Marketing Dialectics, §§9.1, 9.4. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+      },
+      {
+        "kind": "bullets",
+        "title": "Making a Prepaid Fee Salient",
+        "bullets": [
+          "A membership study recommends emphasizing the up-front fee to encourage purchases.",
+          "The recommendation follows evidence consistent with sunk costs.",
+          "The annual program also supplied real benefits and restricted early termination.",
+          "Membership effects were studied; the salience message was not separately randomized."
+        ],
+        "notes": "The managerial recommendation appears on p. 1116 (Iyengar, Park, and Yu, 2022). The observational analysis combines difference-in-differences and generalized random forests. Roughly two-thirds of spending growth is assigned to a residual noneconomic component, which does not directly measure irrationality. Mechanism analyses examine sunk costs and positive affect. The paper also recognizes possible switching frictions and concentration. The ethical assessment targets the specific recommendation to cultivate sunk-cost pressure.",
+        "source": "M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf"
+      },
+      {
+        "kind": "figure",
+        "title": "Support Judgment or Intensify Sunk-Cost Pressure?",
+        "figure": "../06_Lecture_Notes/figures/M09_sunk_cost_salience.tex",
+        "caption": "The past fee cancels from prospective value. Making it salient can still change the decision.",
+        "description": "An irrecoverable fee branches into two comparisons. The upper path assesses present benefits and price; the lower path makes past expenditure a reason to spend again. The moral question concerns the means by which the firm obtains another sale.",
+        "notes": "The synthetic example in Session 6 raises contribution by USD 250 and lowers customer surplus by USD 250 under its imposed rule. The Kantian concern attaches to making difficulty in reconsidering commercially useful (Kant, 1785, 4:428–430). A truthful reminder can create that pressure without lying. Universalization requires an argument about a specified maxim; an undesirable response alone establishes no contradiction.",
+        "source": "M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf"
+      },
+      {
+        "kind": "bullets",
+        "title": "A Principle the Member Can Challenge",
+        "bullets": [
+          "Maxim: emphasize an irrecoverable payment to obtain further spending through pressure to justify it.",
+          "Objection: the member bears unwanted expenditure for additional margin.",
+          "Alternative: show current prices, remaining benefits, spending totals, and a clear option to decline.",
+          "Chosen commitment benefits require evidence of the member’s purpose."
+        ],
+        "notes": "Compare the individual reasons for rejecting each principle (Scanlon, 1998, chapter 5). The firm’s foregone margin must be connected to actual human burdens; it does not automatically outweigh the member’s complaint. Deliberately requested reminders or useful information can support a different maxim. The firm ought to support prospective judgment and avoid cultivating sunk-cost pressure. M9 §9.7.3 develops the premise and strongest reply.",
+        "source": "M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf"
       },
       {
         "kind": "bullets",
@@ -6169,24 +6183,13 @@
       },
       {
         "kind": "bullets",
-        "title": "Ontology, Evidence, and Justification",
-        "bullets": [
-          "Ontology: distinguish utilities, households, ownership, contracts, and authority.",
-          "Evidence: identify which claims the estimates and bounds support.",
-          "Justification: explain why affected people may bear the remaining risk."
-        ],
-        "notes": "A narrow price study can be valid within its scope. The category error occurs when its aggregate becomes a complete account of household harm or agency. Four named owners versus other owners is not automatically cloud provision versus colocation. Functional assessment of concepts asks whether categories serve the decision (Thomasson, 2025). Compliance with a rule, endorsement of its reasons, and authorization remain distinct.",
-        "source": "M9 §§9.25–9.26. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
-      },
-      {
-        "kind": "bullets",
         "title": "Respect for Persons Requires Honest Uncertainty",
         "bullets": [
           "An interested party owes reasons for imposing costs on others.",
           "An insensitive test cannot certify safety through nonrejection.",
           "Preserve opportunities to challenge evidence and obtain review."
         ],
-        "notes": "Kantian universalization examines a rule that advertises safety whenever a test fails to reject, regardless of sensitivity. Such a practice rewards weak measurement and undermines evidentiary trust. The humanity formulation treats households as persons capable of judgment. Confucian trustworthiness requires descriptions that match conduct and a responsible response to inconvenient findings. Self-interest motivates substantiation; it does not establish guilt or deliberate deception.",
+        "notes": "A rule advertising safety whenever a test fails to reject rewards insensitive measurement. Kantian respect concerns the household’s ability to assess the offered reasons; Confucian trustworthiness requires descriptions that match evidence and correction when they fail. Self-interest motivates scrutiny without establishing deliberate deception.",
         "source": "M9 §§9.25–9.26. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
       },
       {
@@ -6550,17 +6553,6 @@
         "source": "(Scanlon, 1998, chapter 5, §2, pp. 191–194). https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf"
       },
       {
-        "kind": "bullets",
-        "title": "Pricing and Public Reassurance",
-        "bullets": [
-          "Personalized prices: predicted acceptance and authority to impose a burden.",
-          "Dynamic pricing: discount claims, full price paths, and usable alternatives.",
-          "Data centers: average-price evidence, household exposure, and a voice in allocation."
-        ],
-        "notes": "The practices share a need to justify consequential treatment to affected people. Personalization uses customer information; dynamic pricing can change a common price over time. Wendy’s documented statement concerns its announced policy, with implementation requiring evidence. The data-center case retains the criticisms of inference and public interpretation. Even exact knowledge of a narrow historical effect would leave future cost recovery, household bills, failed projects, and participation unresolved. Nearby residents, utility customers, and eventual cost bearers are distinct populations. Compare a rule allowing favorable evidence to close debate with proportionate substantiation and answers to material objections. Similarities do not establish identical harms or motives.",
-        "source": "M9 §§9.26, 9.31–9.34 and M5 §5.27. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
-      },
-      {
         "kind": "figure",
         "title": "Same Tested Demand, Opposite Welfare Signs",
         "figure": "../06_Lecture_Notes/figures/M09_demand_completions.tex",
@@ -6687,18 +6679,6 @@
         ],
         "notes": "The hypothetical remedy separates useful independent forecasting from a proved restrictive arrangement. A necessity defense must identify benefits that genuinely require the challenged feature and the people who would lose them. If a less restrictive alternative supplies the same benefits, that defense fails on its own premise. The RealPage record supplies allegations and proposed terms; the separately entered Greystar judgment has different status.",
         "source": "../01_Resources/16_AI_Experimentation_and_Pricing/ANTITRUST_AND_REASONS.md https://www.justice.gov/atr/case/us-and-plaintiff-states-v-realpage-inc"
-      },
-      {
-        "kind": "bullets",
-        "title": "Name What Would Change the Conclusion",
-        "bullets": [
-          "New randomized cells can distinguish response models.",
-          "Independent valuations can narrow welfare disagreement.",
-          "Matched household evidence can support a narrower reassurance claim.",
-          "A serious objection can change the proposed principle."
-        ],
-        "notes": "Scientific criticism remains open to correction. For electricity claims, informative uncertainty bounds, a credible comparison, household outcomes, and documented recovery protections could support reassurance within their scope. For pricing, evidence about feasible alternatives and legitimate operating needs can change the moral assessment. Reasonable rejection concerns reasons from affected positions, not a vote or commercial acceptance alone.",
-        "source": "M9 §9.40. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
       },
       {
         "kind": "bullets",
@@ -6839,8 +6819,8 @@
           "Specified contentious research requires corporate masking.",
           "Access and use rules affect who can challenge a finding."
         ],
-        "notes": "The public policy and advisory guidance checked November 27, 2026 document the restrictions. Accepted project terms govern. M9 §9.65.5 and the policy guide distinguish review authority from an established adverse-result veto. The normative comparison concerns participation, privacy, and accountability. ../01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/KILTS_CASE.md",
-        "source": "M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+        "notes": "The public policy and advisory guidance checked November 27, 2026 document the restrictions. Accepted project terms govern. M9 §9.65.5 and the policy guide distinguish review authority from an established adverse-result veto. The normative comparison concerns participation, privacy, and accountability.",
+        "source": "M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md ../01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/KILTS_CASE.md"
       },
       {
         "kind": "bullets",
@@ -7034,29 +7014,7 @@
         "figure": "../06_Lecture_Notes/figures/M09_statistical_virtues_and_ontology.tex",
         "caption": "Better estimation can leave the target and its omitted relations unchanged.",
         "description": "A conceptual two-by-two diagram separates performance for a chosen target from adequacy for a stated claim. The lower-right cell has a precise answer and unjustified scope. No numerical scale or ranking of researchers is implied.",
-        "notes": "Ontological laziness occurs when a convenient representation replaces the relevant object without defending the substitution. Narrower uncertainty does not by itself establish movement toward a more adequate account. A small model can support a justified narrow claim. An allegation of inadequacy must identify a consequential omitted relation and answer the strongest reply. The distinction draws on abstraction and ontology while preserving the separate roles of evidence and practical justification (Whitehead, 1925; Bhaskar, 2007; Scanlon, 1998).",
-        "source": "../01_Resources/48_Statistical_Virtues_and_Ontology/README.md"
-      },
-      {
-        "kind": "bullets",
-        "title": "Which Object Disappears from the Argument?",
-        "bullets": [
-          "Electricity: an average unit price is used to reassure about household burdens.",
-          "Pooling: an overall error criterion is used to settle a minority group’s protection.",
-          "Engagement: recorded activity becomes the definition of customer benefit."
-        ],
-        "notes": "These are specific extensions to assess. The electricity comparison retains the HBS caveat and the study’s positive estimates. The pooling case is synthetic and uses the exact conditional update documented in M4 §4.31.4; population MSE, harmed-group risk, and false flags all remain reported. Engagement supplies a possible value-capture mechanism, not an empirical finding about a particular platform. The philosophical objection names the missing relation and explains how it affects interpretation or action. M9 §9.68.",
-        "source": "../01_Resources/48_Statistical_Virtues_and_Ontology/README.md"
-      },
-      {
-        "kind": "bullets",
-        "title": "An Omission Must Matter to the Claim",
-        "bullets": [
-          "Name the object, its representation, and the consequential omission.",
-          "Explain why the statistical virtue does not repair that omission.",
-          "Defend an ought conclusion and answer the strongest reasonable objection."
-        ],
-        "notes": "Every model abstracts, and rigorous estimation can protect people from arbitrary claims. This strongest reply requires a critic to identify why the particular omission matters. Observability is also distinct from existence in a serious empiricist account (van Fraassen, 1980, pp. 18–19). The critique is strongest when a narrow result receives authority over a broader dispute. Reasons for a safeguard require evidence, feasible alternatives, and attention to the burdens of both action and inaction (Scanlon, 1998). M9 §9.69.",
+        "notes": "Ontological laziness occurs when a convenient representation replaces the relevant object without defending the substitution. Identify the consequential omission: household incidence behind average prices, a minority burden behind population MSE, or customer purposes behind activity. Every model abstracts, so the criticism must explain why this omission changes the claim. A narrow result can remain useful. Empirical representation and practical justification retain separate roles (Whitehead, 1925; Bhaskar, 2007; Scanlon, 1998). Constructive empiricism also separates observability from existence (van Fraassen, 1980, pp. 18–19).",
         "source": "../01_Resources/48_Statistical_Virtues_and_Ontology/README.md"
       },
       {
@@ -7297,7 +7255,8 @@
       "[Corporate standing and Kilts policies](../01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/README.md)",
       "[Replication case and source statuses](../01_Resources/52_Research_Integrity_and_Replication/README.md)",
       "[Evidence, Claims, and Decisions](../03_Data_and_Code/Evidence_Governance/README.md)",
-      "[Evidence and Correction: Optional Practice](../07_Labs/Evidence_Governance/README.md)"
+      "[Evidence and Correction: Optional Practice](../07_Labs/Evidence_Governance/README.md)",
+      "[Sunk-Cost Salience: Evidence and Python](../03_Data_and_Code/Sunk_Cost_Salience/README.md)"
     ],
     "practice": "Defend a recommendation using factual and normative premises, an affected person's strongest objection, and a feasible alternative. Extended numerical and philosophical cases are optional practice.",
     "application": "Evaluate customer outcomes, public claims, and institutional duties through Kantian, Confucian, and Scanlonian arguments. Compare stakeholder reasons and opportunities to contest evidence. Personalized pricing, demand completions, Dubé mobile targeting, and antitrust proof with Scanlonian reasons. Compare rational acceptance with reasonable rejection across pricing and infrastructure reassurance, holding factual estimates fixed. Evaluate the HBS overstatement by reconstructing Table 4 uncertainty and a justified harm threshold. Compare engagement mechanisms and documented industry uses through authority to stop and reasonable alternatives. Examine market permission through compensation, constrained consent, agency, transaction costs, and unequal error burdens. Compare zero-null power, harm margins, and unsupported household reassurance."

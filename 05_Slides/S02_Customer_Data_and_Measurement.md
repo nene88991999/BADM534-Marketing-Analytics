@@ -8,15 +8,10 @@ Session 02. M2. 170 minutes.
 
 ## Learning Objectives
 
-- Construct customer metrics with explicit populations and denominators.
-- Separate missing observations, zeros, and unmatched keys.
-- Assess changing coverage in mHealth, McBroken, and earnings-call records.
-- Preserve requests, confirmations, unknown states, and the reporting cutoff.
-- Trace data production and identify the effect of selective access on population claims.
-- Distinguish an interest, its measure, and the standard for action.
-- Distinguish events, records, dataset versions, and copies; assess the meaning of an administrative outcome.
-- Distinguish reproducible arithmetic from reliable records and preserve evidence needed for independent challenge.
-- Preserve source records and explain a superseding correction.
+- Define populations, denominators, cutoffs, and administrative events.
+- Distinguish missing values, zeros, unmatched records, and changing coverage.
+- Trace recording and access rules from events to released claims.
+- Preserve corrections and assess reliability independently of reproducible arithmetic.
 
 ## Related Materials
 

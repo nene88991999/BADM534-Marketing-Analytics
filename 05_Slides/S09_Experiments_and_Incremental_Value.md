@@ -8,13 +8,11 @@ Session 09. M6. 170 minutes.
 
 ## Learning Objectives
 
-- Define a treatment, assignment unit, outcome, and estimand.
-- Calculate an intention-to-treat effect, uncertainty, and contribution.
-- Plan power and use prior outcomes to improve precision.
-- Explain the information conditions supporting a fixed research allocation.
-- Separate correct weighting of a pricing experiment from a justified allocation of customer exposure.
-- Distinguish historical model fit from identification and specify evidence that separates competing mechanisms.
-- Compare Type I and Type II errors under explicit, asymmetric loss specifications.
+- Define treatment, assignment, outcomes, and the estimand.
+- Calculate assignment effects, uncertainty, and incremental contribution.
+- Plan power, improve precision with prior information, and justify research allocation.
+- Distinguish historical fit, identification, and evidence separating mechanisms.
+- Compare customer exposure and the consequences of false alarms and missed harm.
 
 ## Related Materials
 

@@ -8,12 +8,10 @@ Session 10. M6. 170 minutes.
 
 ## Learning Objectives
 
-- Explain the identifying comparison in difference-in-differences, RD, and IV.
-- Evaluate a policy under selected exposure and support restrictions.
-- Assess whether a comparison group is suitable for the McBroken policy question.
-- Estimate and assess a nonlinear discount response with explicit confounding and overlap conditions.
-- Distinguish covariate adjustment, project exposure, and the population represented by a convenient sample.
-- Distinguish evidence for inquiry from proof of a causal effect or legal violation.
+- Explain identification in difference-in-differences, regression discontinuity, and instrumental variables.
+- Evaluate exposure, support, confounding, and overlap in policy and discount comparisons.
+- Justify comparison groups, controls, project histories, and sample windows.
+- Distinguish grounds for inquiry from evidence of a causal effect or legal violation.
 
 ## Related Materials
 

@@ -2,17 +2,13 @@
 
 ## 9.1 When a Commercial Result Becomes a Claim About Customers
 
-\noindent A subscription manager must decide whether to retain a cancellation sequence that raises paid renewal. One explanation is that the sequence helps customers discover a service feature they value. Another is that it makes leaving sufficiently difficult that some customers continue paying against their wishes. Both mechanisms can produce the same billing record. The decision therefore depends on the reasons for renewal, the customer's understanding of the offer, and the practical ability to refuse it.
+\noindent A subscription manager must decide whether to retain a cancellation sequence that raises paid renewal. It may help customers discover a valuable feature or make leaving so difficult that they continue paying against their wishes. Both mechanisms can produce the same billing record. Interpreting renewal as customer benefit therefore requires evidence of an informed wish to continue and a practical ability to refuse. An easily declined discount can improve available options; an obstructed exit can defeat a settled choice.
 
-The claim that higher renewal demonstrates customer benefit contains a premise: continued payment expresses an informed wish to continue at the stated terms. That premise requires evidence. A manager can calculate renewal accurately and still draw an unjustified conclusion about the customer. Equally, the existence of a retention offer does not establish manipulation. A relevant discount, clearly explained and freely refused, can improve the customer's available options.
-
-The critique of dialectical reasoning (Kant, 1781/1787) asks how reason comes to treat its own demands for explanation as knowledge about objects. In a marketing application, the corresponding discipline is to identify what connects an observed result to a broader claim. This is an adaptation of this critical approach to an empirical decision. A disputed interpretation of a customer metric is not, by itself, a transcendental antinomy. The philosophical connection concerns the examination of premises and the limits of a conclusion.
-
-A decision depends on what the evidence establishes about the practice, which assumptions connect that finding to customer interests, and which ethical principles justify the action. These questions have distinct roles in the argument. An experiment may identify an increase in purchases while leaving the quality of consent unresolved, so the causal finding alone leaves the ethical premise open. Conversely, a transparent offer may respect a customer's choice while producing too little revenue to remain commercially viable.
+Transcendental dialectic examines how reason treats its demands for explanation as knowledge about objects (Kant, 1781/1787). The marketing application asks which premises connect an observed result to a broader claim. It adapts this critical discipline to empirical decisions; a disputed customer metric is not itself a transcendental antinomy.
 
 ![A commercial outcome, a customer outcome, and an ethical judgment require different supporting premises.](../figures/M09_claim_scope.png)
 
-The upper path connects an intervention to a measured commercial outcome through a causal design. A second path requires a valid customer outcome measure and a defined comparison. The ethical judgment additionally depends on a stated principle concerning treatment of persons. No arrow permits sales to stand in for all three conclusions.
+A causal design can identify additional purchases. A customer-benefit claim also needs a valid outcome and comparison, while an ethical judgment requires a principle concerning treatment of persons. These are different burdens of justification. A transparent offer may respect choice yet generate insufficient revenue, just as a profitable intervention may impair deliberation.
 
 ## 9.2 Transcendental Dialectic and the Limits of Reason
 
@@ -46,15 +42,13 @@ Two further uses of dialectic broaden the reading. The *Critique of Practical Re
 
 ## 9.3 A Critical Examination of Marketing Claims
 
-\noindent Consider the claim that personalized offers improve customer welfare. Begin by stating the practice: which information enters the rule, which offers can be shown, whether prices change, and what alternatives remain available. Next identify the comparison. The claim could concern personalization relative to a common offer, a customer-selected rule, or a previous algorithm. These comparisons can have different effects. A broad phrase such as personalization is beneficial leaves both treatment and benchmark unspecified.
+\noindent Consider the claim that personalized offers improve customer welfare. Specify the information used, offers available, prices, and alternatives. Then identify the benchmark: a common offer, a customer-selected rule, or a previous algorithm. Each comparison can produce a different effect.
 
-A descriptive claim records an observed pattern. A predictive claim concerns performance on a specified population and information set. A causal claim concerns what changes under an intervention relative to an alternative. A normative claim concerns what should be permitted or chosen. The evidence must fit the claim. An accurate description of sales among exposed customers does not by itself identify incremental sales; an incremental-sales estimate does not by itself determine whether the intervention is ethically acceptable.
+Match the evidence to the claim. Description records a pattern; prediction concerns performance under a specified information set; causation concerns changes under an intervention; a normative judgment concerns what ought to be chosen. Sales among exposed customers alone establish neither incremental sales nor permission to deploy.
 
-The most useful objection identifies a premise on which the recommendation depends. For an advertising claim, that premise might be that exposed and unexposed customers would have bought at the same rate without exposure. For a cancellation claim, it might be that continued billing expresses an informed wish to renew. For a recommendation claim, it might be that the platform's engagement objective adequately represents the customer's purpose. Once the premise is stated, the analyst can ask which observation, design, or argument would support it and which would undermine it.
+An effective objection identifies the premise connecting evidence to the recommendation. Advertising analysis may assume comparable untreated purchase rates. A cancellation claim may equate continued billing with an informed wish to renew. A recommendation may equate engagement with the customer's purpose. State what would support or defeat that premise, and revise the conclusion accordingly.
 
-Disagreement can lead to acceptance within a specified population and horizon, a narrower claim, a revised mechanism, or rejection of the recommendation. When a consequential premise remains unresolved, judgment may be suspended until that premise receives support. The appropriate resolution follows from the reasons and evidence, without requiring a compromise between a supported claim and an unsupported objection. Transcendental dialectic therefore provides no mechanical sequence of thesis, antithesis, and inevitable synthesis; later dialectical traditions require their own interpretation [(Maybee, 2016)](https://plato.stanford.edu/entries/hegel-dialectics/).
-
-Critical examination also applies to the criticism. A claim that all advertising overrides agency must account for advertising that communicates useful price, availability, or quality information. A claim that personalization always benefits customers must account for inaccurate inferences, concealed incentives, and customers whose goals differ from the model's objective. The burden is to explain the scope of each argument and the evidence that bears on it.
+Criticism can justify acceptance, a narrower claim, redesign, rejection, or suspended judgment. It need not produce a compromise or an inevitable synthesis; later dialectical traditions require their own interpretation [(Maybee, 2016)](https://plato.stanford.edu/entries/hegel-dialectics/). Apply the same scrutiny to an objection: a claim that all advertising overrides agency must account for useful information, while a claim that personalization always helps must account for concealed incentives and conflicting customer goals.
 
 ## 9.4 Respect for Persons and Commercial Exchange
 
@@ -226,17 +220,122 @@ A Kantian evaluation therefore preserves the experimental finding while examinin
 
 ## 9.7 Personalization, Learning, and the Ability to Revise a Goal
 
-\noindent A recommendation system can reduce search costs by selecting items that fit a customer's interests. It can also shape the information from which later interests are inferred. Netflix's account of artwork personalization describes selecting different images to help members discover titles. The description supplies a concrete industry mechanism: presentation changes which features of an item attract attention. It does not establish that every resulting viewing decision serves the member's considered purpose. [Chandrashekar, Amat, Basilico, and Jebara (2017)](https://netflixtechblog.com/artwork-personalization-c589f074ad76)
-
-A click can be interpreted as evidence of benefit, while an algorithm's influence on attention can be interpreted as a loss of agency. Both interpretations require an account of how the person understands and evaluates the recommendation. Useful information can change a preference through learning; a misleading representation can induce a choice the customer would reject after learning the relevant facts. Because either process can change behavior, ethical evaluation must examine the information supplied and the person's capacity to reflect on it.
+\noindent A recommendation changes exposure and produces the behavior from which later preferences are inferred. Artwork personalization provides one example: different images draw attention to different features of a title [(Chandrashekar et al., 2017)](https://netflixtechblog.com/artwork-personalization-c589f074ad76). A changed choice may reflect useful learning or misleading influence. Its ethical assessment depends on the information supplied and the person's authority to reconsider.
 
 ![A recommendation affects exposure and recorded behavior; customer goals and the ability to revise the rule supply information outside that feedback loop.](../figures/M09_goal_revision.png)
 
-The closed loop runs from the ranking rule through exposure and behavior back to the training data. An additional path lets the customer state or revise a goal and refuse a recommendation. That path does not prove autonomy by itself. It identifies decisions and observations that an engagement-only objective omits.
+For mHealth, the user may seek meal variety or a nutritional objective, while the system observes logging. Valid nutritional information, a stated goal, and the ability to revise or decline the recommendation connect that feedback to the person's purposes. Logging frequency alone establishes no health benefit.
 
-The recurring mHealth case makes the distinction concrete. A recommendation based on past food logging might help someone organize meals, maintain variety, or pursue a stated nutritional objective. Frequent logging can also reflect the design of reminders and the burden of recording. The logs record entries. Unlogged consumption and independently verified health outcomes remain outside their measurement. A recommendation should therefore specify the customer's goal, the source and validity of nutritional information, and the ability to change or decline the goal. Health-related claims require appropriate domain evidence; engagement cannot supply it.
+### 9.7.1 Paid Commitment and the Next Purchase
 
-An intervention can preserve customer control by making the recommendation's purpose intelligible, avoiding materially misleading descriptions, and allowing users to choose another objective or leave the recommendation process. These are concrete design proposals to evaluate. Their effects on understanding, use, and customer outcomes must still be measured. A philosophical commitment gives direction to that evaluation without predetermining its empirical result.
+\noindent A retailer deciding how to communicate with paying members can emphasize remaining benefits or remind them of the fee already incurred. An observational study combines difference-in-differences with generalized random forests to estimate membership effects at an Asian personal-care retailer. Its decomposition attributes roughly two-thirds of increased spending to a residual noneconomic component; subsequent analyses examine mechanisms consistent with sunk costs and positive affect. The residual does not directly measure irrationality. The managerial discussion nevertheless recommends “making the up-front fee more salient” to encourage purchases (Iyengar, Park, and Yu, 2022, p. 1116). [Published Paper](https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf)
+
+The studied program offered gift cards, discounts, samples, and free shipping; its annual commitment could not be terminated early. Those prospective benefits can justify a purchase. An irrecoverable fee, however, is paid whether the member buys again or declines. Making that fee a reason for another transaction can exploit pressure to justify an earlier expense. The recommendation is especially consequential because the paper also recognizes possible switching frictions and increased concentration (pp. 1116–1117). Membership adoption was studied observationally; the recommended salience message was not separately randomized.
+
+### 9.7.2 A Synthetic Spending Comparison
+
+\noindent Suppose 100 members, in four equally sized groups, have each paid an irrecoverable USD 40 fee. A purchase costs USD 25 after all current membership discounts; marginal cost is USD 20. Current values are USD 18, 22, 28, and 35, incorporating other prospective benefits and burdens. The benchmark buys when value covers the net price. To isolate sunk-cost pressure, let a salient-fee message add an imposed USD 10 to the choice score without changing current value.
+
+For current value $v$, net price $p$, past fee $F$, and pressure $s$, the comparison is
+
+$$
+\Delta u=(v-p-F)-(-F)=v-p,\qquad
+\text{purchase if }v-p+s\geq0.
+$$
+
+The fee cancels from prospective surplus. The pressure term changes the decision rule while the gain from consuming remains fixed. This construction demonstrates a possible conflict; its values and behavioral response are synthetic, with no estimated welfare loss attributed to the study.
+
+| Outcome for 100 Members | Prospective Value | Fee Salience |
+| --- | ---: | ---: |
+| Buyers | 50 | 100 |
+| Spending, USD | 1,250 | 2,500 |
+| Contribution, USD | 250 | 500 |
+| Customer surplus, USD | 325 | 75 |
+| Buyers with negative current surplus | 0 | 50 |
+
+The two lower-value groups account for all additional purchases. Their losses of USD 7 and USD 3 per buyer reduce total customer surplus by USD 250 while contribution rises by USD 250. A revenue-only evaluation selects the salience rule. That choice rests on excluding the newly induced buyers' losses from the objective.
+
+Python source: [sunk_cost_salience.py](../../03_Data_and_Code/Sunk_Cost_Salience/sunk_cost_salience.py). From its folder, run `python3 sunk_cost_salience.py`. Python 3's standard library is sufficient. The program writes group CSVs and a comparison JSON to `results/`, and independently checks fee cancellation and group totals.
+
+```python
+"""Exact synthetic comparison of subscription-fee salience and current value.
+
+Run with Python 3; no external packages or customer records are required.
+Dollar values are imposed teaching inputs, not estimates from a paper.
+"""
+import csv
+import json
+from pathlib import Path
+
+OUT = Path(__file__).resolve().parent / "results"
+FEE = 40                 # Already paid and irrecoverable in every choice.
+NET_PRICE = 25           # Price after all current membership discounts.
+MARGINAL_COST = 20
+PRESSURE = 10            # Added to the choice score, not to customer value.
+GROUPS = [(18, 25), (22, 25), (28, 25), (35, 25)]
+
+
+def evaluate(salience):
+    rows = []
+    for value, customers in GROUPS:
+        prospective_surplus = value - NET_PRICE
+        score = prospective_surplus + salience
+        buy = score >= 0
+        # The past fee appears in both alternatives and cancels.
+        assert (value - NET_PRICE - FEE) - (-FEE) == prospective_surplus
+        rows.append({
+            "current_value_usd": value,
+            "customers": customers,
+            "choice_score_usd": score,
+            "buyers": customers * int(buy),
+            "negative_surplus_buyers": customers * int(buy and prospective_surplus < 0),
+            "spending_usd": customers * NET_PRICE * int(buy),
+            "contribution_usd": customers * (NET_PRICE - MARGINAL_COST) * int(buy),
+            "customer_surplus_usd": customers * prospective_surplus * int(buy),
+        })
+    totals = {key: sum(row[key] for row in rows) for key in (
+        "buyers", "negative_surplus_buyers", "spending_usd",
+        "contribution_usd", "customer_surplus_usd")}
+    return rows, totals
+
+
+def main():
+    OUT.mkdir(exist_ok=True)
+    results = {}
+    for name, pressure in [("prospective_value", 0), ("fee_salience", PRESSURE)]:
+        rows, totals = evaluate(pressure)
+        results[name] = totals
+        with (OUT / f"{name}.csv").open("w", newline="") as handle:
+            writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
+            writer.writeheader()
+            writer.writerows(rows)
+    base, salient = results["prospective_value"], results["fee_salience"]
+    # Independent group arithmetic checks the consequence of the choice rule.
+    assert base["buyers"] == 50 and salient["buyers"] == 100
+    assert base["customer_surplus_usd"] == 25 * (3 + 10) == 325
+    assert salient["customer_surplus_usd"] == 25 * (-7 - 3 + 3 + 10) == 75
+    assert salient["negative_surplus_buyers"] == 50
+    results["change"] = {key: salient[key] - base[key] for key in base}
+    (OUT / "comparison.json").write_text(json.dumps(results, indent=2) + "\n")
+    print(json.dumps(results, indent=2))
+
+
+if __name__ == "__main__":
+    main()
+
+```
+
+### 9.7.3 A Maxim That Makes Reconsideration Costly
+
+\noindent State the proposed maxim precisely: when a member can still decline another purchase, emphasize the irrecoverable fee to obtain revenue through the member's wish to justify that payment. The humanity formulation directs criticism at making difficulty in reconsidering the means of obtaining a sale. Respect for a person as an end requires allowing their present purposes to constrain the firm's persuasion (Kant, 1785, 4:428–430).
+
+![The past fee cancels from the current purchase comparison. Making it salient can instead induce pressure to justify the earlier payment. The moral assessment concerns whether the firm supports present judgment or uses difficulty in reconsidering to generate revenue.](../figures/M09_sunk_cost_salience.png)
+
+The objection does not require deception. A truthful reminder can still be designed to strengthen an irrelevant reason for spending. Nor does a truthful message automatically contradict universal law: that argument requires a contradiction in the specified maxim (§9.4.2). Here the strongest Kantian criticism concerns deliberate interference with deliberation and treating its impairment as commercially useful.
+
+A Scanlonian comparison asks what affected people could reasonably reject in the governing principle (Scanlon, 1998, chapter 5). A member facing unwanted expenditure can object to a rule authorizing such pressure for additional margin. The firm can offer truthful statements of remaining benefits, current prices, spending totals, and the option to decline. Foregone margin must be traced to people's actual burdens; commercial gain alone does not defeat the member's complaint (§9.83).
+
+Chosen commitment benefits can change the comparison. A member may deliberately request reminders to support a valued activity, or learn that an unused benefit makes the next purchase worthwhile. Those cases require evidence of the purpose and benefit. The defensible conclusion targets cultivating sunk-cost pressure: the firm ought to support an informed prospective comparison, even when exploiting difficulty in reconsidering would sell more.
 
 ## 9.8 Environmental Claims, Context, and the Scope of an Inference
 
@@ -390,17 +489,17 @@ The criticism applies to the transition from a performance result to a recommend
 
 ### 9.16.2 Humanity and the Conditions of Deliberation
 
-The humanity formulation requires treating persons as ends and never merely as means. Exchange ordinarily involves using another person's abilities or resources to pursue an end. Respect additionally requires attention to the other person's capacity to understand, set purposes, and act on reasons. A message designed to create a false belief so that someone buys serves the seller by impairing that capacity. A truthful explanation can improve both conversion and understanding. The difference lies in how the decision is obtained [(Kant, 1785, Akademie 4:429–430)](https://www.gutenberg.org/ebooks/5682).
+\noindent Respect for persons (§9.4.1) turns attention to how a response is obtained. A truthful explanation can improve both conversion and understanding. A message that induces a purchase through a false belief impairs the judgment on which informed participation depends [(Kant, 1785, Akademie 4:429–430)](https://www.gutenberg.org/ebooks/5682).
 
-For AI-generated communication, this principle motivates checking the evidence for factual claims, the visibility of consequential terms, and the opportunity to refuse. The acceptability checks in *Causal Alignment* address some of these concerns. Further questions concern the truth of the underlying offer, whether customers understand it, and whether the improved response advances a purpose they can endorse. A subject line can preserve its input's meaning while carrying forward a misleading premise already present in that input. These are questions for additional evidence, not findings that the studied campaigns were deceptive.
+The acceptability checks in *Causal Alignment* address some communication risks. A subject line can nevertheless preserve the meaning of an input that already contains a misleading premise. Evaluating deployment therefore requires evidence about the underlying offer, consequential terms, comprehension, and refusal. These requirements identify questions beyond the reported checks; they establish no finding that the studied campaigns were deceptive.
 
-For personalized prices, the relevant conduct includes obtaining data, explaining its use, and presenting the offer. An inference that a person has few alternatives can reflect an urgent need. A Kantian criticism of exploiting that need must explain how the practice treats the person's agency or permissible ends. High willingness to pay is not, by itself, a measure of wealth or vulnerability. The interpretation requires the setting and the information actually used.
+For personalized prices, examine data collection, permitted use, and the offer itself. Few alternatives can reflect urgent need, but high willingness to pay alone identifies neither wealth nor vulnerability. A criticism of exploitation must connect the actual pricing rule to the person's circumstances and agency.
 
 ### 9.16.3 Universalization Requires a Specified Maxim
 
-A maxim identifies the circumstances, action, and purpose. Consider a hypothetical seller who describes a price as a special saving while secretly raising it using an estimate of the buyer's disposable income. The maxim concerns inducing reliance on a representation the seller knows to be false. Its general adoption threatens the credibility on which that representation depends. The objection attaches to deception, even if a randomized test precisely measures the resulting sales increase.
+\noindent Suppose a seller calls a price a special saving while secretly raising it using an estimate of the buyer's disposable income. The maxim relies on a representation the seller knows to be false. General adoption threatens the credibility on which that strategy depends; a precisely measured sales increase leaves the deception objection intact (§9.4.2).
 
-A publicly explained discount for a customer group presents a different maxim. Different prices alone supply no contradiction in universal law. Students must ask why the grouping is relevant, whether its data use is permissible, and whether the principle could be adopted consistently by people acting as rational agents. The universal-law test cannot be replaced with either a vote on whether a price is popular or the analyst's dislike of its distributional result [(Kant, 1785, Akademie 4:421–424)](https://www.gutenberg.org/ebooks/5682).
+A publicly explained group discount presents a different maxim. Examine the relevance of the grouping, permission to use its data, and whether rational agents could consistently adopt the principle. Different prices alone establish no contradiction in universal law [(Kant, 1785, Akademie 4:421–424)](https://www.gutenberg.org/ebooks/5682).
 
 ### 9.16.4 Dignity and the Limits of a Weighted Objective
 
@@ -412,11 +511,7 @@ A contemporary implementation could exclude fabricated urgency, prohibit using s
 
 ### 9.16.5 A Supported Judgment About Ethical Cost
 
-The strongest supported criticism concerns the incompleteness of an exclusively commercial decision rule. More accurate optimization can intensify an existing conflict between the firm's objective and the conditions of customer agency. An ethical failure follows when the chosen practice violates a justified duty, such as truthful representation, and the firm treats its performance gain as permission to proceed. Establishing that failure requires evidence about the practice and an argument about the duty.
-
-The pricing paper supplies a concrete case in which modeled firm profit rises while aggregate customer surplus falls. The email paper supplies a case in which improved causal performance leaves the recipient's informed benefit as a separate question, while incorporating safeguards that deserve evaluation. Together, they make demanding examples for assessing the proposition that marketing effectiveness can come at an ethical cost. A responsible conclusion can reject a particular deployment, require changes, or endorse a justified use. It should identify the responsible action and evidence, preserving the distinction between a scholar's contribution, a firm's implementation, and an analyst's own normative inference.
-
-\Needspace{12\baselineskip}
+\noindent Commercial optimization becomes ethically objectionable when a performance gain is treated as permission to violate a justified duty. The pricing paper makes the conflict concrete through higher modeled profit and lower aggregate customer surplus. The email paper improves causal performance while leaving informed customer benefit unresolved and incorporating safeguards that require evaluation. A deployment judgment must identify the conduct, evidence, duty, and feasible alternative. Those objects distinguish the scholar's finding, the firm's implementation, and the analyst's moral conclusion.
 
 ## 9.17 Reproduce Profit and Customer Incidence
 
@@ -948,23 +1043,19 @@ Institutional knowledge changes the ethical question. A developer's project may 
 
 ### 9.28.1 The Conditions of a Claim
 
-\noindent The critical approach in §§9.1–9.3 examines how a conditional result acquires broader authority. In the electricity case, the observed object is a utility-level revenue ratio under a particular treatment definition and comparison. The broader reassurance concerns household costs and the acceptability of development. Moving between those claims requires premises about measurement, exposure, statistical sensitivity, distribution, and institutions. A fitted coefficient does not supply those premises simply because its calculation is sophisticated.
+\noindent The electricity case moves from a utility-level revenue ratio to reassurance about household costs. That move requires premises about exposure, measurement, statistical sensitivity, distribution, and institutions (§§9.26–9.27). The aim of understanding development's consequences should guide inquiry into proposals, investment, operation, cancellation, and recovery. Treating the fitted model as exhaustive instead closes inquiry prematurely, a contemporary application of regulative discipline [(Kant, 1781/1787, appendix to the Transcendental Dialectic)](https://www.gutenberg.org/files/4280/4280-h/4280-h.htm).
 
-The distinction between regulative and constitutive uses of ideas gives a useful discipline for this application. The aim of understanding the full consequences of development can guide inquiry into requests, investment, operation, cancellation, and recovery. Treating an incomplete model as an exhaustive account closes that inquiry prematurely. This is a contemporary application of the critical method described in §9.2.3. A disputed utility estimate is an empirical problem with potentially resolvable evidence; it is not one of the cosmological antinomies [(Kant, 1781/1787, appendix to the Transcendental Dialectic)](https://www.gutenberg.org/files/4280/4280-h/4280-h.htm).
-
-The criticism must examine its own premises as carefully. A phantom-project mechanism defeats the inference that zero operating additions necessarily imply zero exposure. It does not establish that the selected donors actually incurred those costs. An imprecise estimate leaves meaningful harm possible without proving it occurred. Rejecting categorical reassurance therefore leaves a substantive research question open. This is the same discipline that prevents a favorable coefficient from becoming an unconditional endorsement.
+A phantom-project mechanism defeats the inference that zero operating additions necessarily imply zero exposure. Establishing that particular donors incurred unrecovered costs still requires project records. Likewise, imprecision leaves meaningful harm unresolved without proving it occurred. These limits determine the claim that survives criticism.
 
 ### 9.28.2 Efficient Provision and Respect for Persons
 
-\noindent A cost-saving mechanism can justify further investigation of a project. A public decision also assigns risks and obligations. The humanity formulation directs attention to households as persons capable of assessing reasons and pursuing ends, including ends that differ from the developer's commercial objective. Technical communication that presents unresolved harm as established safety can impair that assessment. The ethical objection concerns the authority claimed for the evidence and its role in a decision binding other people [(Kant, 1785)](https://www.gutenberg.org/files/5682/5682-h/5682-h.htm).
-
-For infrastructure, respect can require intelligible cost allocations, access to supporting evidence, meaningful opportunities to challenge assumptions, and a process for correcting mistakes. These are proposed institutional applications of the principle. They do not imply that every individual has a veto or that any project imposing a cost is impermissible. The governing authority must offer a justification that addresses the people who bear the costs. Aggregate efficiency alone leaves that obligation unresolved.
+\noindent A cost-saving mechanism supports investigation, while approval assigns risks and obligations to people. Respect requires communicating uncertainty honestly and enabling households to assess reasons that may conflict with the developer's objective [(Kant, 1785)](https://www.gutenberg.org/files/5682/5682-h/5682-h.htm). Intelligible cost allocations, supporting evidence, challenge procedures, and correction can serve that purpose. These institutional proposals require justification; they imply neither an individual veto nor a prohibition on every costly project. Aggregate efficiency leaves the allocation of burdens to be defended.
 
 ### 9.28.3 Responsibilities and Revision
 
-\noindent Confucian trustworthiness and the rectification of names connect claims to the responsibilities they imply. Describing a control as unexposed requires an exposure definition suited to the decision. Describing households as protected requires evidence about guarantees and recovery. Describing a result as harmless requires support for that assurance. The analyst, manager, and public communicator each have a role in correcting a description that overstates the evidence. The application follows *Analects* 12.7 and 13.3 and the account of truthful challenge in §9.11.3.
+\noindent Confucian trustworthiness connects descriptions to responsibilities (*Analects* 12.7 and 13.3; §9.11.3). Calling a control unexposed requires a relevant exposure definition; calling households protected requires evidence about guarantees and recovery. Analysts and public communicators ought to correct descriptions that exceed that support.
 
-Marketing Dialectics permits a definite conclusion when an argument fails. Categorical harmlessness should be rejected when the estimates leave consequential increases unresolved. A broader allegation of actual household harm should await the evidence needed to establish it. The resulting action can require guarantees, a narrower claim, additional measurement, or suspension of a recommendation. There is no requirement to split the difference between an unsupported assurance and an unsupported accusation. The judgment follows the reasons that survive examination.
+Reject categorical harmlessness when consequential increases remain unresolved. Require guarantees, narrower claims, measurement, or suspension according to the defect. A broader allegation of actual household harm must meet its own evidentiary burden.
 
 ## 9.29 Does the Paper Need to Be Published?
 
@@ -2037,19 +2128,17 @@ The resulting criticism is forceful: a broad reassurance about household costs l
 
 ## 9.51 Data as Artifacts and People as Subjects of Claims
 
-\noindent A household asked to accept a new development may be told that the available data show little reason for concern. Before accepting that reassurance, ask why those data exist, what their categories mean, and whose question they were built to answer. An institution can collect information meticulously for billing, financing, or regulatory compliance while leaving the incidence of burdens poorly understood. Data abundance and adequacy for public justification are separate achievements.
+\noindent A household hearing that available data give little reason for concern can ask why those records exist and whose question they answer. Billing, financing, and compliance systems can be accurate for their purposes while leaving the distribution of burdens poorly understood.
 
-Fictional characters can be understood as created, dependent artifacts [(Thomasson, 1999)](https://www.cambridge.org/core/books/abs/fiction-and-metaphysics/fictional-characters-as-abstract-artifacts/CE4968D080D4B81C9DE76FF589C70017). This suggests a disciplined analogy for datasets: examine their creation, identity, preservation, and dependence on human practices. A dataset version, a physical copy, and the households represented in it are distinct objects. Destroying one copy need not destroy the dataset; changing a category or linkage rule may change what a version represents. The analogy concerns these dependencies. An invoice's description of an actual charge remains answerable to the transaction and billing rules.
+The account of fictional characters as created, dependent artifacts supplies questions about a dataset's creation, identity, and preservation [(Thomasson, 1999)](https://www.cambridge.org/core/books/abs/fiction-and-metaphysics/fictional-characters-as-abstract-artifacts/CE4968D080D4B81C9DE76FF589C70017). A version, its physical copies, and the households represented are distinct objects (§9.60). The analogy concerns dependence; an invoice's claims remain answerable to actual transactions and billing rules.
 
-The status of a record also differs from the status of what it records. A meter file is created through measurement. An amount legally owed depends partly on applicable tariffs, contracts, and valid administrative acts. Whether the debt is justified to the person who must pay it remains a further question. [Social ontology](https://plato.stanford.edu/entries/social-ontology/) distinguishes what establishes an institutional category from what qualifies an instance for membership. Social dependence gives no reason to dismiss an enforceable obligation or material deprivation as unreal.
-
-Data provenance should include the purposes and authority behind the records: who required a field, chose its unit and permitted categories, and could correct a record, connect it to another system, or contest its use. Public artifacts can have normative and receptive features alongside their functions [(Thomasson, 2014)](https://www.amiethomasson.org/_files/ugd/63fc8a_840cc91860474dfa99802928543989fb.doc). For a billing record, this means examining expectations about payment, correction, and authorized access alongside measurement accuracy. An accurate charge can still be used in a way that the account holder has reason to challenge.
+Institutional categories also have constitutive conditions. A debt depends partly on tariffs, contracts, and valid administrative acts, while its justification to the payer remains open. [Social ontology](https://plato.stanford.edu/entries/social-ontology/) distinguishes what establishes a category from what qualifies an instance. Provenance should therefore identify who chooses fields, authorizes correction, and can contest use, alongside the record's technical origin [(Thomasson, 2014)](https://www.amiethomasson.org/_files/ugd/63fc8a_840cc91860474dfa99802928543989fb.doc).
 
 ### 9.51.1 Incentives Explain Production Without Settling Truth
 
-\noindent Revenue collection, compliance, reputation, privacy, technical capacity, and inherited administrative routines can influence what gets recorded. A firm's incentive to issue accurate invoices may improve measurement of charges. The same firm's incentive to limit disclosure may constrain access to contract terms. Neither observation alone establishes whether a causal estimate is correct. A criticism based solely on the originator's interests commits the same error as an endorsement based solely on institutional prestige: it substitutes a fact about the speaker for the missing evidential argument.
+\noindent Revenue collection can encourage accurate invoices while commercial secrecy restricts access to contracts. Neither incentive settles an estimate's validity. Criticism must identify how the recording or access rule changes the available inference.
 
-The stronger criticism concerns the question that becomes answerable. If administrative systems record transaction prices but omit unsuccessful attempts to cancel, a firm can measure retained revenue more readily than refused withdrawal. If a utility records operating load but lacks a linked history of speculative projects and preparatory investment, operating-capacity analysis can overlook costs arising earlier. Reusing records across such settings requires work to preserve their evidential meaning [(Leonelli, 2020)](https://link.springer.com/chapter/10.1007/978-3-030-37177-7_1). The analyst should explain the transformation from an institution's record to evidence about another person's burden.
+Recording payments without failed cancellations makes retained revenue easier to study than refused withdrawal. Recording operating load without proposed projects can obscure preparatory costs. Reusing these records requires preserving their evidential meaning and explaining their connection to the affected person's burden [(Leonelli, 2020)](https://link.springer.com/chapter/10.1007/978-3-030-37177-7_1).
 
 ## 9.52 Truth, Warrant, and the Different Force of Norms
 
@@ -2263,13 +2352,9 @@ Institutional acceptance gives a record a role within a practice. It does not es
 
 ### 9.60.3 Created Objects and Independent Truth Conditions
 
-\noindent A fictional character has a history of creation and depends on practices that preserve an intelligible work. The character survives the destruction of a particular copy when other sustaining copies or memories remain. These dependencies distinguish a created cultural object from both an actual person and a timeless abstract object (Thomasson, 1999, chapter 3). A dataset has analogous questions of origin, persistence, and identity: which recording practices produced it, which transformations preserve a version, and which documentation makes its fields intelligible? The analogy supplies questions about dependence rather than a claim that every informational object has the same ontology.
+\noindent A subscription system can define an account as active until cancellation completes. That rule constitutes an administrative status; it does not determine whether the customer wants to remain. Revising the schema leaves the earlier request unchanged. The distinction between artifact and referent developed above prevents institutional definitions from settling the person's reasons.
 
-Consider a company that records a subscription as active until cancellation completes. The rule helps constitute the administrative status. It does not determine whether the customer wants to continue paying. The customer, the cancellation attempt, the recorded status, and the company's description of loyalty have different conditions of existence and truth. The company can revise its schema without changing what the customer previously requested. Its authority over the artifact therefore supplies no authority to settle the customer's reasons by definition.
-
-An NDA adds another layer of institutional dependence. It can determine who receives a dataset version, which questions are permitted, and what interpretations may enter a public paper. The evidential object available to readers is then shaped by both recording practices and rules governing disclosure. Data acquire evidential roles in relation to inquiry, rather than carrying an unrestricted meaning independently of their use (Leonelli, 2015). Applying that insight requires examining the path from event to record to released claim. An accurate table can occupy a highly selective place in that path.
-
-The moral argument begins where control over representation affects another person's ability to understand or challenge a consequential decision. Creating and owning a research artifact does not confer ownership of the people represented, their reasons, or the truth about their treatment. Commercial control over a file can explain an access restriction. A separate justification must explain why affected people ought to accept that restriction.
+An NDA can further determine access, permitted questions, and released claims. The resulting evidence reflects both recording and disclosure arrangements; its meaning depends on the inquiry it serves (Leonelli, 2015). Control over the file supplies no ownership of the people represented or the truth about their treatment. A restriction affecting their ability to challenge a consequential decision needs justification (§§9.63–9.65).
 
 ## 9.61 What the Artifact Makes Visible
 
@@ -2287,9 +2372,7 @@ Similarly, revenue divided by electricity sold has a defined aggregate meaning. 
 
 ### 9.61.2 Two Invalid Inferences
 
-The first invalid inference moves from institutional production to automatic unreliability: because a company created a dataset, its contents must be false. A billing incentive can improve the accuracy of recorded charges, and independent records can support or contradict particular entries. The criticism becomes stronger when it identifies a mechanism through which a field, exclusion, or access rule changes the inference.
-
-The second moves from accuracy within a schema to completeness of the institution's description of people. A correct record of payment does not exhaust the payer's interests, alternatives, or reasons for objection. Predicting behavior precisely does not supply a complete moral ontology. Missing recorded variables remain empirical gaps; the Kantian question concerns the limits of treating empirical representation as an exhaustive account of a person (§9.55.3).
+\noindent Institutional production does not make data automatically false: billing incentives can improve accuracy, and independent records can verify entries. Conversely, accuracy within a schema does not make the institution's account of people complete. A correct payment record leaves interests, alternatives, and objections unresolved. Identify the specific omission that changes the inference. Empirical gaps remain investigable, while the Kantian limit concerns the reach of theoretical representation (§9.55.3).
 
 ## 9.62 Reasons Owed to the People Represented
 
@@ -2611,25 +2694,21 @@ The consequences of error also bear on evidentiary judgment (Douglas, 2000). A n
 
 ### 9.68.1 Electricity Costs and Public Reassurance
 
-\noindent The measured utility outcome, the household's bill, and the household's exposure to future recovery are different objects. The HBS public claim assessed in §8.31.1 extends evidence about utility prices into a reassurance about bills (Harvard Business School, 2026). Its caveat about future conditions and the paper's positive estimates remain part of the record. Even a perfectly estimated average price would require additional accounting and institutional premises to establish that households face little burden.
+\noindent The HBS reassurance about bills (§8.31.1) grants utility-level price evidence authority over household cost incidence (Harvard Business School, 2026). Quantities, charges, recovery timing, and canceled projects mediate that relationship (§§6.35, 6.41). Even perfect estimation of the narrower outcome leaves those premises necessary. Retain the coverage's future-conditions caveat and the paper's positive estimates when assessing the claim.
 
-The ontological criticism identifies the substitution: an aggregate unit price is granted authority over household cost incidence. Fixed charges, quantities, the timing of recovery, and the treatment of proposed or canceled projects determine whether that inference is adequate. The complete bill and project examples in §§6.35 and 6.41 hold specified observations fixed while changing those relations. They establish a possible mismatch; actual project exposure requires project and utility evidence. Precision within the narrower outcome cannot repair the mismatch by itself.
-
-A defensible revision specifies the measured outcome, its uncertainty, and the population and horizon it describes. Reassurance then requires a separately supported account of household burdens. Residents can also demand reasons concerning participation and involuntary exposure. Their standing to ask does not depend on first obtaining access to the institution's preferred causal estimate.
+The accounting examples establish possible mismatches; actual exposure requires utility and project evidence. A defensible statement specifies outcome, uncertainty, population, and horizon. Broader reassurance needs evidence of household burdens, while residents' standing to demand reasons survives their limited access to those records.
 
 ### 9.68.2 Hierarchical Pooling and the Protected Person
 
-\noindent The conditional normal update documented in §4.31.4 changes the balance between a group's signal and a pooled mean (Rossi, 2025). The synthetic comparison in §6.46 shows how lower population MSE and narrower conditional intervals can accompany less detection of a minority burden under a fixed posterior rule. The complete Python program reports the harmed group's error, actual false flags, missed losses, and matched-calibration comparison. The mechanism depends on the specified prior, population, and decision rule.
+\noindent The conditional update in §4.31.4 balances a group's signal against a pooled mean (Rossi, 2025). Under the synthetic population, prior, and fixed posterior rule in §6.46, lower population MSE and narrower intervals accompany less detection of a minority burden. The program retains harmed-group error, false flags, missed losses, and matched calibration. A consumer's interest in protection is not exhausted by an average error criterion.
 
-The further philosophical issue concerns who appears in the evaluation. An overall MSE treats errors through a selected weighting of groups. A consumer seeking protection has an interest in the consequences of errors in their own situation. If the overall metric becomes the entire account of methodological success, that person's burden can disappear from the institution's reasoning while remaining present in the constructed population. The failure combines an incomplete representation of whose outcomes matter with an undefended rule for action.
-
-The appropriate criticism names the update and the institutional use producing the loss. It retains the reduction in false flags and compares the burdens of feasible safeguards. Greater prior dispersion can weaken pooling, and the full hierarchical sampler also integrates uncertainty in hyperparameters. The example supports scrutiny of this particular use of the method. It supplies no empirical finding of wrongdoing by the firms in the released retail data and no general theorem that heterogeneity adjustment suppresses harm.
+The criticism concerns the update combined with that decision rule. Greater prior dispersion can weaken pooling, and a full hierarchical sampler integrates hyperparameter uncertainty. Retaining these conditions and the reduction in false flags permits an assessment of feasible safeguards. The example supplies neither a general theorem against heterogeneity adjustment nor observed wrongdoing in the released retail data.
 
 ### 9.68.3 Engagement, Agency, and Governed Data
 
-\noindent A system may accurately predict which person will continue scrolling, accept an offer, or remain recorded as a subscriber. The prediction concerns conduct under the available conditions. Endorsement, practical refusal, and authority to act on the person's behalf require further information and reasons. Treating continued activity as the full measure of benefit can allow an institution's convenient metric to determine the person's recognized interests. Value capture names a related threat to deliberation over the goal itself (Nguyen, 2024).
+\noindent Predicting continued activity concerns behavior under available conditions. Treating it as the full measure of benefit can displace the person's authority to define the goal, a risk connected to value capture (Nguyen, 2024). Endorsement and effective refusal require their own evidence.
 
-Data are also artifacts whose purposes and norms of use shape what is recorded and how it can be interpreted (Thomasson, 2014; §§9.60–9.65). An NDA-bound extract can support an accurate estimate while excluding cancellation requests, contested charges, or a category of affected people. The actual agreement and extract determine whether such exclusions occur. Reproducing the available calculation establishes computational agreement; it does not establish that the permitted record exhausts the relevant reality. A public conclusion must preserve those distinctions.
+An NDA-bound extract may also omit cancellation requests or contested charges. Establishing such selection requires the actual agreement and extract (§§9.60–9.65). Computational agreement within that record cannot establish its adequacy for every public claim (Thomasson, 2014).
 
 ## 9.69 An Argument That Withstands the Strongest Reply
 

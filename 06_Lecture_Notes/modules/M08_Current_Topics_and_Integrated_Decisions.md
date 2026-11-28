@@ -10,11 +10,11 @@ Content-based methods use product attributes and customer histories to identify 
 
 Recommendation systems also change the data used to train the next model. A product that receives more exposure can accumulate more interactions, become easier to estimate, and receive still more exposure. This process can amplify initial differences without establishing that the repeatedly displayed product would be preferred under equal exposure.
 
-Simulations in which recommendations shape the next training sample examine this feedback [(Chaney et al., 2018)](https://arxiv.org/abs/1710.11214). The results show that consumption can become more homogeneous without corresponding utility improvements. The result depends on the simulated preferences, recommendation rules, and updating process. For a deployed system, the corresponding question is whether repeated exposure changes consumption variety and customer value under that system's preferences and updating process.
+When recommendations shape subsequent training data, simulated consumption can become more homogeneous without improved utility [(Chaney et al., 2018)](https://arxiv.org/abs/1710.11214). The result depends on preferences, ranking rules, and updating. A deployed evaluation must examine variety and customer value under its own feedback process.
 
 ![A recommender changes the exposure that generates its next training sample.](../figures/M08_feedback.png)
 
-Rankings determine exposure, exposure affects observed behavior, and that behavior enters subsequent training data. Customer preferences also affect behavior, while availability and position affect the opportunity to respond. Logging impressions, positions, eligible alternatives, and the policy that selected them helps distinguish these components. Purchase logs alone often omit the alternatives a customer could actually have encountered.
+Log impressions, positions, eligible alternatives, and the policy selecting them to distinguish preferences from opportunities to respond. Purchase logs often omit alternatives the customer could have encountered.
 
 Evaluate recommendation quality at the unit relevant to the decision. Precision among the top recommended items and ranking metrics assess aspects of relevance. Coverage, novelty, diversity, repeat engagement, returns, and contribution describe other consequences. A system can improve one metric while reducing another. Offline evaluation on historical logs is particularly sensitive to the policy that generated those logs. An experiment that changes exposure can supply information that a more flexible model of the same selected data cannot supply.
 
@@ -249,7 +249,7 @@ print(json.dumps(result, indent=2))
 
 ## 8.10 Python Calculations for the Synthetic Cases
 
-Run the program below to write the synthetic examples to CSV and reproduce their calculations. Keep the script beside `example_helpers.py` in `03_Data_and_Code/Lecture_Examples`; the separate mHealth programs reproduce the observed-data results.
+Run the program with `example_helpers.py` beside it in `03_Data_and_Code/Lecture_Examples`. It writes the synthetic CSV inputs and reproduces the calculations.
 
 Python source: [m08_synthetic.py](../../03_Data_and_Code/Lecture_Examples/m08_synthetic.py). From its directory, run `python m08_synthetic.py`.
 

@@ -8,11 +8,10 @@ Session 06. M4. 170 minutes.
 
 ## Learning Objectives
 
-- Define similarity using economically meaningful customer features.
-- Evaluate segment stability and future outcomes.
-- Calculate lifetime value with consistent timing and distinguish retention concepts.
-- Compare clustering cost and final-center consistency with a common evaluation population.
-- Separate integrated response estimates, conditional pooling, and evidence about consumer burdens.
+- Define similarity, evaluate segment stability, and compare clustering cost and final labels.
+- Calculate lifetime value with consistent timing and explicit retention events.
+- Distinguish integrated response estimates, pooling, and evidence about consumer burdens.
+- Compare current purchase value with pressure to justify an irrecoverable subscription fee.
 
 ## Related Materials
 
@@ -26,6 +25,7 @@ Session 06. M4. 170 minutes.
 - [Optional Clustering Practice](../07_Labs/Clustering_Optimization/README.md)
 - [Digital Usage and Customer Access](../03_Data_and_Code/Digital_Usage/README.md)
 - [Released Data and Method Correspondence](../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md)
+- [Subscription Fees and the Next Purchase](../03_Data_and_Code/Sunk_Cost_Salience/README.md)
 
 ## Slide 1: Segmentation and Customer Lifetime Value
 
@@ -226,7 +226,37 @@ Matching the two expressions checks the payment convention and arithmetic. It do
 
 Source: M4, Section 4.7, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 17: Cancellation and a Logging Gap
+## Slide 17: The Fee is Paid Under Either Choice
+
+A member deciding whether to buy again compares current benefits with the net price.
+
+$$
+\Delta u=(v-p-F)-(-F)=v-p
+$$
+
+The irrecoverable fee F cancels. Discounts and other prospective benefits remain relevant.
+
+Here v is current purchase value, p is the price after membership benefits, and F is the past fee, all in dollars. Current value incorporates other benefits and burdens. A reminder can convey useful information about remaining benefits or instead encourage spending to justify the fee. Deliberately chosen commitment benefits would change current value and require a different comparison.
+
+Source: M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf
+
+## Slide 18: More Spending Can Reduce Current Customer Value
+
+| Outcome | Prospective Value | Fee Salience |
+| --- | --- | --- |
+| Buyers, out of 100 | 50 | 100 |
+| Spending (USD) | 1,250 | 2,500 |
+| Contribution (USD) | 250 | 500 |
+| Customer surplus (USD) | 325 | 75 |
+| Negative-surplus buyers | 0 | 50 |
+
+Synthetic comparison: salience changes the choice score while current value stays fixed.
+
+Four groups contain 25 customers each, with current values of USD 18, 22, 28, and 35. The price after benefits is USD 25 and marginal cost is USD 20. Each has paid an irrecoverable USD 40 fee. The salience rule adds an imposed USD 10 pressure term to the purchase score without adding value. The extra buyers lose USD 7 or USD 3 each. The arithmetic demonstrates the consequence of that assumption; it estimates no salience effect or welfare loss in the published study. Complete Python and independent group checks appear in M9 §9.7.2.
+
+Source: M4 §4.15 and M9 §9.7.2. ../03_Data_and_Code/Sunk_Cost_Salience/README.md
+
+## Slide 19: Cancellation and a Logging Gap
 
 - A subscription may record cancellation directly.
 - A 30-day logging gap is an operational activity event.
@@ -236,7 +266,7 @@ Right censoring preserves the distinction between no observed event by the end o
 
 Source: M4, Section 4.13, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 18: The Event Definition Changes Survival
+## Slide 20: The Event Definition Changes Survival
 
 mHealth time-to-gap analysis uses a stated gap definition and observation horizon.
 
@@ -248,7 +278,7 @@ Changing the gap length changes the event being measured. Survival of recorded a
 
 Source: M4, Section 4.13, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 19: Endpoint and Continuous Retention
+## Slide 21: Endpoint and Continuous Retention
 
 - Endpoint retention allows customers to leave and return.
 - Continuous retention requires uninterrupted presence.
@@ -258,7 +288,7 @@ A starting-provider cohort is fixed at the initial period. The same-provider, ot
 
 Source: M4, Section 4.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 20: Coding Exercise: Segments and Value
+## Slide 22: Coding Exercise: Segments and Value
 
 - Fit feature scaling and segments on an earlier period.
 - Describe a later period without refitting the groups.
@@ -268,7 +298,7 @@ The small CLV calculation is session_examples.py in the Lecture Examples folder 
 
 Source: M4, Section 4.11, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 21: Cluster Mass Changes the Update
+## Slide 23: Cluster Mass Changes the Update
 
 Earlier count 10, mean 2; current count 2, mean 7. Weight each batch by one-half.
 
@@ -282,7 +312,7 @@ In the synthetic scalar example, weighted mass determines how much each batch co
 
 Source: M4, Section 4.18. ../03_Data_and_Code/Clustering_Optimization/README.md https://arxiv.org/abs/2611.09501v1
 
-## Slide 22: Final Centers Can Change Customer Labels
+## Slide 24: Final Centers Can Change Customer Labels
 
 Recompute assignments before forming segment profiles.
 
@@ -294,7 +324,7 @@ Saved labels can reflect earlier center locations. The constructed comparison ho
 
 Source: M4, Section 4.19. ../03_Data_and_Code/Clustering_Optimization/README.md
 
-## Slide 23: Lower Error Has a Computational Cost
+## Slide 25: Lower Error Has a Computational Cost
 
 Common data, initial centers, and final scorer; method-specific budget caps.
 
@@ -306,7 +336,7 @@ The reference run uses 50,000 training and 10,000 test vectors, 32 coordinates, 
 
 Source: M4, Section 4.20. ../03_Data_and_Code/Clustering_Optimization/README.md
 
-## Slide 24: From Numerical Groups to Marketing Actions
+## Slide 26: From Numerical Groups to Marketing Actions
 
 - Check final labels, feature scale, and stability across initializations.
 - Compare the time needed for fitting and final assignments.
@@ -316,7 +346,7 @@ At cap 2, the median e-means saved-label discrepancy is 9.408% of 50,000 valid t
 
 Source: ../03_Data_and_Code/Clustering_Optimization/README.md
 
-## Slide 25: Retention and Effective Cancellation
+## Slide 27: Retention and Effective Cancellation
 
 - High paid retention can reflect satisfaction or difficulty leaving.
 - Measure cancellation completion and unwanted subsequent charges.
@@ -326,7 +356,7 @@ A customer who prefers cancellation can remain subscribed because of friction. T
 
 Source: M8, Section 8.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md
 
-## Slide 26: Geographic Usage Groups
+## Slide 28: Geographic Usage Groups
 
 Raw and standardized distances produce different geographic groups.
 
@@ -338,7 +368,7 @@ The three groups are a fixed descriptive example. Thirty random starts and four 
 
 Source: (Pereira et al., 2026); original course calculations. ../01_Resources/38_Digital_Usage_and_Inclusion/README.md
 
-## Slide 27: Stable Groups Still Need Outcome Validation
+## Slide 29: Stable Groups Still Need Outcome Validation
 
 - Raw versus standardized partitions: adjusted Rand index 0.805.
 - Tested seed changes leave the standardized partition unchanged.
@@ -348,7 +378,7 @@ Adjusted Rand agreement compares co-membership and is not a percentage of identi
 
 Source: (Pereira et al., 2026); original course calculations. ../01_Resources/38_Digital_Usage_and_Inclusion/README.md
 
-## Slide 28: Released Accounts and Integrated Heterogeneity
+## Slide 30: Released Accounts and Integrated Heterogeneity
 
 | Mixing Distribution | Log Likelihood | BIC |
 | --- | --- | --- |
@@ -361,7 +391,7 @@ All released rows enter. Each account contributes one coefficient and working-mo
 
 Source: M4 §4.31. ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md
 
-## Slide 29: A Fitted Response Leaves Its Mechanism Open
+## Slide 31: A Fitted Response Leaves Its Mechanism Open
 
 An imposed restriction shift is offset by the latent taste distribution.
 
@@ -373,7 +403,7 @@ The account data establish the fitted distribution. The taste-versus-restriction
 
 Source: M4 §4.31.2. ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md
 
-## Slide 30: The Hierarchical Update Pools Coefficients
+## Slide 32: The Hierarchical Update Pools Coefficients
 
 Conditional on the group mean, covariance, and error variance:
 
@@ -387,7 +417,7 @@ This is the normal coefficient update in the hierarchical regression documented 
 
 Source: M4 §4.31.4. ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md
 
-## Slide 31: Retention Discussion
+## Slide 33: Retention Discussion
 
 - What action differs across the proposed segments?
 - Does a customer's absence represent churn or censoring?

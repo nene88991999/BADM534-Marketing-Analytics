@@ -220,7 +220,7 @@ print(json.dumps(result, indent=2))
 
 ## 3.11 Python Calculations for the Synthetic Cases
 
-Run the program below to write the synthetic examples to CSV and reproduce their calculations. Keep the script beside `example_helpers.py` in `03_Data_and_Code/Lecture_Examples`; the separate mHealth programs reproduce the observed-data results.
+Run the program with `example_helpers.py` beside it in `03_Data_and_Code/Lecture_Examples`. It writes the synthetic CSV inputs and reproduces the calculations.
 
 Python source: [m03_synthetic.py](../../03_Data_and_Code/Lecture_Examples/m03_synthetic.py). From its directory, run `python m03_synthetic.py`.
 
@@ -857,8 +857,8 @@ if __name__ == "__main__":
 
 ## 3.22 Unbiased Estimation and the Consequences of Error
 
-A regulator considering an inquiry needs evidence about harm and a reason for acting on that evidence. Unbiasedness describes the repeated-sampling expectation of an estimator under a specified model: $E[\widehat\theta]=\theta$. It does not determine how the regulator should respond to an uncertain estimate. Two unbiased estimators can have different variances; two decision rules using the same estimator can expose different people to different losses.
+A regulator considering an inquiry needs evidence of harm and a reason for acting. Unbiasedness, $E[\widehat\theta]=\theta$, describes an estimator's repeated-sampling expectation under a model. Unbiased estimators can have different variances, and decision rules using the same estimate can impose different losses.
 
-Suppose a fixed null states that the specified harmful effect is absent. A Type I error flags harm under that null. A Type II error misses a specified harmful alternative. A significance level controls the first probability under the testing assumptions. It leaves the severity, duration, distribution, and reversibility of the two mistakes unstated. Increasing the evidentiary threshold can reduce mistaken intervention while leaving more harmful cases unaddressed. Treating that change as an unconditional improvement requires a further judgment about consequences.
+With a null of no specified harm, a Type I error flags harm under that null; a Type II error misses a specified harmful alternative. Significance controls the first probability under the testing assumptions. It does not value either error's severity, duration, or distribution. Raising the evidentiary threshold can prevent mistaken intervention while leaving more harmful cases unaddressed.
 
-Decision-focused econometrics evaluates the mapping from evidence to action against the losses in relevant states of the world ([Manski, 2021](https://doi.org/10.3982/ECTA17985)). Its demands include accurate statistical calculations and an explicit account of the decision. In M6 §6.44, the signal distributions remain fixed while the costs assigned to the two errors change. The preferred threshold changes even though the quality of the evidence does not. A claim of statistical rigor therefore needs an accompanying explanation of whose errors the decision rule seeks to avoid.
+Decision-focused econometrics evaluates the mapping from evidence to action through losses in relevant states ([Manski, 2021](https://doi.org/10.3982/ECTA17985)). In §6.44, changing error costs changes the preferred threshold while the signal distributions remain fixed. Defending the rule requires explaining whose errors it seeks to avoid.

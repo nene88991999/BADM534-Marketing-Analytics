@@ -205,3 +205,7 @@ The [synthetic valuation examples](Price_Theory_and_Justification/README.md) cal
 ## Evidence, Claims, and Decisions
 
 [Evidence_Governance](Evidence_Governance/README.md) contains a standard-library Python program, eight authored claim cases, six tests, and a fictional correction history. It reconstructs an existing published-table estimate and compares record checks with quantity and outcome checks. Correct metadata can still carry an unsupported sentence.
+
+## Subscription Fees and Current Customer Value
+
+[Sunk-Cost Salience](Sunk_Cost_Salience/README.md) compares current purchase value with pressure to justify an irrecoverable fee. The exact synthetic program checks spending, contribution, customer surplus, and the affected groups. M9 §9.7 develops the source evidence and ethical argument.

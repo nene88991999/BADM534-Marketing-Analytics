@@ -8,11 +8,11 @@ A prediction task needs a target variable, a forecast origin, a horizon, and an 
 
 Construct predictors using information available at the forecast origin. If predicting purchases during November, features might use transactions through October 31. November support contacts, returns, or campaign interactions are unavailable at that origin. A database may contain them when the analyst extracts the file, making leakage easy to overlook. Store feature timestamps or document their measurement windows.
 
-The deployment population determines the validation design. Predicting future behavior for existing customers differs from predicting behavior for newly acquired customers. A random row split can place the same customer in training and test data, giving a favorable assessment for a task that actually requires generalization to new customers. A time split addresses future periods, while a customer-group split addresses new customers. Some tasks require both.
+Match validation to deployment. Random row splits can place the same customer's history in training and test sets. Holding out customers tests generalization to new people; holding out later periods tests future performance. A task involving both requires both restrictions.
 
 ![The validation split should reproduce the information available at deployment.](../figures/M07_splits.png)
 
-A random row split can reuse a customer's history in training and test data. Holding out complete customers evaluates generalization to new customers; holding out later periods evaluates future performance. The intended use determines which comparison is relevant.
+The split must reproduce which customers and periods are available when the decision is made.
 
 ## 7.2 Baselines, Loss Functions, and Regularization
 
@@ -351,7 +351,7 @@ print(json.dumps(result, indent=2))
 
 ## 7.16 Python Calculations for the Synthetic Cases
 
-Run the program below to write the synthetic examples to CSV and reproduce their calculations. Keep the script beside `example_helpers.py` in `03_Data_and_Code/Lecture_Examples`; the separate mHealth programs reproduce the observed-data results.
+Run the program with `example_helpers.py` beside it in `03_Data_and_Code/Lecture_Examples`. It writes the synthetic CSV inputs and reproduces the calculations.
 
 Python source: [m07_synthetic.py](../../03_Data_and_Code/Lecture_Examples/m07_synthetic.py). From its directory, run `python m07_synthetic.py`.
 
@@ -3415,7 +3415,7 @@ The synthetic comparison in M6 §6.44 holds predictive information fixed and cha
 
 ## 7.49 Record Checks and Unsupported Conclusions
 
-\noindent A team deciding whether an AI-assisted report is ready for publication needs an evaluation that can detect unsupported conclusions. A checker may require a source identifier and verify the reported number. Its successful execution is informative about those checks. The team must also assess whether the wording preserves the source's outcome, uncertainty, and scope.
+\noindent Publication review must assess whether wording preserves a source's outcome, uncertainty, and scope. A checker that verifies source identifiers and numbers establishes only those properties.
 
 Consider eight authored claims about the reported electricity-price estimate reconstructed in M9 §9.85.2. Three claims have adequate traceable support and five fail the stated criterion. The first checker requires fields, finite values, and source identifiers that resolve. The second also checks the quantity, units, outcome, and numerical value against the table. Neither checker reads the reference judgments when accepting a claim.
 
@@ -3426,6 +3426,6 @@ Consider eight authored claims about the reported electricity-price estimate rec
 
 The additional checks reject an incorrect number and two explicit household-assurance records whose outcome and conclusion depart from the table. The remaining failure is more revealing. Its metadata correctly identify the p-value and utility-price outcome, while its sentence declares that insignificance proves no household harm. Both checkers accept the record. The sentence introduces a conclusion absent from the metadata used by the checking rule.
 
-These cases are deliberately constructed to expose particular failures. Their counts describe the eight records and provide no estimate of an AI system's error frequency. Extending the checker to a new distinction requires both a representation of that distinction and a test that exercises it. Human review or a separate model-based assessment must itself be evaluated against explicit criteria and disagreements. A further approval step alone supplies no guarantee of sound interpretation.
+The eight authored records expose specific failures; their counts estimate no AI system's error frequency. Any further human or model review needs explicit criteria and evaluation against disagreements. Approval alone guarantees no sound interpretation.
 
-The complete standard-library program and six independent checks are linked in [Evidence, Claims, and Decisions](../../03_Data_and_Code/Evidence_Governance/README.md); §9.85.5 reproduces the program. The comparison holds the records and reference judgments fixed, changes the checking rules, and retains every case, including the semantic failure missed by the stronger checker.
+[Evidence, Claims, and Decisions](../../03_Data_and_Code/Evidence_Governance/README.md) contains the program and six independent checks; §9.85.5 prints the full code. The records and reference judgments remain fixed across rules, including the stronger checker's semantic failure.
