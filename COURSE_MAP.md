@@ -265,7 +265,3 @@ Sessions 2 and 14 include these cases within their existing measurement and ethi
 M1 §1.25, M2 §2.36, M5 §5.30, M7 §7.49, and M9 §9.85 connect source preservation to claim support, checking coverage, authority, and reasonable objection. An original eight-case example reconstructs a reported electricity-price result and demonstrates an unsupported sentence that passes correct metadata checks. The complete Python, six tests, two editable TikZ figures, and optional exercise accompany selected discussion in Sessions 1, 2, 7, 11, and 14.
 
 See the [resource guide](01_Resources/53_Evidence_Governance/README.md), [program and results](03_Data_and_Code/Evidence_Governance/README.md), and [optional practice](07_Labs/Evidence_Governance/README.md). The diagnostic cases are authored examples, with no model calls or execution of upstream code.
-
-## Published Tables and Public Claims
-
-M2 §2.37: rounding, feasible moments, and complete Python. M6 §6.52: contrasts, denominators, and mechanism identification. M9 §9.86: ontological scope, HBS reassurance, and institutional responsibility. [Readings](01_Resources/54_Statistical_Forensics/README.md), [code](03_Data_and_Code/Statistical_Forensics/README.md), and [optional practice](07_Labs/Statistical_Forensics/README.md).

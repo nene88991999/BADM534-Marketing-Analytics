@@ -130,7 +130,3 @@ The [engagement exercise](Conflicts_of_Interest/README.md#marketing-publications
 ## Evidence, Authority, and Correction
 
 [Optional ungraded practice](Evidence_Governance/README.md) asks students to trace a claim to its source, inspect checker failures, defend a reasonable publication principle, and preserve a visible correction. The example uses published summary statistics and fictional claims and decisions; it requires no model access.
-
-## Published Tables and Public Reassurance
-
-[Statistical Forensics](Statistical_Forensics/README.md) is optional, ungraded practice. Reconstruct all 48 reported slope/SE pairs, preserve rounding and test conventions, assess specific failed premises, and distinguish demonstrated inference errors from possible downstream harms of institutional publicity.

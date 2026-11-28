@@ -12,7 +12,7 @@ Generated from course.json and the source files identified below. This file cont
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-11-28",
+  "updated_on": "2026-11-27",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -183,13 +183,6 @@ Generated from course.json and the source files identified below. This file cont
       "id": "evidence-governance",
       "title": "Evidence, Authority, and Correction",
       "path": "07_Labs/Evidence_Governance/README.md",
-      "status": "available as public optional ungraded practice",
-      "graded": false
-    },
-    {
-      "id": "statistical-forensics",
-      "title": "Published Tables and Public Reassurance",
-      "path": "07_Labs/Statistical_Forensics/README.md",
       "status": "available as public optional ungraded practice",
       "graded": false
     }
@@ -511,16 +504,12 @@ Generated from course.json and the source files identified below. This file cont
     "01_Resources/53_Evidence_Governance/README.md",
     "03_Data_and_Code/Evidence_Governance/README.md",
     "03_Data_and_Code/Evidence_Governance/AGENTS.md",
-    "07_Labs/Evidence_Governance/README.md",
-    "01_Resources/54_Statistical_Forensics/README.md",
-    "01_Resources/54_Statistical_Forensics/CASE_ASSESSMENT.md",
-    "03_Data_and_Code/Statistical_Forensics/README.md",
-    "07_Labs/Statistical_Forensics/README.md"
+    "07_Labs/Evidence_Governance/README.md"
   ],
   "publication_note": "Course preparation repository. No public wiki deployed. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-11-28",
+    "updated_on": "2026-11-27",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -564,12 +553,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-11-28-statistical-forensics",
+    "revision": "2026-11-27-evidence-claims-and-decisions",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
-    "figures_count": 169,
-    "pages": 742,
+    "figures_count": 167,
+    "pages": 734,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -604,12 +593,11 @@ Generated from course.json and the source files identified below. This file cont
     "bad_control_examples": "03_Data_and_Code/Bad_Controls/README.md",
     "data_production_examples": "03_Data_and_Code/Data_Production/README.md",
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
-    "python_source_blocks": 138,
+    "python_source_blocks": 137,
     "glossary": "06_Lecture_Notes/Glossary.md",
-    "glossary_terms": 287,
+    "glossary_terms": 283,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
-    "evidence_governance": "03_Data_and_Code/Evidence_Governance/README.md",
-    "statistical_forensics": "03_Data_and_Code/Statistical_Forensics/README.md"
+    "evidence_governance": "03_Data_and_Code/Evidence_Governance/README.md"
   },
   "datasets": [
     {
@@ -697,7 +685,7 @@ Generated from course.json and the source files identified below. This file cont
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
   "lectures": {
     "status": "available",
-    "updated_on": "2026-11-28",
+    "updated_on": "2026-11-27",
     "index": "05_Slides/README.md",
     "combined_pdf": "05_Slides/Marketing_Analytics_Lectures.pdf",
     "session_plan": "05_Slides/SESSION_PLAN.md",
@@ -706,7 +694,7 @@ Generated from course.json and the source files identified below. This file cont
     "author": "Nathan Yang",
     "meetings": 15,
     "minutes_per_meeting": 170,
-    "slides": 603,
+    "slides": 596,
     "art_direction": "05_Slides/ART_DIRECTION.md",
     "artwork_provenance": "05_Slides/assets/PROVENANCE.md",
     "calendar_status": "available; Spring 2027 dates verified against the official academic calendar and course listing",
@@ -794,16 +782,16 @@ Generated from course.json and the source files identified below. This file cont
     "resources": "01_Resources/15_Marketing_Dialectics/README.md",
     "catalog": "01_Resources/15_Marketing_Dialectics/catalog.json",
     "example": "03_Data_and_Code/Marketing_Dialectics/README.md",
-    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction; published-table forensics, ontological scope, institutional publicity, and the duty to correct unsupported reassurance",
+    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction",
     "source_records": 41,
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 195,
-    "figures_count": 38,
-    "updated_on": "2026-11-28",
+    "pages": 193,
+    "figures_count": 37,
+    "updated_on": "2026-11-27",
     "glossary": "06_Lecture_Notes/Glossary.md",
-    "glossary_terms": 287,
+    "glossary_terms": 283,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters."
   },
   "ai_experimentation_pricing": {
@@ -1285,7 +1273,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-11-28-statistical-forensics",
+  "revision": "2026-11-27-evidence-claims-and-decisions",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -1989,24 +1977,6 @@ Generated from course.json and the source files identified below. This file cont
     "model_api_calls": 0,
     "upstream_execution": false,
     "scope": "Reported-table reconstruction with authored claim records, fictional human approval, and fictional decision history; diagnostic checking coverage, not estimated AI performance."
-  },
-  "statistical_forensics": {
-    "resources": "01_Resources/54_Statistical_Forensics/README.md",
-    "catalog": "01_Resources/54_Statistical_Forensics/catalog.json",
-    "case_assessment": "01_Resources/54_Statistical_Forensics/CASE_ASSESSMENT.md",
-    "code": "03_Data_and_Code/Statistical_Forensics/README.md",
-    "practice": "07_Labs/Statistical_Forensics/README.md",
-    "sections": [
-      "M2 \u00a72.37",
-      "M6 \u00a76.52",
-      "M9 \u00a79.86"
-    ],
-    "reported_rows": 48,
-    "methodological_scope": "Rounded published summaries, explicitly synthetic counterexamples, and a specific assessment of public claim support; no raw-panel re-estimation or finding of fabrication.",
-    "verification": "03_Data_and_Code/Statistical_Forensics/VERIFICATION.md",
-    "sources": 23,
-    "licensed_pdfs": 2,
-    "independent_tests_passed": 6
   }
 }
 ```
@@ -2644,10 +2614,6 @@ M1 §1.25, M2 §2.36, M5 §5.30, M7 §7.49, and M9 §9.85 connect source preserv
 
 See the [resource guide](01_Resources/53_Evidence_Governance/README.md), [program and results](03_Data_and_Code/Evidence_Governance/README.md), and [optional practice](07_Labs/Evidence_Governance/README.md). The diagnostic cases are authored examples, with no model calls or execution of upstream code.
 
-## Published Tables and Public Claims
-
-M2 §2.37: rounding, feasible moments, and complete Python. M6 §6.52: contrasts, denominators, and mechanism identification. M9 §9.86: ontological scope, HBS reassurance, and institutional responsibility. [Readings](01_Resources/54_Statistical_Forensics/README.md), [code](03_Data_and_Code/Statistical_Forensics/README.md), and [optional practice](07_Labs/Statistical_Forensics/README.md).
-
 ---
 
 ## Source: LLM_GUIDE.md
@@ -3026,19 +2992,15 @@ The [synthetic valuation examples](Price_Theory_and_Justification/README.md) cal
 
 [Evidence_Governance](Evidence_Governance/README.md) contains a standard-library Python program, eight authored claim cases, six tests, and a fictional correction history. It reconstructs an existing published-table estimate and compares record checks with quantity and outcome checks. Correct metadata can still carry an unsupported sentence.
 
-## Statistical Forensics
-
-[Statistical_Forensics](Statistical_Forensics/README.md) reconstructs every reported slope/SE pair in Tables 1–7, propagates rounding, compares test conventions, and supplies synthetic feasibility and household-incidence counterexamples.
-
 ---
 
 ## Source: 06_Lecture_Notes/README.md
 
 # Lecture Notes
 
-**By Nathan Yang. Updated November 28, 2026.** These notes cover all eight topic families in the supplied Spring 2026 sample syllabus and integrate AI-assisted coding throughout. The [syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) and Spring 2027 meeting calendar are available. Assessment rules and course-wide AI policy remain pending.
+**By Nathan Yang. Updated November 27, 2026.** These notes cover all eight topic families in the supplied Spring 2026 sample syllabus and integrate AI-assisted coding throughout. The [syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) and Spring 2027 meeting calendar are available. Assessment rules and course-wide AI policy remain pending.
 
-Read the [complete PDF](Marketing_Analytics_Lecture_Notes.pdf), with a linked table of contents immediately after the title page, followed by the [Preface](Preface.md), or open a Markdown module below. The preface connects competence in analytical tools to philosophical reasoning about purposes, obligations, and the limits of measurement. The notes contain 169 original TikZ figures, recurring mHealth cases across M1–M8, worked synthetic cases, complete Python programs, practice questions, and source links. An alphabetized [Glossary of Terms](Glossary.md) at the end defines 287 analytical, computational, and philosophical terms and links them to the relevant sections. The [Marketing Dialectics volume](Marketing_Dialectics.pdf) also opens with a table of contents and ends with the same glossary. Markdown files provide searchable text and figure descriptions for students and LLMs. The PDF contains vector figures; the Markdown pages display PNG previews generated from the same TikZ sources.
+Read the [complete PDF](Marketing_Analytics_Lecture_Notes.pdf), with a linked table of contents immediately after the title page, followed by the [Preface](Preface.md), or open a Markdown module below. The preface connects competence in analytical tools to philosophical reasoning about purposes, obligations, and the limits of measurement. The notes contain 167 original TikZ figures, recurring mHealth cases across M1–M8, worked synthetic cases, complete Python programs, practice questions, and source links. An alphabetized [Glossary of Terms](Glossary.md) at the end defines 283 analytical, computational, and philosophical terms and links them to the relevant sections. The [Marketing Dialectics volume](Marketing_Dialectics.pdf) also opens with a table of contents and ends with the same glossary. Markdown files provide searchable text and figure descriptions for students and LLMs. The PDF contains vector figures; the Markdown pages display PNG previews generated from the same TikZ sources.
 
 ## Modules and Syllabus Coverage
 
@@ -3114,7 +3076,7 @@ The [GenAI demand cases](../03_Data_and_Code/GenAI_Demand/README.md) add public-
 
 The [15 session decks](../05_Slides/README.md) cover the eight core modules and Marketing Dialectics with a 170-minute plan for each meeting. Ethics and regulation are integrated in M1 §1.11, M2 §2.18, M3 §3.13, M4 §4.15, M5 §5.13, M6 §6.17, M7 §7.19, and M8 §§8.14–8.15. The [primary-source guide](ETHICS_AND_REGULATION.md) records the legal scope and status checked on November 2, 2026.
 
-The retention-procedure example separates firm profit, customer value, and combined surplus under stated fixed stakes. Its complete Python program generates the figure's aggregate table and independently checks expected monetary changes. The notes contain 138 matching Python source blocks.
+The retention-procedure example separates firm profit, customer value, and combined surplus under stated fixed stakes. Its complete Python program generates the figure's aggregate table and independently checks expected monetary changes. The notes contain 137 matching Python source blocks.
 
 ## Earnings-Call Pricing Communication
 
@@ -3312,10 +3274,6 @@ M1 §1.25, M2 §2.36, M5 §5.30, M7 §7.49, and M9 §9.85 connect source preserv
 
 See the [resource guide](../01_Resources/53_Evidence_Governance/README.md), [program and results](../03_Data_and_Code/Evidence_Governance/README.md), and [optional practice](../07_Labs/Evidence_Governance/README.md). The diagnostic cases are authored examples, with no model calls or execution of upstream code.
 
-## Statistical Forensics and Public Reassurance
-
-M2 §2.37 contains a complete Python assessment of all 48 slope/SE pairs in the data-center paper’s Tables 1–7. M6 §6.52 distinguishes numerical constraints from invalid channel and household inferences. M9 §9.86 connects these findings to ontological scope, the HBS assurance, and reasons for correction. Two editable TikZ figures and four glossary entries accompany the [23-source collection](../01_Resources/54_Statistical_Forensics/README.md), [code and results](../03_Data_and_Code/Statistical_Forensics/README.md), and [optional practice](../07_Labs/Statistical_Forensics/README.md).
-
 ---
 
 ## Source: 06_Lecture_Notes/Preface.md
@@ -3496,8 +3454,6 @@ The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the l
 
 **Data Dictionary.** Documentation of variables, units, allowable values, missing-value conventions, and observation units. It supports consistent use of a file but must be reconciled with the records and collection process. [M1 §1.8](modules/M01_Marketing_Analytics_and_Python.md#18-mhealth-from-food-entries-to-a-decision-table).
 
-**Data Forensics.** Examination of records and reported statistics for consistency, feasibility, provenance, and anomalous patterns under specified conditions. A finding identifies a particular discrepancy or investigative question; attribution of misconduct requires further evidence. [M2 §2.37](modules/M02_Customer_Data_and_Visualization.md#237-statistical-forensics-from-published-tables).
-
 **Data Leakage.** Use of information during training or evaluation that would be unavailable at the intended prediction time or would improperly reveal evaluation outcomes. Leakage can produce strong reported performance that fails under actual deployment. [M7 §7.4](modules/M07_Prediction_and_Machine_Learning.md#74-validation-cross-validation-and-leakage).
 
 **Data Lineage.** The documented path from source records through extracts, joins, transformations, and released outputs. Preserving lineage allows a critic to connect a reported quantity to the decisions that produced it. [M2 §2.30](modules/M02_Customer_Data_and_Visualization.md#230-data-have-a-production-history); [M9 §9.65.7](modules/M09_Marketing_Dialectics.md#9657-responsibility-for-the-artifact-and-its-uses).
@@ -3601,10 +3557,6 @@ The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the l
 **Graph.** A representation of entities as nodes and specified relationships as edges. The meaning of an edge, the included population, and the direction or weight of a relation determine which substantive questions the graph can answer. [M5 §5.7](modules/M05_Text_Social_and_Network_Analysis.md#57-networks-connections-reach-and-brokerage); [M5 §5.25](modules/M05_Text_Social_and_Network_Analysis.md#525-attributed-claims-and-graph-relationships).
 
 **Graph Coarsening.** Reducing a graph by grouping or aggregating nodes while seeking to preserve selected properties. A good compression score does not establish that customer access or predictive conclusions survive the transformation. [M5 §5.24](modules/M05_Text_Social_and_Network_Analysis.md#524-compressing-a-network-and-preserving-customer-access); [M7 §7.38](modules/M07_Prediction_and_Machine_Learning.md#738-network-compression-label-purity-and-predictive-evidence).
-
-**GRIM.** A check of whether an unweighted mean of integer-valued observations is compatible with the stated sample size and rounding. Weighted or continuous outcomes require different restrictions. [M2 §2.37.2](modules/M02_Customer_Data_and_Visualization.md#2372-which-summary-statistics-are-possible).
-
-**GRIMMER.** A family of checks on the feasibility of reported variability for integer data, including joint restrictions involving means, squared sums, sample size, and rounding. [M2 §2.37.2](modules/M02_Customer_Data_and_Visualization.md#2372-which-summary-statistics-are-possible).
 
 **Ground Truth.** The reference used to judge a prediction or label. In an empirical application, that reference has its own collection rules, uncertainty, and possible error; the label alone supplies no guarantee of truth. [M5 §5.20](modules/M05_Text_Social_and_Network_Analysis.md#520-evaluate-the-grader-and-justify-the-rubric); [M7 §7.26](modules/M07_Prediction_and_Machine_Learning.md#726-evaluation-coverage-and-the-costs-of-grading-errors).
 
@@ -3870,8 +3822,6 @@ The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the l
 
 **Root Mean Squared Error (RMSE).** The square root of the average squared prediction error over a specified sample. It has the outcome's units and gives larger errors more influence than mean absolute error. [M7 §7.2](modules/M07_Prediction_and_Machine_Learning.md#72-baselines-loss-functions-and-regularization).
 
-**Rounding Envelope.** The range of unrounded values compatible with a displayed number under a stated rounding rule. Disjoint envelopes can establish a reporting discrepancy when two numbers purport to describe the same quantity. [M2 §2.37.1](modules/M02_Customer_Data_and_Visualization.md#2371-rounding-test-conventions-and-reporting-errors).
-
 ## S
 
 **Sample Selection.** The process determining which units or observations enter an analysis. Selection can change representation, create associations, or remove important exposures, even when the retained observations are measured accurately. [M2 §2.18](modules/M02_Customer_Data_and_Visualization.md#218-sample-restrictions-and-customer-representation); [M6 §6.42](modules/M06_Causal_Inference_and_Experiments.md#642-thoughtful-design-before-convenient-data).
@@ -4028,7 +3978,7 @@ By Nathan Yang
 
 Fifteen session decks cover the eight core modules and Marketing Dialectics, with AI-assisted coding, recurring data cases, ethics, and regulation. Each meeting has a proposed 170-minute plan. The sequence has 13 instructional meetings and two provisional presentation meetings, with no guest speakers. The [Spring 2027 syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) and dated session plan are available; assessment policies remain pending.
 
-The combined deck contains 603 slides. Read the [combined deck](Marketing_Analytics_Lectures.pdf), the [session plan](SESSION_PLAN.md), or a session below. Each PDF has editable LaTeX and a complete Markdown companion with projected text, code, equations, figure descriptions, and substantive presenter notes.
+The combined deck contains 596 slides. Read the [combined deck](Marketing_Analytics_Lectures.pdf), the [session plan](SESSION_PLAN.md), or a session below. Each PDF has editable LaTeX and a complete Markdown companion with projected text, code, equations, figure descriptions, and substantive presenter notes.
 
 ## Session Decks
 
@@ -4258,10 +4208,6 @@ Sessions 2 and 14 include these cases within their existing measurement and ethi
 M1 §1.25, M2 §2.36, M5 §5.30, M7 §7.49, and M9 §9.85 connect source preservation to claim support, checking coverage, authority, and reasonable objection. An original eight-case example reconstructs a reported electricity-price result and demonstrates an unsupported sentence that passes correct metadata checks. The complete Python, six tests, two editable TikZ figures, and optional exercise accompany selected discussion in Sessions 1, 2, 7, 11, and 14.
 
 See the [resource guide](../01_Resources/53_Evidence_Governance/README.md), [program and results](../03_Data_and_Code/Evidence_Governance/README.md), and [optional practice](../07_Labs/Evidence_Governance/README.md). The diagnostic cases are authored examples, with no model calls or execution of upstream code.
-
-## Published Tables and Public Reassurance
-
-Sessions 2 and 14 add selected table-forensics examples from M2 §2.37, M6 §6.52, and M9 §9.86. The complete 48-entry calculation, two editable figures, and optional exercise distinguish arithmetic compatibility, failed inferential premises, and possible consequences of institutional publicity. Select examples within the existing 170-minute meetings. [Readings](../01_Resources/54_Statistical_Forensics/README.md) and [practice](../07_Labs/Statistical_Forensics/README.md).
 
 ---
 
@@ -4899,10 +4845,6 @@ M1 §1.25, M2 §2.36, M5 §5.30, M7 §7.49, and M9 §9.85 connect source preserv
 
 See the [resource guide](../01_Resources/53_Evidence_Governance/README.md), [program and results](../03_Data_and_Code/Evidence_Governance/README.md), and [optional practice](../07_Labs/Evidence_Governance/README.md). The diagnostic cases are authored examples, with no model calls or execution of upstream code.
 
-## Statistical Forensics
-
-Collection 54 supplies reporting consistency, feasible-statistic methods, anomaly diagnostics, and institutional communication research. M2 §2.37, M6 §6.52, and M9 §9.86 connect a complete 48-entry check to the data-center case and HBS coverage. The source scope and rights are recorded in [the catalog](../01_Resources/54_Statistical_Forensics/catalog.json).
-
 ---
 
 ## Source: 03_Data_and_Code/mHealth/recurring_examples/results/VISUALIZATION.md
@@ -5259,7 +5201,7 @@ The total is 2,550 scheduled minutes (42.5 hours), including 150 minutes of brea
 | Session | Date | Module | Focus | Minutes | Slides |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Jan 20 | M1 | [Marketing Decisions and AI-Assisted Coding](S01_Marketing_Decisions_and_AI_Coding.md) | 170 | 38 |
-| 02 | Jan 27 | M2 | [Customer Data and Measurement](S02_Customer_Data_and_Measurement.md) | 170 | 40 |
+| 02 | Jan 27 | M2 | [Customer Data and Measurement](S02_Customer_Data_and_Measurement.md) | 170 | 36 |
 | 03 | Feb 3 | M2 | [Visualization and Data Quality](S03_Visualization_and_Data_Quality.md) | 170 | 27 |
 | 04 | Feb 10 | M3 | [Regression and Marketing Interpretation](S04_Regression_and_Marketing_Interpretation.md) | 170 | 30 |
 | 05 | Feb 17 | M4 | [Conjoint and Product Design](S05_Conjoint_and_Product_Design.md) | 170 | 35 |
@@ -5271,7 +5213,7 @@ The total is 2,550 scheduled minutes (42.5 hours), including 150 minutes of brea
 | 11 | Apr 7 | M7 | [Prediction, Validation, and Marketing Actions](S11_Prediction_Validation_and_Marketing_Actions.md) | 170 | 62 |
 | 12 | Apr 14 | M7 | [Recommendation Systems and Customer Goals](S12_Recommendation_Systems_and_Customer_Goals.md) | 170 | 18 |
 | 13 | Apr 21 | M8 | [Adaptive Recommendations and Marketing Budgets](S13_Adaptive_Recommendations_and_Marketing_Budgets.md) | 170 | 23 |
-| 14 | Apr 28 | M8, M9 | [Generative AI, Consumer Choice, and Regulation](S14_Generative_AI_Consumer_Choice_and_Regulation.md) | 170 | 147 |
+| 14 | Apr 28 | M8, M9 | [Generative AI, Consumer Choice, and Regulation](S14_Generative_AI_Consumer_Choice_and_Regulation.md) | 170 | 144 |
 | 15 | May 5 | M1-M8 | [Integrated Decisions and Final Presentations](S15_Integrated_Decisions_and_Final_Presentations.md) | 170 | 10 |
 
 ## Meeting Activities
@@ -5715,10 +5657,6 @@ Sessions 2 and 14 include these cases within their existing measurement and ethi
 ## Source Records and Reasoned Decisions
 
 Select the evidence-record slides within the existing application and discussion blocks in Sessions 1, 2, 7, and 11. Session 14 uses the authority diagram, reported-price table, and reasonable-objection discussion within its existing ethics allocation. The [optional 25–35 minute exercise](../07_Labs/Evidence_Governance/README.md) can replace another application or be used independently. Slide banks provide alternative cases within the 170-minute meetings; no additional meeting or graded requirement is introduced.
-
-## Published Tables and Public Reassurance
-
-Sessions 2 and 14 add selected table-forensics examples from M2 §2.37, M6 §6.52, and M9 §9.86. The complete 48-entry calculation, two editable figures, and optional exercise distinguish arithmetic compatibility, failed inferential premises, and possible consequences of institutional publicity. Select examples within the existing 170-minute meetings. [Readings](../01_Resources/54_Statistical_Forensics/README.md) and [practice](../07_Labs/Statistical_Forensics/README.md).
 
 ---
 
@@ -9989,7 +9927,7 @@ The distinction connects to the artifactual account of data. Organizational prac
 
 ### 9.85.2 A Valid Record of an Unsupported Assurance
 
-\noindent Consider a fictional communications manager deciding whether to publish a categorical assurance that data centers cause no household harm. The empirical input is the reported utility-average residential-price regression for 2020–2025: coefficient 0.261, clustered standard error 0.158, 627 utility-quarter observations, and 41 treated utilities (Rana et al., 2026, Table 2, column 4). These are the paper's reported quantities. The eight claim records and managerial approvals below are constructed examples.
+\noindent Consider a fictional communications manager deciding whether to publish a categorical assurance that data centers cause no household harm. The empirical input is the reported utility-average residential-price regression for 2020–2025: coefficient 0.261, clustered standard error 0.158, 627 utility-year observations, and 41 treated utilities (Rana et al., 2026, Table 2, column 4). These are the paper's reported quantities. The eight claim records and managerial approvals below are constructed examples.
 
 To express the coefficient at the paper's reference exposure, multiply the estimate and standard error by the ratio-of-means scaling used in the course reconstruction:
 
@@ -10262,33 +10200,6 @@ if __name__ == "__main__":
     parser.add_argument("--out", type=Path, default=HERE / "results")
     main(parser.parse_args().out)
 ```
-
-
-## 9.86 Table Forensics, Ontological Scope, and Public Reassurance
-
-### 9.86.1 The Premise That Publicity Adds
-
-\noindent An institution deciding how to publicize an empirical study also decides which uncertainty its audience will see. The HBS coverage presents the four-owner data-center subgroup as having caused no consumer electricity cost increase, while the underlying estimate leaves positive effects unresolved. The article also reports a positive overall residential result and qualifies future price predictions [(Kost, 2026)](https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple). Those features preserve useful information but do not repair the categorical historical subgroup assurance.
-
-The defective inference can be stated precisely. The empirical premise is that a test did not reject a zero subgroup slope. The additional premise is that nonrejection establishes an absence of a relevant increase. The conclusion is reassurance about consumer costs. The additional premise is false: the reported interval includes positive price effects, and the test supplies no economically justified threshold. The public conclusion therefore lacks the support attributed to the table. The direct comparison between developer groups also falls above the source's stated 10% cutoff. Correcting that inference requires no allegation of fabricated observations or deceptive intent.
-
-### 9.86.2 When the Measured Object Displaces the Person
-
-\noindent Ontological adequacy concerns what must be represented for the claim to be about its purported object. Utility-average revenue per MWh describes an aggregate payment rate. A household burden additionally depends on the bill, consumption needs, resources, future liabilities, and available alternatives. The equal-average construction in §2.37.3 gives the same published aggregate to two populations with different largest bill increases. It proves that the aggregate alone leaves incidence unidentified.
-
-The failure arises when an institution treats that narrower object as sufficient grounds for reassurance about the wider one. A precisely estimated utility average would still require a bridge to household burdens. This is a failure of representation and scope, rather than a claim that bills are unknowable. The persons bearing an unmeasured burden retain standing to ask for an explanation. Their objection does not disappear because the published dataset was constructed around a more convenient outcome.
-
-![A published price estimate can be followed by an unsupported assurance. Any further effects on scrutiny, safeguards, and household losses are possible mechanisms requiring their own evidence. A separate correction preserves the supported result and unresolved household question.](../figures/M09_public_reassurance.png)
-
-### 9.86.3 Harm, Institutional Authority, and the Duty to Correct
-
-\noindent Overstated reassurance can redirect attention away from cost guarantees and rights to challenge later charges. An academic institution's authority may make the assurance influential even when residents have relevant experience and little access to the underlying records. The mechanism is consequential: an unresolved risk may be treated as settled before affected people obtain an adequate answer. The table-to-claim gap is established in this case; changes in beliefs, safeguards, decisions, and actual household losses caused by the article require separate evidence.
-
-Institutional science communication is a substantive part of research responsibility. Observational studies of health news find that exaggeration in academic communications is associated with exaggeration in subsequent reporting [(Sumner et al., 2014)](https://doi.org/10.1136/bmj.g7015); [(Bratton et al., 2019)](https://doi.org/10.12688/wellcomeopenres.15486.2). That evidence motivates scrutiny of how a finding travels. It does not establish what this HBS article caused. The risks of an erroneous assurance nevertheless bear on the care required in interpreting evidence [(Douglas, 2000)](https://doi.org/10.1086/392855).
-
-A contractualist argument compares two feasible communication principles. One permits a categorical assurance whenever a favorable subgroup test fails to reject zero. The other requires the measured outcome, relevant uncertainty, and unresolved burdens to remain visible. A resident can reasonably object to the first principle because it exposes their interests to an unsupported declaration and makes challenge harder. Researchers and readers have reasons for timely, accessible communication, which the second principle can accommodate. Under those conditions, the institution ought to correct the assurance and retain the supported result [(Scanlon, 1998, chapter 5, §§1–3)](https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf).
-
-The corresponding maxim concerns what the communicator does when empirical precision is limited: preserve the distinction between what was measured, what remains unresolved, and what affected people need to judge. Institutional prestige supplies no missing empirical premise. A reasoned criticism must observe the same obligation by preserving the paper's positive findings and separating demonstrated inferential failures from allegations about motives or realized harm.
 
 ---
 
@@ -11095,10 +11006,6 @@ The [engagement exercise](Conflicts_of_Interest/README.md#marketing-publications
 ## Evidence, Authority, and Correction
 
 [Optional ungraded practice](Evidence_Governance/README.md) asks students to trace a claim to its source, inspect checker failures, defend a reasonable publication principle, and preserve a visible correction. The example uses published summary statistics and fictional claims and decisions; it requires no model access.
-
-## Published Tables and Public Reassurance
-
-[Statistical Forensics](Statistical_Forensics/README.md) is optional, ungraded practice. Reconstruct all 48 reported slope/SE pairs, preserve rounding and test conventions, assess specific failed premises, and distinguish demonstrated inference errors from possible downstream harms of institutional publicity.
 
 ---
 
@@ -16082,10 +15989,6 @@ The [institutional assessment](INSTITUTIONAL_ASSESSMENT.md) connects the project
 
 The [newer-method collection](../51_Modern_Power_and_Harm_Bounds/README.md) and [price calculations](../../03_Data_and_Code/Modern_Power/README.md) extend the inverse-power discussion with explicit positive-margin tests, scalar equivalence, and imposed bias bounds. The six price comparisons in M6 §§6.47–6.51 leave the displayed increases unresolved. Full-panel and joint pre-trend procedures require additional inputs.
 
-## Published-Table Forensics
-
-The [48-entry reconstruction and case assessment](../54_Statistical_Forensics/CASE_ASSESSMENT.md) adds rounding-aware checks of every slope/SE pair in Tables 1–7, the p. 25 coefficient discrepancy, the p. 26 threshold statement, and the distinction between utility-quarter observations and household bills.
-
 ---
 
 ## Source: 01_Resources/41_Statistical_Claims_and_Decisions/SOURCE_REVIEW.md
@@ -20347,200 +20250,6 @@ Inspect the two fictional decisions in `results/decision_history.json`. Explain 
 
 ---
 
-## Source: 01_Resources/54_Statistical_Forensics/README.md
-
-# Statistical Forensics and Public Claims
-
-A published table can constrain the conclusions that a reader is entitled to draw. Arithmetic identities, feasible moments, reported uncertainty, and sample definitions can expose a contradiction without access to the original observations. Each conclusion must identify what failed: a reported number, an inferential premise, a measurement claim, or a proposed action.
-
-The [23-source catalog](catalog.json) groups reporting consistency, feasible statistics, anomaly detection, and public communication. Two unchanged CC BY 4.0 PDFs accompany original annotations. This is a targeted review of methods relevant to published numerical tables, checked on November 28, 2026, rather than an exhaustive census of data forensics. Image forensics, malware analysis, and financial transaction investigations are outside this scope.
-
-## Reading Routes
-
-| Question | Readings | What the Method Establishes |
-|---|---|---|
-| Does a p-value agree with its statistic? | F01–F03; F17 | Conditional numerical consistency after checking rounding, tails, degrees of freedom, and adjustments |
-| Could any stated sample produce these moments? | F04–F08 | Feasibility under specified support, weighting, sample size, and rounding rules |
-| Are patterns unusually regular or repeated? | F09–F16 | A diagnostic under an explicit generating model, followed by investigation |
-| Does a public claim preserve the evidence? | F18–F23 | The relation between source, interpretation, institutional communication, and responsibility |
-
-Begin with the [case assessment](CASE_ASSESSMENT.md), then select a method whose conditions match the reported quantity. The original [Python example](../../03_Data_and_Code/Statistical_Forensics/README.md) screens all 48 slope/SE entries in Tables 1–7 and preserves both compatible and incompatible cases. The [optional exercise](../../07_Labs/Statistical_Forensics/README.md) requires a correction proportional to the finding.
-
-## Reporting Consistency
-
-Recompute a p-value only after identifying its test family and reference distribution. A clustered SE does not by itself specify the degrees of freedom used for the test. A multiple-testing adjustment, one-sided hypothesis, or corrected denominator can also explain disagreement with a simple reconstruction. Automated extraction can miss table entries and malformed text. Manual checking remains necessary for a consequential allegation (Nuijten et al., 2016; Schmidt, 2017).
-
-Comparing stars across two coefficients leaves the uncertainty of their difference unresolved. The contrast variance includes their covariance. The paper's direct Wald p-value is therefore more relevant to a developer comparison than the two separate tests against zero (Gelman and Stern, 2006).
-
-## Feasibility of Reported Statistics
-
-An unweighted mean of integer responses must be an integer sum divided by the sample size. Its rounding interval must contain such a value. Joint constraints on the mean and sample SD also involve integer squared sums and parity. Known lower and upper response bounds add further restrictions (Brown and Heathers, 2017; Anaya, 2016; Allard, 2018). Weighted means, missing items, transformed responses, and different denominators change the feasible set.
-
-Reconstruction methods produce samples compatible with summaries (Heathers et al., 2018). Several different samples may fit the same moments. A failed heuristic search does not prove impossibility; an exhaustive bounded enumeration or mathematical infeasibility proof can. The course's small integer examples use exhaustive enumeration. Revenue-per-MWh outcomes and regression coefficients lack the integer-response conditions for GRIM.
-
-## Distributional Anomalies and Their Limits
-
-Unexpectedly similar dispersions, duplicated patterns, or implausible recruitment can motivate scrutiny (Simonsohn, 2013; Bolland et al., 2016). Baseline comparisons require the actual assignment process; dependent variables and stratified or blocked randomization change the null distribution (Carlisle, 2017; Mascha et al., 2017). Synthetic-control fit is deliberately optimized, so unusually close pre-treatment fit is not a randomization anomaly.
-
-Digit tests require a justified distribution of digits for the particular observations. A table mixing coefficients, standard errors, counts, and percentages supplies no common Benford null. Numeric range alone is an unreliable rule for eligibility (Diekmann, 2007; Hill, 2020). Detection methods also need validation against genuine data and realistic alternatives (Hartgerink et al., 2019). A passing screen does not certify the study, and a flagged pattern does not identify an actor or establish intent.
-
-## From Table Scrutiny to Public Responsibility
-
-Academic publicity can carry exaggeration into news. Observational studies of health communication document an association between overstated institutional statements and subsequent coverage (Sumner et al., 2014; Bratton et al., 2019). They motivate scrutiny of the HBS article's own wording; they do not establish its downstream influence.
-
-The philosophical issue concerns the object and authority of reassurance. Utility-average revenue per MWh leaves household incidence, affordability, and future liabilities unresolved. Converting that result into an assurance to residents adds premises for which the table supplies no warrant. Inductive risk concerns the consequences of such inferential errors (Douglas, 2000). Contractualist reasoning asks whether affected people could reasonably reject a communication principle when a feasible, more accurate statement preserves the research contribution (Scanlon, 1998).
-
-## Source Access and Reuse
-
-Full-text downloads of the GRIMMER and SPRITE preprints and the communication replication were blocked by their hosts during this review. Author explanations, indexed records, and abstracts are identified separately in the catalog. No access controls were bypassed. Third-party software was inspected through documentation and was not executed. Existing related collections cover [research integrity](../52_Research_Integrity_and_Replication/README.md), [harm bounds](../51_Modern_Power_and_Harm_Bounds/README.md), and [data, truth, and norms](../45_Data_Truth_and_Norms/README.md).
-
----
-
-## Source: 01_Resources/54_Statistical_Forensics/CASE_ASSESSMENT.md
-
-# Published Tables, Failed Premises, and Electricity Reassurance
-
-## Source and Scope
-
-The reviewed source is the 42-page October 12, 2026 SSRN version of *The Cost of Intelligence* (Rana et al., 2026), preserved in [collection 41](../41_Statistical_Claims_and_Decisions/PAPER_COMPANION.md). Its main residential sample has 627 utility-quarter observations from 41 treated utilities in 2020–2025. The outcome is utility-average residential revenue per MWh. The observations are not utility-years or household bills.
-
-The [transcription](../../03_Data_and_Code/Statistical_Forensics/data/reported_coefficients.csv) covers every nonblank slope/SE pair in Tables 1–7. Checks below use reported summaries. They neither reproduce the synthetic controls nor establish fabrication. The source's preferred overall residential estimate is positive, and its prose expressly recognizes residential spillovers. The invalidated object is a specified statement or inference, not every empirical result in the paper.
-
-## Findings from the Published Record
-
-| Source Anchor | Check and Finding | Consequence |
-|---|---|---|
-| Tables 1–7 | All 48 star categories are compatible with a normal reference after allowing reported rounding. | These entries supply no demonstrated star-reporting error under that reference. |
-| Table 2, column 4 | The printed 0.261/0.158 gives normal p≈0.0986; all rounding-compatible Student t values with 40 degrees of freedom give p>0.10. | The reference distribution needs clarification. A clustered SE alone does not establish which test was used. |
-| p. 26, Table 4 discussion | Reported Wald p=0.101 implies a conservative rounding envelope [0.1005, 0.1015]. | The description of marginal significance is inconsistent with the displayed p<0.10 convention. This does not prove equal effects. |
-| p. 25 versus Table 2, column 4 | The earlier-window coefficient is described as 0.28; Table 2 reports 0.261. Their rounding envelopes do not overlap. | This is a numerical reporting discrepancy requiring correction or identification of a different specification. |
-| p. 24 versus Table 2, column 3 | The prose describes residential estimates as positive; column 3 is −0.060. | The sentence overgeneralizes across specifications. The preferred estimate remains positive. |
-| Table 5 and p. 28 | The fully interacted printed sums are −0.002 and −0.235. Rounding permits the prose's −0.002 and −0.23. | These combinations are compatible. Missing covariances prevent independently reconstructing their SEs. |
-| Table A.4; pp. 3, 24 | 166.85−123.59=43.26; the reference estimated increment is 1.749; its share is 4.04%. | The 95.96% remainder has no identified allocation to inflation, fuel, or modernization from this subtraction. |
-| Tables 6 and 7 | Cost uses 22 utilities/377 observations; sales uses 42/648 for 2020–2025. The cost outcome is already divided by sales. | Comparing these regressions does not isolate infrastructure from electricity-procurement costs. |
-
-The rounding results hold for conventional nearest rounding, with both tie endpoints included conservatively. A different source version, test convention, or undocumented specification could explain a discrepancy; it must be supplied before it can repair the published argument.
-
-## A Subgroup Null Does Not Establish an Absence of Costs
-
-Table 4, column 4 reports a four-owner slope of 0.158 with SE 0.160, in dollars per MWh per exposure percentage point. The normal 95% interval is approximately [−0.156, 0.472]. Rounding expands the outer envelope only slightly, to approximately [−0.157, 0.473]. The interval includes positive price effects. A conclusion of no economically important increase would require an economically justified threshold and an analysis that excludes increases exceeding it. Zero-null nonrejection supplies neither.
-
-The other-owner coefficient is 1.042 with SE 0.477. Their printed difference is 0.884. With the marginal SEs held fixed, covariance feasibility alone allows the difference SE to range from 0.317 to 0.637; corresponding normal p-values range from about 0.0053 to 0.1652. These are mathematical bounds over possible correlations, not alternative estimates of the actual covariance. They explain why separate stars cannot establish the contrast. The paper's directly reported p=0.101 resolves its stated test more directly than any invented covariance would (Gelman and Stern, 2006).
-
-## An Insignificant Sales Effect Does Not Identify a Cost Channel
-
-Table 7, column 1 reports 291 with SE 493 quarterly MWh per added MW. The normal 95% interval is approximately [−675, 1257]. Substantial additional sales remain compatible with this calculation. The paragraph on p. 31 uses sales insignificance to favor a structural infrastructure interpretation, then acknowledges imprecision and the possibility of additional consumption. That acknowledgment leaves the mechanism unresolved; it does not supply the missing exclusion.
-
-Let C denote total cost and Q total sales for the same utility and period. The cost-per-MWh outcome is C/Q. A rise in that ratio can reflect its numerator, denominator, or both. Jointly interpreting cost and sales therefore requires consistent units, overlapping observations, timing, and a decomposition supported by the institutional model. The published table comparison does not provide those conditions. Evidence consistent with investment costs remains useful for further inquiry, while an identified allocation between channels remains unsupported.
-
-## The HBS Extension and Its Ontological Premises
-
-The HBS article dated November 12, 2026 presents the four-owner subgroup as having produced no consumer electricity cost increase. It also reports a positive overall residential increment and discusses future price uncertainty [(Kost, 2026)](https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple). The historical subgroup assurance exceeds Table 4. Later qualifications about future prices do not repair that inference.
-
-The extension also changes the object of assessment. A utility price aggregates revenue and electricity use across customers. Household expenditure depends on individual consumption, tariffs, fixed charges, and timing; affordability adds resources and competing needs. Two synthetic populations can each generate total revenue of 204 dollars and total consumption of 2 MWh. Bills of 102 and 102 dollars in one population and 150 and 54 dollars in another produce the same average price. Relative to a 100-dollar baseline bill, the largest burden is 2 dollars in one and 50 in the other. The aggregate statistic cannot decide between them.
-
-The ontological criticism is therefore specific: the reassurance requires a representation of household burdens that the reported object does not contain. This does not place electricity bills beyond possible empirical knowledge. It identifies omitted distinctions needed for the claim being promoted. Table 2's positive overall estimate should remain visible because removing it would misrepresent the study in the opposite direction.
-
-## Responsibility for Public Reassurance
-
-A possible harm mechanism is that an institutionally authoritative assurance reduces attention to unresolved cost allocation, weakens demands for guarantees or disclosure, and leaves residents with fewer opportunities to challenge obligations. The numerical and logical gaps are demonstrated here. Changed beliefs, approval decisions, and actual losses from this article have not been established. Evidence for those links would include dated citations in hearings, policy documents, decisions, and stakeholder testimony.
-
-The moral assessment can nevertheless evaluate the communication practice. An affected household has a reason to object when an institution represents an unresolved burden as absent. A feasible alternative is to report the positive overall result, the uncertain developer comparison, and the measured outcome accurately. Timely communication and public understanding are legitimate interests, but they do not require categorical reassurance. Applied contractualist reasoning supports correction when the more accurate alternative preserves those benefits while reducing the risk of misleading affected people (Scanlon, 1998, chapter 5). Inductive risk explains why the consequences of erroneous reassurance belong in this assessment (Douglas, 2000).
-
-Studies of academic health communication associate exaggerated institutional statements with exaggerated news (Sumner et al., 2014; Bratton et al., 2019). Their setting differs from electricity policy, and they establish no HBS-specific causal effect. The appropriate conclusion is a duty to scrutinize and correct an unsupported public assurance, with downstream harm retained as a mechanism requiring its own evidence.
-
-## A Supported Replacement
-
-The study reports positive average residential price effects in its preferred specification. The four-owner estimate is imprecise and leaves positive effects unresolved. Its developer comparison does not meet the stated 10% cutoff. These utility-average results do not establish an absence of household burdens or identify the causes of the remaining observed price increase.
-
----
-
-## Source: 03_Data_and_Code/Statistical_Forensics/README.md
-
-# Statistical Forensics from Published Tables
-
-Assess whether reported quantities are mutually compatible and whether they support a public conclusion. The input contains all 48 nonblank slope estimates, standard errors, and significance labels in Tables 1–7 of the data-center paper (Rana et al., 2026). The original panel is unavailable to this example. Observations are utility-quarters; utilities are the clustering units.
-
-## Run
-
-Use Python 3.10 or later and the SciPy dependency in `requirements.txt`:
-
-```bash
-python3 table_checks.py
-python3 -m unittest discover -s . -p 'test_*.py' -v
-```
-
-The example ran with Python 3.13 and SciPy 1.15.3. Six tests cover exhaustive synthetic sample feasibility, independent Gaussian integration, rounding, reference distributions, covariance bounds, and equal-average counterexamples. Complete matching Python appears in M2 §2.37.5.
-
-## Inputs and Outputs
-
-- [Transcribed entries](data/reported_coefficients.csv) retain displayed precision as strings, source page, row, column, units, period, observation count, and utility count. [Provenance](data/provenance.json) identifies the exact source PDF and checksum.
-- [Coefficient checks](results/coefficient_checks.csv) report every screened coefficient under normal and Student references. Compatibility means at least one unrounded pair within the rounding envelopes matches the displayed star category.
-- [Intervals](results/reported_intervals.csv) contain four selected estimands and conservative outer limits allowing displayed rounding. These are scalar approximations using reported clustered SEs.
-- [Summary](results/summary.json) contains the reported contrast, covariance bounds, descriptive arithmetic, and explicitly synthetic integer examples.
-- [Household counterexample](results/synthetic_household_incidence.csv) holds total revenue and consumption fixed while changing who pays. It is a logical counterexample, with no estimate of actual household incidence.
-- [Manifest](results/manifest.json) identifies input, program, and result bytes. CSV output uses LF line endings for portability through Git.
-
-## Interpretation
-
-All 48 star labels are compatible under a normal reference. Table 2, column 4 is incompatible with a Student reference having 40 degrees of freedom; the table note does not specify that reference, so this is a convention to resolve, not a demonstrated reporting error. The explicit reported Wald p-value 0.101 remains above 0.10 throughout its rounding interval. The p. 25 comparison value 0.28 and Table 2's 0.261 have disjoint rounding intervals.
-
-The table checks support correction of specific statements. They do not establish fabrication. The [case assessment](../../01_Resources/54_Statistical_Forensics/CASE_ASSESSMENT.md) traces the numerical findings to failed inferential premises and the HBS coverage. The [method guide](../../01_Resources/54_Statistical_Forensics/README.md) explains where GRIM, GRIMMER, randomization tests, and digit checks apply.
-
-## Data Dictionary
-
-`coefficient` and `standard_error` preserve source decimals. `stars` counts displayed asterisks; `utilities` and `observations` are reported sample counts. `treatment=Ratio` means cumulative capacity divided by pre-treatment peak demand, expressed in percentage points. `normal_p_min/max` allow all values in the rounding envelopes; `student_p_min/max` additionally assume degrees of freedom equal to utilities minus one. No covariance is filled in. The contrast bounds range over correlations from −1 to 1, holding the printed marginal SEs fixed.
-
-The sample-feasibility enumeration is limited to small synthetic integer samples, uses the sample SD with denominator n−1, and includes rounding ties conservatively. Regression coefficients and revenue-per-MWh outcomes have no integer lattice on which to apply GRIM. Passing a numerical screen establishes compatibility with that screen alone.
-
----
-
-## Source: 07_Labs/Statistical_Forensics/README.md
-
-# Scrutinizing a Public Assurance from Its Source Tables
-
-A town is considering whether to require stronger cost-allocation guarantees before supporting a data-center project. Residents have a paper's tables and an institutional news article. Assess which conclusions these sources support and which statements ought to be corrected.
-
-## Source and Calculation
-
-Read the [case assessment](../../01_Resources/54_Statistical_Forensics/CASE_ASSESSMENT.md), M2 §2.37, M6 §6.52, and M9 §9.86. The [program](../../03_Data_and_Code/Statistical_Forensics/README.md) includes every nonblank slope/SE pair in Tables 1–7, with original precision and source anchors. These are reported summaries; the household and integer-sample examples are synthetic.
-
-```bash
-cd 03_Data_and_Code/Statistical_Forensics
-python3 table_checks.py
-python3 -m unittest discover -s . -p 'test_*.py' -v
-```
-
-## Numerical Assessment
-
-1. Select one compatible star category, the ambiguous reference-distribution case, and the 0.101 Wald p-value. Explain why their evidentiary consequences differ.
-2. Calculate the rounding envelopes for 0.261 and 0.28. State the correction required if they are intended to describe the same coefficient, and the documentation needed if they refer to different specifications.
-3. Reconstruct the 4.04% reference share of observed price growth. Identify the extra evidence needed to allocate its complement among named causes.
-4. Derive the feasible SE range for the difference between developer slopes. Explain why a direct contrast needs covariance and why the reported Wald p-value takes precedence over an assumed correlation.
-5. Check the fully interacted Table 5 coefficient sums. Retain this compatible case in the report. Identify which further calculation requires the covariance matrix.
-
-## Measurement and Mechanism
-
-Explain why the cost and sales regressions do not jointly identify an infrastructure share. State their observation units, sample differences, and outcome denominators. For the synthetic household example, hold total revenue and use fixed while changing the largest bill increase. Describe evidence that would distinguish the two incidence patterns in an actual utility.
-
-Choose one forensic method that is inapplicable to the reported tables, such as GRIM on a regression coefficient or a randomization-balance test on optimized synthetic controls. Explain the violated condition. A justified decision not to run a diagnostic is part of a complete assessment.
-
-## Publicity, Reasons, and Correction
-
-Reconstruct the HBS subgroup assurance as an argument: empirical premise, additional premise, conclusion. Identify exactly which premise fails. Then construct a separate argument about whether the institution ought to correct it. Include the resident's strongest objection, the communicator's strongest reply, and a feasible alternative preserving the study's supported findings.
-
-Distinguish the established table-to-claim gap from possible consequences for public attention, guarantees, and household losses. Specify records that would establish each downstream link, such as dated hearing citations, contract provisions, and documented decisions. General evidence about exaggeration in health publicity does not demonstrate an effect of this particular article.
-
-Write a short replacement statement retaining the positive overall residential finding, subgroup uncertainty, and measured outcome. The assessment is strongest when every criticism survives the same checks applied to the original claim.
-
-## AI-Assisted Workflow
-
-An agent may propose a transcription or calculation. Verify its entries against the PDF page, preserve decimal strings and footnotes, and ask it to name the test's conditions before executing it. Reject requests to label a paper fraudulent from a numerical mismatch alone. Record every checked entry, including compatible results, and distinguish a source claim from the analyst's inference.
-
-This is optional, ungraded practice. No submission deadline, grading weight, or course-wide AI rule is established here.
-
----
-
 ## Resource Metadata: curated
 
 Source: 01_Resources/RESOURCE_CATALOG.json
@@ -22867,7 +22576,7 @@ Rights or Access: Upstream license absent; source linked without redistribution.
 
 Source: 01_Resources/00_Index/resource_catalog.json
 
-727 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
+726 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
 
 ---
 
@@ -35660,17 +35369,3 @@ Teaching Suggestion: Instructor-only model for an AI-help policy and tutor desig
 Cautions: The fetched page describes neither its guardrails nor whether courses outside CS50 can use it. A CS50 team paper at SIGCSE 2024 describes the design, but I did not verify its URL.
 
 Rights or Access: free-registration
-
----
-
-### additional:statistical-forensics-tables-and-public-claims-2026 | Statistical Forensics and Public Claims
-
-Source URL: https://github.com/nene88991999/BADM534-Marketing-Analytics/tree/main/01_Resources/54_Statistical_Forensics
-
-Modules: M2, M6, M9
-
-Priority: core
-
-Cautions: 23 source records; all 48 slope/SE entries in Tables 1–7 are retained. No blanket invalidation or fraud finding.
-
-Rights or Access: Original guide, links, and two CC BY 4.0 PDFs

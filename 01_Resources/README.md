@@ -204,7 +204,3 @@ The [11-source collection](51_Modern_Power_and_Harm_Bounds/README.md) covers 201
 ## Evidence, Claims, and Decisions
 
 [Evidence Governance](53_Evidence_Governance/README.md) reviews a pinned repository protocol and its validator. The original course example distinguishes preserved records, supported claims, and justified decisions, using eight constructed claims about a reported electricity-price estimate. The curated catalog entry is EG01. Upstream source is linked without redistribution.
-
-## Statistical Forensics
-
-[Collection 54](54_Statistical_Forensics/README.md) groups 23 methodological, philosophical, and case sources, including two unchanged CC BY 4.0 PDFs. The data-center assessment distinguishes numerical discrepancies, failed premises, and publicity risks.

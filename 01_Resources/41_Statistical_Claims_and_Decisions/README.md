@@ -32,7 +32,3 @@ The [institutional assessment](INSTITUTIONAL_ASSESSMENT.md) connects the project
 ## Modern Power and Harm Bounds
 
 The [newer-method collection](../51_Modern_Power_and_Harm_Bounds/README.md) and [price calculations](../../03_Data_and_Code/Modern_Power/README.md) extend the inverse-power discussion with explicit positive-margin tests, scalar equivalence, and imposed bias bounds. The six price comparisons in M6 §§6.47–6.51 leave the displayed increases unresolved. Full-panel and joint pre-trend procedures require additional inputs.
-
-## Published-Table Forensics
-
-The [48-entry reconstruction and case assessment](../54_Statistical_Forensics/CASE_ASSESSMENT.md) adds rounding-aware checks of every slope/SE pair in Tables 1–7, the p. 25 coefficient discrepancy, the p. 26 threshold statement, and the distinction between utility-quarter observations and household bills.

@@ -31,7 +31,3 @@ The revised material appears in M6 §6.49, M8 §§8.31–8.31.1, M9 §9.83, and 
 ## Build and Verification
 
 The revised full notes and standalone chapter compiled to 679 and 142 pages. Session 14 remains 130 slides and the combined deck remains 575 slides. All 135 Python listings match their source files. The calculation inputs and saved results are unchanged. Visual review covered 26 pages: full-notes pages 10, 13, 379–382, 534–536, and 678–679; standalone chapter pages 141–142; and Session 14 slides 53–55, 60–62, 68–70, and 127–130. No clipping or overlap appeared in the final renders. Artifact hashes are recorded in the [slide verification file](../../05_Slides/verification.json).
-
-## Table-to-Claim Assessment
-
-The November 28 [forensic assessment](../54_Statistical_Forensics/CASE_ASSESSMENT.md) checks all 48 coefficient/SE pairs, preserves compatible entries, and traces the failed premises behind the historical subgroup assurance. M9 §9.86 separates the demonstrated inference gap from possible downstream policy and household effects.

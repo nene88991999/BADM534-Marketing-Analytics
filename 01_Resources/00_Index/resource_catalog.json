@@ -1,5 +1,5 @@
 {
- "built": "2026-11-28",
+ "built": "2026-11-27",
  "folders": {
   "M1": "01_M1_Marketing_Analytics_and_Python",
   "M2": "02_M2_Customer_Data_and_Visualization",
@@ -21064,29 +21064,6 @@
    ],
    "verified_via": "fetch",
    "notes": "The fetched page describes neither its guardrails nor whether courses outside CS50 can use it. A CS50 team paper at SIGCSE 2024 describes the design, but I did not verify its URL."
-  },
-  {
-   "id": "statistical-forensics-tables-and-public-claims-2026",
-   "folder": "54_Statistical_Forensics",
-   "category": "M2",
-   "section": "Published Tables and Public Claims",
-   "subtopic": "Reporting consistency, feasible moments, and institutional reassurance",
-   "priority": "core",
-   "title": "Statistical Forensics and Public Claims",
-   "authors": "Original course guide; primary sources identified in catalog",
-   "year": 2026,
-   "type": "course_resource_guide",
-   "venue": "Marketing Analytics",
-   "url": "https://github.com/nene88991999/BADM534-Marketing-Analytics/tree/main/01_Resources/54_Statistical_Forensics",
-   "access": "Original guide, links, and two CC BY 4.0 PDFs",
-   "level": "intermediate",
-   "modules": [
-    "M2",
-    "M6",
-    "M9"
-   ],
-   "local_path": "01_Resources/54_Statistical_Forensics/README.md",
-   "notes": "23 source records; all 48 slope/SE entries in Tables 1–7 are retained. No blanket invalidation or fraud finding."
   }
  ]
 }

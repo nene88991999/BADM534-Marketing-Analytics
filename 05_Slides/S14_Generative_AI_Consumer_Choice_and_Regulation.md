@@ -35,7 +35,6 @@ Session 14. M8, M9. 170 minutes.
 - Distinguish price-theory predictions, monetary welfare comparisons, and moral justification of the terms of choice.
 - Evaluate data governance through corporate standing, responsibility, maxims, and the conditions for independent correction.
 - Distinguish institutional authority from evidential warrant and assess an affected person’s objection.
-- Assess published-table constraints and distinguish numerical discrepancies, unsupported inferences, and public communication responsibilities.
 
 ## Related Materials
 
@@ -88,7 +87,6 @@ Session 14. M8, M9. 170 minutes.
 - [Replication case and source statuses](../01_Resources/52_Research_Integrity_and_Replication/README.md)
 - [Evidence, Claims, and Decisions](../03_Data_and_Code/Evidence_Governance/README.md)
 - [Evidence and Correction: Optional Practice](../07_Labs/Evidence_Governance/README.md)
-- [Statistical Forensics](../01_Resources/54_Statistical_Forensics/README.md) and [optional practice](../07_Labs/Statistical_Forensics/README.md).
 
 ## Slide 1: Generative AI, Consumer Choice, and Regulation
 
@@ -1660,7 +1658,7 @@ Source: M9, Section 9.85, Marketing Analytics Lecture Notes. ../06_Lecture_Notes
 
 Utility-average residential price; normal approximation using the reported clustered SE.
 
-The coefficient is 0.261 and clustered SE 0.158 in Table 2, column 4 (Rana et al., 2026). Both are multiplied by 100 times 456 divided by 6804 to reproduce the reference-exposure calculation. The source reports 627 utility-quarter observations and 41 treated utilities in 2020–2025. The source does not measure individual household bills. Nonrejection leaves positive price increases compatible with the interval. Fictional managerial approval adds no missing empirical premise.
+The coefficient is 0.261 and clustered SE 0.158 in Table 2, column 4 (Rana et al., 2026). Both are multiplied by 100 times 456 divided by 6804 to reproduce the reference-exposure calculation. The source reports 627 utility-year observations and 41 treated utilities in 2020–2025. The source does not measure individual household bills. Nonrejection leaves positive price increases compatible with the interval. Fictional managerial approval adds no missing empirical premise.
 
 Source: M9, Section 9.85, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md; original teaching example: ../03_Data_and_Code/Evidence_Governance/README.md
 
@@ -1674,43 +1672,7 @@ A feasible principle permits timely publication of the estimate while preserving
 
 Source: M9, Section 9.85, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md; original teaching example: ../03_Data_and_Code/Evidence_Governance/README.md
 
-## Slide 144: Three Premises the Tables Do Not Supply
-
-| Proposed Inference | Missing Premise |
-| --- | --- |
-| Subgroup nonrejection → no increase | A bound excluding relevant increases |
-| 96% remainder → named causes | An identified causal decomposition |
-| Utility average → household burden | Evidence about individual incidence |
-
-A specific failed premise warrants a specific correction.
-
-Table 4 gives a positive, imprecise subgroup estimate. Table A.4 supports an arithmetic growth comparison, with no allocation of the residual among named causes. The synthetic bill example shows the same utility average with different household burdens. The preferred overall residential result is positive and remains part of the assessment (Rana et al., 2026).
-
-Source: M2 §2.37; M6 §6.52; M9 §9.86. ../01_Resources/54_Statistical_Forensics/README.md; ../03_Data_and_Code/Statistical_Forensics/README.md
-
-## Slide 145: Public Reassurance and the Risk of Harm
-
-The inferential failure is established; downstream effects require evidence.
-
-**Figure description:** A solid arrow marks the unsupported move from an uncertain subgroup estimate to categorical reassurance. Dashed arrows show possible reduced scrutiny and household burdens. A correction preserves the supported estimate.
-
-[Editable TikZ](../06_Lecture_Notes/figures/M09_public_reassurance.tex)
-
-The HBS historical subgroup assurance exceeds its source table (Kost, 2026). Later discussion of future prices does not fix that historical claim. General health-communication evidence motivates examining institutional amplification, but supplies no HBS-specific causal effect (Sumner et al., 2014; Bratton et al., 2019). Trace actual reliance through dated hearings, decisions, or documents before attributing realized harm.
-
-Source: M2 §2.37; M6 §6.52; M9 §9.86. ../01_Resources/54_Statistical_Forensics/README.md; ../03_Data_and_Code/Statistical_Forensics/README.md
-
-## Slide 146: What the Institution Ought to Correct
-
-- Preserve the positive overall result and subgroup uncertainty.
-- State the difference between utility prices and household burdens.
-- Compare residents’ objections with a feasible, accurate public statement.
-
-The ontology criticism concerns the omitted objects needed for reassurance, including individual incidence, affordability, and later liabilities. It does not make household bills unknowable. A principle permitting unsupported categorical reassurance is reasonably objectionable when timely, accurate communication remains feasible (Scanlon, 1998, chapter 5). The consequences of mistaken assurance bear on the care required in interpretation (Douglas, 2000). Institutional authority adds no missing evidence.
-
-Source: M2 §2.37; M6 §6.52; M9 §9.86. ../01_Resources/54_Statistical_Forensics/README.md; ../03_Data_and_Code/Statistical_Forensics/README.md
-
-## Slide 147: A Decision with Consumer Outcomes
+## Slide 144: A Decision with Consumer Outcomes
 
 - State the decision, affected people, and evidence.
 - Defend what the actor ought to do, with a normative premise.

@@ -11,7 +11,7 @@ The total is 2,550 scheduled minutes (42.5 hours), including 150 minutes of brea
 | Session | Date | Module | Focus | Minutes | Slides |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Jan 20 | M1 | [Marketing Decisions and AI-Assisted Coding](S01_Marketing_Decisions_and_AI_Coding.md) | 170 | 38 |
-| 02 | Jan 27 | M2 | [Customer Data and Measurement](S02_Customer_Data_and_Measurement.md) | 170 | 40 |
+| 02 | Jan 27 | M2 | [Customer Data and Measurement](S02_Customer_Data_and_Measurement.md) | 170 | 36 |
 | 03 | Feb 3 | M2 | [Visualization and Data Quality](S03_Visualization_and_Data_Quality.md) | 170 | 27 |
 | 04 | Feb 10 | M3 | [Regression and Marketing Interpretation](S04_Regression_and_Marketing_Interpretation.md) | 170 | 30 |
 | 05 | Feb 17 | M4 | [Conjoint and Product Design](S05_Conjoint_and_Product_Design.md) | 170 | 35 |
@@ -23,7 +23,7 @@ The total is 2,550 scheduled minutes (42.5 hours), including 150 minutes of brea
 | 11 | Apr 7 | M7 | [Prediction, Validation, and Marketing Actions](S11_Prediction_Validation_and_Marketing_Actions.md) | 170 | 62 |
 | 12 | Apr 14 | M7 | [Recommendation Systems and Customer Goals](S12_Recommendation_Systems_and_Customer_Goals.md) | 170 | 18 |
 | 13 | Apr 21 | M8 | [Adaptive Recommendations and Marketing Budgets](S13_Adaptive_Recommendations_and_Marketing_Budgets.md) | 170 | 23 |
-| 14 | Apr 28 | M8, M9 | [Generative AI, Consumer Choice, and Regulation](S14_Generative_AI_Consumer_Choice_and_Regulation.md) | 170 | 147 |
+| 14 | Apr 28 | M8, M9 | [Generative AI, Consumer Choice, and Regulation](S14_Generative_AI_Consumer_Choice_and_Regulation.md) | 170 | 144 |
 | 15 | May 5 | M1-M8 | [Integrated Decisions and Final Presentations](S15_Integrated_Decisions_and_Final_Presentations.md) | 170 | 10 |
 
 ## Meeting Activities
@@ -467,7 +467,3 @@ Sessions 2 and 14 include these cases within their existing measurement and ethi
 ## Source Records and Reasoned Decisions
 
 Select the evidence-record slides within the existing application and discussion blocks in Sessions 1, 2, 7, and 11. Session 14 uses the authority diagram, reported-price table, and reasonable-objection discussion within its existing ethics allocation. The [optional 25–35 minute exercise](../07_Labs/Evidence_Governance/README.md) can replace another application or be used independently. Slide banks provide alternative cases within the 170-minute meetings; no additional meeting or graded requirement is introduced.
-
-## Published Tables and Public Reassurance
-
-Sessions 2 and 14 add selected table-forensics examples from M2 §2.37, M6 §6.52, and M9 §9.86. The complete 48-entry calculation, two editable figures, and optional exercise distinguish arithmetic compatibility, failed inferential premises, and possible consequences of institutional publicity. Select examples within the existing 170-minute meetings. [Readings](../01_Resources/54_Statistical_Forensics/README.md) and [practice](../07_Labs/Statistical_Forensics/README.md).

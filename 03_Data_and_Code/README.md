@@ -205,7 +205,3 @@ The [synthetic valuation examples](Price_Theory_and_Justification/README.md) cal
 ## Evidence, Claims, and Decisions
 
 [Evidence_Governance](Evidence_Governance/README.md) contains a standard-library Python program, eight authored claim cases, six tests, and a fictional correction history. It reconstructs an existing published-table estimate and compares record checks with quantity and outcome checks. Correct metadata can still carry an unsupported sentence.
-
-## Statistical Forensics
-
-[Statistical_Forensics](Statistical_Forensics/README.md) reconstructs every reported slope/SE pair in Tables 1–7, propagates rounding, compares test conventions, and supplies synthetic feasibility and household-incidence counterexamples.
