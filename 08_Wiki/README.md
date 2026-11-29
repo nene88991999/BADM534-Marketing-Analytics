@@ -1,6 +1,6 @@
 # Interactive HTML Wiki
 
-The [Scanlonian Scrutiny app](scanlon/README.md) applies a structured philosophical reading to an article. Students can paste text, read a PDF locally, compare affected people's objections, and export an assessment. Its [complete text companion](scanlon/GUIDE.md) preserves the reasoning for students and LLMs. The app uses plain HTML, CSS, and JavaScript, with a narrow public-file build and a `gh-pages` publication branch.
+The published [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) applies a structured philosophical reading to an article. Students can paste text, read a PDF locally, compare affected people's objections, and export an assessment. Its [complete text companion](scanlon/GUIDE.md) preserves the reasoning for students and LLMs. The app uses plain HTML, CSS, and JavaScript, with a narrow public-file build and a `gh-pages` publication branch.
 
 The [electricity measurement lesson](pilot/README.md) remains a separate local pilot. It combines prediction, calculation, alternative representations, and a reasoned objection. Its [complete text companion](pilot/LESSON.md) remains available. The broader course wiki is still undeveloped.
 

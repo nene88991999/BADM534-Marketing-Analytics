@@ -4,7 +4,7 @@ By Nathan Yang
 
 Marketing decisions, AI-assisted coding, and philosophical reasoning about evidence, purposes, and obligations.
 
-**Status:** course preparation, with lecture notes and 15 session decks covering the eight core modules and Marketing Dialectics. The [Spring 2027 syllabus](02_Syllabus/Marketing_Analytics_Syllabus.md) and dated meeting plan are available. Assignments, grading rules, and assessment policies remain pending. The [Scanlonian Scrutiny app](08_Wiki/scanlon/README.md) provides interactive article assessment. The [electricity lesson](08_Wiki/pilot/README.md) remains a separate local pilot; the broader wiki remains pending. Resource recommendations and teaching suggestions are not assigned work.
+**Status:** course preparation, with lecture notes and 15 session decks covering the eight core modules and Marketing Dialectics. The [Spring 2027 syllabus](02_Syllabus/Marketing_Analytics_Syllabus.md) and dated meeting plan are available. Assignments, grading rules, and assessment policies remain pending. The [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) is published on GitHub Pages and provides interactive article assessment. The [electricity lesson](08_Wiki/pilot/README.md) remains a separate local pilot; the broader wiki remains pending. Resource recommendations and teaching suggestions are not assigned work.
 
 ## Start Here
 

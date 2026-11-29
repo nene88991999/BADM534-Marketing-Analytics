@@ -21,3 +21,5 @@ Native file-picker automation and a native confirmation dialog blocked later cli
 ## Publication
 
 GitHub Pages uses the `gh-pages` publication branch. Deployment status and the public app URL are recorded in `course.json`. `scripts/build_pages.py` copies only its explicit app allowlist and licensed PDF-reader assets; local test fixtures and the surrounding course library are excluded. Run the pure-function tests before invoking `scripts/publish_pages.py --publish`. The release records the source commit in `source-revision.txt`.
+
+The first public release completed successfully on GitHub Pages. The live HTML, CSS, application modules, and build manifest matched the reviewed local build byte for byte. The local verification fixture returned HTTP 404. The public page rendered with its course navigation, article controls, privacy explanation, and philosophical source links. Deployment source revisions are available at [source-revision.txt](https://nene88991999.github.io/BADM534-Marketing-Analytics/source-revision.txt).

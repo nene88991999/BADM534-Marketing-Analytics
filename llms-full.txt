@@ -513,7 +513,7 @@ Generated from course.json and the source files identified below. This file cont
     "08_Wiki/scanlon/GUIDE.md",
     "08_Wiki/scanlon/AGENTS.md"
   ],
-  "publication_note": "Course preparation repository. No public wiki deployed. Historic sample syllabus and templates are local only.",
+  "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
     "updated_on": "2026-11-28",
@@ -1691,18 +1691,19 @@ Generated from course.json and the source files identified below. This file cont
     "browser_checks": "08_Wiki/pilot/VERIFICATION.md"
   },
   "wiki": {
-    "status": "Scanlonian Scrutiny app ready for GitHub Pages; electricity lesson remains a local pilot",
+    "status": "Scanlonian Scrutiny published on GitHub Pages; electricity lesson remains a separate local pilot",
     "index": "08_Wiki/README.md",
     "pilot": "08_Wiki/pilot/index.html",
     "companion": "08_Wiki/pilot/LESSON.md",
     "verification": "08_Wiki/pilot/VERIFICATION.md",
-    "deployed": false,
+    "deployed": true,
     "app": "08_Wiki/scanlon/index.html",
     "app_guide": "08_Wiki/scanlon/GUIDE.md",
     "app_url": "https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/",
     "app_verification": "08_Wiki/scanlon/VERIFICATION.md",
     "publication_branch": "gh-pages",
-    "publish_command": "python3 scripts/publish_pages.py --publish"
+    "publish_command": "python3 scripts/publish_pages.py --publish",
+    "site_url": "https://nene88991999.github.io/BADM534-Marketing-Analytics/"
   },
   "conflicts_of_interest": {
     "implemented_on": "2026-11-26",
@@ -2036,7 +2037,7 @@ By Nathan Yang
 
 Marketing decisions, AI-assisted coding, and philosophical reasoning about evidence, purposes, and obligations.
 
-**Status:** course preparation, with lecture notes and 15 session decks covering the eight core modules and Marketing Dialectics. The [Spring 2027 syllabus](02_Syllabus/Marketing_Analytics_Syllabus.md) and dated meeting plan are available. Assignments, grading rules, and assessment policies remain pending. The [Scanlonian Scrutiny app](08_Wiki/scanlon/README.md) provides interactive article assessment. The [electricity lesson](08_Wiki/pilot/README.md) remains a separate local pilot; the broader wiki remains pending. Resource recommendations and teaching suggestions are not assigned work.
+**Status:** course preparation, with lecture notes and 15 session decks covering the eight core modules and Marketing Dialectics. The [Spring 2027 syllabus](02_Syllabus/Marketing_Analytics_Syllabus.md) and dated meeting plan are available. Assignments, grading rules, and assessment policies remain pending. The [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) is published on GitHub Pages and provides interactive article assessment. The [electricity lesson](08_Wiki/pilot/README.md) remains a separate local pilot; the broader wiki remains pending. Resource recommendations and teaching suggestions are not assigned work.
 
 ## Start Here
 
@@ -12385,7 +12386,7 @@ Before selecting a wiki implementation, test one representative module in a fres
 
 # Interactive HTML Wiki
 
-The [Scanlonian Scrutiny app](scanlon/README.md) applies a structured philosophical reading to an article. Students can paste text, read a PDF locally, compare affected people's objections, and export an assessment. Its [complete text companion](scanlon/GUIDE.md) preserves the reasoning for students and LLMs. The app uses plain HTML, CSS, and JavaScript, with a narrow public-file build and a `gh-pages` publication branch.
+The published [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) applies a structured philosophical reading to an article. Students can paste text, read a PDF locally, compare affected people's objections, and export an assessment. Its [complete text companion](scanlon/GUIDE.md) preserves the reasoning for students and LLMs. The app uses plain HTML, CSS, and JavaScript, with a narrow public-file build and a `gh-pages` publication branch.
 
 The [electricity measurement lesson](pilot/README.md) remains a separate local pilot. It combines prediction, calculation, alternative representations, and a reasoned objection. Its [complete text companion](pilot/LESSON.md) remains available. The broader course wiki is still undeveloped.
 
