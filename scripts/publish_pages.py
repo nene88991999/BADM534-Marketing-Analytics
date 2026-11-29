@@ -29,7 +29,7 @@ def main():
     if run(['git', 'status', '--porcelain', '--', *tracked], capture=True).strip():
         raise SystemExit('Commit app source changes before publication.')
     source = run(['git', 'rev-parse', 'HEAD'], capture=True).strip()
-    git = ['git']
+    git = ['git', '-c', 'http.version=HTTP/1.1', '-c', 'http.postBuffer=524288000']
     bundled = ROOT / '.publish/bin/gh'
     gh = str(bundled) if bundled.is_file() else shutil.which('gh')
     if gh:
