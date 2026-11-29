@@ -4,11 +4,12 @@ By Nathan Yang
 
 Marketing decisions, AI-assisted coding, and philosophical reasoning about evidence, purposes, and obligations.
 
-**Status:** course preparation, with lecture notes and 15 session decks covering the eight core modules and Marketing Dialectics. The [Spring 2027 syllabus](02_Syllabus/Marketing_Analytics_Syllabus.md) and dated meeting plan are available. Assignments, grading rules, and assessment policies remain pending. A [local interactive HTML pilot](08_Wiki/pilot/README.md) is available; the broader wiki and deployment remain pending. Resource recommendations and teaching suggestions are not assigned work.
+**Status:** course preparation, with lecture notes and 15 session decks covering the eight core modules and Marketing Dialectics. The [Spring 2027 syllabus](02_Syllabus/Marketing_Analytics_Syllabus.md) and dated meeting plan are available. Assignments, grading rules, and assessment policies remain pending. The [Scanlonian Scrutiny app](08_Wiki/scanlon/README.md) provides interactive article assessment. The [electricity lesson](08_Wiki/pilot/README.md) remains a separate local pilot; the broader wiki remains pending. Resource recommendations and teaching suggestions are not assigned work.
 
 ## Start Here
 
 - **Students:** read the [Student and LLM Guide](LLM_GUIDE.md), then the [Course Map](COURSE_MAP.md).
+- **Interactive article assessment:** use [Scanlonian Scrutiny](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) to examine evidence, personal burdens, principles, and reasonable objections. The [app guide](08_Wiki/scanlon/GUIDE.md) preserves the complete framework in text.
 - **Coding agents:** read [AGENTS.md](AGENTS.md) and [course.json](course.json) before interpreting course requirements or changing files.
 - **One-file LLM context:** download [llms-full.txt](llms-full.txt). It contains the navigation guides and compact resource metadata, with source paths for follow-up reading.
 - **Instructor:** use [CONTRIBUTING.md](CONTRIBUTING.md) to add materials and publish reviewed updates, following the [course writing guide](WRITING_STYLE.md).
@@ -27,7 +28,7 @@ Marketing decisions, AI-assisted coding, and philosophical reasoning about evide
 | [05_Slides](05_Slides/README.md) | Fifteen session decks, editable LaTeX, Markdown companions, and meeting plans |
 | [06_Lecture_Notes](06_Lecture_Notes/README.md) | Searchable written explanations and worked examples |
 | [07_Labs](07_Labs/README.md) | Course-tested notebooks, code, and environments |
-| [08_Wiki](08_Wiki/README.md) | Static electricity lesson pilot and future wiki design |
+| [08_Wiki](08_Wiki/README.md) | Scanlonian article-assessment app, electricity lesson pilot, and wiki development |
 
 ## Working with an LLM
 

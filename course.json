@@ -499,7 +499,10 @@
     "01_Resources/15_Marketing_Dialectics/10_Personalization_and_Consumer_Autonomy/README.md",
     "03_Data_and_Code/Sunk_Cost_Salience/README.md",
     "01_Resources/55_Identification_and_Consumer_Protection/README.md",
-    "03_Data_and_Code/Identification_and_Protection/README.md"
+    "03_Data_and_Code/Identification_and_Protection/README.md",
+    "08_Wiki/scanlon/README.md",
+    "08_Wiki/scanlon/GUIDE.md",
+    "08_Wiki/scanlon/AGENTS.md"
   ],
   "publication_note": "Course preparation repository. No public wiki deployed. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -1270,7 +1273,7 @@
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-11-28-identification-and-consumer-protection",
+  "revision": "2026-11-28-scanlonian-scrutiny-app",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -1679,12 +1682,18 @@
     "browser_checks": "08_Wiki/pilot/VERIFICATION.md"
   },
   "wiki": {
-    "status": "local static HTML pilot available; broader wiki and deployment pending",
+    "status": "Scanlonian Scrutiny app ready for GitHub Pages; electricity lesson remains a local pilot",
     "index": "08_Wiki/README.md",
     "pilot": "08_Wiki/pilot/index.html",
     "companion": "08_Wiki/pilot/LESSON.md",
     "verification": "08_Wiki/pilot/VERIFICATION.md",
-    "deployed": false
+    "deployed": false,
+    "app": "08_Wiki/scanlon/index.html",
+    "app_guide": "08_Wiki/scanlon/GUIDE.md",
+    "app_url": "https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/",
+    "app_verification": "08_Wiki/scanlon/VERIFICATION.md",
+    "publication_branch": "gh-pages",
+    "publish_command": "python3 scripts/publish_pages.py --publish"
   },
   "conflicts_of_interest": {
     "implemented_on": "2026-11-26",

@@ -71,3 +71,7 @@ For questions about statistical rigor, read M6 §§6.44–6.45 and M9 §§9.55�
 ## Sources, Claims, and Decisions
 
 For AI-assisted recommendations, identify the exact source passage or table, its version, the calculation, the proposed claim, and the reasons for the action. Treat source references and validation results as evidence of the checks actually performed. Human approval does not establish the truth of an empirical premise. Preserve a superseded decision and the reason for correction. The [evidence example](03_Data_and_Code/Evidence_Governance/README.md) includes a claim with valid metadata and misleading prose, and the [exercise](07_Labs/Evidence_Governance/README.md) develops reasonable objections and alternatives.
+
+## Interactive Article Assessment
+
+Use the [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) and its [reading guide](08_Wiki/scanlon/GUIDE.md) for optional M9 practice. Separate exact excerpts, descriptive and causal claims, moral premises, and the conclusion about what ought to follow. Compare reasonable objections to a principle and a feasible alternative. Local keyword cues select passages for consideration; they establish no moral verdict. Imported LLM suggestions require contextual review even when quotations match. The app's optional prompt establishes no permission for AI use in a graded assignment.

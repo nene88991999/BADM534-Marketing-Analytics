@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Examine an article through evidence, affected people, reasonable objections, and feasible alternatives. A browser-local Marketing Analytics tool.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Scanlonian Scrutiny | Marketing Analytics</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to Content</a>
+<header class="masthead">
+  <a class="brand" href="../"><span class="brand-mark" aria-hidden="true">M</span><span>Marketing Analytics<small>By Nathan Yang</small></span></a>
+  <nav aria-label="Course"><a href="GUIDE.md">Reading Guide</a><a href="https://github.com/nene88991999/BADM534-Marketing-Analytics">Course Repository</a></nav>
+</header>
+<main id="main">
+  <section class="hero">
+    <div><p class="eyebrow">Marketing Dialectics · An Interactive Reading Tool</p><h1>Scanlonian Scrutiny</h1><p class="lead">What could an affected person<br class="wide-only"> reasonably reject?</p></div>
+    <div class="hero-note"><p>Begin with an article. Examine the reasons behind its claims. Decide what ought to follow.</p><span class="privacy-dot">Works locally. No account required.</span></div>
+  </section>
+  <div id="status" class="status" role="status" aria-live="polite"></div>
+  <div id="error" class="error" role="alert" hidden></div>
+  <noscript><div class="error">Interactive assessment requires JavaScript. The <a href="GUIDE.md">complete reading guide</a> gives the questions, examples, and philosophical sources in text.</div></noscript>
+  <section id="entry" class="entry-grid">
+    <form id="article-form" class="paper">
+      <div class="section-top"><p class="eyebrow">01 / The Article</p><span id="word-count" class="muted">0 words</span></div>
+      <h2>Bring a Claim into View</h2>
+      <p>Paste the article or choose a PDF, text, or Markdown file. A selected excerpt works too; record what it covers.</p>
+      <div class="input-pair"><label for="article-title">Article Title<input id="article-title" maxlength="400" placeholder="A title you can recognize"></label><label for="article-citation">Source or Citation<input id="article-citation" maxlength="2000" placeholder="Author, year, URL, and excerpt scope"></label></div>
+      <label for="article-text">Article Text</label><textarea id="article-text" rows="11" maxlength="240000" placeholder="Paste the article here. The local reading pass will locate passages and suggest questions for scrutiny." aria-describedby="input-help" required></textarea>
+      <p id="input-help" class="hint">English reading cues · Up to 240,000 characters. Check extracted PDF text, especially tables and columns. Scanned PDFs need text recognition before import.</p>
+      <div class="actions"><label class="file-button secondary">Choose a File<input id="article-file" type="file" accept=".pdf,.txt,.md,text/plain,text/markdown,application/pdf"></label><button type="submit" class="primary" id="analyze">Examine the Article</button></div>
+      <details class="privacy"><summary>Where Does My Article Go?</summary><p>The app processes your file on this device. It does not send your article or responses to an AI service, save them on GitHub, or retain them after a reload. Export a session to keep your work. The optional LLM step gives you a prompt to share yourself; your chosen service’s data policies then apply. Hosting infrastructure can record ordinary page requests.</p></details>
+    </form>
+    <aside class="entry-aside">
+      <div class="framework"><p class="eyebrow">The Reasoning</p><ol><li><strong>Establish the claim</strong><span>Separate evidence from interpretation.</span></li><li><strong>Locate the burden</strong><span>Consider people beyond the dataset.</span></li><li><strong>Compare principles</strong><span>Examine objections on both sides.</span></li><li><strong>Defend an “ought”</strong><span>Give reasons and conditions for revision.</span></li></ol></div>
+      <div class="try"><h2>Start with a Case</h2><p>Short synthetic examples with competing reasons built in.</p><div class="example-list"><button type="button" data-example="cancellation">A Retention Experiment<span>Choice and the ability to stop</span></button><button type="button" data-example="electricity">An Electricity Reassurance<span>Weak evidence and household burdens</span></button><button type="button" data-example="pricing">A Personalized Price Rule<span>Prediction, access, and justification</span></button></div></div>
+      <label class="file-button restore">Resume a Saved Session<input id="session-file" type="file" accept=".json,application/json"></label>
+      <details class="session-paste"><summary>Or Paste a Saved Session</summary><label for="session-json">Session JSON<textarea id="session-json" rows="6" maxlength="2000000" spellcheck="false"></textarea></label><button id="restore-paste" class="secondary" type="button">Restore Pasted Session</button></details>
+    </aside>
+  </section>
+  <section id="workspace" hidden>
+    <div class="work-bar"><div><p class="eyebrow">Current Article</p><h2 id="current-title"></h2><p id="article-meta" class="muted"></p></div><div class="actions"><button id="edit-article" class="secondary" type="button">Edit Article</button><button id="save-session" class="secondary" type="button">Save Session</button><button id="export-report" class="primary" type="button">Export Assessment</button></div></div>
+    <div class="workspace-grid">
+      <aside class="step-sidebar"><nav id="step-nav" aria-label="Assessment Stages">
+        <button type="button" data-step="evidence" aria-current="step"><span>01</span> Evidence</button>
+        <button type="button" data-step="people"><span>02</span> People</button>
+        <button type="button" data-step="principles"><span>03</span> Principles</button>
+        <button type="button" data-step="objections"><span>04</span> Objections</button>
+        <button type="button" data-step="judgment"><span>05</span> Judgment</button>
+        <button type="button" data-step="llm"><span>06</span> Optional LLM</button>
+      </nav><p class="sidebar-note">A serious objection needs reasons. Actual agreement, bargaining power, and profitability leave the moral comparison open.</p><p id="progress" class="completion"></p><button id="start-over" class="text-button" type="button">Start Over</button></aside>
+      <div class="work-main">
+        <section class="stage" id="stage-evidence" aria-labelledby="heading-evidence"><p class="eyebrow">01 / Evidence</p><h2 id="heading-evidence" tabindex="-1">What Does the Article Support?</h2><p>These local reading cues select exact passages using English keyword rules. They suggest questions; they do not establish a defect or evaluate the article’s full meaning. Read the surrounding context and preserve evidence that challenges your interpretation.</p><div class="note">A matched cue supplies no finding of wrongdoing. An empty cue set supplies no evidence of ethical acceptability.</div><div id="cues"></div><div id="fields-evidence"></div><details class="source-text"><summary>Read the Supplied Text with Paragraph IDs</summary><div id="paragraphs"></div></details></section>
+        <section class="stage" id="stage-people" aria-labelledby="heading-people" hidden><p class="eyebrow">02 / People</p><h2 id="heading-people" tabindex="-1">Whose Reasons Enter the Comparison?</h2><p>Describe a person’s position and the burden under each principle. Include people absent from the data when a plausible mechanism connects them to the decision. Trace corporate losses to the personal interests they affect.</p><p class="note">Examples of positions to investigate: a customer facing limited alternatives, a worker whose livelihood depends on the service, a resident exposed to costs, or a person benefiting from improved access.</p><div id="people"></div><button id="add-person" class="secondary" type="button">Add a Personal Position</button></section>
+        <section class="stage" id="stage-principles" aria-labelledby="heading-principles" hidden><p class="eyebrow">03 / Principles</p><h2 id="heading-principles" tabindex="-1">What Rule Would Authorize the Practice?</h2><p>Compare general principles under the same circumstances. A rule permitting a practice needs a justification to people who bear its burdens. A feasible alternative must also face their objections.</p><div class="principle-example"><strong>Synthetic cancellation example</strong><p>Principle: a provider may require a retention conversation after a verified exit request. Alternative: complete a secure cancellation promptly and keep the offer optional. Compare both while preserving proportionate account protection.</p></div><div id="fields-principles"></div></section>
+        <section class="stage" id="stage-objections" aria-labelledby="heading-objections" hidden><p class="eyebrow">04 / Objections</p><h2 id="heading-objections" tabindex="-1">Can the Argument Withstand Its Strongest Reply?</h2><p>Compare the strongest personal complaints against each principle. Explain seriousness, likelihood, responsibility, avoidability, and access to alternatives. A numerical sum of benefits does not resolve the justification of a serious individual burden.</p><div id="fields-objections"></div></section>
+        <section class="stage" id="stage-judgment" aria-labelledby="heading-judgment" hidden><p class="eyebrow">05 / Judgment</p><h2 id="heading-judgment" tabindex="-1">What Ought to Follow?</h2><p>Connect factual and moral premises to a proportionate response. Investigation, interim protection, causal attribution, and a final remedy can require different evidence. State the strongest unresolved objection and what would change your view.</p><label for="action">Proposed Action<select id="action"></select></label><div id="fields-judgment"></div><details><summary>Preview the Assessment</summary><pre id="report-preview"></pre></details><div class="actions"><button id="print-report" class="secondary" type="button">Print Assessment</button><button id="download-report" class="primary" type="button">Download Markdown</button></div></section>
+        <section class="stage" id="stage-llm" aria-labelledby="heading-llm" hidden><p class="eyebrow">06 / Optional LLM</p><h2 id="heading-llm" tabindex="-1">Ask for a Second Reading</h2><p>Copy the structured prompt into your own LLM, then bring back its JSON response. The app checks that quoted passages occur in the supplied text. You assess whether the interpretation and reasoning are sound.</p><p class="note">The prompt includes the full text you supplied. Review what you intend to share before using an external service. This step is optional and does not establish permission for AI use on an assignment.</p><div class="actions"><button id="copy-prompt" class="primary" type="button">Copy LLM Prompt</button><button id="download-prompt" class="secondary" type="button">Download Prompt</button></div><details><summary>Review the Prompt</summary><textarea id="prompt-preview" rows="12" readonly aria-label="LLM Prompt"></textarea></details><label for="llm-response">Paste the JSON Response<textarea id="llm-response" rows="9" maxlength="250000" spellcheck="false" placeholder="{ … }"></textarea></label><button id="import-llm" class="secondary" type="button">Check and Import Response</button><div id="llm-result"></div></section>
+        <div class="step-footer"><button id="previous" class="secondary" type="button">Previous</button><span id="step-label" class="muted"></span><button id="next" class="primary" type="button">Continue</button></div>
+      </div>
+    </div>
+  </section>
+  <section class="sources"><h2>The Philosophical Basis</h2><p>Reasonable rejection compares principles through the reasons people have to object to them. It requires judgment about the interests and alternatives at stake. This app adapts that framework to a reading exercise (Scanlon, 1998, chapter 5).</p><div id="source-links"></div><p class="hint">Local suggestions are rule-based. Imported LLM suggestions remain unverified. Your assessment should state which interpretation, evidence, or premise supports each conclusion.</p></section>
+</main>
+<footer><span>Marketing Analytics · By Nathan Yang</span><a href="README.md">Methods, Privacy, and Source Code</a></footer>
+<section id="print-output" aria-label="Printable Assessment"></section>
+<dialog id="confirm-dialog" aria-labelledby="confirm-heading" aria-describedby="confirm-message"><h2 id="confirm-heading">Keep or Replace the Current Work?</h2><p id="confirm-message"></p><div class="actions"><button id="confirm-no" class="secondary" type="button">Keep Current Work</button><button id="confirm-yes" class="primary" type="button">Continue with Change</button></div></dialog>
+</body>
+</html>

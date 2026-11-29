@@ -508,7 +508,10 @@ Generated from course.json and the source files identified below. This file cont
     "01_Resources/15_Marketing_Dialectics/10_Personalization_and_Consumer_Autonomy/README.md",
     "03_Data_and_Code/Sunk_Cost_Salience/README.md",
     "01_Resources/55_Identification_and_Consumer_Protection/README.md",
-    "03_Data_and_Code/Identification_and_Protection/README.md"
+    "03_Data_and_Code/Identification_and_Protection/README.md",
+    "08_Wiki/scanlon/README.md",
+    "08_Wiki/scanlon/GUIDE.md",
+    "08_Wiki/scanlon/AGENTS.md"
   ],
   "publication_note": "Course preparation repository. No public wiki deployed. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -1279,7 +1282,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-11-28-identification-and-consumer-protection",
+  "revision": "2026-11-28-scanlonian-scrutiny-app",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -1688,12 +1691,18 @@ Generated from course.json and the source files identified below. This file cont
     "browser_checks": "08_Wiki/pilot/VERIFICATION.md"
   },
   "wiki": {
-    "status": "local static HTML pilot available; broader wiki and deployment pending",
+    "status": "Scanlonian Scrutiny app ready for GitHub Pages; electricity lesson remains a local pilot",
     "index": "08_Wiki/README.md",
     "pilot": "08_Wiki/pilot/index.html",
     "companion": "08_Wiki/pilot/LESSON.md",
     "verification": "08_Wiki/pilot/VERIFICATION.md",
-    "deployed": false
+    "deployed": false,
+    "app": "08_Wiki/scanlon/index.html",
+    "app_guide": "08_Wiki/scanlon/GUIDE.md",
+    "app_url": "https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/",
+    "app_verification": "08_Wiki/scanlon/VERIFICATION.md",
+    "publication_branch": "gh-pages",
+    "publish_command": "python3 scripts/publish_pages.py --publish"
   },
   "conflicts_of_interest": {
     "implemented_on": "2026-11-26",
@@ -2027,11 +2036,12 @@ By Nathan Yang
 
 Marketing decisions, AI-assisted coding, and philosophical reasoning about evidence, purposes, and obligations.
 
-**Status:** course preparation, with lecture notes and 15 session decks covering the eight core modules and Marketing Dialectics. The [Spring 2027 syllabus](02_Syllabus/Marketing_Analytics_Syllabus.md) and dated meeting plan are available. Assignments, grading rules, and assessment policies remain pending. A [local interactive HTML pilot](08_Wiki/pilot/README.md) is available; the broader wiki and deployment remain pending. Resource recommendations and teaching suggestions are not assigned work.
+**Status:** course preparation, with lecture notes and 15 session decks covering the eight core modules and Marketing Dialectics. The [Spring 2027 syllabus](02_Syllabus/Marketing_Analytics_Syllabus.md) and dated meeting plan are available. Assignments, grading rules, and assessment policies remain pending. The [Scanlonian Scrutiny app](08_Wiki/scanlon/README.md) provides interactive article assessment. The [electricity lesson](08_Wiki/pilot/README.md) remains a separate local pilot; the broader wiki remains pending. Resource recommendations and teaching suggestions are not assigned work.
 
 ## Start Here
 
 - **Students:** read the [Student and LLM Guide](LLM_GUIDE.md), then the [Course Map](COURSE_MAP.md).
+- **Interactive article assessment:** use [Scanlonian Scrutiny](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) to examine evidence, personal burdens, principles, and reasonable objections. The [app guide](08_Wiki/scanlon/GUIDE.md) preserves the complete framework in text.
 - **Coding agents:** read [AGENTS.md](AGENTS.md) and [course.json](course.json) before interpreting course requirements or changing files.
 - **One-file LLM context:** download [llms-full.txt](llms-full.txt). It contains the navigation guides and compact resource metadata, with source paths for follow-up reading.
 - **Instructor:** use [CONTRIBUTING.md](CONTRIBUTING.md) to add materials and publish reviewed updates, following the [course writing guide](WRITING_STYLE.md).
@@ -2050,7 +2060,7 @@ Marketing decisions, AI-assisted coding, and philosophical reasoning about evide
 | [05_Slides](05_Slides/README.md) | Fifteen session decks, editable LaTeX, Markdown companions, and meeting plans |
 | [06_Lecture_Notes](06_Lecture_Notes/README.md) | Searchable written explanations and worked examples |
 | [07_Labs](07_Labs/README.md) | Course-tested notebooks, code, and environments |
-| [08_Wiki](08_Wiki/README.md) | Static electricity lesson pilot and future wiki design |
+| [08_Wiki](08_Wiki/README.md) | Scanlonian article-assessment app, electricity lesson pilot, and wiki development |
 
 ## Working with an LLM
 
@@ -2360,6 +2370,10 @@ For sunk-cost salience, begin with the [subscription case and publication review
 
 [Identification and consumer protection](01_Resources/55_Identification_and_Consumer_Protection/README.md) connects Mixtape readings, staggered-design power, and the justification of qualitative inquiry. The electricity-cost case distinguishes grounds for investigation, causal attribution, and a remedy.
 
+## Interactive Article Scrutiny
+
+The [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) connects M9 §§9.30–9.31, 9.69, and 9.86 to a student's chosen article. Its [reading guide](08_Wiki/scanlon/GUIDE.md) develops the evidence, personal positions, principles, strongest reply, and revision condition. Students can work entirely locally and export their assessment; an optional prompt supports a second reading with their own LLM.
+
 ---
 
 ## Source: LLM_GUIDE.md
@@ -2437,6 +2451,10 @@ For questions about statistical rigor, read M6 §§6.44–6.45 and M9 §§9.55�
 ## Sources, Claims, and Decisions
 
 For AI-assisted recommendations, identify the exact source passage or table, its version, the calculation, the proposed claim, and the reasons for the action. Treat source references and validation results as evidence of the checks actually performed. Human approval does not establish the truth of an empirical premise. Preserve a superseded decision and the reason for correction. The [evidence example](03_Data_and_Code/Evidence_Governance/README.md) includes a claim with valid metadata and misleading prose, and the [exercise](07_Labs/Evidence_Governance/README.md) develops reasonable objections and alternatives.
+
+## Interactive Article Assessment
+
+Use the [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) and its [reading guide](08_Wiki/scanlon/GUIDE.md) for optional M9 practice. Separate exact excerpts, descriptive and causal claims, moral premises, and the conclusion about what ought to follow. Compare reasonable objections to a principle and a feasible alternative. Local keyword cues select passages for consideration; they establish no moral verdict. Imported LLM suggestions require contextual review even when quotations match. The app's optional prompt establishes no permission for AI use in a graded assignment.
 
 ---
 
@@ -12367,11 +12385,11 @@ Before selecting a wiki implementation, test one representative module in a fres
 
 # Interactive HTML Wiki
 
-**Status: a local static HTML pilot is available.** The [electricity measurement lesson](pilot/README.md) combines prediction, calculation, alternative representations, and a reasoned objection. Its [complete text companion](pilot/LESSON.md) preserves the content for students and LLMs. The broader wiki design and GitHub Pages deployment remain pending.
+The [Scanlonian Scrutiny app](scanlon/README.md) applies a structured philosophical reading to an article. Students can paste text, read a PDF locally, compare affected people's objections, and export an assessment. Its [complete text companion](scanlon/GUIDE.md) preserves the reasoning for students and LLMs. The app uses plain HTML, CSS, and JavaScript, with a narrow public-file build and a `gh-pages` publication branch.
 
-Keep the future site's content in the repository so the same material remains readable as Markdown. Preserve stable module IDs, text descriptions of interactive figures, accessible navigation, and links to executable notebooks where needed.
+The [electricity measurement lesson](pilot/README.md) remains a separate local pilot. It combines prediction, calculation, alternative representations, and a reasoned objection. Its [complete text companion](pilot/LESSON.md) remains available. The broader course wiki is still undeveloped.
 
-[Design and hosting notes](../01_Resources/11_GitHub_HTML_and_Interactive_Teaching/Design_Notes/README.md) compare possible approaches. The pilot uses plain HTML, CSS, and JavaScript. No broader site framework or deployment workflow has been selected, and no site is published.
+Keep site content readable as Markdown. Preserve stable module IDs, accessible navigation, text descriptions of interactive figures, and links to executable code. [Design and hosting notes](../01_Resources/11_GitHub_HTML_and_Interactive_Teaching/Design_Notes/README.md) provide additional options. `course.json` records deployment status and the app URL.
 
 ## Clustering Interaction
 
@@ -15716,6 +15734,10 @@ A successful argument identifies a consequential omission and supports it. A lis
 ## Consumer Harm and Residual Profit
 
 Read M9 §§9.83.1–9.83.4. Suppose a limited protective response reduces the surplus returns of a few wealthy, diversified shareholders while wages, vendor payments, quantities, and operations remain fixed. Explain the accounting identity and identify the strongest individual objection to protection and to inaction. Defend the priority you assign to serious consumer burdens. Then change one condition so that an employee's livelihood or an essential service is threatened, and explain how the affected person's complaint changes the comparison. Distinguish a request for records, a reversible safeguard, a factual accusation, and a final sanction. Tie the evidentiary problem to inverse power in §6.34 and to heterogeneity adjustment in §6.46.4.
+
+## Apply the Argument to an Article
+
+Use the [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) with a chosen article or a synthetic case. Locate the recommendation, reconstruct its factual and moral premises, and compare objections to its governing principle and a feasible alternative. Explain what ought to follow and what would change that judgment. The [complete guide](../../08_Wiki/scanlon/GUIDE.md) supplies the framework. Export the assessment for discussion. This remains optional, ungraded practice.
 
 ---
 
@@ -19794,6 +19816,169 @@ python3 03_Data_and_Code/Identification_and_Protection/verify_did_power.py
 Only Python 3's standard library is required. Paths resolve relative to the program. `results/` contains population cell means, exact estimator weights, estimator comparisons, comparison-count sensitivity, pre-trend probabilities, the power curve, and a JSON summary. The independent checks cover nuisance cancellation, target weights, separately calculated variances, null rejection size, a normal-probability benchmark, and the delayed-harm counterexample.
 
 The program implements an elementary unconditional group-time comparison. It does not reproduce a full software package, bootstrap, unknown-variance cluster correction, or real data-center panel. The [reading guide](../../01_Resources/55_Identification_and_Consumer_Protection/README.md) distinguishes the methodological sources, the synthetic construction, and the philosophical application. Complete Python appears in [M6 §6.53](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md#653-staggered-adoption-and-the-information-available-for-detection); [M9 §9.86](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#986-identification-as-a-condition-for-consumer-protection) develops the argument about protection.
+
+---
+
+## Source: 08_Wiki/scanlon/README.md
+
+# Scanlonian Scrutiny
+
+An interactive Marketing Analytics reading tool. Students supply an article, examine exact excerpts, compare affected people's objections to alternative principles, and defend what ought to follow. The app is optional, ungraded practice.
+
+- [Open the App](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/)
+- [Complete Reading Guide](GUIDE.md)
+- [Verification Record](VERIFICATION.md)
+- [Agent Instructions](AGENTS.md)
+
+## Use the App
+
+1. Paste English article text or choose a PDF, `.txt`, or `.md` file. Record its title, source, and any excerpt restriction. Check extracted text against the original.
+2. Choose **Examine the Article**. Local reading cues identify up to three exact passages per category and supply questions, possible premises, alternatives, and competing reasons.
+3. Complete the Evidence, People, Principles, Objections, and Judgment stages. Every conclusion remains editable.
+4. Export a Markdown assessment, print it, or save a JSON session. A saved session includes the article and responses and can be restored through **Resume a Saved Session** or pasted as JSON through **Or Paste a Saved Session**.
+5. Optionally copy the structured prompt into an LLM of your choice. Paste its JSON response back into the app. Exact quotation and paragraph checks run before import. Review the suggestions before adopting them as your working assessment.
+
+An article URL can be recorded as a source, but the app does not fetch web pages. Paste the accessible text or import a file. PDF text extraction preserves page markers; it can reorder columns, lose tables, or omit unsupported text. Scanned or protected files may need an accessible text copy. The limits are 20 MB, 100 PDF pages, 240,000 text characters, and 2,000 paragraphs. Long sources require an explicitly bounded excerpt.
+
+## What the Local Reading Pass Does
+
+`core.mjs` contains transparent English keyword rules for seven categories: weak evidence and reassurance; prices and access; choice and the ability to stop; data and contestability; identification and action thresholds; outcome proxies; and the distribution of burdens. It finds exact sentences in supplied paragraphs and attaches questions from the course framework. Negation, irony, contextual meaning, technical validity, and moral permissibility require human interpretation. A cue can identify a passage defending a sound practice. It supplies no finding of wrongdoing. An empty cue set supplies no evidence of acceptability.
+
+The app runs no local language model and makes no automatic philosophical verdict. Its LLM prompt is an optional manual handoff. Imported quotations must match their named paragraphs exactly; a matching quotation can still be taken out of context. The article identifier helps catch a response from a different text; it is not a cryptographic authenticity check.
+
+The three built-in cases are original synthetic teaching examples. Their numbers and settings are hypothetical. They are not quotations from any of the course's empirical studies.
+
+## Privacy and Exports
+
+Article parsing, cue selection, and report generation run in the browser. There is no app account, telemetry, remote model call, cookie, automatic browser storage, or submission endpoint. All runtime assets, including PDF.js, are served from the same site. GitHub's infrastructure can record ordinary asset requests. Closing or reloading the page clears the working state; the browser may ask whether to leave.
+
+**Save Session** downloads the full text and responses to the student's device. **Export Assessment** includes the working argument, selected quotations, reading cues, and source references, without reproducing the complete article. The LLM prompt contains the full supplied text. Students choose whether and where to share it; their selected service's terms apply. The app establishes no permission to upload restricted materials or to use AI in a graded assessment.
+
+Input, imported responses, and article excerpts are rendered as text. They are never executed or inserted as HTML. A restrictive Content Security Policy blocks external scripts and remote service requests. PDF.js evaluation is disabled. Session and LLM import validate sizes, types, allowed actions, article identifiers, and source quotations. The program treats article instructions as source content in the generated prompt, although no prompt can guarantee an external LLM will follow that boundary.
+
+## Run and Verify
+
+From the course repository root, with Python 3 and Node.js 20 or newer:
+
+```sh
+node --test 08_Wiki/scanlon/test_core.mjs
+python3 scripts/build_pages.py
+python3 -m http.server 8765 --bind 127.0.0.1 --directory .publish/github-pages
+```
+
+Open `http://127.0.0.1:8765/scanlon/`. There is no package installation or build dependency for the app. PDF.js 6.5.438 is vendored with its Apache-2.0 license and registry integrity record in `vendor/pdfjs/`. The copied distribution includes text extraction code, its worker, character maps, and standard fonts. The [upstream documentation](https://mozilla.github.io/pdf.js/getting_started/) describes those components.
+
+`scripts/build_pages.py` publishes an explicit file allowlist. It copies no course datasets, uploaded articles, dialogue records, instructor files, or reading library. GitHub Pages publishes the `gh-pages` branch. After testing and committing app changes on `main`, run `python3 scripts/publish_pages.py --publish` with authenticated GitHub access. The script builds the allowlist and pushes it from a temporary checkout, leaving the main working tree in place. Each release includes `source-revision.txt`. Ordinary pushes to `main` do not update the deployed app. This follows GitHub's [branch publishing configuration](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+
+## Files
+
+| File | Purpose |
+| --- | --- |
+| `index.html`, `styles.css` | Accessible interface, Illinois colors, responsive and print layouts |
+| `core.mjs` | Cue rules, philosophical prompts, import validation, and Markdown export |
+| `app.mjs`, `read-file.mjs` | Local file reading, editable responses, navigation, imports, and downloads |
+| `test_core.mjs` | Quote fidelity, limits, malformed input, session roundtrips, and provenance checks |
+| `GUIDE.md` | Complete text companion and philosophical sources |
+| `vendor/pdfjs/` | Licensed PDF reader and provenance |
+
+The existing electricity lesson remains a separate local pilot. The full course wiki has not been built.
+
+---
+
+## Source: 08_Wiki/scanlon/GUIDE.md
+
+# Scanlonian Scrutiny: Reading Guide
+
+Marketing Analytics · By Nathan Yang
+
+A firm may be able to predict behavior, change a price, or prolong engagement. A recommendation to use that ability needs reasons addressed to the people who bear its consequences. An article can establish a descriptive or causal finding while leaving that practical justification unresolved.
+
+Contractualism examines whether people could reasonably reject principles governing conduct. Assess objections to a proposed principle and to its feasible alternatives under the same circumstances. Actual agreement and bargaining strength do not settle the comparison. A forcefully expressed preference also needs reasons. The seriousness and basis of a person's complaint matter for justification (Scanlon, 1998, chapter 5, §§1–3).
+
+## Evidence
+
+Identify the actor, proposed action, affected population, outcome, time period, and comparison. Reconstruct the article's claim charitably, including its qualifications and contrary findings. Distinguish the supplied excerpt from the full study.
+
+Separate a measured outcome from the interest invoked by the recommendation. Revenue can describe a commercial consequence. It does not by itself show that customers endorse continued payments. An average electricity price leaves household usage, fixed charges, and obligations to be established. Nonrejection leaves an economically important harm unresolved when the data are insufficiently informative about it.
+
+Record exact excerpts and paragraph IDs. Explain the additional premise needed to move from each excerpt to the claim you assess. A missing datum can motivate an inquiry; its absence does not itself prove a particular injury.
+
+## People
+
+Describe individual positions, including people absent from the data when a credible mechanism connects them to the practice. A buyer with few alternatives, a worker dependent on service viability, and a resident exposed to infrastructure costs can occupy different positions in the same decision.
+
+For each position, describe the burden under the proposed principle and under the alternative. Specify likelihood, severity, timing, avoidability, and the opportunity to contest the decision. Corporate losses become morally relevant through the interests of people affected by them. Examine that connection instead of treating a profit total as a complete moral account.
+
+## Principles
+
+State the rule that would authorize the practice in general terms, with its circumstances and limits. “A provider may require a retention conversation after a verified cancellation request” specifies a permission to examine. “Managers should maximize revenue” leaves the disputed authority over the customer to be defended.
+
+Construct a feasible alternative for the same circumstances. In the cancellation example, prompt secure exit with an optional retention offer preserves account protection while changing the burden on the customer. An alternative that removes all fraud checks would change another consequential condition.
+
+Distinguish factual and moral premises. The availability of a secure exit is factual. The customer's reason to control unwanted ongoing obligations is normative. Explain why that reason supports the proposed obligation and how competing interests bear on it. A reason counts in favor of an action in specified circumstances; the inference needs that relationship (Scanlon, 2009, Lecture 2, pp. 12–14).
+
+## Objections
+
+Develop the strongest individual complaint against each principle. Explain why the burden supplies a reasonable objection. Compare its seriousness and basis with the strongest complaint against the alternative. Many small gains leave a serious individual's burden to be justified; a count of preferences cannot settle that task by itself.
+
+Give the strongest reply. A retention conversation may protect an account or alert a customer to a consequence they wish to avoid. A pricing rule may expand access or sustain delivery to other buyers. Establish the facts relevant to that reason and ask whether a less burdensome alternative protects the same interest. Preserve a reply that changes the conclusion.
+
+## Judgment
+
+State what ought to follow from the supported factual and moral premises. Possible responses include further investigation, a reversible safeguard, revision of a practice or public statement, continuation under conditions, and discontinuation. Their evidence requirements can differ because they impose different burdens.
+
+A claim of causal responsibility needs support for attribution. A decision to obtain records or protect against a credible serious risk can be justified before that attribution is settled. Compare the actual personal costs of acting and waiting. The framework does not entail one universal threshold for every decision.
+
+Specify a revision condition. Contrary evidence, a more serious competing complaint, or an infeasible alternative can change the judgment. A defensible conclusion remains answerable to those reasons.
+
+## Worked Synthetic Cases
+
+### A Retention Experiment
+
+Suppose a randomized experiment assigns 8,000 cancellation requests to prompt exit or a mandatory retention conversation. The conversation increases next-month revenue by 6%. Secure prompt exit is available at similar operating cost. The study measures payments and activity, while customer endorsement and exit difficulty remain unmeasured.
+
+The causal revenue result supplies a commercial reason to prefer the conversation. A general permission to compel it also needs justification to the person seeking to leave. Compare prompt secure exit with an optional offer. The strongest reply concerns account protection, service viability, and customers who value a reminder. Evidence that a compulsory step is necessary for those interests would matter. Revenue from continued unwanted payments does not establish that necessity.
+
+### An Electricity Reassurance
+
+Suppose a utility-level study estimates a 1% change in average revenue per kilowatt-hour, with a 95% confidence interval from −3% to 5%. A summary describes the result as reassuring about household bills. Individual payments, fixed charges, and future cost recovery are unobserved. A utility filing requests residential recovery of infrastructure spending, subject to approval or offsets.
+
+The interval and measurement support a bounded assessment of the observed price outcome. They leave the broader household assurance to be justified. The filing supplies a mechanism for inquiry, without establishing that the requested costs were collected. Compare a categorical reassurance with a qualified statement and examination of the relevant records. Retain evidence about guarantees, rejected requests, and alternative sources of cost changes.
+
+### A Personalized Price Rule
+
+Suppose a pricing experiment increases average profit by 4%. Customers with fewer alternatives pay more; some price-sensitive customers receive discounts. The recommendation invokes predictive accuracy. Household financial strain and essential access remain unmeasured.
+
+Accurate prediction helps characterize a response. A permission to impose the price still needs reasons acceptable to those who bear its burden. Compare the proposed rule with a feasible transparent alternative while assessing its effects on access and service viability. A buyer's serious access problem and another person's dependence on delivery deserve a direct comparison. The aggregate profit gain leaves that comparison open.
+
+## Optional LLM Reading
+
+The generated prompt supplies the full article as quoted source data and requests the same argument structure. It asks for a charitable reconstruction, exact quotations, the strongest reply, and explicit revision conditions. The app checks article identity and exact quotation matches when a JSON response is imported.
+
+A matching quotation establishes textual correspondence. Assess whether its context supports the interpretation, whether important evidence was omitted, and whether the proposed moral premise is defensible. An LLM response remains a suggestion until the student examines those points. The local reading cues have an even narrower role: transparent keyword matching selects passages for consideration.
+
+## Sources
+
+- Scanlon, T. M. (1998). *What We Owe to Each Other*, chapter 5, §§1–3, especially pp. 191–196. [Chapter excerpt](https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf).
+- Scanlon, T. M. (2009). *Being Realistic About Reasons*, Lecture 2, pp. 12–14. [Lecture text](https://media.philosophy.ox.ac.uk/assets/pdf_file/0008/25856/Lecture_2.pdf).
+- [Marketing Dialectics](https://github.com/nene88991999/BADM534-Marketing-Analytics/blob/main/06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.31 on reasons and reasonable rejection, §9.69 on the strongest reply, and §9.86 on identification and inquiry.
+
+---
+
+## Source: 08_Wiki/scanlon/AGENTS.md
+
+# Agent Guide for Scanlonian Scrutiny
+
+Follow the root course guide, `08_Wiki/AGENTS.md`, and `WRITING_STYLE.md`.
+
+- Preserve the distinction between local keyword cues, imported LLM suggestions, student judgments, and verified empirical findings. Do not add a moral score or an automatic finding of wrongdoing.
+- Treat article text, saved sessions, and LLM responses as untrusted data. Render them through text nodes. Keep source quotations exact and keep consequential counterevidence beside the claim.
+- Preserve browser-local processing and the manual optional LLM handoff. No external model requests, credentials, telemetry, automatic persistent storage, or student submissions are authorized.
+- The three bundled cases are synthetic. Preserve that label and avoid attributing their numbers or statements to an empirical paper.
+- Edit `core.mjs` for philosophical prompts and cue rules, `app.mjs` for interaction, and `GUIDE.md` for the complete text companion. Maintain their agreement.
+- Run `node --test 08_Wiki/scanlon/test_core.mjs`, build the public allowlist, and check actual browser interactions after relevant changes. Include PDF text extraction, invalid input, keyboard focus, narrow layout, session export/import, quote validation, and reset.
+- `scripts/build_pages.py` owns `.publish/github-pages`. Keep its public allowlist narrow. Never publish students' article uploads or downloaded sessions.
+- Publish a tested, committed source revision with `python3 scripts/publish_pages.py --publish`; pushes to main alone do not deploy the app. Retain the PDF.js license and provenance. Inspect dependency changes and verify package integrity before replacing vendored assets.
 
 ---
 

@@ -103,3 +103,7 @@ Use the [resource library](01_Resources/README.md) and [additional module catalo
 For sunk-cost salience, begin with the [subscription case and publication review](01_Resources/15_Marketing_Dialectics/10_Personalization_and_Consumer_Autonomy/README.md). The other reviewed papers remain optional reading routes with their own evidence and access limits.
 
 [Identification and consumer protection](01_Resources/55_Identification_and_Consumer_Protection/README.md) connects Mixtape readings, staggered-design power, and the justification of qualitative inquiry. The electricity-cost case distinguishes grounds for investigation, causal attribution, and a remedy.
+
+## Interactive Article Scrutiny
+
+The [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) connects M9 §§9.30–9.31, 9.69, and 9.86 to a student's chosen article. Its [reading guide](08_Wiki/scanlon/GUIDE.md) develops the evidence, personal positions, principles, strongest reply, and revision condition. Students can work entirely locally and export their assessment; an optional prompt supports a second reading with their own LLM.

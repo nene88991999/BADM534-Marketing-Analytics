@@ -1,10 +1,10 @@
 # Interactive HTML Wiki
 
-**Status: a local static HTML pilot is available.** The [electricity measurement lesson](pilot/README.md) combines prediction, calculation, alternative representations, and a reasoned objection. Its [complete text companion](pilot/LESSON.md) preserves the content for students and LLMs. The broader wiki design and GitHub Pages deployment remain pending.
+The [Scanlonian Scrutiny app](scanlon/README.md) applies a structured philosophical reading to an article. Students can paste text, read a PDF locally, compare affected people's objections, and export an assessment. Its [complete text companion](scanlon/GUIDE.md) preserves the reasoning for students and LLMs. The app uses plain HTML, CSS, and JavaScript, with a narrow public-file build and a `gh-pages` publication branch.
 
-Keep the future site's content in the repository so the same material remains readable as Markdown. Preserve stable module IDs, text descriptions of interactive figures, accessible navigation, and links to executable notebooks where needed.
+The [electricity measurement lesson](pilot/README.md) remains a separate local pilot. It combines prediction, calculation, alternative representations, and a reasoned objection. Its [complete text companion](pilot/LESSON.md) remains available. The broader course wiki is still undeveloped.
 
-[Design and hosting notes](../01_Resources/11_GitHub_HTML_and_Interactive_Teaching/Design_Notes/README.md) compare possible approaches. The pilot uses plain HTML, CSS, and JavaScript. No broader site framework or deployment workflow has been selected, and no site is published.
+Keep site content readable as Markdown. Preserve stable module IDs, accessible navigation, text descriptions of interactive figures, and links to executable code. [Design and hosting notes](../01_Resources/11_GitHub_HTML_and_Interactive_Teaching/Design_Notes/README.md) provide additional options. `course.json` records deployment status and the app URL.
 
 ## Clustering Interaction
 

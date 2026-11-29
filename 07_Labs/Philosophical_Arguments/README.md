@@ -169,3 +169,7 @@ A successful argument identifies a consequential omission and supports it. A lis
 ## Consumer Harm and Residual Profit
 
 Read M9 §§9.83.1–9.83.4. Suppose a limited protective response reduces the surplus returns of a few wealthy, diversified shareholders while wages, vendor payments, quantities, and operations remain fixed. Explain the accounting identity and identify the strongest individual objection to protection and to inaction. Defend the priority you assign to serious consumer burdens. Then change one condition so that an employee's livelihood or an essential service is threatened, and explain how the affected person's complaint changes the comparison. Distinguish a request for records, a reversible safeguard, a factual accusation, and a final sanction. Tie the evidentiary problem to inverse power in §6.34 and to heterogeneity adjustment in §6.46.4.
+
+## Apply the Argument to an Article
+
+Use the [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) with a chosen article or a synthetic case. Locate the recommendation, reconstruct its factual and moral premises, and compare objections to its governing principle and a feasible alternative. Explain what ought to follow and what would change that judgment. The [complete guide](../../08_Wiki/scanlon/GUIDE.md) supplies the framework. Export the assessment for discussion. This remains optional, ungraded practice.
