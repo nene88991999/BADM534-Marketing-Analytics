@@ -14,6 +14,21 @@ def esc(s):
     table = {'&': r'\&', '%': r'\%', '#': r'\#', '_': r'\_', '{': r'\{', '}': r'\}', '~': r'\textasciitilde{}'}
     return ''.join(p if p.startswith('$') and p.endswith('$') else ''.join(table.get(c,c) for c in p) for p in parts)
 
+def source_tex(source):
+    """Render source links without exposing Markdown syntax in presenter notes."""
+    def plain(text):
+        parts = re.split(r'((?:https?://|\.\./)[^\s]+)', text)
+        return ''.join(r'\url{'+x+'}' if x.startswith(('http','../')) else esc(x) for x in parts)
+    output = []
+    start = 0
+    for match in re.finditer(r'\[([^\]]+)\]\(([^)]+)\)', source):
+        output.append(plain(source[start:match.start()]))
+        label, target = match.groups()
+        output.append(r'\href{'+target.replace('%', r'\%')+'}{'+esc(label)+'}')
+        start = match.end()
+    output.append(plain(source[start:]))
+    return ''.join(output)
+
 def frame_tex(s):
     kind=s['kind']
     if kind=='art':
@@ -43,9 +58,7 @@ def frame_tex(s):
         else: raise ValueError(kind)
     note = esc(s.get('notes',''))
     if s.get('source'):
-        source = re.split(r'((?:https?://|\.\./)[^\s]+)', s['source'])
-        source = ''.join(r'\url{'+x+'}' if x.startswith(('http','../')) else esc(x) for x in source)
-        note += '\n\n'+source
+        note += '\n\n'+source_tex(s['source'])
     if note: body+='\\note{'+note+'}\n'
     return body+'\\end{frame}\n'
 
@@ -53,6 +66,12 @@ def companion(session):
     lines=['# '+session['title'],'','By Nathan Yang','',f"Session {session['number']:02d}. {session['module']}. 170 minutes.",'',f"[PDF]({session['stem']}.pdf) | [LaTeX]({session['stem']}.tex) | [Session Plan](SESSION_PLAN.md)",'','## Learning Objectives','']
     lines += ['- '+x for x in session['objectives']]
     lines += ['','## Related Materials','']+['- '+x for x in session['links']]
+    if session.get('activity'):
+        a=session['activity']
+        lines += ['',f"[Midpoint activity: {a['title']}]({a['worksheet']})",'', '## Meeting Rhythm','', '| Elapsed Minutes | Slides | Focus |', '| --- | --- | --- |']
+        for block in session['timing']:
+            lo,hi=block['minutes']; first,last=block['slides']
+            lines.append(f"| {lo}–{hi} | {first}–{last} | {block['focus']} |")
     lines+=['','## Slide 1: '+session['title'],'','Marketing Analytics. By Nathan Yang.']
     for n,s in enumerate(session['slides'],2):
         lines+=['',f"## Slide {n}: {s['title']}",'']

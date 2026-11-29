@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=2.8cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (a) at (0,0) {Customer A’s behavior};
+\node[concept] (b) at (7,0) {Customer B’s behavior};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (setting) at (3.5,1.8) {Common circumstances};
+\node[concept] (tie) at (3.5,-1.7) {Selection into a relationship};
+\draw[link] (a) -- node[above,fill=slidepaper,inner sep=2pt,font=\footnotesize]{Possible influence} (b);
+\draw[link] (setting) -- (a);
+\draw[link] (setting) -- (b);
+\draw[link] (tie) -- (a);
+\draw[link] (tie) -- (b);
+\end{tikzpicture}

@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=2.8cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (excerpt) at (0,0) {Source passage};
+\node[concept] (code) at (3.5,0) {Defined code};
+\node[concept] (claim) at (7,0) {Supported claim};
+\node[concept] (context) at (0,-1.7) {Speaker, date, context};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (negative) at (7,-1.7) {Contrary cases};
+\draw[link] (excerpt) -- (code);
+\draw[link] (code) -- (claim);
+\draw[link] (context) -- (code);
+\draw[link] (negative) -- (claim);
+\end{tikzpicture}

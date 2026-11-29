@@ -1,6 +1,6 @@
 # M2. Customer Data, Measurement, and Visualization
 
-A grocery retailer sees larger online baskets and asks whether moving customers to its app will raise sales. The raw comparison combines the shopping channel with who uses it, why they shop, and which trips are observed. A household may order online for a planned weekly restock and visit a store for a forgotten ingredient. Measurement and visualization determine whether the analysis reveals that distinction or conceals it.
+A grocery retailer sees larger online baskets and asks whether moving customers to its app will raise sales. The comparison combines the shopping channel with who uses it, why they shop, and which trips are observed. A household may order online for a weekly restock and visit a store for a forgotten ingredient. Interpreting the basket difference as an app effect would attribute differences in shopping purpose to the channel. Measurement and visualization must preserve the distinctions needed to evaluate the retailer's proposed action.
 
 ## 2.1 Define the Population Before the Metric
 

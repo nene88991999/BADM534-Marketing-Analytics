@@ -8,32 +8,48 @@ Session 10. M6. 170 minutes.
 
 ## Learning Objectives
 
-- Explain identification in difference-in-differences, regression discontinuity, and instrumental variables.
-- Evaluate exposure, support, confounding, and overlap in policy and discount comparisons.
-- Justify comparison groups, controls, project histories, and sample windows.
-- Distinguish grounds for inquiry from evidence of a causal effect or legal violation.
-- Compare detection under staggered adoption and distinguish reasons for inquiry from a causal assertion.
+- Match a causal comparison to its target effect and exposure history.
+- Explain the identifying conditions of DiD, regression discontinuity, and instrumental variables.
+- Evaluate controls, support, staggered timing, and detection power.
+- Distinguish grounds for investigation from a causal assertion or legal finding.
 
 ## Related Materials
 
-- [M6 lecture notes](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
-- [Runnable small examples](../03_Data_and_Code/Lecture_Examples/session_examples.py)
-- [McBroken policy analysis](../03_Data_and_Code/McBroken/README.md)
-- [Ethics and regulation](../06_Lecture_Notes/ETHICS_AND_REGULATION.md)
-- [Earnings-call worked example](../03_Data_and_Code/Earnings_Calls/README.md)
-- [Discount response examples](../03_Data_and_Code/Dose_Response/README.md)
-- [Optional dose-response lab](../07_Labs/Dose_Response/README.md)
-- [Bad Controls and Project Exposure](../01_Resources/44_Bad_Controls_and_Project_Exposure/README.md)
-- [Optional Research-Design Practice](../07_Labs/Bad_Controls/README.md)
-- [Data, Truth, and Norms](../01_Resources/45_Data_Truth_and_Norms/README.md)
-- [Evidence Standards and Optional Practice](../07_Labs/Evidence_Standards/README.md)
-- [Identification, Detection, and Consumer Protection](../01_Resources/55_Identification_and_Consumer_Protection/README.md)
+- [M6. Causal Effects and Marketing Experiments](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
+- [Bad Controls and Project Exposure](../03_Data_and_Code/Bad_Controls/README.md)
+- [Identification, Detection, and Consumer Protection](../03_Data_and_Code/Identification_and_Protection/README.md)
+- [McDonald's Ice-Cream Availability](../03_Data_and_Code/McBroken/README.md)
+- [Discount Response Curves and Marketing Decisions](../03_Data_and_Code/Dose_Response/README.md)
+
+[Midpoint activity: A Control Group Exposed Before Opening](activities/S10.md)
+
+## Meeting Rhythm
+
+| Elapsed Minutes | Slides | Focus |
+| --- | --- | --- |
+| 0–20 | 1–7 | Decision and conceptual comparison |
+| 20–55 | 8–16 | Mechanism and evidence |
+| 55–75 | 17–21 | Interpretation and competing explanations |
+| 75–100 | 22–26 | A Control Group Exposed Before Opening |
+| 100–110 | 27–27 | Break |
+| 110–140 | 28–36 | Application and substantive consequences |
+| 140–170 | 37–45 | Justification, challenge, and decision |
 
 ## Slide 1: Causal Comparisons and Policy Evaluation
 
 Marketing Analytics. By Nathan Yang.
 
-## Slide 2: A Repair-Policy Question
+## Slide 2: Costs Before Completion
+
+![A partly built bridge ends before reaching a village, while residents carry materials toward its foundations.](assets/unfinished_bridge.png)
+
+A partly built bridge ends before reaching a village, while residents carry materials toward its foundations.
+
+Investment can create obligations even when a planned facility never opens. Exposure needs an institutional definition.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
+
+## Slide 3: A Repair-Policy Question
 
 - A policy may change the cost of restoring restaurant availability.
 - A national before-after change also includes common shocks.
@@ -43,7 +59,7 @@ The McBroken setting motivates a causal question. The supplied panel does not by
 
 Source: M6, Section 6.16, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 3: Difference-in-Differences
+## Slide 4: Difference-in-Differences
 
 Subtract the comparison group's change from the treated group's change.
 
@@ -57,7 +73,7 @@ Different starting levels can be compatible with the design. The assumption conc
 
 Source: M6, Section 6.8, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 4: The Counterfactual Trend
+## Slide 5: The Counterfactual Trend
 
 Synthetic outcomes. Treated sales rise 120 to 150 and comparison sales 100 to 110.
 
@@ -69,7 +85,7 @@ The dashed path is an implied counterfactual. A treatment-specific demand shock 
 
 Source: M6, Section 6.8, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 5: Design Checks
+## Slide 6: Design Checks
 
 - Examine pre-treatment outcomes and institutional timing.
 - Consider anticipation, spillovers, and changing composition.
@@ -79,7 +95,7 @@ A nonsignificant pre-trend test does not establish parallel trends. With stagger
 
 Source: M6, Section 6.8, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 6: McBroken and the Comparison Group
+## Slide 7: McBroken and the Comparison Group
 
 A policy-analysis design requires a credible untreated comparison.
 
@@ -91,7 +107,7 @@ The course case retains missing dates and unknown statuses. Those measurement is
 
 Source: M6, Section 6.16, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 7: Fewer Mentions Can Leave Incidence Unchanged
+## Slide 8: Fewer Mentions Can Leave Incidence Unchanged
 
 Observed calls around February 27, 2024; same comparison firms in both windows.
 
@@ -103,7 +119,7 @@ The event is Wendy's dated public clarification of digital-menu intentions. In a
 
 Source: M6, Section 6.18, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 8: A Public Event Does Not Assign Treatment
+## Slide 9: A Public Event Does Not Assign Treatment
 
 - Define the window, event-day exclusion, and observed-call denominator.
 - Compare common firms and alternative window lengths.
@@ -113,7 +129,7 @@ Run event_windows.py for 60-, 90-, and 120-day comparisons with call and firm we
 
 Source: M6, Section 6.18, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 9: Regression Discontinuity
+## Slide 10: Regression Discontinuity
 
 - Eligibility can change at a known score threshold.
 - Nearby units require continuity of other outcome determinants.
@@ -123,7 +139,7 @@ Manipulation of the score and discontinuities in other policies threaten the com
 
 Source: M6, Section 6.9, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 10: Instrumental Variables
+## Slide 11: Instrumental Variables
 
 - The instrument shifts treatment or price.
 - Exclusion restricts its other paths to the outcome.
@@ -133,7 +149,7 @@ Under the appropriate binary-treatment conditions, IV can identify a local effec
 
 Source: M6, Section 6.9, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 11: Recommendation Logs Select Exposure
+## Slide 12: Recommendation Logs Select Exposure
 
 - Frequent buyers may usually see product A.
 - Occasional buyers may usually see product B.
@@ -143,7 +159,7 @@ A logged outcome is observed after a selected display. A policy comparison must 
 
 Source: M6, Section 6.7.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 12: Exposure Adjustment Reverses the Ranking
+## Slide 13: Exposure Adjustment Reverses the Ranking
 
 Synthetic randomized logging within frequent and occasional buyer groups.
 
@@ -155,7 +171,7 @@ The constructed logging design gives A probability 0.90 for frequent buyers and 
 
 Source: M6, Section 6.7.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 13: Inverse-Propensity Policy Value
+## Slide 14: Inverse-Propensity Policy Value
 
 Weight each observed outcome by target-policy probability over logging probability.
 
@@ -168,25 +184,6 @@ The denominator counts every eligible logged opportunity.
 Identification requires the relevant exchangeability condition and positive logging support wherever the target policy acts. A randomized logging policy can supply known assignment probabilities.
 
 Source: M6, Section 6.7.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
-
-## Slide 14: A Common-Population Calculation
-
-Synthetic clicks and logging probabilities identify the two policy values.
-
-```python
-n = 1000
-value_a = (270 / 0.90 + 10 / 0.10) / n
-value_b = (25 / 0.10 + 180 / 0.90) / n
-raw_a = 280 / 500
-raw_b = 205 / 500
-assert (value_a, value_b) == (0.40, 0.45)
-```
-
-The raw ranking and policy-value ranking disagree.
-
-An independent check averages the two group-specific response rates under equal population weights. The small-probability cells receive large weights and contribute substantial uncertainty.
-
-Source: M6, Section 6.7.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
 ## Slide 15: Support and Weight Concentration
 
@@ -251,7 +248,91 @@ Each sample has 2,400 customers. RMSE equally weights the 29 doses from 6 to 34,
 
 Source: ../03_Data_and_Code/Dose_Response/README.md; ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 20: Partial Pooling and Store-Level Bias
+## Slide 20: Exposure Can Precede an Opening
+
+Opening status alone can misclassify exposure to infrastructure costs.
+
+**Figure description:** Utility investment precedes either opening or cancellation. Both branches can reach a cost-allocation decision.
+
+[Editable TikZ](figures/S10_timing.tex)
+
+An opening-based design requires an account of earlier investment, anticipated demand, cancellation, and who bears sunk costs. This is a possible institutional pathway, not proof that every cancelled project raises residential bills. Contract, tariff, and billing evidence determine its relevance.
+
+Source: Marketing Analytics Lecture Notes, corresponding module.
+
+## Slide 21: A Comparison Group Must Match the Question
+
+Each proposed control group needs an exposure argument.
+
+**Figure description:** Three common comparison labels are paired with mechanisms that can invalidate an assumed lack of exposure.
+
+[Editable TikZ](figures/S10_targets.tex)
+
+A control label does not establish a clean counterfactual. Check economic exposure before choosing a convenient dataset and period. The effect of opening, the effect of project announcement, and the effect of utility investment are distinct estimands.
+
+Source: Marketing Analytics Lecture Notes, corresponding module.
+
+## Slide 22: A Control Group Exposed Before Opening
+
+- A study dates treatment at a facility’s opening. Utilities can invest earlier, and some planned facilities never open. The proposed controls include places with cancelled projects.
+- Would you retain this comparison group? Specify the project history you would investigate.
+- Discuss in a small group and give one reason for your initial judgment.
+
+A study dates treatment at a facility’s opening. Utilities can invest earlier, and some planned facilities never open. The proposed controls include places with cancelled projects.
+
+Source: [Midpoint activity](activities/S10.md). [M6 lecture notes](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
+
+## Slide 23: Evidence for the Comparison
+
+- Announcement, commitment, investment, and opening are different events.
+- A cancelled project can leave sunk infrastructure costs.
+- The party responsible for those costs depends on institutions.
+
+Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+
+Source: [Midpoint activity](activities/S10.md). [M6 lecture notes](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
+
+## Slide 24: A Defensible Group Response
+
+- Define the economic exposure relevant to the household question.
+- Draw the timeline for opened and cancelled projects.
+- Specify which records are needed to evaluate the controls.
+
+Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+Source: [Midpoint activity](activities/S10.md). [M6 lecture notes](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
+
+## Slide 25: The Strongest Challenge
+
+- Could households in a control area share the utility’s costs?
+- What if the investment was protected by a customer guarantee?
+- How does the recent observation window affect the target?
+
+Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+Source: [Midpoint activity](activities/S10.md). [M6 lecture notes](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
+
+## Slide 26: Reasons for the Revised Decision
+
+- Choose the estimand before the convenient time window.
+- Evaluate exposure at the relevant utility and customer level.
+- Keep announcement effects, opening effects, and cost allocation distinct.
+
+A comparison is defensible through an institutional argument. The possibility of phantom projects motivates checking investment and allocation; it does not prove contamination in every area. Follow the pathway and retain evidence that rules it out.
+
+Source: [Midpoint activity](activities/S10.md). [M6 lecture notes](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
+
+## Slide 27: The People a Comparison Leaves Out
+
+![Travelers pass through a narrow mountain opening while another group waits on a different route.](assets/narrow_pass.png)
+
+Travelers pass through a narrow mountain opening while another group waits on a different route.
+
+A highly selected comparison can answer a narrower question. Describe the excluded people and the grounds for applying the result to them.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
+
+## Slide 28: Partial Pooling and Store-Level Bias
 
 Randomized synthetic discounts. Pooling reduces aggregate error; Store 4 favors its separate estimate.
 
@@ -263,7 +344,7 @@ In one simulated dataset, twenty stores in four regions supply 2,188 observation
 
 Source: ../03_Data_and_Code/Dose_Response/README.md; ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 21: Spillovers Change the Outcome Comparison
+## Slide 29: Spillovers Change the Outcome Comparison
 
 Synthetic store network with effects beyond assigned units.
 
@@ -275,17 +356,7 @@ The chain-wide outcome may change less than the treated-store outcome. Assignmen
 
 Source: M6, Section 6.10, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 22: Coding Exercise: Policy Value
-
-- Reproduce raw rates and inverse-propensity values.
-- Check them using within-group averages.
-- Set one logging probability to zero and explain the missing comparison.
-
-Run session_examples.py in the Lecture Examples folder S10. A correct implementation flags unsupported target actions. Silently dropping the unsupported group changes the target population.
-
-Source: M6, Section 6.11, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
-
-## Slide 23: Information and Exposure
+## Slide 30: Information and Exposure
 
 - A recommendation can draw attention to an item.
 - A personalized endorsement can also change beliefs.
@@ -295,7 +366,7 @@ The MovieLens experiment discussed in the notes distinguishes recommendation and
 
 Source: M6, Section 6.10.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 24: A Policy Value for Whom?
+## Slide 31: A Policy Value for Whom?
 
 - Clicks and sales can rise while customer value falls.
 - A causal estimate concerns the outcome that was actually measured.
@@ -305,7 +376,7 @@ A valid causal effect on conversion does not identify the welfare effect without
 
 Source: ETHICS_AND_REGULATION.md, M6.
 
-## Slide 25: Inclusion and Exclusion Can Both Fail
+## Slide 32: Inclusion and Exclusion Can Both Fail
 
 The treatment-affected covariate must be related to its untreated evolution.
 
@@ -317,7 +388,7 @@ The example is a linear population calculation, not an implementation of the gen
 
 Source: ../01_Resources/44_Bad_Controls_and_Project_Exposure/README.md
 
-## Slide 26: Project Uncertainty Within 2020–2025
+## Slide 33: Project Uncertainty Within 2020–2025
 
 - 2023: an official cancellation follows inadequate community support.
 - 2025: large-load risks and project disruptions receive explicit attention.
@@ -327,7 +398,7 @@ The Cascade Locks announcement documents cancellation, not stranded utility cost
 
 Source: ../01_Resources/44_Bad_Controls_and_Project_Exposure/README.md
 
-## Slide 27: Opening Can Follow Economic Exposure
+## Slide 34: Opening Can Follow Economic Exposure
 
 The baseline and donor population change the comparison.
 
@@ -339,7 +410,7 @@ Measuring from before commitments gives a completed-project increment of 10, fro
 
 Source: ../03_Data_and_Code/Bad_Controls/README.md
 
-## Slide 28: Design the Study Before Selecting the Dataset
+## Slide 35: Research Design and Dataset Selection
 
 - Define the intervention, population, outcome, and horizon.
 - Retain canceled and pending proposals when the question concerns the pipeline.
@@ -349,7 +420,7 @@ Recent operating records may omit the stages that generate the burden of interes
 
 Source: ../01_Resources/44_Bad_Controls_and_Project_Exposure/README.md
 
-## Slide 29: Household Bills Exist; the Causal Link Requires Work
+## Slide 36: Household Bills Exist; the Causal Link Requires Work
 
 - EIA collects supplier billing data and publishes household expenditure microdata.
 - Project histories, cost recovery, offsets, and household records require defensible linkage.
@@ -359,7 +430,7 @@ The claim that actual household costs will never be collected is contradicted by
 
 Source: M6 §6.43. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md; https://www.eia.gov/consumption/residential/faqs.php
 
-## Slide 30: Unresolved Causation and Proportionate Inquiry
+## Slide 37: Unresolved Causation and Proportionate Inquiry
 
 - Project records can establish exposure before a precise bill effect is estimated.
 - Compare the costs of seeking records, limiting exposure, and imposing a remedy.
@@ -369,7 +440,7 @@ Phantom projects could expose comparison utilities to infrastructure costs befor
 
 Source: ../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md
 
-## Slide 31: Identification, Detection, and the Decision to Wait
+## Slide 38: Identification, Detection, and the Decision to Wait
 
 - Identification concerns a causal target under assumptions.
 - Power concerns detection under a specified effect and design.
@@ -379,7 +450,7 @@ A consumer-protection office observes a staggered fee rollout. It must decide wh
 
 Source: M6 §§6.52–6.55. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 32: Precision and the Effect Being Estimated
+## Slide 39: Precision and the Effect Being Estimated
 
 | Synthetic Effect Path | Target | TWFE Mean | Group-Time Mean |
 | --- | --- | --- | --- |
@@ -392,7 +463,7 @@ Three cohorts have 25 markets each and four periods. Early adopts in period 1, L
 
 Source: M6 §§6.52–6.55. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 33: Sparse Comparisons Leave More Harm Undetected
+## Slide 40: Sparse Comparisons Leave More Harm Undetected
 
 Synthetic USD 6 effect: power falls from 70.5% to 30.3% when credible comparison markets fall from 25 to 5.
 
@@ -404,7 +475,7 @@ Each treated cohort retains 25 markets. Only the number of Never markets changes
 
 Source: (Baker et al., 2026, pp. 538–539). https://psantanna.com/files/DiD_JEL.pdf ; complete Python: ../03_Data_and_Code/Identification_and_Protection/README.md
 
-## Slide 34: A Noisy Diagnostic More Often Passes
+## Slide 41: A Noisy Diagnostic More Often Passes
 
 | True Pre-Trend Difference | Standard Error | Probability of Passing |
 | --- | --- | --- |
@@ -417,7 +488,39 @@ The true violation is held fixed. Increasing noise makes an insignificant diagno
 
 Source: (Roth, 2022), §§II–III. https://www.jonathandroth.com/assets/files/roth_pretrends_testing.pdf ; M6 §6.54.
 
-## Slide 35: Causal-Design Discussion
+## Slide 42: Causal Assertion and Protection Require Reasons
+
+A credible concern can justify investigation before a precise causal estimate exists.
+
+**Figure description:** Evidence about a burden leads to two connected judgments: causal assertion and a protective response. Unresolved causal uncertainty enters the comparison of severity, delay, alternatives, and rights. Waiting also allocates consequences.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_identification_and_protection.tex)
+
+An institution can decline to assert a causal effect and still owe a reasonable inquiry. A household’s concern does not become morally relevant only when it fits an event-study design. Separate the threshold for requesting information, the threshold for asserting causation, and the grounds for a remedy. Each action has different burdens. A methodological convention cannot decide which person should bear uncertainty. Decision theory and inductive risk make the consequences of error relevant to the choice; reasonable rejection requires attention to affected persons.
+
+Source: (Manski, 2021; Douglas, 2000; Scanlon, 1998, chapter 5). Reading links: ../01_Resources/55_Identification_and_Consumer_Protection/README.md
+
+## Slide 43: A Methodological Teaching Can Become an Unjustified Rule
+
+- Correlation and causation differ: does that warrant dismissing testimony?
+- Credible comparisons matter: who disappears when support narrows?
+- A local effect has a defined population: whose burden lies outside it?
+
+The first-edition Mixtape teaches distinctions relevant to causal assertions; the extra rules for refusing inquiry require their own premises (Cunningham, 2021, §§1.2–1.3, 9.6, chapters 6–7). Its institutional emphasis and the Remix discussion of efficient imputation also support more informative investigation. The criticism concerns treating a preferred causal design as the exclusive admission requirement for a complaint. Credible records can warrant inquiry while attribution remains unresolved. The full crosswalk connects six teachings to their potential institutional misuse.
+
+Source: First edition: https://mixtape-1ed.netlify.app/ ; Remix §10.12: https://mixtape.scunning.com/10-complex_diff_in_diff ; M9 §9.86. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+
+## Slide 44: An Inquiry Matched to the Unresolved Mechanism
+
+- Trace investment, recovery requests, approval, and billing.
+- Compare contracts and the relevant customer classes.
+- Retain evidence of guarantees and offsets.
+
+An institutional inquiry can proceed while a causal magnitude remains uncertain. The records must distinguish anticipated recovery from approved and collected amounts, and account for arrangements that protect households.
+
+Source: Marketing Analytics Lecture Notes. [M6 lecture notes](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
+
+## Slide 45: Causal-Design Discussion
 
 - What would the treated group have experienced without the policy?
 - Which group or action lacks comparable support?

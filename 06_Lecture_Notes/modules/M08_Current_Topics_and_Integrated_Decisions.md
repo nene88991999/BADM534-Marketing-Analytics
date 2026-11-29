@@ -1,6 +1,6 @@
 # M8. Current Topics and Integrated Marketing Decisions
 
-A marketing team can now generate campaign copy, build a prediction model, and summarize customer feedback within a short working session. The remaining difficulty is deciding whether the resulting system improves a business decision. A recommendation engine can reproduce past exposure, a media model can attribute seasonal demand to advertising, and an AI-generated analysis can calculate an invalid comparison precisely. Evaluating these systems requires a clear account of their information, incentives, assumptions, and consequences.
+A marketing team must decide how to combine recommendations, advertising, and generated content into a customer-facing service. The components can produce plausible outputs while answering the wrong question. A recommendation engine can reproduce past exposure, and a media model can attribute seasonal demand to advertising. An AI-generated calculation can then carry either error into a confident recommendation. Evaluation must connect each component's information and assumptions to the decision, its commercial consequences, and its treatment of customers.
 
 ## 8.1 Recommendation Systems Learn from Selected Exposure
 
@@ -321,7 +321,7 @@ Use the fixed-cohort mHealth review from Section 1.10 as the evidence source. Ju
 | Changed Denominator | Valid Fields | Denominator Mismatch |
 | Causal Health Claim | Valid Fields | Unsupported Interpretation |
 
-The four constructed candidates meet the same structural requirement, but only the supported claim passes the evidence checks. The program evaluates these fixed examples locally, without requesting model responses, so its results describe the checks rather than the performance of an LLM. Those checks cover the declared fields; free-form prose, omitted qualifications, and advice still require substantive review. Naming a field “interpretation” supplies no validation of an unrestricted paragraph.
+The four constructed candidates meet the same structural requirement, but only the supported claim passes the evidence checks. The program evaluates fixed examples locally. Its results establish how the checks handle those cases; no LLM responses are requested or evaluated. Those checks cover the declared fields; free-form prose, omitted qualifications, and advice still require substantive review. Naming a field “interpretation” supplies no validation of an unrestricted paragraph.
 
 ![A generated statement passes through separate checks for structure, numerical evidence, and substantive interpretation before informing a decision.](../figures/M08_evidence_checks.png)
 
@@ -1096,7 +1096,7 @@ All attempts contribute their incurred costs to the numerator, including those t
 
 Consider two hypothetical workflows, each assigned 100 tasks, with analyst time priced at $60 per hour. Set execution charges outside the model API to zero for this illustration. The basic workflow incurs $10 in API charges, 240 review minutes, and 100 correction minutes, ending with 80 valid outputs. The checked workflow incurs $20 in API charges, 150 review minutes, and 30 correction minutes, ending with 95 valid outputs. Total costs are $350 and $200, respectively. Their costs per valid output are $4.375 and approximately $2.105. Under these inputs, greater model spending accompanies lower total cost because analyst effort falls. The figures are invented accounting inputs, separate from the observed mHealth logging counts and any measured AI experiment.
 
-The model comparison in §7.41 would collect these quantities for each assigned run. Actual charges, measured review effort, and correction effort replace the illustrative values. Where costs are missing, retain that status rather than assigning zero. Compare whole configurations after a change: adding a checker can increase computation, change correction behavior, and reduce or increase human review. Which effect dominates depends on the task, checker quality, and available model.
+The model comparison in §7.41 would collect these quantities for each assigned run. Actual charges, measured review effort, and correction effort replace the illustrative values. Retain a missing-cost indicator when the charge or effort is unobserved. Assigning zero would understate the recorded cost. Compare whole configurations after a change: adding a checker can increase computation, change correction behavior, and reduce or increase human review. Which effect dominates depends on the task, checker quality, and available model.
 
 ### 8.26.1 Reproduce the Hypothetical Cost Comparison
 

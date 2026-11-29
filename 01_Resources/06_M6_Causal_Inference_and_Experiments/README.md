@@ -216,7 +216,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   Google's geo-experiment tool (holdback, go-dark and heavy-up designs, multi-treatment) that turns experiment results into priors for Meridian MMM and recommends which channels to test.
   *Use in wiki:* Current-practice example of the 'experiment, then calibrate the MMM' loop. Its Colab notebooks can serve as an instructor demo.
   Tools: meridian-geox
-  *Note:* Source: https://github.com/google/meridian-geox (license not verified). Notebooks: https://developers.google.com/meridian/geox/notebook . Year is when I found the 'now available' announcement; exact release date not verified. Google's older trimmed_match geo library (https://github.com/google/trimmed_match, Apache-2.0, research-only) covers matched-pair geo designs.
+  *Note:* Source: https://github.com/google/meridian-geox; notebooks: https://developers.google.com/meridian/geox/notebook. The license and exact release date require verification. The older trimmed_match repository covers matched-pair geographic designs: https://github.com/google/trimmed_match.
 
 ## Quasi-Experimental Methods in Python
 

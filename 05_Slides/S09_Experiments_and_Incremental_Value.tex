@@ -11,7 +11,7 @@
 \begin{tikzpicture}[remember picture,overlay]
 \node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/experiment_bridges.png}};
 \end{tikzpicture}
-\note{Random assignment balances potential outcomes in expectation. The comparison still requires well-defined outcomes, complete measurement, and an appropriate unit of assignment.
+\note{Assignment supplies a comparison only under the relevant design and exposure conditions.
 
 Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 \end{frame}
@@ -40,6 +40,25 @@ M6, Section 6.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mod
 \note{The average treatment effect concerns the specified eligible population and treatment implementation. The assignment design supplies the comparison needed to estimate the missing counterfactual mean.
 
 M6, Section 6.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}}
+\end{frame}
+\begin{frame}{Assignment and Response Are Different Events}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S09_assignment.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Conditioning on opening discards the original randomized comparison.\par}
+\note{The assignment effect compares everyone assigned across groups. A comparison restricted to openers selects a response that can depend on engagement. Keep the assignment roster intact unless a different estimand and its identifying assumptions are explicit.
+
+Marketing Analytics Lecture Notes, corresponding module.}
 \end{frame}
 \begin{frame}{Selection Creates an Alternative Explanation}
 \usebeamercolor[fg]{normal text}
@@ -145,23 +164,6 @@ M6 §§6.32–6.33. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Ex
 
 M6 §§6.32–6.33. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}}
 \end{frame}
-\begin{frame}[fragile]{The Experiment Calculation}
-\usebeamercolor[fg]{normal text}
-\noindent Reproduce the effect and its contribution implication.
-\begin{lstlisting}
-from math import sqrt
-p1, p0, n = 0.13, 0.10, 1000
-effect = p1 - p0
-se = sqrt(p1*(1-p1)/n + p0*(1-p0)/n)
-interval = (effect - 1.96*se, effect + 1.96*se)
-profit = 40 * effect - 0.50
-assert round(profit, 2) == 0.70
-\end{lstlisting}
-{\small The point estimate is positive while the contribution interval includes losses.\par}
-\note{If treatment changes basket size, returns, or margins, purchase incidence alone no longer gives the contribution effect. Measuring contribution directly can better match the decision.
-
-M6, Section 6.4, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}}
-\end{frame}
 \begin{frame}{Power Begins with the Useful Effect}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -189,7 +191,7 @@ M6, Section 6.5, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mod
 
 M6 §§6.33–6.34. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}}
 \end{frame}
-\begin{frame}{Check the Interpretation Against the Table}
+\begin{frame}{The Table and Its Interpretation}
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
@@ -228,6 +230,25 @@ M6 §6.34. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments
 \note{The joint test has two restrictions and size 5\%. Every point on the boundary gives 80\% power under the fixed Gaussian covariance. Departures inside it have less power. Both outcomes use dollars/MWh; changing units requires transforming the covariance and the interpretation of a direction. The covariance is illustrative and does not reconstruct the unavailable developer-contrast covariance.
 
 M6 §6.34. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}}
+\end{frame}
+\begin{frame}{Statistical Errors Have Human Consequences}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S09_errors.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small The appropriate action depends on consequences and available alternatives.\par}
+\note{A significance level controls a probability under a specified null. It does not determine the relative seriousness of waiting and acting. Identify the people affected, reversibility, and feasible interim responses before choosing an evidentiary threshold.
+
+Marketing Analytics Lecture Notes, corresponding module.}
 \end{frame}
 \begin{frame}{The Consequences of Two Statistical Errors}
 \usebeamercolor[fg]{normal text}
@@ -273,6 +294,79 @@ R=(1-\pi)\alpha C_{FP}+\pi\beta C_{FN}
 \note{Under reversed costs, expected loss is 0.936 for the five-percent rule, 0.243 for the one-percent rule, and 0.097 for the minimum-loss rule. An intervention with severe irreversible consequences can warrant a higher threshold. Opening an inquiry and imposing a severe sanction need different justification. A posterior probability of harm is distinct from a p-value. The complete program checks the analytic optimum against a separate grid. M6 §§6.44–6.45.
 
 \url{../03_Data_and_Code/Evidence_Standards/README.md}}
+\end{frame}
+\begin{frame}{An Experiment That Can Answer the Decision}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A team plans a test of a marketing intervention. It proposes the largest available sample, a conventional significance threshold, and a claim of no harm whenever the null is not rejected.
+\item What result would justify action, and what would justify reassurance?
+\item Discuss in a small group and give one reason for your initial judgment.
+\end{slidebullets}
+\vfill
+\note{A team plans a test of a marketing intervention. It proposes the largest available sample, a conventional significance threshold, and a claim of no harm whenever the null is not rejected.
+
+\href{activities/S09.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}{M6 lecture notes}}
+\end{frame}
+\begin{frame}{Evidence for the Comparison}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item The customer burden has an economically relevant scale.
+\item Repeated observations can share customers or stores.
+\item A near-zero estimate can coexist with substantial uncertainty.
+\end{slidebullets}
+\vfill
+\note{Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+
+\href{activities/S09.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}{M6 lecture notes}}
+\end{frame}
+\begin{frame}{A Defensible Group Response}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Define a meaningful harmful effect before choosing the sample.
+\item Specify assignment, dependence, and the relevant power calculation.
+\item State what result could support a small-harm claim.
+\end{slidebullets}
+\vfill
+\note{Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+\href{activities/S09.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}{M6 lecture notes}}
+\end{frame}
+\begin{frame}{The Strongest Challenge}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Which meaningful harms would often remain undetected?
+\item Does the outcome represent the burden in the public claim?
+\item Would interim protection require the same evidence as a final causal finding?
+\end{slidebullets}
+\vfill
+\note{Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+\href{activities/S09.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}{M6 lecture notes}}
+\end{frame}
+\begin{frame}{Reasons for the Revised Decision}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A power calculation asks about detection under specified alternatives.
+\item Nonrejection supplies no general bound on harm.
+\item A reassurance claim needs an appropriate outcome and a meaningful bound.
+\end{slidebullets}
+\vfill
+\note{Prospective or inverse-power reasoning makes the effect size and probability of detection explicit (Andrews, 1989). The electricity example illustrates why weak evidence can leave important harm unexcluded. The result supports an assessment of the assurance’s warrant, not an automatic estimate of the true harm.
+
+\href{activities/S09.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}{M6 lecture notes}}
+\end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/missed_storm.png}};
+\end{tikzpicture}
+\note{A quiet indicator can miss a consequential change. Detection depends on the indicator, noise, and the size of the change.
+
+Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 \end{frame}
 \begin{frame}{A Cancelled Project Can Affect the Control Group}
 \usebeamercolor[fg]{normal text}
@@ -346,83 +440,6 @@ M6, Section 6.15, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mo
 \note{These are power-planning implications of observed historical variances, not a realized intervention effect. The future population, outcome process, and assignment need to match the planning conditions.
 
 M6, Section 6.15, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}}
-\end{frame}
-\begin{frame}{Model and Library Contributions}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M06_ai_factorial.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Synthetic counts: 100 assigned tasks per condition; common rubric and resource limits.\par}
-\note{The interaction is ten percentage points. Moving from the initial condition to the newer model with the library improves the imposed rate by twenty-five points. Independent assignments, valid reference outcomes, and fresh tasks would be required for an empirical causal comparison. These counts are constructed, with unfinished tasks counted as failures.
-
-Marketing Analytics Lecture Notes, M6 §6.19.}
-\end{frame}
-\begin{frame}[fragile]{An Interaction Calculation}
-\usebeamercolor[fg]{normal text}
-\noindent The four rates are imposed teaching inputs.
-\begin{lstlisting}
-q00, q01, q10, q11 = 0.60, 0.70, 0.65, 0.85
-model_alone = q10 - q00
-library_after_model = q11 - q10
-interaction = (q11-q10) - (q01-q00)
-assert round(interaction, 2) == 0.10
-assert round(model_alone + library_after_model, 2) == 0.25
-\end{lstlisting}
-{\small A joint gain does not uniquely allocate the interaction to either component.\par}
-\note{Run factorial.py to reproduce both paths to the joint change using exact rational arithmetic. Randomize at the team or project level when outputs share personnel, prompts, or helper code. Record actual cost alongside pass rates and resource ceilings.
-
-M6 §6.19. \url{../03_Data_and_Code/AI_Workflows/factorial.py}}
-\end{frame}
-\begin{frame}{A Fixed Model and Four Workflows}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Cross explicit information with independent development feedback.
-\item Reset each run and randomize cell order within repetitions.
-\item Freeze the program before evaluating August.
-\item Count failed and missing outputs among assigned attempts.
-\end{slidebullets}
-\vfill
-\note{M6 §6.29 defines q\_cf as the probability of a valid output for a fixed task and model configuration. The interaction is (q11-q01)-(q10-q00). Its sign describes complementarity for that outcome. Repeated runs on one task measure conditional variation; generalization requires additional task families. A trace suggests a diagnosis, while a controlled intervention identifies the effect of a component.
-
-(Li et al., 2026, §§8–9). Original course applications: \url{../01_Resources/35_Agent_Workflow_Evaluation/README.md} \url{../03_Data_and_Code/Agent_Workflows/README.md}}
-\end{frame}
-\begin{frame}{Prompt Gains Depend on the Outcome Scale}
-\usebeamercolor[fg]{normal text}
-\vfill
-\centering
-{\small\begin{tabular}{lrr}
-\toprule
-Workflow & Gain (pp) & Baseline Failures Removed \\
-\midrule
-Chatbot & 4.42 & 23.86\% \\
-Self-Repair & 1.78 & 23.40\% \\
-Agent & 0.79 & 26.15\% \\
-\bottomrule
-\end{tabular}}
-\par\medskip
-One example versus none; 7,200 runs per prompt-by-workflow cell.
-\vfill
-\note{The no-example success rates are 81.49\%, 92.40\%, and 96.97\%, leaving different amounts of failure available to reduce. Dividing the success gain by one minus the no-example success rate measures the fraction of remaining failures removed. On the additive scale, the agent-minus-chatbot interaction is -3.625 percentage points, yet a smaller gain near perfect success can remove the same fraction of failures. The scale therefore belongs in the estimand, and shared tasks and datasets determine the uncertainty unit. M1 §1.19 reconstructs the aggregates; M6 §6.31 develops the comparison.
-
-(Galiani et al., 2026). \url{../01_Resources/40_Econometric_Coding_Workflows/README.md}}
-\end{frame}
-\begin{frame}{Coding Exercise: An Experiment Plan}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Compute the factorial contrasts alongside the email effect.
-\item Change contribution, delivery cost, and the target effect.
-\item Specify an mHealth recommendation assignment with a fixed user denominator.
-\end{slidebullets}
-\vfill
-\note{Run session\_examples.py in the Lecture Examples folder S09. The mHealth experiment-planning scripts use historical variation and an explicitly simulated zero-effect assignment. Their output must remain labeled as planning and simulation. The AI\_Workflows folder supplies complete standard-library calculations with synthetic inputs.
-
-M6, Section 6.13, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}}
 \end{frame}
 \begin{frame}{Interference and Assignment Units}
 \usebeamercolor[fg]{normal text}
@@ -515,32 +532,6 @@ ETHICS\_AND\_REGULATION.md, M6.}
 
 \url{https://doi.org/10.1177/00222437231180494}}
 \end{frame}
-\begin{frame}{From Experiments to Generative Decisions}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Within-campaign comparisons can supervise a model that proposes new messages.
-\item The learned ranking inherits the outcome used to define success.
-\item Evaluate new proposals in their deployment setting.
-\end{slidebullets}
-\vfill
-\note{Historical experimental comparisons train a language-model improver (Angelopoulos et al., 2026). The causal interpretation is tied to the randomized comparison and measured outcome. Transfer to new content requires new evidence.
-
-\url{https://leekevin.io/caLM.pdf}}
-\end{frame}
-\begin{frame}{Human Review and Customer Evidence}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Check factual claims and consequential terms before deployment.
-\item Record customer understanding and the ability to refuse.
-\item A robust commercial payoff still requires a justified objective.
-\end{slidebullets}
-\vfill
-\note{The Causal Alignment approach (Angelopoulos et al., 2026) includes human selection and acceptability checks. Their existence is material to a fair critique; their coverage remains a substantive question. Robust decision rules address a changed deployment distribution for a selected payoff (Farrell et al., 2026).
-
-\url{https://leekevin.io/caLM.pdf} \url{https://arxiv.org/abs/2609.07633}}
-\end{frame}
 \begin{frame}{Correct Estimation and Unequal Exposure}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -606,52 +597,6 @@ M6 §6.38. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments
 
 M6 §6.38. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}}
 \end{frame}
-\begin{frame}{A Criticism Also Needs Evidence}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Nonrejection leaves a meaningful effect possible.
-\item It does not identify the realized effect.
-\item A possible contaminated control needs a documented exposure history.
-\item State what would strengthen or reverse the criticism.
-\end{slidebullets}
-\vfill
-\note{Apply the same reasoning to the electricity case. Low sensitivity does not prove harm or uniquely explain a nonsignificant estimate. A cancelled-project construction motivates checking actual donor exposure; it does not establish that exposure. Preserve the source outcome, positive findings, and qualifications. The claim should be narrowed to what the evidence supports, and material uncertainty should remain visible.
-
-M6 §6.38. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md} M9 §9.40.4. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Identify the Effects of Each Learning Feature}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M06_learning_factorial.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Original synthetic population means; equal allocation and a common assessment.\par}
-\note{The package changes two features simultaneously and gains 17 points. Alternative off-diagonal means of 77 for questions only and 60 for formats only preserve the same package gain while assigning it entirely to questions. The four-cell design distinguishes these accounts. None of these means is a measured course outcome.
-
-M6 §6.39. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}}
-\end{frame}
-\begin{frame}{Define Learning Before Evaluating the Tool}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Separate immediate comprehension, delayed retention, and transfer.
-\item Treat study time and selected formats as possible responses to assignment.
-\item Specify a common assessment, meaningful improvement, and uncertainty.
-\end{slidebullets}
-\vfill
-\note{The published trial randomizes a learning package. A total-effect comparison allows the package to change how students use the permitted study time. Conditioning afterward on time or selected formats can change the estimand and create selection. A fixed-duration effect needs a design or identifying assumptions for that question. A pleasant experience and a supported objection remain distinct outcomes.
-
-M6, Section 6.39, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}}
-\end{frame}
 \begin{frame}{Which Null Supports Reassurance?}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -681,39 +626,6 @@ M6, Section 6.39, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mo
 \par\medskip
 {\small Fixed Gaussian SE: USD 1.059/MWh; 5\% tests; illustrative margin USD 2/MWh.\par}
 \note{Both regions use the same fixed reported uncertainty. The zero-null test detects values far enough from zero. Evidence excluding an increase of two dollars per MWh instead requires a sufficiently low estimate. The point estimate of 1.749 satisfies neither rejection condition. This distinguishes tests of different hypotheses without changing the data. The reference exposure is 100 times 456/6804, a ratio of reported means. M6 §§6.47–6.49.
-
-\url{../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md}}
-\end{frame}
-\begin{frame}{The Displayed Residential Increases Remain Unexcluded}
-\usebeamercolor[fg]{normal text}
-\vfill
-\centering
-{\small\begin{tabular}{lrrr}
-\toprule
-Margin & Power vs. Zero & Margin p & Folded p \\
-\midrule
-USD 1/MWh & 15.7\% & 0.760 & 0.756 \\
-USD 2/MWh & 47.2\% & 0.406 & 0.406 \\
-USD 3/MWh & 80.9\% & 0.119 & 0.119 \\
-\bottomrule
-\end{tabular}}
-\par\medskip
-Estimate USD 1.749/MWh; one-sided 95\% upper bound USD 3.491/MWh.
-\vfill
-\note{The 41-treated-utility, 627-observation residential specification reports 0.261 with clustered SE 0.158 per exposure percentage point (Rana et al., 2026, Table 2, column 4, p. 23). Scale both by the 6.702-point reference exposure. Power is evaluated at each specified alternative; it is not observed power at the fitted effect. The positive-margin test, TOST, and scalar folded-normal equivalence test all fail at these illustrative margins. TOST p-values equal the displayed margin p-values. The last row shows why more than 80\% power does not turn a realized nonrejection into evidence excluding the alternative. Fixed-Gaussian approximations and selected margins constrain the conclusion. M6 §6.49.
-
-\url{../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md}}
-\end{frame}
-\begin{frame}{Newer Methods Require the Actual Design}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Panel power needs timing, covariance, assignment, and a specified effect.
-\item Pre-trend equivalence needs joint estimates and their covariance.
-\item Synthetic-control uncertainty needs the donor panel and prediction target.
-\end{slidebullets}
-\vfill
-\note{Serial-correlation power (Burlig et al., 2020), staggered timing (Schochet, 2022), pre-trend testing and sensitivity (Roth, 2022; Rambachan and Roth, 2023; Dette and Schumann, 2024), and synthetic-control uncertainty (Cattaneo et al., 2021, 2025a, 2025b) require different inputs. These full-design procedures have not been run on the source study. The scalar folded-normal calculation adapts an established test discussed in the modern equivalence framework. An imposed bias bound of zero, 0.5, or one USD/MWh raises the residential upper limit to 3.491, 3.991, or 4.491; it does not estimate actual bias. Canceled-project exposure motivates institutional evidence about donors rather than a chosen standard-error multiplier. M6 §§6.48–6.50.
 
 \url{../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md}}
 \end{frame}

@@ -1,6 +1,6 @@
 # M1. Marketing Decisions, Data, and AI-Assisted Python
 
-A retailer must decide which customers should receive a coupon, how much inventory to place in each store, and which product descriptions should appear online. The information needed depends on the action: a forecast of next week's purchases can inform inventory, while a comparison of purchases with and without a coupon can inform targeting. A summary of product complaints serves another purpose by identifying service problems that may require a change in fulfillment or product descriptions. An analysis becomes useful when its output corresponds to a decision the manager can actually change.
+A retailer must decide which customers should receive a coupon, how much inventory to place in each store, and which product descriptions should appear online. Each action requires a different comparison. A forecast of next week's purchases informs inventory; purchases with and without a coupon inform targeting. Complaints can identify problems in fulfillment or product descriptions that require a service response. The analytical question follows from the decision and the information needed to change it.
 
 A managerial objective also requires justification. Before optimizing a response, identify who selected the end, whose choices the action changes, and what reasons could justify it to affected people. An accurate forecast or efficient algorithm can advance an end the firm ought to reject. The distinction between phenomena and noumena (Kant, 1781/1787), developed in §9.41, limits the claim that an empirical representation exhausts the person represented. Practical judgments about ends, authority, and obligations require their own arguments.
 
@@ -38,7 +38,7 @@ Joining data can change the population or its weights. A many-to-one join from o
 
 ![A duplicate customer key multiplies transactions in a join.](../figures/M01_join_multiplication.png)
 
-For a single $40 order, a customer lookup with two matching records produces two joined rows and an apparent $80 total. This error arises from the structure of the tables. Increasing the sophistication of the subsequent model cannot repair it.
+For a single $40 order, a customer lookup with two matching records produces two joined rows and an apparent $80 total. The duplicated key changes the sales measure before estimation begins. Correct the join and reconcile the total before fitting a model.
 
 ## 1.3 Python Objects and Reproducible Calculations
 

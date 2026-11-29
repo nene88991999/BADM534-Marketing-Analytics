@@ -19,7 +19,7 @@ The optional `collect.py --download` command retrieves the fixed public source l
 
 ## Code Before Comparing
 
-Two readers independently fill copies of `data/reviewer_template.csv` after reading the relevant source contexts. Preserve both records before discussion. Identify which disagreements concern the definition, the unit of text, or substantive interpretation; revise the codebook and revisit affected claims. If working alone, record that status and compare alternative readings without calling them independent coding. O'Connor and Joffe (2020) support deliberation about coding consistency; Braun and Clarke (2021) explain why this is not a universal requirement for every qualitative approach.
+Two readers independently fill copies of `data/reviewer_template.csv` after reading the relevant source contexts. Preserve both records before discussion. Identify which disagreements concern the definition, the unit of text, or substantive interpretation; revise the codebook and revisit affected claims. If working alone, record that status and compare alternative readings without calling them independent coding. Deliberation about coding consistency can clarify a structured comparison (O'Connor and Joffe, 2020). Its role depends on the qualitative approach and its account of interpretation (Braun and Clarke, 2021).
 
 Build a comparison matrix with sources as rows and recovery, allocation, timing, and offsets as columns. Keep subsidiary and customer-class differences visible. This adapts the within-case and between-case comparisons of Gale et al. (2013). Explain why the Evergy call and release constitute one corporate source family and why a transcript mirror adds no independent observation.
 

@@ -15,27 +15,40 @@ Session 02. M2. 170 minutes.
 
 ## Related Materials
 
-- [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
-- [Runnable small examples](../03_Data_and_Code/Lecture_Examples/session_examples.py)
-- [mHealth assessment](../03_Data_and_Code/mHealth/recurring_examples/README.md)
-- [McBroken data and code](../03_Data_and_Code/McBroken/README.md)
-- [Ethics and regulation](../06_Lecture_Notes/ETHICS_AND_REGULATION.md)
-- [Earnings-call worked example](../03_Data_and_Code/Earnings_Calls/README.md)
-- [Cancellation Evidence: Data, Code, and Definitions](../03_Data_and_Code/Ontology_and_Evidence/README.md)
-- [Digital Usage and Customer Access](../03_Data_and_Code/Digital_Usage/README.md)
-- ../07_Labs/AI_Augmented_Learning/README.md
-- [Data, Truth, and Norms](../01_Resources/45_Data_Truth_and_Norms/README.md)
-- [Evidence Standards and Optional Practice](../07_Labs/Evidence_Standards/README.md)
-- [Artifact and NDA practice](../07_Labs/Data_Truth_and_Norms/README.md)
-- [Research-integrity code and data](../03_Data_and_Code/Research_Integrity/README.md)
-- [Evidence, Claims, and Decisions](../03_Data_and_Code/Evidence_Governance/README.md)
-- [Evidence and Correction: Optional Practice](../07_Labs/Evidence_Governance/README.md)
+- [M2. Customer Data, Measurement, and Visualization](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+- [Cancellation Records and Customer Evidence](../03_Data_and_Code/Ontology_and_Evidence/README.md)
+- [Data Production and Access](../03_Data_and_Code/Data_Production/README.md)
+- [Earnings Calls: Pricing Communication](../03_Data_and_Code/Earnings_Calls/README.md)
+
+[Midpoint activity: A Cancellation Rate with an Honest Denominator](activities/S02.md)
+
+## Meeting Rhythm
+
+| Elapsed Minutes | Slides | Focus |
+| --- | --- | --- |
+| 0–20 | 1–7 | Decision and conceptual comparison |
+| 20–55 | 8–16 | Mechanism and evidence |
+| 55–75 | 17–21 | Interpretation and competing explanations |
+| 75–100 | 22–26 | A Cancellation Rate with an Honest Denominator |
+| 100–110 | 27–27 | Break |
+| 110–140 | 28–36 | Application and substantive consequences |
+| 140–170 | 37–45 | Justification, challenge, and decision |
 
 ## Slide 1: Customer Data and Measurement
 
 Marketing Analytics. By Nathan Yang.
 
-## Slide 2: A Customer-Activity Decision
+## Slide 2: What Reaches the Record?
+
+![A fisher records a selected catch while smaller fish remain in the river.](assets/observation_net.png)
+
+A fisher records a selected catch while smaller fish remain in the river.
+
+The recorded sample depends on the collection process. The analogy concerns selection, not the numerical size of any bias.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
+
+## Slide 3: A Customer-Activity Decision
 
 - An mHealth manager wants to understand reduced recorded use.
 - The comparison follows the same eligible customers over time.
@@ -45,7 +58,7 @@ Logging is an observable app behavior. Complete dietary consumption and health o
 
 Source: M2, Section 2.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 3: A Customer Table
+## Slide 4: A Customer Table
 
 - Begin with the eligible-customer roster.
 - Aggregate events to the customer-period level.
@@ -56,7 +69,7 @@ Starting from events omits customers with no observed events. Filling a missing 
 
 Source: M2, Section 2.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 4: Two Activity Measures
+## Slide 5: Two Activity Measures
 
 Let $D_i$ be observed logging days and $T$ the calendar days in a common window.
 
@@ -70,7 +83,7 @@ The mean describes recorded use per available calendar day. Averaging only custo
 
 Source: M2, Section 2.10, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 5: Conditional and Fixed Denominators
+## Slide 6: Conditional and Fixed Denominators
 
 mHealth activity depends on who remains in the denominator.
 
@@ -82,7 +95,19 @@ The fixed cohort supports a comparison of changes in recorded use for the same c
 
 Source: M2, Section 2.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 6: Repeated Totals
+## Slide 7: Zero and Missing Describe Different States
+
+The observation process determines whether a zero is defensible.
+
+**Figure description:** An eligible account branches into an observed window with no event, an observed event, and an unobserved window. The last branch has an orange border.
+
+[Editable TikZ](figures/S02_states.tex)
+
+A missing record supports a zero only when the recording system covers the relevant period and would record the event. Failed collection and genuine inactivity can otherwise become indistinguishable. Preserve observation flags before aggregation.
+
+Source: Marketing Analytics Lecture Notes, corresponding module.
+
+## Slide 8: Repeated Totals
 
 - An item row can contain a copied daily total.
 - Five copies of 1,132.79 sum to 5,663.95.
@@ -92,7 +117,7 @@ The five-fold inflation follows from repeated measurement fields, not a nutritio
 
 Source: M1, Section 1.8, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 7: Structural Errors and Review Flags
+## Slide 9: Structural Errors and Review Flags
 
 - A duplicate daily key violates a one-row-per-day contract.
 - Equal item descriptions can represent repeated servings.
@@ -102,26 +127,7 @@ Timestamp and meal identifiers are absent from the selected equality fields in t
 
 Source: M1, Section 1.8.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 8: A Fixed Customer Denominator
-
-Synthetic counts follow all four eligible customers.
-
-```python
-days = {'A': 20, 'B': 10, 'C': 0, 'D': 0}
-fixed = sum(days.values()) / (4 * 30)
-active = [x for x in days.values() if x > 0]
-conditional = sum(active) / (len(active) * 30)
-assert round(fixed, 4) == 0.25
-assert round(conditional, 4) == 0.50
-```
-
-The fixed-roster rate is 25%. The active-user rate is 50%.
-
-Suppose the same observed days are divided first by 120 potential customer-days and then by 60. The smaller denominator doubles the measured rate without changing recorded activity.
-
-Source: M2, Section 2.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
-
-## Slide 9: Cohorts and Customer Age
+## Slide 10: Cohorts and Customer Age
 
 - Group customers by a defined entry period.
 - Compare the same time since entry.
@@ -131,7 +137,7 @@ A recent cohort has no twelve-month outcome yet. Treating that cell as zero crea
 
 Source: M2, Section 2.4, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 10: Retention Has a Triangular Support
+## Slide 11: Retention Has a Triangular Support
 
 Synthetic cohort structure. Blank cells have no elapsed follow-up.
 
@@ -143,7 +149,7 @@ Calendar time, tenure, and acquisition cohort are different dimensions. A compar
 
 Source: M2, Section 2.4, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 11: McBroken as a Measurement Case
+## Slide 12: McBroken as a Measurement Case
 
 - The records describe ice-cream ordering availability.
 - A missing snapshot has an unknown status.
@@ -153,7 +159,7 @@ Order unavailability can reflect conditions besides a verified mechanical breakd
 
 Source: M2, Section 2.16, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 12: Coverage Changes the Percentage
+## Slide 13: Coverage Changes the Percentage
 
 McBroken comparisons preserve the observed-store denominator.
 
@@ -165,7 +171,7 @@ A change in the set of included restaurants can change the national share withou
 
 Source: M2, Section 2.16.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 13: Identity Across Files
+## Slide 14: Identity Across Files
 
 - A restaurant address is a candidate key that requires checks.
 - Standardizing spelling can repair formatting differences.
@@ -175,7 +181,7 @@ Track duplicates before and after normalization. Location identity and status me
 
 Source: M2, Section 2.16.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 14: Cancellation Evidence and the Review Queue
+## Slide 15: Cancellation Evidence and the Review Queue
 
 The available records support classification, checks, and a bounded service decision.
 
@@ -187,34 +193,18 @@ The synthetic January 31 cutoff excludes a later confirmation. Keep raw rows, ac
 
 Source: M1 §1.16 and M2 §2.25. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 15: Which Cancellation Share?
+## Slide 16: Which Cancellation Share?
 
 | Evidence or Rule | Count | Denominator |
 | --- | --- | --- |
 | Accepted unique events | 4 | 8 raw rows |
 | Recorded cancellations | 1 | 4 subscriptions |
 | Requests counted as completion | 2 | 4 subscriptions |
-| Request needing review | r1 | 2 valid requests |
+| Request needing review | 1 | 2 valid requests |
 
 Synthetic January 31 report: the definition changes 25% to 50%.
 
 The four omitted rows are one extra duplicate, one missing timestamp, one confirmation after the cutoff, and one confirmation before its request. The accepted cancellation belongs to s2. Request r1 for s1 remains unresolved in the available evidence. The active observation for s3 is dated; s4 is unknown. Absence of accepted evidence does not establish failure outside the file.
-
-Source: M1 §1.16 and M2 §2.25. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
-
-## Slide 16: Preserve the Reason for Review
-
-From accepted requests and confirmations at the same cutoff:
-
-```python
-completed = {event["request_id"] for event in confirmations}
-queue = sorted(set(requests) - completed)
-assert queue == ["r1"]
-```
-
-Compare the queue with raw records and every exclusion reason.
-
-This short snippet follows validation in the complete assess_cancellations.py program. Run the full example from its folder README. Moving the cutoff to February 2 admits the later confirmation and clears the queue. Keep the original report tied to its original cutoff. The query finds absent confirmations in the supplied records, with no general completeness assumption.
 
 Source: M1 §1.16 and M2 §2.25. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
@@ -240,17 +230,7 @@ Start with the call table and aggregate match occurrences before joining. The co
 
 Source: M2, Section 2.19, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 19: Coding Exercise: A Data Assessment
-
-- Construct a roster-first activity or call table.
-- Separate observed zeros, missing text, and unmatched keys.
-- Reconcile the full and match-selected call denominators.
-
-Run assessment.py in ../03_Data_and_Code/Earnings_Calls. Verify 112/2,325 and 112/445; explain why Winmark has an unknown rate and observed no-match firms have zero rates. The customer aggregation exercise supplies a second application of the same roster-first principle.
-
-Source: M2, Section 2.10, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
-
-## Slide 20: AI Review of a Parser
+## Slide 19: AI Review of a Parser
 
 - Supply the allowed statuses and a tiny labeled example.
 - Require an explicit unknown category for new statuses.
@@ -260,7 +240,7 @@ A program that treats every unrecognized status as available can create artifici
 
 Source: M2, Section 2.16.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 21: A Data Dictionary for Decisions
+## Slide 20: A Data Dictionary for Decisions
 
 - State the unit, key, timing, and units of each variable.
 - Record source versions and transformation rules.
@@ -270,7 +250,7 @@ A reader should be able to trace a plotted rate to its numerator and denominator
 
 Source: M2, Section 2.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 22: Privacy and Collection Choices
+## Slide 21: Privacy and Collection Choices
 
 - Collect the fields needed for the stated decision.
 - Retain source permissions and deletion or retention conditions.
@@ -280,7 +260,67 @@ Combining datasets can change what can be inferred even when each file omits nam
 
 Source: ETHICS_AND_REGULATION.md, M2.
 
-## Slide 23: Application Activity and Customer Needs
+## Slide 22: A Cancellation Rate with an Honest Denominator
+
+- A subscription manager wants to report successful cancellation. The file contains requests, completed actions, pending requests, and accounts whose observation window is incomplete.
+- Which accounts belong in the cancellation-rate denominator, and which outcomes remain unknown?
+- Discuss in a small group and give one reason for your initial judgment.
+
+A subscription manager wants to report successful cancellation. The file contains requests, completed actions, pending requests, and accounts whose observation window is incomplete.
+
+Source: [Midpoint activity](activities/S02.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 23: Evidence for the Comparison
+
+- A request date differs from a completed cancellation date.
+- Pending status is observed uncertainty.
+- An incomplete window supplies no completed outcome.
+
+Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+
+Source: [Midpoint activity](activities/S02.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 24: A Defensible Group Response
+
+- Define the event and eligible starting population.
+- Specify how pending and incomplete cases enter the report.
+- Write a claim supported by the proposed rate.
+
+Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+Source: [Midpoint activity](activities/S02.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 25: The Strongest Challenge
+
+- What happens if pending requests are dropped?
+- Could processing delays differ by customer group?
+- Which additional record would resolve the ambiguity?
+
+Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+Source: [Midpoint activity](activities/S02.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 26: Reasons for the Revised Decision
+
+- Keep the request roster and observation window explicit.
+- Report unresolved cases alongside completed outcomes.
+- A completion rate alone leaves the burden of delay unresolved.
+
+The denominator determines whose experience counts. Pending requests require follow-up or a clearly defined observation horizon. The report should separate operational completion from customers’ time, continued payments, and ability to leave.
+
+Source: [Midpoint activity](activities/S02.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 27: Who Can Examine the Record?
+
+![An archive keeper receives a household ledger through an open window beside a closed shutter.](assets/archive_windows.png)
+
+An archive keeper receives a household ledger through an open window beside a closed shutter.
+
+Access determines who can inspect a record and challenge the public claim based on it.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
+
+## Slide 28: Application Activity and Customer Needs
 
 Geographic application use and individual service outcomes have different observation units.
 
@@ -292,7 +332,7 @@ A retailer deciding between digital and assisted service needs evidence about re
 
 Source: (Pereira et al., 2026); original course calculations. ../01_Resources/38_Digital_Usage_and_Inclusion/README.md
 
-## Slide 24: Reproduce the Published Calculation
+## Slide 29: A Reproducible Published Calculation
 
 - Equation S1 gives MCI 6.4765 for illustrative device 1.
 - The source table prints 4.46; a natural-log calculation reproduces it.
@@ -302,7 +342,7 @@ The complete Python in M2 §2.27 preserves the source’s rounded category weigh
 
 Source: (Pereira et al., 2026); original course calculations. ../01_Resources/38_Digital_Usage_and_Inclusion/README.md
 
-## Slide 25: An Unchanged Price Can Accompany a Higher Bill
+## Slide 30: An Unchanged Price Can Accompany a Higher Bill
 
 Synthetic monthly comparison: 1,000 accounts, matched revenue, sales, and account-months.
 
@@ -314,7 +354,7 @@ Ask for a prediction before revealing the product. Changing price to 125 and usa
 
 Source: M2 §2.29. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md; ../08_Wiki/pilot/LESSON.md
 
-## Slide 26: A Percentage Needs Its Reference Value
+## Slide 31: A Percentage Needs Its Reference Value
 
 - Reported rounded scores: 78% and 67%.
 - Difference: 11 percentage points.
@@ -324,19 +364,19 @@ The Google announcement uses percentage points in its opening and percent in a l
 
 Source: M2, Section 2.29, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 27: Data Have a Production History
+## Slide 32: A Record Has an Institutional History
 
-Collection, retention, linkage, and access serve institutional purposes.
+Collection and release choices affect which claims can be checked.
 
-**Figure description:** Household events pass through four gates before becoming available evidence. Payment and compliance motivate collection; capacity and duties affect retention; identifiers enable linkage; privacy, accountability, and commercial interests shape access.
+**Figure description:** Customer actions pass through a collection rule into records. Institutional purposes influence collection and storage; release precedes a public claim.
 
-[Editable TikZ](figures/data_production.tex)
+[Editable TikZ](figures/S02_artifact.tex)
 
-An accurate billing row can coexist with inadequate evidence about household cost incidence. Identify each decision maker and the actual access rule before attributing a motive to missing evidence. Created artifacts have histories and dependencies (Thomasson, 1999, 2014). Data acquire evidential roles through their use and movement (Leonelli, 2015; Leonelli, 2020).
+A dataset is created through definitions, instruments, and institutional decisions. A faithfully stored value can therefore be incomplete evidence for a different question. Restricted release changes who can inspect the transformation. This application of artifactual analysis concerns the record and its authority (Thomasson, 1999; Longino, 1990).
 
-Source: M2 §§2.30–2.31. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
+Source: Marketing Analytics Lecture Notes, corresponding module.
 
-## Slide 28: The Same Public File Can Support Opposite Worlds
+## Slide 33: The Same Public File Can Support Opposite Worlds
 
 Synthetic: 400 households per world; monthly effects in USD.
 
@@ -348,7 +388,7 @@ In both constructed worlds, all current bills are recorded internally and all ot
 
 Source: M2 §§2.30–2.31. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 29: Events, Records, and Dataset Versions
+## Slide 34: Events, Records, and Dataset Versions
 
 Synthetic subscription history: changing the representation changes the available question.
 
@@ -360,7 +400,7 @@ Artifact creation involves intended features and sufficient success in realizing
 
 Source: M2 §§2.33–2.34. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 30: Retention and Pending Cancellation
+## Slide 35: Retention and Pending Cancellation
 
 | Synthetic Quantity | Count | Denominator |
 | --- | --- | --- |
@@ -374,7 +414,7 @@ All six synthetic accounts are initially subscribed. Four submit requests; one c
 
 Source: M2 §§2.33–2.34. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 31: A Definition of Harm Selects Evidence
+## Slide 36: A Definition of Harm Selects Evidence
 
 - Name the interest: expenditure, access, dependence, or authority.
 - Define the record and population that represent that interest.
@@ -384,7 +424,7 @@ If only average revenue per kWh qualifies as evidence of electricity harm, conce
 
 Source: ../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md
 
-## Slide 32: A Reproducible Result Can Have Unreliable Inputs
+## Slide 37: A Reproducible Result Can Have Unreliable Inputs
 
 - Preserve the source, codebook, versions, and formatting.
 - Reconcile recorded quantities before estimating an effect.
@@ -394,7 +434,7 @@ The public insurance workbook is a challenged artifact from a retracted study. I
 
 Source: M2 §2.35; M9 §9.84. ../03_Data_and_Code/Research_Integrity/README.md
 
-## Slide 33: Rounding and the History of a Record
+## Slide 38: Rounding and the History of a Record
 
 Car 1 only; 6,744 archived policies per bar.
 
@@ -406,7 +446,7 @@ The common denominator and car restriction make the comparison explicit. Formatt
 
 Source: M2 §2.35; M9 §9.84. ../03_Data_and_Code/Research_Integrity/README.md
 
-## Slide 34: Investigate the Joint Pattern
+## Slide 39: Investigate the Joint Pattern
 
 - Use the 44 policies with all four baseline slots observed.
 - All 22 Calibri records have one close Cambria candidate.
@@ -416,7 +456,7 @@ The candidate rule requires all four Cambria minus Calibri offsets to be between
 
 Source: M2 §2.35; M9 §9.84. ../03_Data_and_Code/Research_Integrity/README.md
 
-## Slide 35: Preserve the Record and the Correction
+## Slide 40: Records and Corrections
 
 - Keep source, calculation, claim, and decision records separate.
 - A correction identifies the earlier decision and the reason for change.
@@ -426,7 +466,47 @@ The original program creates a fictional decision, rejects an overwrite through 
 
 Source: M2, Section 2.36. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md; M9, Section 9.85, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md; original teaching example: ../03_Data_and_Code/Evidence_Governance/README.md
 
-## Slide 36: Measurement Discussion
+## Slide 41: The Event and the Recording Date
+
+- An action can precede its recorded timestamp.
+- Delayed recording can move activity across periods.
+- Align the measurement window with the decision.
+
+A cancellation request, its processing time, and the end of billing are different events. Selecting the convenient timestamp can change measured retention and the customer’s apparent behavior. Define the event before calculating a duration.
+
+Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 42: A Valid Field Can Represent the Wrong Object
+
+- A complete value can still measure the wrong outcome.
+- Household bills depend on charges and consumption.
+- Utility-average prices answer a different question.
+
+Schema validity confirms a data format. Construct validity concerns whether the measured object supports the substantive claim. An average price across a utility’s customers does not, by itself, bound a household’s total obligation or its distribution.
+
+Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 43: Responsibility for a Definition
+
+- Identify who chose the recording rule.
+- Examine whose costs remain unrecorded.
+- Specify a feasible correction or supplementary record.
+
+Definitions can serve operational purposes and still provide incomplete evidence for public claims. Responsibility concerns the decision to use a particular record for a particular inference, as well as the original collection choice.
+
+Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 44: An Unknown State Remains Informative
+
+- Preserve unresolved status separately from success and failure.
+- Report how many eligible records remain unresolved.
+- Ask whether resolution differs across customer groups.
+
+Combining unresolved cases with successes mechanically improves a completion rate. Removing them can instead select a more favorable sample. The uncertainty belongs in the reported comparison until the missing state is resolved.
+
+Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 45: Measurement Discussion
 
 - Could recorded activity rise because low-activity users disappear?
 - Would deleting unmatched days change the target population?

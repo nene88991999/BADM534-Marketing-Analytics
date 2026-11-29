@@ -249,7 +249,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   Shows that plugging LLM labels straight into regressions can bias estimates and confidence intervals even at 80-90% accuracy. Proposes DSL, a doubly robust estimator that combines surrogate labels with a random gold-standard subsample.
   *Use in wiki:* Instructor background and an advanced optional reading on why and how to correct regressions that use LLM-coded variables.
   [Open-access copy](https://arxiv.org/html/2306.04746v3)
-  *Note:* Related: Angelopoulos et al. (2023), 'Prediction-powered inference', Science 382(6671):669-674, doi 10.1126/science.adi6000 (Crossref-verified). The authors' DSL software was not verified here.
+  *Note:* Related: 'Prediction-powered inference' (Angelopoulos et al., 2023), Science 382(6671):669–674, DOI 10.1126/science.adi6000. Bibliographic metadata were checked through Crossref; the DSL software has not been execution-tested for the course.
 
 ## Failure Modes of LLM Text Analysis
 

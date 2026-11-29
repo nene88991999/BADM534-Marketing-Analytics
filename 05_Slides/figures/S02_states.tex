@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=2.8cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (roster) at (0,0) {Eligible account};
+\node[concept] (zero) at (4,1.4) {Observed window; no event};
+\node[concept] (value) at (4,0) {Observed event};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (missing) at (4,-1.4) {Window unobserved};
+\draw[link] (roster) -- (zero);
+\draw[link] (roster) -- (value);
+\draw[link] (roster) -- (missing);
+\end{tikzpicture}

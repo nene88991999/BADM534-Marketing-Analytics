@@ -7,6 +7,14 @@
 \begin{frame}
 \titlepage
 \end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/crowded_market.png}};
+\end{tikzpicture}
+\note{Sales and promotion can increase together because managers anticipate demand. The association combines the response to promotion with the reason for choosing it.
+
+Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
+\end{frame}
 \begin{frame}{Competitors and Store Sales}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -45,6 +53,25 @@ M3, Section 3.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mod
 \note{The fitted residuals sum to zero when an intercept is included and the usual OLS solution exists. This algebraic property does not establish independence between treatment and unobserved demand.
 
 M3, Section 3.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M03_Regression.md}}
+\end{frame}
+\begin{frame}{A Price is Chosen with Information}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S04_timing.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small The observed price–sales slope combines response and price-setting information.\par}
+\note{When managers raise prices in high-demand periods, a positive price–sales association can coexist with a negative customer response to price. The identifying comparison must address the information used to choose prices. A more flexible fit alone leaves that problem unresolved.
+
+Marketing Analytics Lecture Notes, corresponding module.}
 \end{frame}
 \begin{frame}{Omitted Demand Reverses the Sign}
 \usebeamercolor[fg]{normal text}
@@ -240,36 +267,91 @@ M3, Section 3.10, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mo
 
 M3, Section 3.10, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M03_Regression.md}}
 \end{frame}
-\begin{frame}[fragile]{A Hand-Checkable Regression}
-\usebeamercolor[fg]{normal text}
-\noindent Synthetic sales follow a linear relationship.
-\begin{lstlisting}
-x = [1, 2, 3, 4]
-y = [3, 5, 7, 9]
-mx, my = sum(x) / 4, sum(y) / 4
-b = sum((a-mx)*(v-my) for a,v in zip(x,y))
-b /= sum((a-mx)**2 for a in x)
-a = my - b * mx
-assert (a, b) == (1.0, 2.0)
-\end{lstlisting}
-{\small The intercept is 1 and the slope is 2 sales units per unit of x.\par}
-\note{This example checks the covariance-over-variance calculation. Perfect fit is imposed by construction and is not an empirical finding about marketing behavior.
-
-M3, Section 3.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M03_Regression.md}}
-\end{frame}
-\begin{frame}{Coding Exercise: Regression Checks}
+\begin{frame}{The Coefficient Has Units}
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
-\item Generate a model after defining the outcome and information set.
-\item Verify the coefficient units and one fitted value manually.
-\item Compare pooled and customer-effect specifications.
-\item Inspect residuals, outliers, and sample changes.
+\item Identify the units of both outcome and regressor.
+\item State the reference group for indicators.
+\item Interpret the change over an observed range.
 \end{slidebullets}
 \vfill
-\note{Run the small OLS case in session\_examples.py in the Lecture Examples folder S04. The mHealth m03.py program supplies the full real-data calculation, including exact-date pairing and clustered inference.
+\note{A coefficient acquires economic meaning through its units and comparison. Extrapolation far beyond observed support can make a mathematically correct prediction irrelevant to the decision.
 
-M3, Section 3.8, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M03_Regression.md}}
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M03_Regression.md}{M3 lecture notes}}
+\end{frame}
+\begin{frame}{Which Variables Belong in the Comparison?}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A retailer studies the effect of a promotion on purchases. Candidate controls include prior spending, exposure to the promotion, and a service contact that occurred afterward.
+\item Which controls would you retain for the stated effect, and which would change the question?
+\item Discuss in a small group and give one reason for your initial judgment.
+\end{slidebullets}
+\vfill
+\note{A retailer studies the effect of a promotion on purchases. Candidate controls include prior spending, exposure to the promotion, and a service contact that occurred afterward.
+
+\href{activities/S04.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M03_Regression.md}{M3 lecture notes}}
+\end{frame}
+\begin{frame}{Evidence for the Comparison}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Prior spending precedes assignment.
+\item Exposure can depend on assignment and customer behavior.
+\item A later service contact can be a consequence of treatment.
+\end{slidebullets}
+\vfill
+\note{Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+
+\href{activities/S04.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M03_Regression.md}{M3 lecture notes}}
+\end{frame}
+\begin{frame}{A Defensible Group Response}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Draw plausible causal paths for the candidate controls.
+\item Define whether the target is the total effect or a direct effect.
+\item Choose a specification and explain the role of each control.
+\end{slidebullets}
+\vfill
+\note{Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+\href{activities/S04.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M03_Regression.md}{M3 lecture notes}}
+\end{frame}
+\begin{frame}{The Strongest Challenge}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item What if the promotion itself causes the service contact?
+\item Would a smaller coefficient answer the same question?
+\item Did adding the control also change the sample?
+\end{slidebullets}
+\vfill
+\note{Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+\href{activities/S04.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M03_Regression.md}{M3 lecture notes}}
+\end{frame}
+\begin{frame}{Reasons for the Revised Decision}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A control needs a causal role and a temporal definition.
+\item Conditioning on a consequence can change the estimand.
+\item Compare the sample as well as the coefficient.
+\end{slidebullets}
+\vfill
+\note{The appropriate adjustment follows the causal question. A useful pre-treatment predictor can improve precision under a randomized design, while conditioning on a mediator can remove part of the total effect. Explain the mechanism rather than ranking specifications by their number of controls.
+
+\href{activities/S04.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M03_Regression.md}{M3 lecture notes}}
+\end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/hidden_currents.png}};
+\end{tikzpicture}
+\note{Observed movement combines the chosen action with surrounding conditions. Regression requires an account of those conditions before a causal interpretation.
+
+Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 \end{frame}
 \begin{frame}{Prices Respond to Demand}
 \usebeamercolor[fg]{normal text}
@@ -324,7 +406,7 @@ FTC Policy Statement Regarding Advertising Substantiation. \url{https://www.ftc.
 
 (Pereira et al., 2026); original course calculations. \url{../01_Resources/38_Digital_Usage_and_Inclusion/README.md}}
 \end{frame}
-\begin{frame}{State the Population Behind a Coefficient}
+\begin{frame}{The Population Behind a Coefficient}
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
@@ -377,6 +459,25 @@ Exact finite populations; slopes in outcome units per treatment unit.
 
 \url{../03_Data_and_Code/Bad_Controls/README.md}}
 \end{frame}
+\begin{frame}{Three Reasons a Coefficient Changes}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S04_coefficients.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small A smaller coefficient needs a substantive explanation.\par}
+\note{Compare the observation roster before attributing a coefficient change to adjustment. Then identify the variable’s causal role and the effect being estimated. Coefficient movement alone does not rank specifications by credibility or demonstrate that a suspected harm has disappeared.
+
+Marketing Analytics Lecture Notes, corresponding module.}
+\end{frame}
 \begin{frame}{A Smaller Coefficient Needs an Explanation}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -402,6 +503,103 @@ Exact finite populations; slopes in outcome units per treatment unit.
 \note{Two unbiased estimators can have different variances; two rules using the same estimate can impose different losses. Fix the null as absence of the specified harm before naming false positives and missed harm. A lower significance level reduces false alarms while increasing missed harm at a fixed alternative. Whether that is preferable depends on the action and consequences. Decision-focused econometrics makes this comparison explicit (Manski, 2021).
 
 \url{../03_Data_and_Code/Evidence_Standards/README.md}}
+\end{frame}
+\begin{frame}{A Proportional Change and a Level Change}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A log outcome describes proportional differences.
+\item A level outcome preserves monetary units.
+\item Zero values require an explicit treatment.
+\end{slidebullets}
+\vfill
+\note{The outcome transformation changes the estimand. A log specification can be useful for proportional responses, but dropping zero outcomes changes the sample. Report the relevant economic quantity and the population on which it is estimated.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M03_Regression.md}{M3 lecture notes}}
+\end{frame}
+\begin{frame}{An Average Can Hide a Relevant Difference}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item An interaction allows the comparison to vary.
+\item Define the groups before examining the result.
+\item Report uncertainty for the difference itself.
+\end{slidebullets}
+\vfill
+\note{A significant coefficient in one group and an insignificant coefficient in another do not establish a difference between them. Estimate the contrast directly and keep its population and uncertainty visible.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M03_Regression.md}{M3 lecture notes}}
+\end{frame}
+\begin{frame}{Fit Within the Sample and a New Policy}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A policy can move prices outside observed support.
+\item The fitted curve then relies more heavily on its form.
+\item State the changed incentives and available alternatives.
+\end{slidebullets}
+\vfill
+\note{A model can interpolate observed behavior accurately while disagreeing with another model about an unobserved intervention. The decision needs evidence or explicit assumptions about that new comparison.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M03_Regression.md}{M3 lecture notes}}
+\end{frame}
+\begin{frame}{A Narrower Interval for Which Quantity?}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Precision refers to a specified estimand.
+\item Additional controls can change that estimand.
+\item Compare the target as well as the interval width.
+\end{slidebullets}
+\vfill
+\note{A narrow interval for a controlled direct effect cannot replace an uncertain estimate of total harm. Adjustment may improve precision or reduce it, depending on design and sample. The substantive question determines which gain matters.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M03_Regression.md}{M3 lecture notes}}
+\end{frame}
+\begin{frame}{A Reasonable Challenge to the Claim}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Identify the proposed causal or welfare interpretation.
+\item Give a competing mechanism consistent with the evidence.
+\item Name an observation that could distinguish it.
+\end{slidebullets}
+\vfill
+\note{A useful challenge explains how the alternative changes the recommendation. Repeating that correlation differs from causation leaves the institutional problem unspecified. Tie the objection to timing, information, or selection in this setting.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M03_Regression.md}{M3 lecture notes}}
+\end{frame}
+\begin{frame}{The Same Average Can Conceal Unequal Burdens}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
+\input{figures/S04_household_burdens.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Synthetic monthly allocations. The same average leaves household burdens unresolved.\par}
+\note{Both scenarios add USD 2,000 to bills for 1,000 households using one MWh each. Distributional evidence distinguishes the allocations. Agency evidence concerns access to reasons, review, correction, and remedy. The average price coefficient does not measure those relations. The complete calculation is in M6 §6.33.
+
+M9 §§9.25–9.26. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
+\end{frame}
+\begin{frame}{Detection and Reassurance Across Two Cases}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Electricity: reported precision leaves positive price effects unresolved.
+\item Pricing: adjustment or pooling can weaken detection of a harmed group.
+\item Assess specified harms before using nonrejection to reassure consumers.
+\end{slidebullets}
+\vfill
+\note{The common issue is whether the procedure could reliably detect a consequential burden. Inverse power expresses that question in economic units (Andrews, 1989). A pricing investigation must justify controls: redundant controls can reduce residual pricing variation, post-treatment controls can remove part of the total effect, and hierarchical pooling can shrink a subgroup signal. These are distinct mechanisms. The synthetic pooling example applies the conditional update documented in bayesm (Rossi, 2025) with a fixed posterior-credibility rule; actual false-flag rates differ. It is not a replication finding of consumer harm. Necessary confounders retain their role. If valid adjustment leaves the comparison weak, uncertainty remains a reason for proportionate inquiry, not a finding that consumers are unharmed. Residents and customers can reasonably challenge reassurance whose evidential premise fails (Scanlon, 1998, chapter 5). M6 §§6.34, 6.46.4 and M9 §9.83.
+
+M6 §§6.34, 6.46.4; M9 §9.83. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md} ; \url{../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md}}
 \end{frame}
 \begin{frame}{Regression Discussion}
 \usebeamercolor[fg]{normal text}

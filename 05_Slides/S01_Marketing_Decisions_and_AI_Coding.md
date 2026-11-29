@@ -15,25 +15,25 @@ Session 01. M1. 170 minutes.
 
 ## Related Materials
 
-- [M1 lecture notes](../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md)
-- [Runnable small examples](../03_Data_and_Code/Lecture_Examples/session_examples.py)
-- [mHealth dictionary](../03_Data_and_Code/mHealth/DATA_DICTIONARY.md)
-- [Ethics and regulation](../06_Lecture_Notes/ETHICS_AND_REGULATION.md)
-- [AI workflow calculations](../03_Data_and_Code/AI_Workflows/README.md)
-- [LLM Evidence and Revalidation](../03_Data_and_Code/LLM_Revalidation/README.md)
-- [Reproducible recommendation and optional practice](../07_Labs/Reproducible_Recommendations/README.md)
-- [Cancellation Evidence: Data, Code, and Definitions](../03_Data_and_Code/Ontology_and_Evidence/README.md)
-- [Agent Workflow Evaluation and Practice](../07_Labs/Agent_Workflows/README.md)
-- [Statistical Inference: Code and Results](../03_Data_and_Code/Statistical_Inference/README.md)
-- [Statistical Evidence: Optional Practice](../07_Labs/Statistical_Inference/README.md)
-- [Coding Workflows: Published Evidence](../01_Resources/40_Econometric_Coding_Workflows/README.md)
-- [Coding Workflows: Python and Checks](../03_Data_and_Code/Agent_Workflows/README.md)
-- [Analytical Arguments: Python and Results](../03_Data_and_Code/Analytical_Arguments/README.md)
-- [Five-Step Argument Practice](../07_Labs/Philosophical_Arguments/README.md)
-- ../07_Labs/AI_Augmented_Learning/README.md
-- [Evidence Standards and Optional Practice](../07_Labs/Evidence_Standards/README.md)
+- [M1. Marketing Decisions, Data, and AI-Assisted Python](../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md)
+- [Synthetic Lecture Examples](../03_Data_and_Code/Lecture_Examples/README.md)
+- [Food-Log Variables](../03_Data_and_Code/mHealth/DATA_DICTIONARY.md)
+- [AI Workflow Evaluation](../03_Data_and_Code/Agent_Workflows/README.md)
 - [Evidence, Claims, and Decisions](../03_Data_and_Code/Evidence_Governance/README.md)
-- [Evidence and Correction: Optional Practice](../07_Labs/Evidence_Governance/README.md)
+
+[Midpoint activity: A Revenue Total That Survives Review](activities/S01.md)
+
+## Meeting Rhythm
+
+| Elapsed Minutes | Slides | Focus |
+| --- | --- | --- |
+| 0–20 | 1–7 | Decision and conceptual comparison |
+| 20–55 | 8–16 | Mechanism and evidence |
+| 55–75 | 17–21 | Interpretation and competing explanations |
+| 75–100 | 22–26 | A Revenue Total That Survives Review |
+| 100–110 | 27–27 | Break |
+| 110–140 | 28–36 | Application and substantive consequences |
+| 140–170 | 37–45 | Justification, challenge, and decision |
 
 ## Slide 1: Marketing Decisions and AI-Assisted Coding
 
@@ -41,11 +41,11 @@ Marketing Analytics. By Nathan Yang.
 
 ## Slide 2: A Merchant Chooses a Market
 
-![A merchant consults a laptop and ledger while two boats travel toward different customer markets. The landscape represents a choice under incomplete information.](assets/decision_river.png)
+![A merchant compares routes to different markets.](assets/decision_river.png)
 
-A merchant consults a laptop and ledger while two boats travel toward different customer markets. The landscape represents a choice under incomplete information.
+A merchant compares routes to different markets.
 
-A useful analysis connects the available evidence to a feasible decision. Different markets can require different products, margins, and forecasts.
+The usefulness of a forecast depends on which action the merchant can change.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
@@ -59,29 +59,7 @@ The contact budget constrains the action. A high predicted renewal rate can refl
 
 Source: M1, Section 1.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 4: Which Ends Deserve Pursuit?
-
-- Who selected the objective, and with what authority?
-- Which people bear its burdens or lose a choice?
-- Which reasons matter even when they are difficult to quantify?
-- An accurate algorithm can advance an objectionable end.
-
-Empirical analysis informs consequences and feasibility, while philosophical reasoning supplies the premises about ends, authority, and obligations. The limit of theoretical knowledge to objects of possible experience (Kant, 1781/1787) means that an empirical model does not exhaust the person represented. This limit differs from a missing variable that remains open to investigation. Practical respect has its own justification in the Groundwork (Kant, 1785), developed alongside these distinctions in M9 §9.41.
-
-Source: M1 §1.20 and M9 §9.41. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
-
-## Slide 5: Who Chooses the Objective?
-
-- The sponsor rewards one outcome; consumers may value another.
-- Identify the duty governing the analyst’s judgment.
-- Examine outcomes and alternatives before estimating effects.
-- Give affected people a way to challenge the recommendation.
-
-A seller and buyer can have opposing interests. A conflict of interest arises when an incentive threatens judgment owed under a responsibility. An analyst who is rewarded for favorable findings while responsible for accurate evaluation faces such a pressure. A correct calculation can still answer a question chosen to omit consumer burdens. Ask who funds measurement, chooses the horizon, and can require a redesign.
-
-Source: M1 §1.22 and M9 §9.45. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
-
-## Slide 6: Analytical Questions
+## Slide 4: Analytical Questions
 
 - Description: how often do customers renew?
 - Prediction: who is likely to renew?
@@ -92,7 +70,19 @@ The same customer records can support different analytical objects. Predictive p
 
 Source: M1, Section 1.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 7: Incremental Contribution
+## Slide 5: The Decision Determines the Comparison
+
+Forecasting, causal comparison, and justification answer different questions.
+
+**Figure description:** Three parallel rows connect an action to its required comparison. No arrow makes predictive accuracy sufficient for ethical permission.
+
+[Editable TikZ](figures/S01_decisions.tex)
+
+Inventory depends on demand under the conditions expected at deployment. Targeting requires the change caused by contact. Whether a permissible purpose and procedure justify contact requires reasons beyond that change. The same account data can inform all three questions without making their conclusions interchangeable.
+
+Source: Marketing Analytics Lecture Notes, corresponding module.
+
+## Slide 6: Incremental Contribution
 
 For account $i$, compare renewal under an offer and no offer.
 
@@ -106,7 +96,7 @@ The formula assumes that the offer cost can be summarized by c and that contribu
 
 Source: M1, Section 1.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 8: Response and Incremental Value
+## Slide 7: Response and Incremental Value
 
 Synthetic accounts. Contribution is 100 dollars and contact cost is 3 dollars.
 
@@ -118,7 +108,7 @@ In this hypothetical comparison, A rises from 0.90 to 0.91 and B from 0.40 to 0.
 
 Source: M1, Section 1.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 9: The Observation Unit
+## Slide 8: The Observation Unit
 
 - A product line, order, customer, and customer-month are different units.
 - The key identifies one row at the intended level.
@@ -128,27 +118,7 @@ A customer with five order lines receives five times the weight of a customer wi
 
 Source: M1, Section 1.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 10: Python Objects and Order Totals
-
-Three synthetic product lines belong to two orders.
-
-```python
-lines = [('A', 2, 10), ('A', 1, 5), ('B', 1, 12)]
-orders = {}
-for order, quantity, price in lines:
-    orders[order] = orders.get(order, 0) + quantity * price
-total = sum(orders.values())
-aov = total / len(orders)
-assert (total, aov) == (37, 18.5)
-```
-
-Check: total sales are 37 dollars and average order value is 18.50 dollars.
-
-Each tuple stores an order ID, a quantity, and a unit price, and the dictionary accumulates the resulting sales by order. Dividing total sales by the two distinct orders gives average order sales; using the three lines as the denominator would instead give average line sales. The data structure must preserve the unit required by the decision.
-
-Source: M1, Section 1.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
-
-## Slide 11: Functions and Data Contracts
+## Slide 9: Functions and Data Contracts
 
 - Inputs have names, types, units, and allowed missing values.
 - A function returns a defined output and an exception report.
@@ -158,7 +128,7 @@ A numeric-looking string requires conversion before arithmetic. A negative quant
 
 Source: M1, Section 1.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 12: A Request and a Completed Action
+## Slide 10: A Request and a Completed Action
 
 - Define accounts, subscriptions, requests, and confirmations.
 - Attach each record to its source and observation time.
@@ -169,7 +139,7 @@ An ontology specifies classes, relationships, and inference rules. A Cancellatio
 
 Source: M1 §1.16 and M2 §2.25. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 13: Inference, Validation, and Evidence
+## Slide 11: Inference, Validation, and Evidence
 
 - Inference follows from stated facts and rules.
 - Validation checks supplied records against requirements.
@@ -180,7 +150,7 @@ An OWL domain axiom can infer a subject type; it need not reject a missing expli
 
 Source: M1 §1.16 and M2 §2.25. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md https://www.w3.org/TR/owl2-primer/ https://www.w3.org/TR/shacl/
 
-## Slide 14: A Duplicate Lookup Doubles Sales
+## Slide 12: A Duplicate Lookup Doubles Sales
 
 Synthetic join. One 40-dollar order matches two customer records.
 
@@ -192,7 +162,7 @@ A many-to-one relationship requires unique customer keys in the lookup. Check ke
 
 Source: M1, Section 1.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 15: An AI Coding Request
+## Slide 13: An AI Coding Request
 
 - Return one row per order and an exceptions table.
 - Treat negative quantities as returns under the stated rule.
@@ -203,7 +173,7 @@ A useful request specifies analytical behavior and acceptance criteria. The assi
 
 Source: M1, Section 1.5, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 16: Code Errors and Missing Evidence
+## Slide 14: Code Errors and Missing Evidence
 
 - A repeated daily total requires a correction to aggregation.
 - Unrecorded food requires additional measurement or a recorded-behavior target.
@@ -213,7 +183,19 @@ The response to a failed analysis depends on the unresolved distinction. Ask for
 
 Source: Marketing Analytics Lecture Notes, M1 §1.12.
 
-## Slide 17: Statistical Choices in Generated Code
+## Slide 15: Four Independent Questions About AI Output
+
+Passing one check leaves the other questions open.
+
+**Figure description:** Four independent checks align execution, calculation, measurement, and justification with different evidence.
+
+[Editable TikZ](figures/S01_checks.tex)
+
+A duplicate join can execute while doubling revenue. An exact total can still use purchasers as the denominator for a claim about all accounts. Correct measurement can support an action customers reasonably reject. Each failure requires a different response.
+
+Source: Marketing Analytics Lecture Notes, corresponding module.
+
+## Slide 16: Statistical Choices in Generated Code
 
 - Define the population, outcome, comparison, and assignment unit.
 - Inspect the method and uncertainty calculation.
@@ -224,7 +206,7 @@ Successful execution, an appropriate statistical method, accurate reporting, and
 
 Source: M1 §1.18. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 18: Execution, Revision, and Correct Calculations
+## Slide 17: Execution, Revision, and Correct Calculations
 
 | Workflow | Success | Loud / 100 | Silent / 100 |
 | --- | --- | --- | --- |
@@ -238,7 +220,7 @@ The method, sample, target quantities, and inference convention are supplied bef
 
 Source: (Galiani et al., 2026). ../01_Resources/40_Econometric_Coding_Workflows/README.md
 
-## Slide 19: Fewer Errors, a Different Remaining Problem
+## Slide 18: Fewer Errors, a Different Remaining Problem
 
 Silent failures are 2.35% of agent runs and 89.18% of its failures.
 
@@ -250,7 +232,7 @@ The agent has 338 silent failures among 14,400 assigned runs and 379 total failu
 
 Source: (Galiani et al., 2026). ../01_Resources/40_Econometric_Coding_Workflows/README.md
 
-## Slide 20: Verification with Counterexamples
+## Slide 19: Verification with Counterexamples
 
 - A duplicate lookup must trigger a failed key check.
 - An unmatched customer must remain visible in the assessment.
@@ -261,7 +243,7 @@ These checks test properties that can fail even when code runs. Repeating the pr
 
 Source: M1, Section 1.5, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 21: Information and Development Feedback
+## Slide 20: Information and Development Feedback
 
 Hold the model and task fixed; compare the four complete workflows.
 
@@ -273,7 +255,7 @@ All cells receive the same core measurement request and output schema. Explicit 
 
 Source: (Li et al., 2026, §§8–9). Original course applications: ../01_Resources/35_Agent_Workflow_Evaluation/README.md ../03_Data_and_Code/Agent_Workflows/README.md
 
-## Slide 22: The Logging Denominator
+## Slide 21: The Logging Denominator
 
 - Eligibility uses January–June records within the recurring mHealth cohort.
 - 358 users contribute 11,098 possible July user-days.
@@ -284,7 +266,67 @@ The roster records earlier presence in the released file, not account enrollment
 
 Source: (Li et al., 2026, §§8–9). Original course applications: ../01_Resources/35_Agent_Workflow_Evaluation/README.md ../03_Data_and_Code/Agent_Workflows/README.md
 
-## Slide 23: mHealth Records
+## Slide 22: A Revenue Total That Survives Review
+
+- An AI assistant joins orders to a customer lookup and reports revenue by segment. The code executes, and the overall result looks plausible.
+- Would you accept the segment totals? Name the first check you would require.
+- Discuss in a small group and give one reason for your initial judgment.
+
+An AI assistant joins orders to a customer lookup and reports revenue by segment. The code executes, and the overall result looks plausible.
+
+Source: [Midpoint activity](activities/S01.md). [M1 lecture notes](../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md)
+
+## Slide 23: Evidence for the Comparison
+
+- The intended unit is an order.
+- The lookup can contain several rows for one customer.
+- Some eligible customers have no orders.
+
+Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+
+Source: [Midpoint activity](activities/S01.md). [M1 lecture notes](../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md)
+
+## Slide 24: A Defensible Group Response
+
+- Draw the intended relationship between the tables.
+- Construct the smallest example that exposes a duplicate join.
+- Specify checks for total revenue and the customer denominator.
+
+Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+Source: [Midpoint activity](activities/S01.md). [M1 lecture notes](../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md)
+
+## Slide 25: The Strongest Challenge
+
+- Can the total be correct while revenue is assigned to the wrong customer?
+- Which check would expose that error?
+- What result would justify accepting the output?
+
+Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+Source: [Midpoint activity](activities/S01.md). [M1 lecture notes](../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md)
+
+## Slide 26: Reasons for the Revised Decision
+
+- A unique-key assertion tests the lookup relationship.
+- Reconcile order totals before and after the join.
+- Check customer assignment and missingness separately from the total.
+
+Agreement with an aggregate is only one verification condition. Different assignment errors can cancel in a total. A robust test preserves the intended key, records unmatched accounts, and independently checks both amounts and their allocation.
+
+Source: [Midpoint activity](activities/S01.md). [M1 lecture notes](../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md)
+
+## Slide 27: A Calculation Worth Checking
+
+![A craftsperson tests a bridge model beside the real bridge.](assets/tested_bridge.png)
+
+A craftsperson tests a bridge model beside the real bridge.
+
+A completed analytical artifact still needs independent checks of the joints connecting inputs, calculations, and interpretation.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
+
+## Slide 28: mHealth Records
 
 - Food entries describe recorded items on observed user-days.
 - The separate daily table covers only part of the food-log history.
@@ -294,7 +336,7 @@ The released records replace user identifiers and birthdays and perturb weight v
 
 Source: M1, Section 1.8, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 24: Join Choice Changes the Sample
+## Slide 29: Join Choice Changes the Sample
 
 Released mHealth cohort: 76,804 observed user-days.
 
@@ -306,17 +348,7 @@ An inner join would remove more than half the cohort days. Missing calendar days
 
 Source: M1, Section 1.8.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 25: Coding Exercise: An Order Assessment
-
-- Implement aggregation with a coding assistant.
-- Add a return, a missing identifier, and a duplicated lookup key.
-- Report how each change affects rows, totals, and exceptions.
-
-Use the small example in session_examples.py in the Lecture Examples folder S01. Retain the original three-line example as a hand-check. The output should distinguish accepted records from records requiring a decision.
-
-Source: M1, Section 1.5, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
-
-## Slide 26: Versioned Evidence
+## Slide 30: Versioned Evidence
 
 - Record the model, date, prompts, tools, settings, parser, and scoring rule.
 - Keep known failure cases and evaluate transfer on fresh cases.
@@ -326,7 +358,7 @@ A historical finding concerns the tested configuration. A current workflow can d
 
 Source: M1 §1.13. (Chen et al., 2024, §3.5). https://hdsr.mitpress.mit.edu/pub/y95zitmz/release/2 ../01_Resources/14_LLM_Evidence_and_Revalidation/README.md
 
-## Slide 27: A Reproducible Analysis
+## Slide 31: A Reproducible Analysis
 
 - Relative paths identify inputs and outputs.
 - A fresh run reconstructs results without hidden notebook state.
@@ -336,7 +368,7 @@ A random seed reproduces a particular random computation under a given implement
 
 Source: M1, Section 1.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 28: Repeated Responses Change the Weight
+## Slide 32: Repeated Responses Change the Weight
 
 Synthetic ratings stay fixed. Additional identical rows change representation.
 
@@ -348,7 +380,7 @@ A product manager must specify which unit receives equal weight. With two p01 re
 
 Source: M1, Section 1.15. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 29: Numerical Evidence and the Recommendation
+## Slide 33: Numerical Evidence and the Recommendation
 
 - Recompute the table and check one calculation independently.
 - Preserve persona weights, missing values, and the synthetic-data scope.
@@ -358,7 +390,7 @@ The program recomputes four saved tables and stops if a table is missing or diff
 
 Source: M1, Section 1.15. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 30: A Campaign Specification
+## Slide 34: A Campaign Specification
 
 - Define the eligible customers and contact date.
 - State the contribution horizon and relevant costs.
@@ -369,7 +401,7 @@ The specification should state one feasible action and the comparison that suppo
 
 Source: M1, Section 1.4, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 31: Customer Data in an AI Workflow
+## Slide 35: Customer Data in an AI Workflow
 
 - Use only data authorized for the tool and task.
 - Minimize fields and use synthetic examples when they suffice.
@@ -379,7 +411,7 @@ Public availability does not establish permission for every reuse. Pseudonymized
 
 Source: Course agent guide and ETHICS_AND_REGULATION.md, M1.
 
-## Slide 32: The Question Determines the Evidence
+## Slide 36: The Question Determines the Evidence
 
 - Who will accept? Define the prediction target.
 - What changes? Specify the intervention and comparison.
@@ -390,7 +422,7 @@ An accurate purchase forecast can leave customer burdens and permission unresolv
 
 Source: M1 §1.20. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 33: Test the Argument and Revise the Conclusion
+## Slide 37: Arguments and Reasons for Revision
 
 A counterexample preserves the premises while challenging the inference.
 
@@ -402,7 +434,7 @@ Use the same sequence on an AI-generated recommendation and on its criticism. Ch
 
 Source: M1 §1.20. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 34: Preserve the Argument Across Representations
+## Slide 38: Arguments Across Representations
 
 - Keep the same question, definitions, assumptions, and conclusion.
 - Compare prose, equations, an editable diagram, and executable code.
@@ -412,7 +444,7 @@ An easier explanation remains responsible for the conditions that make its concl
 
 Source: M1, Section 1.21, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 35: Measurement and Disciplinary Authority
+## Slide 39: Measurement and Disciplinary Authority
 
 - Cowles adopted “Science is Measurement” in 1932 and “Theory and Measurement” in 1952.
 - Managerial questions acquired disciplinary prominence; societal inquiry continued.
@@ -422,7 +454,7 @@ Historical records support a shift in institutional emphasis without establishin
 
 Source: ../01_Resources/46_Measurement_and_Disciplinary_History/README.md
 
-## Slide 36: A Precise Answer Still Needs a Defended Object
+## Slide 40: A Precise Answer Still Needs a Defended Object
 
 - Define the person, burden, or institution invoked by the conclusion.
 - Explain how the recorded variable represents that object.
@@ -432,7 +464,7 @@ A recorded subscription can be measured perfectly while voluntary continuation r
 
 Source: ../01_Resources/48_Statistical_Virtues_and_Ontology/README.md
 
-## Slide 37: Sources, Claims, and Decisions
+## Slide 41: Sources, Claims, and Decisions
 
 A source reference, a supported claim, and a justified decision require different checks.
 
@@ -444,7 +476,39 @@ Preserve the passage or table, its version, the calculation, the claim, and the 
 
 Source: M1, Section 1.25. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md; (JustinTSmith, 2026). https://github.com/JustinTSmith/Agent-Epistemic-Engine/tree/ae6ad9296c5a85b787978b121d76408197d5c3da
 
-## Slide 38: Decision Discussion
+## Slide 42: Which Ends Deserve Pursuit?
+
+- Who selected the objective, and with what authority?
+- Which people bear its burdens or lose a choice?
+- Which reasons matter even when they are difficult to quantify?
+- An accurate algorithm can advance an objectionable end.
+
+Empirical analysis informs consequences and feasibility, while philosophical reasoning supplies the premises about ends, authority, and obligations. The limit of theoretical knowledge to objects of possible experience (Kant, 1781/1787) means that an empirical model does not exhaust the person represented. This limit differs from a missing variable that remains open to investigation. Practical respect has its own justification in the Groundwork (Kant, 1785), developed alongside these distinctions in M9 §9.41.
+
+Source: M1 §1.20 and M9 §9.41. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+
+## Slide 43: Who Chooses the Objective?
+
+- The sponsor rewards one outcome; consumers may value another.
+- Identify the duty governing the analyst’s judgment.
+- Examine outcomes and alternatives before estimating effects.
+- Give affected people a way to challenge the recommendation.
+
+A seller and buyer can have opposing interests. A conflict of interest arises when an incentive threatens judgment owed under a responsibility. An analyst who is rewarded for favorable findings while responsible for accurate evaluation faces such a pressure. A correct calculation can still answer a question chosen to omit consumer burdens. Ask who funds measurement, chooses the horizon, and can require a redesign.
+
+Source: M1 §1.22 and M9 §9.45. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+
+## Slide 44: A Useful Revision Condition
+
+- Name an observation that would change the recommendation.
+- State who will check it and when.
+- Keep the original result available for comparison.
+
+A revision condition turns a vague commitment to learning into a decision rule. A changed effect, an unexpected customer burden, or a failed measurement assumption may each require a different response. Preserve that distinction when reviewing AI output.
+
+Source: Marketing Analytics Lecture Notes. [M1 lecture notes](../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md)
+
+## Slide 45: Decision Discussion
 
 - Which customer receives the renewal offer?
 - What changes if every treated renewal receives a discount?

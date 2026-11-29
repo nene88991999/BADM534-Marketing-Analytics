@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>=Latex,
+  every node/.style={font=\small,align=center},
+  box/.style={draw=IlliniBlue,line width=.9pt,text width=3.5cm,minimum height=1.3cm,inner sep=6pt},
+  link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[box] (average) at (0,0) {Same aggregate increase\\\textbf{\$2 per MWh}};
+\node[box] (uniform) at (6,1.05) {1,000 households\\Each pays \textbf{\$2 more}};
+\node[box,draw=IlliniOrange,line width=1.3pt] (concentrated) at (6,-1.05) {100 pay \textbf{\$20 more}\\900 pay no more};
+\draw[link] (average.east) -- (uniform.west);
+\draw[link] (average.east) -- (concentrated.west);
+\node[align=center,text width=10cm] at (3,-2.45)
+  {Both allocations collect \$2,000 from 1,000 households\\using one MWh each in the month.};
+\end{tikzpicture}

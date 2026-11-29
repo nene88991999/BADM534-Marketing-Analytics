@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=2.8cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (proposal) at (0,0) {Proposed action};
+\node[concept] (limited) at (3.5,0) {Limited deployment};
+\node[concept] (observe) at (7,0) {Observe outcomes};
+\node[concept] (continue) at (10.5,1.4) {Continue with reasons};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (stop) at (10.5,-1.4) {Stop or revise};
+\node[concept] (people) at (7,-1.8) {Customer challenge};
+\draw[link] (proposal) -- (limited);
+\draw[link] (limited) -- (observe);
+\draw[link] (observe) -- (continue);
+\draw[link] (observe) -- (stop);
+\draw[link] (people) -- (stop);
+\end{tikzpicture}

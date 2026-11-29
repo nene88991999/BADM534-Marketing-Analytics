@@ -16,27 +16,24 @@ Session 09. M6. 170 minutes.
 
 ## Related Materials
 
-- [M6 lecture notes](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
-- [Runnable small examples](../03_Data_and_Code/Lecture_Examples/session_examples.py)
-- [mHealth experiment planning](../03_Data_and_Code/mHealth/recurring_examples/m06.py)
-- [Ethics and regulation](../06_Lecture_Notes/ETHICS_AND_REGULATION.md)
-- [AI workflow calculations](../03_Data_and_Code/AI_Workflows/README.md)
-- [Consumer Agency Literature and Clustering](../03_Data_and_Code/Consumer_Agency_Literature/README.md)
-- [AI Experimentation and Pricing](../01_Resources/16_AI_Experimentation_and_Pricing/README.md)
-- [Human and Synthetic Evidence](../03_Data_and_Code/Auxiliary_Data/README.md)
-- [Auxiliary Data: Optional Practice](../07_Labs/Auxiliary_Data/README.md)
-- [Agent Workflow Evaluation and Practice](../07_Labs/Agent_Workflows/README.md)
-- [Statistical Inference: Code and Results](../03_Data_and_Code/Statistical_Inference/README.md)
-- [Statistical Evidence: Optional Practice](../07_Labs/Statistical_Inference/README.md)
-- [Coding Workflows: Published Evidence](../01_Resources/40_Econometric_Coding_Workflows/README.md)
-- [Coding Workflows: Python and Checks](../03_Data_and_Code/Agent_Workflows/README.md)
-- ../01_Resources/41_Statistical_Claims_and_Decisions/README.md
-- [Pricing, Individual Reasons, and Antitrust Practice](../07_Labs/Scanlon_Pricing/README.md)
-- [Analytical Arguments: Python and Results](../03_Data_and_Code/Analytical_Arguments/README.md)
-- [Five-Step Argument Practice](../07_Labs/Philosophical_Arguments/README.md)
-- ../07_Labs/AI_Augmented_Learning/README.md
-- [Evidence Standards and Optional Practice](../07_Labs/Evidence_Standards/README.md)
-- [Modern Power and Harm Bounds](../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md)
+- [M6. Causal Effects and Marketing Experiments](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
+- [Statistical Inference and AI-Assisted Analysis](../03_Data_and_Code/Statistical_Inference/README.md)
+- [Evidence Thresholds and the Costs of Error](../03_Data_and_Code/Evidence_Standards/README.md)
+- [Recurring mHealth Examples](../03_Data_and_Code/mHealth/recurring_examples/README.md)
+
+[Midpoint activity: An Experiment That Can Answer the Decision](activities/S09.md)
+
+## Meeting Rhythm
+
+| Elapsed Minutes | Slides | Focus |
+| --- | --- | --- |
+| 0–20 | 1–7 | Decision and conceptual comparison |
+| 20–55 | 8–16 | Mechanism and evidence |
+| 55–75 | 17–21 | Interpretation and competing explanations |
+| 75–100 | 22–26 | An Experiment That Can Answer the Decision |
+| 100–110 | 27–27 | Break |
+| 110–140 | 28–36 | Application and substantive consequences |
+| 140–170 | 37–45 | Justification, challenge, and decision |
 
 ## Slide 1: Experiments and Incremental Value
 
@@ -44,11 +41,11 @@ Marketing Analytics. By Nathan Yang.
 
 ## Slide 2: Comparable Markets Receive Different Assignments
 
-![A merchant sends packages across two separate bridges to comparable villages. Distinct pennants represent treatment assignments.](assets/experiment_bridges.png)
+![Two routes deliver comparable packages to separate markets.](assets/experiment_bridges.png)
 
-A merchant sends packages across two separate bridges to comparable villages. Distinct pennants represent treatment assignments.
+Two routes deliver comparable packages to separate markets.
 
-Random assignment balances potential outcomes in expectation. The comparison still requires well-defined outcomes, complete measurement, and an appropriate unit of assignment.
+Assignment supplies a comparison only under the relevant design and exposure conditions.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
@@ -76,7 +73,19 @@ The average treatment effect concerns the specified eligible population and trea
 
 Source: M6, Section 6.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 5: Selection Creates an Alternative Explanation
+## Slide 5: Assignment and Response Are Different Events
+
+Conditioning on opening discards the original randomized comparison.
+
+**Figure description:** Assignment precedes delivery, opening, and purchase. Prior engagement affects both opening and purchase.
+
+[Editable TikZ](figures/S09_assignment.tex)
+
+The assignment effect compares everyone assigned across groups. A comparison restricted to openers selects a response that can depend on engagement. Keep the assignment roster intact unless a different estimand and its identifying assumptions are explicit.
+
+Source: Marketing Analytics Lecture Notes, corresponding module.
+
+## Slide 6: Selection Creates an Alternative Explanation
 
 Randomized assignment is distinct from engagement-driven email opening.
 
@@ -88,7 +97,7 @@ Control variables should follow the causal structure and timing. Conditioning on
 
 Source: M6, Section 6.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 6: Email Assignment and Purchase
+## Slide 7: Email Assignment and Purchase
 
 | Assigned Group | Customers | Purchases | Rate |
 | --- | --- | --- | --- |
@@ -101,7 +110,7 @@ The difference is three percentage points. Relative to a 10% control rate, that 
 
 Source: M6, Section 6.4, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 7: An Assignment-Effect Estimate
+## Slide 8: An Assignment-Effect Estimate
 
 Compare purchase rates across all assigned customers.
 
@@ -115,7 +124,7 @@ This is an intention-to-treat comparison under the stated randomized design. An 
 
 Source: M6, Section 6.4, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 8: Sampling Uncertainty
+## Slide 9: Sampling Uncertainty
 
 Use an independent-group approximation for the synthetic binary outcomes.
 
@@ -129,7 +138,7 @@ The interval uses a large-sample normal approximation and independent customer a
 
 Source: M6, Section 6.4, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 9: Contribution and Decision Uncertainty
+## Slide 10: Contribution and Decision Uncertainty
 
 - An extra purchase contributes 40 dollars.
 - Delivery costs 0.50 dollars per assigned customer.
@@ -139,7 +148,7 @@ The same transformation of the effect interval gives approximately -0.42 to 1.82
 
 Source: M6, Section 6.4, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 10: A Significant Campaign Can Lose Money
+## Slide 11: A Significant Campaign Can Lose Money
 
 Hypothetical customer-level randomization; fixed margin and contact cost.
 
@@ -151,7 +160,7 @@ One million independent customers per arm yield 100,000 control purchases and 10
 
 Source: M6 §§6.32–6.33. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 11: False Positives Need the Right Denominator
+## Slide 12: False Positives Need the Right Denominator
 
 - Suppose 800 true nulls and 200 nonzero effects are tested.
 - Size 5% and power 80% imply 40 false and 160 true rejections in expectation.
@@ -160,26 +169,6 @@ Source: M6 §§6.32–6.33. ../06_Lecture_Notes/modules/M06_Causal_Inference_and
 These are hypothetical prespecified tests. The ratio of expected counts differs from size conditional on a true null. It is not automatically the expected realized false-discovery proportion or the probability that a particular claim is false. Selection and multiplicity require explicit procedures. The program varies the null fraction and power.
 
 Source: M6 §§6.32–6.33. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
-
-## Slide 12: The Experiment Calculation
-
-Reproduce the effect and its contribution implication.
-
-```python
-from math import sqrt
-p1, p0, n = 0.13, 0.10, 1000
-effect = p1 - p0
-se = sqrt(p1*(1-p1)/n + p0*(1-p0)/n)
-interval = (effect - 1.96*se, effect + 1.96*se)
-profit = 40 * effect - 0.50
-assert round(profit, 2) == 0.70
-```
-
-The point estimate is positive while the contribution interval includes losses.
-
-If treatment changes basket size, returns, or margins, purchase incidence alone no longer gives the contribution effect. Measuring contribution directly can better match the decision.
-
-Source: M6, Section 6.4, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
 ## Slide 13: Power Begins with the Useful Effect
 
@@ -203,7 +192,7 @@ Table 2 column 4 gives slope 0.261 and clustered SE 0.158. The reference exposur
 
 Source: M6 §§6.33–6.34. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 15: Check the Interpretation Against the Table
+## Slide 15: The Table and Its Interpretation
 
 - Table 4: the direct developer-difference test has p = 0.101.
 - Table 7: sales of 291 MWh per added MW have SE = 493.
@@ -235,7 +224,19 @@ The joint test has two restrictions and size 5%. Every point on the boundary giv
 
 Source: M6 §6.34. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 18: The Consequences of Two Statistical Errors
+## Slide 18: Statistical Errors Have Human Consequences
+
+The appropriate action depends on consequences and available alternatives.
+
+**Figure description:** False alarms and missed harms lead to different burdens. Neither row receives an automatic moral priority.
+
+[Editable TikZ](figures/S09_errors.tex)
+
+A significance level controls a probability under a specified null. It does not determine the relative seriousness of waiting and acting. Identify the people affected, reversibility, and feasible interim responses before choosing an evidentiary threshold.
+
+Source: Marketing Analytics Lecture Notes, corresponding module.
+
+## Slide 19: The Consequences of Two Statistical Errors
 
 Fix the null as absence of specified harm; act when the signal exceeds a threshold.
 
@@ -249,7 +250,7 @@ Pi is the harmful share before observing a signal. Alpha is the false-positive r
 
 Source: ../03_Data_and_Code/Evidence_Standards/README.md
 
-## Slide 19: Fixed Evidence, Unequal Error Costs
+## Slide 20: Fixed Evidence, Unequal Error Costs
 
 Fixed signals and prevalence; only the action threshold changes.
 
@@ -261,7 +262,7 @@ Only the action threshold changes along the curve. The minimum accepts a 27.4 pe
 
 Source: ../03_Data_and_Code/Evidence_Standards/README.md
 
-## Slide 20: Reverse the Costs and Reconsider the Action
+## Slide 21: Reverse the Costs and Reconsider the Action
 
 - Keep the same signals and ten-percent harmful share.
 - Mistaken intervention now costs 20; missed harm costs 1.
@@ -271,7 +272,67 @@ Under reversed costs, expected loss is 0.936 for the five-percent rule, 0.243 fo
 
 Source: ../03_Data_and_Code/Evidence_Standards/README.md
 
-## Slide 21: A Cancelled Project Can Affect the Control Group
+## Slide 22: An Experiment That Can Answer the Decision
+
+- A team plans a test of a marketing intervention. It proposes the largest available sample, a conventional significance threshold, and a claim of no harm whenever the null is not rejected.
+- What result would justify action, and what would justify reassurance?
+- Discuss in a small group and give one reason for your initial judgment.
+
+A team plans a test of a marketing intervention. It proposes the largest available sample, a conventional significance threshold, and a claim of no harm whenever the null is not rejected.
+
+Source: [Midpoint activity](activities/S09.md). [M6 lecture notes](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
+
+## Slide 23: Evidence for the Comparison
+
+- The customer burden has an economically relevant scale.
+- Repeated observations can share customers or stores.
+- A near-zero estimate can coexist with substantial uncertainty.
+
+Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+
+Source: [Midpoint activity](activities/S09.md). [M6 lecture notes](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
+
+## Slide 24: A Defensible Group Response
+
+- Define a meaningful harmful effect before choosing the sample.
+- Specify assignment, dependence, and the relevant power calculation.
+- State what result could support a small-harm claim.
+
+Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+Source: [Midpoint activity](activities/S09.md). [M6 lecture notes](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
+
+## Slide 25: The Strongest Challenge
+
+- Which meaningful harms would often remain undetected?
+- Does the outcome represent the burden in the public claim?
+- Would interim protection require the same evidence as a final causal finding?
+
+Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+Source: [Midpoint activity](activities/S09.md). [M6 lecture notes](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
+
+## Slide 26: Reasons for the Revised Decision
+
+- A power calculation asks about detection under specified alternatives.
+- Nonrejection supplies no general bound on harm.
+- A reassurance claim needs an appropriate outcome and a meaningful bound.
+
+Prospective or inverse-power reasoning makes the effect size and probability of detection explicit (Andrews, 1989). The electricity example illustrates why weak evidence can leave important harm unexcluded. The result supports an assessment of the assurance’s warrant, not an automatic estimate of the true harm.
+
+Source: [Midpoint activity](activities/S09.md). [M6 lecture notes](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
+
+## Slide 27: A Quiet Signal and an Approaching Storm
+
+![A watchkeeper studies a still pond while clouds gather beyond a ridge.](assets/missed_storm.png)
+
+A watchkeeper studies a still pond while clouds gather beyond a ridge.
+
+A quiet indicator can miss a consequential change. Detection depends on the indicator, noise, and the size of the change.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
+
+## Slide 28: A Cancelled Project Can Affect the Control Group
 
 Operating capacity and project-related cost exposure have different timelines.
 
@@ -283,7 +344,7 @@ The paper anchors treatment to operating capacity and excludes donors with speci
 
 Source: M6 §6.35. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 22: Fixed and Adaptive Research Designs
+## Slide 29: Fixed and Adaptive Research Designs
 
 - Known features and variances determine information at each profile.
 - A fixed allocation attains the leading minimum cost at high accuracy in the linear model.
@@ -293,7 +354,7 @@ Theorem 1 concerns worst-case coefficient MSE under the stated linear Gaussian m
 
 Source: (Jasin et al., 2026). https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298
 
-## Slide 23: Implementation Checks
+## Slide 30: Implementation Checks
 
 - Reconcile assigned counts and intended allocation.
 - Check missing outcomes and tracking by assignment.
@@ -304,7 +365,7 @@ A randomization protocol does not prevent differential tracking failures. Sample
 
 Source: M6, Section 6.6, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 24: Prior Outcomes and Precision
+## Slide 31: Prior Outcomes and Precision
 
 Adjust the outcome using a pre-treatment measure $X$.
 
@@ -318,7 +379,7 @@ CUPED uses a pre-treatment covariate and an appropriately specified adjustment. 
 
 Source: M6, Section 6.15, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 25: mHealth Baseline Activity Improves Precision
+## Slide 32: mHealth Baseline Activity Improves Precision
 
 Planning calculation uses historical user-level variance and a five-point target.
 
@@ -330,73 +391,7 @@ These are power-planning implications of observed historical variances, not a re
 
 Source: M6, Section 6.15, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 26: Model and Library Contributions
-
-Synthetic counts: 100 assigned tasks per condition; common rubric and resource limits.
-
-**Figure description:** Without the library, passing tasks rise from 60% with the earlier model to 65% with the newer model. With the library, they rise from 70% to 85%. The library gain increases from 10 to 20 percentage points.
-
-[Editable TikZ](../06_Lecture_Notes/figures/M06_ai_factorial.tex)
-
-The interaction is ten percentage points. Moving from the initial condition to the newer model with the library improves the imposed rate by twenty-five points. Independent assignments, valid reference outcomes, and fresh tasks would be required for an empirical causal comparison. These counts are constructed, with unfinished tasks counted as failures.
-
-Source: Marketing Analytics Lecture Notes, M6 §6.19.
-
-## Slide 27: An Interaction Calculation
-
-The four rates are imposed teaching inputs.
-
-```python
-q00, q01, q10, q11 = 0.60, 0.70, 0.65, 0.85
-model_alone = q10 - q00
-library_after_model = q11 - q10
-interaction = (q11-q10) - (q01-q00)
-assert round(interaction, 2) == 0.10
-assert round(model_alone + library_after_model, 2) == 0.25
-```
-
-A joint gain does not uniquely allocate the interaction to either component.
-
-Run factorial.py to reproduce both paths to the joint change using exact rational arithmetic. Randomize at the team or project level when outputs share personnel, prompts, or helper code. Record actual cost alongside pass rates and resource ceilings.
-
-Source: M6 §6.19. ../03_Data_and_Code/AI_Workflows/factorial.py
-
-## Slide 28: A Fixed Model and Four Workflows
-
-- Cross explicit information with independent development feedback.
-- Reset each run and randomize cell order within repetitions.
-- Freeze the program before evaluating August.
-- Count failed and missing outputs among assigned attempts.
-
-M6 §6.29 defines q_cf as the probability of a valid output for a fixed task and model configuration. The interaction is (q11-q01)-(q10-q00). Its sign describes complementarity for that outcome. Repeated runs on one task measure conditional variation; generalization requires additional task families. A trace suggests a diagnosis, while a controlled intervention identifies the effect of a component.
-
-Source: (Li et al., 2026, §§8–9). Original course applications: ../01_Resources/35_Agent_Workflow_Evaluation/README.md ../03_Data_and_Code/Agent_Workflows/README.md
-
-## Slide 29: Prompt Gains Depend on the Outcome Scale
-
-| Workflow | Gain (pp) | Baseline Failures Removed |
-| --- | --- | --- |
-| Chatbot | 4.42 | 23.86% |
-| Self-Repair | 1.78 | 23.40% |
-| Agent | 0.79 | 26.15% |
-
-One example versus none; 7,200 runs per prompt-by-workflow cell.
-
-The no-example success rates are 81.49%, 92.40%, and 96.97%, leaving different amounts of failure available to reduce. Dividing the success gain by one minus the no-example success rate measures the fraction of remaining failures removed. On the additive scale, the agent-minus-chatbot interaction is -3.625 percentage points, yet a smaller gain near perfect success can remove the same fraction of failures. The scale therefore belongs in the estimand, and shared tasks and datasets determine the uncertainty unit. M1 §1.19 reconstructs the aggregates; M6 §6.31 develops the comparison.
-
-Source: (Galiani et al., 2026). ../01_Resources/40_Econometric_Coding_Workflows/README.md
-
-## Slide 30: Coding Exercise: An Experiment Plan
-
-- Compute the factorial contrasts alongside the email effect.
-- Change contribution, delivery cost, and the target effect.
-- Specify an mHealth recommendation assignment with a fixed user denominator.
-
-Run session_examples.py in the Lecture Examples folder S09. The mHealth experiment-planning scripts use historical variation and an explicitly simulated zero-effect assignment. Their output must remain labeled as planning and simulation. The AI_Workflows folder supplies complete standard-library calculations with synthetic inputs.
-
-Source: M6, Section 6.13, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
-
-## Slide 31: Interference and Assignment Units
+## Slide 33: Interference and Assignment Units
 
 - Customers can share offers or affect one another.
 - Stores can divert purchases from nearby locations.
@@ -406,7 +401,7 @@ If one treated store gains by taking business from a comparison store, the store
 
 Source: M6, Section 6.10, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 32: Assign Stores, Observe Customers
+## Slide 34: Assign Stores, Observe Customers
 
 Synthetic promotion: balanced store assignment and equal store sizes.
 
@@ -418,7 +413,7 @@ The effect is zero for every customer. Store shocks are independent across store
 
 Source: M6 §6.30. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 33: A Zero-Effect Promotion
+## Slide 35: A Zero-Effect Promotion
 
 | Calculation | Estimate (Dollars) | p-Value |
 | --- | --- | --- |
@@ -431,7 +426,7 @@ This is repetition zero from seed 20261125, retained without selecting a favorab
 
 Source: M6 §6.30. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 34: Dependence Changes False Discoveries
+## Slide 36: Dependence Changes False Discoveries
 
 Store means retain rejection rates near the nominal 5% level in this simulation.
 
@@ -443,7 +438,7 @@ Each correlation uses 4,000 newly generated experiments, 40 stores, 20 customers
 
 Source: M6 §6.30. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 35: A Treatment Arm Needs a Defensible Design
+## Slide 37: A Treatment Arm Needs a Defensible Design
 
 - Random assignment identifies a comparison.
 - The content of each treatment still affects the customers who receive it.
@@ -453,7 +448,7 @@ Randomization does not establish that a deceptive or harmful interface is accept
 
 Source: ETHICS_AND_REGULATION.md, M6.
 
-## Slide 36: Follow Purchases Through Returns
+## Slide 38: Follow Purchases Through Returns
 
 - Pressure and self-assurance can produce different purchase and return patterns.
 - Prespecify the eligible population and both outcome horizons.
@@ -462,26 +457,6 @@ Source: ETHICS_AND_REGULATION.md, M6.
 The verified abstract of the randomized online-retailing study reports stronger purchase responses alongside more returns under pressure nudges. Its full text remains unavailable in the collection. The directional result motivates balanced outcomes; exact effects and implementation details require the complete paper. A cancellation study should define eligibility at the initial request and compare lawful designs. See M6 Section 6.20.
 
 Source: https://doi.org/10.1177/00222437231180494
-
-## Slide 37: From Experiments to Generative Decisions
-
-- Within-campaign comparisons can supervise a model that proposes new messages.
-- The learned ranking inherits the outcome used to define success.
-- Evaluate new proposals in their deployment setting.
-
-Historical experimental comparisons train a language-model improver (Angelopoulos et al., 2026). The causal interpretation is tied to the randomized comparison and measured outcome. Transfer to new content requires new evidence.
-
-Source: https://leekevin.io/caLM.pdf
-
-## Slide 38: Human Review and Customer Evidence
-
-- Check factual claims and consequential terms before deployment.
-- Record customer understanding and the ability to refuse.
-- A robust commercial payoff still requires a justified objective.
-
-The Causal Alignment approach (Angelopoulos et al., 2026) includes human selection and acceptability checks. Their existence is material to a fair critique; their coverage remains a substantive question. Robust decision rules address a changed deployment distribution for a selected payoff (Farrell et al., 2026).
-
-Source: https://leekevin.io/caLM.pdf https://arxiv.org/abs/2609.07633
 
 ## Slide 39: Correct Estimation and Unequal Exposure
 
@@ -529,40 +504,7 @@ The probabilities are imposed population predictions, not estimates. Within-grou
 
 Source: M6 §6.38. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 43: A Criticism Also Needs Evidence
-
-- Nonrejection leaves a meaningful effect possible.
-- It does not identify the realized effect.
-- A possible contaminated control needs a documented exposure history.
-- State what would strengthen or reverse the criticism.
-
-Apply the same reasoning to the electricity case. Low sensitivity does not prove harm or uniquely explain a nonsignificant estimate. A cancelled-project construction motivates checking actual donor exposure; it does not establish that exposure. Preserve the source outcome, positive findings, and qualifications. The claim should be narrowed to what the evidence supports, and material uncertainty should remain visible.
-
-Source: M6 §6.38. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md M9 §9.40.4. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
-
-## Slide 44: Identify the Effects of Each Learning Feature
-
-Original synthetic population means; equal allocation and a common assessment.
-
-**Figure description:** Four cells cross questions with alternative formats. Baseline is 60%, questions only 66%, formats only 68%, and both 77%. Formats add 8 points without questions and 11 with questions; the interaction is 3 points.
-
-[Editable TikZ](../06_Lecture_Notes/figures/M06_learning_factorial.tex)
-
-The package changes two features simultaneously and gains 17 points. Alternative off-diagonal means of 77 for questions only and 60 for formats only preserve the same package gain while assigning it entirely to questions. The four-cell design distinguishes these accounts. None of these means is a measured course outcome.
-
-Source: M6 §6.39. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
-
-## Slide 45: Define Learning Before Evaluating the Tool
-
-- Separate immediate comprehension, delayed retention, and transfer.
-- Treat study time and selected formats as possible responses to assignment.
-- Specify a common assessment, meaningful improvement, and uncertainty.
-
-The published trial randomizes a learning package. A total-effect comparison allows the package to change how students use the permitted study time. Conditioning afterward on time or selected formats can change the estimand and create selection. A fixed-duration effect needs a design or identifying assumptions for that question. A pleasant experience and a supported objection remain distinct outcomes.
-
-Source: M6, Section 6.39, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
-
-## Slide 46: Which Null Supports Reassurance?
+## Slide 43: Which Null Supports Reassurance?
 
 - A zero-effect test asks whether the estimate distinguishes an effect from zero.
 - A harm-margin test asks whether the data exclude a specified increase.
@@ -572,7 +514,7 @@ A household assurance concerns a burden that matters to the affected person. Und
 
 Source: ../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md
 
-## Slide 47: Different Questions Have Different Rejection Regions
+## Slide 44: Different Questions Have Different Rejection Regions
 
 Fixed Gaussian SE: USD 1.059/MWh; 5% tests; illustrative margin USD 2/MWh.
 
@@ -584,31 +526,7 @@ Both regions use the same fixed reported uncertainty. The zero-null test detects
 
 Source: ../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md
 
-## Slide 48: The Displayed Residential Increases Remain Unexcluded
-
-| Margin | Power vs. Zero | Margin p | Folded p |
-| --- | --- | --- | --- |
-| USD 1/MWh | 15.7% | 0.760 | 0.756 |
-| USD 2/MWh | 47.2% | 0.406 | 0.406 |
-| USD 3/MWh | 80.9% | 0.119 | 0.119 |
-
-Estimate USD 1.749/MWh; one-sided 95% upper bound USD 3.491/MWh.
-
-The 41-treated-utility, 627-observation residential specification reports 0.261 with clustered SE 0.158 per exposure percentage point (Rana et al., 2026, Table 2, column 4, p. 23). Scale both by the 6.702-point reference exposure. Power is evaluated at each specified alternative; it is not observed power at the fitted effect. The positive-margin test, TOST, and scalar folded-normal equivalence test all fail at these illustrative margins. TOST p-values equal the displayed margin p-values. The last row shows why more than 80% power does not turn a realized nonrejection into evidence excluding the alternative. Fixed-Gaussian approximations and selected margins constrain the conclusion. M6 §6.49.
-
-Source: ../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md
-
-## Slide 49: Newer Methods Require the Actual Design
-
-- Panel power needs timing, covariance, assignment, and a specified effect.
-- Pre-trend equivalence needs joint estimates and their covariance.
-- Synthetic-control uncertainty needs the donor panel and prediction target.
-
-Serial-correlation power (Burlig et al., 2020), staggered timing (Schochet, 2022), pre-trend testing and sensitivity (Roth, 2022; Rambachan and Roth, 2023; Dette and Schumann, 2024), and synthetic-control uncertainty (Cattaneo et al., 2021, 2025a, 2025b) require different inputs. These full-design procedures have not been run on the source study. The scalar folded-normal calculation adapts an established test discussed in the modern equivalence framework. An imposed bias bound of zero, 0.5, or one USD/MWh raises the residential upper limit to 3.491, 3.991, or 4.491; it does not estimate actual bias. Canceled-project exposure motivates institutional evidence about donors rather than a chosen standard-error multiplier. M6 §§6.48–6.50.
-
-Source: ../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md
-
-## Slide 50: Experiment Discussion
+## Slide 45: Experiment Discussion
 
 - Would a conversion gain cover the campaign cost?
 - What changes if only email openers enter the analysis?

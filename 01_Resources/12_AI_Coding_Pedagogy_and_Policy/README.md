@@ -23,8 +23,8 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
 - [core] **[Generative AI without guardrails can harm learning: Evidence from high school mathematics](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4895486)** (2025). Bastani, H.; Bastani, O.; Sungu, A.; et al. *PNAS*
   `paper` · `intermediate` · `access: open` · `AI angle`
   Field experiment with about 1,000 Turkish high school math students: unrestricted GPT-4 ('GPT Base') raised practice scores 48% but lowered later unassisted exam scores 17%. A tutor version with teacher-designed hints ('GPT Tutor') raised practice 127% with no exam penalty.
-  *Use in wiki:* Required reading for the course's AI policy: explains why labs use hint-first tutors and unassisted checkpoints. Also a clean M6 example of a three-arm field experiment.
-  *Note:* The PNAS pages wouldn't load from this environment, so the URL is the SSRN working paper 'Generative AI Can Harm Learning', linked from Wharton Knowledge (https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education/) and from Mollick's 'Post-apocalyptic education'. PNAS title and venue as given in the brief; DOI and full author list not verified here.
+  *Use in wiki:* Use the three-arm field experiment to compare assisted practice, later unassisted performance, and tutor design. Relate the evidence to possible AI-use policies.
+  *Note:* The accessible source is the SSRN working paper 'Generative AI Can Harm Learning'. The catalog's journal metadata, DOI, and complete author list require independent verification against the published version.
 
 - [core] **[The Widening Gap: The Benefits and Harms of Generative AI for Novice Programmers](https://arxiv.org/abs/2405.17739)** (2024). Prather, J.; Reeves, B.; Leinonen, J.; MacNeil, S.; Randrianasolo, A. S.; Becker, B.; Kimmel, B.; Wright, J.; Briggs, B. *ICER 2024*
   `paper` · `intermediate` · `access: open` · `AI angle`
@@ -54,7 +54,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   `paper` · `intermediate` · `access: open` · `AI angle`
   EEG study of 54 participants writing essays with an LLM, a search engine, or no tools. LLM users showed the weakest brain connectivity, the lowest sense of ownership and trouble quoting their own essays; the authors call this 'cognitive debt'.
   *Use in wiki:* Use as a critical-reading exercise: students evaluate the design (small sample, 18 in the crossover session, essay task, preprint) before accepting the headlines.
-  *Note:* Not peer reviewed as of v2 (31 December 2025). MIT Media Lab project page: https://www.media.mit.edu/projects/your-brain-on-chatgpt/overview/. Published critiques couldn't be verified in this pass because the search budget ran out; the course should add one before assigning.
+  *Note:* Version 2 is dated December 31, 2025 and is a preprint. Evaluate the small sample, essay task, and crossover selection before interpreting the findings. Project page: https://www.media.mit.edu/projects/your-brain-on-chatgpt/overview/.
 
 - [recommended] **[Computing Education in the Era of Generative AI](https://arxiv.org/abs/2306.02608)** (2024). Denny, P.; Prather, J.; Becker, B. A.; Finnie-Ansley, J.; Hellas, A.; Leinonen, J.; Luxton-Reilly, A.; Reeves, B. N.; Santos, E. A.; Sarsa, S. *Communications of the ACM*
   `paper` · `intro` · `access: open` · `AI angle`
@@ -173,7 +173,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   `website` · `intro` · `access: open` · `AI angle`
   Official list of approved AI tools and data classifications. For students: Microsoft Copilot Chat, Illinois Chat, Google Gemini, Google NotebookLM and Zoom AI Companion, plus Illinois Computes for grad students. Faculty and staff only: Illinois ChatGPT ($11/month), Microsoft 365 Copilot add-on, and GitHub Copilot (security review advised).
   *Use in wiki:* Link from the wiki's 'Tools and accounts' page; Gemini (Internal and Public data) is the licensed path for Colab-adjacent work, and Claude and ChatGPT Edu are not on the student list.
-  *Note:* Checked 2026-10-23: Claude isn't listed; ChatGPT is faculty and staff only. Gemini page (https://genai.illinois.edu/ai-apps-google-gemini/) says Public and Internal data only, Illinois-managed account required, and doesn't mention Gemini in Colab or Gemini CLI. Illinois Chat: https://chat.illinois.edu/. Students can get GitHub Copilot separately through GitHub Education (not verified here).
+  *Note:* The October 23, 2026 listing omits Claude and restricts its ChatGPT offering to faculty and staff. The Gemini page permits Public and Internal data through an Illinois-managed account and does not specify Colab or CLI access: https://genai.illinois.edu/ai-apps-google-gemini/. Confirm current eligibility and data permissions before use. Illinois Chat: https://chat.illinois.edu/.
 
 - [core] **[Integrate AI into your Teaching (CITL, Illinois)](https://citl.illinois.edu/integrate-ai-your-teaching)** (2026). Center for Innovation in Teaching & Learning, University of Illinois. *citl.illinois.edu*
   `website` · `intro` · `access: open` · `AI angle`

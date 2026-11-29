@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=2.8cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (plan) at (0,0) {Project announced};
+\node[concept] (invest) at (3.5,0) {Utility invests};
+\node[concept] (open) at (7,1.4) {Facility opens};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (cancel) at (7,-1.4) {Project cancelled};
+\node[concept] (bills) at (10.5,0) {Cost allocation and bills};
+\draw[link] (plan) -- (invest);
+\draw[link] (invest) -- (open);
+\draw[link] (invest) -- (cancel);
+\draw[link] (open) -- (bills);
+\draw[link] (cancel) -- (bills);
+\end{tikzpicture}

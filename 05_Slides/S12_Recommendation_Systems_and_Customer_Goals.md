@@ -14,17 +14,40 @@ Session 12. M7. 170 minutes.
 
 ## Related Materials
 
-- [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
-- [Runnable small examples](../03_Data_and_Code/Lecture_Examples/session_examples.py)
-- [mHealth recommendation program](../03_Data_and_Code/mHealth/recurring_examples/m07.py)
-- [Ethics and regulation](../06_Lecture_Notes/ETHICS_AND_REGULATION.md)
-- [Consumer Agency Literature and Clustering](../03_Data_and_Code/Consumer_Agency_Literature/README.md)
+- [M7. Prediction, Machine Learning, and Marketing Actions](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+- [Recurring mHealth Examples](../03_Data_and_Code/mHealth/recurring_examples/README.md)
+- [Synthetic Lecture Examples](../03_Data_and_Code/Lecture_Examples/README.md)
+- [Ethics and Regulation in Marketing Analytics](../06_Lecture_Notes/ETHICS_AND_REGULATION.md)
+
+[Midpoint activity: A Recommendation with a Customer-Owned Goal](activities/S12.md)
+
+## Meeting Rhythm
+
+| Elapsed Minutes | Slides | Focus |
+| --- | --- | --- |
+| 0–20 | 1–7 | Decision and conceptual comparison |
+| 20–55 | 8–16 | Mechanism and evidence |
+| 55–75 | 17–21 | Interpretation and competing explanations |
+| 75–100 | 22–26 | A Recommendation with a Customer-Owned Goal |
+| 100–110 | 27–27 | Break |
+| 110–140 | 28–36 | Application and substantive consequences |
+| 140–170 | 37–45 | Justification, challenge, and decision |
 
 ## Slide 1: Recommendation Systems and Customer Goals
 
 Marketing Analytics. By Nathan Yang.
 
-## Slide 2: A Returning-Customer Decision
+## Slide 2: Which Options Are Offered?
+
+![A reader considers several scrolls while an attendant selects a few from a large library.](assets/recommendation_library.png)
+
+A reader considers several scrolls while an attendant selects a few from a large library.
+
+A recommendation begins with the options made available. Accurate ranking within a restricted selection can still omit a useful alternative.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
+
+## Slide 3: A Returning-Customer Decision
 
 - An mHealth user returns to log a meal.
 - The system chooses among eligible categories using earlier histories.
@@ -34,7 +57,7 @@ The next logged basket differs from the next item row. A basket can contain seve
 
 Source: M7, Section 7.15, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md
 
-## Slide 3: The Candidate Set
+## Slide 4: The Candidate Set
 
 - Candidate generation determines what can be recommended.
 - Scoring compares eligible items using current information.
@@ -44,7 +67,39 @@ A strong ranking model cannot recover an item excluded during candidate generati
 
 Source: M7, Section 7.10, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md
 
-## Slide 4: Recommendation Models
+## Slide 5: Ranking Begins with the Available Options
+
+A ranking metric evaluates only the candidates it receives.
+
+**Figure description:** The catalog passes through availability and permission filters, then a customer-goal restriction, before ranking. Excluded candidates are shown below.
+
+[Editable TikZ](figures/S12_candidates.tex)
+
+A recommender can rank its candidates correctly while omitting a useful alternative. Examine availability, eligibility, and customer-selected restrictions before comparing scoring models. Record the candidate set with the result.
+
+Source: Marketing Analytics Lecture Notes, corresponding module.
+
+## Slide 6: Availability is Part of the Choice Set
+
+- Stock, eligibility, and delivery affect feasible options.
+- A previously popular item may be unavailable now.
+- Evaluate the list customers actually receive.
+
+A recommendation metric based on an unconstrained catalog can overstate usefulness. Match the candidate set to the deployment time and the customer’s circumstances.
+
+Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 7: An Unobserved Click Has Several Explanations
+
+- The customer may never have seen the item.
+- The item may have been irrelevant or unavailable.
+- Record exposure before treating absence as dislike.
+
+Implicit-feedback data combine opportunity and response. A negative sampling rule supplies an analytical convention; its interpretation depends on how exposure was generated.
+
+Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 8: Recommendation Models
 
 - Content models compare item attributes and customer histories.
 - Collaborative models learn patterns across customers and items.
@@ -54,7 +109,7 @@ A content model can help with new items that lack interactions. A collaborative 
 
 Source: M7, Section 7.10, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md
 
-## Slide 5: Histories Must Precede the Basket
+## Slide 9: Histories Must Precede the Basket
 
 mHealth evaluation freezes histories and candidate sets at the forecast origin.
 
@@ -66,7 +121,7 @@ Returning-user prediction uses each user's earlier history while holding out lat
 
 Source: M7, Section 7.15.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md
 
-## Slide 6: Recall Among Relevant Categories
+## Slide 10: Recall Among Relevant Categories
 
 Let $L_i$ be the top-k list and $B_i$ the categories in the next observed basket.
 
@@ -80,7 +135,7 @@ Report how empty baskets and unavailable categories are handled. Average per eve
 
 Source: M7, Section 7.11, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md
 
-## Slide 7: Position Matters
+## Slide 11: Position Matters
 
 Discount lower-ranked relevant items when their positions affect exposure.
 
@@ -94,7 +149,7 @@ NDCG depends on the candidate set and relevance definition. Unobserved engagemen
 
 Source: M7, Section 7.11, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md
 
-## Slide 8: Basket Associations
+## Slide 12: Basket Associations
 
 - Support counts how often items occur together.
 - Confidence conditions on the antecedent item.
@@ -104,7 +159,7 @@ Positive lift describes items appearing together more often than their marginal 
 
 Source: M7, Section 7.17, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md
 
-## Slide 9: Lift Changes the Baseline Comparison
+## Slide 13: Lift Changes the Baseline Comparison
 
 mHealth basket rules use distinct baskets and future validation.
 
@@ -116,7 +171,47 @@ Counting item rows instead of distinct baskets changes the denominator and can i
 
 Source: M7, Section 7.17, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md
 
-## Slide 10: Relevance and a Customer Goal
+## Slide 14: Association and the Popularity Baseline
+
+- A frequent item can co-occur with many baskets.
+- Compare joint purchase with its baseline frequency.
+- Ask whether the association informs a useful action.
+
+Lift rescales co-occurrence relative to marginal frequencies. A large lift for a rare pair can still have little reach. Evaluate both the comparison and the size of the relevant population.
+
+Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 15: A Customer Can Reject an Objective
+
+- A click may reflect curiosity or obligation.
+- An explicit goal can favor a different ranking.
+- Allow the customer to revise or stop personalization.
+
+The outcome a model predicts need not be the outcome the customer wants optimized. Control over the objective gives practical content to the claim that a system serves the user.
+
+Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 16: A New Customer Has a Short History
+
+- Use a transparent baseline when information is scarce.
+- Ask for preferences only when useful and proportionate.
+- Preserve an option to proceed without profiling.
+
+A long inferred profile is not a prerequisite for every useful recommendation. Compare the additional information’s benefit with its collection burden and the availability of simpler alternatives.
+
+Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 17: Position Changes the Chance to Respond
+
+- High-ranked options receive more attention.
+- Observed clicks mix preference with placement.
+- Compare rankings under a defensible exposure design.
+
+Position is part of the intervention. Evaluating click probabilities without accounting for placement can reward the existing exposure policy and conceal useful alternatives.
+
+Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 18: Relevance and a Customer Goal
 
 Combine relevance $s_j$ with a goal score $g_j$ using an explicit weight.
 
@@ -130,7 +225,7 @@ A goal score should reflect a defined customer objective and validated measureme
 
 Source: M7, Section 7.12.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md
 
-## Slide 11: Small Weight Changes Can Change the First Item
+## Slide 19: Small Weight Changes Can Change the First Item
 
 Synthetic item scores. Relevance and goal scores stay fixed.
 
@@ -142,28 +237,7 @@ A recommendation can be discontinuous in a tuning weight. Sensitivity analysis s
 
 Source: M7, Section 7.12.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md
 
-## Slide 12: A Three-Item Basket Check
-
-The list contains A, B, and C. The basket contains A and C.
-
-```python
-from math import log2
-ranked = ['A', 'B', 'C']
-relevant = {'A', 'C'}
-recall = len(set(ranked) & relevant) / len(relevant)
-dcg = sum((x in relevant) / log2(r+2)
-          for r,x in enumerate(ranked))
-ideal = 1 + 1/log2(3)
-assert recall == 1.0
-```
-
-Recall is 1.0, while NDCG is about 0.920 because B occupies the second position.
-
-The calculation uses binary relevance. It assumes all relevant items are eligible and that the observation window defines a valid basket.
-
-Source: M7, Section 7.11, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md
-
-## Slide 13: LLM Explanations
+## Slide 20: LLM Explanations
 
 - Explain a recommendation using verified item attributes.
 - Check whether stated reasons are factually supported.
@@ -173,7 +247,7 @@ An explanation can sound plausible while inventing a nutritional property or cla
 
 Source: M7, Section 7.13, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md
 
-## Slide 14: Offline and Online Outcomes
+## Slide 21: Offline and Online Outcomes
 
 - A hit in a historical basket measures predictive overlap.
 - A recommendation changes exposure and may change behavior.
@@ -183,7 +257,79 @@ An unrecorded category can reflect absent exposure, unavailable products, or dis
 
 Source: M7, Section 7.15, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md
 
-## Slide 15: Personalization Can Improve Consumer Welfare
+## Slide 22: A Recommendation with a Customer-Owned Goal
+
+- An mHealth recommendation system ranks foods using past logging. The platform prefers repeated use; a customer wants a convenient meal consistent with a self-selected nutrition goal.
+- Which list best serves the customer’s stated goal, and why?
+- Discuss in a small group and give one reason for your initial judgment.
+
+An mHealth recommendation system ranks foods using past logging. The platform prefers repeated use; a customer wants a convenient meal consistent with a self-selected nutrition goal.
+
+Source: [Midpoint activity](activities/S12.md). [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 23: Evidence for the Comparison
+
+- Recorded foods reflect previous exposure and logging.
+- Candidate availability limits the options.
+- A click differs from progress toward a chosen goal.
+
+Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+
+Source: [Midpoint activity](activities/S12.md). [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 24: A Defensible Group Response
+
+- Define the candidate set and the customer’s goal.
+- Explain the tradeoff in the proposed ranking.
+- Specify an outcome and time horizon for evaluation.
+
+Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+Source: [Midpoint activity](activities/S12.md). [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 25: The Strongest Challenge
+
+- Can the customer change or reject the goal?
+- What would an unseen alternative contribute?
+- Which claim about health exceeds the available evidence?
+
+Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+Source: [Midpoint activity](activities/S12.md). [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 26: Reasons for the Revised Decision
+
+- Make the objective and its owner explicit.
+- Evaluate the delivered options and later outcomes.
+- Preserve an effective way to decline or revise personalization.
+
+The recommendation should support a feasible customer choice. A ranking based on recorded behavior may be useful without measuring usual intake or a causal health benefit. Evaluate the claim at the level actually supported by the data.
+
+Source: [Midpoint activity](activities/S12.md). [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 27: A Customer Chooses a Destination
+
+![A traveler points toward a quiet destination while a guide offers several open paths.](assets/chosen_path.png)
+
+A traveler points toward a quiet destination while a guide offers several open paths.
+
+Customer goals supply a reason for ranking alternatives. The guide remains answerable to the destination the traveler chooses.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
+
+## Slide 28: Clicks Reflect Exposure as Well as Interest
+
+Learning from selected exposure can repeatedly favor familiar options.
+
+**Figure description:** Ranking determines displayed options, which affect clicks and the next model. Customer interest also affects clicks.
+
+[Editable TikZ](figures/S12_feedback.tex)
+
+An unclicked item may have been unseen. Evaluation should preserve exposure probabilities where available and examine variety, customer goals, and long-run outcomes. Feedback can amplify an early ranking advantage without proving superior customer value.
+
+Source: Marketing Analytics Lecture Notes, corresponding module.
+
+## Slide 29: Personalization Can Improve Consumer Welfare
 
 - A ranking experiment found more search and purchasing.
 - Its structural model estimated higher consumer surplus despite profit weighting.
@@ -193,18 +339,7 @@ Welfare Effects of Personalized Rankings compares personalized rankings with uni
 
 Source: https://doi.org/10.1287/mksc.2023.1441 and https://doi.org/10.1287/mksc.2023.0117
 
-## Slide 16: Coding Exercise: Ranking with a Goal
-
-- Compare popularity and personal-frequency baselines.
-- Tune the goal weight on validation baskets.
-- Evaluate the fixed choice on later baskets.
-- Assess one generated explanation against item attributes.
-
-Run session_examples.py in the Lecture Examples folder S12 for the NDCG check. The full mHealth m07.py program defines the candidate and basket windows. Preserve the final test period for evaluation.
-
-Source: M7, Section 7.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md
-
-## Slide 17: Customer Control of Recommendations
+## Slide 30: Customer Control of Recommendations
 
 - A customer can accept a suggested goal or reject it.
 - Factual explanations should distinguish evidence from an inferred preference.
@@ -214,7 +349,149 @@ A nominal control that does not affect the recommendation can leave the customer
 
 Source: ETHICS_AND_REGULATION.md, M7.
 
-## Slide 18: Recommendation Discussion
+## Slide 31: A Goal with a Clear Owner
+
+- Identify who selected the goal.
+- Give the customer a meaningful way to revise it.
+- Explain which options the goal excludes.
+
+A nutrition goal, convenience preference, and commercial margin can produce different lists. The system should explain the relevant tradeoff and the authority behind the weighting rule.
+
+Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 32: An Immediate Click and a Later Outcome
+
+- Choose a horizon that matches the promised benefit.
+- Follow returns, dissatisfaction, or repeated use when relevant.
+- Preserve the original eligibility denominator.
+
+Short-run response can misrepresent longer-run customer outcomes. A recommendation that induces a click may create a costly return or displace an option the customer would prefer later.
+
+Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 33: Useful Variety and Irrelevant Variety
+
+- Diversity can expand the set of encountered options.
+- Irrelevant variety can make choice harder.
+- Evaluate variety against the customer’s purpose.
+
+A diversity statistic requires a representation of similarity. Its increase is not automatically a welfare improvement. Explain which omitted alternatives become available and why they matter.
+
+Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 34: Ranking and Probability Are Different Outputs
+
+- A ranking orders candidates.
+- A calibrated probability quantifies a particular event.
+- Capacity decisions can require both.
+
+Two models can preserve the same ranking while predicting very different probabilities. A service or stock decision needs calibration on the relevant population, while an ordinal ranking metric may not reveal that difference.
+
+Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 35: A Policy Comparison with Common Exposure
+
+- Define the people eligible for both policies.
+- Record which items each policy could show.
+- Account for unsupported actions before estimating value.
+
+Offline policy evaluation requires information about the exposure process and sufficient support. A policy that recommends never-observed actions cannot obtain their outcomes from the same log without additional assumptions or data.
+
+Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 36: The Test Basket Comes Later
+
+- Build histories before the held-out basket.
+- Fit transformations on training observations.
+- Evaluate familiar and new customers separately when needed.
+
+A model that uses the outcome basket to define the customer profile leaks the answer into the test. Align every transformation with the forecast origin.
+
+Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 37: A Stated Preference and a Recorded Purchase
+
+- Both observations have a production process.
+- Compare the options, information, and constraints.
+- Explain why one informs the proposed intervention.
+
+Neither stated preference nor recorded purchase automatically supplies a complete welfare measure. Their value depends on the question and the conditions under which the response was produced.
+
+Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 38: The Outside Option in Recommendation
+
+- Customers can decline the list.
+- A useful system can support that choice.
+- Measure unwanted continuation separately from use.
+
+A recommendation evaluated only on continued activity can penalize an appropriate decision to stop. Preserve the option to leave and examine whether the system respects a settled instruction.
+
+Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 39: Permission to Use a History
+
+- Explain the data used and its purpose.
+- Distinguish inferred interests from stated goals.
+- Make withdrawal operationally effective.
+
+Permission concerns the use of information, not only its predictive contribution. A history collected for one service may require a separate justification for another targeting purpose.
+
+Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 40: Synthetic Feedback and Actual Customer Reasons
+
+- Model-generated preferences can support a screening exercise.
+- Validate the relevant decision with people.
+- Preserve disagreements that change the recommendation.
+
+Synthetic consumers can reproduce patterns without experiencing the burdens at issue. They cannot supply a person’s authorization or replace a reasonable objection from someone affected.
+
+Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 41: A Food Recommendation and a Health Claim
+
+- Recorded food names support a defined retrieval task.
+- Nutrition goals require suitable measures and inputs.
+- A better ranking alone does not establish better health.
+
+The mHealth examples distinguish recorded logging, dietary inference, and a health outcome. A useful recommendation needs evidence for the claim actually offered to the customer.
+
+Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 42: An Explanation the Customer Can Challenge
+
+- Name the feature or goal that affected the ranking.
+- Describe a feasible alternative.
+- Allow a correction of the underlying record.
+
+An explanation should expose a consequential choice rather than merely restate a high score. The customer’s ability to correct or reject the premise helps make that explanation useful.
+
+Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+
+## Slide 43: A Choice Procedure Can Change Renewal
+
+- A direct offer and an offer preceded by questions can produce different choices.
+- The customer still makes the final selection.
+- An independent value measure determines whether an additional renewal benefits that customer.
+
+Questions, defaults, or retention prompts can precede a fixed target decision. The welfare comparison depends on consumer values, stable response probabilities, and the procedure set. A renewal increase alone does not establish either benefit or harm.
+
+Source: M8, Section 8.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md
+
+## Slide 44: Same Renewal, Different Customer Intent
+
+Synthetic populations: 1,000 customers each, one renewal month.
+
+**Figure description:** A and B each have 900 billed customers. A contains 880 wanted and 20 unwanted renewals; B contains 600 wanted and 300 unwanted renewals. Both have 100 not billed.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_retention_intent.tex)
+
+Intent is stipulated before billing. All-customer unwanted shares are 2% and 30%; among billed customers they are approximately 2.22% and 33.33%. These populations do not estimate a treatment effect or monetary welfare. Run evaluate_retention.py; full source is in Section 9.5. Missing intent stays unknown.
+
+Source: Marketing Dialectics, §9.5. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+
+## Slide 45: Recommendation Discussion
 
 - Which relevant item was excluded before scoring?
 - Whose goal determines the ranking weight?

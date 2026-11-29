@@ -4,7 +4,9 @@ By Nathan Yang
 
 Marketing decisions, AI-assisted coding, and philosophical reasoning about evidence, purposes, and obligations.
 
-**Status:** course preparation, with lecture notes and 15 session decks covering the eight core modules and Marketing Dialectics. The [Spring 2027 syllabus](02_Syllabus/Marketing_Analytics_Syllabus.md) and dated meeting plan are available. Assignments, grading rules, and assessment policies remain pending. The [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) is published on GitHub Pages and provides interactive article assessment. The [electricity lesson](08_Wiki/pilot/README.md) remains a separate local pilot; the broader wiki remains pending. Resource recommendations and teaching suggestions are not assigned work.
+The course provides lecture notes, 15 conceptual session decks of 45 slides each, and a midpoint activity for every meeting. The [Spring 2027 syllabus](02_Syllabus/Marketing_Analytics_Syllabus.md) and dated meeting plan are available. Assignments, grading rules, and assessment policies remain pending.
+
+[Scanlonian Scrutiny](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) provides interactive article assessment on GitHub Pages. The [electricity lesson](08_Wiki/pilot/README.md) remains a local pilot, and the broader wiki remains pending. Reading recommendations and practice guides establish no assigned work.
 
 ## Start Here
 
@@ -13,8 +15,8 @@ Marketing decisions, AI-assisted coding, and philosophical reasoning about evide
 - **Coding agents:** read [AGENTS.md](AGENTS.md) and [course.json](course.json) before interpreting course requirements or changing files.
 - **One-file LLM context:** download [llms-full.txt](llms-full.txt). It contains the navigation guides and compact resource metadata, with source paths for follow-up reading.
 - **Instructor:** use [CONTRIBUTING.md](CONTRIBUTING.md) to add materials and publish reviewed updates, following the [course writing guide](WRITING_STYLE.md).
-- **Lecture notes:** begin with the [Preface](06_Lecture_Notes/Preface.md) on analytical tools and philosophical reasoning, then read the [lecture notes](06_Lecture_Notes/README.md), with editable TikZ figures, complete Python code, [recurring mHealth cases](03_Data_and_Code/mHealth/recurring_examples/README.md), [McDonald's availability cases](03_Data_and_Code/McBroken/README.md), [generative-AI demand cases](03_Data_and_Code/GenAI_Demand/README.md), and [synthetic numerical examples](03_Data_and_Code/Lecture_Examples/README.md).
-- **Lectures:** read the [15 session decks](05_Slides/README.md) and [170-minute meeting plans](05_Slides/SESSION_PLAN.md), with [ethics and regulation](06_Lecture_Notes/ETHICS_AND_REGULATION.md) throughout.
+- **Lecture notes:** begin with the [Preface](06_Lecture_Notes/Preface.md), then use the [module notes](06_Lecture_Notes/README.md) for explanations, editable TikZ figures, and complete runnable Python.
+- **Lectures:** use the [45-slide session decks](05_Slides/README.md), [midpoint worksheets](05_Slides/activities/README.md), and [170-minute meeting plans](05_Slides/SESSION_PLAN.md). Ethics and regulation recur throughout the methods.
 - **Research library:** browse the [resource guide](01_Resources/README.md) and the [additional module catalog](01_Resources/00_Index/README.md). These overlapping collections retain their original provenance.
 
 ## Course Folders
@@ -25,9 +27,9 @@ Marketing decisions, AI-assisted coding, and philosophical reasoning about evide
 | [02_Syllabus](02_Syllabus/README.md) | Spring 2027 syllabus, confirmed logistics, and policy status |
 | [03_Data_and_Code](03_Data_and_Code/README.md) | Course datasets, dictionaries, scripts, notebooks, and code snippets |
 | [04_Assignments](04_Assignments/README.md) | Assignment briefs, rubrics, and assessment-specific AI rules |
-| [05_Slides](05_Slides/README.md) | Fifteen session decks, editable LaTeX, Markdown companions, and meeting plans |
+| [05_Slides](05_Slides/README.md) | Fifteen 45-slide decks, editable LaTeX and TikZ, Markdown companions, and midpoint activities |
 | [06_Lecture_Notes](06_Lecture_Notes/README.md) | Searchable written explanations and worked examples |
-| [07_Labs](07_Labs/README.md) | Course-tested notebooks, code, and environments |
+| [07_Labs](07_Labs/README.md) | Guided practice with linked code and verification records |
 | [08_Wiki](08_Wiki/README.md) | Scanlonian article-assessment app, electricity lesson pilot, and wiki development |
 
 ## Working with an LLM

@@ -268,7 +268,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
 - [optional] **[The Pudding](https://pudding.cool/)** (2026). The Pudding. *pudding.cool*
   `website` · `intro` · `access: open`
   Digital publication of visual essays that explain ideas with data; still active, with new stories through October 2026.
-  *Use in wiki:* Examples of data storytelling for the M2 Pyramid Principle and visualization module, and models for the team blog-post deliverable.
+  *Use in wiki:* Compare examples of data storytelling in M2, focusing on the question, visual comparison, and evidence supporting the conclusion.
   *Note:* Whether the stories' code is open source was not verified.
 
 - [optional] **[Distill Hiatus](https://distill.pub/2021/distill-hiatus/)** (2021). Distill editorial team. *Distill*

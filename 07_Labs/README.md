@@ -2,6 +2,8 @@
 
 These public exercises are optional, ungraded practice. Released assignment briefs determine any graded use and applicable AI permissions. Each guide identifies inputs, commands, expected checks, and interpretation; the [course map](../COURSE_MAP.md#worked-examples-and-practice) links the corresponding modules and complete programs.
 
+The [in-class worksheets](../05_Slides/activities/README.md) provide shorter discussions for the midpoint of each meeting. The exercises below develop the corresponding calculations and arguments in greater detail.
+
 | Practice | Analytical Task |
 | --- | --- |
 | [Learning Tools, Evidence, and Independent Judgment](AI_Augmented_Learning/README.md) | Preserve premises across explanations and evaluate learning. |

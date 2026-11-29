@@ -1,6 +1,6 @@
 # M7. Prediction, Machine Learning, and Marketing Actions
 
-A retailer wants to anticipate next month's customer purchases and allocate limited service capacity. A model that predicts historical purchases accurately may still fail when deployed: its features may contain future information, its test set may reuse the same customers as training, or its objective may reward errors that are costly for the business. Prediction should therefore be designed around an explicit deployment situation.
+A retailer must allocate limited service capacity before next month's purchases are known. A useful forecast uses information available at that decision and is evaluated on the customers or periods it will serve. Future information in the features can inflate apparent accuracy. Reusing customers across training and testing can also misrepresent performance when the intended task concerns new customers. Even a well-evaluated forecast leaves a further decision: how should limited capacity be allocated when prediction errors impose different burdens on the firm and its customers?
 
 ## 7.1 Specify the Forecast Origin and Target
 
@@ -167,7 +167,7 @@ FOODVAR incorporates a variety-change indicator into sequential food recommendat
 
 ### 7.12.1 A Goal Weight Can Change the Preferred Item Abruptly
 
-Consider a hypothetical ranking of three products using preference and goal-compatibility scores on a common scale. Assign A the scores $(0.90,0.10)$, B $(0.75,0.60)$, and C $(0.60,0.90)$, where the coordinates summarize the two ranking criteria rather than purchase probabilities or health effects. A weighted ranking rule is
+Consider a hypothetical ranking of three products using preference and goal-compatibility scores on a common scale. Assign A the scores $(0.90,0.10)$, B $(0.75,0.60)$, and C $(0.60,0.90)$, where the coordinates summarize the two ranking criteria. They are scores, with no interpretation as purchase probabilities or health effects. A weighted ranking rule is
 
 $$
 s_j(\alpha)=(1-\alpha)p_j+\alpha g_j,\qquad 0\leq\alpha\leq1,

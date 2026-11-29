@@ -15,27 +15,40 @@ Session 04. M3. 170 minutes.
 
 ## Related Materials
 
-- [M3 lecture notes](../06_Lecture_Notes/modules/M03_Regression.md)
-- [Runnable small examples](../03_Data_and_Code/Lecture_Examples/session_examples.py)
-- [mHealth regression code](../03_Data_and_Code/mHealth/recurring_examples/m03.py)
-- [Ethics and regulation](../06_Lecture_Notes/ETHICS_AND_REGULATION.md)
-- [Human and Synthetic Evidence](../03_Data_and_Code/Auxiliary_Data/README.md)
-- [Auxiliary Data: Optional Practice](../07_Labs/Auxiliary_Data/README.md)
+- [M3. Regression, Interpretation, and Marketing Decisions](../06_Lecture_Notes/modules/M03_Regression.md)
+- [Bad Controls and Project Exposure](../03_Data_and_Code/Bad_Controls/README.md)
 - [Digital Usage and Customer Access](../03_Data_and_Code/Digital_Usage/README.md)
-- [Statistical Inference: Code and Results](../03_Data_and_Code/Statistical_Inference/README.md)
-- [Statistical Evidence: Optional Practice](../07_Labs/Statistical_Inference/README.md)
-- [Coding Workflows: Published Evidence](../01_Resources/40_Econometric_Coding_Workflows/README.md)
-- [Coding Workflows: Python and Checks](../03_Data_and_Code/Agent_Workflows/README.md)
-- ../01_Resources/41_Statistical_Claims_and_Decisions/README.md
-- [Bad Controls and Project Exposure](../01_Resources/44_Bad_Controls_and_Project_Exposure/README.md)
-- [Optional Research-Design Practice](../07_Labs/Bad_Controls/README.md)
-- [Evidence Standards and Optional Practice](../07_Labs/Evidence_Standards/README.md)
+- [Human and Synthetic Evidence for Product Design](../03_Data_and_Code/Auxiliary_Data/README.md)
+
+[Midpoint activity: Which Variables Belong in the Comparison?](activities/S04.md)
+
+## Meeting Rhythm
+
+| Elapsed Minutes | Slides | Focus |
+| --- | --- | --- |
+| 0–20 | 1–7 | Decision and conceptual comparison |
+| 20–55 | 8–16 | Mechanism and evidence |
+| 55–75 | 17–21 | Interpretation and competing explanations |
+| 75–100 | 22–26 | Which Variables Belong in the Comparison? |
+| 100–110 | 27–27 | Break |
+| 110–140 | 28–36 | Application and substantive consequences |
+| 140–170 | 37–45 | Justification, challenge, and decision |
 
 ## Slide 1: Regression and Marketing Interpretation
 
 Marketing Analytics. By Nathan Yang.
 
-## Slide 2: Competitors and Store Sales
+## Slide 2: A Busy Market and a Marketing Decision
+
+![A merchant hangs lanterns while a festival crowd approaches the market.](assets/crowded_market.png)
+
+A merchant hangs lanterns while a festival crowd approaches the market.
+
+Sales and promotion can increase together because managers anticipate demand. The association combines the response to promotion with the reason for choosing it.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
+
+## Slide 3: Competitors and Store Sales
 
 - Stores in markets with more competitors can have higher sales.
 - Demand attracts firms and also raises sales.
@@ -45,7 +58,7 @@ A positive cross-market association can combine the negative competitive effect 
 
 Source: M3, Section 3.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M03_Regression.md
 
-## Slide 3: A Conditional Mean
+## Slide 4: A Conditional Mean
 
 Relate store sales to observed marketing conditions.
 
@@ -59,7 +72,7 @@ The outcome and regressors require explicit units and timing. A conditional asso
 
 Source: M3, Section 3.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M03_Regression.md
 
-## Slide 4: Ordinary Least Squares
+## Slide 5: Ordinary Least Squares
 
 - OLS chooses coefficients to minimize squared residuals.
 - A residual is observed sales minus fitted sales.
@@ -69,7 +82,19 @@ The fitted residuals sum to zero when an intercept is included and the usual OLS
 
 Source: M3, Section 3.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M03_Regression.md
 
-## Slide 5: Omitted Demand Reverses the Sign
+## Slide 6: A Price is Chosen with Information
+
+The observed price–sales slope combines response and price-setting information.
+
+**Figure description:** A demand signal affects both price and sales. Price also affects sales, while customer needs and alternatives affect the outcome.
+
+[Editable TikZ](figures/S04_timing.tex)
+
+When managers raise prices in high-demand periods, a positive price–sales association can coexist with a negative customer response to price. The identifying comparison must address the information used to choose prices. A more flexible fit alone leaves that problem unresolved.
+
+Source: Marketing Analytics Lecture Notes, corresponding module.
+
+## Slide 7: Omitted Demand Reverses the Sign
 
 Synthetic markets hold the underlying competitive mechanism fixed.
 
@@ -81,7 +106,7 @@ Market demand affects both entry and sales. Controlling for a valid measure of d
 
 Source: M3, Section 3.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M03_Regression.md
 
-## Slide 6: Omitted-Variable Bias
+## Slide 8: Omitted-Variable Bias
 
 Suppose demand $Z$ affects sales and is omitted from a regression on $X$.
 
@@ -95,7 +120,7 @@ This expression is the population linear-projection result under the stated mode
 
 Source: M3, Section 3.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M03_Regression.md
 
-## Slide 7: Price and Sales Units
+## Slide 9: Price and Sales Units
 
 - A level coefficient is sales units per dollar.
 - A log-log price coefficient is an elasticity under the model.
@@ -105,7 +130,7 @@ A coefficient on a binary regressor in a log-outcome model implies a multiplicat
 
 Source: M3, Section 3.4, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M03_Regression.md
 
-## Slide 8: Interactions
+## Slide 10: Interactions
 
 Allow a message association to vary with account tenure $T$.
 
@@ -119,7 +144,7 @@ The main message coefficient applies at tenure zero under this parameterization.
 
 Source: M3, Section 3.5, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M03_Regression.md
 
-## Slide 9: A Comparison Changes with Tenure
+## Slide 11: A Comparison Changes with Tenure
 
 Synthetic message-response model. Tenure determines the conditional comparison.
 
@@ -131,7 +156,7 @@ The marginal comparison should be reported at meaningful tenures within the obse
 
 Source: M3, Section 3.5, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M03_Regression.md
 
-## Slide 10: Uncertainty and Practical Importance
+## Slide 12: Uncertainty and Practical Importance
 
 - Report effect size in managerial units.
 - Cluster at the unit that shares outcome disturbances or assignment.
@@ -141,7 +166,7 @@ A small p-value does not measure the size of an effect. A wide interval containi
 
 Source: M3, Section 3.6, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M03_Regression.md
 
-## Slide 11: P-Values Vary Across Experiments
+## Slide 13: P-Values Vary Across Experiments
 
 Fixed true effects; independent synthetic store experiments.
 
@@ -153,7 +178,7 @@ Twenty thousand experiments per scenario use independent Gaussian store means an
 
 Source: M3 §3.19. ../06_Lecture_Notes/modules/M03_Regression.md
 
-## Slide 12: A Price Average Leaves Household Burdens Unresolved
+## Slide 14: A Price Average Leaves Household Burdens Unresolved
 
 - The outcome is quarterly residential revenue divided by MWh sold.
 - A USD 2/MWh average increase permits different allocations across households.
@@ -163,7 +188,7 @@ The recurring electricity case concerns the October 2026 electricity paper (Rana
 
 Source: M2 §2.28 and M3 §3.19. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 13: mHealth: Same Change, Different Precision
+## Slide 15: mHealth: Same Change, Different Precision
 
 | Uncertainty Unit | SE (pp) | Two-Sided p |
 | --- | --- | --- |
@@ -176,7 +201,7 @@ Membership requires a recorded day before May within the established pseudonym-b
 
 Source: M3 §3.18. ../06_Lecture_Notes/modules/M03_Regression.md
 
-## Slide 14: What the Logging Test Establishes
+## Slide 16: What the Logging Test Establishes
 
 - Preserve the roster and distinct user-day counts.
 - Carry both months together for each user.
@@ -187,7 +212,7 @@ An absent entry is zero recorded logging, with food consumption unobserved. The 
 
 Source: M3 §3.18. ../06_Lecture_Notes/modules/M03_Regression.md
 
-## Slide 15: A Matching Coefficient Leaves the Variance Unchecked
+## Slide 17: A Matching Coefficient Leaves the Variance Unchecked
 
 - Preserve each user's two months together.
 - Verify the uncertainty calculation separately from the estimated change.
@@ -198,7 +223,7 @@ M3 §3.18 reports the same June-minus-May estimate under both calculations. A co
 
 Source: Original course example. Workflow motivation: (Galiani et al., 2026). ../01_Resources/40_Econometric_Coding_Workflows/README.md
 
-## Slide 16: Panel Comparisons
+## Slide 18: Panel Comparisons
 
 - Customer effects absorb stable customer characteristics.
 - Time effects absorb shocks shared within a period.
@@ -208,7 +233,7 @@ Fixed effects change the variation used for estimation. Stable preferences can b
 
 Source: M3, Section 3.7, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M03_Regression.md
 
-## Slide 17: mHealth: The Next Calendar Day
+## Slide 19: mHealth: The Next Calendar Day
 
 - Relate recorded category breadth to next-day recorded calories.
 - Match exact adjacent calendar dates.
@@ -218,7 +243,7 @@ The next observed row can be several days later. Calling it next-day intake woul
 
 Source: M3, Section 3.10, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M03_Regression.md
 
-## Slide 18: Screening and the Estimated Association
+## Slide 20: Screening and the Estimated Association
 
 mHealth estimates retain the stated outcome timing and sample restrictions.
 
@@ -230,38 +255,77 @@ A robustness comparison should report which rows change and whether the estimand
 
 Source: M3, Section 3.10, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M03_Regression.md
 
-## Slide 19: A Hand-Checkable Regression
+## Slide 21: The Coefficient Has Units
 
-Synthetic sales follow a linear relationship.
+- Identify the units of both outcome and regressor.
+- State the reference group for indicators.
+- Interpret the change over an observed range.
 
-```python
-x = [1, 2, 3, 4]
-y = [3, 5, 7, 9]
-mx, my = sum(x) / 4, sum(y) / 4
-b = sum((a-mx)*(v-my) for a,v in zip(x,y))
-b /= sum((a-mx)**2 for a in x)
-a = my - b * mx
-assert (a, b) == (1.0, 2.0)
-```
+A coefficient acquires economic meaning through its units and comparison. Extrapolation far beyond observed support can make a mathematically correct prediction irrelevant to the decision.
 
-The intercept is 1 and the slope is 2 sales units per unit of x.
+Source: Marketing Analytics Lecture Notes. [M3 lecture notes](../06_Lecture_Notes/modules/M03_Regression.md)
 
-This example checks the covariance-over-variance calculation. Perfect fit is imposed by construction and is not an empirical finding about marketing behavior.
+## Slide 22: Which Variables Belong in the Comparison?
 
-Source: M3, Section 3.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M03_Regression.md
+- A retailer studies the effect of a promotion on purchases. Candidate controls include prior spending, exposure to the promotion, and a service contact that occurred afterward.
+- Which controls would you retain for the stated effect, and which would change the question?
+- Discuss in a small group and give one reason for your initial judgment.
 
-## Slide 20: Coding Exercise: Regression Checks
+A retailer studies the effect of a promotion on purchases. Candidate controls include prior spending, exposure to the promotion, and a service contact that occurred afterward.
 
-- Generate a model after defining the outcome and information set.
-- Verify the coefficient units and one fitted value manually.
-- Compare pooled and customer-effect specifications.
-- Inspect residuals, outliers, and sample changes.
+Source: [Midpoint activity](activities/S04.md). [M3 lecture notes](../06_Lecture_Notes/modules/M03_Regression.md)
 
-Run the small OLS case in session_examples.py in the Lecture Examples folder S04. The mHealth m03.py program supplies the full real-data calculation, including exact-date pairing and clustered inference.
+## Slide 23: Evidence for the Comparison
 
-Source: M3, Section 3.8, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M03_Regression.md
+- Prior spending precedes assignment.
+- Exposure can depend on assignment and customer behavior.
+- A later service contact can be a consequence of treatment.
 
-## Slide 21: Prices Respond to Demand
+Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+
+Source: [Midpoint activity](activities/S04.md). [M3 lecture notes](../06_Lecture_Notes/modules/M03_Regression.md)
+
+## Slide 24: A Defensible Group Response
+
+- Draw plausible causal paths for the candidate controls.
+- Define whether the target is the total effect or a direct effect.
+- Choose a specification and explain the role of each control.
+
+Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+Source: [Midpoint activity](activities/S04.md). [M3 lecture notes](../06_Lecture_Notes/modules/M03_Regression.md)
+
+## Slide 25: The Strongest Challenge
+
+- What if the promotion itself causes the service contact?
+- Would a smaller coefficient answer the same question?
+- Did adding the control also change the sample?
+
+Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+Source: [Midpoint activity](activities/S04.md). [M3 lecture notes](../06_Lecture_Notes/modules/M03_Regression.md)
+
+## Slide 26: Reasons for the Revised Decision
+
+- A control needs a causal role and a temporal definition.
+- Conditioning on a consequence can change the estimand.
+- Compare the sample as well as the coefficient.
+
+The appropriate adjustment follows the causal question. A useful pre-treatment predictor can improve precision under a randomized design, while conditioning on a mediator can remove part of the total effect. Explain the mechanism rather than ranking specifications by their number of controls.
+
+Source: [Midpoint activity](activities/S04.md). [M3 lecture notes](../06_Lecture_Notes/modules/M03_Regression.md)
+
+## Slide 27: Conditions Behind an Observed Response
+
+![Boats encounter different currents on the same river.](assets/hidden_currents.png)
+
+Boats encounter different currents on the same river.
+
+Observed movement combines the chosen action with surrounding conditions. Regression requires an account of those conditions before a causal interpretation.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
+
+## Slide 28: Prices Respond to Demand
 
 - Managers can raise prices when demand is unusually strong.
 - An observed price-sales regression can mix demand and pricing choices.
@@ -271,7 +335,7 @@ The course price simulation sets the true elasticity and the source of price end
 
 Source: M3, Section 3.12, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M03_Regression.md
 
-## Slide 22: Evidence for an Advertised Claim
+## Slide 29: Evidence for an Advertised Claim
 
 - A claim that a product cuts costs needs a suitable comparison.
 - An association can reflect selection and omitted demand.
@@ -281,7 +345,7 @@ The FTC advertising-substantiation policy requires a reasonable basis for object
 
 Source: FTC Policy Statement Regarding Advertising Substantiation. https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation
 
-## Slide 23: Response Coefficients and Source Bias
+## Slide 30: Response Coefficients and Source Bias
 
 - A synthetic price comparison combines customer response with price bias.
 - A feature comparison survives when bias stays fixed across feature levels.
@@ -291,7 +355,7 @@ The four-profile model uses response features (1, feature, price) and auxiliary 
 
 Source: (Jasin et al., 2026). https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298
 
-## Slide 24: Controls Change the Income Comparison
+## Slide 31: Controls Change the Income Comparison
 
 The CCI income association changes sign after adjustment.
 
@@ -303,7 +367,7 @@ The slope measures index units per USD 10,000 of area median household income in
 
 Source: (Pereira et al., 2026); original course calculations. ../01_Resources/38_Digital_Usage_and_Inclusion/README.md
 
-## Slide 25: State the Population Behind a Coefficient
+## Slide 32: The Population Behind a Coefficient
 
 - Equal ZIP weights describe the released geographic sample.
 - Household weights change the geographic projection.
@@ -313,7 +377,7 @@ Household estimates do not supply Windows device counts. State intercepts allow 
 
 Source: (Pereira et al., 2026); original course calculations. ../01_Resources/38_Digital_Usage_and_Inclusion/README.md
 
-## Slide 26: Controls Need a Causal Role
+## Slide 33: Controls Need a Causal Role
 
 Adjustment can remove confounding, remove a mechanism, or create selection.
 
@@ -325,7 +389,7 @@ The role is defined relative to an intervention and outcome. Timing and predicti
 
 Source: ../01_Resources/44_Bad_Controls_and_Project_Exposure/README.md
 
-## Slide 27: More Controls Can Change the Answer
+## Slide 34: More Controls Can Change the Answer
 
 | Synthetic Case | Unadjusted | Adjusted |
 | --- | --- | --- |
@@ -340,7 +404,19 @@ The mediator model has total effect 7 and direct effect 1. The collider model ha
 
 Source: ../03_Data_and_Code/Bad_Controls/README.md
 
-## Slide 28: A Smaller Coefficient Needs an Explanation
+## Slide 35: Three Reasons a Coefficient Changes
+
+A smaller coefficient needs a substantive explanation.
+
+**Figure description:** Three parallel reasons for coefficient movement distinguish confounding adjustment, mediator adjustment, and sample change.
+
+[Editable TikZ](figures/S04_coefficients.tex)
+
+Compare the observation roster before attributing a coefficient change to adjustment. Then identify the variable’s causal role and the effect being estimated. Coefficient movement alone does not rank specifications by credibility or demonstrate that a suspected harm has disappeared.
+
+Source: Marketing Analytics Lecture Notes, corresponding module.
+
+## Slide 36: A Smaller Coefficient Needs an Explanation
 
 - Define the total or direct effect before adjustment.
 - Explain which paths the covariate closes or opens.
@@ -350,7 +426,7 @@ A realized mediator coefficient need not be a controlled direct effect. A direct
 
 Source: ../01_Resources/44_Bad_Controls_and_Project_Exposure/README.md
 
-## Slide 29: Unbiasedness Leaves the Decision Open
+## Slide 37: Unbiasedness Leaves the Decision Open
 
 - Unbiasedness concerns the sampling expectation of an estimator.
 - Type I and Type II errors concern a specified null and alternative.
@@ -360,7 +436,79 @@ Two unbiased estimators can have different variances; two rules using the same e
 
 Source: ../03_Data_and_Code/Evidence_Standards/README.md
 
-## Slide 30: Regression Discussion
+## Slide 38: A Proportional Change and a Level Change
+
+- A log outcome describes proportional differences.
+- A level outcome preserves monetary units.
+- Zero values require an explicit treatment.
+
+The outcome transformation changes the estimand. A log specification can be useful for proportional responses, but dropping zero outcomes changes the sample. Report the relevant economic quantity and the population on which it is estimated.
+
+Source: Marketing Analytics Lecture Notes. [M3 lecture notes](../06_Lecture_Notes/modules/M03_Regression.md)
+
+## Slide 39: An Average Can Hide a Relevant Difference
+
+- An interaction allows the comparison to vary.
+- Define the groups before examining the result.
+- Report uncertainty for the difference itself.
+
+A significant coefficient in one group and an insignificant coefficient in another do not establish a difference between them. Estimate the contrast directly and keep its population and uncertainty visible.
+
+Source: Marketing Analytics Lecture Notes. [M3 lecture notes](../06_Lecture_Notes/modules/M03_Regression.md)
+
+## Slide 40: Fit Within the Sample and a New Policy
+
+- A policy can move prices outside observed support.
+- The fitted curve then relies more heavily on its form.
+- State the changed incentives and available alternatives.
+
+A model can interpolate observed behavior accurately while disagreeing with another model about an unobserved intervention. The decision needs evidence or explicit assumptions about that new comparison.
+
+Source: Marketing Analytics Lecture Notes. [M3 lecture notes](../06_Lecture_Notes/modules/M03_Regression.md)
+
+## Slide 41: A Narrower Interval for Which Quantity?
+
+- Precision refers to a specified estimand.
+- Additional controls can change that estimand.
+- Compare the target as well as the interval width.
+
+A narrow interval for a controlled direct effect cannot replace an uncertain estimate of total harm. Adjustment may improve precision or reduce it, depending on design and sample. The substantive question determines which gain matters.
+
+Source: Marketing Analytics Lecture Notes. [M3 lecture notes](../06_Lecture_Notes/modules/M03_Regression.md)
+
+## Slide 42: A Reasonable Challenge to the Claim
+
+- Identify the proposed causal or welfare interpretation.
+- Give a competing mechanism consistent with the evidence.
+- Name an observation that could distinguish it.
+
+A useful challenge explains how the alternative changes the recommendation. Repeating that correlation differs from causation leaves the institutional problem unspecified. Tie the objection to timing, information, or selection in this setting.
+
+Source: Marketing Analytics Lecture Notes. [M3 lecture notes](../06_Lecture_Notes/modules/M03_Regression.md)
+
+## Slide 43: The Same Average Can Conceal Unequal Burdens
+
+Synthetic monthly allocations. The same average leaves household burdens unresolved.
+
+**Figure description:** Uniform and concentrated cost allocations yield the same aggregate price increase. Neither allocation reveals authority to assess or contest the rule.
+
+[Editable TikZ](figures/S04_household_burdens.tex)
+
+Both scenarios add USD 2,000 to bills for 1,000 households using one MWh each. Distributional evidence distinguishes the allocations. Agency evidence concerns access to reasons, review, correction, and remedy. The average price coefficient does not measure those relations. The complete calculation is in M6 §6.33.
+
+Source: M9 §§9.25–9.26. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+
+## Slide 44: Detection and Reassurance Across Two Cases
+
+- Electricity: reported precision leaves positive price effects unresolved.
+- Pricing: adjustment or pooling can weaken detection of a harmed group.
+- Assess specified harms before using nonrejection to reassure consumers.
+
+The common issue is whether the procedure could reliably detect a consequential burden. Inverse power expresses that question in economic units (Andrews, 1989). A pricing investigation must justify controls: redundant controls can reduce residual pricing variation, post-treatment controls can remove part of the total effect, and hierarchical pooling can shrink a subgroup signal. These are distinct mechanisms. The synthetic pooling example applies the conditional update documented in bayesm (Rossi, 2025) with a fixed posterior-credibility rule; actual false-flag rates differ. It is not a replication finding of consumer harm. Necessary confounders retain their role. If valid adjustment leaves the comparison weak, uncertainty remains a reason for proportionate inquiry, not a finding that consumers are unharmed. Residents and customers can reasonably challenge reassurance whose evidential premise fails (Scanlon, 1998, chapter 5). M6 §§6.34, 6.46.4 and M9 §9.83.
+
+Source: M6 §§6.34, 6.46.4; M9 §9.83. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md ; ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md
+
+## Slide 45: Regression Discussion
 
 - Which comparison supports the coefficient?
 - What variable could reverse its interpretation?

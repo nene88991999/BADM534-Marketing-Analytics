@@ -7,6 +7,14 @@
 \begin{frame}
 \titlepage
 \end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/distinct_groves.png}};
+\end{tikzpicture}
+\note{Grouping can inform a decision while leaving meaningful differences within each group.
+
+Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
+\end{frame}
 \begin{frame}{A Retention-Support Decision}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -100,22 +108,6 @@ d_J(i,j)=1-\frac{|A_i\cap A_j|}{|A_i\cup A_j|}
 
 \url{../03_Data_and_Code/Consumer_Agency_Literature/README.md}}
 \end{frame}
-\begin{frame}[fragile]{Reproduce the Mechanism Grouping}
-\usebeamercolor[fg]{normal text}
-\noindent Run from the Consumer\_Agency\_Literature folder after installing its requirements.
-\begin{lstlisting}
-import pandas as pd
-from cluster import FEATURES, select_sample, partition
-df = pd.read_csv("coded_papers.csv")
-sample = select_sample(df, "downloaded_risk")
-labels, distances = partition(sample[FEATURES].to_numpy(), 4)
-assert len(sample) == 48
-\end{lstlisting}
-{\small The complete script compares K values, exports profiles, and refits sensitivity samples.\par}
-\note{The short snippet reproduces the selected four-cluster partition. The full cluster.py program in M4 Section 4.17 selects K using silhouette scores and checks aggregate counts. Stable paper identifiers preserve traceability to original summaries.
-
-\url{../03_Data_and_Code/Consumer_Agency_Literature/README.md}}
-\end{frame}
 \begin{frame}{The Coding Changes the Conclusion}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -163,95 +155,24 @@ mHealth denominators use 182 earlier and 184 later calendar days.
 
 M4, Section 4.11, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}}
 \end{frame}
-\begin{frame}{Lifetime Value and Payment Timing}
-\usebeamercolor[fg]{normal text}
-\noindent Value future contribution conditional on remaining active.
-\medskip
-\[
-\operatorname{CLV}=\sum_{t=1}^{T}\frac{\Pr(\text{active at }t)m_t}{(1+d)^t}-a
-\]
-\medskip
-\noindent The period for margin $m_t$, discounting $d$, and retention must agree.
-\note{The acquisition cost a occurs at time zero. This convention excludes immediate contribution. If a current-period contribution is included, it must be added explicitly.
-
-M4, Section 4.7, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}}
-\end{frame}
-\begin{frame}{A Stationary Subscription}
-\usebeamercolor[fg]{normal text}
-\noindent Suppose monthly retention is $r$ and monthly contribution is $m$.
-\medskip
-\[
-\operatorname{CLV}=\frac{mr}{1+d-r}-a
-\]
-\medskip
-\noindent With $m=60$, $d=0.01$, $a=50$, and $r=0.80$, CLV is 178.57 dollars.
-\note{The formula assumes constant retention and conditional margin and an infinite horizon, with the first payment one month later. It follows from a convergent geometric series.
-
-M4, Section 4.7, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}}
-\end{frame}
-\begin{frame}{Retention Has Nonlinear Value}
+\begin{frame}{A Gap and a Cancellation Have Different Meanings}
 \usebeamercolor[fg]{normal text}
 \centering
 \begingroup
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M04_clv.tex}
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S06_retention.tex}
 \end{adjustbox}
 \endgroup
 \par\medskip
-{\small Synthetic stationary model. Monthly margin, discounting, and acquisition cost stay fixed.\par}
-\note{The high-retention region places more weight on distant contributions. Uncertainty about the persistence of retention and margins can dominate the valuation.
+{\small Inactivity can precede either return or confirmed exit.\par}
+\note{Logging gaps in mHealth describe recorded participation. A contractual cancellation is an explicit event. Selecting one definition changes the retention curve, the forecast target, and the meaning of lifetime value.
 
-M4, Section 4.7, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}}
-\end{frame}
-\begin{frame}[fragile]{A Finite-Sum Check}
-\usebeamercolor[fg]{normal text}
-\noindent Compare the closed form with 2,000 future monthly payments.
-\begin{lstlisting}
-m, r, d, a = 60, 0.8, 0.01, 50
-closed = m * r / (1 + d - r) - a
-finite = sum(m * r**t / (1+d)**t
-             for t in range(1, 2001)) - a
-assert abs(closed - finite) < 1e-8
-\end{lstlisting}
-{\small Both calculations give approximately 178.57 dollars.\par}
-\note{Matching the two expressions checks the payment convention and arithmetic. It does not establish constant retention as a valid model of a real relationship.
-
-M4, Section 4.7, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}}
-\end{frame}
-\begin{frame}{The Fee is Paid Under Either Choice}
-\usebeamercolor[fg]{normal text}
-\noindent A member deciding whether to buy again compares current benefits with the net price.
-\medskip
-\[
-\Delta u=(v-p-F)-(-F)=v-p
-\]
-\medskip
-\noindent The irrecoverable fee F cancels. Discounts and other prospective benefits remain relevant.
-\note{Here v is current purchase value, p is the price after membership benefits, and F is the past fee, all in dollars. Current value incorporates other benefits and burdens. A reminder can convey useful information about remaining benefits or instead encourage spending to justify the fee. Deliberately chosen commitment benefits would change current value and require a different comparison.
-
-M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md} \url{https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf}}
-\end{frame}
-\begin{frame}{More Spending Can Reduce Current Customer Value}
-\usebeamercolor[fg]{normal text}
-\vfill
-\centering
-{\small\begin{tabular}{lrr}
-\toprule
-Outcome & Prospective Value & Fee Salience \\
-\midrule
-Buyers, out of 100 & 50 & 100 \\
-Spending (USD) & 1,250 & 2,500 \\
-Contribution (USD) & 250 & 500 \\
-Customer surplus (USD) & 325 & 75 \\
-Negative-surplus buyers & 0 & 50 \\
-\bottomrule
-\end{tabular}}
-\par\medskip
-Synthetic comparison: salience changes the choice score while current value stays fixed.
-\vfill
-\note{Four groups contain 25 customers each, with current values of USD 18, 22, 28, and 35. The price after benefits is USD 25 and marginal cost is USD 20. Each has paid an irrecoverable USD 40 fee. The salience rule adds an imposed USD 10 pressure term to the purchase score without adding value. The extra buyers lose USD 7 or USD 3 each. The arithmetic demonstrates the consequence of that assumption; it estimates no salience effect or welfare loss in the published study. Complete Python and independent group checks appear in M9 §9.7.2.
-
-M4 §4.15 and M9 §9.7.2. \url{../03_Data_and_Code/Sunk_Cost_Salience/README.md}}
+Marketing Analytics Lecture Notes, corresponding module.}
 \end{frame}
 \begin{frame}{Cancellation and a Logging Gap}
 \usebeamercolor[fg]{normal text}
@@ -293,18 +214,153 @@ M4, Section 4.13, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mo
 
 M4, Section 4.14, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}}
 \end{frame}
-\begin{frame}{Coding Exercise: Segments and Value}
+\begin{frame}{Lifetime Value and Payment Timing}
+\usebeamercolor[fg]{normal text}
+\noindent Value future contribution conditional on remaining active.
+\medskip
+\[
+\operatorname{CLV}=\sum_{t=1}^{T}\frac{\Pr(\text{active at }t)m_t}{(1+d)^t}-a
+\]
+\medskip
+\noindent The period for margin $m_t$, discounting $d$, and retention must agree.
+\note{The acquisition cost a occurs at time zero. This convention excludes immediate contribution. If a current-period contribution is included, it must be added explicitly.
+
+M4, Section 4.7, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}}
+\end{frame}
+\begin{frame}{A Stationary Subscription}
+\usebeamercolor[fg]{normal text}
+\noindent Suppose monthly retention is $r$ and monthly contribution is $m$.
+\medskip
+\[
+\operatorname{CLV}=\frac{mr}{1+d-r}-a
+\]
+\medskip
+\noindent With $m=60$, $d=0.01$, $a=50$, and $r=0.80$, CLV is 178.57 dollars.
+\note{The formula assumes constant retention and conditional margin and an infinite horizon, with the first payment one month later. It follows from a convergent geometric series.
+
+M4, Section 4.7, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}}
+\end{frame}
+\begin{frame}{Retention Has Nonlinear Value}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
+\input{../06_Lecture_Notes/figures/M04_clv.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Synthetic stationary model. Monthly margin, discounting, and acquisition cost stay fixed.\par}
+\note{The high-retention region places more weight on distant contributions. Uncertainty about the persistence of retention and margins can dominate the valuation.
+
+M4, Section 4.7, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}}
+\end{frame}
+\begin{frame}{The Fee is Paid Under Either Choice}
+\usebeamercolor[fg]{normal text}
+\noindent A member deciding whether to buy again compares current benefits with the net price.
+\medskip
+\[
+\Delta u=(v-p-F)-(-F)=v-p
+\]
+\medskip
+\noindent The irrecoverable fee F cancels. Discounts and other prospective benefits remain relevant.
+\note{Here v is current purchase value, p is the price after membership benefits, and F is the past fee, all in dollars. Current value incorporates other benefits and burdens. A reminder can convey useful information about remaining benefits or instead encourage spending to justify the fee. Deliberately chosen commitment benefits would change current value and require a different comparison.
+
+M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md} \url{https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf}}
+\end{frame}
+\begin{frame}{More Spending Can Reduce Current Customer Value}
+\usebeamercolor[fg]{normal text}
+\vfill
+\centering
+{\small\begin{tabular}{lrr}
+\toprule
+Outcome & Prospective Value & Fee Salience \\
+\midrule
+Buyers, out of 100 & 50 & 100 \\
+Spending (USD) & 1,250 & 2,500 \\
+Contribution (USD) & 250 & 500 \\
+Customer surplus (USD) & 325 & 75 \\
+Negative-surplus buyers & 0 & 50 \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+Synthetic comparison: salience changes the choice score while current value stays fixed.
+\vfill
+\note{Four groups contain 25 customers each, with current values of USD 18, 22, 28, and 35. The price after benefits is USD 25 and marginal cost is USD 20. Each has paid an irrecoverable USD 40 fee. The salience rule adds an imposed USD 10 pressure term to the purchase score without adding value. The extra buyers lose USD 7 or USD 3 each. The arithmetic demonstrates the consequence of that assumption; it estimates no salience effect or welfare loss in the published study. Complete Python and independent group checks appear in M9 §9.7.2.
+
+M4 §4.15 and M9 §9.7.2. \url{../03_Data_and_Code/Sunk_Cost_Salience/README.md}}
+\end{frame}
+\begin{frame}{A Reminder About a Fee Already Paid}
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
-\item Fit feature scaling and segments on an earlier period.
-\item Describe a later period without refitting the groups.
-\item Vary assumed paid retention in a separate CLV calculation.
+\item A subscription retailer proposes reminding members of a prepaid fee to increase purchases. The reminder can make past expenditure salient even when the next purchase provides little current value.
+\item Ought the firm send this reminder? Compare it with a message about current benefits.
+\item Discuss in a small group and give one reason for your initial judgment.
 \end{slidebullets}
 \vfill
-\note{The small CLV calculation is session\_examples.py in the Lecture Examples folder S06. The real mHealth m04.py example and GenAI cohort program keep behavioral measurements separate from imposed financial inputs.
+\note{A subscription retailer proposes reminding members of a prepaid fee to increase purchases. The reminder can make past expenditure salient even when the next purchase provides little current value.
 
-M4, Section 4.11, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}}
+\href{activities/S06.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{Evidence for the Comparison}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item The fee is already paid under either current choice.
+\item The next purchase has its own benefits and costs.
+\item Retained revenue does not identify the customer’s reason to buy.
+\end{slidebullets}
+\vfill
+\note{Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+
+\href{activities/S06.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{A Defensible Group Response}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item State a principle permitting the proposed reminder.
+\item Describe the member’s strongest reasonable objection.
+\item Design a feasible alternative communication.
+\end{slidebullets}
+\vfill
+\note{Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+\href{activities/S06.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{The Strongest Challenge}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Would the message help evaluate prospective benefits?
+\item Could the same commercial gain arise through pressure to recover a sunk cost?
+\item Which evidence would distinguish those mechanisms?
+\end{slidebullets}
+\vfill
+\note{Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+\href{activities/S06.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{Reasons for the Revised Decision}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Separate prospective benefits from the sunk payment.
+\item Explain the purpose and wording of the communication.
+\item A useful alternative informs the present choice and preserves refusal.
+\end{slidebullets}
+\vfill
+\note{The philosophical objection concerns the means used to influence a current choice. A reminder that clarifies available benefits differs from a message designed to make an irrecoverable payment dictate further spending. Evaluate the particular message and its evidence rather than inferring harm from every reminder.
+
+\href{activities/S06.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/prepaid_ferry.png}};
+\end{tikzpicture}
+\note{A sunk payment is common to the current alternatives. Its salience can alter behavior without increasing the value of the next purchase.
+
+Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 \end{frame}
 \begin{frame}{Cluster Mass Changes the Update}
 \usebeamercolor[fg]{normal text}
@@ -455,6 +511,111 @@ M4 §4.31.2. \url{../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/READ
 \note{This is the normal coefficient update in the hierarchical regression documented in bayesm (Rossi, 2025). The loop constructs Vbeta inverse and Z Delta, then calls runiregG. The scalar case X transpose X=1, X transpose y=2, error variance=1, prior mean=0, and prior variance=.4 gives mean 4/7 and variance 2/7. Those are exactly the conditional moments in the known-harm example in M6 §6.46. The full sampler also updates the hyperparameters; the conditional illustration does not reproduce that full uncertainty.
 
 M4 §4.31.4. \url{../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md}}
+\end{frame}
+\begin{frame}{Pooling Connects Individual Estimates}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S06_pooling.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Limited individual data give the population distribution greater influence.\par}
+\note{Hierarchical demand methods borrow information through a population model (Rossi et al., 2005). Pooling can reduce sampling error while shrinking unusual individual responses. Consumer-harm detection depends on the relevant subgroup, loss, and decision threshold, so report those outcomes separately from average fit.
+
+Marketing Analytics Lecture Notes, corresponding module.}
+\end{frame}
+\begin{frame}{Making a Prepaid Fee Salient}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A membership study recommends emphasizing the up-front fee to encourage purchases.
+\item The recommendation follows evidence consistent with sunk costs.
+\item The annual program also supplied real benefits and restricted early termination.
+\item Membership effects were studied; the salience message was not separately randomized.
+\end{slidebullets}
+\vfill
+\note{The managerial recommendation appears on p. 1116 (Iyengar, Park, and Yu, 2022). The observational analysis combines difference-in-differences and generalized random forests. Roughly two-thirds of spending growth is assigned to a residual noneconomic component, which does not directly measure irrationality. Mechanism analyses examine sunk costs and positive affect. The paper also recognizes possible switching frictions and concentration. The ethical assessment targets the specific recommendation to cultivate sunk-cost pressure.
+
+M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md} \url{https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf}}
+\end{frame}
+\begin{frame}{Support Judgment or Intensify Sunk-Cost Pressure?}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
+\input{../06_Lecture_Notes/figures/M09_sunk_cost_salience.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small The past fee cancels from prospective value. Making it salient can still change the decision.\par}
+\note{The synthetic example in Session 6 raises contribution by USD 250 and lowers customer surplus by USD 250 under its imposed rule. The Kantian concern attaches to making difficulty in reconsidering commercially useful (Kant, 1785, 4:428–430). A truthful reminder can create that pressure without lying. Universalization requires an argument about a specified maxim; an undesirable response alone establishes no contradiction.
+
+M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md} \url{https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf}}
+\end{frame}
+\begin{frame}{A Principle the Member Can Challenge}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Maxim: emphasize an irrecoverable payment to obtain further spending through pressure to justify it.
+\item Objection: the member bears unwanted expenditure for additional margin.
+\item Alternative: show current prices, remaining benefits, spending totals, and a clear option to decline.
+\item Chosen commitment benefits require evidence of the member’s purpose.
+\end{slidebullets}
+\vfill
+\note{Compare the individual reasons for rejecting each principle (Scanlon, 1998, chapter 5). The firm’s foregone margin must be connected to actual human burdens; it does not automatically outweigh the member’s complaint. Deliberately requested reminders or useful information can support a different maxim. The firm ought to support prospective judgment and avoid cultivating sunk-cost pressure. M9 §9.7.3 develops the premise and strongest reply.
+
+M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md} \url{https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf}}
+\end{frame}
+\begin{frame}{Lifetime Value and Limited Support}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Expected contribution can inform resource allocation.
+\item Customer need supplies a separate reason for assistance.
+\item State how the proposed rule handles low-value customers.
+\end{slidebullets}
+\vfill
+\note{A profit prediction is one reason relevant to a service decision. Withholding necessary assistance from a low-value account requires a justification addressed to the person affected. Define a service floor before optimizing discretionary spending.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{A Stable Segment Can Be Substantively Wrong}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Stability shows persistence under a specified perturbation.
+\item It does not establish the meaning of a cluster.
+\item Evaluate the action chosen for the group.
+\end{slidebullets}
+\vfill
+\note{A stable partition can reflect scaling choices, access patterns, or recording artifacts. A useful segment should help answer a decision question under a common information set. Validate its consequences beyond the clustering objective.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{The Customer’s Reasons to Continue}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Distinguish satisfaction, habit, and difficulty leaving.
+\item Preserve an effective cancellation route.
+\item Evaluate current benefit alongside retained payments.
+\end{slidebullets}
+\vfill
+\note{The same retained revenue can arise from different mechanisms. A renewal intervention needs evidence about the person’s present reasons and practical ability to leave, especially when it makes past expenditure salient.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
 \end{frame}
 \begin{frame}{Retention Discussion}
 \usebeamercolor[fg]{normal text}

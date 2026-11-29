@@ -6,7 +6,9 @@ Read the root `AGENTS.md`, `course.json`, the session plan, and the relevant mod
 
 Follow the course [writing guide](../WRITING_STYLE.md) in projected text, captions, and presenter notes. State the comparison directly on the slide and develop the explanatory reasoning in the notes. Preserve consequential conditions without repeating generic qualifications.
 
-The plan has 15 meetings of 170 minutes, based on the historical syllabus. It includes 13 instructional meetings and two provisional presentation meetings. There are no guest speakers. The Spring 2027 meeting dates are available in the session plan. Graded presentation requirements, weights, deadlines, and course-wide AI policy remain pending. Preserve that distinction when answering students.
+The released Spring 2027 plan has 15 meetings of 170 minutes. Each deck contains 40–50 slides; the current collection has 45 per meeting. Sessions 8 and 15 support evidence and presentation workshops. There are no guest speakers. Graded presentation requirements, weights, deadlines, and course-wide AI policy remain pending.
+
+Use projected slides for concepts, mechanisms, comparisons, and interpretation. Link complete calculations and runnable Python in the notes and example folders. Every meeting needs a substantive midpoint discussion or activity. The current activities occupy slides 22–26 and minutes 75–100, followed by a ten-minute break. Preserve the 170-minute total and synchronize the source, worksheet, companion, and session plan when changing the sequence.
 
 Begin with the managerial decision, then the information, comparison, method, and consequence. Keep claims consistent across projected text, presenter notes, Markdown companions, code, and the full module notes. Define populations, denominators, units, horizons, and synthetic inputs. Keep consequential assumptions beside the result.
 
@@ -22,7 +24,7 @@ Use title case. Omit draft labels, preparation remarks, cover footers, and narra
 
 ## Editing and Verification
 
-Edit `source/sessions.json` as the primary slide content. The builder generates same-stem `.tex` and `.md` companions and compiles each PDF. Edit `theme.tex` for shared layout and `../06_Lecture_Notes/figures/` for shared diagrams. The Markdown companions must include projected text, equations, tables, code, substantive notes, and figure descriptions.
+Edit `source/sessions.json` as the primary slide content. The builder generates same-stem `.tex` and `.md` companions and compiles each PDF. Edit `theme.tex` for shared layout, `figures/` for slide-specific conceptual diagrams, and `../06_Lecture_Notes/figures/` for shared analytical figures. The Markdown companions must include projected text, equations, tables, code, substantive notes, and figure descriptions.
 
 Keep runnable examples in `../03_Data_and_Code`, with inputs, outputs, and commands. Short projected snippets supplement the full programs. Run affected code, check figures against aggregate tables, compile all affected decks, and inspect every changed page. Check presenter mode when modifying notes layout. Keep build files and preview images in ignored directories.
 

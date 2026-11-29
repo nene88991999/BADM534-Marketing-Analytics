@@ -1,5 +1,5 @@
 {
- "built": "2026-11-27",
+ "built": "2026-11-29",
  "folders": {
   "M1": "01_M1_Marketing_Analytics_and_Python",
   "M2": "02_M2_Customer_Data_and_Visualization",
@@ -90,7 +90,7 @@
    "summary": "News story from 6 November 2025 on Collins naming 'vibe coding' its 2025 Word of the Year, defined as 'the use of artificial intelligence prompted by natural language to assist with the writing of computer code.'",
    "wiki_use": "One-line hook or sidebar on the wiki's AI landing page, showing how fast the term entered everyday language.",
    "verified_via": "fetch",
-   "notes": "Collins's own word-of-the-year page and the BBC story would not load from this environment, so this is CNN's syndicated copy. Merriam-Webster also lists the term as slang or trending (https://www.merriam-webster.com/slang/vibe-coding): 'writing computer code in a somewhat careless fashion, with AI assistance.'"
+   "notes": "The linked source is CNN's syndicated account. Merriam-Webster also lists the term as slang or trending: https://www.merriam-webster.com/slang/vibe-coding."
   },
   {
    "id": "wikipedia-vibe-coding",
@@ -137,7 +137,7 @@
    ],
    "ai_angle": true,
    "summary": "Argues that vibe coding means not reviewing the code. If you review, test and can explain the AI's code, that is ordinary software development. He also praises vibe coding for prototypes and for learning what models can do.",
-   "wiki_use": "Required reading paired with Karpathy's post; it supplies the course rule that anything submitted must be code you can explain.",
+   "wiki_use": "Pair with the original definition to discuss when generated code requires independent inspection and explanation. Assessment rules are specified in released assignment briefs.",
    "verified_via": "fetch"
   },
   {
@@ -482,7 +482,7 @@
    "summary": "Cross-disciplinary review from August 2026 (software engineering, HCI, labor economics, security, education). It reconciles conflicting productivity results by measurement method, scope and horizon, and conjectures that gains are real for new code but shrink or reverse on mature codebases.",
    "wiki_use": "Instructor background for an evidence lecture; its 'new code vs. mature codebase' conjecture is a good discussion question.",
    "verified_via": "fetch",
-   "notes": "Recent preprint, not peer reviewed. Its HTML version didn't expose the reference list in this pass."
+   "notes": "August 2026 preprint. The reviewed HTML did not expose its reference list; check the full version before relying on individual cited findings."
   },
   {
    "id": "koren-bekes-vibe-coding-kills-open-source",
@@ -942,7 +942,7 @@
    "summary": "576,000 code samples from 16 LLMs: commercial models hallucinate nonexistent packages at least 5.2% of the time and open-source models 21.7%, producing 205,474 unique fake package names that attackers can register ('slopsquatting').",
    "wiki_use": "Concrete rule for M1 setup labs: verify every pip install suggested by AI against PyPI before running it.",
    "verified_via": "fetch",
-   "notes": "No standalone 'slopsquatting' source was verified in this pass; the Thoughtworks memo 'Coding Assistants Threaten the Software Supply Chain' (https://www.martinfowler.com/articles/exploring-gen-ai/software-supply-chain-attack-surface.html, May 2025) covers the same risk for practitioners."
+   "notes": "A related practitioner discussion is 'Coding Assistants Threaten the Software Supply Chain' (May 2025): https://www.martinfowler.com/articles/exploring-gen-ai/software-supply-chain-attack-surface.html."
   },
   {
    "id": "replit-saastr-database-deletion-2025",
@@ -1222,7 +1222,7 @@
    ],
    "ai_angle": true,
    "summary": "270 tasks from 90 papers in CS, social science and medicine test whether agents can reproduce published results from code and data. The best agent reached 21% on the hardest tasks.",
-   "wiki_use": "Frames the team project's GitHub deliverable: can an agent, or a classmate, reproduce your blog post's results from your repo?",
+   "wiki_use": "Evaluate whether another person or an agent can reproduce a reported result from the repository's data, code, and instructions.",
    "verified_via": "fetch",
    "notes": "v2 dated 22 June 2026."
   },
@@ -1297,9 +1297,9 @@
    ],
    "ai_angle": true,
    "summary": "Field experiment with about 1,000 Turkish high school math students: unrestricted GPT-4 ('GPT Base') raised practice scores 48% but lowered later unassisted exam scores 17%. A tutor version with teacher-designed hints ('GPT Tutor') raised practice 127% with no exam penalty.",
-   "wiki_use": "Required reading for the course's AI policy: explains why labs use hint-first tutors and unassisted checkpoints. Also a clean M6 example of a three-arm field experiment.",
+   "wiki_use": "Use the three-arm field experiment to compare assisted practice, later unassisted performance, and tutor design. Relate the evidence to possible AI-use policies.",
    "verified_via": "fetch",
-   "notes": "The PNAS pages wouldn't load from this environment, so the URL is the SSRN working paper 'Generative AI Can Harm Learning', linked from Wharton Knowledge (https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education/) and from Mollick's 'Post-apocalyptic education'. PNAS title and venue as given in the brief; DOI and full author list not verified here."
+   "notes": "The accessible source is the SSRN working paper 'Generative AI Can Harm Learning'. The catalog's journal metadata, DOI, and complete author list require independent verification against the published version."
   },
   {
    "id": "shen-tamkin-2026-ai-skill-formation",
@@ -1498,7 +1498,7 @@
    "summary": "EEG study of 54 participants writing essays with an LLM, a search engine, or no tools. LLM users showed the weakest brain connectivity, the lowest sense of ownership and trouble quoting their own essays; the authors call this 'cognitive debt'.",
    "wiki_use": "Use as a critical-reading exercise: students evaluate the design (small sample, 18 in the crossover session, essay task, preprint) before accepting the headlines.",
    "verified_via": "fetch",
-   "notes": "Not peer reviewed as of v2 (31 December 2025). MIT Media Lab project page: https://www.media.mit.edu/projects/your-brain-on-chatgpt/overview/. Published critiques couldn't be verified in this pass because the search budget ran out; the course should add one before assigning."
+   "notes": "Version 2 is dated December 31, 2025 and is a preprint. Evaluate the small sample, essay task, and crossover selection before interpreting the findings. Project page: https://www.media.mit.edu/projects/your-brain-on-chatgpt/overview/."
   },
   {
    "id": "lee-2025-genai-critical-thinking-chi",
@@ -1970,7 +1970,7 @@
    "summary": "Official list of approved AI tools and data classifications. For students: Microsoft Copilot Chat, Illinois Chat, Google Gemini, Google NotebookLM and Zoom AI Companion, plus Illinois Computes for grad students. Faculty and staff only: Illinois ChatGPT ($11/month), Microsoft 365 Copilot add-on, and GitHub Copilot (security review advised).",
    "wiki_use": "Link from the wiki's 'Tools and accounts' page; Gemini (Internal and Public data) is the licensed path for Colab-adjacent work, and Claude and ChatGPT Edu are not on the student list.",
    "verified_via": "fetch",
-   "notes": "Checked 2026-10-23: Claude isn't listed; ChatGPT is faculty and staff only. Gemini page (https://genai.illinois.edu/ai-apps-google-gemini/) says Public and Internal data only, Illinois-managed account required, and doesn't mention Gemini in Colab or Gemini CLI. Illinois Chat: https://chat.illinois.edu/. Students can get GitHub Copilot separately through GitHub Education (not verified here)."
+   "notes": "The October 23, 2026 listing omits Claude and restricts its ChatGPT offering to faculty and staff. The Gemini page permits Public and Internal data through an Illinois-managed account and does not specify Colab or CLI access: https://genai.illinois.edu/ai-apps-google-gemini/. Confirm current eligibility and data permissions before use. Illinois Chat: https://chat.illinois.edu/."
   },
   {
    "id": "uiuc-genai-best-practices-teaching",
@@ -2322,7 +2322,7 @@
    ],
    "ai_angle": true,
    "summary": "Covers Claude Code's permission architecture (read-only by default in Manual mode; auto mode uses a classifier model to review actions), sandboxed bash, the working-directory boundary, prompt-injection protections, MCP server trust, isolation of cloud sessions, and best practices for untrusted content.",
-   "wiki_use": "Required reading for the 'running agents safely' wiki page. Students configure /permissions and /sandbox before the first assignment that touches course data.",
+   "wiki_use": "Use a bounded example to inspect permission and sandbox settings before allowing an agent to access course data. Follow the applicable assignment rules.",
    "tools": [
     "claude-code"
    ],
@@ -2677,7 +2677,7 @@
     "claude-code"
    ],
    "verified_via": "fetch",
-   "notes": "Docs: https://github.github.io/spec-kit/. The README examples use Copilot, and other agents plug in through an integration key. I could not verify a GitHub blog post on spec-driven development because the search budget ran out.",
+   "notes": "Documentation: https://github.github.io/spec-kit/. The inspected README supplies Copilot examples and an integration key for other agents.",
    "download": {
     "repo": "https://github.com/github/spec-kit",
     "path": "",
@@ -3081,7 +3081,7 @@
     "chatgpt"
    ],
    "verified_via": "fetch",
-   "notes": "Launch post (May 30, 2024): https://openai.com/index/introducing-chatgpt-edu/. The page does not say whether Edu includes Codex, but the Codex pricing page lists Edu among the plans that include it. chatgpt.com/students could not be fetched (client error), so I could not verify any current consumer student offer."
+   "notes": "The May 30, 2024 launch post describes ChatGPT Edu: https://openai.com/index/introducing-chatgpt-edu/. Check current plan documentation for tool availability. This entry establishes no current consumer student offer."
   },
   {
    "id": "openai-prompt-engineering-guide",
@@ -8538,7 +8538,7 @@
    "summary": "Card transactions for 174 million US consumers measure paid adoption of generative-AI services: about 2.9% paying by April 2026, skewed young and high-income; almost all on plans of $30 or less; multihoming common but falling; annual retention 20-45%; switching rising around model releases. A structural demand and supply model finds high price sensitivity, loyalty to AI rather than to providers, and rising substitutability that limits pricing power.",
    "wiki_use": "Anchor reading for an M8 session on competition in AI, and the source of the measurements reproduced on the synthetic panel in genai_demand_lab. Pairs with the Fradkin OpenRouter paper for the API side.",
    "verified_via": "fetch",
-   "notes": "NBER working papers are paywalled for non-subscribers; UIUC has access. The PDF could not be fetched from the workspace, so the entry rests on the NBER abstract page. Fiserv appears in the author disclosures, not as a stated data source."
+   "notes": "This summary is based on the NBER abstract page. Full-text access depends on the reader’s subscription or institutional entitlement. Fiserv appears in the author disclosures; the inspected record does not identify it as the data source."
   },
   {
    "id": "genai-demand-lab",
@@ -9201,7 +9201,7 @@
    "summary": "Links RFM summaries to a probability model (Pareto/NBD plus gamma-gamma) so that recency, frequency and monetary value map into CLV through 'iso-value' curves.",
    "wiki_use": "Academic anchor that turns M2's descriptive RFM into M4's CLV; instructor background plus a figure to show in class.",
    "verified_via": "fetch",
-   "notes": "The fetched PDF is the authors' February 2005 working-paper version and does not name the journal. Publication in JMR 42(4), 2005, is from instructor knowledge and was not verified here; no DOI seen."
+   "notes": "The linked PDF is the authors' February 2005 working-paper version. It does not establish the journal metadata or DOI; verify those separately when citing the published article."
   },
   {
    "id": "ga4-demo-account",
@@ -9255,7 +9255,7 @@
     "Google Analytics 4"
    ],
    "verified_via": "fetch",
-   "notes": "No verified Python cohort-analysis tutorial was found before the search budget ran out (gap)."
+   "notes": "GA4 documentation specifies cohort settings. A Python implementation must define equivalent inclusion, return, and observation rules explicitly."
   },
   {
    "id": "pymc-marketing-clv-quickstart",
@@ -9646,7 +9646,7 @@
     "ggplot2"
    ],
    "verified_via": "fetch",
-   "notes": "Code is R/ggplot2, not Python. The online text is a 2018-04-25 draft. The full subtitle and the free-access status are from instructor knowledge; the page shows purchase links but no license."
+   "notes": "The online version is dated April 25, 2018 and uses R/ggplot2. The reviewed page supplies purchase links without an explicit redistribution license."
   },
   {
    "id": "knaflic-storytelling-with-data",
@@ -9668,9 +9668,9 @@
    ],
    "ai_angle": false,
    "summary": "Business-oriented guide to context, choosing visuals, removing clutter, focusing attention and telling a story. The companion site adds free makeovers, a chart guide, a podcast and sample chapters.",
-   "wiki_use": "Core M2 reading for the blog-post deliverable; use SWD 'makeovers' as before-and-after critique exercises.",
+   "wiki_use": "Use the visual makeovers as M2 exercises in choosing comparisons and directing attention to evidence.",
    "verified_via": "fetch",
-   "notes": "Year and publisher (2015, Wiley) are from instructor knowledge; the books page links to Wiley but shows no dates. Free chart guide: https://www.storytellingwithdata.com/chart-guide . Workbook 'let's practice!' has exercise solutions on the site."
+   "notes": "The reviewed books page links to Wiley without establishing a publication date. The free chart guide is at https://www.storytellingwithdata.com/chart-guide; the workbook's site includes exercise solutions."
   },
   {
    "id": "swd-ai-data-storytelling-guide",
@@ -10122,7 +10122,7 @@
     "plotnine"
    ],
    "verified_via": "fetch",
-   "notes": "The online site is labeled the in-progress second edition and does not state access terms, but it is openly readable. The publisher (Yale University Press, 2021) is from recollection, not shown on the page."
+   "notes": "The linked site provides the in-progress second edition. The inspected page does not establish reuse terms or the print edition’s publication metadata."
   },
   {
    "id": "regression-and-other-stories",
@@ -10303,7 +10303,7 @@
     "linearmodels"
    ],
    "verified_via": "fetch",
-   "notes": "License (NCSA) taken from the GitHub repo page https://github.com/bashtage/linearmodels. The maintainer name is from recollection.",
+   "notes": "The repository identifies the NCSA license: https://github.com/bashtage/linearmodels. Confirm maintainer metadata against that record before citation.",
    "download": {
     "repo": "https://github.com/bashtage/linearmodels",
     "path": "examples/",
@@ -10432,7 +10432,7 @@
    "summary": "Meta-analysis of published price elasticities and of what drives their size (category, data type, model specification, estimation method).",
    "wiki_use": "Benchmark for sanity-checking student estimates. If a regression returns a price elasticity of +0.3 or -15, that is a red flag.",
    "verified_via": "fetch",
-   "notes": "The landing page has metadata only, with no abstract or DOI. The often-quoted mean elasticity of about -2.6 is from recollection; check it in the paper before quoting."
+   "notes": "The inspected landing page provides metadata without an abstract or DOI. Verify the full paper before citing a numerical elasticity."
   },
   {
    "id": "korkames-stanley-stremersch-2026-ad-elasticity",
@@ -10510,7 +10510,7 @@
    "summary": "Classic monograph on sales response functions: functional forms (linear, multiplicative/log-log, saturation), carryover, and econometric and time-series estimation of marketing-mix effects.",
    "wiki_use": "Instructor background for the 'sales response models' framing. Assign individual chapters through the UIUC library if needed.",
    "verified_via": "search",
-   "notes": "Edition and year (2nd ed., 2001) are from recollection; the Springer page was not fetched."
+   "notes": "The edition and publication year require verification against the publisher record."
   },
   {
    "id": "jin-2017-bayesian-mmm-carryover-shape",
@@ -10944,7 +10944,7 @@
    "summary": "Foundational review that brought conjoint analysis into consumer research. It covers preference models, data collection, stimulus construction, estimation and reliability.",
    "wiki_use": "Classic citation for the history of conjoint. Instructor background.",
    "verified_via": "fetch",
-   "notes": "The 1990 Journal of Marketing follow-up by the same authors was not verified here."
+   "notes": "This entry covers the 1978 review. Verify later editions or follow-up articles separately."
   },
   {
    "id": "rao-2014-applied-conjoint-analysis",
@@ -11148,7 +11148,7 @@
    ],
    "ai_angle": true,
    "summary": "Shows that LLM-simulated price and attribute experiments are confounded: changing the treatment in a prompt shifts unstated factors, which produces implausible demand curves in a 40-product study. Proposes 'unblinding' (revealing the design) and fine-tuning as fixes.",
-   "wiki_use": "Required reading before any synthetic conjoint or pricing exercise. It explains why naive prompts give wrong elasticities.",
+   "wiki_use": "Use before a synthetic conjoint or pricing exercise to examine how prompts, calibration, and the target population affect inferred elasticities.",
    "verified_via": "fetch"
   },
   {
@@ -11203,7 +11203,7 @@
    "summary": "Mega-study of 19 preregistered studies and 164 outcomes. Digital twins built from 500+ answers per person beat a generic LLM only slightly and correlate weakly with real answers (mean r = 0.20). Five distortions are documented: insufficient individuation, stereotyping, representation bias, ideological bias and hyper-rationality.",
    "wiki_use": "The most current large-scale validation (2025-26) of synthetic respondents. Use it as the critical counterweight in the synthetic-conjoint activity.",
    "verified_via": "fetch",
-   "notes": "A more optimistic 2025 counterpoint is Maier et al., 'LLMs Reproduce Human Purchase Intent via Semantic Similarity Elicitation of Likert Ratings' (https://arxiv.org/abs/2510.08338). Its free-text-plus-embedding method reached about 90% of human test-retest reliability on 57 personal-care surveys. Some of its authors work in industry (Wiecki is, from recollection, at PyMC Labs)."
+   "notes": "For a contrasting assessment, see “LLMs Reproduce Human Purchase Intent via Semantic Similarity Elicitation of Likert Ratings” (Maier et al., 2025): https://arxiv.org/abs/2510.08338. The dedicated synthetic-consumer guide assesses the sample, benchmark, and implications for concept screening."
   },
   {
    "id": "bisbee-2024-synthetic-replacements-perils",
@@ -11408,7 +11408,7 @@
    "summary": "Introduces the BG/NBD buy-till-you-die model, a far easier-to-estimate alternative to the Pareto/NBD for non-contractual repeat purchasing, illustrated on CDNOW.",
    "wiki_use": "Primary academic anchor for the BG/NBD model used in the PyMC-Marketing lab.",
    "verified_via": "fetch",
-   "notes": "The original Pareto/NBD paper (Schmittlein, Morrison & Colombo, 1987, Management Science) was not verified here."
+   "notes": "This entry covers the BG/NBD formulation. Its assumptions should be compared explicitly with other models of repeat purchasing."
   },
   {
    "id": "lifetimes-archived-successor",
@@ -11539,7 +11539,7 @@
    "summary": "Short managerial book (about 150 pages) arguing that firms should identify and focus on their most valuable customers using CLV, with examples such as Starbucks and Nordstrom. The 2020 edition adds a new preface and afterword.",
    "wiki_use": "Managerial framing for the CLV module, and a source of discussion prompts for blog-post write-ups.",
    "verified_via": "fetch",
-   "notes": "The original edition dates from 2012 (from recollection). The Wharton School Press URL redirects to Penn Press."
+   "notes": "The Wharton School Press URL redirects to Penn Press. Confirm the cited edition’s year against the publisher record."
   },
   {
    "id": "berger-2020-uniting-tribes",
@@ -12030,7 +12030,7 @@
    "summary": "Shows that plugging LLM labels straight into regressions can bias estimates and confidence intervals even at 80-90% accuracy. Proposes DSL, a doubly robust estimator that combines surrogate labels with a random gold-standard subsample.",
    "wiki_use": "Instructor background and an advanced optional reading on why and how to correct regressions that use LLM-coded variables.",
    "verified_via": "fetch",
-   "notes": "Related: Angelopoulos et al. (2023), 'Prediction-powered inference', Science 382(6671):669-674, doi 10.1126/science.adi6000 (Crossref-verified). The authors' DSL software was not verified here."
+   "notes": "Related: 'Prediction-powered inference' (Angelopoulos et al., 2023), Science 382(6671):669–674, DOI 10.1126/science.adi6000. Bibliographic metadata were checked through Crossref; the DSL software has not been execution-tested for the course."
   },
   {
    "id": "reiss-2023-chatgpt-reliability-cautionary",
@@ -13967,7 +13967,7 @@
     "meridian-geox"
    ],
    "verified_via": "fetch",
-   "notes": "Source: https://github.com/google/meridian-geox (license not verified). Notebooks: https://developers.google.com/meridian/geox/notebook . Year is when I found the 'now available' announcement; exact release date not verified. Google's older trimmed_match geo library (https://github.com/google/trimmed_match, Apache-2.0, research-only) covers matched-pair geo designs."
+   "notes": "Source: https://github.com/google/meridian-geox; notebooks: https://developers.google.com/meridian/geox/notebook. The license and exact release date require verification. The older trimmed_match repository covers matched-pair geographic designs: https://github.com/google/trimmed_match."
   },
   {
    "id": "pymc-marketing",
@@ -15293,7 +15293,7 @@
    ],
    "local_copy": "08_M8_Current_Topics_in_Marketing/repos/GEO-optim__GEO",
    "verified_via": "fetch",
-   "notes": "The ACM DL page (KDD) could not be fetched, and the project page cites the work only as arXiv. GEO-bench is at huggingface.co/datasets/GEO-optim/geo-bench.",
+   "notes": "The inspected project page identifies an arXiv version. Conference metadata requires verification against the publisher record. GEO-bench: https://huggingface.co/datasets/GEO-optim/geo-bench.",
    "download": {
     "repo": "https://github.com/GEO-optim/GEO",
     "path": "",
@@ -15462,7 +15462,7 @@
    "summary": "Apple's official documentation for the ATT permission that apps must request before tracking users across other companies' apps and sites or accessing the IDFA. It was introduced with iOS 14.5.",
    "wiki_use": "Primary source for the ATT shock to mobile ad targeting and attribution, to pair with a discussion of how platforms shifted to modeled conversions and MMM.",
    "verified_via": "fetch",
-   "notes": "The page is JavaScript-rendered, so the fetch returned only metadata. The iOS 14.5 and 2021 dates are standard knowledge, not quoted from the page. No academic ATT study was verified in this pass (search budget ran out)."
+   "notes": "The reviewed JavaScript page exposed metadata only. Verify implementation requirements and release dates against full official documentation before treating ATT as an empirical intervention."
   },
   {
    "id": "iab-techlab-clean-rooms",
@@ -16238,7 +16238,7 @@
    "summary": "Shows that injecting a small share of poisoned training examples can make AI code generators emit vulnerable code for targeted prompts while overall accuracy stays normal, which makes the attack hard to detect.",
    "wiki_use": "Supports the course rule that AI-written code is reviewed and tested, not trusted; pairs with the slopsquatting and code-security readings in this folder.",
    "verified_via": "search",
-   "notes": "Also on the MBA 542 Module 8 reading list. The author list is from recollection of the arXiv entry; confirm it before citing. IEEE Xplore record: https://ieeexplore.ieee.org/document/10556436."
+   "notes": "Confirm author metadata against the IEEE record before citation: https://ieeexplore.ieee.org/document/10556436."
   },
   {
    "id": "pricing-risk-earnings-calls",
@@ -20753,7 +20753,7 @@
    ],
    "ai_angle": false,
    "summary": "Digital publication of visual essays that explain ideas with data; still active, with new stories through October 2026.",
-   "wiki_use": "Examples of data storytelling for the M2 Pyramid Principle and visualization module, and models for the team blog-post deliverable.",
+   "wiki_use": "Compare examples of data storytelling in M2, focusing on the question, visual comparison, and evidence supporting the conclusion.",
    "verified_via": "fetch",
    "notes": "Whether the stories' code is open source was not verified."
   },

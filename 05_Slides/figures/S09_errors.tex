@@ -1,0 +1,10 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=4.0cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (a0) at (0,0.0) {Act when harm is absent};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (b0) at (6,0.0) {Costs of an unnecessary response};
+\node[concept] (a1) at (0,-1.6) {Wait when harm is present};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (b1) at (6,-1.6) {Costs of continued exposure};
+\draw[link] (a0) -- (b0);
+\draw[link] (a1) -- (b1);
+\end{tikzpicture}

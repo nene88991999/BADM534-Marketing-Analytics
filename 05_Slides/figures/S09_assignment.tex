@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=2.8cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (assign) at (0,0) {Random assignment};
+\node[concept] (deliver) at (3.3,0) {Message delivered};
+\node[concept] (open) at (6.6,0) {Message opened};
+\node[concept] (buy) at (9.9,0) {Purchase};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (engage) at (6.6,-1.8) {Prior engagement};
+\draw[link] (assign) -- (deliver);
+\draw[link] (deliver) -- (open);
+\draw[link] (open) -- (buy);
+\draw[link] (engage) -- (open);
+\draw[link] (engage) -- (buy);
+\end{tikzpicture}

@@ -1,6 +1,6 @@
 # M6. Causal Effects and Marketing Experiments
 
-A retailer wants to know whether an email campaign increases contribution. Customers who open marketing emails often purchase more, but they may already be more engaged. Comparing openers with nonopeners can therefore reward a campaign for behavior it did not cause. The decision requires a comparison between outcomes under alternative actions for the same target population.
+A retailer must decide whether to continue an email campaign. Customers who open its messages often purchase more, and their prior engagement may explain part of that difference. Crediting the campaign with all of these purchases would overstate its contribution. The relevant comparison is the target population's contribution under contact and no contact, including the cost of sending the offer. A causal design supplies evidence for that comparison under stated assignment and observation conditions.
 
 ## 6.1 Define the Treatment, Outcome, and Estimand
 
@@ -2438,7 +2438,7 @@ For an early-baseline comparison, let $c$ be the canceled donor's price incremen
 
 ## 6.42 Thoughtful Design Before Convenient Data
 
-\noindent Recent operating-facility records can be accurate and still be inadequate for a question about the full development process. A convenient sample of completed facilities omits failed proposals and projects pending at the observation cutoff. A recent baseline can begin after costs are committed. An analysis may then answer a selected, late-stage question while its interpretation concerns the total consequences for households. The flaw lies in the unsupported comparison or generalization, rather than the age of the data itself.
+\noindent Recent operating-facility records can be accurate and still be inadequate for a question about the full development process. A convenient sample of completed facilities omits failed proposals and projects pending at the observation cutoff. A recent baseline can begin after costs are committed. An analysis may then answer a selected, late-stage question while its interpretation concerns the total consequences for households. The research design must justify its exposure definition, comparison group, and observation window. Recency alone supplies none of those premises.
 
 Thoughtful design specifies the intervention, population, outcome, and relevant horizon before choosing the available records. For an operating-entry effect, the design must justify the counterfactual path conditional on the existing project environment. For a project-pipeline effect, the proposal cohort must retain cancellations, postponements, and uncompleted projects. Earlier commitments require earlier records; longer-run recovery requires adequate follow-up. A stated reason for choosing 2020–2025 does not establish any of these identifying conditions.
 
@@ -2596,7 +2596,7 @@ Now reverse the costs to $C_{FP}=20$ and $C_{FN}=1$. The five-percent rule has e
 
 ### 6.44.3 Posterior Beliefs, Power, and Moral Reasons
 
-Under the same binary losses, a person who assigns posterior probability $q$ to harm acts when $(1-q)C_{FP}<qC_{FN}$, or $q>C_{FP}/(C_{FP}+C_{FN})$. For costs one and twenty, this probability threshold is $1/21$. A p-value is not $q$: it concerns a tail probability under a specified null rather than a posterior probability of harm. Substituting a p-value for $q$ gives the formula a different and invalid interpretation.
+Under the same binary losses, a person who assigns posterior probability $q$ to harm acts when $(1-q)C_{FP}<qC_{FN}$, or $q>C_{FP}/(C_{FP}+C_{FN})$. For costs one and twenty, this probability threshold is $1/21$. A p-value measures a tail probability under a specified null. The decision threshold requires a posterior probability of harm, $q$. Substituting the p-value for $q$ therefore changes the object in the formula and invalidates that decision interpretation.
 
 Power likewise belongs to a specified alternative and design. The inverse-power analysis in §6.34 evaluates plausible effects and detectable magnitudes; it avoids treating power computed at the noisy observed estimate as independent evidence. A failure to reject can reflect low power, a small effect, misspecification, or other conditions. An action requires weighing those possibilities alongside the consequences of waiting.
 

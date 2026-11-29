@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=2.8cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (rank) at (0,0) {Ranking};
+\node[concept] (shown) at (3.5,0) {Displayed options};
+\node[concept] (click) at (7,0) {Clicks};
+\node[concept] (fit) at (7,-1.8) {Next model};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (interest) at (3.5,-1.8) {Customer interest};
+\draw[link] (rank) -- (shown);
+\draw[link] (shown) -- (click);
+\draw[link] (click) -- (fit);
+\draw[link] (fit.south) -- ++(0,-.6) -| (rank.south);
+\draw[link] (interest) -- (click);
+\end{tikzpicture}

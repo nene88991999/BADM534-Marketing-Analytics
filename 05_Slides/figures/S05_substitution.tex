@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=2.8cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (new) at (0,0) {New bundle};
+\node[concept] (own) at (4,1.4) {Existing own products};
+\node[concept] (rival) at (4,0) {Rival products};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (outside) at (4,-1.4) {No purchase};
+\draw[link] (own) -- (new);
+\draw[link] (rival) -- (new);
+\draw[link] (outside) -- (new);
+\end{tikzpicture}

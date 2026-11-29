@@ -14,7 +14,7 @@
 \noindent{\color{IlliniOrange}\rule{\textwidth}{2pt}}\par
 \vspace{.7cm}
 {\large By Nathan Yang\par}
-{\large November 28, 2026\par}
+{\large November 29, 2026\par}
 \end{titlepage}
 \pagenumbering{roman}
 \hypersetup{pageanchor=true}
@@ -104,13 +104,12 @@ Python}\label{M01-m1.-marketing-decisions-data-and-ai-assisted-python}}
 
 \noindent A retailer must decide which customers should receive a coupon, how much
 inventory to place in each store, and which product descriptions should
-appear online. The information needed depends on the action: a forecast
-of next week's purchases can inform inventory, while a comparison of
-purchases with and without a coupon can inform targeting. A summary of
-product complaints serves another purpose by identifying service
-problems that may require a change in fulfillment or product
-descriptions. An analysis becomes useful when its output corresponds to
-a decision the manager can actually change.
+appear online. Each action requires a different comparison. A forecast
+of next week's purchases informs inventory; purchases with and without a
+coupon inform targeting. Complaints can identify problems in fulfillment
+or product descriptions that require a service response. The analytical
+question follows from the decision and the information needed to change
+it.
 
 A managerial objective also requires justification. Before optimizing a
 response, identify who selected the end, whose choices the action
@@ -228,9 +227,9 @@ and compare row counts and totals afterward.
 \end{figure}
 
 For a single \$40 order, a customer lookup with two matching records
-produces two joined rows and an apparent \$80 total. This error arises
-from the structure of the tables. Increasing the sophistication of the
-subsequent model cannot repair it.
+produces two joined rows and an apparent \$80 total. The duplicated key
+changes the sales measure before estimation begins. Correct the join and
+reconcile the total before fitting a model.
 
 \hypertarget{M01-python-objects-and-reproducible-calculations}{%
 \section{Python Objects and Reproducible
@@ -2356,11 +2355,13 @@ recommendation depended on the rejected interpretation.
 Visualization}\label{M02-m2.-customer-data-measurement-and-visualization}}
 
 \noindent A grocery retailer sees larger online baskets and asks whether moving
-customers to its app will raise sales. The raw comparison combines the
+customers to its app will raise sales. The comparison combines the
 shopping channel with who uses it, why they shop, and which trips are
-observed. A household may order online for a planned weekly restock and
-visit a store for a forgotten ingredient. Measurement and visualization
-determine whether the analysis reveals that distinction or conceals it.
+observed. A household may order online for a weekly restock and visit a
+store for a forgotten ingredient. Interpreting the basket difference as
+an app effect would attribute differences in shopping purpose to the
+channel. Measurement and visualization must preserve the distinctions
+needed to evaluate the retailer's proposed action.
 
 \hypertarget{M02-define-the-population-before-the-metric}{%
 \section{Define the Population Before the
@@ -6763,14 +6764,13 @@ approved assertion remains answerable to evidence (Thomasson, 2003;
 Decisions}\label{M03-m3.-regression-interpretation-and-marketing-decisions}}
 
 \noindent A retailer observes that stores with larger advertising budgets sell
-more and wants to know whether another dollar of advertising would be
-profitable. The observed relationship combines the response to
-advertising with differences in store size, local demand, seasonality,
-and the firm's reasons for choosing the budget. Regression summarizes
-conditional relationships, allowing the manager to compare stores with
-similar measured characteristics. Whether that comparison answers the
-investment question depends on the variation identifying it and the
-remaining reasons advertising budgets differ.
+more and asks whether another dollar of advertising would be profitable.
+Advertising may increase demand, while high expected demand may also
+lead the firm to spend more. Store size and seasonality further affect
+both spending and sales. Regression compares stores conditional on
+measured characteristics. Its value for the investment decision depends
+on whether the remaining variation in spending isolates the response to
+advertising.
 
 \hypertarget{M03-a-conditional-mean-and-a-regression-line}{%
 \section{A Conditional Mean and a Regression
@@ -6863,9 +6863,8 @@ condition.
 \section{Case Study: Attractive Markets and Apparent Competitive
 Benefits}\label{M03-case-study-attractive-markets-and-apparent-competitive-benefits}}
 
-\noindent A study of entry and competition among hamburger chains in Canada
-\href{https://doi.org/10.3982/QE478}{(Igami and Yang, 2016)} motivates a
-general identification problem: attractive markets can support both more
+\noindent Entry and competition among hamburger chains illustrate a general
+identification problem: attractive markets can support both more
 competitors and better outcomes for a focal firm. A positive
 relationship between rival presence and performance can therefore
 coexist with a negative competitive effect.
@@ -8358,35 +8357,36 @@ if __name__ == "__main__":
 Error}\label{M03-unbiased-estimation-and-the-consequences-of-error}}
 
 \noindent A regulator considering an inquiry needs evidence of harm and a reason
-for acting. Unbiasedness, \(E[\widehat\theta]=\theta\), describes an
+to act. Unbiasedness, \(E[\widehat\theta]=\theta\), concerns an
 estimator's repeated-sampling expectation under a model. Unbiased
-estimators can have different variances, and decision rules using the
-same estimate can impose different losses.
+estimators can differ in variance, and decisions using the same estimate
+can impose different losses.
 
-With a null of no specified harm, a Type I error flags harm under that
-null; a Type II error misses a specified harmful alternative.
+Under a null of no specified harm, a Type I error flags harm
+incorrectly; a Type II error misses a specified harmful alternative.
 Significance controls the first probability under the testing
-assumptions. It does not value either error's severity, duration, or
-distribution. Raising the evidentiary threshold can prevent mistaken
-intervention while leaving more harmful cases unaddressed.
+assumptions. Error severity, duration, and distribution require separate
+judgments. A higher threshold can prevent mistaken intervention while
+leaving harmful cases unaddressed.
 
-Decision-focused econometrics evaluates the mapping from evidence to
-action through losses in relevant states
-(\href{https://doi.org/10.3982/ECTA17985}{Manski, 2021}). In §6.44,
-changing error costs changes the preferred threshold while the signal
-distributions remain fixed. Defending the rule requires explaining whose
+Decision-focused econometrics evaluates actions through losses in
+relevant states (\href{https://doi.org/10.3982/ECTA17985}{Manski,
+2021}). In §6.44, changing error costs changes the preferred threshold
+with the signals fixed. Justifying the rule requires explaining whose
 errors it seeks to avoid.
 
 \hypertarget{M04-m4.-product-preferences-customer-segments-and-lifetime-value}{%
 \chapter{Product Preferences, Customer Segments, and Lifetime
 Value}\label{M04-m4.-product-preferences-customer-segments-and-lifetime-value}}
 
-\noindent A subscription retailer chooses a bundle, customers to serve, and
-acquisition or retention spending. These decisions interact: an
-attractive feature may be costly, and high initial spending may coexist
-with low retention. Conjoint analysis estimates attribute tradeoffs,
-clustering describes similarity, and lifetime value translates future
-behavior into expected contribution.
+\noindent A subscription retailer must choose a product bundle and decide how much
+to spend on acquiring and retaining its customers. An attractive feature
+can raise demand while reducing contribution through its cost. Customers
+with high initial spending may also leave quickly. Conjoint analysis
+estimates attribute tradeoffs, clustering describes customer similarity,
+and lifetime value connects future behavior to expected contribution.
+Together, these comparisons help the retailer assess a bundle and the
+customers it can serve profitably.
 
 \hypertarget{M04-product-design-requires-tradeoffs}{%
 \section{Product Design Requires
@@ -11177,13 +11177,13 @@ the area's cluster would substitute a geographic description for
 person-level evidence.
 
 Use all 1,253 released Illinois areas and the two indices, with equal
-area weights. Set \(k=3\) to construct an interpretable comparison
-rather than claim that three latent customer types exist. Standardize
-each index by its Illinois mean and population standard deviation, then
-minimize within-cluster squared Euclidean distance. Thirty random starts
-and a fixed seed reduce dependence on a particular initialization. Names
-1--3 order fitted groups by mean MCI and carry no welfare or ability
-ranking.
+area weights. Set \(k=3\) for a descriptive comparison. This choice
+fixes the number of fitted groups; it does not establish three latent
+customer types. Standardize each index by its Illinois mean and
+population standard deviation, then minimize within-cluster squared
+Euclidean distance. Thirty random starts and a fixed seed reduce
+dependence on a particular initialization. Names 1--3 order fitted
+groups by mean MCI and carry no welfare or ability ranking.
 
 \begin{table}[H]
 \centering\small
@@ -11581,9 +11581,9 @@ Dividing by quantity and using the own-price elasticity
 A smaller absolute elasticity implies a larger implied markup under
 these conditions. Integration over heterogeneity has no general tendency
 to lower markups or excuse conduct. Multiproduct ownership and
-substitution change the relevant pricing equations. The object of
-scrutiny is the supported demand and conduct interpretation, including
-its uncertainty, rather than integration as a mathematical operation.
+substitution change the relevant pricing equations. Assess the demand
+and conduct interpretation, including the assumptions and uncertainty
+that support an implied markup.
 
 \hypertarget{M04-precision-conditional-on-restrictions}{%
 \subsection{Precision Conditional on
@@ -12017,11 +12017,14 @@ evaluations of two aspects of the experience. The analytical task is to
 turn language into a defensible measurement of a concept relevant to
 action.
 
-Text analysis also raises a sampling problem. Customers who post reviews
-can differ from those who remain silent, and the platform can affect
-what gets posted or displayed. Social-network analysis adds another
-layer: observed connections and similar behavior can reflect influence,
-common circumstances, or selection into relationships.
+The available text depends on who speaks and what the platform records.
+Customers who post reviews can differ from those who remain silent, and
+display rules can change which complaints the manager sees. Network
+records require a related distinction: connected customers may behave
+similarly because they influence each other, share circumstances, or
+choose similar contacts. The observation process therefore matters for
+both the prevalence of a complaint and the interpretation of a social
+relationship.
 
 \hypertarget{M05-define-the-construct-and-the-document}{%
 \section{Define the Construct and the
@@ -15129,11 +15132,11 @@ Compare claims within a source before comparing source families. A
 matrix with documents as rows and mechanisms as columns helps preserve
 the relationship among recovery, timing, and offsets. Each cell retains
 a source locator, a concise interpretation, and any unresolved question.
-Gale et al.~(2013, stages 2--7) describe familiarization, framework
-development, charting, and comparison within and across cases. Their
-framework is adapted here to public disclosures. A matrix organizes
-reasoning; its cells do not become independent statistical observations.
-\href{https://doi.org/10.1186/1471-2288-13-117}{(Gale et al., 2013)}
+Familiarization, framework development, charting, and comparison within
+and across cases supply a structured approach to these disclosures
+\href{https://doi.org/10.1186/1471-2288-13-117}{(Gale et al., 2013,
+stages 2--7)}. A matrix organizes reasoning; its cells do not become
+independent statistical observations.
 
 Triangulation asks what different evidence contributes. A call
 identifies an attributed forecast. A filing documents a request, while
@@ -15153,23 +15156,21 @@ Revisions}\label{M05-review-interpretation-and-record-revisions}}
 passages independently before discussing disagreements. Preserve their
 original judgments, examine the reasons for differences, and revise
 definitions where needed. Then reconsider passages affected by the
-revision. O'Connor and Joffe (2020) discuss the uses and limits of this
-procedure. Agreement about a label does not establish that an
+revision \href{https://doi.org/10.1177/1609406919899220}{(O'Connor and
+Joffe, 2020)}. Agreement about a label does not establish that an
 executive's forecast is correct, and no independent human agreement
 estimate is available for the teaching annotations.
-\href{https://doi.org/10.1177/1609406919899220}{(O'Connor and Joffe,
-2020)}
 
 Qualitative approaches make different commitments about interpretation.
 This structured content analysis uses explicit categories to compare
-documentary claims. Braun and Clarke (2021) explain why intercoder
-reliability is not a universal quality requirement for reflexive
-thematic analysis. Methodological quality requires coherence between the
-question, approach, and evaluation procedure. An LLM can suggest
-alternative readings or overlooked passages, but its repeated answers
-are not independent human judgments.
+documentary claims. Reflexive thematic analysis makes different
+assumptions about the researcher's interpretive role, so intercoder
+reliability is not a universal quality requirement
 \href{https://doi.org/10.1080/14780887.2020.1769238}{(Braun and Clarke,
-2021)}
+2021)}. Methodological quality requires coherence between the question,
+approach, and evaluation procedure. An LLM can suggest alternative
+readings or overlooked passages, but its repeated answers are not
+independent human judgments.
 
 Keep a reflexive memo recording the prior expectation, source-selection
 decisions, difficult cases, and reasons for changing an interpretation.
@@ -15614,12 +15615,14 @@ unresolved premise still leaves the stronger inference unsupported. M9
 \chapter{Causal Effects and Marketing
 Experiments}\label{M06-m6.-causal-effects-and-marketing-experiments}}
 
-\noindent A retailer wants to know whether an email campaign increases
-contribution. Customers who open marketing emails often purchase more,
-but they may already be more engaged. Comparing openers with nonopeners
-can therefore reward a campaign for behavior it did not cause. The
-decision requires a comparison between outcomes under alternative
-actions for the same target population.
+\noindent A retailer must decide whether to continue an email campaign. Customers
+who open its messages often purchase more, and their prior engagement
+may explain part of that difference. Crediting the campaign with all of
+these purchases would overstate its contribution. The relevant
+comparison is the target population's contribution under contact and no
+contact, including the cost of sending the offer. A causal design
+supplies evidence for that comparison under stated assignment and
+observation conditions.
 
 \hypertarget{M06-define-the-treatment-outcome-and-estimand}{%
 \section{Define the Treatment, Outcome, and
@@ -20049,8 +20052,9 @@ convenient sample of completed facilities omits failed proposals and
 projects pending at the observation cutoff. A recent baseline can begin
 after costs are committed. An analysis may then answer a selected,
 late-stage question while its interpretation concerns the total
-consequences for households. The flaw lies in the unsupported comparison
-or generalization, rather than the age of the data itself.
+consequences for households. The research design must justify its
+exposure definition, comparison group, and observation window. Recency
+alone supplies none of those premises.
 
 Thoughtful design specifies the intervention, population, outcome, and
 relevant horizon before choosing the available records. For an
@@ -20408,10 +20412,10 @@ Reasons}\label{M06-posterior-beliefs-power-and-moral-reasons}}
 \noindent Under the same binary losses, a person who assigns posterior probability
 \(q\) to harm acts when \((1-q)C_{FP}<qC_{FN}\), or
 \(q>C_{FP}/(C_{FP}+C_{FN})\). For costs one and twenty, this probability
-threshold is \(1/21\). A p-value is not \(q\): it concerns a tail
-probability under a specified null rather than a posterior probability
-of harm. Substituting a p-value for \(q\) gives the formula a different
-and invalid interpretation.
+threshold is \(1/21\). A p-value measures a tail probability under a
+specified null. The decision threshold requires a posterior probability
+of harm, \(q\). Substituting the p-value for \(q\) therefore changes the
+object in the formula and invalidates that decision interpretation.
 
 Power likewise belongs to a specified alternative and design. The
 inverse-power analysis in §6.34 evaluates plausible effects and
@@ -21745,13 +21749,15 @@ relevant household burden.
 \chapter{Prediction, Machine Learning, and Marketing
 Actions}\label{M07-m7.-prediction-machine-learning-and-marketing-actions}}
 
-\noindent A retailer wants to anticipate next month's customer purchases and
-allocate limited service capacity. A model that predicts historical
-purchases accurately may still fail when deployed: its features may
-contain future information, its test set may reuse the same customers as
-training, or its objective may reward errors that are costly for the
-business. Prediction should therefore be designed around an explicit
-deployment situation.
+\noindent A retailer must allocate limited service capacity before next month's
+purchases are known. A useful forecast uses information available at
+that decision and is evaluated on the customers or periods it will
+serve. Future information in the features can inflate apparent accuracy.
+Reusing customers across training and testing can also misrepresent
+performance when the intended task concerns new customers. Even a
+well-evaluated forecast leaves a further decision: how should limited
+capacity be allocated when prediction errors impose different burdens on
+the firm and its customers?
 
 \hypertarget{M07-specify-the-forecast-origin-and-target}{%
 \section{Specify the Forecast Origin and
@@ -22252,8 +22258,9 @@ Abruptly}\label{M07-a-goal-weight-can-change-the-preferred-item-abruptly}}
 \noindent Consider a hypothetical ranking of three products using preference and
 goal-compatibility scores on a common scale. Assign A the scores
 \((0.90,0.10)\), B \((0.75,0.60)\), and C \((0.60,0.90)\), where the
-coordinates summarize the two ranking criteria rather than purchase
-probabilities or health effects. A weighted ranking rule is
+coordinates summarize the two ranking criteria. They are scores, with no
+interpretation as purchase probabilities or health effects. A weighted
+ranking rule is
 
 \[
 s_j(\alpha)=(1-\alpha)p_j+\alpha g_j,\qquad 0\leq\alpha\leq1,
@@ -27654,14 +27661,15 @@ fixed across rules, including the stronger checker's semantic failure.
 \chapter{Current Topics and Integrated Marketing
 Decisions}\label{M08-m8.-current-topics-and-integrated-marketing-decisions}}
 
-\noindent A marketing team can now generate campaign copy, build a prediction
-model, and summarize customer feedback within a short working session.
-The remaining difficulty is deciding whether the resulting system
-improves a business decision. A recommendation engine can reproduce past
-exposure, a media model can attribute seasonal demand to advertising,
-and an AI-generated analysis can calculate an invalid comparison
-precisely. Evaluating these systems requires a clear account of their
-information, incentives, assumptions, and consequences.
+\noindent A marketing team must decide how to combine recommendations,
+advertising, and generated content into a customer-facing service. The
+components can produce plausible outputs while answering the wrong
+question. A recommendation engine can reproduce past exposure, and a
+media model can attribute seasonal demand to advertising. An
+AI-generated calculation can then carry either error into a confident
+recommendation. Evaluation must connect each component's information and
+assumptions to the decision, its commercial consequences, and its
+treatment of customers.
 
 \hypertarget{M08-recommendation-systems-learn-from-selected-exposure}{%
 \section{Recommendation Systems Learn from Selected
@@ -28479,12 +28487,12 @@ Causal Health Claim & Valid Fields & Unsupported Interpretation \\
 
 The four constructed candidates meet the same structural requirement,
 but only the supported claim passes the evidence checks. The program
-evaluates these fixed examples locally, without requesting model
-responses, so its results describe the checks rather than the
-performance of an LLM. Those checks cover the declared fields; free-form
-prose, omitted qualifications, and advice still require substantive
-review. Naming a field ``interpretation'' supplies no validation of an
-unrestricted paragraph.
+evaluates fixed examples locally. Its results establish how the checks
+handle those cases; no LLM responses are requested or evaluated. Those
+checks cover the declared fields; free-form prose, omitted
+qualifications, and advice still require substantive review. Naming a
+field ``interpretation'' supplies no validation of an unrestricted
+paragraph.
 
 \begin{figure}[htbp]
 \centering
@@ -30150,11 +30158,12 @@ the observed mHealth logging counts and any measured AI experiment.
 
 The model comparison in §7.41 would collect these quantities for each
 assigned run. Actual charges, measured review effort, and correction
-effort replace the illustrative values. Where costs are missing, retain
-that status rather than assigning zero. Compare whole configurations
-after a change: adding a checker can increase computation, change
-correction behavior, and reduce or increase human review. Which effect
-dominates depends on the task, checker quality, and available model.
+effort replace the illustrative values. Retain a missing-cost indicator
+when the charge or effort is unobserved. Assigning zero would understate
+the recorded cost. Compare whole configurations after a change: adding a
+checker can increase computation, change correction behavior, and reduce
+or increase human review. Which effect dominates depends on the task,
+checker quality, and available model.
 
 \hypertarget{M08-reproduce-the-hypothetical-cost-comparison}{%
 \subsection{Reproduce the Hypothetical Cost
@@ -30834,11 +30843,11 @@ as a whole, and God. The paralogisms examine inferences from the unity
 of thinking to claims about the soul as an object. The antinomies
 concern opposed arguments about the world considered as a completed
 totality. The ideal of pure reason concerns the supposed highest being
-and attempts to establish its existence. These are specific arguments
-within transcendental critique. A marketing application can adopt the
-practice of examining how a justified inference becomes an unsupported
-claim. The soul, the world as a whole, and God retain their specific
-roles in that argument; customer categories do not become those objects.
+and attempts to establish its existence. These arguments examine how
+reason moves beyond the conditions supporting its claims. A marketing
+application adopts that discipline of examining the inference while
+retaining the distinction between these transcendental questions and
+empirical questions about customers.
 
 \hypertarget{M09-antinomies-and-the-shared-premise}{%
 \subsection{Antinomies and the Shared
@@ -30882,13 +30891,14 @@ judge and choose.
 \caption{Opposing claims can inherit the same unsupported premise; examining that premise can change the question.}\label{fig:M09_shared_premise}
 \end{figure}
 
-The marketing example places two claims above a shared assumption:
-observed clicks fully express customers' considered ends. One claim
-treats higher clicks as proof of a better fit with customers' goals; the
-other treats changed clicks as proof that those goals were overridden.
-Examining the shared assumption allows a more specific evaluation of
-information, goals, and control. This argument map is a contemporary
-analogy. It is not one of the four cosmological antinomies.
+Suppose two arguments share the assumption that observed clicks fully
+express customers' considered ends. One treats higher clicks as proof of
+a better fit with those ends; the other treats changed clicks as proof
+that the ends were overridden. Both conclusions depend on the same
+questionable representation of a person's purposes. Examining that
+premise directs attention to what the customer understands, wants, and
+can control. This contemporary analogy applies the practice of
+questioning a shared premise.
 
 \hypertarget{M09-regulative-ideas-and-productive-inquiry}{%
 \subsection{Regulative Ideas and Productive
@@ -35182,13 +35192,14 @@ covered commodities simply because their prices differ across customers.
 \href{https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/price-discrimination-robinson-patman-violations}{FTC
 guidance}.
 
-Ezrachi and Stucke (2017) distinguish algorithms that carry out an
-existing agreement, a common intermediary, predictable strategic
-responses, and autonomous learning. Their taxonomy helps organize
-competing mechanisms and the evidence each requires. The possibility of
-tacit coordination creates a policy question where existing agreement
-requirements may leave a gap. It does not convert every independent
-pricing algorithm into an established Section 1 violation.
+Algorithms can carry out an existing agreement, operate through a common
+intermediary, produce predictable strategic responses, or learn
+autonomously (Ezrachi and Stucke, 2017). Distinguishing these mechanisms
+identifies the evidence needed for a claim of coordination. The
+possibility of tacit coordination creates a policy question where
+existing agreement requirements may leave a gap. It does not convert
+every independent pricing algorithm into an established Section 1
+violation.
 \href{https://illinoislawreview.org/print/vol-2017-no-5/artificial-intelligence-collusion/}{``Artificial
 Intelligence \& Collusion,'' §§III--IV}.
 
@@ -36056,9 +36067,9 @@ useful predictive performance under the comparison used. The service's
 authority to commit the person, the person's understanding of its
 mandate, and the ability to withdraw delegation remain separate
 questions. A person may value delegation and have good reasons to avoid
-repeated choices. Preserving agency therefore requires attention to the
-terms of delegation and the person's reasons, rather than an assumption
-that more manual decisions always improve their position.
+repeated choices. Assess the terms of delegation and the person's
+reasons for choosing it. More manual decisions can impose a burden when
+the person has knowingly authorized assistance.
 
 A representation of response frequencies by deterministic plans also
 leaves the actual production of deliberation unspecified. Randomness
@@ -36361,17 +36372,16 @@ consumer's instruction, and impartial evaluation of a customer-benefit
 claim can each create a responsibility that an engagement target
 threatens.
 
-Valsan distinguishes opposing interests in a transaction from an
-interest that interferes with judgment owed to another. On this account,
-the latter requires a duty-bearing relationship. The Institute of
-Medicine likewise treats a conflict as a risk to judgment concerning a
-primary responsibility; the conflict can exist before biased conduct is
-demonstrated. These accounts explain why sincerity alone provides an
-inadequate safeguard.
-\href{https://lawjournal.mcgill.ca/article/fiduciary-duties-conflict-of-interest-and-proper-exercise-of-judgment/}{Valsan,
-2016, §§III--IV};
-\href{https://www.ncbi.nlm.nih.gov/books/NBK22926/}{Institute of
-Medicine, 2009, Summary}.
+A conflict of interest can arise when an interest interferes with
+judgment owed to another. The duty-bearing relationship distinguishes
+this problem from ordinary opposing interests in a transaction
+\href{https://lawjournal.mcgill.ca/article/fiduciary-duties-conflict-of-interest-and-proper-exercise-of-judgment/}{(Valsan,
+2016, §§III--IV)}. A conflict can also be understood as a risk to
+judgment concerning a primary responsibility, present before biased
+conduct is demonstrated
+\href{https://www.ncbi.nlm.nih.gov/books/NBK22926/}{(Institute of
+Medicine, 2009, Summary)}. Both accounts explain why sincerity alone
+provides an inadequate safeguard.
 
 Three situations need different arguments. A seller seeking a high price
 and a buyer seeking a low price have divergent interests. An analyst
@@ -36440,9 +36450,10 @@ compensation independent of the deployment result. A review process can
 require reporting customer outcomes and preserve the ability to publish
 adverse findings. Users can retain a stopping control that the growth
 team cannot silently disable. A conflicted decision maker may need to
-recuse when independent judgment cannot be secured within the role. Each
-measure should address a specified pressure rather than serve as
-evidence of ethical quality by its mere existence.
+recuse when independent judgment cannot be secured within the role.
+Evaluate each measure against the pressure it is intended to address. A
+disclosure, review process, or stopping control has value only through
+the protection it supplies.
 
 \hypertarget{M09-benevolence-and-dependence}{%
 \subsection{Benevolence and
@@ -36461,16 +36472,15 @@ costs can leave the practical relation largely intact
 and Pettit, 2009, pp.~13--16)}.
 
 Whether platforms should acquire fiduciary duties is a further
-institutional question. Balkin develops an information-fiduciary
-proposal; Khan and Pozen challenge its capacity to reconcile platform
-incentives and competing obligations. These are legal and normative
-arguments, not a statement that all platforms already owe an identical
-fiduciary duty. For a marketing recommendation, identify the undertaking
-actually made and defend any additional obligation proposed.
-\href{https://lawreview.law.ucdavis.edu/sites/g/files/dgvnsk15026/files/media/documents/49-4_Balkin.pdf}{Balkin,
-2016, §§III--V};
-\href{https://harvardlawreview.org/wp-content/uploads/2019/12/497-541_Online.pdf}{Khan
-and Pozen, 2019}.
+institutional question. An information-fiduciary proposal would assign
+obligations to firms handling personal information
+\href{https://lawreview.law.ucdavis.edu/sites/g/files/dgvnsk15026/files/media/documents/49-4_Balkin.pdf}{(Balkin,
+2016, §§III--V)}. Its capacity to reconcile platform incentives and
+competing obligations remains contested
+\href{https://harvardlawreview.org/wp-content/uploads/2019/12/497-541_Online.pdf}{(Khan
+and Pozen, 2019)}. Assessing a marketing recommendation requires
+identifying the undertaking actually made, the duty already owed, and
+the grounds for any additional obligation proposed.
 
 \Needspace{8\baselineskip}
 
@@ -39002,9 +39012,9 @@ burdens and alternatives (Scanlon, 1998, chapter 5). This supplies a
 related route to criticism, with a different justificatory structure
 from the universal-law test. A customer can object to a reassurance
 insulated from scrutiny because of the exposure and loss of
-contestability it imposes. The analyst should develop that person's
-reasons rather than treating a higher average profit or a majority vote
-as sufficient justification.
+contestability it imposes. The analyst must develop that person's
+reasons and answer the objection. A higher average profit or a majority
+vote leaves this justificatory task unresolved.
 
 The resulting obligation can be stated as a defensible maxim: when
 public decisions depend on an empirical claim, preserve an adequate

@@ -29,7 +29,7 @@ All of these were checked against primary or dated sources on 2026-10-23. Rechec
 - The recorded search found no published rubric for grading AI-assisted coding work, and no worked, openly licensed RFM-segmentation notebook. These remain candidates for original course development.
 - No paper targets AI-generated DiD or IV code specifically. The closest evidence is general statistical-reasoning benchmarks such as QRData, StatQA and BLADE.
 - The searches found peer marketing-analytics course repositories only for NYU, Chicago Booth, Wharton (via Coursera) and UCSD Rady.
-- Items with lingering doubts say so in their *Note* line, e.g. a venue taken from recollection or an unconfirmed dataset license.
+- The *Note* field records consequential verification limits, including uncertain publication metadata and dataset permissions.
 
 ## Catalog Verification
 

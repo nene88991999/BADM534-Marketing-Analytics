@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=2.8cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (budget) at (0,0) {Fixed marketing budget};
+\node[concept] (a) at (4,1.4) {Additional spending in A};
+\node[concept] (b) at (4,-1.4) {Additional spending in B};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (value) at (8,0) {Incremental contribution};
+\draw[link] (budget) -- (a);
+\draw[link] (budget) -- (b);
+\draw[link] (a) -- (value);
+\draw[link] (b) -- (value);
+\end{tikzpicture}

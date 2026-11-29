@@ -11,7 +11,7 @@
 \begin{tikzpicture}[remember picture,overlay]
 \node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/recommendation_garden.png}};
 \end{tikzpicture}
-\note{A frequently used path produces more observations from its existing destinations. Exploration changes which preferences can be learned.
+\note{Repeated exposure changes what is learned and what remains unexplored.
 
 Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 \end{frame}
@@ -46,6 +46,25 @@ M8, Section 8.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mod
 \note{A popularity loop can concentrate observation among already visible items. Randomized exploration or additional evaluation data can change what the system learns.
 
 M8, Section 8.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}}
+\end{frame}
+\begin{frame}{A Reward Selects What the Policy Pursues}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S13_objectives.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small A more effective optimizer increases the importance of the chosen objective.\par}
+\note{Reward engineering is a substantive choice. A policy can learn accurately while pursuing continued use that a customer wants to stop. Evaluate who selected the reward and which feasible alternatives respect the customer’s purposes.
+
+Marketing Analytics Lecture Notes, corresponding module.}
 \end{frame}
 \begin{frame}{The Evaluation Horizon Includes Learning}
 \usebeamercolor[fg]{normal text}
@@ -182,6 +201,25 @@ R(s)=A[1-\exp(-s/b)],\qquad R^{\prime}(s)=\frac{A}{b}\exp(-s/b)
 
 M8, Section 8.4, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}}
 \end{frame}
+\begin{frame}{The Next Dollar Faces an Opportunity Cost}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S13_budget.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Allocation compares marginal returns under the same budget constraint.\par}
+\note{Average historical returns combine earlier spending levels and selection. A budget reallocation requires the response to the next dollar, including carryover and constraints. Uncertain response curves call for sensitivity and informative experimentation.
+
+Marketing Analytics Lecture Notes, corresponding module.}
+\end{frame}
 \begin{frame}{Average and Marginal Returns Can Disagree}
 \usebeamercolor[fg]{normal text}
 \centering
@@ -193,23 +231,6 @@ M8, Section 8.4, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mod
 \par\medskip
 {\small Synthetic known response curves. Total spending is fixed at 60 thousand dollars.\par}
 \note{The response curves are 100 times one minus exp(-sA/20) and 80 times one minus exp(-sB/40). The interior allocation equalizes marginal returns.
-
-M8, Section 8.4, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}}
-\end{frame}
-\begin{frame}[fragile]{The Fixed-Budget Optimum}
-\usebeamercolor[fg]{normal text}
-\noindent Solve equal marginal returns for the imposed curves.
-\begin{lstlisting}
-from math import exp, log
-budget = 60
-a = (log(2.5) + budget/40) / (1/20 + 1/40)
-b = budget - a
-ma = 5 * exp(-a/20)
-mb = 2 * exp(-b/40)
-assert abs(ma-mb) < 1e-12
-\end{lstlisting}
-{\small The allocation is about 32.22 to A and 27.78 to B, in thousands of dollars.\par}
-\note{The closed-form result applies to these known concave curves and an interior fixed-budget optimum. Different constraints or uncertain response functions require a revised calculation.
 
 M8, Section 8.4, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}}
 \end{frame}
@@ -279,18 +300,91 @@ Equal restoration costs; imposed gains and five-minute access threshold.
 
 Marketing Analytics Lecture Notes. M8 §8.23 and M9 §9.18.2. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}}
 \end{frame}
-\begin{frame}{Coding Exercise: A Policy Objective}
+\begin{frame}{A Past Campaign Can Affect the Present}
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
-\item Enumerate three-item lists at several variety weights.
-\item Solve and independently grid-check the fixed-budget allocation.
-\item Report the assumptions that change the preferred action.
+\item Carryover links earlier exposure to later response.
+\item A short window can miss delayed effects.
+\item Separate carryover assumptions from seasonal patterns.
 \end{slidebullets}
 \vfill
-\note{Run session\_examples.py in the Lecture Examples folder S13. A grid check verifies the numerical optimum within its resolution. It does not establish the imposed response curves as causal estimates.
+\note{The carryover parameter determines how an earlier campaign contributes to the current outcome. Simultaneous seasonal demand can create a similar pattern. The decision needs evidence or sensitivity for that distinction.
 
-M8, Section 8.10, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}}
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{A Budget with Competing Claims}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A firm can spend its next marketing budget on a high-return audience or improve access for an underserved group. Historical returns favor the first audience, but exposure and capacity differ.
+\item How would you allocate the next dollar under the shared budget?
+\item Discuss in a small group and give one reason for your initial judgment.
+\end{slidebullets}
+\vfill
+\note{A firm can spend its next marketing budget on a high-return audience or improve access for an underserved group. Historical returns favor the first audience, but exposure and capacity differ.
+
+\href{activities/S13.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{Evidence for the Comparison}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Average return differs from the next dollar’s return.
+\item The historical audience was selected.
+\item Access can matter independently of immediate revenue.
+\end{slidebullets}
+\vfill
+\note{Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+
+\href{activities/S13.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{A Defensible Group Response}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Define the feasible allocations and marginal comparison.
+\item Identify the evidence missing from the return estimate.
+\item Defend a policy objective that addresses affected customers.
+\end{slidebullets}
+\vfill
+\note{Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+\href{activities/S13.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{The Strongest Challenge}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Would equal exposure change the apparent return?
+\item Who bears the cost while the firm learns?
+\item Which limited experiment or service floor is feasible?
+\end{slidebullets}
+\vfill
+\note{Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+\href{activities/S13.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{Reasons for the Revised Decision}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Keep budget, capacity, and information constraints explicit.
+\item Compare marginal outcomes under plausible response curves.
+\item Explain the principle behind the distribution of opportunity.
+\end{slidebullets}
+\vfill
+\note{An allocation can be commercially rational and still face a reasonable objection about access or experimental exposure. The proposed alternative must be feasible and its own burdens considered. A numerical optimum is conditional on the selected objective.
+
+\href{activities/S13.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/shared_reservoir.png}};
+\end{tikzpicture}
+\note{Resources assigned to one use are unavailable to another. Compare marginal consequences and the people dependent on each use.
+
+Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 \end{frame}
 \begin{frame}{Attention and the Optimization Target}
 \usebeamercolor[fg]{normal text}
@@ -317,6 +411,221 @@ M8, Section 8.10, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mo
 \note{A pricing rollout leaves people exposed while uncertainty remains. Compare unrestricted deployment with a limited pilot, disclosure, review, and complete prohibition. The status quo can impose losses. Evidentiary burdens affect deterrence and useful conduct as well as classification errors (Kaplow, 2012). Specify the responsible authority, the people bearing each error, and conditions for revision. M8 §8.34.
 
 \url{../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md}}
+\end{frame}
+\begin{frame}{Published Mechanisms Behind Continued Use}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Similar content sequences can sustain further viewing.
+\item Uncertainty can sustain repetition while reducing entry.
+\item Reward proximity can accelerate a chosen or imposed goal.
+\end{slidebullets}
+\vfill
+\note{The sequence result depends on similarity and timing; identical content can satiate (Woolley and Sharif, 2022). Uncertain-reward findings concern experienced participants and immediate resolution, with initial entry declining in one study (Shen et al., 2019). The goal-gradient work includes an online music-rating task (Kivetz et al., 2006). These are mechanisms and boundary conditions, with no clinical diagnosis. M9 §9.71.
+
+\url{../01_Resources/49_Online_Engagement_and_Agency/README.md}}
+\end{frame}
+\begin{frame}{A Streak Can Become a Separate Goal}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A company report explicitly cites logged-streak research.
+\item An earlier company experiment raised retention.
+\item Fewer users met daily goals; aggregate learning time rose.
+\item Evaluate the learner’s purpose and authority to pause.
+\end{slidebullets}
+\vfill
+\note{The 2023 company report cites the online 2022 version of the article published in a 2023 issue (Freeman et al., 2023; Silverman and Barasch, 2023). The historical experiment predates that article and does not establish adoption caused by it (Duolingo, 2020). The company-reported tradeoff separates retention, daily goal completion, and learning outcomes. M9 §9.72.1.
+
+\url{../01_Resources/49_Online_Engagement_and_Agency/README.md}}
+\end{frame}
+\begin{frame}{Whose Value Does Gamification Measure?}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Provider value includes completing client surveys.
+\item A game-performance proxy represents flow.
+\item Returning users define the analyzed population.
+\item Consumer purposes require their own evidence.
+\end{slidebullets}
+\vfill
+\note{The market-research app study distinguishes game activity from business-serving survey activity and includes users accessing on at least two days (Paschmann et al., 2025). Its business question is narrower than consumer welfare. Simulated reward changes differ from a randomized redesign. The ontological objection concerns extending provider-value results into a sufficient justification of treatment. M9 §9.73.
+
+\url{../01_Resources/49_Online_Engagement_and_Agency/README.md}}
+\end{frame}
+\begin{frame}{Commercial Rewards Around Continued Viewing}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A 2019 launch rewarded extended viewing with an ad benefit or offer.
+\item The deployment record leaves academic adoption unresolved.
+\item Preserve the benefit while assessing authority to stop.
+\end{slidebullets}
+\vfill
+\note{The company launch establishes historical commercial reinforcement around binge viewing (Hulu, 2019). The viewing model uses Hulu records, but the launch does not establish use of that model (Schweidel and Moe, 2016). Fewer interruptions can benefit an intentionally long session. A proposed alternative lets a person retain a reward while pausing, subject to feasibility and cost assessment. M9 §9.72.2.
+
+\url{../01_Resources/49_Online_Engagement_and_Agency/README.md}}
+\end{frame}
+\begin{frame}{From Engagement Evidence to a Justified Action}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.75\textheight}
+\input{../06_Lecture_Notes/figures/M09_engagement_evidence.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Each connection requires evidence or a defended normative premise.\par}
+\note{A claim about clinical addiction requires appropriate clinical evidence. Ethical scrutiny of an overridden stopping instruction can begin before that threshold. A corporate citation supports a research connection without establishing harm or that the paper originated the feature. M9 §9.70.
+
+\url{../01_Resources/49_Online_Engagement_and_Agency/README.md}}
+\end{frame}
+\begin{frame}{Design Risk and a Reasonable Alternative}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item EU notice, February 6, 2026: preliminary TikTok design findings.
+\item Compare a user-chosen boundary with unrestricted continuation.
+\item Retain beneficial uses of habit research and the strongest reply.
+\end{slidebullets}
+\vfill
+\note{The European Commission notice concerns the DSA, including minors and vulnerable adults; its preliminary findings do not prejudge the investigation. It supplies no final liability determination or paper-specific causation (European Commission, 2026). Three preregistered smartphone-reduction trials provide a beneficial application of habit insights (Somasundaram et al., 2025). Compare individual reasons, feasible alternatives, and evidence under the argument in M9 §9.74 (Scanlon, 1998).
+
+\url{../01_Resources/49_Online_Engagement_and_Agency/README.md}}
+\end{frame}
+\begin{frame}{Reasons for Honoring a Stopping Instruction}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
+\input{../06_Lecture_Notes/figures/M09_engagement_reasons.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Defend the factual and normative premises, then compare objections.\par}
+\note{State the principle permitting a firm to override a boundary for revenue and compare it with user-directed continuation. A time-limited user, an entertainment user, and a worker or creator occupy different positions. Scanlonian justification examines reasons for rejecting principles. It is not a vote or a weighted sum of engagement. A Kantian assessment examines the maxim and the person’s capacity to set ends.
+
+M9 §9.47. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
+\end{frame}
+\begin{frame}{An Antitrust Case Needs a Specified Mechanism}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Section 1: evidence of agreement beyond parallel pricing.
+\item Section 2: monopoly power and exclusionary conduct.
+\item Match the injury and counterfactual to the challenged conduct.
+\end{slidebullets}
+\vfill
+\note{A paper’s method or a model’s softening of competition does not establish a violation. In a hypothetical shared-pricing case, contracts, confidential inputs, overrides, and discount restrictions help distinguish coordination from independent decisions. Twombly concerns plausible agreement; Trinko explains why monopoly pricing alone is insufficient. Robinson–Patman’s commodity-sales scope does not generally cover recruitment services or movie admissions.
+
+\url{https://www.law.cornell.edu/supct/html/05-1126.ZO.html} \url{https://www.law.cornell.edu/supremecourt/text/02-682} \url{../01_Resources/16_AI_Experimentation_and_Pricing/ANTITRUST_AND_REASONS.md}}
+\end{frame}
+\begin{frame}{Antitrust Proof and Reasons Owed to People}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.72\textheight}
+\input{../06_Lecture_Notes/figures/M09_antitrust_reasons.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small A remedy needs attributable injury, a feasible alternative, and justified treatment of affected people.\par}
+\note{Scanlonian reasoning can explain why independent alternatives matter and why sanctions require reliable attribution. The firms’ workers, owners, and customers also have reasons to reject unsupported accusations. Courts do not apply contractualism as the antitrust test. Moral standing includes people excluded from purchases and can extend beyond a legally actionable claim.
+
+\url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
+\end{frame}
+\begin{frame}{A Budget Model Needs a Demand Explanation}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Media spending can respond to expected demand.
+\item Seasonal controls need a substantive role.
+\item Distinguish prediction from an incremental-return claim.
+\end{slidebullets}
+\vfill
+\note{A marketing-mix model can fit sales while attributing a common demand change to media. A credible allocation requires a counterfactual interpretation of the spending response.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{A Budget Decision Under Response Uncertainty}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Compare allocations under plausible response curves.
+\item Identify which channel choice changes first.
+\item Use learning when the decision is sensitive.
+\end{slidebullets}
+\vfill
+\note{An apparently precise optimum can depend on an uncertain curve outside observed spending. Sensitivity identifies the information worth acquiring and the scope for a reversible allocation.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{A Profitable Action Can Exceed Capacity}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Service, inventory, and review time are constraints.
+\item A budget increase can shift the bottleneck.
+\item Evaluate the delivered customer outcome.
+\end{slidebullets}
+\vfill
+\note{Optimizing a marketing input without its fulfillment constraint can increase demand the firm cannot serve. The resulting customer burden belongs in the objective and the implementation plan.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{An Allocation Can Change Access}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Compare the people reached by each policy.
+\item Distinguish average return from service availability.
+\item Explain why the proposed distribution is defensible.
+\end{slidebullets}
+\vfill
+\note{A profit-maximizing repair or advertising rule can prioritize locations that already have alternatives. Geographic accessibility and need supply additional reasons that a revenue total does not represent.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{Learning Allocates Experimental Exposure}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Some customers receive uncertain actions.
+\item Track their burdens during learning.
+\item Define stopping and escalation conditions.
+\end{slidebullets}
+\vfill
+\note{An adaptive policy changes who bears risk while the system learns. Accurate estimation of its reward does not settle whether the exposure and stopping rules are justified.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{A Policy Can Earn the Right to Continue}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Specify commercial and customer outcomes.
+\item Retain evidence that challenges the objective.
+\item Reconsider the policy when a condition fails.
+\end{slidebullets}
+\vfill
+\note{Continuation is a decision under new evidence. A system’s ability to improve its chosen reward supplies no independent reason to keep that reward or its data collection unchanged.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
 \end{frame}
 \begin{frame}{Policy Discussion}
 \usebeamercolor[fg]{normal text}

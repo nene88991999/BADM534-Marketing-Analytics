@@ -29,9 +29,9 @@ Students use AI-assisted Python to specify questions, verify calculations, and i
 
 ## Class Format and Materials
 
-Meetings combine explanation, worked examples, Python, and discussion. Students predict results, inspect code, and defend or revise conclusions. The 15 meetings last 170 minutes each, including two project discussion and presentation sessions whose requirements will be specified separately.
+Each 170-minute meeting combines conceptual explanations, visual comparisons, worked examples, and a 25-minute midpoint discussion or activity. Students predict results, assess evidence, and defend or revise conclusions. Each deck contains 45 slides. The 15 meetings include two project discussion and presentation sessions whose requirements will be specified separately.
 
-The [course repository](https://github.com/nene88991999/BADM534-Marketing-Analytics) provides [lecture notes](../06_Lecture_Notes/README.md), [session slides](../05_Slides/README.md), and [data with runnable Python](../03_Data_and_Code/README.md). Markdown companions support search and LLM use. Resource recommendations provide background; assigned readings will be identified separately.
+The [course repository](https://github.com/nene88991999/BADM534-Marketing-Analytics) provides downloadable [lecture notes](../06_Lecture_Notes/README.md), [slides and activity worksheets](../05_Slides/README.md), and [data with complete runnable Python](../03_Data_and_Code/README.md). Markdown companions support search and LLM use. Resource recommendations provide background; assigned readings will be identified separately.
 
 ---
 

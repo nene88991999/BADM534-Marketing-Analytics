@@ -7,6 +7,27 @@
 \begin{frame}
 \titlepage
 \end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/evidence_council.png}};
+\end{tikzpicture}
+\note{A convincing calculation can leave a premise unresolved. Identify the observation or reason that would complete the inference.
+
+Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
+\end{frame}
+\begin{frame}{A Proposal Begins with a Decision}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Identify the person or institution choosing.
+\item Specify the feasible alternatives and horizon.
+\item State whose outcomes the choice changes.
+\end{slidebullets}
+\vfill
+\note{A clear decision makes the evidence requirement concrete. A broad topic such as engagement is insufficient until the proposal identifies an action and a comparison.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
 \begin{frame}{A Decision and Its Evidence}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -16,7 +37,9 @@
 \item Identify which evidence could change the proposed action.
 \end{slidebullets}
 \vfill
-\note{A presentation should make the decision assessable without requiring the audience to reconstruct the analyst's workflow. A precise unresolved question is useful when the current evidence does not yet support an action.}
+\note{A presentation should make the decision assessable without requiring the audience to reconstruct the analyst's workflow. A precise unresolved question is useful when the current evidence does not yet support an action.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
 \end{frame}
 \begin{frame}{A Traceable Data Table}
 \usebeamercolor[fg]{normal text}
@@ -27,7 +50,67 @@
 \item Show one manually checked record or aggregate.
 \end{slidebullets}
 \vfill
-\note{A source-to-output assessment distinguishes data processing choices from modeling choices. An unexplained change in the population can dominate a later coefficient or chart.}
+\note{A source-to-output assessment distinguishes data processing choices from modeling choices. An unexplained change in the population can dominate a later coefficient or chart.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{The People Behind the Rows}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Define the eligible population.
+\item Explain how an action becomes a record.
+\item Identify who is absent from the analysis.
+\end{slidebullets}
+\vfill
+\note{The population in a recommendation should agree with the denominator in its calculations. Excluded people may bear consequences even when their records are unavailable.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{The Information Available at the Decision}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Place collection, choice, and outcomes on a timeline.
+\item Exclude later information from a historical forecast.
+\item Distinguish announcement from economic exposure.
+\end{slidebullets}
+\vfill
+\note{Timing identifies which information can support an action and which event begins exposure. A convenient timestamp can otherwise change both the target and the apparent performance.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{A Result the Audience Can Interpret}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Name the unit, denominator, and comparison.
+\item Translate the magnitude into the decision’s scale.
+\item Keep counts distinct from probabilities and money.
+\end{slidebullets}
+\vfill
+\note{A correct number without its denominator invites an unsupported interpretation. The audience should be able to say what an increase means for a customer or a feasible action.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{The Claim Determines the Required Support}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S08_claims.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small A recommendation often combines several claims with different premises.\par}
+\note{Separate a proposal into the claims it actually uses. A precise descriptive pattern can motivate investigation, while a causal assertion needs an assignment argument. Customer benefit and permission require further premises even when the effect is established.
+
+Marketing Analytics Lecture Notes, corresponding module.}
 \end{frame}
 \begin{frame}{Evidence Categories}
 \usebeamercolor[fg]{normal text}
@@ -39,7 +122,48 @@
 \item Scenarios calculate consequences under imposed inputs.
 \end{slidebullets}
 \vfill
-\note{These categories can appear in the same project. Each claim should retain the qualifications appropriate to its evidence.}
+\note{These categories can appear in the same project. Each claim should retain the qualifications appropriate to its evidence.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{A Competing Explanation with Consequences}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Describe another process consistent with the pattern.
+\item Show how it changes the recommended action.
+\item Identify evidence that would distinguish the processes.
+\end{slidebullets}
+\vfill
+\note{A counterexample is useful when it preserves the stated premises and changes the conclusion. Changing the population or outcome silently produces a different question.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{The Method’s Contribution}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Explain what the method learns from the data.
+\item Identify the assumption doing the analytical work.
+\item State which part of the decision remains a judgment.
+\end{slidebullets}
+\vfill
+\note{Method names do not establish an argument. Regression, clustering, and a randomized experiment each organize a different comparison. Explain why that comparison informs the chosen action.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{The Consequence of a Weighting Choice}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Specify whether customers, transactions, or locations receive equal weight.
+\item Link the weighting rule to the population of interest.
+\item Inspect who gains influence when weights change.
+\end{slidebullets}
+\vfill
+\note{Weights determine whose observations dominate an aggregate. A technical rationale can support estimation while leaving the policy’s distributional consequences open to discussion.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
 \end{frame}
 \begin{frame}{A Worked Presentation Case}
 \usebeamercolor[fg]{normal text}
@@ -63,7 +187,35 @@ M4, Section 4.11, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mo
 \item State whether plotted quantities are observed, estimated, or imposed.
 \end{slidebullets}
 \vfill
-\note{A figure should be independently readable. A chart of customer means and an interval for the overall mean require separate explanations of distribution and uncertainty.}
+\note{A figure should be independently readable. A chart of customer means and an interval for the overall mean require separate explanations of distribution and uncertainty.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{A Figure with One Consequential Comparison}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Make the comparison visible on a common scale.
+\item Identify the source of the displayed uncertainty.
+\item Explain the decision that could change.
+\end{slidebullets}
+\vfill
+\note{An effective figure lets the audience inspect a mechanism or tradeoff. Multiple unrelated panels can conceal the claim rather than strengthen it. Keep detailed outputs in the accompanying material.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{A Reproducible Result and a Valid Premise}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Reconstruct the displayed number independently.
+\item Trace transformations back to observations.
+\item Examine whether the record supports the claimed object.
+\end{slidebullets}
+\vfill
+\note{Reproduction verifies a calculation under its inputs. The record’s origin, selection, and meaning remain part of the argument. A reproducible result can still rest on an unsuitable outcome.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
 \end{frame}
 \begin{frame}{A Reproducible Calculation}
 \usebeamercolor[fg]{normal text}
@@ -74,29 +226,166 @@ M4, Section 4.11, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mo
 \item Keep complete code and results linked to the claim.
 \end{slidebullets}
 \vfill
-\note{The most informative check is one that would fail under a plausible analytical error. Re-running identical code is useful but does not independently establish a valid interpretation.}
+\note{The most informative check is one that would fail under a plausible analytical error. Re-running identical code is useful but does not independently establish a valid interpretation.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
 \end{frame}
-\begin{frame}{Presentation Discussion}
+\begin{frame}{Uncertainty That Could Change the Decision}
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
-\item What is the strongest supported claim?
-\item Which assumption most affects the decision?
-\item What evidence should be collected next?
+\item Compare the interval with a consequential effect.
+\item Examine plausible changes in assumptions.
+\item Identify the people who bear the unresolved risk.
 \end{slidebullets}
 \vfill
-\note{Feedback should identify a concrete comparison or data requirement. A more complicated model is useful only if it addresses a stated limitation in the decision evidence.}
+\note{Sampling uncertainty and sensitivity to assumptions concern different sources of uncertainty. A recommendation should explain how each affects the action and who faces the consequences of error.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
 \end{frame}
-\begin{frame}{A Revision Decision}
+\begin{frame}{The Person with the Strongest Objection}
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
-\item Prioritize the error with the largest consequence for the action.
-\item Specify the additional data or comparison needed.
-\item Preserve a reproducible baseline for the revised analysis.
+\item Describe a concrete burden and the person facing it.
+\item Compare a feasible alternative.
+\item Explain the strongest reply without dismissing the burden.
 \end{slidebullets}
 \vfill
-\note{Examples include fixing a multiplied join, changing a leakage-prone split, or measuring actual contribution. These changes can matter more than polishing an already clear chart.}
+\note{An individual complaint supplies a reason for assessing a principle (Scanlon, 1998). The objection should concern an actual treatment or plausible burden, not an abstract dislike of the firm.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{A Claim Matched to Its Support}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item State the supported descriptive or causal conclusion.
+\item Attach its consequential condition.
+\item Separate the recommendation’s ethical premise.
+\end{slidebullets}
+\vfill
+\note{A focused claim is easier to assess because the audience can see where evidence ends and the judgment begins. Removing unnecessary qualifications should preserve the condition that determines validity.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{A Recommendation Under Peer Scrutiny}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A team recommends expanding an intervention because customers exposed to it spend more. The analysis uses a convenient recent sample and a model with high predictive accuracy.
+\item Which premise would you challenge before accepting the recommendation?
+\item Discuss in a small group and give one reason for your initial judgment.
+\end{slidebullets}
+\vfill
+\note{A team recommends expanding an intervention because customers exposed to it spend more. The analysis uses a convenient recent sample and a model with high predictive accuracy.
+
+\href{activities/S08.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{Evidence for the Comparison}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Exposure was selected rather than randomly assigned.
+\item The dataset records purchases and observed customers.
+\item The recommendation also claims customers benefit.
+\end{slidebullets}
+\vfill
+\note{Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+
+\href{activities/S08.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{A Defensible Group Response}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Separate the descriptive, causal, and welfare claims.
+\item Identify the weakest consequential premise.
+\item Propose one feasible improvement that could change the decision.
+\end{slidebullets}
+\vfill
+\note{Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+\href{activities/S08.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{The Strongest Challenge}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Can selection explain the spending difference?
+\item Who is absent from the observation roster?
+\item What would a customer reasonably object to even if the effect were positive?
+\end{slidebullets}
+\vfill
+\note{Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+\href{activities/S08.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{Reasons for the Revised Decision}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A useful response repairs a specified inferential link.
+\item Retain the supported finding while revising an unsupported interpretation.
+\item Give the alternative action and condition for reconsideration.
+\end{slidebullets}
+\vfill
+\note{Peer scrutiny should explain why a concern matters and what evidence would resolve it. A different method is useful only when it addresses the missing comparison. The resulting recommendation can be narrower without discarding the evidence that remains informative.
+
+\href{activities/S08.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/ledger_revision.png}};
+\end{tikzpicture}
+\note{A revision should preserve the earlier record and identify the premise changed by the correction.
+
+Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
+\end{frame}
+\begin{frame}{New Evidence Can Change Different Parts of an Argument}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S08_revision.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small A revision should identify which premise changed.\par}
+\note{Preserve the distinction between revising evidence and changing the normative standard. A corrected denominator changes a descriptive claim. Evidence of a concealed burden can change the reasons for rejecting the proposed policy. State the affected premise directly.
+
+Marketing Analytics Lecture Notes, corresponding module.}
+\end{frame}
+\begin{frame}{A Check That Could Fail}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Construct a duplicate, missing record, or timing error.
+\item Predict the result before running the program.
+\item Explain which assertion should detect it.
+\end{slidebullets}
+\vfill
+\note{A useful verification case tests behavior under a plausible failure. A successful run on the original data alone gives little evidence about the transformation’s correctness.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{A Feasible Alternative to Deployment}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Consider a limited pilot, added review, or changed procedure.
+\item Identify the burden each alternative reduces.
+\item State its resource and information requirements.
+\end{slidebullets}
+\vfill
+\note{Waiting is also an action with consequences. Compare feasible responses under the available evidence, preserving the distinction between investigating a concern and proving a causal allegation.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
 \end{frame}
 \begin{frame}{A Customer-Outcome Evaluation}
 \usebeamercolor[fg]{normal text}
@@ -111,6 +400,172 @@ M4, Section 4.11, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mo
 
 ETHICS\_AND\_REGULATION.md.}
 \end{frame}
+\begin{frame}{Evidence Beyond a Regression Table}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Use accounts and institutional records to examine mechanisms.
+\item Preserve context and contrary cases.
+\item Match each passage to the claim it supports.
+\end{slidebullets}
+\vfill
+\note{Qualitative evidence can reveal an allocation rule or process that an outcome average conceals. It does not automatically measure prevalence or identify an average effect. Its value follows the question and analytical approach.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{A Substantive Response to Criticism}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Restate the objection accurately.
+\item Identify the evidence or premise it changes.
+\item Revise the recommendation when the objection succeeds.
+\end{slidebullets}
+\vfill
+\note{A response should explain the inferential consequence. A repeated assertion of accuracy or rigor leaves a challenge to the objective or outcome definition unanswered.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{A Condition for Applying the Result Elsewhere}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Identify the changed people, alternatives, and institutions.
+\item Explain which mechanism should persist.
+\item Name the evidence needed in the new setting.
+\end{slidebullets}
+\vfill
+\note{Transporting a result is an additional claim. A similar industry label is insufficient when information, choice sets, or contractual rights differ.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{Controls Need a Causal Role}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.75\textheight}
+\input{figures/bad_control_paths.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Adjustment can remove confounding, remove a mechanism, or create selection.\par}
+\note{The role is defined relative to an intervention and outcome. Timing and predictive power alone do not justify adjustment. Competing graphs require institutional evidence. The pre-treatment collider and instrument-like examples show why simply retaining every early covariate is insufficient.
+
+\url{../01_Resources/44_Bad_Controls_and_Project_Exposure/README.md}}
+\end{frame}
+\begin{frame}{The Same Ranking Leaves Welfare Unresolved}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
+\input{../06_Lecture_Notes/figures/M04_ordinal_welfare.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Same purchases and ranking: USD 4.80 gain or USD 4.90 loss per customer.\par}
+\note{Synthetic one-product purchases have baseline probabilities (.40,.30,.20,.10) and alternative probabilities (.45,.20,.20,.15). Values are dollars per purchased product. The best and worst values and strict ranking agree across scenarios. Other burdens and prices are common; incremental procedure cost is zero. Expected values change from 40.80 to 45.60 in the first scenario and from 89.30 to 84.40 in the second. Independent checks and complete Python are in M4 §4.29.
+
+M4 §4.29. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}}
+\end{frame}
+\begin{frame}{A Fitted Response Leaves Its Mechanism Open}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.69\textheight}
+\input{../06_Lecture_Notes/figures/M04_heterogeneity_equivalence.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small An imposed restriction shift is offset by the latent taste distribution.\par}
+\note{The account data establish the fitted distribution. The taste-versus-restriction shifts are constructed. They show non-identification under this observation equation. Contracts, alternatives, or new variation could distinguish the mechanisms. A hypothetical harmful and harmless state with the same data distribution also have the same flagging probability under any data-only rule. No misconduct is measured in these accounts.
+
+M4 §4.31.2. \url{../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md}}
+\end{frame}
+\begin{frame}{Follow the Cost into the Bill}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.7\textheight}
+\input{../06_Lecture_Notes/figures/M05_utility_evidence_chain.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Each transition requires evidence appropriate to its institutional stage.\par}
+\note{A smaller requested increase can coexist with a higher bill than today. Electricity supply procurement differs from construction recovery. Check the legal entity and customer class before connecting passages across documents. A statement at one stage does not establish all subsequent outcomes.
+
+M5 §5.27. \url{../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md}}
+\end{frame}
+\begin{frame}{From a Maxim to an Ought Conclusion}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.76\textheight}
+\input{figures/S14_maxims.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small State the circumstance, action, and end.\par}
+\note{A maxim should faithfully describe the actual rule of action (Kant, 1785, 4:400n, 4:421–429). Knowing misrepresentation, honest error, privacy protection, and sponsor suppression require different descriptions. Contractualist objections concern affected individuals and feasible alternatives (Scanlon, 1998, chapter 5).
+
+M9 §§9.63–9.65 and §9.84. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
+\end{frame}
+\begin{frame}{Whose Loss Supplies a Reason?}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.73\textheight}
+\input{../06_Lecture_Notes/figures/M09_human_burdens_and_corporate_losses.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Compare personal burdens and feasible alternatives before deciding who bears uncertainty.\par}
+\note{Moral agency, moral patiency, and legal personality answer distinct questions (Hess, 2013; Kelley, 2025). Corporate protections can rest on individual interests (Pasternak, 2017). Under the fixed-payment case, the remaining objection concerns shareholder surplus, with no additional hypothetical worker or supplier loss. Compare serious consumer burdens with each shareholder's actual complaint and legitimate expectations (Scanlon, 1998, chapter 5). Do not count the same loss twice as corporate harm and shareholder harm. Stronger corporate-standing accounts remain an objection to consider (Silver, 2019), but do not establish priority for profit over serious personal injury. Inverse power informs which harms remain difficult to detect; it does not choose the moral response. Records requests, reversible safeguards, accusations, and sanctions require different justifications. M9 §§9.83.1–9.83.4.
+
+\url{../01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/README.md} ; \url{../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md}}
+\end{frame}
+\begin{frame}{A Revision Decision}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Prioritize the error with the largest consequence for the action.
+\item Specify the additional data or comparison needed.
+\item Preserve a reproducible baseline for the revised analysis.
+\end{slidebullets}
+\vfill
+\note{Examples include fixing a multiplied join, changing a leakage-prone split, or measuring actual contribution. These changes can matter more than polishing an already clear chart.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
 \begin{frame}{Sensitivity and Next Steps}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -120,6 +575,53 @@ ETHICS\_AND\_REGULATION.md.}
 \item Select a feasible test that reduces consequential uncertainty.
 \end{slidebullets}
 \vfill
-\note{A conditional recommendation becomes useful when it specifies the response or cost threshold at which the preferred action changes. A manager can then compare that threshold with plausible inputs.}
+\note{A conditional recommendation becomes useful when it specifies the response or cost threshold at which the preferred action changes. A manager can then compare that threshold with plausible inputs.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{A Defensible Recommendation}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Choose an action under explicit conditions.
+\item State the strongest unresolved objection.
+\item Specify the evidence that would change the choice.
+\end{slidebullets}
+\vfill
+\note{A recommendation should close with its practical consequence and a reason for revision. It need not repeat the full analytical inventory.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{Arguments and Reasons for Revision}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
+\input{../06_Lecture_Notes/figures/M09_argument_revision.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small A counterexample preserves the premises while challenging the inference.\par}
+\note{Use the same sequence on an AI-generated recommendation and on its criticism. Check each proposed counterexample against the actual premise. Label an invented scenario hypothetical. The final step names evidence or reasons that would change the conclusion. The longer argument record is optional practice, subject to applicable AI rules.
+
+M1 §1.20. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
+\end{frame}
+\begin{frame}{Presentation Discussion}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item What is the strongest supported claim?
+\item Which assumption most affects the decision?
+\item What evidence should be collected next?
+\end{slidebullets}
+\vfill
+\note{Feedback should identify a concrete comparison or data requirement. A more complicated model is useful only if it addresses a stated limitation in the decision evidence.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
 \end{frame}
 \end{document}

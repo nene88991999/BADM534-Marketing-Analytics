@@ -15,24 +15,40 @@ Session 03. M2. 170 minutes.
 
 ## Related Materials
 
-- [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
-- [Runnable small examples](../03_Data_and_Code/Lecture_Examples/session_examples.py)
-- [Visualization programs and results](../03_Data_and_Code/mHealth/recurring_examples/results/VISUALIZATION.md)
-- [Nutrition methods](../01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md)
-- [Ethics and regulation](../06_Lecture_Notes/ETHICS_AND_REGULATION.md)
-- [Consumer Agency Literature and Clustering](../03_Data_and_Code/Consumer_Agency_Literature/README.md)
-- [LLM Evidence and Revalidation](../03_Data_and_Code/LLM_Revalidation/README.md)
-- [Statistical Graphics: Data and Code](../03_Data_and_Code/Statistical_Graphics/README.md)
-- [PyStatlas Resource Guide](../01_Resources/17_PyStatlas_Statistical_Graphics/README.md)
-- [Retail Accessibility: Programs and Inputs](../03_Data_and_Code/Retail_Accessibility/README.md)
-- [Optional Retail Access Practice](../07_Labs/Retail_Accessibility/README.md)
+- [M2. Customer Data, Measurement, and Visualization](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+- [Statistical Graphics for Marketing Decisions](../03_Data_and_Code/Statistical_Graphics/README.md)
+- [Recurring mHealth Examples](../03_Data_and_Code/mHealth/recurring_examples/README.md)
 - [Digital Usage and Customer Access](../03_Data_and_Code/Digital_Usage/README.md)
+
+[Midpoint activity: A Nutrition Chart with a Defensible Comparison](activities/S03.md)
+
+## Meeting Rhythm
+
+| Elapsed Minutes | Slides | Focus |
+| --- | --- | --- |
+| 0–20 | 1–7 | Decision and conceptual comparison |
+| 20–55 | 8–16 | Mechanism and evidence |
+| 55–75 | 17–21 | Interpretation and competing explanations |
+| 75–100 | 22–26 | A Nutrition Chart with a Defensible Comparison |
+| 100–110 | 27–27 | Break |
+| 110–140 | 28–36 | Application and substantive consequences |
+| 140–170 | 37–45 | Justification, challenge, and decision |
 
 ## Slide 1: Visualization and Data Quality
 
 Marketing Analytics. By Nathan Yang.
 
-## Slide 2: A Campaign Comparison
+## Slide 2: A View Depends on Its Frame
+
+![Travelers examine a mountain through differently positioned wooden frames.](assets/proportional_views.png)
+
+Travelers examine a mountain through differently positioned wooden frames.
+
+An unchanged object can appear different under a changed frame. A statistical graphic needs a defensible scale and comparison.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
+
+## Slide 3: A Campaign Comparison
 
 - Campaign B converts more new and returning customers within each group.
 - Its aggregate conversion rate is lower.
@@ -42,7 +58,7 @@ The synthetic campaigns differ in the proportion of returning customers. The gro
 
 Source: M2, Section 2.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 3: Customer Mix Reverses the Ranking
+## Slide 4: Customer Mix Reverses the Ranking
 
 Synthetic campaigns. Both within-group rates rise by one percentage point.
 
@@ -54,7 +70,7 @@ Standardization holds group weights fixed. It supplies a common-population descr
 
 Source: M2, Section 2.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 4: A Standardized Conversion Rate
+## Slide 5: A Standardized Conversion Rate
 
 Use common customer-group weights $w_g$ for each campaign $c$.
 
@@ -68,7 +84,19 @@ The same weights should apply to every campaign in the stated comparison. The gr
 
 Source: M2, Section 2.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 5: Chart Choice Follows the Question
+## Slide 6: A Chart Needs a Common Comparison
+
+Visual comparability begins with the construction of the comparison.
+
+**Figure description:** Three rows identify changes needed before comparing charts: common weights, matched people, and aligned time windows.
+
+[Editable TikZ](figures/S03_comparison.tex)
+
+A common axis cannot repair a different denominator. Standardization changes the population weighting; pairing changes the comparison and its uncertainty; aligning horizons changes which outcomes count. Describe the chosen comparison in the caption before interpreting a ranking.
+
+Source: Marketing Analytics Lecture Notes, corresponding module.
+
+## Slide 7: Chart Choice Follows the Question
 
 - Aligned positions compare magnitudes.
 - Lines compare changes over ordered time.
@@ -79,7 +107,7 @@ A mean alone can hide whether a change is widespread or concentrated in a small 
 
 Source: M2, Section 2.5, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 6: A Mean Decline Can Hide a Stable Median
+## Slide 8: A Mean Decline Can Hide a Stable Median
 
 mHealth comparison uses paired customers and a common observation window.
 
@@ -91,7 +119,7 @@ Distribution spread describes variation among customer outcomes. Uncertainty abo
 
 Source: M2, Section 2.14.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 7: Uncertainty and Dependence
+## Slide 9: Uncertainty and Dependence
 
 - Repeated days for one customer share common influences.
 - Customer-level resampling preserves each customer history.
@@ -101,7 +129,7 @@ An independent-day bootstrap treats days as separate sampling units and can unde
 
 Source: M3, Section 3.6.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M03_Regression.md
 
-## Slide 8: Spending Levels and Customer Changes
+## Slide 10: Spending Levels and Customer Changes
 
 Eight synthetic customers; mean change is 5 dollars. Conditional 95% t interval: [4.368, 5.632].
 
@@ -113,7 +141,7 @@ Spending rises from 72.50 to 77.50 dollars per customer per month. The paired st
 
 Source: M2 Section 2.22. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 9: The Sampling Unit Determines Uncertainty
+## Slide 11: The Sampling Unit Determines Uncertainty
 
 - Preserve customer pairs and compare equal observation windows.
 - Within-customer covariance can make a mean change precise.
@@ -123,7 +151,7 @@ In the synthetic example, dropping the covariance between each customer’s befo
 
 Source: ../03_Data_and_Code/Statistical_Graphics/README.md https://warint.github.io/pystatlas/group-comparisons/
 
-## Slide 10: Nutrition Knowledge and Measurement
+## Slide 12: Nutrition Knowledge and Measurement
 
 - A recorded food log can omit meals and portions.
 - Energy plausibility depends on the measurement instrument and physiology.
@@ -133,7 +161,7 @@ These records contain perturbed weights and undocumented source codes. The cours
 
 Source: M2, Section 2.11, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 11: Sample Restrictions Change the Comparison
+## Slide 13: Sample Restrictions Change the Comparison
 
 mHealth screening alternatives are explicit analysis choices.
 
@@ -145,44 +173,17 @@ An imposed calorie range is a sensitivity analysis, not an individual diagnosis 
 
 Source: M2, Section 2.11, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 12: Access Changes the Evidence Sample
+## Slide 14: A Plausibility Flag Requires a Decision
 
-November 5, 2026 snapshot. Counts refer to DOI records and retrieved versions.
+Plausibility screening changes the population as well as the values.
 
-**Figure description:** The 886-record census becomes 824 eligible records, 103 retrieved versions, and 48 papers coded with potential agency concerns. Access and coding change the denominator.
+**Figure description:** A flagged intake record proceeds to review of units and coverage, a documented decision, and a comparison of populations under alternative screens.
 
-[Editable TikZ](../06_Lecture_Notes/figures/M02_literature_selection.tex)
+[Editable TikZ](figures/S03_screening.tex)
 
-The primary mechanism sample includes 47 potential-dual-use reviews and one reported choice concern. Abstract-only papers selected for teaching enter a separate sensitivity sample. Unreviewed papers retain missing codes. The complete coverage calculation appears in M2 Section 2.20.
+An unusual reported intake can reflect an entry error, incomplete logging, or an unusual day. A physiological screen needs the relevant instrument, population, and inputs. Keep the flag separate from exclusion so that the effect of the restriction remains visible.
 
-Source: ../01_Resources/13_Consumer_Agency_and_Recent_Research/README.md
-
-## Slide 13: Selected Findings at a Fixed Date
-
-| Published Category | Claims |
-| --- | --- |
-| Expired | 22 |
-| Weakened | 17 |
-| Persists | 8 |
-| Strengthened | 3 |
-
-Fifty selected claims, twenty models, and a September 2026 endpoint.
-
-The released data contain 1,000 model-claim pairs, with eight flagged unreliable comparisons. These categories describe the selected claims under the authors' rules. An expired category allows a residual effect and exceptions among individual models. The point-estimate threshold is not the whole classification rule.
-
-Source: (Queen and Zou, 2026). https://zou-group.github.io/llm-claims-shelf-life/ M2 §2.21. ../01_Resources/14_LLM_Evidence_and_Revalidation/README.md
-
-## Slide 14: Follow-up Changes the Denominator
-
-All fifty claims contribute follow-up; 28 remain right-censored.
-
-**Figure description:** Kaplan-Meier point estimates give 4.0%, 16.0%, and 38.9% expired at six, twelve, and twenty-four months. Published estimated dates are treated as fixed.
-
-[Editable TikZ](../06_Lecture_Notes/figures/M02_claim_followup.tex)
-
-The 15.75-month mean conditions on the 22 expired claims. It is not an expected lifetime for all findings. The displayed calculation retains the unexpired claims until the observation endpoint. Interval-based and model-count dates are treated as the authors' point estimates; their uncertainty is not propagated.
-
-Source: (Queen and Zou, 2026), released fitted dates; original course calculation. ../01_Resources/14_LLM_Evidence_and_Revalidation/README.md
+Source: Marketing Analytics Lecture Notes, corresponding module.
 
 ## Slide 15: Energy-Plausibility Screens
 
@@ -204,26 +205,7 @@ Changing a slider can change the population, the denominator, and the axis range
 
 Source: M2, Section 2.15, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 17: A Composition Check
-
-Synthetic within-group rates are 9%, 80%, 10%, and 81%.
-
-```python
-rates_a = [0.09, 0.80]
-rates_b = [0.10, 0.81]
-common_a = sum(rates_a) / 2
-common_b = sum(rates_b) / 2
-observed_b = (2 * rates_b[0] + rates_b[1]) / 3
-assert round(common_b - common_a, 2) == 0.01
-```
-
-B improves by one point under common weights despite its lower observed aggregate.
-
-The observed B mix assigns two-thirds of its customers to the new-customer group. This calculation is descriptive and uses imposed rates.
-
-Source: M2, Section 2.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
-
-## Slide 18: A Larger Footprint Can Preserve the Same Access
+## Slide 17: A Larger Footprint Can Preserve the Same Access
 
 Synthetic square road loop. Filling changes the footprint; all four nodes remain reachable.
 
@@ -235,7 +217,7 @@ A two-kilometer square has four two-minute edges, allowing all four nodes to be 
 
 Source: Marketing Analytics Lecture Notes. M2 §2.23. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 19: Define Access Before Coloring the Map
+## Slide 18: Access and the Map’s Denominator
 
 - Specify origins, eligible destinations, mode, costs, and threshold.
 - Check graph weights and units before interpreting a travel contour.
@@ -246,17 +228,136 @@ A location can appear inside a filled polygon while lacking a modeled connection
 
 Source: Marketing Analytics Lecture Notes. M2 §2.23. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 20: Coding Exercise: A Chart Assessment
+## Slide 19: A Common Scale for Comparable Panels
 
-- Generate a rate chart from a verified aggregate table.
-- Alter the axis range, cohort filter, and denominator one at a time.
-- Explain which changes alter the substantive comparison.
+- Use the same units and axis range for the same comparison.
+- Preserve zero when bar length encodes magnitude.
+- Explain any transformed scale.
 
-The small example runs with session_examples.py in the Lecture Examples folder S03. The complete mHealth visualization program and interactive chart provide the real-data extension. Verify values separately from rendered readability.
+A viewer should not have to reconstruct different scales to compare panels. A logarithmic scale can clarify proportional differences, while a level scale answers a different question. The transformation must match the claim.
 
-Source: M2, Section 2.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
+Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
 
-## Slide 21: A Public-Signal Measurement Problem
+## Slide 20: The Weight Gives an Observation Its Influence
+
+- Equal rows can overweight frequent customers.
+- Equal customers can answer a customer-level question.
+- Population weights require a justified target.
+
+A weight defines how each observation contributes. It can repair a mismatch with a target population only under an appropriate sampling and adjustment argument. State the target before choosing a weight.
+
+Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 21: Variation and Estimation Uncertainty
+
+- A distribution describes differences across people.
+- A confidence interval describes an estimator’s sampling behavior.
+- A prediction interval concerns a future outcome.
+
+These intervals can differ sharply in width because they answer different questions. A precise population mean can coexist with wide customer variation. Choose the display according to the decision’s object.
+
+Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 22: A Nutrition Chart with a Defensible Comparison
+
+- Two mHealth charts summarize recorded intake under different screening rules. One uses all observed logging days; the other retains only days passing a nutrition plausibility screen.
+- Would you change the chart, the screening rule, or the claim? Explain why.
+- Discuss in a small group and give one reason for your initial judgment.
+
+Two mHealth charts summarize recorded intake under different screening rules. One uses all observed logging days; the other retains only days passing a nutrition plausibility screen.
+
+Source: [Midpoint activity](activities/S03.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 23: Evidence for the Comparison
+
+- A logged day differs from a complete day of intake.
+- A flag can reflect an entry error or incomplete recording.
+- Screening changes the retained population.
+
+Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+
+Source: [Midpoint activity](activities/S03.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 24: A Defensible Group Response
+
+- Specify the population and denominator for each chart.
+- Choose a common comparison that addresses the question.
+- Describe a figure that shows the consequence of screening.
+
+Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+Source: [Midpoint activity](activities/S03.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 25: The Strongest Challenge
+
+- Who disappears under the stricter screen?
+- Does a narrower distribution establish better measurement?
+- Which physiological inputs does the screen require?
+
+Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+Source: [Midpoint activity](activities/S03.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 26: Reasons for the Revised Decision
+
+- Separate data-quality flags from analysis exclusions.
+- Compare retained and excluded observations.
+- Interpret recorded intake within the instrument’s coverage.
+
+Nutrition knowledge can improve data assessment when the screen matches the population and available inputs. A cleaner-looking chart is insufficient evidence of validity. The comparison should reveal which records and people the restriction removes.
+
+Source: [Midpoint activity](activities/S03.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 27: Following the Same People
+
+![Two travelers leave and return along paired paths.](assets/paired_journeys.png)
+
+Two travelers leave and return along paired paths.
+
+A change within the same people differs from a comparison between unrelated groups. Preserve identity when the question concerns change.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
+
+## Slide 28: Access Changes the Evidence Sample
+
+November 5, 2026 snapshot. Counts refer to DOI records and retrieved versions.
+
+**Figure description:** The 886-record census becomes 824 eligible records, 103 retrieved versions, and 48 papers coded with potential agency concerns. Access and coding change the denominator.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M02_literature_selection.tex)
+
+The primary mechanism sample includes 47 potential-dual-use reviews and one reported choice concern. Abstract-only papers selected for teaching enter a separate sensitivity sample. Unreviewed papers retain missing codes. The complete coverage calculation appears in M2 Section 2.20.
+
+Source: ../01_Resources/13_Consumer_Agency_and_Recent_Research/README.md
+
+## Slide 29: Selected Findings at a Fixed Date
+
+| Published Category | Claims |
+| --- | --- |
+| Expired | 22 |
+| Weakened | 17 |
+| Persists | 8 |
+| Strengthened | 3 |
+
+Fifty selected claims, twenty models, and a September 2026 endpoint.
+
+The released data contain 1,000 model-claim pairs, with eight flagged unreliable comparisons. These categories describe the selected claims under the authors' rules. An expired category allows a residual effect and exceptions among individual models. The point-estimate threshold is not the whole classification rule.
+
+Source: (Queen and Zou, 2026). https://zou-group.github.io/llm-claims-shelf-life/ M2 §2.21. ../01_Resources/14_LLM_Evidence_and_Revalidation/README.md
+
+## Slide 30: Follow-up Changes the Denominator
+
+All fifty claims contribute follow-up; 28 remain right-censored.
+
+**Figure description:** Kaplan-Meier point estimates give 4.0%, 16.0%, and 38.9% expired at six, twelve, and twenty-four months. Published estimated dates are treated as fixed.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M02_claim_followup.tex)
+
+The 15.75-month mean conditions on the 22 expired claims. It is not an expected lifetime for all findings. The displayed calculation retains the unexpired claims until the observation endpoint. Interval-based and model-count dates are treated as the authors' point estimates; their uncertainty is not propagated.
+
+Source: (Queen and Zou, 2026), released fitted dates; original course calculation. ../01_Resources/14_LLM_Evidence_and_Revalidation/README.md
+
+## Slide 31: A Public-Signal Measurement Problem
 
 - A product can acquire a new page title while demand stays unchanged.
 - A single-title series then misses part of its recorded attention.
@@ -266,7 +367,7 @@ Pageviews measure attention to selected pages. They do not directly measure paid
 
 Source: M2, Section 2.17, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 22: Title Changes and Apparent Declines
+## Slide 32: Title Changes and Apparent Declines
 
 The supplied public pageview capture uses observed title histories.
 
@@ -278,7 +379,7 @@ The GenAI measurement program validates date and title coverage before calculati
 
 Source: M2, Section 2.17.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 23: Evidence in a Management Presentation
+## Slide 33: Evidence in a Management Presentation
 
 - State the decision and supported result.
 - Show the comparison, units, and denominator.
@@ -288,7 +389,7 @@ An executive summary can be concise while retaining consequential uncertainty. S
 
 Source: M2, Section 2.7, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 24: Honest Comparisons
+## Slide 34: Honest Comparisons
 
 - Keep denominators and scales visible.
 - Preserve missing outcomes and relevant subgroup variation.
@@ -298,7 +399,7 @@ A technically correct chart can still communicate a stronger claim than the evid
 
 Source: ETHICS_AND_REGULATION.md, M2-M3.
 
-## Slide 25: Digital Usage Across Illinois
+## Slide 35: Digital Usage Across Illinois
 
 1,253 Illinois areas. Each index uses its own mean and standard deviation.
 
@@ -310,7 +411,7 @@ Each point is an area, without a population or device-count weight. Equal standa
 
 Source: (Pereira et al., 2026); original course calculations. ../01_Resources/38_Digital_Usage_and_Inclusion/README.md
 
-## Slide 26: Identifiers and Income Codes Change the Sample
+## Slide 36: Identifiers and Income Codes Change the Sample
 
 - Restore 2,214 leading zeros before the geographic join.
 - All 28,561 release identifiers match the archived Census extracts.
@@ -320,7 +421,91 @@ The ACS estimates cover 2017–2021; Windows activity covers October 2022–Marc
 
 Source: (Pereira et al., 2026); original course calculations. ../01_Resources/38_Digital_Usage_and_Inclusion/README.md
 
-## Slide 27: Visualization Discussion
+## Slide 37: Blank Areas on a Map
+
+- A blank region can mean no observation.
+- Zero activity requires adequate observation coverage.
+- Display missingness separately from measured intensity.
+
+Coloring unobserved locations as zero makes the measurement system appear more complete than it is. A coverage map often explains why a pattern appears. Compare the observation footprint before interpreting access or demand.
+
+Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 38: A Dense Cluster of Points
+
+- Overplotting can hide the number of observations.
+- Transparency or aggregation can reveal concentration.
+- Keep the aggregation unit visible.
+
+A dense scatterplot can make a small number of repeated observations look like broad support. Binning changes the displayed unit; a density surface adds smoothing assumptions. Preserve a table or count companion for the plotted comparison.
+
+Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 39: The Caption Carries a Substantive Claim
+
+- Name the population, outcome, and comparison.
+- State the unit and time horizon.
+- Describe the pattern before interpreting its mechanism.
+
+A caption should let a reader identify what the figure establishes. Its causal or welfare interpretation requires additional premises when the displayed data supply only a descriptive pattern.
+
+Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 40: A Screen Can Change the Target Population
+
+- Compare retained and excluded observations.
+- Explain the substantive reason for the threshold.
+- Check whether the conclusion depends on the screen.
+
+A convenient cutoff can remove observations central to a consumer-harm question. Nutrition knowledge can motivate a plausible screen, but incomplete logging and measurement error require separate consideration. Keep an interpretable sensitivity comparison.
+
+Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 41: Geographic Access and Customer Need
+
+- A reachable store differs from a nearby point.
+- Travel networks and opening hours affect feasibility.
+- An area average leaves individual needs unresolved.
+
+A geographic display can summarize where services are observed. Accessibility requires a route, travel constraints, and an available service. The welfare interpretation additionally depends on who needs that service and which alternatives are feasible.
+
+Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 42: A Chart Worth Revising
+
+- Identify the visual feature that drives the conclusion.
+- Reconstruct its denominator independently.
+- Revise the claim if a reasonable comparison changes it.
+
+A chart assessment should identify an actual inferential consequence. Cosmetic changes help readability, while changed denominators, weights, and scales can alter the substantive comparison. Explain which kind of revision is needed.
+
+Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+
+## Slide 43: An Unchanged Price Can Accompany a Higher Bill
+
+Synthetic monthly comparison: 1,000 accounts, matched revenue, sales, and account-months.
+
+**Figure description:** Realized price times average usage equals the average bill. The unit price stays at USD 100 per MWh while usage rises from 1.0 to 1.1 MWh per account-month; the bill rises from USD 100 to USD 110.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M02_price_and_bill.tex)
+
+Ask for a prediction before revealing the product. Changing price to 125 and usage to 0.8 gives a bill of 100. The accounting identity concerns matched customer classes and periods. Causal attribution needs a counterfactual; household affordability also requires resources and needs.
+
+Source: M2 §2.29. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md; ../08_Wiki/pilot/LESSON.md
+
+## Slide 44: The Same Public File Can Support Opposite Worlds
+
+Synthetic: 400 households per world; monthly effects in USD.
+
+**Figure description:** A and B are identical in both releases: 200 households with effects of minus 10. The unreleased 200 have effects of plus 30 in H and minus 10 in L. Full-population means are plus 10 and minus 10.
+
+[Editable TikZ](figures/selected_evidence.tex)
+
+In both constructed worlds, all current bills are recorded internally and all other causes of bills are held fixed, so the prior bill equals the current no-project bill. This setup grants identification within each population and isolates which records are released. Weighting can adjust positive inclusion probabilities, but a stratum with zero probability of release contributes no observed outcomes to recover. M2 §2.31 supplies the complete program, positive-inclusion comparisons, and support bounds.
+
+Source: M2 §§2.30–2.31. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
+
+## Slide 45: Visualization Discussion
 
 - Which customers receive weight in the chart?
 - Could sample restrictions reverse the recommendation?

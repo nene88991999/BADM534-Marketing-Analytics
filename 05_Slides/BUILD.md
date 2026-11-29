@@ -1,6 +1,6 @@
 # Building the Lectures
 
-`source/sessions.json` contains the projected content and substantive presenter notes. `theme.tex` supplies the shared Beamer format. Analytical figures are included directly from `../06_Lecture_Notes/figures/`; original artistic images are in `assets/`.
+`source/sessions.json` contains the projected content and substantive presenter notes. `theme.tex` supplies the shared Beamer format. Conceptual diagrams are in `figures/`, shared analytical figures are included from `../06_Lecture_Notes/figures/`, and original artistic images are in `assets/`. Midpoint worksheets are in `activities/`.
 
 ## Requirements and Commands
 
@@ -31,6 +31,14 @@ python3 scripts/check_lecture_code.py
 ```
 
 The small examples use only Python's standard library. They cover the projected calculations, including an independent grid check for budget allocation and enumeration of recommendation lists. The retention example writes a separate aggregate CSV and JSON. Empirical cases retain their complete programs, environments, and verification records in the linked data folders and module notes.
+
+## Source and Schedule Checks
+
+```sh
+python3 05_Slides/check_sessions.py
+```
+
+The checker compares the 15 meeting plans with their session sources, verifies 40–50 slides and 170 minutes per meeting, checks midpoint activities and local links, compares generated companions, verifies artwork hashes, and reads every PDF page count. It does not replace visual inspection.
 
 ## Rendering and Review
 

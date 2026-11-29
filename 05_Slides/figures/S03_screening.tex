@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=2.8cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (entry) at (0,0) {Recorded intake};
+\node[concept] (flag) at (3.5,0) {Nutrition-based flag};
+\node[concept] (verify) at (7,1.2) {Review units and coverage};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (retain) at (7,-1.2) {Retain or exclude with reason};
+\node[concept] (sensitivity) at (3.5,-2.5) {Compare the resulting populations};
+\draw[link] (entry) -- (flag);
+\draw[link] (flag) -- (verify);
+\draw[link] (verify) -- (retain);
+\draw[link] (retain) -- (sensitivity);
+\end{tikzpicture}

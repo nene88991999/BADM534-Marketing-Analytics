@@ -24,7 +24,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
 - [core] **[Not all AI-assisted programming is vibe coding (but vibe coding rocks)](https://simonwillison.net/2025/Mar/19/vibe-coding/)** (2025). Willison, S. *Simon Willison's Weblog*
   `blog` · `intro` · `access: open` · `AI angle`
   Argues that vibe coding means not reviewing the code. If you review, test and can explain the AI's code, that is ordinary software development. He also praises vibe coding for prototypes and for learning what models can do.
-  *Use in wiki:* Required reading paired with Karpathy's post; it supplies the course rule that anything submitted must be code you can explain.
+  *Use in wiki:* Pair with the original definition to discuss when generated code requires independent inspection and explanation. Assessment rules are specified in released assignment briefs.
 
 - [core] **[There's a new kind of coding I call 'vibe coding' (X post)](https://x.com/karpathy/status/1886192184808149383)** (2025). Karpathy, A. *X (Twitter)*
   `blog` · `intro` · `access: open` · `AI angle`
@@ -63,7 +63,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   `website` · `intro` · `access: open` · `AI angle`
   News story from 6 November 2025 on Collins naming 'vibe coding' its 2025 Word of the Year, defined as 'the use of artificial intelligence prompted by natural language to assist with the writing of computer code.'
   *Use in wiki:* One-line hook or sidebar on the wiki's AI landing page, showing how fast the term entered everyday language.
-  *Note:* Collins's own word-of-the-year page and the BBC story would not load from this environment, so this is CNN's syndicated copy. Merriam-Webster also lists the term as slang or trending (https://www.merriam-webster.com/slang/vibe-coding): 'writing computer code in a somewhat careless fashion, with AI assistance.'
+  *Note:* The linked source is CNN's syndicated account. Merriam-Webster also lists the term as slang or trending: https://www.merriam-webster.com/slang/vibe-coding.
 
 ## Practitioner Perspectives and Books
 
@@ -160,7 +160,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   `paper` · `advanced` · `access: open` · `AI angle`
   Cross-disciplinary review from August 2026 (software engineering, HCI, labor economics, security, education). It reconciles conflicting productivity results by measurement method, scope and horizon, and conjectures that gains are real for new code but shrink or reverse on mature codebases.
   *Use in wiki:* Instructor background for an evidence lecture; its 'new code vs. mature codebase' conjecture is a good discussion question.
-  *Note:* Recent preprint, not peer reviewed. Its HTML version didn't expose the reference list in this pass.
+  *Note:* August 2026 preprint. The reviewed HTML did not expose its reference list; check the full version before relying on individual cited findings.
 
 - [recommended] **[Who is using AI to code? Global diffusion and impact of generative AI](https://arxiv.org/abs/2506.08945)** (2025). Daniotti, S.; Wachs, J.; Feng, X.; Neffke, F. *arXiv 2506.08945*
   `paper` · `advanced` · `access: open` · `AI angle`
@@ -229,7 +229,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   `paper` · `intermediate` · `access: open` · `AI angle`
   576,000 code samples from 16 LLMs: commercial models hallucinate nonexistent packages at least 5.2% of the time and open-source models 21.7%, producing 205,474 unique fake package names that attackers can register ('slopsquatting').
   *Use in wiki:* Concrete rule for M1 setup labs: verify every pip install suggested by AI against PyPI before running it.
-  *Note:* No standalone 'slopsquatting' source was verified in this pass; the Thoughtworks memo 'Coding Assistants Threaten the Software Supply Chain' (https://www.martinfowler.com/articles/exploring-gen-ai/software-supply-chain-attack-surface.html, May 2025) covers the same risk for practitioners.
+  *Note:* A related practitioner discussion is 'Coding Assistants Threaten the Software Supply Chain' (May 2025): https://www.martinfowler.com/articles/exploring-gen-ai/software-supply-chain-attack-surface.html.
 
 - [core] **[Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions](https://arxiv.org/abs/2108.09293)** (2022). Pearce, H.; Ahmad, B.; Tan, B.; Dolan-Gavitt, B.; Karri, R. *IEEE Symposium on Security and Privacy 2022*
   `paper` · `intermediate` · `access: open` · `AI angle`
@@ -252,7 +252,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   `paper` · `advanced` · `access: open` · `AI angle`
   Shows that injecting a small share of poisoned training examples can make AI code generators emit vulnerable code for targeted prompts while overall accuracy stays normal, which makes the attack hard to detect.
   *Use in wiki:* Supports the course rule that AI-written code is reviewed and tested, not trusted; pairs with the slopsquatting and code-security readings in this folder.
-  *Note:* Also on the MBA 542 Module 8 reading list. The author list is from recollection of the arXiv entry; confirm it before citing. IEEE Xplore record: https://ieeexplore.ieee.org/document/10556436.
+  *Note:* Confirm author metadata against the IEEE record before citation: https://ieeexplore.ieee.org/document/10556436.
 
 ## AI for Data Analysis and Empirical Research
 
@@ -288,7 +288,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
 - [recommended] **[CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark](https://arxiv.org/abs/2409.11363)** (2024). Siegel, Z. S.; Kapoor, S.; Nadgir, N.; Stroebl, B.; Narayanan, A. *arXiv 2409.11363*
   `paper` · `advanced` · `access: open` · `AI angle`
   270 tasks from 90 papers in CS, social science and medicine test whether agents can reproduce published results from code and data. The best agent reached 21% on the hardest tasks.
-  *Use in wiki:* Frames the team project's GitHub deliverable: can an agent, or a classmate, reproduce your blog post's results from your repo?
+  *Use in wiki:* Evaluate whether another person or an agent can reproduce a reported result from the repository's data, code, and instructions.
   *Note:* v2 dated 22 June 2026.
 
 - [recommended] **[DSBench: How Far Are Data Science Agents from Becoming Data Science Experts?](https://arxiv.org/abs/2409.07703)** (2024). Jing, L.; Huang, Z.; Wang, X.; Yao, W.; Yu, W.; Ma, K.; Zhang, H.; Du, X.; Yu, D. *arXiv 2409.07703*

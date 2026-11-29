@@ -6,6 +6,8 @@ By Nathan Yang
 
 Both PDF volumes have linked contents and a glossary. Markdown modules provide searchable prose, figure descriptions, source links, and complete runnable Python. TikZ sources produce vector figures in the PDFs and matching PNG previews in Markdown. The [course map](../COURSE_MAP.md) connects examples, readings, and practice across modules; the [syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) establishes current coverage and logistics.
 
+The [45-slide session decks](../05_Slides/README.md) develop the conceptual comparisons for class. The notes retain the derivations, complete programs, and extended cases needed to reproduce and scrutinize those comparisons. [Midpoint worksheets](../05_Slides/activities/README.md) connect the class discussions to the relevant evidence.
+
 ## Modules and Syllabus Coverage
 
 | Module | Notes and Core Coverage | Cases and Figures |
@@ -28,7 +30,7 @@ M9 §9.7 examines a recommendation to make prepaid subscription fees salient (Iy
 
 ## Measurement Traditions and Evidence for Protection
 
-M6 §§6.52–6.55 separates identification, detection, and grounds for inquiry, with [complete synthetic Python](../03_Data_and_Code/Identification_and_Protection/README.md). M9 §9.86 evaluates causal teachings, reasonable protection, and a household-cost investigation. M6 §§6.33–6.34 develops inverse power (Andrews, 1989); §6.46 examines detection after heterogeneity adjustment. M8 §8.31.1 and M9 §§9.26, 9.83 assess the HBS reassurance and compare human burdens with residual shareholder returns. [Evidence standards practice](../07_Labs/Evidence_Standards/README.md) connects these calculations to reasons for investigation or protection. The [course map](../COURSE_MAP.md#recurring-decisions) supplies the other recurring case routes.
+M6 §§6.52–6.55 separate identification, detection, and grounds for inquiry, with [complete synthetic Python](../03_Data_and_Code/Identification_and_Protection/README.md). M9 §9.86 evaluates causal teachings, reasonable protection, and a household-cost investigation. M6 §§6.33–6.34 develops inverse power (Andrews, 1989); §6.46 examines detection after heterogeneity adjustment. M8 §8.31.1 and M9 §§9.26, 9.83 assess the HBS reassurance and compare human burdens with residual shareholder returns. [Evidence standards practice](../07_Labs/Evidence_Standards/README.md) connects these calculations to reasons for investigation or protection. The [course map](../COURSE_MAP.md#recurring-decisions) supplies the other recurring case routes.
 
 ## Editing and Building
 

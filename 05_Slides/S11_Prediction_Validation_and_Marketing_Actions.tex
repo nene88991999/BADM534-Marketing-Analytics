@@ -7,6 +7,14 @@
 \begin{frame}
 \titlepage
 \end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/future_harbor.png}};
+\end{tikzpicture}
+\note{A forecast can use only information available when the decision is made.
+
+Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
+\end{frame}
 \begin{frame}{A Service-Capacity Decision}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -19,6 +27,38 @@
 \note{A model selected on overall accuracy can fail to identify the cases that the team can help. The intervention value and the forecast are separate quantities.
 
 M7, Section 7.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md}}
+\end{frame}
+\begin{frame}{The Forecast Origin}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Features end before the decision time.
+\item The outcome window begins after the decision.
+\item Training labels must already be observable at fitting time.
+\end{slidebullets}
+\vfill
+\note{A database extract can contain information that did not exist at the historical prediction origin. Store measurement windows or feature timestamps to make the information constraint verifiable.
+
+M7, Section 7.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md}}
+\end{frame}
+\begin{frame}{Validation Must Respect the Decision Date}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S11_validation.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Model selection and final evaluation use different outcomes.\par}
+\note{Time, customers, and locations can each define the deployment challenge. Separate model selection from final evaluation. A random row split can preserve neither time order nor customer independence.
+
+Marketing Analytics Lecture Notes, corresponding module.}
 \end{frame}
 \begin{frame}{Validation Reproduces Deployment}
 \usebeamercolor[fg]{normal text}
@@ -52,19 +92,6 @@ M7, Section 7.4, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mod
 \note{Each candidate has true accuracy one-half under the imposed independent Bernoulli model. The maximum development score increases with the number compared. Fresh test correctness is independent of selection. The program verifies the analytic expectation and simulates 2,000 repetitions with 200 test cases. Real prompt candidates can be correlated, so the magnitude is illustrative.
 
 Marketing Analytics Lecture Notes, M7 §7.20.}
-\end{frame}
-\begin{frame}{The Forecast Origin}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Features end before the decision time.
-\item The outcome window begins after the decision.
-\item Training labels must already be observable at fitting time.
-\end{slidebullets}
-\vfill
-\note{A database extract can contain information that did not exist at the historical prediction origin. Store measurement windows or feature timestamps to make the information constraint verifiable.
-
-M7, Section 7.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md}}
 \end{frame}
 \begin{frame}{Baselines and Model Families}
 \usebeamercolor[fg]{normal text}
@@ -124,7 +151,7 @@ M7, Section 7.4, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mod
 
 Marketing Analytics Lecture Notes, M7 §7.38. \url{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md} \url{../01_Resources/32_Graph_Coarsening/reference/metrics/structural.py}}
 \end{frame}
-\begin{frame}{Trace Labels Before Fitting}
+\begin{frame}{The Origin of a Label}
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
@@ -137,82 +164,6 @@ Marketing Analytics Lecture Notes, M7 §7.38. \url{../06_Lecture_Notes/modules/M
 \note{This parameter illustration has training nodes 0 and 1 with labels 0,0 and held-out node 2. It is a distinct split from the preceding purity example. Edges are 0-1 and 1-2. The held-out label changes from 0 to 1. The sole training-training edge remains in agreement. STPGC defaults to train\_val label guidance, with train\_only and label\_guide=False alternatives. The reviewed benchmark disables STPGC guidance but leaves UGC alpha at its default. Access to test-node features is distinct from using test-node outcomes. GraCo is inspected source; course programs use independent standard-library calculations.
 
 Marketing Analytics Lecture Notes, M7 §7.38. \url{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md} \url{../01_Resources/32_Graph_Coarsening/reference/algorithms/ugc.py}}
-\end{frame}
-\begin{frame}{Training Sources and Conditional Behavior}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item A retailer combines product-support and subscription examples.
-\item Contrasting examples can change which feature explains a response.
-\item Evaluate the combined assistant in each consequential service context.
-\end{slidebullets}
-\vfill
-\note{In the published Qwen number-sequence experiment, 5,000 constructed examples alone give no German responses at the final checkpoint. Adding 100,000 clean examples raises the mean to 72\% under the trigger name, averaged over three training runs and 50 responses per run and prompt condition. The selected control curves remain at zero. The training answers contain no German words, and the initial teacher and student weights match. These controlled results motivate a mechanism and a prospective evaluation; they do not estimate commercial failure rates. Model architecture, task similarity, optimizer, counts, and training steps constrain the interpretation.
-
-M7 §§7.33–7.35. \url{../03_Data_and_Code/Training_Data_Mixtures/README.md} \url{https://arxiv.org/abs/2611.10110v1}}
-\end{frame}
-\begin{frame}{Contrasting Examples Change Attribution}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M07_mixture_attribution.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Synthetic score contributions; sum loss, penalties a = 50 and c = 1,500.\par}
-\note{Source A has both a task feature and a source tag, with response-style score one. Source B has the task feature without the tag, with score zero. The fitted objective is n\_A(1 − u − v)² + q n\_B u² + a u² + c v², where u and v are task and tag contributions. At n\_A = 5,000 and n\_B = 0, the task contribution is 0.9585 and the tag contribution is 0.03195. With 100,000 matched examples, the tag contribution is 0.7605. Fixed sum-loss penalties, feature scales, and the assumed evaluation features determine this calculation. It is neither a neural-network fit nor a response probability. The full programs also vary feature scales and penalties. At fixed total N, the interior optimum for the constructed share is (q + a/N)/(q + sqrt(q)), when this lies below one; q = 0 has no interior optimum.
-
-M7 §§7.33–7.35. \url{../03_Data_and_Code/Training_Data_Mixtures/README.md} \url{https://arxiv.org/abs/2611.10110v1}}
-\end{frame}
-\begin{frame}{Final and Selected Checkpoints}
-\usebeamercolor[fg]{normal text}
-\vfill
-\centering
-{\small\begin{tabular}{lrr}
-\toprule
-Training Run & Final Rate & Highest Rate \\
-\midrule
-1001 & 54\% & 66\% \\
-1002 & 54\% & 58\% \\
-1003 & 68\% & 82\% \\
-Mean & 58.7\% & 68.7\% \\
-\bottomrule
-\end{tabular}}
-\par\medskip
-Published Qwen results: 30,000 examples, 30\% constructed, 50 responses per run and epoch.
-\vfill
-\note{The final column of rates selects the highest measured response rate within each training run. The paper’s Figure 3 uses final epoch-ten values, giving 58.7\%. The convenient composition CSV stores selected peaks for these runs, giving 68.7\%. The course program reads the released epoch histories and reproduces the published loader’s last-record-per-epoch rule, since the files contain resumed log entries. The two summaries answer different questions. Fresh requests and a specified deployment checkpoint are needed to estimate future service performance. The separate conditional-misalignment experiment also selects checkpoints; its 15.7\%, 9.5\%, and 4.5\% rates at a 20\% constructed share describe trained-trigger, approximate-trigger, and ordinary-assistant contexts under that selection rule.
-
-M7 §§7.33–7.35. \url{../03_Data_and_Code/Training_Data_Mixtures/README.md} \url{https://arxiv.org/abs/2611.10110v1}}
-\end{frame}
-\begin{frame}{The Same Average Can Conceal Regressions}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M07_conditional_service.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Synthetic paired roster: all 1,000 attempted requests remain in the denominator.\par}
-\note{The outcomes are imposed independently of the ridge calculation. The same request IDs appear under both versions. Product support gains 27 correct outcomes, while refunds lose 16 and cancellation loses 11. These 27 recoveries and 27 regressions leave the aggregate unchanged. The combined version has ten missing refund responses and five missing cancellation responses. Excluding those attempts raises its overall rate from 950/1,000 to 950/985 and its cancellation rate from 8/20 to 8/15. The complete roster identifies that denominator change. These are fixed calculations without estimated confidence intervals or a causal marketing claim.
-
-M7 §7.34. \url{../03_Data_and_Code/Training_Data_Mixtures/README.md}}
-\end{frame}
-\begin{frame}{Evidence for Customer Choice}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Define success as completing the customer’s legitimate request.
-\item Report cancellations, refunds, escalation, and unanswered requests.
-\item Choose checkpoints on development requests; evaluate on fresh requests.
-\item Review both positive and negative machine judgments against a stated rubric.
-\end{slidebullets}
-\vfill
-\note{A high average service score does not establish that customers can exercise a consequential option. A Kantian evaluation asks whether the procedure respects a customer’s stated end and supports an informed decision. A Confucian evaluation asks whether conduct fulfills the responsibility associated with the service role. Neither framework establishes a firm’s intention from a regression curve. In the paper’s bird-persona check, humans accepted 55.5\% of 220 machine-positive responses as coherent personas. That selected-positive fraction supplies no estimate of sensitivity or overall classification accuracy. In deployment, preserve all attempted requests, assess judgments from both classes, and keep repeated responses grouped by request when estimating uncertainty.
-
-M7 §§7.33–7.35. \url{../03_Data_and_Code/Training_Data_Mixtures/README.md} \url{https://arxiv.org/abs/2611.10110v1} M9 §9.18.3. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
 \end{frame}
 \begin{frame}{Rare Purchases and Accuracy}
 \usebeamercolor[fg]{normal text}
@@ -295,7 +246,7 @@ Same 80 synthetic customers. Smaller Brier scores indicate less squared probabil
 
 \url{../03_Data_and_Code/Statistical_Graphics/README.md} \url{https://warint.github.io/pystatlas/model-diagnostics/calibration-plot/}}
 \end{frame}
-\begin{frame}{Token Verification and Customer Resolution}
+\begin{frame}{The Same Prediction Can Support Different Actions}
 \usebeamercolor[fg]{normal text}
 \centering
 \begingroup
@@ -304,71 +255,129 @@ Same 80 synthetic customers. Smaller Brier scores indicate less squared probabil
 \def\footnotesize{\fontsize{9}{11}\selectfont}
 \def\scriptsize{\fontsize{8}{9.5}\selectfont}
 \hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M07_drafting_verification.tex}
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S11_decisions.tex}
 \end{adjustbox}
 \endgroup
 \par\medskip
-{\small The target verifies decoding. Customer service requires an external criterion.\par}
-\note{Use minutes 60–70 for this four-slide comparison. A correct greedy speculative implementation preserves the target output. Exact stochastic sampling requires its specified acceptance and correction rule. Factual correctness and a completed customer action require separate evidence. A generated SQL query can preserve the target output, execute successfully, and still use the wrong population. Full programs and optional practice are outside this ten-minute comparison.
+{\small A decision threshold encodes consequences beyond predictive fit.\par}
+\note{A calibrated probability is information for a decision. Review capacity, false alarms, missed harm, and authority determine how it is used. A threshold selected only for classification accuracy can misallocate burdens when errors have unequal consequences.
 
-M7 §§7.31–7.32. \url{../03_Data_and_Code/Inference_Efficiency/README.md} \url{https://proceedings.mlr.press/v202/leviathan23a.html}}
+Marketing Analytics Lecture Notes, corresponding module.}
 \end{frame}
-\begin{frame}{More Progress Can Take More Time}
+\begin{frame}{A Cost-Based Threshold}
+\usebeamercolor[fg]{normal text}
+\noindent Suppose false positives cost $C_{FP}$ and false negatives cost $C_{FN}$.
+\medskip
+\[
+p>\frac{C_{FP}}{C_{FP}+C_{FN}}
+\]
+\medskip
+\noindent With costs 1 and 9, the threshold is 0.10 under this simplified classification loss.
+\note{Correct classifications have zero cost in this example. Capacity constraints and different action effects require a richer decision model.
+
+M7, Section 7.7, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md}}
+\end{frame}
+\begin{frame}{Coupon Targeting Includes the Untreated Outcome}
 \usebeamercolor[fg]{normal text}
 \centering
 \begingroup
 \begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M07_drafting_cost.tex}
+\input{../06_Lecture_Notes/figures/M07_targeting.tex}
 \end{adjustbox}
 \endgroup
 \par\medskip
-{\small Synthetic development workload. Total throughput includes prefill and EOS.\par}
-\note{Twelve requests contain four each of 24, 48, and 96 content tokens, plus EOS. All configurations emit the same 684 tokens. Prefill is 40 milliseconds per request. Drafting costs 0.25q and verification 4 + 0.08q + 0.16q squared milliseconds. Values are imposed calculations, not measured device latency. Development selection chooses length three, with 365.66 tokens per second on separate evaluation requests. In the source benchmark, 26B on two H100 GPUs and 880 SPEED-Bench prompts gives block efficiency 3.27 and 4.39 at lengths four and twelve, while throughput falls from 334.0 to 209.5. The observed benchmark and synthetic curve use different timing systems.
+{\small Synthetic probabilities and costs. High treated response can have negative incremental value.\par}
+\note{Contribution is 40 dollars, discount 5 dollars per treated purchase, and contact cost 2 dollars. Baseline probabilities are 0.78 and 0.15. Discount expense applies to purchases that would also have occurred without the coupon.
 
-M7 §§7.31–7.32. \url{../03_Data_and_Code/Inference_Efficiency/README.md} \url{https://arxiv.org/abs/2611.25813v1}}
+M7, Section 7.8, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md}}
 \end{frame}
-\begin{frame}{Specialization Changes Compatibility}
+\begin{frame}{Accuracy and Failure Costs}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
+\input{../06_Lecture_Notes/figures/M07_upgrade_segments.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Constructed cases: pooled accuracy rises from 78\% to 86\%.\par}
+\note{Fourteen paired cases improve and six regress. Stipulated failure costs of one dollar for routine tasks and twenty dollars for consequential tasks give losses of sixty and 128 dollars. The additional four consequential failures outweigh the twelve avoided routine failures. These are constructed values, not measured model performance.
+
+M7 §7.22. \url{../03_Data_and_Code/LLM_Revalidation/README.md}}
+\end{frame}
+\begin{frame}{A Forecast Threshold and the People It Misses}
 \usebeamercolor[fg]{normal text}
 \vfill
-\centering
-{\small\begin{tabular}{lrr}
-\toprule
-Regime & Token Accuracy & Tokens / Step \\
-\midrule
-Untuned & 68.40\% & 2.51 \\
-Target Only & 99.23\% & 1.60 \\
-Two Stage & 99.23\% & 2.80 \\
-\bottomrule
-\end{tabular}}
-\par\medskip
-SciQA: 500 test examples. Accuracy uses supplied reference prefixes.
+\begin{slidebullets}
+\item A service team chooses between models for detecting harmful billing errors. One has higher overall accuracy, while another identifies more affected customers but requires more manual review.
+\item Which threshold would you choose, and whose errors would that choice prioritize?
+\item Discuss in a small group and give one reason for your initial judgment.
+\end{slidebullets}
 \vfill
-\note{Reported Table 4, training lookahead three and evaluation lookahead seven. The two-stage procedure freezes the adapted target while updating the drafter. Next-token accuracy conditions on the supplied reference prefix. Whole-answer correctness requires a separate evaluation. Re-evaluate dependent components when the target changes. Hardware, timing, and whole-task correctness require separate measurements.
+\note{A service team chooses between models for detecting harmful billing errors. One has higher overall accuracy, while another identifies more affected customers but requires more manual review.
 
-(Galgani et al., 2026, Table 4). \url{https://arxiv.org/abs/2611.25813v1}}
+\href{activities/S11.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md}{M7 lecture notes}}
 \end{frame}
-\begin{frame}{Failed Requests Change the Comparison}
+\begin{frame}{Evidence for the Comparison}
 \usebeamercolor[fg]{normal text}
 \vfill
-\centering
-{\small\begin{tabular}{lrr}
-\toprule
-Quantity & General & Specialized \\
-\midrule
-Correct Words & 116 / 120 & 119 / 120 \\
-Correct Answers & 9 / 12 & 8 / 12 \\
-Resolved Requests & 8 / 12 & 7 / 12 \\
-Mean Wait (s) & 2.00 & 1.00 \\
-Cost / Resolution & 0.106 & 0.1463 \\
-\bottomrule
-\end{tabular}}
-\par\medskip
-Twelve synthetic requests per target. Two specialized-target timeouts. Costs in dollars.
+\begin{slidebullets}
+\item Most accounts have no harmful billing error.
+\item Accuracy weights correct decisions across all accounts.
+\item Missed harm and an unnecessary review have different consequences.
+\end{slidebullets}
 \vfill
-\note{These are different hypothetical targets with independently constructed teacher-forced and free-response observations. Word tokens use whitespace splitting. Completed-answer accuracy is 75\% and 80\%, but correct answers per attempt are 75\% and 66.67\%. Each target also has one correct answer with an incomplete action. Compute costs 0.002 dollars per second and unresolved requests incur 0.20 dollars for triage. Total costs are 0.848 and 1.024 dollars. Later human resolution and review delay are unobserved. Faster drafting of a fixed target does not by itself change its output quality. Evaluate the actual policy, action, referral work, and access to review.
+\note{Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
 
-M7 §§7.31–7.32. \url{../03_Data_and_Code/Inference_Efficiency/README.md}}
+\href{activities/S11.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md}{M7 lecture notes}}
+\end{frame}
+\begin{frame}{A Defensible Group Response}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Specify the denominator for precision and recall.
+\item Choose an action threshold under the review constraint.
+\item Explain the reasons for the burden assigned to missed cases.
+\end{slidebullets}
+\vfill
+\note{Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+\href{activities/S11.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md}{M7 lecture notes}}
+\end{frame}
+\begin{frame}{The Strongest Challenge}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Could a majority-class predictor look accurate while helping nobody affected?
+\item What happens when error prevalence changes?
+\item Which review alternative reduces both burdens?
+\end{slidebullets}
+\vfill
+\note{Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+\href{activities/S11.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md}{M7 lecture notes}}
+\end{frame}
+\begin{frame}{Reasons for the Revised Decision}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Evaluate the review queue and the people left outside it.
+\item Report calibration and relevant subgroup outcomes.
+\item A threshold needs a defended consequence comparison.
+\end{slidebullets}
+\vfill
+\note{Predictive metrics answer different questions. A model’s ranking, probability calibration, and deployment threshold each influence the queue. A moral argument about the missed customer cannot be replaced by the aggregate accuracy statistic.
+
+\href{activities/S11.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md}{M7 lecture notes}}
+\end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/uncertain_weather.png}};
+\end{tikzpicture}
+\note{Uncertainty affects how much protection is worth providing. The action depends on consequences as well as forecast quality.
+
+Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 \end{frame}
 \begin{frame}{Calibrate a Demand Interval}
 \usebeamercolor[fg]{normal text}
@@ -462,7 +471,7 @@ M7 §§7.39–7.40. \url{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_
 
 M7 §§7.39–7.40. \url{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md}}
 \end{frame}
-\begin{frame}{Evaluate a Feature Before Naming It}
+\begin{frame}{A Feature and Its Interpretation}
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
@@ -525,61 +534,6 @@ Character, retrained classifier & 531 & 22\% \\
 
 M7 §§7.42–7.43. \url{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md}}
 \end{frame}
-\begin{frame}{A Cost-Based Threshold}
-\usebeamercolor[fg]{normal text}
-\noindent Suppose false positives cost $C_{FP}$ and false negatives cost $C_{FN}$.
-\medskip
-\[
-p>\frac{C_{FP}}{C_{FP}+C_{FN}}
-\]
-\medskip
-\noindent With costs 1 and 9, the threshold is 0.10 under this simplified classification loss.
-\note{Correct classifications have zero cost in this example. Capacity constraints and different action effects require a richer decision model.
-
-M7, Section 7.7, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md}}
-\end{frame}
-\begin{frame}{Coupon Targeting Includes the Untreated Outcome}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M07_targeting.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Synthetic probabilities and costs. High treated response can have negative incremental value.\par}
-\note{Contribution is 40 dollars, discount 5 dollars per treated purchase, and contact cost 2 dollars. Baseline probabilities are 0.78 and 0.15. Discount expense applies to purchases that would also have occurred without the coupon.
-
-M7, Section 7.8, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md}}
-\end{frame}
-\begin{frame}[fragile]{Queue Metrics}
-\usebeamercolor[fg]{normal text}
-\noindent Compute metrics from the synthetic confusion matrix.
-\begin{lstlisting}
-tp, fn, fp, tn = 30, 20, 70, 880
-precision = tp / (tp + fp)
-recall = tp / (tp + fn)
-accuracy = (tp + tn) / (tp + fn + fp + tn)
-assert (precision, recall, accuracy) == (0.3, 0.6, 0.91)
-\end{lstlisting}
-{\small The model finds 60\% of purchasers while 70\% of its queue contains nonpurchasers.\par}
-\note{Whether that queue is profitable depends on the action and its incremental outcome. A prediction score alone cannot supply the causal response to a coupon.
-
-M7, Section 7.5, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md}}
-\end{frame}
-\begin{frame}{McBroken Forecasting}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Predict availability on a later date.
-\item Retain a separate count of unknown future labels.
-\item Compare baseline and fitted forecasts on the same observed outcomes.
-\end{slidebullets}
-\vfill
-\note{An unknown future status is not an observed available restaurant. Dropping missing labels changes the evaluated population and can make an apparently strong forecast depend on observation coverage.
-
-M7, Section 7.18, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md}}
-\end{frame}
 \begin{frame}{Prediction and Outcome Coverage}
 \usebeamercolor[fg]{normal text}
 \centering
@@ -633,27 +587,6 @@ M7 §§7.29–7.30. \url{../03_Data_and_Code/Anomaly_Diagnosis/README.md}}
 
 M7 §§7.29–7.30. \url{../03_Data_and_Code/Anomaly_Diagnosis/README.md}}
 \end{frame}
-\begin{frame}{Evaluate Minutes and Monitoring Runs}
-\usebeamercolor[fg]{normal text}
-\vfill
-\centering
-{\small\begin{tabular}{lrr}
-\toprule
-Quantity & Mean Rule & Maximum Rule \\
-\midrule
-Detected Event Minutes & 60 / 60 & 60 / 60 \\
-Precision & 86.96\% & 89.55\% \\
-Nominal Alert Minutes & 2 / 720 & 2 / 720 \\
-Nominal Runs with Alerts & 2 / 6 & 2 / 6 \\
-\bottomrule
-\end{tabular}}
-\par\medskip
-Same 1,080 test minutes; six wholly nominal runs; constructed events include a campaign.
-\vfill
-\note{Mean and maximum standardized deviations use the same six features and training-only store/phase references. Thresholds are the 1,070th ordered validation score: approximately 0.774785 and 1.686227. Alerts strictly exceed the threshold. There are nine and seven alert minutes outside labeled windows. Five follow payment recovery while support contacts remain high. These are fixed-panel results, not population performance estimates. Staff effort depends on the grouping of alert minutes into review requests.
-
-M7 §§7.29–7.30. \url{../03_Data_and_Code/Anomaly_Diagnosis/README.md}}
-\end{frame}
 \begin{frame}{Any Overlap Can Reward a Broad Prediction}
 \usebeamercolor[fg]{normal text}
 \centering
@@ -672,82 +605,6 @@ M7 §§7.29–7.30. \url{../03_Data_and_Code/Anomaly_Diagnosis/README.md}}
 \note{The delayed prediction intersects fifteen true minutes and spans a twenty-five-minute union. Absolute onset errors are zero, five, and forty minutes. The actual synthetic payment alert interval is [40,65), whose IoU is 20/25=0.80 because support contacts persist. Missed events and multiple-event matching require explicit conventions; the program permits one event per run.
 
 M7 §§7.29–7.30. \url{../03_Data_and_Code/Anomaly_Diagnosis/README.md}}
-\end{frame}
-\begin{frame}[fragile]{An Earlier Value Must Respect Its Information Set}
-\usebeamercolor[fg]{normal text}
-\noindent Two possible futures follow the same two missing measurements.
-\begin{lstlisting}
-from timing_and_missingness import causal_fill
-
-a = causal_fill([None, None, 90, 92], 100)
-b = causal_fill([None, None, 900, 92], 100)
-assert a[:2] == b[:2] == [100, 100]
-\end{lstlisting}
-{\small Run from Anomaly\_Diagnosis. The training median is fixed at 100.\par}
-\note{Forward filling followed by backward filling would set the two earlier values to 90 or 900. This displayed alternative uses a training median before any observation and carries forward only past values thereafter. The retail program imputes the training-group median directly and retains missingness. Dropping missing rows also changes positions: observed minutes two and three become rows zero and one if timestamps are discarded.
-
-M7 §§7.29–7.30. \url{../03_Data_and_Code/Anomaly_Diagnosis/README.md}}
-\end{frame}
-\begin{frame}{Require Evidence for the Diagnosis}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Provide measurements, units, missingness, and predicted intervals.
-\item Separate observed changes, causal hypotheses, and the next check.
-\item Evaluate factual support and proposed action on the full run roster.
-\end{slidebullets}
-\vfill
-\note{Nine evidence packets include all test runs and no true cause or event boundary. Supply the separate variable dictionary, not the generator or incident table. Public labels provide practice answers; new incidents are needed for independent evaluation after revision. No LLM calls were made for these saved results. Keep invalid, missing, and abstained responses visible. An unusual mHealth logging pattern alone does not establish health, intent, or misconduct.
-
-M7 §§7.29–7.30. \url{../03_Data_and_Code/Anomaly_Diagnosis/README.md}}
-\end{frame}
-\begin{frame}{Accuracy and Failure Costs}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M07_upgrade_segments.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Constructed cases: pooled accuracy rises from 78\% to 86\%.\par}
-\note{Fourteen paired cases improve and six regress. Stipulated failure costs of one dollar for routine tasks and twenty dollars for consequential tasks give losses of sixty and 128 dollars. The additional four consequential failures outweigh the twelve avoided routine failures. These are constructed values, not measured model performance.
-
-M7 §7.22. \url{../03_Data_and_Code/LLM_Revalidation/README.md}}
-\end{frame}
-\begin{frame}[fragile]{Paired Regression Checks}
-\usebeamercolor[fg]{normal text}
-\noindent The same one hundred constructed cases are scored under both configurations.
-\begin{lstlisting}
-improved, regressed, cases = 14, 6, 100
-gain_pp = 100 * (improved - regressed) / cases
-old_loss = 20 * 1 + 2 * 20
-new_loss = 8 * 1 + 6 * 20
-print(gain_pp, old_loss, new_loss)
-\end{lstlisting}
-{\small Output: 8.0 percentage points; current loss 60 dollars; challenger loss 128 dollars.\par}
-\note{The complete program preserves every paired case and each segment denominator. With a consequential-to-routine loss ratio q, the change in failure loss is -12 + 4q. The challenger improves this loss only below a ratio of three. Inference fees, setup costs, and other outcomes require additional terms.
-
-M7 §7.22. \url{../03_Data_and_Code/LLM_Revalidation/evaluate_upgrade.py}}
-\end{frame}
-\begin{frame}{Equal Grader Scores, Different Consequences}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M05_grader_costs.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Twelve synthetic statements; all cases remain in the scoring denominators.\par}
-\note{There are eight reference PASS statements and four reference FAIL statements. The permissive grader correctly accepts seven and rejects three. The cautious grader correctly accepts five and rejects all four; it abstains on one reference PASS. Valid-decision coverage is twelve of twelve and eleven of twelve. False approval costs ten loss units, false rejection one, and perfect human resolution after referral one-half. A cost change can reverse the ranking. These are constructed decisions, not measured model performance.
-
-M5 §5.20 and M7 §7.26. \url{../03_Data_and_Code/AI_Evidence_and_Evaluation/evaluate_graders.py}}
 \end{frame}
 \begin{frame}{Reference Judgments and Customer Interests}
 \usebeamercolor[fg]{normal text}
@@ -777,139 +634,6 @@ M5 §5.20 and M7 §7.26. \url{../07_Labs/AI_Evidence_and_Evaluation/README.md;} 
 
 M7 §7.47; M9 §§9.46–9.48. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
 \end{frame}
-\begin{frame}{A Correct Total Can Misassign Activity}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M07_workflow_checker.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Synthetic users. The same aggregate selects a different person for review.\par}
-\note{The customer decision depends on which user receives each value. Matching the overall mean therefore leaves a consequential error undetected. The course grader compares every roster user and denominator. Independent tests include this counterexample, missing users, duplicate keys, invalid dates, and nonfinite outputs. An independently written SQL query checks the actual mHealth task results.
-
-(Li et al., 2026, §§8–9). Original course applications: \url{../01_Resources/35_Agent_Workflow_Evaluation/README.md} \url{../03_Data_and_Code/Agent_Workflows/README.md}}
-\end{frame}
-\begin{frame}{Outputs, Actions, and the Checker}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Output: complete and accurate customer counts.
-\item Actions: permitted files, commands, revisions, and resource use.
-\item Checker: detection of decision-relevant errors.
-\end{slidebullets}
-\vfill
-\note{These judgments can disagree. An accurate table may follow an unauthorized input change. A weak checker may accept an invalid table. Record observable tool actions and state changes; a generated explanation does not reveal the model’s internal reasoning. The provided CSV checker executes no candidate code and supplies no execution sandbox.
-
-(Li et al., 2026, §§8–9). Original course applications: \url{../01_Resources/35_Agent_Workflow_Evaluation/README.md} \url{../03_Data_and_Code/Agent_Workflows/README.md}}
-\end{frame}
-\begin{frame}{A Total-Only Check Accepts Different Errors}
-\usebeamercolor[fg]{normal text}
-\vfill
-\centering
-{\small\begin{tabular}{lrrr}
-\toprule
-July Program & Total Days & Mean Rate & Valid \\
-\midrule
-Correct & 6,455 & 58.16\% & Yes \\
-Use 30 Days & 6,455 & 60.10\% & No \\
-Shift Users & 6,455 & 58.16\% & No \\
-Omit Zero Users & 6,455 & 65.27\% & No \\
-\bottomrule
-\end{tabular}}
-\par\medskip
-Constructed programs on mHealth; intended roster: 358 users, 31 days.
-\vfill
-\note{The constructed errors defeat a total-only check in different ways: shifting users changes 331 values while preserving the overall mean and total, using 30 days changes exposure, and omitting zero-log users returns only 319 rows. Under the required per-user contract, the omitted users make the output incomplete; the other two programs return complete but wrong results. Comparing independently computed SQL results and small known-answer cases assesses whether the checker catches these failures. The examples illustrate failure mechanisms without measuring their frequency in LLM output. M7 §7.46 supplies the complete Python program.
-
-Original course example. Workflow motivation: (Galiani et al., 2026). \url{../01_Resources/40_Econometric_Coding_Workflows/README.md}}
-\end{frame}
-\begin{frame}{Development and Final Evaluation}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Use July to revise prompts and programs.
-\item Keep August answers outside the model workspace.
-\item Evaluate the frozen program on August.
-\item Report validity, failures, analyst effort, and total cost.
-\end{slidebullets}
-\vfill
-\note{The expected answers are public teaching files. A measured exercise needs an explicitly restricted task workspace, not a folder label. Fresh conversations reduce carryover, and five repeated runs per configuration describe variability on this task. Full AI comparisons are optional ungraded practice; the released numerical results are local reference calculations and separately labeled hypothetical costs.
-
-(Li et al., 2026, §§8–9). Original course applications: \url{../01_Resources/35_Agent_Workflow_Evaluation/README.md} \url{../03_Data_and_Code/Agent_Workflows/README.md}}
-\end{frame}
-\begin{frame}{An Omitted Feature Bias}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item The allocation assumes that auxiliary feature bias equals zero.
-\item Adding an omitted coefficient of 0.3 changes the expected feature estimate from 0.4 to 0.657143.
-\item Total coefficient MSE rises from 0.009921 to 0.076043.
-\end{slidebullets}
-\vfill
-\note{These are analytic moments in the invented four-profile design. Both source variances equal one, with 216 primary and 1,296 auxiliary responses. The fitted model retains intercept and price bias; the sensitivity adds a feature bias to the auxiliary mean. Expected feature-coefficient error equals 0.3 times 1296/1512. The 0.01 MSE target fails because of the omitted bias restriction.
-
-(Jasin et al., 2026). \url{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298}}
-\end{frame}
-\begin{frame}{Sampling Variance and Persistent Bias}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M07_auxiliary_bias.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Invented example. Both source counts grow in fixed proportion; the omitted feature bias stays at 0.3.\par}
-\note{At 32 times the initial counts, correct-model MSE is 0.000310 and omitted-bias MSE is 0.066432. A larger sample narrows sampling variation while preserving the expected coefficient error. Adding the feature to the fitted bias dictionary restores correct specification but makes all three primary features confounded with unrestricted auxiliary bias. At the original 216 primary observations, the corrected model has MSE 3/216 = 0.013889.
-
-(Jasin et al., 2026). \url{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298}}
-\end{frame}
-\begin{frame}{Human Validation of the Bias Model}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item A bias feature excluded by a significance cutoff may still matter for the decision.
-\item Reserve human respondents and concepts from model and feature selection.
-\item Repeated ratings require a dependence model before they count as independent information.
-\end{slidebullets}
-\vfill
-\note{In the paper Table 1 Panel B, the Republican-indicator bias has p = 0.034 and is excluded by the 0.01 threshold. Holding the five primary features fixed and adding that bias feature makes the bias dictionary cover the full primary feature space, yielding zero auxiliary value under the expanded worst-case model. This is a sensitivity implication, not an empirical re-estimation. The reported 74 and 32 percent savings come from retrospective calibrations assuming auxiliary cost is one percent of primary cost. M7 Section 7.37 provides full Python and interpretation.
-
-(Jasin et al., 2026). \url{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298}}
-\end{frame}
-\begin{frame}{Coding Exercise: A Forecast Evaluation}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Verify a calibration rank on a hand-checkable sample.
-\item Compare segment coverage and interval widths on the same stores.
-\item Explain why singleton-routing error needs a separate evaluation.
-\end{slidebullets}
-\vfill
-\note{Run demand\_intervals.py, complaint\_sets.py, and the six tests in Conformal\_Prediction. The fixed synthetic records require no fitted model. Additional practice uses the existing repeated-selection and paired-upgrade examples. Full programs appear in M7 §§7.24–7.25.
-
-M7 §§7.24–7.25. \url{../03_Data_and_Code/Conformal_Prediction/README.md}}
-\end{frame}
-\begin{frame}{Targeting and Delivered Opportunities}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item An apparently neutral target can produce unequal delivery.
-\item Evaluate exposure and error costs across relevant groups.
-\item Housing, credit, and employment applications require their specific legal context.
-\end{slidebullets}
-\vfill
-\note{The DOJ's Meta housing-ad settlement addresses discriminatory delivery as well as targeting tools. That case is evidence about housing advertising and should not be generalized into a single rule for all products.
-
-DOJ, United States v. Meta Platforms. \url{https://www.justice.gov/crt/case/united-states-v-meta-platforms-inc-fka-facebook-inc-sdny}}
-\end{frame}
 \begin{frame}{A Prediction Threshold Allocates Customer Burdens}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -922,25 +646,6 @@ DOJ, United States v. Meta Platforms. \url{https://www.justice.gov/crt/case/unit
 \note{An accurate model may still send too few serious complaints to human review if the threshold reflects staffing expense alone. Costs borne by customers belong in the decision. Recorded labels can omit people unable to file a complaint, so calibration on those labels has limited scope. M6 §6.44 changes error costs while holding information fixed; M7 §7.48 applies that reasoning to service decisions. A willingness to accept an offer can be predictable while its exploitation remains objectionable.
 
 \url{../03_Data_and_Code/Evidence_Standards/README.md}}
-\end{frame}
-\begin{frame}{A Valid Record Can Carry an Unsupported Claim}
-\usebeamercolor[fg]{normal text}
-\vfill
-\centering
-{\small\begin{tabular}{lrr}
-\toprule
-Checking Rule & Accepted & Unsupported Accepted \\
-\midrule
-Record fields and references & 7 & 4 \\
-Plus quantities, units, and outcome & 4 & 1 \\
-\bottomrule
-\end{tabular}}
-\par\medskip
-Eight constructed cases: three supported and five unsupported claims.
-\vfill
-\note{The stronger checker rejects the wrong number and explicit household-assurance records. It still accepts correct p-value metadata paired with prose claiming proof of no harm. Neither checker uses the reference labels to accept a record. These selected cases diagnose coverage and do not estimate an AI system error rate. The complete program and six tests are available with the notes.
-
-M7, Section 7.49. \url{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md;} M9, Section 9.85, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md;} original teaching example: \url{../03_Data_and_Code/Evidence_Governance/README.md}}
 \end{frame}
 \begin{frame}{Prediction Discussion}
 \usebeamercolor[fg]{normal text}

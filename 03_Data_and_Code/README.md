@@ -2,7 +2,7 @@
 
 Course datasets, data dictionaries, scripts, notebook examples, and code snippets for Marketing Analytics. Keep each example's data and code together in a subfolder organized by module or topic.
 
-**Status:** [synthetic lecture examples](Lecture_Examples/README.md) now cover the numerical cases in all eight modules, with verified Python calculations and small CSV files. Candidate datasets are in the [resource library's dataset guide](../01_Resources/10_Datasets_and_Project_Resources/Dataset_Guide/README.md) and [additional dataset collection](../01_Resources/20_Datasets/README.md).
+[Synthetic lecture examples](Lecture_Examples/README.md) provide hand-checkable calculations and small CSV files for all eight core modules. The [conceptual session decks](../05_Slides/README.md) link to complete programs here and in the notes. Candidate datasets are in the [resource library's dataset guide](../01_Resources/10_Datasets_and_Project_Resources/Dataset_Guide/README.md) and [additional dataset collection](../01_Resources/20_Datasets/README.md).
 
 The [mHealth food-log collection](mHealth/README.md) provides actual 2016 food entries and daily summaries with replacement user IDs, fixed ages, and perturbed weights. Its GitHub release contains the full compressed teaching files. The data dictionary, checksum-verified downloader, and agent guide are in the course folder. Read the transformation and sampling notes before analysis.
 

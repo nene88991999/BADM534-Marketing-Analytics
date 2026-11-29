@@ -33,7 +33,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   Card transactions for 174 million US consumers measure paid adoption of generative-AI services: about 2.9% paying by April 2026, skewed young and high-income; almost all on plans of $30 or less; multihoming common but falling; annual retention 20-45%; switching rising around model releases. A structural demand and supply model finds high price sensitivity, loyalty to AI rather than to providers, and rising substitutability that limits pricing power.
   *Use in wiki:* Anchor reading for an M8 session on competition in AI, and the source of the measurements reproduced on the synthetic panel in genai_demand_lab. Pairs with the Fradkin OpenRouter paper for the API side.
   DOI [10.3386/w35953](https://doi.org/10.3386/w35953)
-  *Note:* NBER working papers are paywalled for non-subscribers; UIUC has access. The PDF could not be fetched from the workspace, so the entry rests on the NBER abstract page. Fiserv appears in the author disclosures, not as a stated data source.
+  *Note:* This summary is based on the NBER abstract page. Full-text access depends on the reader’s subscription or institutional entitlement. Fiserv appears in the author disclosures; the inspected record does not identify it as the data source.
 
 - [core] **[Generative-AI Demand: Public Signals and a Synthetic Subscription Panel](https://github.com/nene88991999/BADM534-Marketing-Analytics/tree/main/01_Resources/08_M8_Current_Topics_in_Marketing/genai_demand_lab)** (2026). Yang, N. (Marketing Analytics course materials)
   `notebook` · `intermediate` · `access: open` · `Course material; captures and synthetic data, see README` · `AI angle`
@@ -84,7 +84,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   Defines generative engine optimization: making content visible in LLM-generated search answers. Introduces GEO-bench (10K queries) and shows that strategies such as adding citations, quotes and statistics can raise visibility by up to 40%.
   *Use in wiki:* The anchor reading for 'SEO becomes GEO'. Students rewrite a product page with GEO tactics and test their visibility in an LLM answer engine.
   [Open-access copy](https://generative-engines.com/GEO/) · Tools: openai · Local copy: `08_M8_Current_Topics_in_Marketing/repos/GEO-optim__GEO`
-  *Note:* The ACM DL page (KDD) could not be fetched, and the project page cites the work only as arXiv. GEO-bench is at huggingface.co/datasets/GEO-optim/geo-bench.
+  *Note:* The inspected project page identifies an arXiv version. Conference metadata requires verification against the publisher record. GEO-bench: https://huggingface.co/datasets/GEO-optim/geo-bench.
 
 - [recommended] **[Frontiers: Generative AI and Personalized Video Advertisements](https://pubsonline.informs.org/doi/fpi/10.1287/mksc.2023.0494)** (2025). Kapoor, A.; Kumar, M. *Marketing Science 44(4), 733–747*
   `paper` · `advanced` · `access: library`
@@ -160,7 +160,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   `documentation` · `intro` · `access: open`
   Apple's official documentation for the ATT permission that apps must request before tracking users across other companies' apps and sites or accessing the IDFA. It was introduced with iOS 14.5.
   *Use in wiki:* Primary source for the ATT shock to mobile ad targeting and attribution, to pair with a discussion of how platforms shifted to modeled conversions and MMM.
-  *Note:* The page is JavaScript-rendered, so the fetch returned only metadata. The iOS 14.5 and 2021 dates are standard knowledge, not quoted from the page. No academic ATT study was verified in this pass (search budget ran out).
+  *Note:* The reviewed JavaScript page exposed metadata only. Verify implementation requirements and release dates against full official documentation before treating ATT as an empirical intervention.
 
 ## Retail Media, Creators and Pricing
 

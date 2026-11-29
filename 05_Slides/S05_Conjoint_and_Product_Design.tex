@@ -11,7 +11,7 @@
 \begin{tikzpicture}[remember picture,overlay]
 \node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/product_choices.png}};
 \end{tikzpicture}
-\note{Product design changes a choice set. Sales of a new bundle can replace purchases of existing bundles or attract customers who previously chose the outside option.
+\note{A bundle competes with other products and the option to leave without buying.
 
 Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 \end{frame}
@@ -40,6 +40,19 @@ M4, Section 4.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mod
 \note{Perfect correlation between price and quality prevents their separate interpretation. Repeated answers from one person are dependent, affecting estimation and validation.
 
 M4, Section 4.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}}
+\end{frame}
+\begin{frame}{A Forced Choice Changes the Question}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A forced task asks which listed option wins.
+\item A purchase decision also permits abstention.
+\item Match the choice set to the intended market.
+\end{slidebullets}
+\vfill
+\note{Removing the outside option can make every respondent appear to demand a product. Market simulation then combines estimated tradeoffs with an unsupported category-participation rule.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
 \end{frame}
 \begin{frame}{Utility and Price}
 \usebeamercolor[fg]{normal text}
@@ -100,6 +113,25 @@ Synthetic inputs: quality coefficient 1.2 and price coefficient -0.1.
 
 M4, Section 4.3, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}}
 \end{frame}
+\begin{frame}{A New Product Draws from Several Alternatives}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S05_substitution.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small New-product sales combine cannibalization, business stealing, and category expansion.\par}
+\note{The source of new sales determines their incremental contribution. A sale moved from a high-margin own product can reduce profit even when the launch sells well. Retain the outside option and compare the entire assortment under a common population.
+
+Marketing Analytics Lecture Notes, corresponding module.}
+\end{frame}
 \begin{frame}{A Launch Redistributes Existing Sales}
 \usebeamercolor[fg]{normal text}
 \centering
@@ -132,21 +164,18 @@ M4, Section 4.3, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mod
 
 M4, Section 4.3, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}}
 \end{frame}
-\begin{frame}[fragile]{A Probability Check}
+\begin{frame}{The Launch Comparison Uses the Whole Assortment}
 \usebeamercolor[fg]{normal text}
-\noindent Calculate the synthetic baseline shares.
-\begin{lstlisting}
-from math import exp
-utilities = {'A': 0.2, 'B': -0.6, 'Outside': 0.0}
-weights = {k: exp(v) for k,v in utilities.items()}
-shares = {k: v/sum(weights.values())
-          for k,v in weights.items()}
-assert abs(sum(shares.values()) - 1) < 1e-12
-\end{lstlisting}
-{\small A has about 44.1\% share, B 19.8\%, and the outside option 36.1\%.\par}
-\note{For very large utilities, subtracting the maximum utility before exponentiation improves numerical stability without changing probabilities.
+\vfill
+\begin{slidebullets}
+\item Hold the potential-customer population fixed.
+\item Compare contribution before and after the launch.
+\item Include displaced sales and variable costs.
+\end{slidebullets}
+\vfill
+\note{New-product revenue alone omits losses on existing products. The launch comparison must aggregate the alternatives under a common horizon and cost definition before supporting an investment decision.
 
-M4, Section 4.3, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}}
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
 \end{frame}
 \begin{frame}{Substitution Assumptions}
 \usebeamercolor[fg]{normal text}
@@ -160,20 +189,6 @@ M4, Section 4.3, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mod
 \note{Nested and mixed logit models relax substitution patterns under additional structure. More flexible models still need suitable choice variation and validation.
 
 M4, Section 4.2, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}}
-\end{frame}
-\begin{frame}{Coding Exercise: A Product Launch}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Add C to the synthetic profile table.
-\item Calculate portfolio share and contribution before and after launch.
-\item Compare C's share with the change in category participation.
-\item Check a case with no outside option.
-\end{slidebullets}
-\vfill
-\note{Use session\_examples.py in the Lecture Examples folder S05. With no outside option, purchase incidence is one by construction. That change should be visible in the program and interpretation.
-
-M4, Section 4.10, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}}
 \end{frame}
 \begin{frame}{Validation and Market Transfer}
 \usebeamercolor[fg]{normal text}
@@ -274,6 +289,79 @@ M4 §4.23, M5 §5.23, and M7 §7.36. \url{../03_Data_and_Code/Synthetic_Consumer
 \note{The complete procedure includes prompts, model version, generation settings, embedding, anchors, aggregation, and shortlist rule. Final concepts and human outcomes remain outside those choices. Human tests confined to the selected concepts cannot reveal promising exclusions. Known sampling probabilities for rejected concepts support population comparisons with appropriate uncertainty. Observed purchases and stated intent remain separate outcomes.
 
 M4 §4.23, M5 §5.23, and M7 §7.36. \url{../03_Data_and_Code/Synthetic_Consumers/README.md}}
+\end{frame}
+\begin{frame}{A Launch That Customers Can Decline}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A subscription firm uses a conjoint model to evaluate a premium bundle. The proposed survey forces a choice between its own bundles and the business case counts all premium sales as new sales.
+\item Would you launch the bundle after accounting for substitution and the option to decline?
+\item Discuss in a small group and give one reason for your initial judgment.
+\end{slidebullets}
+\vfill
+\note{A subscription firm uses a conjoint model to evaluate a premium bundle. The proposed survey forces a choice between its own bundles and the business case counts all premium sales as new sales.
+
+\href{activities/S05.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{Evidence for the Comparison}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item The market contains rival products and a no-purchase option.
+\item Some premium buyers would otherwise buy an existing bundle.
+\item Features can change variable cost as well as demand.
+\end{slidebullets}
+\vfill
+\note{Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+
+\href{activities/S05.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{A Defensible Group Response}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Redesign the choice task around the market alternatives.
+\item Specify the contribution comparison for the full assortment.
+\item Identify the evidence needed before launching.
+\end{slidebullets}
+\vfill
+\note{Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+\href{activities/S05.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{The Strongest Challenge}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Could the new bundle sell well while reducing total contribution?
+\item Does acceptance show that the targeting procedure is justified?
+\item What customer objection would change the design?
+\end{slidebullets}
+\vfill
+\note{Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+\href{activities/S05.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{Reasons for the Revised Decision}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Retain relevant alternatives and category participation.
+\item Include displaced contribution and incremental cost.
+\item Evaluate the procedure’s authority and customer consequences.
+\end{slidebullets}
+\vfill
+\note{A launch effect depends on where sales come from. Human validation should address the proposed alternatives, price presentation, and target population. A profitable offer remains subject to a separate argument about the procedure used to induce acceptance.
+
+\href{activities/S05.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/choice_exit.png}};
+\end{tikzpicture}
+\note{An outside option is both a demand alternative and part of a feasible choice. Its quality matters when interpreting willingness to pay.
+
+Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 \end{frame}
 \begin{frame}{Feature and Price Comparisons}
 \usebeamercolor[fg]{normal text}
@@ -388,6 +476,25 @@ Original synthetic model. M4 Section 4.26. \url{../03_Data_and_Code/Pricing_Comp
 
 FTC Rule on Unfair or Deceptive Fees FAQ. \url{https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions}}
 \end{frame}
+\begin{frame}{Demand, Value, and Permission}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S05_values.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small A fitted purchase probability does not supply every premise of a welfare claim.\par}
+\note{Willingness to pay incorporates purchasing power and available alternatives. A demand fit can inform response while leaving monetary welfare and permissible targeting unresolved. Identify the additional value and authority premises at the point where the recommendation uses them.
+
+Marketing Analytics Lecture Notes, corresponding module.}
+\end{frame}
 \begin{frame}{The Same Ranking Leaves Welfare Unresolved}
 \usebeamercolor[fg]{normal text}
 \centering
@@ -407,7 +514,7 @@ FTC Rule on Unfair or Deceptive Fees FAQ. \url{https://www.ftc.gov/business-guid
 
 M4 §4.29. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}}
 \end{frame}
-\begin{frame}{Identify the Valuation Premise}
+\begin{frame}{The Valuation Premise}
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
@@ -472,6 +579,32 @@ M4 §4.29. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 \note{Monetary valuation combines willingness and ability to pay (Dworkin, 1980, pp. 191–197). A demand estimate may be useful even when the resulting allocation raises an ethical objection. A price mechanism can also support supply or reduce arbitrary rationing. Compare actual alternatives and justify the principle through affected persons’ reasons (Scanlon, 1998). M4 §4.32 and M9 §§9.77, 9.82.
 
 \url{../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md}}
+\end{frame}
+\begin{frame}{A High Willingness to Pay Has Several Sources}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Value, income, urgency, and alternatives can affect payment.
+\item A fitted demand curve does not distinguish them automatically.
+\item Targeting needs a defended use of that information.
+\end{slidebullets}
+\vfill
+\note{Interpreting willingness to pay as a sufficient moral reason to charge more requires an additional premise. A customer under necessity may have a strong reason to object even when the price is accurately predicted to be accepted.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
+\end{frame}
+\begin{frame}{The Human Validation Question}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Check the decision on people facing the relevant choice.
+\item Preserve groups poorly represented by synthetic responses.
+\item Compare rankings and economic consequences.
+\end{slidebullets}
+\vfill
+\note{Agreement between a language model and selected survey summaries can support a limited screening use. A launch decision requires validation for the new alternatives, population, and outcome. Synthetic agreement alone cannot authorize treatment of actual consumers.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}{M4 lecture notes}}
 \end{frame}
 \begin{frame}{Product-Design Discussion}
 \usebeamercolor[fg]{normal text}

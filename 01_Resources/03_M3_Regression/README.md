@@ -33,7 +33,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   Review of probability, expectation and variance, the population regression model, OLS estimation and goodness of fit, the law of iterated expectations, CEF properties and the regression anatomy theorem. It includes Python code blocks (numpy, pandas, statsmodels, plotnine) alongside R and Stata.
   *Use in wiki:* Optional deeper reading for students who want the 'why' behind OLS. The regression-anatomy Python example works as an in-class demo.
   Tools: statsmodels, pandas, plotnine
-  *Note:* The online site is labeled the in-progress second edition and does not state access terms, but it is openly readable. The publisher (Yale University Press, 2021) is from recollection, not shown on the page.
+  *Note:* The linked site provides the in-progress second edition. The inspected page does not establish reuse terms or the print edition’s publication metadata.
 
 - [recommended] **[Regression and Other Stories](https://avehtari.github.io/ROS-Examples/)** (2020). Gelman, A.; Hill, J.; Vehtari, A. *Cambridge University Press*
   `book` · `intermediate` · `access: open` · `PDF free to view and download for personal use only (no redistribution or derivatives). The code repo states no license.`
@@ -63,7 +63,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   Adds estimators missing from statsmodels: PanelOLS (one- and two-way FE), RandomEffects, FirstDifferenceOLS, BetweenOLS, Fama-MacBeth, AbsorbingLS, IV2SLS/LIML/GMM, SUR and 3SLS, plus Hausman, Kleibergen-Paap and Pesaran CD diagnostics.
   *Use in wiki:* Alternative to pyfixest for panel examples. It is also what QuantEcon uses for IV.
   Tools: linearmodels
-  *Note:* License (NCSA) taken from the GitHub repo page https://github.com/bashtage/linearmodels. The maintainer name is from recollection.
+  *Note:* The repository identifies the NCSA license: https://github.com/bashtage/linearmodels. Confirm maintainer metadata against that record before citation.
 
 - [core] **[statsmodels OLSResults.get_robustcov_results: HC0-HC3, cluster, HAC and panel covariance options](https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.OLSResults.get_robustcov_results.html)**. statsmodels developers. *statsmodels documentation*
   `documentation` · `intermediate` · `access: open`
@@ -118,7 +118,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   `paper` · `advanced` · `access: library`
   Meta-analysis of published price elasticities and of what drives their size (category, data type, model specification, estimation method).
   *Use in wiki:* Benchmark for sanity-checking student estimates. If a regression returns a price elasticity of +0.3 or -15, that is a red flag.
-  *Note:* The landing page has metadata only, with no abstract or DOI. The often-quoted mean elasticity of about -2.6 is from recollection; check it in the paper before quoting.
+  *Note:* The inspected landing page provides metadata without an abstract or DOI. Verify the full paper before citing a numerical elasticity.
 
 - [recommended] **[PyMC-Marketing: Additive vs Log vs Log-Log MMMs (and the end-to-end MMM example)](https://www.pymc-marketing.io/en/stable/notebooks/mmm/mmm_multiplicative.html)**. PyMC Labs and PyMC-Marketing contributors. *PyMC-Marketing documentation*
   `notebook` · `intermediate` · `access: open` · `Apache-2.0` · `AI angle`
@@ -132,7 +132,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   Classic monograph on sales response functions: functional forms (linear, multiplicative/log-log, saturation), carryover, and econometric and time-series estimation of marketing-mix effects.
   *Use in wiki:* Instructor background for the 'sales response models' framing. Assign individual chapters through the UIUC library if needed.
   DOI [10.1007/b109775](https://doi.org/10.1007/b109775)
-  *Note:* Edition and year (2nd ed., 2001) are from recollection; the Springer page was not fetched.
+  *Note:* The edition and publication year require verification against the publisher record.
 
 ## AI Pitfalls in Regression Analysis
 

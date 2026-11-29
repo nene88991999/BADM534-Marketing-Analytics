@@ -81,7 +81,7 @@ Choose a precise claim from a paper, an AI-generated report, or a proposed marke
 4. **Assess the missing premise.** Explain what rules out the counterexample and why that additional restriction or principle deserves acceptance.
 5. **Revise the conclusion.** State what follows and identify evidence or reasons that would strengthen, weaken, or reverse it.
 
-Record the argument in [ARGUMENT_RECORD.md](ARGUMENT_RECORD.md), applying the same five-step scrutiny to your own criticism. A counterexample need not be common to invalidate a universal inference, but showing that it describes the actual setting requires empirical support. State which of these tasks your evidence addresses.
+Record the argument in [ARGUMENT_RECORD.md](ARGUMENT_RECORD.md) and scrutinize the premises of your own criticism. A counterexample can invalidate a universal inference even when it is uncommon. Establishing that it describes the actual setting requires empirical support. State which conclusion the evidence supports.
 
 ## Equal Fit and Different Policy Effects
 

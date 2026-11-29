@@ -20,6 +20,8 @@ Marketing Analytics connects a managerial decision to evidence, implementation, 
 
 Read the [Preface](06_Lecture_Notes/Preface.md), then the relevant [module notes](06_Lecture_Notes/README.md). The two PDF volumes include linked contents, editable TikZ figures, complete Python, and an alphabetized [glossary](06_Lecture_Notes/Glossary.md).
 
+Each [session deck](05_Slides/README.md) contains 45 conceptual slides. The [midpoint activity](05_Slides/activities/README.md) connects the class discussion to evidence and a reasoned decision; the notes and example folders supply the full calculation.
+
 Define the decision and observation unit, inspect inputs, implement small steps, verify calculations, and explain the supported conclusion. AI assistance does not replace responsibility for those choices. [Coding resources](01_Resources/09_AI_Assisted_Coding/README.md) and the [Student and LLM Guide](LLM_GUIDE.md) support this workflow.
 
 ## Recurring mHealth Applications

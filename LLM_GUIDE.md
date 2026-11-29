@@ -32,6 +32,10 @@ When writing an explanation or revising course prose, follow [WRITING_STYLE.md](
 
 > Read the AI_Workflows README and the relevant M6–M8 note sections. Identify what changes across conditions, which outcomes guided development, and what evidence remains independent. Reproduce the relevant synthetic calculation, then explain which additional observations would be needed for a claim about actual model performance or business value.
 
+### Work Through a Class Activity
+
+> Read the session companion and its midpoint worksheet in 05_Slides/activities. Ask me to identify the decision, evidence, comparison, and strongest objection. Let me answer before offering feedback. Use the linked notes and code to check the comparison, and distinguish a supported conclusion from a remaining assumption.
+
 ### Prepare for Class
 
 > Use only the materials I provide to make a study outline for this module. Cite the supporting file and heading for each topic. Separate course requirements from optional background. Ask me five questions and wait for my answers before giving explanations.

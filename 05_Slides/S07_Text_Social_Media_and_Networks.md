@@ -8,42 +8,48 @@ Session 07. M5. 170 minutes.
 
 ## Learning Objectives
 
-- Define text constructs and evaluate labels on the deployment population.
-- Separate prevalence, retrieval, exposure, and evidential support.
-- Evaluate text representations, rating construction, and persona weights.
-- Preserve population weights when interpreting network reach and compression.
-- Use contextual coding and negative cases to assess utility disclosures.
-- Distinguish engagement, endorsement, and documented commercial use.
+- Define text constructs and evaluate labels on the relevant population.
+- Connect retrieved passages to claims through context and explicit interpretation.
+- Distinguish influence, shared circumstances, and network selection.
+- Assess engagement and utility disclosures through contrary evidence and affected people’s purposes.
 
 ## Related Materials
 
-- [M5 lecture notes](../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md)
-- [Runnable small examples](../03_Data_and_Code/Lecture_Examples/session_examples.py)
-- [mHealth text code](../03_Data_and_Code/mHealth/recurring_examples/m05.py)
-- [Ethics and regulation](../06_Lecture_Notes/ETHICS_AND_REGULATION.md)
-- [Earnings-call worked example](../03_Data_and_Code/Earnings_Calls/README.md)
-- [AI workflow calculations](../03_Data_and_Code/AI_Workflows/README.md)
-- [Consumer Agency Literature and Clustering](../03_Data_and_Code/Consumer_Agency_Literature/README.md)
-- [University Affiliation Clustering](../03_Data_and_Code/Consumer_Agency_Literature/AFFILIATIONS.md)
-- [LLM Evidence and Revalidation](../03_Data_and_Code/LLM_Revalidation/README.md)
-- [Evidence and Grader Practice](../07_Labs/AI_Evidence_and_Evaluation/README.md)
-- [Retail Accessibility: Programs and Inputs](../03_Data_and_Code/Retail_Accessibility/README.md)
-- [Optional Retail Access Practice](../07_Labs/Retail_Accessibility/README.md)
-- [Synthetic Consumer Measurement](../03_Data_and_Code/Synthetic_Consumers/README.md)
-- [Graph Coarsening: Data and Code](../03_Data_and_Code/Graph_Coarsening/README.md)
-- [Graph Coarsening: Optional Practice](../07_Labs/Graph_Coarsening/README.md)
-- [Representation Alignment: Programs and Results](../03_Data_and_Code/Representation_Alignment/README.md)
-- [Representation Alignment: Optional Practice](../07_Labs/Representation_Alignment/README.md)
-- [Evidence Standards and Optional Practice](../07_Labs/Evidence_Standards/README.md)
-- [Marketing Research and Online Engagement](../01_Resources/49_Online_Engagement_and_Agency/README.md)
-- [Evidence, Claims, and Decisions](../03_Data_and_Code/Evidence_Governance/README.md)
-- [Evidence and Correction: Optional Practice](../07_Labs/Evidence_Governance/README.md)
+- [M5. Text, Social Media, and Customer Networks](../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md)
+- [Utility Disclosures and Household Costs](../03_Data_and_Code/Utility_Cost_Recovery/README.md)
+- [Utility Disclosures, Qualitative Evidence, and Affordability](../07_Labs/Qualitative_Evidence/README.md)
+- [Retail Availability and Customer Access](../03_Data_and_Code/Retail_Accessibility/README.md)
+- [Network Compression and Customer Decisions](../03_Data_and_Code/Graph_Coarsening/README.md)
+
+[Midpoint activity: What Does a Utility Statement Establish?](activities/S07.md)
+
+## Meeting Rhythm
+
+| Elapsed Minutes | Slides | Focus |
+| --- | --- | --- |
+| 0–20 | 1–7 | Decision and conceptual comparison |
+| 20–55 | 8–16 | Mechanism and evidence |
+| 55–75 | 17–21 | Interpretation and competing explanations |
+| 75–100 | 22–26 | What Does a Utility Statement Establish? |
+| 100–110 | 27–27 | Break |
+| 110–140 | 28–36 | Application and substantive consequences |
+| 140–170 | 37–45 | Justification, challenge, and decision |
 
 ## Slide 1: Text, Social Media, and Networks
 
 Marketing Analytics. By Nathan Yang.
 
-## Slide 2: A Customer-Service Decision
+## Slide 2: Accounts Need Context
+
+![Residents and a merchant compare their accounts around an open pavilion table.](assets/voices_pavilion.png)
+
+Residents and a merchant compare their accounts around an open pavilion table.
+
+A source passage has a speaker, a setting, and a purpose. Interpretation must preserve those connections.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
+
+## Slide 3: A Customer-Service Decision
 
 - A retailer wants to detect delivery complaints quickly.
 - The document may be a review, sentence, or service conversation.
@@ -53,7 +59,7 @@ The unit and label definition determine the evaluation. A negative review can co
 
 Source: M5, Section 5.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 3: Text Preparation
+## Slide 4: Text Preparation
 
 - Keep negation and domain-specific terms when they affect meaning.
 - Document language, duplicates, and boilerplate.
@@ -63,7 +69,7 @@ Removing the word not can reverse a sentiment label. Duplicate descriptions acro
 
 Source: M5, Section 5.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 4: TF-IDF Representation
+## Slide 5: TF-IDF Representation
 
 Weight a term by frequency in a document and rarity across documents.
 
@@ -77,7 +83,7 @@ Different packages use different conventions. A rare word can be predictive with
 
 Source: M5, Section 5.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 5: Embeddings and Similarity
+## Slide 6: Embeddings and Similarity
 
 - Embeddings place text in a numerical representation.
 - Nearby descriptions may share meaning or usage.
@@ -87,7 +93,7 @@ A semantic model can confuse closely related foods that have distinct nutritiona
 
 Source: M5, Section 5.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 6: A Text-to-Rating Measurement Rule
+## Slide 7: A Text-to-Rating Measurement Rule
 
 For one response and one anchor set, subtract the least similar category and normalize.
 
@@ -101,7 +107,7 @@ This is the paper setting with epsilon zero and SSR temperature one. The normali
 
 Source: (Maier et al., 2025, Table 1, Appendix A.3). https://arxiv.org/abs/2510.08338v3 M4 §4.23, M5 §5.23, and M7 §7.36. ../03_Data_and_Code/Synthetic_Consumers/README.md
 
-## Slide 7: The Same Response Under Different Anchors
+## Slide 8: The Same Response Under Different Anchors
 
 Fixed authored response and imposed similarities. The mean rating changes from 4.25 to 3.70.
 
@@ -110,25 +116,6 @@ Fixed authored response and imposed similarities. The mean rating changes from 4
 [Editable TikZ](../06_Lecture_Notes/figures/M05_anchor_ratings.tex)
 
 The response is: I would consider it if the refill is convenient and the total price is acceptable. The two sets express increasing purchase intent with different wording. The similarities are deliberately imposed, so their difference does not estimate the effect of these words on an embedding model. Across the supplied three concepts and two personas, Set 1 favors refillable body wash while Set 2 favors fragrance-free. Averaging sets does not establish validity against consumers.
-
-Source: M4 §4.23, M5 §5.23, and M7 §7.36. ../03_Data_and_Code/Synthetic_Consumers/README.md
-
-## Slide 8: A Hand-Checkable Rating
-
-Run from the Synthetic_Consumers example folder with the complete local program.
-
-```python
-from anchor_measurement import rating_distribution
-
-scores = [0.20, 0.23, 0.29, 0.38, 0.50]
-weights = rating_distribution(scores)
-value = sum((r + 1) * p for r, p in enumerate(weights))
-assert abs(value - 4.25) < 1e-12
-```
-
-Imposed inputs. The full program preserves persona weights and incomplete mappings.
-
-Subtracting 0.20 yields 0, 0.03, 0.09, 0.18, and 0.30, whose sum is 0.60. The category weights are 0, 0.05, 0.15, 0.30, and 0.50. Average repeats within persona before averaging personas. For the refill example, equal-persona weighting gives 3.975 while counting an identical repeated response as another person gives 4.067. No model account is needed for this calculation.
 
 Source: M4 §4.23, M5 §5.23, and M7 §7.36. ../03_Data_and_Code/Synthetic_Consumers/README.md
 
@@ -168,26 +155,7 @@ The formula applies to the specified population and classifier. Use prevalence f
 
 Source: M5, Section 5.5, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 12: Expected Queue Composition
-
-In 10,000 synthetic reviews, complaint prevalence is 1%.
-
-```python
-n, prevalence = 10000, 0.01
-sensitivity, specificity = 0.8, 0.9
-tp = n * prevalence * sensitivity
-fp = n * (1-prevalence) * (1-specificity)
-precision = tp / (tp + fp)
-assert round(precision, 4) == 0.0748
-```
-
-The expected queue contains 80 true complaints and 990 false positives.
-
-These are expected counts under the imposed rates. Actual counts vary. Capacity planning should consider the queue size as well as sensitivity.
-
-Source: M5, Section 5.5, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
-
-## Slide 13: Human and LLM Annotation
+## Slide 12: Human and LLM Annotation
 
 - Write a label definition with difficult boundary examples.
 - Measure agreement and adjudicate disagreements.
@@ -198,7 +166,7 @@ Agreement measures consistency, not necessarily construct validity. When a model
 
 Source: M5, Section 5.6, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md (Sharma et al., 2024), https://arxiv.org/abs/2310.13548v4. M5 §5.18.
 
-## Slide 14: Agency Labels Need Supporting Evidence
+## Slide 13: Agency Labels Need Supporting Evidence
 
 - Extract the outcome, mechanism, study design, and supporting passage.
 - Separate reported choice concerns from inferred possible misuse.
@@ -208,7 +176,7 @@ Consumer agency concerns understanding, choice, action, and revision or exit. Pe
 
 Source: ../03_Data_and_Code/Consumer_Agency_Literature/README.md
 
-## Slide 15: mHealth Food Descriptions
+## Slide 14: mHealth Food Descriptions
 
 - Descriptions can recur across many users and dates.
 - A repeated-description split evaluates familiar language.
@@ -218,7 +186,7 @@ The source category is an imperfect label. The same normalized description can h
 
 Source: M5, Section 5.10, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 16: Familiar and New Text Are Different Tests
+## Slide 15: Familiar and New Text Are Different Tests
 
 mHealth text classification uses the stated training and evaluation splits.
 
@@ -230,7 +198,7 @@ A random event split can place an identical description in both training and tes
 
 Source: M5, Section 5.10, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 17: A New Encoder Changes the Coordinates
+## Slide 16: A New Encoder Changes the Coordinates
 
 - Compare word and character features on unseen descriptions.
 - Fit vocabulary, weights, directions, and alignment using training data.
@@ -241,7 +209,7 @@ The mHealth comparison gives equal weight to 6,000 training descriptions, 1,500 
 
 Source: M5 §5.26. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 18: Topic Shares Need a Denominator
+## Slide 17: Topic Shares Need a Denominator
 
 mHealth topic summaries compare documents, entries, and users under defined weights.
 
@@ -253,7 +221,7 @@ Long documents and repeated records can dominate term-weighted summaries. A busi
 
 Source: M5, Section 5.12, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 19: Which Pricing Statements Deserve Review?
+## Slide 18: Which Pricing Statements Deserve Review?
 
 - A retailer reviews competitors' public pricing communication.
 - A keyword occurrence supplies a reading lead.
@@ -263,7 +231,7 @@ The supplied corpus includes core terms for pricing methods and shelf-label infr
 
 Source: M5, Section 5.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 20: Speaking Time Changes the Comparison
+## Slide 19: Speaking Time Changes the Comparison
 
 Observed calls; heuristic roles. Management includes prepared remarks and Q&A.
 
@@ -275,7 +243,7 @@ Raw counts rank management higher, whereas exposure-adjusted intensity is slight
 
 Source: M5, Section 5.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 21: Same Vocabulary, Different Evidence
+## Slide 20: Same Vocabulary, Different Evidence
 
 - Amazon: current price information; Eventbrite: advertising cost per click.
 - Wendy's: planned tests; Kroger: shelf-label infrastructure.
@@ -285,26 +253,79 @@ Seven purposeful, source-linked paraphrases are provided in interpretation_cases
 
 Source: M5, Section 5.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 22: Match Counts and Words to the Same Calls
+## Slide 21: A Text Claim Requires an Interpretive Link
 
-From the Earnings_Calls folder, compare the verified metadata.
+Retrieval locates passages; interpretation determines their evidential scope.
 
-```python
-from assessment import load_checked
-from disclosure import role_rates
-calls, mentions, _, _ = load_checked()
-rates = role_rates(calls, mentions, require_qa=True)
-assert rates.calls.eq(2240).all()
-print(rates[['role', 'core_matches', 'per_10000_words']])
-```
+**Figure description:** A source passage becomes a code and then a claim, with context supporting the coding and contrary cases challenging the claim.
 
-Excluding a call removes both its occurrences and its words.
+[Editable TikZ](figures/S07_text_evidence.tex)
 
-Run disclosure.py for group, quarterly, and role tables. The counterexample test includes one excluded call with many words; dropping only its matches would change the rate incorrectly.
+A utility’s intention to seek recovery differs from regulatory approval and a collected residential charge. Retain passages that challenge the proposed explanation. A transparent codebook and source trail let another reader inspect the inferential step.
 
-Source: M5, Section 5.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
+Source: Marketing Analytics Lecture Notes, corresponding module.
 
-## Slide 23: Evaluate Retrieval and Interpretation Separately
+## Slide 22: What Does a Utility Statement Establish?
+
+- A text-search system retrieves passages about infrastructure spending and cost recovery. A proposed conclusion states that the search proves residential bills have already increased.
+- Which claim about residential cost recovery does the statement support?
+- Discuss in a small group and give one reason for your initial judgment.
+
+A text-search system retrieves passages about infrastructure spending and cost recovery. A proposed conclusion states that the search proves residential bills have already increased.
+
+Source: [Midpoint activity](activities/S07.md). [M5 lecture notes](../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md)
+
+## Slide 23: Evidence for the Comparison
+
+- A plan to seek recovery differs from an approved tariff.
+- Approval differs from a charge actually collected.
+- Guarantees and offsets can change residential exposure.
+
+Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+
+Source: [Midpoint activity](activities/S07.md). [M5 lecture notes](../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md)
+
+## Slide 24: A Defensible Group Response
+
+- Define separate codes for intention, approval, and collection.
+- Specify the source context needed for each passage.
+- Write the strongest claim the retrieved evidence supports.
+
+Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+Source: [Midpoint activity](activities/S07.md). [M5 lecture notes](../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md)
+
+## Slide 25: The Strongest Challenge
+
+- Which passage would challenge the proposed interpretation?
+- Can a missing keyword establish absence of cost recovery?
+- What document would connect recovery to a household bill?
+
+Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+Source: [Midpoint activity](activities/S07.md). [M5 lecture notes](../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md)
+
+## Slide 26: Reasons for the Revised Decision
+
+- Use retrieval to locate evidence and inspect the passage.
+- Preserve contrary cases and unmatched calls.
+- Trace the mechanism through contracts, orders, and billing records.
+
+The earnings-call corpus supplies qualitative evidence about a process. Its prevalence depends on coverage, speaking opportunities, and disclosure incentives. A source trail lets another reader examine the step from an excerpt to a cost-allocation claim.
+
+Source: [Midpoint activity](activities/S07.md). [M5 lecture notes](../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md)
+
+## Slide 27: Distance and Connection
+
+![Island villages have unequal bridge connections despite their physical proximity.](assets/distant_islands.png)
+
+Island villages have unequal bridge connections despite their physical proximity.
+
+A network defines reachable relationships. Geographic proximity and graph access answer different questions.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
+
+## Slide 28: Retrieval and Interpretation
 
 - A denial and a future intention can match the same phrase.
 - Relevant paraphrases can escape the dictionary.
@@ -314,7 +335,7 @@ Run construct_checks.py for eight synthetic sentences. A purposeful case set can
 
 Source: M5, Section 5.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 24: What Does a Utility Disclosure Establish?
+## Slide 29: What Does a Utility Disclosure Establish?
 
 - Identify the speaker, customer class, charge component, and horizon.
 - Separate a forecast, request, approval, and household outcome.
@@ -324,7 +345,7 @@ The source set has six purposeful documents, including three calls, and ten clai
 
 Source: M5 §5.27. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 25: Follow the Cost into the Bill
+## Slide 30: Follow the Cost into the Bill
 
 Each transition requires evidence appropriate to its institutional stage.
 
@@ -336,7 +357,7 @@ A smaller requested increase can coexist with a higher bill than today. Electric
 
 Source: M5 §5.27. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 26: Keep the Case That Challenges Your Interpretation
+## Slide 31: Cases That Challenge an Interpretation
 
 - Evergy discusses investment-related rate pressure and benefits from growing sales.
 - Its later request proposes a higher residential bill while claiming a revenue offset.
@@ -346,7 +367,7 @@ The later announcement proposes a USD 17.25 monthly increase at 1005 kWh, condit
 
 Source: M5 §5.27. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md Evergy, November 3, 2026, https://newsroom.evergy.com/2026-11-03-Evergy-files-Missouri-West-rate-request-focused-on-reliability-and-new-generation-investments
 
-## Slide 27: Qualitative Quality Depends on the Analytical Approach
+## Slide 32: Qualitative Quality Depends on the Analytical Approach
 
 - State selection rules, prior expectations, and changes to the codebook.
 - Compare within cases; retain source locators and negative cases.
@@ -356,17 +377,7 @@ This is directed content analysis with a codebook. Independent human coding has 
 
 Source: M5 §5.27. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md (Hsieh and Shannon, 2005), https://doi.org/10.1177/1049732305276687; (O'Brien et al., 2014), https://doi.org/10.1097/ACM.0000000000000388; (Gale et al., 2013), https://doi.org/10.1186/1471-2288-13-117; (O'Connor and Joffe, 2020), https://doi.org/10.1177/1609406919899220; (Braun and Clarke, 2021), https://doi.org/10.1080/14780887.2020.1769238.
 
-## Slide 28: Prompt Revision Uses Evaluation Evidence
-
-- A passage used to revise a prompt becomes development material.
-- Keep passages from one call together when constructing a split.
-- Freeze the prompt and reference-label procedure before fresh evaluation.
-
-A test on new firms addresses a different deployment population from a test on later calls from familiar firms. Repeated passages are not independent firm-level replications. Evaluate a competent dictionary baseline with the same eligible evidence. Once final labels guide a revision, a later confirmation needs new evidence or a justified adaptive-evaluation design.
-
-Source: Marketing Analytics Lecture Notes, M5 §5.15.
-
-## Slide 29: Citations and Supporting Evidence
+## Slide 33: Citations and Supporting Evidence
 
 Four fictional pricing questions; authored answers and reference annotations.
 
@@ -378,18 +389,7 @@ The synthetic records support different kinds of statements: S1 reports a price 
 
 Source: M5 §5.19. ../03_Data_and_Code/AI_Evidence_and_Evaluation/README.md
 
-## Slide 30: A Controlled Source Comparison
-
-- Hold the questions, model version, and scoring rule fixed.
-- Use fresh conversations and preserve raw responses.
-- Repeat paired runs; randomize condition order.
-- Assess support independently and retain missing answers.
-
-Run source_selection.py to reproduce the constructed example. In an optional live extension, supply the excerpts and questions without the saved answers or support labels. A single pair gives a descriptive comparison. Repetition helps separate sampling variation from a stable context effect. Credible contradictory evidence requires review; disagreement alone is not a reason to exclude a source. The class activity fits the existing earnings-call Python block.
-
-Source: M5 §5.19; ../07_Labs/AI_Evidence_and_Evaluation/README.md; https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/assignments/3-managing-sources/
-
-## Slide 31: Generator and Judge Changes
+## Slide 34: Generator and Judge Changes
 
 Identical saved outputs are scored by both judges. All scores are stipulated.
 
@@ -401,7 +401,7 @@ A stable judge supplies a common comparison but still requires validation. Posit
 
 Source: M5 §5.18. (Zheng et al., 2023), https://arxiv.org/abs/2306.05685; (Panickssery et al., 2024), https://arxiv.org/abs/2404.13076
 
-## Slide 32: Network Objects
+## Slide 35: Network Objects
 
 - Nodes identify customers or accounts.
 - Edges represent a defined relationship in a time window.
@@ -411,7 +411,19 @@ An edge could mean following, messaging, purchasing together, or co-occurrence. 
 
 Source: M5, Section 5.7, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 33: Few Links Can Connect Separate Groups
+## Slide 36: Similar Behavior Has Competing Explanations
+
+A network association combines influence, shared conditions, and selection.
+
+**Figure description:** An arrow from A to B represents possible influence. Common circumstances and relationship selection each affect both customers.
+
+[Editable TikZ](figures/S07_network.tex)
+
+A graph records a chosen definition of connection. Similar behavior along an edge does not isolate social influence. The marketing decision may still benefit from a descriptive map, provided the claim remains matched to that evidence.
+
+Source: Marketing Analytics Lecture Notes, corresponding module.
+
+## Slide 37: Few Links Can Connect Separate Groups
 
 Synthetic undirected network. R has only two links.
 
@@ -423,7 +435,7 @@ Brokerage can matter for reach even when a node has few direct neighbors. Observ
 
 Source: M5, Section 5.7, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 34: The Nearest Store Depends on the Route
+## Slide 38: The Nearest Store Depends on the Route
 
 Synthetic population: 800. Access threshold: five minutes. Schematic spacing is not a distance scale.
 
@@ -435,18 +447,7 @@ W0, W1, W2, E0, E1, E2, and X receive weights 100, 300, 100, 50, 50, 50, and 150
 
 Source: Marketing Analytics Lecture Notes. M5 §§5.21–5.22. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 35: Hold the Comparison Fixed
-
-- Same six connected origins; one directed neighbor each.
-- Each metric creates six links; only two links coincide.
-- Network time along selected links averages 10 versus 3.33 minutes.
-- Population access retains all 800 people: 68.75% to 87.50%.
-
-The neighbor comparison fixes k=1 and resolves ties alphabetically. The ten-minute average uses straight-line-selected links; 3.33 uses network-selected links. X is excluded only from this neighbor comparison, while remaining in the population-access denominator. Unknown U yields lower and upper counts of 550 and 700. These are missing-status bounds conditional on the fixed graph, not confidence intervals. A proximity link does not establish customer influence or substitution.
-
-Source: Marketing Analytics Lecture Notes. M5 §§5.21–5.22. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
-
-## Slide 36: The Route Changes the Nearest Alternative
+## Slide 39: The Route Changes the Nearest Alternative
 
 Four observed restaurant origins; other available same-chain targets. October status, November network.
 
@@ -458,32 +459,7 @@ The four records are observed on October 24, 2026; OpenStreetMap is dated Novemb
 
 Source: Marketing Analytics Lecture Notes. M5 §§5.21–5.22. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md https://www.openstreetmap.org/copyright
 
-## Slide 37: Interpret the Observed Comparison
-
-- Hold the same observed origin and target set fixed across metrics.
-- At four kilometers: three of four origins by straight line; zero by network.
-- Check boundaries, access tags, entrance locations, and snapping.
-- Customer substitution requires evidence about feasible choices and behavior.
-
-The four-kilometer threshold is imposed. Available means recorded ordering availability, not a verified mechanical condition. The later street extract does not reconstruct the historical network. Directional pedestrian restrictions, crossing barriers, actual entrances, and straight connector feasibility are unverified. Different chains and restaurants outside the selection box are absent. A local count of restaurant origins cannot establish the access experienced by city residents.
-
-Source: Marketing Analytics Lecture Notes. M5 §§5.21–5.22. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
-
-## Slide 38: A Group Mean Needs a Group Size
-
-Four synthetic zones earn 10, 10, 10, and 40 dollars per week.
-
-$$
-\overline{x}=\frac{3(10)+1(40)}{4}=17.50\qquad \mathrm{Total}=70
-$$
-
-Groups {A, B, C} and {D} have mean revenues 10 and 40. Equal group weights give 25 dollars per zone.
-
-The observation unit is a zone, and each zone has 100 people. Binary membership and the combinatorial convention produce group means. Counts three and one restore the original mean and total. These are weekly zone totals, not individual spending. GraCo defaults to normalized_self_loop, whose degree-normalized lifting generally differs from this averaging rule.
-
-Source: Marketing Analytics Lecture Notes, M5 §5.24. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md https://arxiv.org/abs/2611.01200v1
-
-## Slide 39: Exact Revenue, Distorted Access
+## Slide 40: Exact Revenue, Distorted Access
 
 Synthetic inputs. Five-minute access is evaluated at the four original origins.
 
@@ -495,28 +471,7 @@ Affinity is defined as one divided by travel minutes; coarse adjacency sums affi
 
 Source: Marketing Analytics Lecture Notes, M5 §5.24. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 40: Preprocessing Changes the Population
-
-- The existing retail case includes 150 people at a disconnected origin.
-- Known access stays at 550 people when that origin is removed.
-- Changing the denominator from 800 to 650 raises access from 68.75% to 84.62%.
-- Retain original weights, excluded origins, and the meaning of each edge.
-
-This is the separate seven-origin case in Section 5.21, not the four-zone compression example. GraCo preprocessing defaults to largest-component selection, symmetrization, and removing self-loops. Weighted reciprocal edges are averaged. A referral or one-way trip can change meaning under symmetrization. Check algorithm support before changing these options; preserve excluded people in the original-population accounting. No access improved in this calculation.
-
-Source: Marketing Analytics Lecture Notes, M5 §5.24. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md ../01_Resources/32_Graph_Coarsening/SOURCE_REVIEW.md
-
-## Slide 41: University Affiliations Create a Research Network
-
-- 745 papers identify 424 higher-education institutions.
-- Split one unit of link weight across each paper's university pairs.
-- Shared-paper links can also arise from a single author's dual affiliation.
-
-The eligible census has 824 papers; 79 lack identified education affiliations. Work-specific metadata is used rather than current author profiles. One missing University of Vaasa affiliation was verified from a published article and corrected. Louvain clustering at resolution one and seed 534 finds 19 communities among 415 linked institutions; nine remain unconnected. See M5 Section 5.17.
-
-Source: ../03_Data_and_Code/Consumer_Agency_Literature/AFFILIATIONS.md
-
-## Slide 42: Affiliation Groups Depend on the Representation
+## Slide 41: Affiliation Groups Depend on the Representation
 
 Fractional papers in the six largest of 19 communities. All 745 papers contribute one in total.
 
@@ -528,18 +483,7 @@ The median adjusted Rand agreement across twenty seeds is 0.522; switching from 
 
 Source: ../03_Data_and_Code/Consumer_Agency_Literature/AFFILIATIONS.md
 
-## Slide 43: Coding Exercise: A Label Assessment
-
-- Reproduce the four-question source comparison.
-- Trace each unsupported claim to its inferential error.
-- Explain why citation counts remain unchanged.
-- Check one result without the coding assistant.
-
-Use ten minutes to introduce the question and demonstrate the output, twenty-five minutes for the source comparison, and ten minutes for independent explanation within the existing forty-five-minute Python block. The supplied answers are synthetic. Earnings-call retrieval checks and mHealth text comparisons remain available as extensions. No grading requirements are established.
-
-Source: M5 §§5.19–5.20. ../07_Labs/AI_Evidence_and_Evaluation/README.md
-
-## Slide 44: Engagement and Commercial Value
+## Slide 42: Engagement and Commercial Value
 
 - Likes and comments measure platform responses.
 - Sales and contribution require separate outcome records.
@@ -549,7 +493,7 @@ Homophily and shared shocks can generate correlated behavior among connected use
 
 Source: M5, Section 5.8, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 45: Continued Use Leaves the Purpose Open
+## Slide 43: Continued Use Leaves the Purpose Open
 
 - A sequence can change the preference the system predicts.
 - A displayed streak can become a goal in itself.
@@ -559,7 +503,7 @@ Content-sequence and logged-streak experiments concern specified behavioral outc
 
 Source: ../01_Resources/49_Online_Engagement_and_Agency/README.md
 
-## Slide 46: Classify the Claim Before Coding the Text
+## Slide 44: Classify the Claim Before Coding the Text
 
 - Separate a mechanism, deployed feature, citation, and harmful outcome.
 - Retain source role, chronology, and the population represented.
@@ -569,37 +513,7 @@ The company method report explicitly cites streak research (Freeman et al., 2023
 
 Source: ../01_Resources/49_Online_Engagement_and_Agency/README.md
 
-## Slide 47: Authenticity of Reviews and Endorsements
-
-- A generated product description and a claimed customer review serve different roles.
-- A fabricated experience misrepresents the source of the evidence.
-- Keep sponsored relationships and substantive editing traceable.
-
-The FTC review rule addresses business conduct involving fake or false reviews. Its FAQ distinguishes mere review hosting from creation, purchase, and dissemination of testimonials, with provision-specific conditions.
-
-Source: FTC Consumer Reviews and Testimonials Rule Q&A. https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers
-
-## Slide 48: Mechanism Evidence Can Justify an Inquiry
-
-- Preserve source role, timing, exact wording, and contrary passages.
-- Use cost-recovery statements to identify the records an inquiry needs.
-- Distinguish a credible mechanism from an estimated historical bill effect.
-
-Most selected utility-call material concerns 2026, after the study’s 2020–2025 period. The study also discusses cost recovery and reports some positive residential spillovers. These facts constrain a claim of contradiction. Contextual coding can support inquiry into commitments, canceled projects, tariff cases, and customer classes without establishing the magnitude of pass-through. The evidence for requesting records differs from the evidence for assigning liability. M5 §§5.27–5.28.
-
-Source: ../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md
-
-## Slide 49: From a Call Excerpt to a Cost Claim
-
-- Preserve the speaker, date, exact passage, and surrounding conditions.
-- Separate the passage, its code, and the substantive inference.
-- A financing mechanism needs a further link to realized household costs.
-
-Use one of the boxed utility-call excerpts in M5 Section 5.27. Identify whether the passage concerns a rate base, regulatory approval, or a customer-specific tariff. Retain counterevidence and coding disagreements. Later disclosures can motivate scrutiny of a cost mechanism while leaving the earlier panel treatment effect unresolved. A valid source identifier does not decide what the passage entails.
-
-Source: M5, Sections 5.27 and 5.30. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md; M9, Section 9.85, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md; original teaching example: ../03_Data_and_Code/Evidence_Governance/README.md
-
-## Slide 50: Text-Analysis Discussion
+## Slide 45: Text-Analysis Discussion
 
 - Which label disagreement would change the service decision?
 - How does the expected queue change when prevalence falls?

@@ -1,6 +1,6 @@
 # M3. Regression, Interpretation, and Marketing Decisions
 
-A retailer observes that stores with larger advertising budgets sell more and wants to know whether another dollar of advertising would be profitable. The observed relationship combines the response to advertising with differences in store size, local demand, seasonality, and the firm's reasons for choosing the budget. Regression summarizes conditional relationships, allowing the manager to compare stores with similar measured characteristics. Whether that comparison answers the investment question depends on the variation identifying it and the remaining reasons advertising budgets differ.
+A retailer observes that stores with larger advertising budgets sell more and asks whether another dollar of advertising would be profitable. Advertising may increase demand, while high expected demand may also lead the firm to spend more. Store size and seasonality further affect both spending and sales. Regression compares stores conditional on measured characteristics. Its value for the investment decision depends on whether the remaining variation in spending isolates the response to advertising.
 
 ## 3.1 A Conditional Mean and a Regression Line
 
@@ -44,7 +44,7 @@ The extra term has a substantive interpretation. If larger stores sell more, so 
 
 ## 3.3 Case Study: Attractive Markets and Apparent Competitive Benefits
 
-A study of entry and competition among hamburger chains in Canada [(Igami and Yang, 2016)](https://doi.org/10.3982/QE478) motivates a general identification problem: attractive markets can support both more competitors and better outcomes for a focal firm. A positive relationship between rival presence and performance can therefore coexist with a negative competitive effect.
+Entry and competition among hamburger chains illustrate a general identification problem: attractive markets can support both more competitors and better outcomes for a focal firm. A positive relationship between rival presence and performance can therefore coexist with a negative competitive effect.
 
 Within low-demand markets, suppose stores facing one, two, and three rivals have sales of 9, 8, and 7 units. Within high-demand markets, stores facing four, five, and six rivals have sales of 16, 15, and 14 units. Within each demand group, one additional rival is associated with one unit less sales. Across the six observations, the pooled slope is approximately $+1.57$: high-demand markets have more rivals and higher sales.
 
@@ -857,8 +857,8 @@ if __name__ == "__main__":
 
 ## 3.22 Unbiased Estimation and the Consequences of Error
 
-A regulator considering an inquiry needs evidence of harm and a reason for acting. Unbiasedness, $E[\widehat\theta]=\theta$, describes an estimator's repeated-sampling expectation under a model. Unbiased estimators can have different variances, and decision rules using the same estimate can impose different losses.
+A regulator considering an inquiry needs evidence of harm and a reason to act. Unbiasedness, $E[\widehat\theta]=\theta$, concerns an estimator's repeated-sampling expectation under a model. Unbiased estimators can differ in variance, and decisions using the same estimate can impose different losses.
 
-With a null of no specified harm, a Type I error flags harm under that null; a Type II error misses a specified harmful alternative. Significance controls the first probability under the testing assumptions. It does not value either error's severity, duration, or distribution. Raising the evidentiary threshold can prevent mistaken intervention while leaving more harmful cases unaddressed.
+Under a null of no specified harm, a Type I error flags harm incorrectly; a Type II error misses a specified harmful alternative. Significance controls the first probability under the testing assumptions. Error severity, duration, and distribution require separate judgments. A higher threshold can prevent mistaken intervention while leaving harmful cases unaddressed.
 
-Decision-focused econometrics evaluates the mapping from evidence to action through losses in relevant states ([Manski, 2021](https://doi.org/10.3982/ECTA17985)). In §6.44, changing error costs changes the preferred threshold while the signal distributions remain fixed. Defending the rule requires explaining whose errors it seeks to avoid.
+Decision-focused econometrics evaluates actions through losses in relevant states ([Manski, 2021](https://doi.org/10.3982/ECTA17985)). In §6.44, changing error costs changes the preferred threshold with the signals fixed. Justifying the rule requires explaining whose errors it seeks to avoid.

@@ -7,6 +7,14 @@
 \begin{frame}
 \titlepage
 \end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/observation_net.png}};
+\end{tikzpicture}
+\note{The recorded sample depends on the collection process. The analogy concerns selection, not the numerical size of any bias.
+
+Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
+\end{frame}
 \begin{frame}{A Customer-Activity Decision}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -61,6 +69,25 @@ M2, Section 2.10, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mo
 
 M2, Section 2.14, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md}}
 \end{frame}
+\begin{frame}{Zero and Missing Describe Different States}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S02_states.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small The observation process determines whether a zero is defensible.\par}
+\note{A missing record supports a zero only when the recording system covers the relevant period and would record the event. Failed collection and genuine inactivity can otherwise become indistinguishable. Preserve observation flags before aggregation.
+
+Marketing Analytics Lecture Notes, corresponding module.}
+\end{frame}
 \begin{frame}{Repeated Totals}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -86,22 +113,6 @@ M1, Section 1.8, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mod
 \note{Timestamp and meal identifiers are absent from the selected equality fields in the mHealth assessment. Dropping all equal records would impose a particular event definition. Preserve source values and add explicit flags.
 
 M1, Section 1.8.3, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
-\end{frame}
-\begin{frame}[fragile]{A Fixed Customer Denominator}
-\usebeamercolor[fg]{normal text}
-\noindent Synthetic counts follow all four eligible customers.
-\begin{lstlisting}
-days = {'A': 20, 'B': 10, 'C': 0, 'D': 0}
-fixed = sum(days.values()) / (4 * 30)
-active = [x for x in days.values() if x > 0]
-conditional = sum(active) / (len(active) * 30)
-assert round(fixed, 4) == 0.25
-assert round(conditional, 4) == 0.50
-\end{lstlisting}
-{\small The fixed-roster rate is 25\%. The active-user rate is 50\%.\par}
-\note{Suppose the same observed days are divided first by 120 potential customer-days and then by 60. The smaller denominator doubles the measured rate without changing recorded activity.
-
-M2, Section 2.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md}}
 \end{frame}
 \begin{frame}{Cohorts and Customer Age}
 \usebeamercolor[fg]{normal text}
@@ -205,26 +216,13 @@ Evidence or Rule & Count & Denominator \\
 Accepted unique events & 4 & 8 raw rows \\
 Recorded cancellations & 1 & 4 subscriptions \\
 Requests counted as completion & 2 & 4 subscriptions \\
-Request needing review & r1 & 2 valid requests \\
+Request needing review & 1 & 2 valid requests \\
 \bottomrule
 \end{tabular}}
 \par\medskip
 Synthetic January 31 report: the definition changes 25\% to 50\%.
 \vfill
 \note{The four omitted rows are one extra duplicate, one missing timestamp, one confirmation after the cutoff, and one confirmation before its request. The accepted cancellation belongs to s2. Request r1 for s1 remains unresolved in the available evidence. The active observation for s3 is dated; s4 is unknown. Absence of accepted evidence does not establish failure outside the file.
-
-M1 §1.16 and M2 §2.25. \url{../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md}}
-\end{frame}
-\begin{frame}[fragile]{Preserve the Reason for Review}
-\usebeamercolor[fg]{normal text}
-\noindent From accepted requests and confirmations at the same cutoff:
-\begin{lstlisting}
-completed = {event["request_id"] for event in confirmations}
-queue = sorted(set(requests) - completed)
-assert queue == ["r1"]
-\end{lstlisting}
-{\small Compare the queue with raw records and every exclusion reason.\par}
-\note{This short snippet follows validation in the complete assess\_cancellations.py program. Run the full example from its folder README. Moving the cutoff to February 2 admits the later confirmation and clears the queue. Keep the original report tied to its original cutoff. The query finds absent confirmations in the supplied records, with no general completeness assumption.
 
 M1 §1.16 and M2 §2.25. \url{../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md}}
 \end{frame}
@@ -254,19 +252,6 @@ M2, Section 2.19, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mo
 \note{Start with the call table and aggregate match occurrences before joining. The conditional rate among retrieved documents overstates the overall language frequency when presented without its selected denominator.
 
 M2, Section 2.19, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md}}
-\end{frame}
-\begin{frame}{Coding Exercise: A Data Assessment}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Construct a roster-first activity or call table.
-\item Separate observed zeros, missing text, and unmatched keys.
-\item Reconcile the full and match-selected call denominators.
-\end{slidebullets}
-\vfill
-\note{Run assessment.py in ../03\_Data\_and\_Code/Earnings\_Calls. Verify 112/2,325 and 112/445; explain why Winmark has an unknown rate and observed no-match firms have zero rates. The customer aggregation exercise supplies a second application of the same roster-first principle.
-
-M2, Section 2.10, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md}}
 \end{frame}
 \begin{frame}{AI Review of a Parser}
 \usebeamercolor[fg]{normal text}
@@ -307,6 +292,79 @@ M2, Section 2.2, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mod
 
 ETHICS\_AND\_REGULATION.md, M2.}
 \end{frame}
+\begin{frame}{A Cancellation Rate with an Honest Denominator}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A subscription manager wants to report successful cancellation. The file contains requests, completed actions, pending requests, and accounts whose observation window is incomplete.
+\item Which accounts belong in the cancellation-rate denominator, and which outcomes remain unknown?
+\item Discuss in a small group and give one reason for your initial judgment.
+\end{slidebullets}
+\vfill
+\note{A subscription manager wants to report successful cancellation. The file contains requests, completed actions, pending requests, and accounts whose observation window is incomplete.
+
+\href{activities/S02.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md}{M2 lecture notes}}
+\end{frame}
+\begin{frame}{Evidence for the Comparison}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A request date differs from a completed cancellation date.
+\item Pending status is observed uncertainty.
+\item An incomplete window supplies no completed outcome.
+\end{slidebullets}
+\vfill
+\note{Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+
+\href{activities/S02.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md}{M2 lecture notes}}
+\end{frame}
+\begin{frame}{A Defensible Group Response}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Define the event and eligible starting population.
+\item Specify how pending and incomplete cases enter the report.
+\item Write a claim supported by the proposed rate.
+\end{slidebullets}
+\vfill
+\note{Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+\href{activities/S02.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md}{M2 lecture notes}}
+\end{frame}
+\begin{frame}{The Strongest Challenge}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item What happens if pending requests are dropped?
+\item Could processing delays differ by customer group?
+\item Which additional record would resolve the ambiguity?
+\end{slidebullets}
+\vfill
+\note{Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+\href{activities/S02.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md}{M2 lecture notes}}
+\end{frame}
+\begin{frame}{Reasons for the Revised Decision}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Keep the request roster and observation window explicit.
+\item Report unresolved cases alongside completed outcomes.
+\item A completion rate alone leaves the burden of delay unresolved.
+\end{slidebullets}
+\vfill
+\note{The denominator determines whose experience counts. Pending requests require follow-up or a clearly defined observation horizon. The report should separate operational completion from customers’ time, continued payments, and ability to leave.
+
+\href{activities/S02.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md}{M2 lecture notes}}
+\end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/archive_windows.png}};
+\end{tikzpicture}
+\note{Access determines who can inspect a record and challenge the public claim based on it.
+
+Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
+\end{frame}
 \begin{frame}{Application Activity and Customer Needs}
 \usebeamercolor[fg]{normal text}
 \centering
@@ -326,7 +384,7 @@ ETHICS\_AND\_REGULATION.md, M2.}
 
 (Pereira et al., 2026); original course calculations. \url{../01_Resources/38_Digital_Usage_and_Inclusion/README.md}}
 \end{frame}
-\begin{frame}{Reproduce the Published Calculation}
+\begin{frame}{A Reproducible Published Calculation}
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
@@ -371,7 +429,7 @@ M2 §2.29. \url{../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.
 
 M2, Section 2.29, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md}}
 \end{frame}
-\begin{frame}{Data Have a Production History}
+\begin{frame}{A Record Has an Institutional History}
 \usebeamercolor[fg]{normal text}
 \centering
 \begingroup
@@ -380,15 +438,15 @@ M2, Section 2.29, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mo
 \def\footnotesize{\fontsize{9}{11}\selectfont}
 \def\scriptsize{\fontsize{8}{9.5}\selectfont}
 \hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{figures/data_production.tex}
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S02_artifact.tex}
 \end{adjustbox}
 \endgroup
 \par\medskip
-{\small Collection, retention, linkage, and access serve institutional purposes.\par}
-\note{An accurate billing row can coexist with inadequate evidence about household cost incidence. Identify each decision maker and the actual access rule before attributing a motive to missing evidence. Created artifacts have histories and dependencies (Thomasson, 1999, 2014). Data acquire evidential roles through their use and movement (Leonelli, 2015; Leonelli, 2020).
+{\small Collection and release choices affect which claims can be checked.\par}
+\note{A dataset is created through definitions, instruments, and institutional decisions. A faithfully stored value can therefore be incomplete evidence for a different question. Restricted release changes who can inspect the transformation. This application of artifactual analysis concerns the record and its authority (Thomasson, 1999; Longino, 1990).
 
-M2 §§2.30–2.31. \url{../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md}}
+Marketing Analytics Lecture Notes, corresponding module.}
 \end{frame}
 \begin{frame}{The Same Public File Can Support Opposite Worlds}
 \usebeamercolor[fg]{normal text}
@@ -506,7 +564,7 @@ M2 §2.35; M9 §9.84. \url{../03_Data_and_Code/Research_Integrity/README.md}}
 
 M2 §2.35; M9 §9.84. \url{../03_Data_and_Code/Research_Integrity/README.md}}
 \end{frame}
-\begin{frame}{Preserve the Record and the Correction}
+\begin{frame}{Records and Corrections}
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
@@ -518,6 +576,58 @@ M2 §2.35; M9 §9.84. \url{../03_Data_and_Code/Research_Integrity/README.md}}
 \note{The original program creates a fictional decision, rejects an overwrite through exclusive file creation, and retains a superseding decision. This demonstrates preservation within that function. Deployment permissions are needed to prevent other writers from bypassing it. An accepted decision is an institutional artifact whose existence does not establish the truth of its contents.
 
 M2, Section 2.36. \url{../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md;} M9, Section 9.85, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md;} original teaching example: \url{../03_Data_and_Code/Evidence_Governance/README.md}}
+\end{frame}
+\begin{frame}{The Event and the Recording Date}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item An action can precede its recorded timestamp.
+\item Delayed recording can move activity across periods.
+\item Align the measurement window with the decision.
+\end{slidebullets}
+\vfill
+\note{A cancellation request, its processing time, and the end of billing are different events. Selecting the convenient timestamp can change measured retention and the customer’s apparent behavior. Define the event before calculating a duration.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md}{M2 lecture notes}}
+\end{frame}
+\begin{frame}{A Valid Field Can Represent the Wrong Object}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A complete value can still measure the wrong outcome.
+\item Household bills depend on charges and consumption.
+\item Utility-average prices answer a different question.
+\end{slidebullets}
+\vfill
+\note{Schema validity confirms a data format. Construct validity concerns whether the measured object supports the substantive claim. An average price across a utility’s customers does not, by itself, bound a household’s total obligation or its distribution.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md}{M2 lecture notes}}
+\end{frame}
+\begin{frame}{Responsibility for a Definition}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Identify who chose the recording rule.
+\item Examine whose costs remain unrecorded.
+\item Specify a feasible correction or supplementary record.
+\end{slidebullets}
+\vfill
+\note{Definitions can serve operational purposes and still provide incomplete evidence for public claims. Responsibility concerns the decision to use a particular record for a particular inference, as well as the original collection choice.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md}{M2 lecture notes}}
+\end{frame}
+\begin{frame}{An Unknown State Remains Informative}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Preserve unresolved status separately from success and failure.
+\item Report how many eligible records remain unresolved.
+\item Ask whether resolution differs across customer groups.
+\end{slidebullets}
+\vfill
+\note{Combining unresolved cases with successes mechanically improves a completion rate. Removing them can instead select a more favorable sample. The uncertainty belongs in the reported comparison until the missing state is resolved.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md}{M2 lecture notes}}
 \end{frame}
 \begin{frame}{Measurement Discussion}
 \usebeamercolor[fg]{normal text}

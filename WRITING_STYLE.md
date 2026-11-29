@@ -74,6 +74,12 @@ Choose figures that reveal a mechanism, pattern, or tradeoff that benefits from 
 
 Slides state the decision, comparison, and result concisely; presenter notes develop the reasoning and consequential conditions. Preserve readable type and open space. Rebuild Markdown companions and PDFs from their maintained sources, then inspect changed pages and neighboring page breaks.
 
+Each meeting uses 40–50 slides, including its cover and artwork, within 170 minutes. Develop the conceptual argument in the projected material. Keep complete programs, derivations, and extended comparisons in the linked notes and code. A diagram should expose a consequential relationship, such as a competing explanation, a change in the eligible population, or a conflict between commercial and customer outcomes.
+
+Place a substantive discussion or in-class activity near the middle of every meeting. Give students a decision, enough evidence to reason about it, a concrete task, and a comparison that could change their answer. Allow time for individual judgment, discussion, and a reasoned response. Activities are learning opportunities; they do not establish grading requirements.
+
+Use original Chinese ink-and-color illustrations throughout the decks, with distinct scenes for distinct ideas. Preserve the parchment background, Illinois palette, brush variation, dry-brush breaks, restrained washes, and open space. Keep analytical figures editable in TikZ. Artwork provides an analogy; numerical and causal claims need their own evidence.
+
 ## Maintained Sources
 
 Edit lecture prose in `06_Lecture_Notes/modules/` and slide content in `05_Slides/source/sessions.json`. Keep examples and their documentation in `03_Data_and_Code`, guided practice in `07_Labs`, and the syllabus in `02_Syllabus`. Original resource annotations follow this guide. Readings, downloaded repositories, licenses, and quotations retain their source wording.

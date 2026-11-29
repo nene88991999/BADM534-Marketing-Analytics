@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=2.8cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (estimate) at (0,0) {Uncertain estimate};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (claim) at (3.5,0) {Categorical reassurance};
+\node[concept] (coverage) at (7,0) {Institutional publicity};
+\node[concept] (decision) at (10.5,0) {Household or policy decision};
+\node[concept] (correction) at (7,-1.8) {Public qualification and correction};
+\draw[link] (estimate) -- (claim);
+\draw[link] (claim) -- (coverage);
+\draw[link] (coverage) -- (decision);
+\draw[link] (correction) -- (coverage);
+\end{tikzpicture}

@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=2.8cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (catalog) at (0,0) {Catalog};
+\node[concept] (eligible) at (3.5,0) {Available and permitted};
+\node[concept] (goal) at (7,0) {Consistent with the goal};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (rank) at (10.5,0) {Ranked list};
+\node[concept] (missing) at (5.2,-1.8) {Excluded options remain invisible};
+\draw[link] (catalog) -- (eligible);
+\draw[link] (eligible) -- (goal);
+\draw[link] (goal) -- (rank);
+\draw[link] (eligible) -- (missing);
+\end{tikzpicture}

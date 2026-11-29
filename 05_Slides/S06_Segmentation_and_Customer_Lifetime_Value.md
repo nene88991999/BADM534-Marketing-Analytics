@@ -15,23 +15,40 @@ Session 06. M4. 170 minutes.
 
 ## Related Materials
 
-- [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
-- [Runnable small examples](../03_Data_and_Code/Lecture_Examples/session_examples.py)
-- [mHealth segments](../03_Data_and_Code/mHealth/recurring_examples/m04.py)
-- [Subscription cohort examples](../03_Data_and_Code/GenAI_Demand/README.md)
-- [Ethics and regulation](../06_Lecture_Notes/ETHICS_AND_REGULATION.md)
-- [Consumer Agency Literature and Clustering](../03_Data_and_Code/Consumer_Agency_Literature/README.md)
-- [Clustering Optimization and Sources](../01_Resources/23_Clustering_Optimization/README.md)
-- [Optional Clustering Practice](../07_Labs/Clustering_Optimization/README.md)
-- [Digital Usage and Customer Access](../03_Data_and_Code/Digital_Usage/README.md)
-- [Released Data and Method Correspondence](../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md)
+- [M4. Product Preferences, Customer Segments, and Lifetime Value](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
+- [Heterogeneity and Consumer Protection](../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md)
 - [Subscription Fees and the Next Purchase](../03_Data_and_Code/Sunk_Cost_Salience/README.md)
+- [Clustering Optimization and Customer Segments](../03_Data_and_Code/Clustering_Optimization/README.md)
+
+[Midpoint activity: A Reminder About a Fee Already Paid](activities/S06.md)
+
+## Meeting Rhythm
+
+| Elapsed Minutes | Slides | Focus |
+| --- | --- | --- |
+| 0–20 | 1–7 | Decision and conceptual comparison |
+| 20–55 | 8–16 | Mechanism and evidence |
+| 55–75 | 17–21 | Interpretation and competing explanations |
+| 75–100 | 22–26 | A Reminder About a Fee Already Paid |
+| 100–110 | 27–27 | Break |
+| 110–140 | 28–36 | Application and substantive consequences |
+| 140–170 | 37–45 | Justification, challenge, and decision |
 
 ## Slide 1: Segmentation and Customer Lifetime Value
 
 Marketing Analytics. By Nathan Yang.
 
-## Slide 2: A Retention-Support Decision
+## Slide 2: Useful Groups and Individual Differences
+
+![A gardener observes several groves under different soil and sunlight.](assets/distinct_groves.png)
+
+A gardener observes several groves under different soil and sunlight.
+
+Grouping can inform a decision while leaving meaningful differences within each group.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
+
+## Slide 3: A Retention-Support Decision
 
 - A service team can support only some customers.
 - High baseline value and responsiveness to support are separate quantities.
@@ -41,7 +58,7 @@ A segment with high predicted value may have little incremental response to outr
 
 Source: M4, Section 4.9, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 3: Customer Features at a Common Date
+## Slide 4: Customer Features at a Common Date
 
 - Recency is time since the last eligible event.
 - Frequency counts events in a fixed window.
@@ -51,7 +68,7 @@ Customers with unequal exposure histories can appear different because of observ
 
 Source: M4, Section 4.5, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 4: K-Means and Similarity
+## Slide 5: K-Means and Similarity
 
 Choose $K$ centers for transformed customer features $z_i$.
 
@@ -65,7 +82,7 @@ K-means minimizes within-cluster squared Euclidean distance. A standardized feat
 
 Source: M4, Section 4.5, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 5: Units Change the Nearest Customer
+## Slide 6: Units Change the Nearest Customer
 
 Synthetic customers have unchanged spending and frequency records.
 
@@ -77,7 +94,7 @@ Compare A=(100,1), B=(110,9), and C=(200,1), then change only the unit used to e
 
 Source: M4, Section 4.5, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 6: Evaluating a Segmentation
+## Slide 7: Evaluating a Segmentation
 
 - Inspect segment size, profile, and actionable differences.
 - Compare stability across seeds, samples, and periods.
@@ -87,7 +104,7 @@ Within-cluster dispersion declines as K rises. A high-spending cluster will have
 
 Source: M4, Section 4.6, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 7: Similarity of Positive Mechanisms
+## Slide 8: Similarity of Positive Mechanisms
 
 For each paper, collect the mechanisms coded as present in a set $A_i$.
 
@@ -101,7 +118,7 @@ Compare 48 retrieved papers with potential dual use or a reported choice concern
 
 Source: ../03_Data_and_Code/Consumer_Agency_Literature/README.md
 
-## Slide 8: Social Influence is the Largest Cluster
+## Slide 9: Social Influence is the Largest Cluster
 
 48 retrieved potential-risk reviews. Four clusters selected from K=2 through K=8.
 
@@ -110,25 +127,6 @@ Source: ../03_Data_and_Code/Consumer_Agency_Literature/README.md
 [Editable TikZ](../06_Lecture_Notes/figures/M04_agency_clusters.tex)
 
 The largest cluster contains 39.6% of the sample. Emotion/identity is the most common overlapping feature at 21 of 48, so feature and cluster rankings differ. Almost all papers in this analysis are coded for inferred dual use. Counts do not measure market prevalence or author intent.
-
-Source: ../03_Data_and_Code/Consumer_Agency_Literature/README.md
-
-## Slide 9: Reproduce the Mechanism Grouping
-
-Run from the Consumer_Agency_Literature folder after installing its requirements.
-
-```python
-import pandas as pd
-from cluster import FEATURES, select_sample, partition
-df = pd.read_csv("coded_papers.csv")
-sample = select_sample(df, "downloaded_risk")
-labels, distances = partition(sample[FEATURES].to_numpy(), 4)
-assert len(sample) == 48
-```
-
-The complete script compares K values, exports profiles, and refits sensitivity samples.
-
-The short snippet reproduces the selected four-cluster partition. The full cluster.py program in M4 Section 4.17 selects K using silhouette scores and checks aggregate counts. Stable paper identifiers preserve traceability to original summaries.
 
 Source: ../03_Data_and_Code/Consumer_Agency_Literature/README.md
 
@@ -168,7 +166,51 @@ Later absence contributes zero observed days for eligible users. The figures des
 
 Source: M4, Section 4.11, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 13: Lifetime Value and Payment Timing
+## Slide 13: A Gap and a Cancellation Have Different Meanings
+
+Inactivity can precede either return or confirmed exit.
+
+**Figure description:** A period without observed activity branches into later activity and confirmed cancellation. The two outcomes remain distinct.
+
+[Editable TikZ](figures/S06_retention.tex)
+
+Logging gaps in mHealth describe recorded participation. A contractual cancellation is an explicit event. Selecting one definition changes the retention curve, the forecast target, and the meaning of lifetime value.
+
+Source: Marketing Analytics Lecture Notes, corresponding module.
+
+## Slide 14: Cancellation and a Logging Gap
+
+- A subscription may record cancellation directly.
+- A 30-day logging gap is an operational activity event.
+- Observation can end before a defined event occurs.
+
+Right censoring preserves the distinction between no observed event by the end of follow-up and an event at the last observation. A logging gap is not proof of permanent departure or paid cancellation.
+
+Source: M4, Section 4.13, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
+
+## Slide 15: The Event Definition Changes Survival
+
+mHealth time-to-gap analysis uses a stated gap definition and observation horizon.
+
+**Figure description:** Survival tracks time until a defined logging gap. The risk set and right censoring determine which histories contribute at each time.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M04_logging_survival.tex)
+
+Changing the gap length changes the event being measured. Survival of recorded activity should remain separate from contractual renewal in financial calculations.
+
+Source: M4, Section 4.13, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
+
+## Slide 16: Endpoint and Continuous Retention
+
+- Endpoint retention allows customers to leave and return.
+- Continuous retention requires uninterrupted presence.
+- Acquisition can include first entry, return, or switching.
+
+A starting-provider cohort is fixed at the initial period. The same-provider, other-provider-only, and no-paid-provider states distinguish platform retention from category participation. Multiple providers require explicit overlap handling.
+
+Source: M4, Section 4.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
+
+## Slide 17: Lifetime Value and Payment Timing
 
 Value future contribution conditional on remaining active.
 
@@ -182,7 +224,7 @@ The acquisition cost a occurs at time zero. This convention excludes immediate c
 
 Source: M4, Section 4.7, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 14: A Stationary Subscription
+## Slide 18: A Stationary Subscription
 
 Suppose monthly retention is $r$ and monthly contribution is $m$.
 
@@ -196,7 +238,7 @@ The formula assumes constant retention and conditional margin and an infinite ho
 
 Source: M4, Section 4.7, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 15: Retention Has Nonlinear Value
+## Slide 19: Retention Has Nonlinear Value
 
 Synthetic stationary model. Monthly margin, discounting, and acquisition cost stay fixed.
 
@@ -208,25 +250,7 @@ The high-retention region places more weight on distant contributions. Uncertain
 
 Source: M4, Section 4.7, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 16: A Finite-Sum Check
-
-Compare the closed form with 2,000 future monthly payments.
-
-```python
-m, r, d, a = 60, 0.8, 0.01, 50
-closed = m * r / (1 + d - r) - a
-finite = sum(m * r**t / (1+d)**t
-             for t in range(1, 2001)) - a
-assert abs(closed - finite) < 1e-8
-```
-
-Both calculations give approximately 178.57 dollars.
-
-Matching the two expressions checks the payment convention and arithmetic. It does not establish constant retention as a valid model of a real relationship.
-
-Source: M4, Section 4.7, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
-
-## Slide 17: The Fee is Paid Under Either Choice
+## Slide 20: The Fee is Paid Under Either Choice
 
 A member deciding whether to buy again compares current benefits with the net price.
 
@@ -240,7 +264,7 @@ Here v is current purchase value, p is the price after membership benefits, and 
 
 Source: M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf
 
-## Slide 18: More Spending Can Reduce Current Customer Value
+## Slide 21: More Spending Can Reduce Current Customer Value
 
 | Outcome | Prospective Value | Fee Salience |
 | --- | --- | --- |
@@ -256,49 +280,67 @@ Four groups contain 25 customers each, with current values of USD 18, 22, 28, an
 
 Source: M4 §4.15 and M9 §9.7.2. ../03_Data_and_Code/Sunk_Cost_Salience/README.md
 
-## Slide 19: Cancellation and a Logging Gap
+## Slide 22: A Reminder About a Fee Already Paid
 
-- A subscription may record cancellation directly.
-- A 30-day logging gap is an operational activity event.
-- Observation can end before a defined event occurs.
+- A subscription retailer proposes reminding members of a prepaid fee to increase purchases. The reminder can make past expenditure salient even when the next purchase provides little current value.
+- Ought the firm send this reminder? Compare it with a message about current benefits.
+- Discuss in a small group and give one reason for your initial judgment.
 
-Right censoring preserves the distinction between no observed event by the end of follow-up and an event at the last observation. A logging gap is not proof of permanent departure or paid cancellation.
+A subscription retailer proposes reminding members of a prepaid fee to increase purchases. The reminder can make past expenditure salient even when the next purchase provides little current value.
 
-Source: M4, Section 4.13, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
+Source: [Midpoint activity](activities/S06.md). [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
 
-## Slide 20: The Event Definition Changes Survival
+## Slide 23: Evidence for the Comparison
 
-mHealth time-to-gap analysis uses a stated gap definition and observation horizon.
+- The fee is already paid under either current choice.
+- The next purchase has its own benefits and costs.
+- Retained revenue does not identify the customer’s reason to buy.
 
-**Figure description:** Survival tracks time until a defined logging gap. The risk set and right censoring determine which histories contribute at each time.
+Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
 
-[Editable TikZ](../06_Lecture_Notes/figures/M04_logging_survival.tex)
+Source: [Midpoint activity](activities/S06.md). [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
 
-Changing the gap length changes the event being measured. Survival of recorded activity should remain separate from contractual renewal in financial calculations.
+## Slide 24: A Defensible Group Response
 
-Source: M4, Section 4.13, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
+- State a principle permitting the proposed reminder.
+- Describe the member’s strongest reasonable objection.
+- Design a feasible alternative communication.
 
-## Slide 21: Endpoint and Continuous Retention
+Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
 
-- Endpoint retention allows customers to leave and return.
-- Continuous retention requires uninterrupted presence.
-- Acquisition can include first entry, return, or switching.
+Source: [Midpoint activity](activities/S06.md). [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
 
-A starting-provider cohort is fixed at the initial period. The same-provider, other-provider-only, and no-paid-provider states distinguish platform retention from category participation. Multiple providers require explicit overlap handling.
+## Slide 25: The Strongest Challenge
 
-Source: M4, Section 4.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
+- Would the message help evaluate prospective benefits?
+- Could the same commercial gain arise through pressure to recover a sunk cost?
+- Which evidence would distinguish those mechanisms?
 
-## Slide 22: Coding Exercise: Segments and Value
+Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
 
-- Fit feature scaling and segments on an earlier period.
-- Describe a later period without refitting the groups.
-- Vary assumed paid retention in a separate CLV calculation.
+Source: [Midpoint activity](activities/S06.md). [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
 
-The small CLV calculation is session_examples.py in the Lecture Examples folder S06. The real mHealth m04.py example and GenAI cohort program keep behavioral measurements separate from imposed financial inputs.
+## Slide 26: Reasons for the Revised Decision
 
-Source: M4, Section 4.11, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
+- Separate prospective benefits from the sunk payment.
+- Explain the purpose and wording of the communication.
+- A useful alternative informs the present choice and preserves refusal.
 
-## Slide 23: Cluster Mass Changes the Update
+The philosophical objection concerns the means used to influence a current choice. A reminder that clarifies available benefits differs from a message designed to make an irrecoverable payment dictate further spending. Evaluate the particular message and its evidence rather than inferring harm from every reminder.
+
+Source: [Midpoint activity](activities/S06.md). [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
+
+## Slide 27: A Payment Already Made
+
+![A traveler with a prepaid ferry token considers a boat and an open path to another destination.](assets/prepaid_ferry.png)
+
+A traveler with a prepaid ferry token considers a boat and an open path to another destination.
+
+A sunk payment is common to the current alternatives. Its salience can alter behavior without increasing the value of the next purchase.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
+
+## Slide 28: Cluster Mass Changes the Update
 
 Earlier count 10, mean 2; current count 2, mean 7. Weight each batch by one-half.
 
@@ -312,7 +354,7 @@ In the synthetic scalar example, weighted mass determines how much each batch co
 
 Source: M4, Section 4.18. ../03_Data_and_Code/Clustering_Optimization/README.md https://arxiv.org/abs/2611.09501v1
 
-## Slide 24: Final Centers Can Change Customer Labels
+## Slide 29: Final Centers Can Change Customer Labels
 
 Recompute assignments before forming segment profiles.
 
@@ -324,7 +366,7 @@ Saved labels can reflect earlier center locations. The constructed comparison ho
 
 Source: M4, Section 4.19. ../03_Data_and_Code/Clustering_Optimization/README.md
 
-## Slide 25: Lower Error Has a Computational Cost
+## Slide 30: Lower Error Has a Computational Cost
 
 Common data, initial centers, and final scorer; method-specific budget caps.
 
@@ -336,7 +378,7 @@ The reference run uses 50,000 training and 10,000 test vectors, 32 coordinates, 
 
 Source: M4, Section 4.20. ../03_Data_and_Code/Clustering_Optimization/README.md
 
-## Slide 26: From Numerical Groups to Marketing Actions
+## Slide 31: From Numerical Groups to Marketing Actions
 
 - Check final labels, feature scale, and stability across initializations.
 - Compare the time needed for fitting and final assignments.
@@ -346,7 +388,7 @@ At cap 2, the median e-means saved-label discrepancy is 9.408% of 50,000 valid t
 
 Source: ../03_Data_and_Code/Clustering_Optimization/README.md
 
-## Slide 27: Retention and Effective Cancellation
+## Slide 32: Retention and Effective Cancellation
 
 - High paid retention can reflect satisfaction or difficulty leaving.
 - Measure cancellation completion and unwanted subsequent charges.
@@ -356,7 +398,7 @@ A customer who prefers cancellation can remain subscribed because of friction. T
 
 Source: M8, Section 8.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md
 
-## Slide 28: Geographic Usage Groups
+## Slide 33: Geographic Usage Groups
 
 Raw and standardized distances produce different geographic groups.
 
@@ -368,7 +410,7 @@ The three groups are a fixed descriptive example. Thirty random starts and four 
 
 Source: (Pereira et al., 2026); original course calculations. ../01_Resources/38_Digital_Usage_and_Inclusion/README.md
 
-## Slide 29: Stable Groups Still Need Outcome Validation
+## Slide 34: Stable Groups Still Need Outcome Validation
 
 - Raw versus standardized partitions: adjusted Rand index 0.805.
 - Tested seed changes leave the standardized partition unchanged.
@@ -378,7 +420,7 @@ Adjusted Rand agreement compares co-membership and is not a percentage of identi
 
 Source: (Pereira et al., 2026); original course calculations. ../01_Resources/38_Digital_Usage_and_Inclusion/README.md
 
-## Slide 30: Released Accounts and Integrated Heterogeneity
+## Slide 35: Released Accounts and Integrated Heterogeneity
 
 | Mixing Distribution | Log Likelihood | BIC |
 | --- | --- | --- |
@@ -391,7 +433,7 @@ All released rows enter. Each account contributes one coefficient and working-mo
 
 Source: M4 §4.31. ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md
 
-## Slide 31: A Fitted Response Leaves Its Mechanism Open
+## Slide 36: A Fitted Response Leaves Its Mechanism Open
 
 An imposed restriction shift is offset by the latent taste distribution.
 
@@ -403,7 +445,7 @@ The account data establish the fitted distribution. The taste-versus-restriction
 
 Source: M4 §4.31.2. ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md
 
-## Slide 32: The Hierarchical Update Pools Coefficients
+## Slide 37: The Hierarchical Update Pools Coefficients
 
 Conditional on the group mean, covariance, and error variance:
 
@@ -417,7 +459,83 @@ This is the normal coefficient update in the hierarchical regression documented 
 
 Source: M4 §4.31.4. ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md
 
-## Slide 33: Retention Discussion
+## Slide 38: Pooling Connects Individual Estimates
+
+Limited individual data give the population distribution greater influence.
+
+**Figure description:** The population distribution and individual history both enter an individual response estimate, which informs a targeted action.
+
+[Editable TikZ](figures/S06_pooling.tex)
+
+Hierarchical demand methods borrow information through a population model (Rossi et al., 2005). Pooling can reduce sampling error while shrinking unusual individual responses. Consumer-harm detection depends on the relevant subgroup, loss, and decision threshold, so report those outcomes separately from average fit.
+
+Source: Marketing Analytics Lecture Notes, corresponding module.
+
+## Slide 39: Making a Prepaid Fee Salient
+
+- A membership study recommends emphasizing the up-front fee to encourage purchases.
+- The recommendation follows evidence consistent with sunk costs.
+- The annual program also supplied real benefits and restricted early termination.
+- Membership effects were studied; the salience message was not separately randomized.
+
+The managerial recommendation appears on p. 1116 (Iyengar, Park, and Yu, 2022). The observational analysis combines difference-in-differences and generalized random forests. Roughly two-thirds of spending growth is assigned to a residual noneconomic component, which does not directly measure irrationality. Mechanism analyses examine sunk costs and positive affect. The paper also recognizes possible switching frictions and concentration. The ethical assessment targets the specific recommendation to cultivate sunk-cost pressure.
+
+Source: M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf
+
+## Slide 40: Support Judgment or Intensify Sunk-Cost Pressure?
+
+The past fee cancels from prospective value. Making it salient can still change the decision.
+
+**Figure description:** An irrecoverable fee branches into two comparisons. The upper path assesses present benefits and price; the lower path makes past expenditure a reason to spend again. The moral question concerns the means by which the firm obtains another sale.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_sunk_cost_salience.tex)
+
+The synthetic example in Session 6 raises contribution by USD 250 and lowers customer surplus by USD 250 under its imposed rule. The Kantian concern attaches to making difficulty in reconsidering commercially useful (Kant, 1785, 4:428–430). A truthful reminder can create that pressure without lying. Universalization requires an argument about a specified maxim; an undesirable response alone establishes no contradiction.
+
+Source: M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf
+
+## Slide 41: A Principle the Member Can Challenge
+
+- Maxim: emphasize an irrecoverable payment to obtain further spending through pressure to justify it.
+- Objection: the member bears unwanted expenditure for additional margin.
+- Alternative: show current prices, remaining benefits, spending totals, and a clear option to decline.
+- Chosen commitment benefits require evidence of the member’s purpose.
+
+Compare the individual reasons for rejecting each principle (Scanlon, 1998, chapter 5). The firm’s foregone margin must be connected to actual human burdens; it does not automatically outweigh the member’s complaint. Deliberately requested reminders or useful information can support a different maxim. The firm ought to support prospective judgment and avoid cultivating sunk-cost pressure. M9 §9.7.3 develops the premise and strongest reply.
+
+Source: M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf
+
+## Slide 42: Lifetime Value and Limited Support
+
+- Expected contribution can inform resource allocation.
+- Customer need supplies a separate reason for assistance.
+- State how the proposed rule handles low-value customers.
+
+A profit prediction is one reason relevant to a service decision. Withholding necessary assistance from a low-value account requires a justification addressed to the person affected. Define a service floor before optimizing discretionary spending.
+
+Source: Marketing Analytics Lecture Notes. [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
+
+## Slide 43: A Stable Segment Can Be Substantively Wrong
+
+- Stability shows persistence under a specified perturbation.
+- It does not establish the meaning of a cluster.
+- Evaluate the action chosen for the group.
+
+A stable partition can reflect scaling choices, access patterns, or recording artifacts. A useful segment should help answer a decision question under a common information set. Validate its consequences beyond the clustering objective.
+
+Source: Marketing Analytics Lecture Notes. [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
+
+## Slide 44: The Customer’s Reasons to Continue
+
+- Distinguish satisfaction, habit, and difficulty leaving.
+- Preserve an effective cancellation route.
+- Evaluate current benefit alongside retained payments.
+
+The same retained revenue can arise from different mechanisms. A renewal intervention needs evidence about the person’s present reasons and practical ability to leave, especially when it makes past expenditure salient.
+
+Source: Marketing Analytics Lecture Notes. [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
+
+## Slide 45: Retention Discussion
 
 - What action differs across the proposed segments?
 - Does a customer's absence represent churn or censoring?

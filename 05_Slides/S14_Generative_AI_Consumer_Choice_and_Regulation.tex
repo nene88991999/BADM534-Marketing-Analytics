@@ -7,6 +7,14 @@
 \begin{frame}
 \titlepage
 \end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/deliberation_courtyard.png}};
+\end{tikzpicture}
+\note{The affected person can ask why a principle should govern their treatment. Institutional authority does not replace that justification.
+
+Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
+\end{frame}
 \begin{frame}{A Subscription-Growth Decision}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -20,74 +28,6 @@
 
 M8, Section 8.13, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}}
 \end{frame}
-\begin{frame}{Public Attention and Paid Demand}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Pageviews measure attention to selected pages.
-\item Paid subscriptions measure a specific payment relationship.
-\item User, provider, and category denominators differ.
-\end{slidebullets}
-\vfill
-\note{A title change can split attention across pages. A user can hold multiple subscriptions. These measurement choices can create apparent differences in demand without the same underlying object.
-
-M8, Section 8.13, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}}
-\end{frame}
-\begin{frame}{A Fixed Starting Cohort}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M04_genai_cohorts.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Entirely synthetic subscription panel. Provider labels identify simulated options.\par}
-\note{These simulated percentages are not actual market shares or provider retention estimates. Multiple-provider behavior requires a definition that prevents incompatible categories from being added.
-
-M4, Section 4.14, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md}}
-\end{frame}
-\begin{frame}{Subscriber Stocks and New Flows}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item A subscriber stock includes past acquisition and survival.
-\item A new-subscription flow can include first purchases and returns.
-\item A price coefficient depends on the outcome and behavioral model.
-\end{slidebullets}
-\vfill
-\note{Regressing subscriber stocks on current prices can combine persistent state with current choice. A structural interpretation must match the data-generating choice process.
-
-M8, Section 8.13.2, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}}
-\end{frame}
-\begin{frame}{A Known Model is a Useful Verification Case}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M08_genai_price.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Synthetic demand exercise with a known binary-model benchmark.\par}
-\note{Recovering the benchmark checks implementation under its assumptions. It does not establish a structural interpretation for the richer simulated panel or actual market data.
-
-M8, Section 8.13.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}}
-\end{frame}
-\begin{frame}{Seller Costs and Customer Alternatives}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M08_ai_price_bounds.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Hypothetical dollars per customer, conditional on 50 sales.\par}
-\note{Delivered value is 200 dollars, buyer burden 40, and fixed cost 1,000. Unit cost falls from 20 to 10. Outside-option utility then rises from 80 to 140. Gray intervals indicate simultaneous weak participation and cost recovery. Volume and valuations are imposed; these bounds neither estimate demand nor solve a pricing equilibrium. Customers are indifferent at the ceiling.
-
-Marketing Analytics Lecture Notes, M8 §8.17.2.}
-\end{frame}
 \begin{frame}{AI Workflow Quality}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -100,20 +40,6 @@ Marketing Analytics Lecture Notes, M8 §8.17.2.}
 \note{A time comparison can favor a tool because it abandons difficult tasks or reduces quality. The outcome definition should account for completion and validity before comparing speed.
 
 M8, Section 8.6, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}}
-\end{frame}
-\begin{frame}{Review of an Exported Recommendation}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Numerical agreement: the reported value matches its calculation.
-\item Interpretation: the sample and missing values support the stated claim.
-\item Export: equations, figures, and linked evidence remain usable.
-\item Publication: the reviewed files have appropriate release rights.
-\end{slidebullets}
-\vfill
-\note{The synthetic-consumer report connects M1 Section 1.15 to M8 Section 8.25. Constant concept means leave a ranking unresolved; reversing the ranking retains zero of the reference top two. Neither calculation establishes real purchase demand. Suzuri 0.7.0 source inspection finds that wikilinks become display text, missing embeds can coexist with export success, and enabled synchronization can commit project files. These are static implementation findings; the application was not run. Reopen the actual exported file and inspect its links. A future multi-page site needs a separate navigation test.
-
-M8, Section 8.25. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md;} \url{../01_Resources/30_Research_Writing_and_Coding/SOURCE_REVIEW.md}}
 \end{frame}
 \begin{frame}{Review Time is Part of Production}
 \usebeamercolor[fg]{normal text}
@@ -133,56 +59,6 @@ M8, Section 8.25. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integr
 \note{Suppose the manual workflow requires 90 minutes to produce an analysis and 20 to review it, while the assisted workflow requires 45 and 40. Total time falls by 25 minutes. The gain depends on comparable quality in the completed outputs.
 
 M8, Section 8.6, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}}
-\end{frame}
-\begin{frame}{Hypothetical Cost of a Valid Analysis}
-\usebeamercolor[fg]{normal text}
-\vfill
-\centering
-{\small\begin{tabular}{lrr}
-\toprule
-100 Assigned Tasks & Basic & Checked \\
-\midrule
-API charges (dollars) & 10 & 20 \\
-Review + correction (minutes) & 340 & 180 \\
-Valid outputs & 80 & 95 \\
-Total cost (dollars) & 350 & 200 \\
-Dollars per valid output & 4.375 & 2.105 \\
-\bottomrule
-\end{tabular}}
-\par\medskip
-Invented inputs; analyst time costs 60 dollars per hour.
-\vfill
-\note{The numerator includes effort and charges from all assigned attempts, including failures. The valid-output denominator counts accepted final results after any allowed correction. Execution charges beyond the API are set to zero here. Greater API spending coincides with lower total cost under these inputs because analyst effort falls. This is an accounting illustration, not measured labor savings. Complete Python appears in M8 §8.26.
-
-(Li et al., 2026, §§8–9). Original course applications: \url{../01_Resources/35_Agent_Workflow_Evaluation/README.md} \url{../03_Data_and_Code/Agent_Workflows/README.md}}
-\end{frame}
-\begin{frame}{Review Expense and Undetected Decision Errors}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.72\textheight}
-\input{../06_Lecture_Notes/figures/M08_review_and_decision_cost.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Hypothetical comparison: additional review breaks even at seven dollars per error.\par}
-\note{The API charges are 0.02 and 0.05 dollars per task, with review and correction times 0.25 and 0.50 minutes at 60 dollars per hour. The assumed undetected-error probabilities are 5\% and 1\%. At a loss of ten dollars, costs are 770 and 650 dollars. These operating assumptions are separate from the published benchmark. The common conditional loss must have the same scope; if error severity differs, use a workflow-specific loss. Customer rights require separate justification. Full Python appears in M8 §8.30.
-
-Original course example. Workflow motivation: (Galiani et al., 2026). \url{../01_Resources/40_Econometric_Coding_Workflows/README.md}}
-\end{frame}
-\begin{frame}{Reuse Has a Break-Even Workload}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M08_reuse_costs.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Hypothetical equal-quality work: six setup hours, with adaptation included.\par}
-\note{Execution alone falls from two hours to 1.25, but 0.25 upkeep hours are required per use. Net savings become positive at the thirteenth use. Twenty-four uses save six hours, a 12.5\% reduction after setup and upkeep. The numbers are imposed and do not measure course development time. Run investment.py and vary upkeep or workload.
-
-Marketing Analytics Lecture Notes, M8 §8.17.1.}
 \end{frame}
 \begin{frame}{Model Updates and Unresolved Tasks}
 \usebeamercolor[fg]{normal text}
@@ -209,91 +85,6 @@ M8 §8.18.1; M7 §7.22. \url{https://zou-group.github.io/llm-claims-shelf-life/}
 \note{A fitted category describes the source protocol and selected model panel. The relevant deployment criterion depends on customer outcomes and exposure. A decline in fabricated references leaves other checks necessary, including correct details and support for an assertion. Correct references do not identify authorship.
 
 M8 §8.18.1; M2 §2.21. \url{../01_Resources/14_LLM_Evidence_and_Revalidation/README.md}}
-\end{frame}
-\begin{frame}{AI Experimentation: Evidence and Safeguards}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Causal Alignment learns from comparisons within past A/B tests.
-\item Its field result concerns clicks, with human selection and content checks.
-\item Customer benefit and informed choice require additional evidence.
-\end{slidebullets}
-\vfill
-\note{The August 2026 author version reports the randomized comparison in Sections 4–5 and screening for unsupported claims and missing information in Appendix B (Angelopoulos et al., 2026). These safeguards are material to evaluating the scope of the result.
-
-\url{https://leekevin.io/caLM.pdf}}
-\end{frame}
-\begin{frame}{Personalized Pricing: Benchmark and Incidence}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Prospective employers purchase recruiting services.
-\item The model predicts higher profit and lower total customer surplus.
-\item A majority benefits; the later field comparison uses different price policies.
-\end{slidebullets}
-\vfill
-\note{The downloaded NBER June 2021 revision is linked to the published JPE 2023 paper. The 19\% projected profit gain uses an optimized uniform benchmark. The rounded realized means in the later experiment imply about 10.1\% higher revenue than its implemented uniform policy. Customer surplus is model-derived. This is a business purchasing setting, not an emergency retail case. The cited working-paper revision is dated June 2021; the journal article appeared in 2023 (Dubé and Misra, 2021, 2023).
-
-\url{https://www.nber.org/papers/w23775}}
-\end{frame}
-\begin{frame}{Majority Gains and Aggregate Customer Losses}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M09_pricing_distribution.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Synthetic population and solved prices; dollars per eligible customer.\par}
-\note{The two imposed valuation groups have shares 0.6 and 0.4. Segmentation benefits 60\% but lowers aggregate customer surplus. Discount-only pricing improves profit and customer surplus relative to the optimal uniform benchmark in this population. Full source and exact arithmetic appear in Section 9.17.
-
-Marketing Dialectics, Sections 9.16–9.17. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Wendy's: Shared Data and Pricing Authority}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item A proposed class action was filed on November 23, 2026.
-\item The complaint alleges coordination of franchise prices using shared transaction data.
-\item Evaluate the evidence linking data capability, pricing authority, and customer outcomes.
-\end{slidebullets}
-\vfill
-\note{The initial complaint in Garcia v. The Wendy's Company and NCR Voyix Corporation, No. 8:26-cv-04886-LKG (D. Md.), alleges price fixing and unlawful information exchange. These are party allegations. Reuters reported on November 24 that neither defendant immediately responded to requests for comment. The 2022 data announcement and 2024 pricing clarification are separate sources, and the latter predates the lawsuit. Source status checked November 25; the live docket was inaccessible.
-
-Initial complaint, filed November 23, 2026; company statements and source review. \url{../01_Resources/37_Pricing_Systems_and_Competition/SOURCE_REVIEW.md}}
-\end{frame}
-\begin{frame}{Data Access and Authority over Prices}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M08_pricing_authority.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Data capability is described in company statements. Pricing authority is disputed.\par}
-\note{The diagram is conceptual. The solid data paths summarize announced capability, not a verified account of every franchise deployment. The dashed paths identify the coordination question raised by the complaint. Establish who supplies data, who receives recommendations, who can change prices, and what happens when an operator rejects a recommendation.
-
-Initial complaint, filed November 23, 2026; company statements and source review. \url{../01_Resources/37_Pricing_Systems_and_Competition/SOURCE_REVIEW.md}}
-\end{frame}
-\begin{frame}{Evidence for a Pricing Claim}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Identify separate owners, contracts, data permissions, and pricing authority.
-\item Compare recommendations, actual prices, overrides, costs, and promotions.
-\item Explain the counterfactual supporting any claimed customer overcharge.
-\end{slidebullets}
-\vfill
-\note{Similar prices or a common vendor leave the mechanism unresolved. Adoption may respond to demand or costs, and nearby firms may react to each other. The DOJ and FTC's March 2024 statement in a separate hotel-pricing case argues that nonbinding recommendations do not by themselves defeat an agreement claim. It is an agency argument, not a ruling on Wendy's. Equipment-availability records do not supply transaction prices or agreement evidence.
-
-Initial complaint, filed November 23, 2026; company statements and source review. \url{../01_Resources/37_Pricing_Systems_and_Competition/SOURCE_REVIEW.md}}
 \end{frame}
 \begin{frame}{Noumena and Practical Standing}
 \usebeamercolor[fg]{normal text}
@@ -332,48 +123,6 @@ M1 §1.20 and M9 §9.41. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialecti
 \note{A small model can answer a narrow question well. Ontological laziness occurs when ease of measurement substitutes for an argument about what matters. Place a particular inference on the spectrum and name the omitted object that changes the decision. More variables alone do not improve its adequacy. Keep empirical mechanisms, practical reasons, and Kantian limits distinct.
 
 M9 §9.42. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Measure and Claim in the Electricity Case}
-\usebeamercolor[fg]{normal text}
-\vfill
-\centering
-{\small\begin{tabular}{lr}
-\toprule
-Recorded Object & Further Question \\
-\midrule
-Revenue per MWh & Bills and affordability \\
-Operating capacity & Earlier financial exposure \\
-Developer identity & Contractual business model \\
-Average outcome & Household incidence \\
-\bottomrule
-\end{tabular}}
-\par\medskip
-Precision cannot repair a mismatch between the measure and the claim.
-\vfill
-\note{The paper explicitly measures realized revenue per MWh and explains its choice. Household bills require quantities, charges, periods, and a causal comparison; affordability adds household resources and needs. Operating entry can differ from the timing of committed costs. Developer identity requires validation before being treated as a business-model classification. Preserve the paper’s positive findings and qualifications. The criticism concerns an interpretation that exceeds these objects, without establishing a motive for the authors’ measurement choices. The complete bill arithmetic appears in M2 §2.28.1 and M6 §6.35.
-
-M9 §9.42.4. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md} \url{https://doi.org/10.1017/S0003055401003100}}
-\end{frame}
-\begin{frame}{Philosophical Objections to Reduction}
-\usebeamercolor[fg]{normal text}
-\vfill
-\centering
-{\small\begin{tabular}{lr}
-\toprule
-Argument & Question for the Analysis \\
-\midrule
-Justification & What warrants this interpretation? \\
-Ontology & Which mechanisms remain unobserved? \\
-Intentionality & What is the person accepting? \\
-Normative reasons & Which reasons deserve an answer? \\
-\bottomrule
-\end{tabular}}
-\par\medskip
-The conditions and limits of theoretical cognition require a separate argument.
-\vfill
-\note{The arguments concern the grounds of observational knowledge (Sellars, 1956), structures beyond event patterns (Bhaskar, 2007), intentionality (Husserl, 1970), and reasoning appropriate to normative domains (Scanlon, 2009). The conditions and limits of theoretical cognition supply a distinct argument (Kant, 1781/1787). These positions preserve different roles for empirical inquiry. M9 §9.43 gives the source passages and applications. Publication selection toward tractable questions is a hypothesis requiring evidence about the research process.
-
-M9 §9.43 and its primary-source links. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
 \end{frame}
 \begin{frame}{Marketing Dialectics: Examine the Premise}
 \usebeamercolor[fg]{normal text}
@@ -435,66 +184,6 @@ M9 §9.19. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
 
 Marketing Dialectics, §§9.1, 9.4. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
 \end{frame}
-\begin{frame}{Making a Prepaid Fee Salient}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item A membership study recommends emphasizing the up-front fee to encourage purchases.
-\item The recommendation follows evidence consistent with sunk costs.
-\item The annual program also supplied real benefits and restricted early termination.
-\item Membership effects were studied; the salience message was not separately randomized.
-\end{slidebullets}
-\vfill
-\note{The managerial recommendation appears on p. 1116 (Iyengar, Park, and Yu, 2022). The observational analysis combines difference-in-differences and generalized random forests. Roughly two-thirds of spending growth is assigned to a residual noneconomic component, which does not directly measure irrationality. Mechanism analyses examine sunk costs and positive affect. The paper also recognizes possible switching frictions and concentration. The ethical assessment targets the specific recommendation to cultivate sunk-cost pressure.
-
-M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md} \url{https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf}}
-\end{frame}
-\begin{frame}{Support Judgment or Intensify Sunk-Cost Pressure?}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M09_sunk_cost_salience.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small The past fee cancels from prospective value. Making it salient can still change the decision.\par}
-\note{The synthetic example in Session 6 raises contribution by USD 250 and lowers customer surplus by USD 250 under its imposed rule. The Kantian concern attaches to making difficulty in reconsidering commercially useful (Kant, 1785, 4:428–430). A truthful reminder can create that pressure without lying. Universalization requires an argument about a specified maxim; an undesirable response alone establishes no contradiction.
-
-M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md} \url{https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf}}
-\end{frame}
-\begin{frame}{A Principle the Member Can Challenge}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Maxim: emphasize an irrecoverable payment to obtain further spending through pressure to justify it.
-\item Objection: the member bears unwanted expenditure for additional margin.
-\item Alternative: show current prices, remaining benefits, spending totals, and a clear option to decline.
-\item Chosen commitment benefits require evidence of the member’s purpose.
-\end{slidebullets}
-\vfill
-\note{Compare the individual reasons for rejecting each principle (Scanlon, 1998, chapter 5). The firm’s foregone margin must be connected to actual human burdens; it does not automatically outweigh the member’s complaint. Deliberately requested reminders or useful information can support a different maxim. The firm ought to support prospective judgment and avoid cultivating sunk-cost pressure. M9 §9.7.3 develops the premise and strongest reply.
-
-M9 §§9.7.1–9.7.3; (Iyengar, Park, and Yu, 2022), p. 1116. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md} \url{https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/00222437221080163.pdf}}
-\end{frame}
-\begin{frame}{Advertising Response and Customer Reasons}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item A joint test concerns whether any advertising coefficient differs from zero.
-\item Loan take-up leaves comprehension and borrower outcomes unresolved.
-\item Examine the information, reasons, and refusal available to customers.
-\end{slidebullets}
-\vfill
-\note{The public P-Bench task describes a randomized consumer-credit advertising experiment and a joint null for 13 content coefficients. No empirical p-value is replicated in this course example. Rejecting a justified joint null would not identify every effective feature or a psychological mechanism. Kantian respect for persons asks how the firm treats customer judgment and refusal. Confucian role responsibilities concern the lender’s use of informational advantage and response to difficulty. Welfare claims require evidence beyond take-up.
-
-M9 §9.24. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
 \begin{frame}{Self-Interest Creates a Burden of Justification}
 \usebeamercolor[fg]{normal text}
 \centering
@@ -533,75 +222,7 @@ Marketing Dialectics, §9.10. \url{../06_Lecture_Notes/modules/M09_Marketing_Dia
 
 M9 §9.45. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
 \end{frame}
-\begin{frame}{Reward Learning and the Scope of Evidence}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Posting studies and reward experiments inform behavior.
-\item Behavioral records do not measure dopamine release.
-\item Habit and self-control evidence concerns specified interventions.
-\item Evaluate the feed, the user’s purpose, and unwanted continuation.
-\end{slidebullets}
-\vfill
-\note{Posting behavior responds to experimentally varied social rewards (Lindström et al., 2021). Dopamine-neuron activity is examined in a separate neuroscience setting (Schultz et al., 1997). Temporary incentives and user-selected limits are evaluated with an economic model (Allcott et al., 2022). These sources provide different evidence. None alone identifies clinical addiction caused by an infinite-scroll feature. The ethical question concerns the actual design, its consequences, and the user’s authority to stop.
-
-M9 §9.46 and its source links. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Published Mechanisms Behind Continued Use}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Similar content sequences can sustain further viewing.
-\item Uncertainty can sustain repetition while reducing entry.
-\item Reward proximity can accelerate a chosen or imposed goal.
-\end{slidebullets}
-\vfill
-\note{The sequence result depends on similarity and timing; identical content can satiate (Woolley and Sharif, 2022). Uncertain-reward findings concern experienced participants and immediate resolution, with initial entry declining in one study (Shen et al., 2019). The goal-gradient work includes an online music-rating task (Kivetz et al., 2006). These are mechanisms and boundary conditions, with no clinical diagnosis. M9 §9.71.
-
-\url{../01_Resources/49_Online_Engagement_and_Agency/README.md}}
-\end{frame}
-\begin{frame}{A Streak Can Become a Separate Goal}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item A company report explicitly cites logged-streak research.
-\item An earlier company experiment raised retention.
-\item Fewer users met daily goals; aggregate learning time rose.
-\item Evaluate the learner’s purpose and authority to pause.
-\end{slidebullets}
-\vfill
-\note{The 2023 company report cites the online 2022 version of the article published in a 2023 issue (Freeman et al., 2023; Silverman and Barasch, 2023). The historical experiment predates that article and does not establish adoption caused by it (Duolingo, 2020). The company-reported tradeoff separates retention, daily goal completion, and learning outcomes. M9 §9.72.1.
-
-\url{../01_Resources/49_Online_Engagement_and_Agency/README.md}}
-\end{frame}
-\begin{frame}{Whose Value Does Gamification Measure?}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Provider value includes completing client surveys.
-\item A game-performance proxy represents flow.
-\item Returning users define the analyzed population.
-\item Consumer purposes require their own evidence.
-\end{slidebullets}
-\vfill
-\note{The market-research app study distinguishes game activity from business-serving survey activity and includes users accessing on at least two days (Paschmann et al., 2025). Its business question is narrower than consumer welfare. Simulated reward changes differ from a randomized redesign. The ontological objection concerns extending provider-value results into a sufficient justification of treatment. M9 §9.73.
-
-\url{../01_Resources/49_Online_Engagement_and_Agency/README.md}}
-\end{frame}
-\begin{frame}{Commercial Rewards Around Continued Viewing}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item A 2019 launch rewarded extended viewing with an ad benefit or offer.
-\item The deployment record leaves academic adoption unresolved.
-\item Preserve the benefit while assessing authority to stop.
-\end{slidebullets}
-\vfill
-\note{The company launch establishes historical commercial reinforcement around binge viewing (Hulu, 2019). The viewing model uses Hulu records, but the launch does not establish use of that model (Schweidel and Moe, 2016). Fewer interruptions can benefit an intentionally long session. A proposed alternative lets a person retain a reward while pausing, subject to feasibility and cost assessment. M9 §9.72.2.
-
-\url{../01_Resources/49_Online_Engagement_and_Agency/README.md}}
-\end{frame}
-\begin{frame}{From Engagement Evidence to a Justified Action}
+\begin{frame}{An Ought Conclusion Needs Connected Premises}
 \usebeamercolor[fg]{normal text}
 \centering
 \begingroup
@@ -610,379 +231,15 @@ M9 §9.46 and its source links. \url{../06_Lecture_Notes/modules/M09_Marketing_D
 \def\footnotesize{\fontsize{9}{11}\selectfont}
 \def\scriptsize{\fontsize{8}{9.5}\selectfont}
 \hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.75\textheight}
-\input{../06_Lecture_Notes/figures/M09_engagement_evidence.tex}
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S14_reasons.tex}
 \end{adjustbox}
 \endgroup
 \par\medskip
-{\small Each connection requires evidence or a defended normative premise.\par}
-\note{A claim about clinical addiction requires appropriate clinical evidence. Ethical scrutiny of an overridden stopping instruction can begin before that threshold. A corporate citation supports a research connection without establishing harm or that the paper originated the feature. M9 §9.70.
+{\small Reasons must connect the evidence to the principle and the action.\par}
+\note{Contractualist assessment considers reasons individuals have to reject principles (Scanlon, 1998). Explain whose complaint is serious, what the alternative requires, and how the strongest reply changes the judgment. A favorable aggregate metric alone does not complete that argument.
 
-\url{../01_Resources/49_Online_Engagement_and_Agency/README.md}}
-\end{frame}
-\begin{frame}{Design Risk and a Reasonable Alternative}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item EU notice, February 6, 2026: preliminary TikTok design findings.
-\item Compare a user-chosen boundary with unrestricted continuation.
-\item Retain beneficial uses of habit research and the strongest reply.
-\end{slidebullets}
-\vfill
-\note{The European Commission notice concerns the DSA, including minors and vulnerable adults; its preliminary findings do not prejudge the investigation. It supplies no final liability determination or paper-specific causation (European Commission, 2026). Three preregistered smartphone-reduction trials provide a beneficial application of habit insights (Somasundaram et al., 2025). Compare individual reasons, feasible alternatives, and evidence under the argument in M9 §9.74 (Scanlon, 1998).
-
-\url{../01_Resources/49_Online_Engagement_and_Agency/README.md}}
-\end{frame}
-\begin{frame}{Reasons for Honoring a Stopping Instruction}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M09_engagement_reasons.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Defend the factual and normative premises, then compare objections.\par}
-\note{State the principle permitting a firm to override a boundary for revenue and compare it with user-directed continuation. A time-limited user, an entertainment user, and a worker or creator occupy different positions. Scanlonian justification examines reasons for rejecting principles. It is not a vote or a weighted sum of engagement. A Kantian assessment examines the maxim and the person’s capacity to set ends.
-
-M9 §9.47. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{A Synthetic Feed Decision}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Fixed population: 1,000 adult user-days per design.
-\item Endless feed: USD 0.314 contribution; 85.6\% goal completion.
-\item User controls: USD 0.236 contribution; 91.8\% goal completion.
-\item A stopping requirement changes the feasible set before ranking.
-\end{slidebullets}
-\vfill
-\note{The constructed population contains 800 leisure and 200 time-limited users. Under endless use, leisure goal completion improves relative to the finite feed while the time-limited group’s completion falls. Disclosure alone is assigned identical outcomes for a logical comparison, not an empirical estimate. All counts use the original group denominators. A requirement to honor a valid stopping instruction needs philosophical justification outside the score.
-
-M9 §9.48. \url{../03_Data_and_Code/Conflicts_of_Interest/README.md}}
-\end{frame}
-\begin{frame}{Justify the Practice Before Ranking Its Performance}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M09_optimization_boundary.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small A commercial ranking also needs a justified set of permissible actions.\par}
-\note{Kantian duties cannot automatically be replaced by a finite penalty in an objective function. The proposed restrictions are contemporary applications requiring explicit justification. Human review and measured outcomes provide evidence; they do not mechanically define autonomy. For pricing, state a maxim that identifies the purpose and means. Compare truthful use of a demand forecast with a hypothetical concealed pricing arrangement. Evaluate the customer's capacity to understand and refuse the offer. A profitable result supplies no premise about permission; these hypothetical maxims establish no finding about the defendants' intentions.
-
-Marketing Dialectics, Sections 9.16–9.17. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Confucian Perspectives: Profit and Responsibility}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Evaluate how profit is obtained and which relationships sustain it.
-\item A trusted adviser or customer-care role carries standards of conduct.
-\item Examine whether the claimed role matches incentives and practice.
-\end{slidebullets}
-\vfill
-\note{The Analects (Confucius, 2015, 4.5, 4.16) places righteousness in the evaluation of gain; the opening of Mencius (Mencius, 2016, 1A.1) challenges an exclusive focus on advantage. The discussions in Analects 12.7 and 13.3 motivate trustworthiness and fit between names, roles, and conduct. These are contemporary applications of texts with historical political settings. A profitable exchange can serve both parties. In the restaurant case, compare claims of franchise pricing independence and customer benefit with actual authority and measured outcomes. Trustworthiness concerns the accuracy of that account. Examine how the pricing team handles evidence of customer losses and truthful employee objections.
-
-Marketing Dialectics, §§9.11.1–9.11.2. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Truthful Challenge and Cultivated Judgment}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Harmony can include reasoned disagreement.
-\item Learning and reflection should discipline an AI-generated answer.
-\item Good conduct depends on repeated practices as well as stated values.
-\end{slidebullets}
-\vfill
-\note{The Analects (Confucius, 2015, 13.23, 14.22, 2.15) supports discussion of truthful challenge and reflective learning. Cultivable moral beginnings (Mencius, 2016) and deliberate effort, teaching, and ritual (Xunzi, 1999) provide different accounts of human nature. A modern firm can examine what its rewards teach employees to notice and whether an analyst can report an unwanted customer outcome.
-
-Marketing Dialectics, §§9.11.3–9.11.4. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Synthetic Personas and Actual Consumers}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Generated reactions can inform hypotheses about product needs.
-\item Claims about customer preferences require evidence from the relevant people.
-\item Customers need opportunities to express conditions and contest consequential interpretations.
-\end{slidebullets}
-\vfill
-\note{M9 §9.18.4 examines whose judgments a firm claims to represent. Kantian respect concerns affected people’s purposes and judgment. Confucian trustworthiness requires a truthful account of what the evidence represents and responsible responses to objections. The M4 case holds overall rating distributions fixed while reversing the product ranking. Accuracy alone supplies no permission to substitute generated consent for a person’s decision. These are arguments about a practice, with no inference about the researchers’ motives.
-
-Marketing Dialectics §9.18.4. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Agreement and Independent Reasons}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Identify shared data, labels, and objectives behind agreement.
-\item Check the claim against evidence with a justified reference.
-\item Distinguish predicted behavior from customer purposes.
-\item Justify the proposed action and the means used.
-\end{slidebullets}
-\vfill
-\note{Several models can agree because they share conventions and information. In mHealth, agreement with a modal category measures reproduction of a recorded category system. It does not establish nutritional correctness. In retention, a prediction of payment does not establish customer consent or justify an obstacle to cancellation. Kantian evaluation examines the maxim and respect for choice; Confucian rectification of names asks whether a claimed service fits its conduct. These are course applications of the earlier philosophical discussions.
-
-M9 §9.21. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Demand Information and Consumer Surplus}
-\usebeamercolor[fg]{normal text}
-\vfill
-\centering
-{\small\begin{tabular}{lrrr}
-\toprule
-Objective & Signal $r$ & Profit & Consumer Surplus \\
-\midrule
-Independent & 0.5 & 29.63 & 32.30 \\
-Independent & 1.0 & 30.81 & 30.81 \\
-Joint & 0.5 & 33.33 & 19.33 \\
-Joint & 1.0 & 34.67 & 17.33 \\
-\bottomrule
-\end{tabular}}
-\par\medskip
-Synthetic market; expected dollars per market-day. Preferences and costs are fixed.
-\vfill
-\note{Holding the objective fixed while improving the demand signal can reduce consumer surplus even when firms retain independent pricing objectives. Holding information fixed and replacing those objectives with joint profit maximization makes a separate comparison about incentives. Total welfare sums the two monetary columns under the model’s quasi-linear preferences and excludes income effects, vendor fees, and externalities. Reproduce the solved values with evaluate\_market.py and check the exact fractions before interpreting either comparison.
-
-Original synthetic model. M4 Section 4.26. \url{../03_Data_and_Code/Pricing_Competition/README.md}}
-\end{frame}
-\begin{frame}{A Choice Procedure Can Change Renewal}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item A direct offer and an offer preceded by questions can produce different choices.
-\item The customer still makes the final selection.
-\item An independent value measure determines whether an additional renewal benefits that customer.
-\end{slidebullets}
-\vfill
-\note{Questions, defaults, or retention prompts can precede a fixed target decision. The welfare comparison depends on consumer values, stable response probabilities, and the procedure set. A renewal increase alone does not establish either benefit or harm.
-
-M8, Section 8.14, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}}
-\end{frame}
-\begin{frame}{Opposed Interests}
-\usebeamercolor[fg]{normal text}
-\noindent Suppose renewal yields firm margin $\nu>0$ and costs the customer $\sigma>0$ relative to declining.
-\medskip
-\[
-\Delta\Pi=\nu(s-s_0),\qquad \Delta V=-\sigma(s-s_0)
-\]
-\medskip
-\noindent A higher renewal probability raises profit and lowers customer value under these stated stakes.
-\note{This conditional comparison holds the offer, monetary values, and relevant response population fixed. It does not infer customer harm from conversion alone. Additional time and authority costs require separate measurement.
-
-M8, Section 8.14, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}}
-\end{frame}
-\begin{frame}{Profit and Customer Value Can Move Oppositely}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M08_retention_welfare.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Synthetic probabilities and fixed stakes. Direct renewal is 20\%.\par}
-\note{The direct-choice benchmark is distinct from the consumer-preferred procedure. Relative to the 10\% procedure, the 60\% procedure creates a 5-dollar customer loss. These probabilities and monetary values are imposed inputs, not observed customer responses.
-
-M8, Section 8.14, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}}
-\end{frame}
-\begin{frame}{Experimentation Selects the Commercial Winner}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item A fixed set of procedures has stable renewal probabilities.
-\item Independent randomized samples estimate each probability.
-\item With opposed interests, accurately selecting the largest rate also selects the largest loss in that set.
-\end{slidebullets}
-\vfill
-\note{The result requires common fixed stakes, a fixed catalog chosen before the experiment, stable responses from experiment to deployment, and complete independently sampled outcomes. It does not say that every experiment harms consumers.
-
-M8, Section 8.14, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}}
-\end{frame}
-\begin{frame}{Evidence for a Small Cancellation Burden}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M09_equivalence_and_burden.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Hypothetical summary statistics and prespecified five-second bounds.\par}
-\note{Two one-sided tests at 5\% require the 90\% t interval within both bounds. A six-second reduction fails two-sided equivalence but excludes excessive added time through its one-sided upper bound. Choose the hypothesis and justify the threshold before observing the result. Completed-task time leaves failures and abandonment as separate outcomes.
-
-M9 §§9.25–9.26. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{The HBS No-Increase Claim is Misleading}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Weak detection does not establish small economic costs.
-\item The four-developer estimate leaves positive price increases unresolved.
-\item The categorical historical reassurance warrants correction.
-\end{slidebullets}
-\vfill
-\note{The categorical subgroup claim is documented in M8 §8.31 (Kost, 2026). Table 4 reports 0.158 with utility-clustered SE 0.160 in USD/MWh per capacity-exposure point, using 627 utility-quarter observations from 41 treated utilities (Rana et al., 2026). Inverse power at a two-sided 5\% test requires departures of 0.314 for 50\% detection and 0.448 for 80\% under the fixed Gaussian approximation (Andrews, 1989). The realized one-sided 95\% upper bound is 0.421 in the same units. These are distinct quantities; neither establishes absence of a positive effect. The article's positive overall result and future-price qualification remain part of the record. The error is converting weak evidence into categorical reassurance, without first excluding a justified harm margin. M6 §6.34, M8 §8.31.1, and M9 §9.83.
-
-(Kost, 2026): \url{https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple} ; (Rana et al., 2026, Table 4); (Zhao, 2026): \url{https://www.theenergymag.com/news/market-news/data-center-add-little-home-power-cost-study} ; M8 §8.31.1 and M9 §9.26. \url{../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md}}
-\end{frame}
-\begin{frame}{The Same Average Can Conceal Unequal Burdens}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M09_household_incidence_and_agency.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Synthetic monthly cost allocations; fixed use and population.\par}
-\note{Both scenarios add USD 2,000 to bills for 1,000 households using one MWh each. Distributional evidence distinguishes the allocations. Agency evidence concerns access to reasons, review, correction, and remedy. The average price coefficient does not measure those relations. The complete calculation is in M6 §6.33.
-
-M9 §§9.25–9.26. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Respect for Persons Requires Honest Uncertainty}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item An interested party owes reasons for imposing costs on others.
-\item An insensitive test cannot certify safety through nonrejection.
-\item Preserve opportunities to challenge evidence and obtain review.
-\end{slidebullets}
-\vfill
-\note{A rule advertising safety whenever a test fails to reject rewards insensitive measurement. Kantian respect concerns the household’s ability to assess the offered reasons; Confucian trustworthiness requires descriptions that match evidence and correction when they fail. Self-interest motivates scrutiny without establishing deliberate deception.
-
-M9 §§9.25–9.26. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Validity Leaves the Premises Open to Challenge}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Suppose every revenue gain justified adoption.
-\item A proven revenue gain would then support adoption.
-\item The first premise grants revenue priority over other reasons.
-\item Defend that premise to the people bearing the burden.
-\end{slidebullets}
-\vfill
-\note{The conditional deduction is valid, while soundness also requires true premises. Evidence for the revenue effect does not establish the normative premise. Logical consequence differs from norms governing reasoning (MacFarlane, 2004). Justification to affected people requires a separate account (Scanlon, 1998). Ordinary empirical evidence remains defeasible and should be evaluated according to the claim actually made.
-
-M9 §9.40. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Preserve Meaning Through the Argument}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item A purchase is evidence of a transaction.
-\item Consent requires an account of information and authority.
-\item A unit price and a household bill measure different objects.
-\item Feasible, permitted, and obligatory actions require different premises.
-\end{slidebullets}
-\vfill
-\note{Terms must keep their meanings across premises and conclusion. Willingness to pay, benefit, and acceptable treatment are distinct claims. A formal option can remain difficult to exercise or unknown. Permission does not establish an obligation. Record operational definitions, populations, and time horizons before evaluating a result.
-
-M9 §9.40. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{A Counterexample Must Preserve the Premises}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M09_argument_revision.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Assess the original recommendation and its criticism through the same five steps.\par}
-\note{Use the exact source passage. A construction can demonstrate that an inference fails without showing that the constructed mechanism occurs in the actual setting. The critic should defend the added empirical or normative premise and state what evidence or reasons would change the conclusion. The optional argument record keeps these tasks separate.
-
-M9 §9.40. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Detection and Reassurance Across Two Cases}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Electricity: reported precision leaves positive price effects unresolved.
-\item Pricing: adjustment or pooling can weaken detection of a harmed group.
-\item Assess specified harms before using nonrejection to reassure consumers.
-\end{slidebullets}
-\vfill
-\note{The common issue is whether the procedure could reliably detect a consequential burden. Inverse power expresses that question in economic units (Andrews, 1989). A pricing investigation must justify controls: redundant controls can reduce residual pricing variation, post-treatment controls can remove part of the total effect, and hierarchical pooling can shrink a subgroup signal. These are distinct mechanisms. The synthetic pooling example applies the conditional update documented in bayesm (Rossi, 2025) with a fixed posterior-credibility rule; actual false-flag rates differ. It is not a replication finding of consumer harm. Necessary confounders retain their role. If valid adjustment leaves the comparison weak, uncertainty remains a reason for proportionate inquiry, not a finding that consumers are unharmed. Residents and customers can reasonably challenge reassurance whose evidential premise fails (Scanlon, 1998, chapter 5). M6 §§6.34, 6.46.4 and M9 §9.83.
-
-M6 §§6.34, 6.46.4; M9 §9.83. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md} ; \url{../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md}}
-\end{frame}
-\begin{frame}{Historical Agreement Leaves Future Costs Open}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M09_counterexample_extrapolation.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small A synthetic capacity threshold changes extrapolation while preserving historical responses.\par}
-\note{The construction gives both accounts exact agreement throughout the historical support, yet the linear and threshold accounts imply different future costs. Choosing between them therefore requires an extrapolation premise or additional evidence; the construction itself estimates no actual capacity threshold. The paper acknowledges future uncertainty, a qualification that belongs beside any assessment of stronger public claims. Reproduce the comparison with logical\_counterexamples.py.
-
-M9 §9.27. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{What Ought the Firm Do?}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Identical bills can coexist with different opportunities to challenge a decision.
-\item State the factual premises and the principle governing affected people.
-\item Defend a conclusion about what the actor ought to do.
-\end{slidebullets}
-\vfill
-\note{Payment records conduct under available conditions. Endorsement, permission, and ethical justification need further evidence or reasons. Contractualism compares principles through the reasons people could have for rejecting them (Scanlon, 1998). A hypothetical jurisdiction with inaccessible decisions can differ from one with an effective challenge procedure even when bills coincide. State the circumstances, identify a feasible alternative, and answer the strongest objection.
-
-M9 §§9.27–9.32. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Flat Average Prices Can Accompany Higher Bills}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Average bill equals average revenue per MWh times mean use.
-\item Synthetic fixed population: USD 100/MWh with bills rising from USD 100 to USD 110.
-\item Causal claims also require an explanation of why prices and use changed.
-\end{slidebullets}
-\vfill
-\note{The example holds 1,000 customer accounts fixed and raises monthly sales from 1,000 to 1,100 MWh with unchanged average revenue per MWh. It attributes no change to data centers. The paper recognizes realized payments and regulatory allocation. Its outcome is economically meaningful, but it does not by itself identify household expenditure, affordability, or welfare. Fixed charges can already enter its revenue numerator. Full code appears in M6 §6.35; the matched customer-month identity is in M2 §2.28.1.
-
-M2 §2.28.1 and M6 §6.35. \url{../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md}}
-\end{frame}
-\begin{frame}{Project Status Does Not Settle Responsibility}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Investment can create obligations before a center operates.
-\item Cancellation may leave costs, developer guarantees, and a recovery decision.
-\item Assess who authorized the risk and who can challenge its allocation.
-\end{slidebullets}
-\vfill
-\note{A utility with zero operating additions can still be exposed to project-related costs. The missing premise is absence of preparatory obligations and later recovery. The Bloomberg ComEd report motivates examining the pipeline; contracts and regulatory decisions determine incidence. Those sources do not identify affected donors in the paper. A defensible critique requests dated project histories, donor weights, collected guarantees, and cost-allocation records. The comparison and its direction remain conditional on those facts.
-
-M9 §9.27.6 and institutional assessment. \url{../01_Resources/41_Statistical_Claims_and_Decisions/INSTITUTIONAL_ASSESSMENT.md}}
+Marketing Analytics Lecture Notes, corresponding module.}
 \end{frame}
 \begin{frame}{From Premises to an Ought Conclusion}
 \usebeamercolor[fg]{normal text}
@@ -1035,19 +292,6 @@ M9 §§9.30–9.32; selected readings on reasons and stakeholder obligations. \u
 
 M9 §§9.30–9.32; selected readings on reasons and stakeholder obligations. \url{../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md}}
 \end{frame}
-\begin{frame}{Residents Ought Not Have to Disprove Unsupported Reassurance}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item The institution must substantiate the assurance it publishes.
-\item An exposed household can reasonably reject unsupported certainty.
-\item Correct the claim, disclose the unresolved burden, and justify the response.
-\end{slidebullets}
-\vfill
-\note{The duty to substantiate a public claim belongs to the party making it. Requiring residents to prove a final causal loss before they can challenge an unsupported assurance reverses that burden. A Scanlonian argument compares the reasons for permitting the assurance with a feasible principle requiring an accurate, bounded statement (Scanlon, 1998, chapter 5). The conclusion concerns a communication whose premise fails; proof of actual reliance or injury is a separate question. A records request, prospective monitoring, and a final penalty impose different burdens and need distinct justification. M9 §9.83.
-
-(Kost, 2026): \url{https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple} ; M9 §§9.30–9.32. \url{../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md}}
-\end{frame}
 \begin{frame}{Lower Profit After Workers and Vendors Are Paid}
 \usebeamercolor[fg]{normal text}
 \noindent For one period, hold payments, quantities, quality, and operations fixed.
@@ -1080,6 +324,143 @@ M9 §§9.83.1–9.83.4. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectic
 
 \url{../01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/README.md} ; \url{../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md}}
 \end{frame}
+\begin{frame}{A Scanlonian Assessment of an Article}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Choose a public claim from the course’s electricity, pricing, or subscription cases. Assess the action or reassurance the article invites its audience to accept.
+\item Which proposed principle could an affected person reasonably reject?
+\item Discuss in a small group and give one reason for your initial judgment.
+\end{slidebullets}
+\vfill
+\note{Choose a public claim from the course’s electricity, pricing, or subscription cases. Assess the action or reassurance the article invites its audience to accept.
+
+\href{activities/S14.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}{Marketing Dialectics}, §§9.30–9.32.}
+\end{frame}
+\begin{frame}{Evidence for the Comparison}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Separate the source’s words from your inference.
+\item Identify the practice, affected people, and feasible alternative.
+\item Distinguish uncertainty about an effect from permission to proceed.
+\end{slidebullets}
+\vfill
+\note{Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+
+\href{activities/S14.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}{Marketing Dialectics}, §§9.30–9.32.}
+\end{frame}
+\begin{frame}{A Defensible Group Response}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item State a general principle governing the proposed action.
+\item Develop the strongest individual complaint against it.
+\item Evaluate the strongest reply and write a conditional ought conclusion.
+\end{slidebullets}
+\vfill
+\note{Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+\href{activities/S14.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}{Marketing Dialectics}, §§9.30–9.32.}
+\end{frame}
+\begin{frame}{The Strongest Challenge}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Whose voice or evidence is missing?
+\item Does the corporate loss translate into a specific human burden?
+\item What observation or argument would make you revise the conclusion?
+\end{slidebullets}
+\vfill
+\note{Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+\href{activities/S14.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}{Marketing Dialectics}, §§9.30–9.32.}
+\end{frame}
+\begin{frame}{Reasons for the Revised Decision}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Connect every premise to a particular inference.
+\item Compare principles through reasons people can raise.
+\item Use the local scrutiny app to record the argument and its revision condition.
+\end{slidebullets}
+\vfill
+\note{Reasonable rejection considers personal reasons for rejecting principles, including the burdens of alternatives (Scanlon, 1998). The browser app organizes passages and questions; the student supplies the interpretation and judgment. Empirical precision alone does not settle the proposed principle.
+
+\href{activities/S14.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}{Marketing Dialectics}, §§9.30–9.32.}
+\end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/open_archive.png}};
+\end{tikzpicture}
+\note{A public claim gains warrant through inspectable evidence and reasoned challenge. Access and correction affect who can participate.
+
+Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
+\end{frame}
+\begin{frame}{The HBS No-Increase Claim is Misleading}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Weak detection does not establish small economic costs.
+\item The four-developer estimate leaves positive price increases unresolved.
+\item The categorical historical reassurance warrants correction.
+\end{slidebullets}
+\vfill
+\note{The categorical subgroup claim is documented in M8 §8.31 (Kost, 2026). Table 4 reports 0.158 with utility-clustered SE 0.160 in USD/MWh per capacity-exposure point, using 627 utility-quarter observations from 41 treated utilities (Rana et al., 2026). Inverse power at a two-sided 5\% test requires departures of 0.314 for 50\% detection and 0.448 for 80\% under the fixed Gaussian approximation (Andrews, 1989). The realized one-sided 95\% upper bound is 0.421 in the same units. These are distinct quantities; neither establishes absence of a positive effect. The article's positive overall result and future-price qualification remain part of the record. The error is converting weak evidence into categorical reassurance, without first excluding a justified harm margin. M6 §6.34, M8 §8.31.1, and M9 §9.83.
+
+(Kost, 2026): \url{https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple} ; (Rana et al., 2026, Table 4); (Zhao, 2026): \url{https://www.theenergymag.com/news/market-news/data-center-add-little-home-power-cost-study} ; M8 §8.31.1 and M9 §9.26. \url{../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md}}
+\end{frame}
+\begin{frame}{The Same Average Can Conceal Unequal Burdens}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
+\input{figures/S04_household_burdens.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Synthetic monthly allocations. The same average leaves household burdens unresolved.\par}
+\note{Both scenarios add USD 2,000 to bills for 1,000 households using one MWh each. Distributional evidence distinguishes the allocations. Agency evidence concerns access to reasons, review, correction, and remedy. The average price coefficient does not measure those relations. The complete calculation is in M6 §6.33.
+
+M9 §§9.25–9.26. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
+\end{frame}
+\begin{frame}{Public Authority Can Magnify a Weak Inference}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S14_publicity.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small The public claim must preserve uncertainty that changes its interpretation.\par}
+\note{A statement that a test failed to detect an effect differs from a bound excluding an economically meaningful harm. Public prominence raises the practical consequences of that inferential change. The electricity case compares the reported uncertainty with the HBS coverage’s reassurance, preserving the distinction between the empirical result and its public interpretation.
+
+Marketing Analytics Lecture Notes, corresponding module.}
+\end{frame}
+\begin{frame}{Respect for Persons Requires Honest Uncertainty}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item An interested party owes reasons for imposing costs on others.
+\item An insensitive test cannot certify safety through nonrejection.
+\item Preserve opportunities to challenge evidence and obtain review.
+\end{slidebullets}
+\vfill
+\note{A rule advertising safety whenever a test fails to reject rewards insensitive measurement. Kantian respect concerns the household’s ability to assess the offered reasons; Confucian trustworthiness requires descriptions that match evidence and correction when they fail. Self-interest motivates scrutiny without establishing deliberate deception.
+
+M9 §§9.25–9.26. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
+\end{frame}
 \begin{frame}{Mechanism Evidence and Public Reassurance}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -1092,19 +473,6 @@ M9 §§9.83.1–9.83.4. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectic
 \note{New 2026 disclosures raise questions about future costs and allocations beyond the 2020–2025 historical window. They do not overturn that coefficient by themselves. PSEG's February 2025 residential-bill statement concerns wholesale capacity and procurement, which is a separate channel from construction cost recovery. M6 §6.36 develops the causal comparison.
 
 M5 §5.27. \url{../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md} M9 §9.33. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Whose Account of Affordability is Missing?}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Investor calls give management and financial analysts a structured voice.
-\item Household experience and authority require additional sources.
-\item An institution ought to substantiate burdens and address material objections.
-\end{slidebullets}
-\vfill
-\note{Distinguish a factual recovery plan from the normative claim that affected people deserve examinable reasons. Consider the objection that excessive delay may obstruct beneficial investment. Retain credible offsets and feasible protections when evaluating that objection. Public comments and consumer-counsel filings can extend the documentary record; interviews require an appropriate separate design. Hsieh and Shannon (2005), https://doi.org/10.1177/1049732305276687; O'Brien et al. (2014), https://doi.org/10.1097/ACM.0000000000000388; Gale et al. (2013), https://doi.org/10.1186/1471-2288-13-117; O'Connor and Joffe (2020), https://doi.org/10.1177/1609406919899220; Braun and Clarke (2021), https://doi.org/10.1080/14780887.2020.1769238.
-
-M9 §9.33. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
 \end{frame}
 \begin{frame}{When Ought a Research Claim Be Published?}
 \usebeamercolor[fg]{normal text}
@@ -1132,67 +500,6 @@ M9 §§9.28–9.30. \url{../01_Resources/41_Statistical_Claims_and_Decisions/PUB
 
 M9 §9.31. \url{../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md}}
 \end{frame}
-\begin{frame}{A Cancellation Evaluation}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Include a direct-cancellation comparison.
-\item Record whether optional retention content can be refused before exposure.
-\item Measure completion, elapsed time, subsequent charges, and customer value.
-\end{slidebullets}
-\vfill
-\note{An effective refusal path and an independent value measure reveal dimensions hidden by renewals. A direct-choice arm helps isolate the effect of the preceding interaction.
-
-M8, Section 8.14, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}}
-\end{frame}
-\begin{frame}{Same Renewal, Different Customer Intent}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M09_retention_intent.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Synthetic populations: 1,000 customers each, one renewal month.\par}
-\note{Intent is stipulated before billing. All-customer unwanted shares are 2\% and 30\%; among billed customers they are approximately 2.22\% and 33.33\%. These populations do not estimate a treatment effect or monetary welfare. Run evaluate\_retention.py; full source is in Section 9.5. Missing intent stays unknown.
-
-Marketing Dialectics, §9.5. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}[fragile]{A Welfare Comparison}
-\usebeamercolor[fg]{normal text}
-\noindent Synthetic stakes distinguish profit from customer value.
-\begin{lstlisting}
-direct, selected = 0.20, 0.60
-firm_margin, customer_loss = 11, 10
-firm_gain = firm_margin * (selected-direct)
-value_change = -customer_loss * (selected-direct)
-assert round(firm_gain, 2) == 4.40
-assert round(value_change, 2) == -4.00
-\end{lstlisting}
-{\small Higher combined surplus can coexist with a customer loss under these assumptions.\par}
-\note{The combined change is 0.40 dollars per potential customer in this example. The welfare result is conditional on the imposed values. A choice probability does not independently reveal those values.
-
-M8, Section 8.14, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}}
-\end{frame}
-\begin{frame}{Coding Exercise: A Marketing Evaluation}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Reproduce the two populations with identical billed renewal.
-\item Keep unknown intent separate and compare the relevant denominators.
-\item State the evidence and ethical premise needed to justify the practice.
-\end{slidebullets}
-\vfill
-\note{Run ../03\_Data\_and\_Code/Marketing\_Dialectics/evaluate\_retention.py. The full program and five tests accompany M9 §9.5. The synthetic comparison holds the eligible roster fixed and calculates the stated retention outcomes. Compare the conditional profit and customer-value consequences in M8.
-
-\url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
 \begin{frame}{Federal Cancellation Policy: Current Status}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -1219,45 +526,6 @@ M8, Section 8.14, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mo
 
 \url{../01_Resources/13_Consumer_Agency_and_Recent_Research/Policy/README.md}}
 \end{frame}
-\begin{frame}{Research Frequency and Policy Importance}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Social influence leads the selected literature clusters.
-\item Exit friction can affect many customers even with few papers in the sample.
-\item Choose safeguards using mechanism, exposure, and customer consequences.
-\end{slidebullets}
-\vfill
-\note{Journal counts give each paper equal weight and do not measure market exposure or loss. The 48-paper primary sample is access-selected and largely coded for inferred dual use. The full DOI census contains 824 eligible records with 721 full-text gaps. See M4 Section 4.17 and M8 Section 8.19.
-
-\url{../03_Data_and_Code/Consumer_Agency_Literature/README.md}}
-\end{frame}
-\begin{frame}{Pricing, Reviews, and Delivery}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Price-display rules require attention to the covered industry.
-\item Reviews presented as customer experiences require truthful provenance.
-\item Housing-ad delivery can create discrimination concerns beyond targeting choices.
-\end{slidebullets}
-\vfill
-\note{The FTC fee rule covers live-event tickets and short-term lodging. Its review rule distinguishes business creation and purchase of false reviews from mere hosting. The DOJ Meta settlement addresses housing advertising specifically. These sources do not establish an identical rule for every marketing application.
-
-Primary-source scope and status record: \url{../06_Lecture_Notes/ETHICS_AND_REGULATION.md.}}
-\end{frame}
-\begin{frame}{Pricing Language and Regulatory Evidence}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Shelf infrastructure, price rules, and consumer effects are separate objects.
-\item The FTC's January 2025 report describes research on pricing intermediaries.
-\item Specify the practice and applicable authority before making a legal claim.
-\end{slidebullets}
-\vfill
-\note{The US FTC Section 6(b) staff research summaries report preliminary findings. This research publication has no rule effective date and supplies no legal finding against firms in the earnings-call sample. Use the source-linked cases from M5 to identify operational facts still needed.
-
-M8, Section 8.16. FTC, January 2025, pp. 1–3. \url{https://www.ftc.gov/system/files/ftc_gov/pdf/p246202_surveillancepricing6bstudy_researchsummaries_redacted.pdf}}
-\end{frame}
 \begin{frame}{Personalized Pricing: Policy Status}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -1270,280 +538,6 @@ M8, Section 8.16. FTC, January 2025, pp. 1–3. \url{https://www.ftc.gov/system/
 \note{Checked November 6, 2026. The FTC proposal cites the personalized-pricing study (Dubé and Misra, 2021, 2023). October 28 Section 6(b) orders do not establish violations. New York GBL 349-a applies to covered personal, family, and household purchases, with exceptions. S8623B/A9349B has legislative passage without recorded gubernatorial enactment. GBL 396-r addresses essential goods and services during abnormal market disruptions.
 
 \url{../01_Resources/16_AI_Experimentation_and_Pricing/02_Policy/README.md}}
-\end{frame}
-\begin{frame}{Environmental Claims: Two Different Decisions}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item 2023 Shell ads: the ASA upheld the overall-impression complaint.
-\item 2025 Shell ad: the ASA accepted the contextualized communication.
-\item Evaluate the particular claim, material context, and applicable standard.
-\end{slidebullets}
-\vfill
-\note{UK ASA, June 7, 2023: omitted context about the balance of business activities made the overall environmental impression misleading; a separate electricity claim was not upheld. April 9, 2025: the later ad included higher- and lower-carbon activities and investment context and was not found misleading. Its ruling explains the applicable pre-April-2025 code wording. These are specific regulatory outcomes, not firm-wide ethical verdicts. Sources: https://www.asa.org.uk/rulings/shell-uk-ltd-g22-1170842-shell-uk-ltd.html and https://www.asa.org.uk/rulings/shell-uk-ltd-g24-1248246-shell-uk-ltd.html
-
-Marketing Dialectics, §9.8. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{A Product Fact and a Portfolio Impression}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M09_environmental_scope.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small The scope of the conclusion determines the evidence required.\par}
-\note{A true statement about one product can be insufficient to support a broader impression. The ASA comparison supplies an institutional case; the diagram is an original conceptual analysis.
-
-Marketing Dialectics, §9.8. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Digital Service and Feasible Customer Choice}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Offer assistance while preserving a usable alternative.
-\item Measure completion, customer time, and firm cost on a fixed roster.
-\item Treat geographic usage as context for investigation.
-\end{slidebullets}
-\vfill
-\note{An optional assistance intervention can expand feasible choices. A mandatory app workflow may impose equipment, registration, and verification costs. A proposed evaluation should record the customer’s requested action and channel and preserve the ability to refuse optional profiling. Geographic Windows usage does not observe those outcomes.
-
-(Pereira et al., 2026); original course calculations. \url{../01_Resources/38_Digital_Usage_and_Inclusion/README.md}}
-\end{frame}
-\begin{frame}{Evidence and Authority to Classify a Customer}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Kantian critique examines the move from area activity to individual ability.
-\item Respect for persons requires reasons for restrictions and usable correction.
-\item Confucian role responsibilities support responsive, humane service.
-\end{slidebullets}
-\vfill
-\note{A stable cluster does not authorize a firm to remove an individual’s options. Examine the additional premise linking measured activity to a permissible action. Humane intent must be connected to the customer’s stated task and preferred channel, with an opportunity to correct classifications. The same area score can motivate assistance or exclusion; the consequences and authority differ.
-
-(Pereira et al., 2026); original course calculations. \url{../01_Resources/38_Digital_Usage_and_Inclusion/README.md}}
-\end{frame}
-\begin{frame}{Reliable Measurement and a Worthy Objective}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.72\textheight}
-\input{../06_Lecture_Notes/figures/M09_pricing_reasons.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Unbiasedness and precision support factual premises. The goal and treatment of people require reasons.\par}
-\note{Statistical unbiasedness concerns an estimator across repetitions of a specified design; precision concerns its dispersion. Both can protect people against mistaken claims. Even perfect measurement of all monetary consequences leaves a normative premise to defend before recommending revenue maximization. Normative reasons and reasonable rejection ground the ethical application (Scanlon, 1998, 2009). Statistical estimation retains its distinct evidential role. The same requirement applies to every institution and research method. The finding of lower aggregate customer surplus remains part of the evidence (Dubé and Misra, 2021).
-
-\url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Rational Acceptance and Reasonable Objection}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Instrumental rationality: an effective choice for a selected aim.
-\item Reasonableness: a principle justified through affected people’s reasons.
-\item Weak alternatives can explain acceptance while sustaining a strong objection.
-\end{slidebullets}
-\vfill
-\note{Suppose an urgently dependent customer accepts a surcharge that a seller predicts exactly. The seller and customer can each act effectively for their immediate aims while the rule faces an objection to avoidable exploitation. Examine the feasible lower offer, the seller’s costs and risks, and the reasons of other affected people. Instrumental rationality is one sense of rationality; broader rational thought can include morality. Reasonableness is neither majority preference nor an unconditional veto. State what fact or reason would change the conclusion.
-
-(Scanlon, 1998, chapter 5, §2, pp. 191–194). \url{https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf}}
-\end{frame}
-\begin{frame}{Same Tested Demand, Opposite Welfare Signs}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.72\textheight}
-\input{../06_Lecture_Notes/figures/M09_demand_completions.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Synthetic population: L 60\%, H 40\%. Surplus changes are −USD 1.682 and +USD 0.682.\par}
-\note{The baseline price is USD 10 for both groups. The candidate schedule charges L USD 5 and H USD 20. Revenue rises from USD 6.20 to USD 6.70 in both completions. Quasilinear unit demand makes surplus changes areas under demand. Monotonicity bounds the population change between −USD 1.70 and +USD 0.70. Both completions harm H; finite support leaves the aggregate sign unresolved. This construction does not establish bias in the empirical paper.
-
-\url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{A Majority Benefits While a Minority Loses}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.72\textheight}
-\input{../06_Lecture_Notes/figures/M09_pricing_incidence.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Synthetic uniform valuations: discount-only pricing remains profitable and avoids H’s price increase.\par}
-\note{The benchmark is the optimal uniform price USD 19/3. L represents 60\% and H 40\%; group labels do not identify wealth or vulnerability. A quarter of H loses a purchase, equal to 10\% overall. The capped alternative earns USD 6.133 per eligible person versus USD 6.017 under uniform pricing. A conclusion about serious deprivation requires facts beyond these invented valuations.
-
-\url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{A Defensible Scanlonian Pricing Argument}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Identify the person’s burden and the facts producing it.
-\item Compare a viable less burdensome principle.
-\item Defend the ought conclusion against the strongest objection.
-\end{slidebullets}
-\vfill
-\note{If a seller exploits serious need despite a viable lower offer and no comparably serious countervailing burden, the lower offer is supported by a strong contractualist argument. Monetary amounts inform reasons; they are not a moral score. The firm’s legitimate interests include service viability and the people dependent on it. Majority benefits do not automatically resolve the losing person’s objection.
-
-\url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Mobile Targeting: Reconstruct the Incentives}
-\usebeamercolor[fg]{normal text}
-\vfill
-\centering
-{\small\begin{tabular}{lrr}
-\toprule
-Rounded Table 9 & Theater A & Theater B \\
-\midrule
-Uniform / Uniform & 1.960 & 2.913 \\
-Behavioral / Behavioral & 1.979 & 2.948 \\
-Revenue Difference & 0.019 & 0.035 \\
-\bottomrule
-\end{tabular}}
-\par\medskip
-RMB expected revenue per messaged consumer. Published model outputs, not new estimates.
-\vfill
-\note{The complete 4-by-4 table yields behavioral targeting as the sole pure equilibrium. A’s best-response margin against a geobehavioral deviation is 0.001 RMB when B uses behavioral targeting. The paper reports a 40\% posterior probability that this deviation improves A’s profit. The rounded calculation recovers incentives under the model; it supplies no consent measure or evidence of an unlawful agreement. Original Python uses the transcribed published table. Replication microdata were not downloaded.
-
-(Dubé et al., 2017, Table 9, p. 965). \url{https://doi.org/10.1287/mksc.2017.1042}}
-\end{frame}
-\begin{frame}{Kantian Authority Over Location History}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Specify the maxim, including any concealment or dependence.
-\item Check permission, understandable terms, and usable refusal.
-\item A useful discount does not settle authority over secondary data use.
-\end{slidebullets}
-\vfill
-\note{The paper documents targeting from current location and historical visits. The course does not establish that consent was absent. A hypothetical maxim relying on concealed material use faces a Formula of Humanity objection because it defeats informed authorization. An understandable opt-in offer with meaningful alternatives requires a different assessment. The INFORMS download terms allow replication but restrict other reuse and the venue for a corrective follow-up; M9 §9.37 evaluates the reasons for those restrictions.
-
-(Kant, 1785, 4:421–430). \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{An Antitrust Case Needs a Specified Mechanism}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Section 1: evidence of agreement beyond parallel pricing.
-\item Section 2: monopoly power and exclusionary conduct.
-\item Match the injury and counterfactual to the challenged conduct.
-\end{slidebullets}
-\vfill
-\note{A paper’s method or a model’s softening of competition does not establish a violation. In a hypothetical shared-pricing case, contracts, confidential inputs, overrides, and discount restrictions help distinguish coordination from independent decisions. Twombly concerns plausible agreement; Trinko explains why monopoly pricing alone is insufficient. Robinson–Patman’s commodity-sales scope does not generally cover recruitment services or movie admissions.
-
-\url{https://www.law.cornell.edu/supct/html/05-1126.ZO.html} \url{https://www.law.cornell.edu/supremecourt/text/02-682} \url{../01_Resources/16_AI_Experimentation_and_Pricing/ANTITRUST_AND_REASONS.md}}
-\end{frame}
-\begin{frame}{Revenue Growth Differs from an Overcharge}
-\usebeamercolor[fg]{normal text}
-\vfill
-\centering
-{\small\begin{tabular}{lr}
-\toprule
-Synthetic One-Period Comparison & USD \\
-\midrule
-92 purchases × (USD 120 − USD 100) & USD 1,840 \\
-Revenue: USD 11,040 − USD 10,000 & USD 1,040 \\
-At a USD 110 lawful benchmark & USD 920 \\
-\bottomrule
-\end{tabular}}
-\par\medskip
-The lawful counterfactual is assumed. Eight excluded purchases require separate welfare evidence.
-\vfill
-\note{The example assumes 100 counterfactual purchases at USD 100 and 92 actual purchases at USD 120. Invoice differences are based on actual quantities; revenue changes also contain a quantity component. No empirical damages or violation is established. A profit-maximizing uniform monopoly price is not automatically a lawful competitive benchmark. Comcast requires the damages model in that class-certification setting to match the accepted liability theory; Brunswick requires antitrust injury.
-
-\url{https://www.law.cornell.edu/supremecourt/text/11-864} \url{https://www.law.cornell.edu/supremecourt/text/429/477} \url{../03_Data_and_Code/AI_Experimentation_and_Pricing/compare_pricing_damages.py}}
-\end{frame}
-\begin{frame}{Antitrust Proof and Reasons Owed to People}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.72\textheight}
-\input{../06_Lecture_Notes/figures/M09_antitrust_reasons.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small A remedy needs attributable injury, a feasible alternative, and justified treatment of affected people.\par}
-\note{Scanlonian reasoning can explain why independent alternatives matter and why sanctions require reliable attribution. The firms’ workers, owners, and customers also have reasons to reject unsupported accusations. Courts do not apply contractualism as the antitrust test. Moral standing includes people excluded from purchases and can extend beyond a legally actionable claim.
-
-\url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Legal Permission Leaves an Ought Question}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item A lawful unilateral practice can still exploit serious need.
-\item An ethical objection does not supply a missing legal element.
-\item Compare safeguards, alternatives, and who bears a mistaken decision.
-\end{slidebullets}
-\vfill
-\note{The hypothetical remedy separates useful independent forecasting from a proved restrictive arrangement. A necessity defense must identify benefits that genuinely require the challenged feature and the people who would lose them. If a less restrictive alternative supplies the same benefits, that defense fails on its own premise. The RealPage record supplies allegations and proposed terms; the separately entered Greystar judgment has different status.
-
-\url{../01_Resources/16_AI_Experimentation_and_Pricing/ANTITRUST_AND_REASONS.md} \url{https://www.justice.gov/atr/case/us-and-plaintiff-states-v-realpage-inc}}
-\end{frame}
-\begin{frame}{Personalization and the Learner’s Authority}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Keep the source argument and consequential assumptions accessible.
-\item Allow a learner to change representations and challenge the conclusion.
-\item Evaluate independent reasoning and supported disagreement.
-\end{slidebullets}
-\vfill
-\note{A student can reasonably object to an explanation that hides the premise on which its recommendation depends. A defensible learning system makes that premise inspectable and permits a reasoned objection. Response history does not exhaust the person or determine what the person ought to learn. Missing empirical measurements also remain distinct from the noumenal limiting concept (Kant, 1781/1787).
-
-M9, Section 9.44, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Whose Burdens Survive the Sample Restriction?}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.73\textheight}
-\input{../06_Lecture_Notes/figures/M09_design_and_reasons.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small The affected population retains its standing when records are incomplete.\par}
-\note{The proposed Scanlonian objection concerns an unexamined burden and the evidence used to justify it. The critic must also consider developer payments, asset reuse, and disallowed cost recovery. Phantom projects provide a concrete design concern; actual donor contamination remains an empirical question.
-
-\url{../01_Resources/44_Bad_Controls_and_Project_Exposure/README.md}}
-\end{frame}
-\begin{frame}{Thoughtful Design Gives Reasons for the Comparison}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item A precise selected-population result does not settle the full burden.
-\item Identify the missing empirical premise and the household’s objection.
-\item Reconstruct the design or narrow the public claim.
-\end{slidebullets}
-\vfill
-\note{In the synthetic savings scenario, the operating-project effect is minus 2 dollars/MWh while the equal-weight mean over completed, canceled, and pending proposals is plus 3.33. Each describes its stated population. Using one to reassure the other is the unsupported step. Missing project data are investigable empirical unknowns and should not be equated with Kantian noumena.
-
-\url{../03_Data_and_Code/Bad_Controls/README.md}}
 \end{frame}
 \begin{frame}{Created Records and Reasons Owed to People}
 \usebeamercolor[fg]{normal text}
@@ -1564,38 +558,6 @@ M9, Section 9.44, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mo
 
 M9 §§9.60–9.65. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
 \end{frame}
-\begin{frame}{Truth, Evidence, and Permission}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{figures/truth_and_norms.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small A correct record supports neither a causal attribution nor a policy on its own.\par}
-\note{Ask students to supply the missing premise at each arrow. Logical validity does not make a premise true. Evidential warrant does not settle permissible action. Modal normativism does not claim that conventions make modal truths true (Thomasson, n.d.). Inductive risk concerns the stakes of error (Douglas, 2000); it does not authorize inventing adverse evidence.
-
-M9 §§9.51–9.54. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Who Ought to Produce the Evidence?}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Residents may bear a burden while institutions control the relevant records.
-\item A reasonable principle provides proportionate scrutiny and privacy protection.
-\item An unsupported broad reassurance should be narrowed.
-\end{slidebullets}
-\vfill
-\note{Develop the contractualist premises (Scanlon, 1998): material burden, informational control, standing to contest, and feasible alternatives. Test a privacy objection and propose controlled linkage with aggregate public results. Undone science concerns institutional research priorities; deliberate suppression requires additional evidence. Political sensitivity can motivate disclosure as well as secrecy. The introduced S. 5640 is a reporting proposal, not an effective duty. Effective critical interaction requires venues, uptake, public standards, and tempered equality of intellectual authority (Longino, 2004).
-
-M9 §§9.51–9.54. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
 \begin{frame}{How Agreements Can Shape the Public Record}
 \usebeamercolor[fg]{normal text}
 \centering
@@ -1615,26 +577,6 @@ M9 §§9.51–9.54. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
 M9 §§9.60–9.65. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
 \end{frame}
-\begin{frame}{One History, Three Research Agreements}
-\usebeamercolor[fg]{normal text}
-\vfill
-\centering
-{\small\begin{tabular}{lrr}
-\toprule
-Hypothetical Agreement & Access & Public Scrutiny \\
-\midrule
-A: confidentiality review & Status and requests & Defined review \\
-B: retention purpose & Status only & Narrow question \\
-C: sponsor approval & Status and requests & Discretionary consent \\
-\bottomrule
-\end{tabular}}
-\par\medskip
-The six-account synthetic history remains fixed across agreements.
-\vfill
-\note{Under A, researchers may publish nonidentifying aggregates after a bounded review, with the hypothetical review outcome stipulated. Under B, retained status supports forecasting but leaves requests outside the permitted extract. Under C, the internal evidence matches A but readers depend on discretionary publication consent. No agreement is attributed to a named paper. Distinguish public code, access to the fixed extract, source-record access, and visibility of unreported analyses.
-
-M9 §§9.60–9.65. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
 \begin{frame}{Should Research Under an NDA Exist?}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -1647,19 +589,6 @@ M9 §§9.60–9.65. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 \note{Give the strongest argument for useful inquiry under confidentiality and the strongest objection to sponsor control of public conclusions. Consider privacy, knowledge foregone, affected people’s ability to contest claims, and feasible alternative agreements. A lawful contract or precise estimate supplies only part of the argument. If a sponsor can veto adverse findings, conceal that authority, and invoke independent credibility, declining the study can protect the public evidential record. Defend that judgment through an explicit principle and a condition for revision (Scanlon, 1998).
 
 M9 §§9.60–9.65. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Corporate Agency and Human Protections}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Legal personhood, moral agency, and moral standing are distinct.
-\item Corporate protection requires a defended interest.
-\item A duty-bearing organization has no automatic claim to equal human protections.
-\end{slidebullets}
-\vfill
-\note{The corporate-rights argument can rest on interests of people and legitimate public purposes (Pasternak, 2017). A competing view grants corporations moral consideration (Silver, 2019); even that view requires justification of the particular restriction. Nonhuman status alone is not a reason to deny all moral standing.
-
-M9 §§9.63–9.65 and §9.84. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
 \end{frame}
 \begin{frame}{Justifying Confidentiality}
 \usebeamercolor[fg]{normal text}
@@ -1677,32 +606,6 @@ M9 §§9.63–9.65 and §9.84. \url{../06_Lecture_Notes/modules/M09_Marketing_Di
 \par\medskip
 {\small Specify the protected interest and compare feasible scrutiny.\par}
 \note{Human privacy can justify protected access. A commercial interest requires its own reasons and does not automatically justify control over adverse conclusions (Nissenbaum, 2004; Pasternak, 2017).
-
-M9 §§9.63–9.65 and §9.84. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Confidentiality and Corporate Accountability}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item The Kilts policies distinguish panelist and corporate confidentiality.
-\item Specified contentious research requires corporate masking.
-\item Access and use rules affect who can challenge a finding.
-\end{slidebullets}
-\vfill
-\note{The public policy and advisory guidance checked November 27, 2026 document the restrictions. Accepted project terms govern. M9 §9.65.5 and the policy guide distinguish review authority from an established adverse-result veto. The normative comparison concerns participation, privacy, and accountability.
-
-M9 §§9.63–9.65 and §9.84. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md} \url{../01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/KILTS_CASE.md}}
-\end{frame}
-\begin{frame}{How Much Reliance Does the Claim Deserve?}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Identify the actual access and publication rights.
-\item Separate same-input reproduction, independent reanalysis, and new-data replication.
-\item Limit reliance where a decisive check remains inaccessible.
-\end{slidebullets}
-\vfill
-\note{An NDA label alone proves neither suppression nor falsity. Absence of a disclosed NDA establishes no open-data status. Ask whether qualified critics may inspect selection, change the analysis, and publish an adverse conclusion. No arbitrary numerical discount follows from confidentiality.
 
 M9 §§9.63–9.65 and §9.84. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
 \end{frame}
@@ -1744,45 +647,6 @@ M9 §§9.63–9.65 and §9.84. \url{../06_Lecture_Notes/modules/M09_Marketing_Di
 
 M9 §§9.63–9.65 and §9.84. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
 \end{frame}
-\begin{frame}{A Maxim of Scholarly Reassurance}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Suppose adverse evidence is withheld to obtain public trust.
-\item The claim of independence relies on concealing the operative rule.
-\item Compare protected scrutiny with sponsor control of conclusions.
-\end{slidebullets}
-\vfill
-\note{This hypothetical exposes the reasons governing the practice. It attributes no unobserved intention to a named actor. Test whether a deceptive maxim undermines the testimonial practice it presupposes; separately examine respect for judgment and the objections of affected consumers. An NDA does not automatically fail universalization.
-
-M9 §§9.63–9.65 and §9.84. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Replication and Research Integrity}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item A coefficient can be reproduced from unreliable records.
-\item A failed replication alone does not establish fraud.
-\item Retraction, expression of concern, and personal culpability differ.
-\end{slidebullets}
-\vfill
-\note{The signing paper was retracted in 2021. The self-concept paper received a 2024 expression of concern. The deadlines paper was retracted in September 2026 (PNAS, 2021; Journal of Marketing Research, 2024; Psychological Science, 2026). Their documented statuses establish different claims. See M9 §9.84 and the dated source guide.
-
-M9 §§9.63–9.65 and §9.84. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{The Record and the Responsibility}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item The public insurance artifact enabled independent inspection.
-\item Workbook patterns require investigation of provenance and process.
-\item An unreliable finding should be corrected even while personal responsibility is unresolved.
-\end{slidebullets}
-\vfill
-\note{The complete independent Python assessment is in M2 §2.35. The author’s 2024 statement reports no evidence of falsification or knowing use and a finding that more should have been done to prevent faulty publication (Ariely, 2024). It is an author statement, not the full report. Preserve this distinction beside the documented fabrication evidence.
-
-M9 §§9.63–9.65 and §9.84. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
 \begin{frame}{How Correction Becomes Possible}
 \usebeamercolor[fg]{normal text}
 \centering
@@ -1801,412 +665,6 @@ M9 §§9.63–9.65 and §9.84. \url{../06_Lecture_Notes/modules/M09_Marketing_Di
 \note{Openness makes criticism possible without guaranteeing that it occurs promptly. Protect participants while preserving enough independent access to examine a consequential claim. Correcting an unreliable recommendation need not wait for a final allocation of blame.
 
 M9 §§9.63–9.65 and §9.84. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{The Harm of an Unreliable Recommendation}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item An attractive intervention can displace effective safeguards.
-\item Affected people deserve reasons they can contest.
-\item Researchers, publishers, and users have distinct duties of correction.
-\end{slidebullets}
-\vfill
-\note{These are mechanisms of potential downstream harm; the integrity cases do not estimate a total loss. The comparison with electricity reassurance concerns warranted interpretation and responsibility, not an inference that the electricity study fabricated data. Evaluate the proposed rule under universalization and reasonable rejection.
-
-M9 §§9.63–9.65 and §9.84. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Evidentiary Standards Allocate Uncertainty}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M09_evidence_standards.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small A definition of harm and a decision rule determine which concerns receive a response.\par}
-\note{Conceptual engineering asks how concepts organize attention and responses (Haslanger, 2022). Applied here, a standard that admits only a precisely identified average price effect can exclude access, dependence, or decision authority. If uncertainty always requires nonintervention, the standard allocates exposure to consumers. This can benefit harmful conduct even when calculations are correct. Whether an actual institution operates this way requires evidence; deliberate manipulation is a separate claim. M9 §9.56.
-
-\url{../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md}}
-\end{frame}
-\begin{frame}{The Critical Claim Must Name the Asymmetry}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Can a firm act on forecasts while customers need precise causal proof for protection?
-\item Who bears the consequences while that proof remains unavailable?
-\item Would a feasible safeguard impose a smaller, reversible burden?
-\end{slidebullets}
-\vfill
-\note{The criticism is strongest when it specifies the rule, the action, access to evidence, and the people bearing each error. Inductive risk makes the consequences of uncertain inference relevant to scrutiny and interpretation (Douglas, 2000). Values do not supply missing facts. A blanket claim that identification or Bayesian integration prevents enforcement is inconsistent with applications that identify market power. M9 §§9.56–9.57.
-
-\url{../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md}}
-\end{frame}
-\begin{frame}{A Possible Explanation Does Not Grant Permission}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
-\input{../06_Lecture_Notes/figures/M09_heterogeneity_modality.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Model fit, empirical attribution, and permissible action require different premises.\par}
-\note{The modal analysis distinguishes model-relative possibility from an empirical claim and normative permission (Thomasson, 2020b). A plausible taste explanation leaves its factual attribution unresolved. Critics of the Given and the reduction of ontology to knowledge motivate scrutiny of the interpretation (Sellars, 1956; Bhaskar, 2007). A credible serious burden can support records or proportionate protection before exhaustive decomposition, after considering competing reasons (Scanlon, 1998, 2025). These philosophical sources do not prescribe an estimator or numerical threshold.
-
-M9 §§9.57.1–9.57.3. \url{../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md}}
-\end{frame}
-\begin{frame}{Greater Precision Can Conceal a Minority Burden}
-\usebeamercolor[fg]{normal text}
-\vfill
-\centering
-{\small\begin{tabular}{lrr}
-\toprule
-Synthetic Comparison & Unpooled & Pooled \\
-\midrule
-Posterior SD & 1.0000 & 0.5345 \\
-Average MSE & 1.0000 & 0.2857 \\
-Harmed-group MSE & 1.0000 & 2.1224 \\
-Harm detected & 63.88\% & 14.07\% \\
-Actual false flags & 5.00\% & 0.1045\% \\
-\bottomrule
-\end{tabular}}
-\par\medskip
-Fixed one-sided 95\% posterior rule; ten percent of groups face a true burden of two units.
-\vfill
-\note{The scalar conditional update is exactly the hierarchical normal-regression step documented in bayesm (Rossi, 2025); M4 §4.31.4 maps it to the source. The working prior is centered on zero with variance .4, giving weight 2/7. Signal variance is one. The two-point synthetic population differs from the normal working prior. Average MSE improves even as the harmed group has worse MSE and less detection. Actual false-positive rates differ; matched-size recalibration restores the same detection because scaling the score preserves information. This identifies a methodological and institutional failure mode, not an empirical loss in the retail study or a universal effect of adding heterogeneity. Partial-pooling algebra: (Gelman et al., 2012, pp. 196–198). Compare this decision rule with the inverse-power assessment in M6 §6.34. Both require sensitivity to a specified harmful alternative. The pooling example changes the rule's repeated-sample false-flag rate; the electricity calculation holds a frequentist test size fixed. The connection is the unsupported conversion of weak detection into reassurance.
-
-M6 §6.46. \url{../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md}}
-\end{frame}
-\begin{frame}{Who Pays for the More Precise Rule?}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.66\textheight}
-\input{../06_Lecture_Notes/figures/M06_harm_elasticity.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small At the pooled endpoint, a 1\% precision increase raises synthetic missed-harm loss by about 0.40\% locally.\par}
-\note{The precision elasticity is .3999 at weight 2/7. Among 10,000 consumers, ten percent face $20 per month for 12 months if harm is missed. Expected loss rises from $86,698 to $206,235. The $119,538 difference is caused by changing the conditional update and its implied raw-signal threshold in this constructed comparison. It excludes false-flag costs and other parties. This is increased precision, not reduced bias for the harmed group. The data-center connection concerns the unsupported inference from no detected effect to reassurance; its actual estimator must be assessed separately. A reasonable action compares serious exposure, alternative safeguards, and the reasons of all affected people (Scanlon, 1998, 2025).
-
-M6 §6.46; M9 §§9.57.5–9.57.6. \url{../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md}}
-\end{frame}
-\begin{frame}{Build an Argument for Action Under Uncertainty}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M09_reasons_under_uncertainty.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small An ought conclusion requires supported factual premises and a defended principle.\par}
-\note{A person’s interests extend beyond a dataset. Credible institutional evidence can support serious concern without an exact causal magnitude. A principle must compare the individual burdens of exposure and mistaken restriction (Scanlon, 1998). Together these premises can justify records or reversible protection, with review and legal authority. Their conclusion is conditional; a factual or moral objection can defeat it. M9 §9.58.
-
-\url{../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md}}
-\end{frame}
-\begin{frame}{Evaluate the Strongest Reply}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item False condemnation can harm livelihood, useful services, and fair procedures.
-\item Missed harm can persist when entry, exit, or public challenge is difficult.
-\item Compare both mechanisms and the burdens of the particular proposed action.
-\end{slidebullets}
-\vfill
-\note{The influential argument that precedent makes false positives persistent while entry corrects false negatives rests on contestable institutional assumptions (Easterbrook, 1984; Baker, 2015). The synthetic threshold reverses when the relative costs reverse. Expected-loss aggregation clarifies consequences, while a contractualist assessment also asks whether serious individual burdens are reasonably justifiable. Electricity reassurance and targeted pricing require that same examination of who can obtain evidence and who can contest the rule. M9 §§9.58–9.59.
-
-\url{../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md}}
-\end{frame}
-\begin{frame}{Statistical Virtues and Ontological Adequacy}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M09_statistical_virtues_and_ontology.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Better estimation can leave the target and its omitted relations unchanged.\par}
-\note{Ontological laziness occurs when a convenient representation replaces the relevant object without defending the substitution. Identify the consequential omission: household incidence behind average prices, a minority burden behind population MSE, or customer purposes behind activity. Every model abstracts, so the criticism must explain why this omission changes the claim. A narrow result can remain useful. Empirical representation and practical justification retain separate roles (Whitehead, 1925; Bhaskar, 2007; Scanlon, 1998). Constructive empiricism also separates observability from existence (van Fraassen, 1980, pp. 18–19).
-
-\url{../01_Resources/48_Statistical_Virtues_and_Ontology/README.md}}
-\end{frame}
-\begin{frame}{Price Theory and the Moral Premise}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Explain behavior under specified budgets and institutions.
-\item Trace price, output, and cost incidence beyond the immediate transaction.
-\item State the additional principle that permits the practice.
-\end{slidebullets}
-\vfill
-\note{The introductory account emphasizes applied market analysis (Jaffe et al., 2018). The positive-economics distinction expressly permits agreement on consequences and disagreement on desirability (Friedman, 1953, section I). The critique concerns a transition from a conditional explanation to a broader justification. It does not attribute one moral doctrine to everyone associated with the school. M9 §9.76.
-
-\url{../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md}}
-\end{frame}
-\begin{frame}{From Predicted Conduct to a Justified Principle}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.75\textheight}
-\input{../06_Lecture_Notes/figures/M09_price_theory_and_justification.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small The terms of choice also require justification.\par}
-\note{Budgets, information, and rights influence observed behavior. The same institutions are objects of moral assessment. An observed purchase can be compatible with a reasonable objection to the terms of access. Trace both paths before recommending a rule. The arrows represent argumentative dependencies, with no numerical moral score. M9 §§9.76–9.82.
-
-\url{../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md}}
-\end{frame}
-\begin{frame}{Rational Addiction and the Authority to Stop}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Intertemporal consistency defines rationality within the model.
-\item Predictable continuation can coexist with an objection to the design.
-\item Establish purpose, stopping instructions, and feasible user control.
-\end{slidebullets}
-\vfill
-\note{Dynamic complementarity can explain persistence and quitting (Becker and Murphy, 1988). That explanatory result supplies neither a clinical diagnosis nor moral permission to defeat an informed stopping instruction. A Kantian assessment examines the firm’s maxim and the person’s practical authority; a beneficial reminder can serve a user-endorsed commitment (Kant, 1785, 4:429). Compare the engagement cases and synthetic feed policies in §§9.70–9.75. M9 §9.78.
-
-\url{../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md}}
-\end{frame}
-\begin{frame}{Potential Compensation Leaves Actual Losses}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Synthetic project: firm gains USD 140; 100 residents each lose USD 1.
-\item Paying each resident USD 1 leaves the firm with USD 40.
-\item Both policies gain USD 40 in aggregate; only one removes resident losses.
-\end{slidebullets}
-\vfill
-\note{These are one-period dollar changes with zero transfer cost and no other consequence. They are not interpersonal utility totals. Potential compensation and actual payment give residents different positions. The common-law defense of wealth maximization appeals to ex ante compensation in specified settings (Posner, 1980, pp. 492–493). Inspect whether an asserted offset actually reaches this person. Full Python is in M9 §9.77; interpretation in §9.79.
-
-\url{../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md}}
-\end{frame}
-\begin{frame}{Acceptance Under Dependency Leaves an Objection}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item An available deal can be the person’s best option.
-\item The rule creating those options can still be reasonably rejected.
-\item Compare individual reasons and feasible alternatives.
-\end{slidebullets}
-\vfill
-\note{The water-rights argument separates strategic acceptance from reasonable justification (Scanlon, 1998, pp. 192–196). Applied to targeted pricing, essential services, and online attention, the question concerns the terms under which choice occurs. Actual agreement, a majority of beneficiaries, and hypothetical compensation are different from a principle that answers the relevant objections. M9 §§9.78–9.79.
-
-\url{../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md}}
-\end{frame}
-\begin{frame}{Who Can Bargain Over Infrastructure Exposure?}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Identify rights, records, negotiating costs, and enforcement.
-\item Trace canceled-project commitments and actual recovery decisions.
-\item Compare developer guarantees and resident participation.
-\end{slidebullets}
-\vfill
-\note{The social-cost analysis explicitly examines positive transaction costs and calls for broader evaluation of institutional arrangements (Coase, 1960, pp. 15–19, 43–44). A utility-developer bargain may omit affected households. A canceled project may leave commitments, but realized pass-through needs project, accounting, and regulatory evidence. The existing conference-call excerpts describe recovery mechanisms rather than identifying final household charges. M9 §9.80.
-
-\url{../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md}}
-\end{frame}
-\begin{frame}{Who Bears the Cost of Waiting?}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Assess entry barriers and the expected duration of exposure.
-\item Distinguish a records request, a safeguard, and a final penalty.
-\item Compare mistaken intervention with tolerated consumer harm.
-\end{slidebullets}
-\vfill
-\note{The historical error-cost argument contrasts persistent legal errors with market correction, while recognizing interim losses and beneficial anticartel enforcement (Easterbrook, 1984, pp. 2–3). These premises require assessment in the actual setting. Connect the conditional pooling example in §9.57 and the electricity reassurance case to the institutional threshold that turns uncertain evidence into permission or delay. This is a normative comparison, not a statement of current liability. M9 §9.81.
-
-\url{../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md}}
-\end{frame}
-\begin{frame}{Grant the Estimate and Examine the Ought Claim}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Assume the prediction or aggregate gain is exactly right.
-\item Identify the person whose agency or burden remains unaddressed.
-\item Answer the strongest defense of the feasible alternative.
-\end{slidebullets}
-\vfill
-\note{Effectiveness at inducing activity leaves the worth of the activity open (Knight, 1923, publisher summary). Different goods and relationships can require different exchange norms (Anderson, 1990, author abstract). A sound criticism identifies the missing premise and supports it with reasons; economic incidence can also defeat a criticism with mistaken factual assumptions. The conclusion concerns a specified argument or practice. M9 §9.82.
-
-\url{../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md}}
-\end{frame}
-\begin{frame}{The Reported Numbers Fail to Support the Assurance}
-\usebeamercolor[fg]{normal text}
-\vfill
-\centering
-{\small\begin{tabular}{lrrr}
-\toprule
-Margin & Power vs. Zero & Margin p & Folded p \\
-\midrule
-0.10 & 9.6\% & 0.642 & 0.588 \\
-0.20 & 24.0\% & 0.396 & 0.384 \\
-0.30 & 46.6\% & 0.187 & 0.185 \\
-\bottomrule
-\end{tabular}}
-\par\medskip
-Units: USD/MWh per exposure point. One-sided 95\% upper bound: 0.421.
-\vfill
-\note{All three illustrative positive margins remain unresolved under the one-sided margin test, TOST, and scalar folded-normal procedure at 5\%. TOST p-values match the margin p-values. The fixed Gaussian approximation uses a four-owner estimate of 0.158 and utility-clustered SE 0.160 (Rana et al., 2026, Table 4). The HBS categorical cost denial is therefore statistically unjustified (Kost, 2026). The broader failure is the inference from a zero-null nonrejection to an absence of an increase; selecting a numerical margin does not determine that logical point. The outcome is average residential revenue per MWh. No overall reference-exposure ratio is applied to the subgroup. M6 §6.49 and M8 §8.31.1.
-
-\url{../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md} \url{https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple}}
-\end{frame}
-\begin{frame}{Unsupported Assurance is a Failure of Research Responsibility}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item A consequential assurance requires reasons addressing those exposed.
-\item A supported, bounded statement is a feasible alternative.
-\item The demonstrated interpretive errors already warrant correction.
-\end{slidebullets}
-\vfill
-\note{Under the defended principle, issuing categorical reassurance without the required evidence is ethically objectionable. The public claim can affect whether residents' concerns receive scrutiny, although any actual policy reliance must be documented. Respect for persons requires preserving their capacity to assess the reasons offered (Kant, 1785, second section). Reasonable justification compares the burdens of the proposed communication with a feasible, accurate alternative (Scanlon, 1998, chapter 5). No finding of deliberate deception is needed to establish the inferential defect or the duty to correct it. M9 §9.83.
-
-\url{../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md}}
-\end{frame}
-\begin{frame}{Authority and Evidential Warrant}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
-\input{../06_Lecture_Notes/figures/M09_authority_and_warrant.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small Internal approval leaves the affected person’s objection open.\par}
-\note{Authority determines who may publish; evidence determines what is supported. Compare a principle allowing categorical reassurance after approval with one requiring supported wording and a correction route. The affected household may lack the bargaining power or data access needed to challenge an authoritative statement. Evaluate individual reasons and feasible alternatives (Scanlon, 1998, chapter 5).
-
-M9, Section 9.85, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md;} original teaching example: \url{../03_Data_and_Code/Evidence_Governance/README.md}}
-\end{frame}
-\begin{frame}{What the Price Table Supports}
-\usebeamercolor[fg]{normal text}
-\vfill
-\centering
-{\small\begin{tabular}{lr}
-\toprule
-Reported-Table Reconstruction & Result \\
-\midrule
-Estimated reference price change & 1.749 USD/MWh \\
-95\% interval & [−0.326, 3.825] USD/MWh \\
-Two-sided zero-null p-value & 0.0986 \\
-\bottomrule
-\end{tabular}}
-\par\medskip
-Utility-average residential price; normal approximation using the reported clustered SE.
-\vfill
-\note{The coefficient is 0.261 and clustered SE 0.158 in Table 2, column 4 (Rana et al., 2026). Both are multiplied by 100 times 456 divided by 6804 to reproduce the reference-exposure calculation. The source reports 627 utility-year observations and 41 treated utilities in 2020–2025. The source does not measure individual household bills. Nonrejection leaves positive price increases compatible with the interval. Fictional managerial approval adds no missing empirical premise.
-
-M9, Section 9.85, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md;} original teaching example: \url{../03_Data_and_Code/Evidence_Governance/README.md}}
-\end{frame}
-\begin{frame}{A Reasonable Challenge and a Visible Correction}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item State the household’s strongest objection and the institution’s reply.
-\item Compare categorical reassurance with a supported, bounded statement.
-\item Preserve the earlier decision, its correction, and responsibility for follow-up.
-\end{slidebullets}
-\vfill
-\note{A feasible principle permits timely publication of the estimate while preserving its outcome and uncertainty. The desire for a stronger message does not answer the resident’s objection on these stipulated facts. Formulate a maxim through circumstance, action, and end. Respect for persons concerns their capacity to judge the reasons offered (Kant, 1785, 4:429). Retained records clarify responsibility across distributed work (Nissenbaum, 1996).
-
-M9, Section 9.85, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md;} original teaching example: \url{../03_Data_and_Code/Evidence_Governance/README.md}}
-\end{frame}
-\begin{frame}{Causal Assertion and Protection Require Reasons}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M09_identification_and_protection.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small A credible concern can justify investigation before a precise causal estimate exists.\par}
-\note{An institution can decline to assert a causal effect and still owe a reasonable inquiry. A household’s concern does not become morally relevant only when it fits an event-study design. Separate the threshold for requesting information, the threshold for asserting causation, and the grounds for a remedy. Each action has different burdens. A methodological convention cannot decide which person should bear uncertainty. Decision theory and inductive risk make the consequences of error relevant to the choice; reasonable rejection requires attention to affected persons.
-
-(Manski, 2021; Douglas, 2000; Scanlon, 1998, chapter 5). Reading links: \url{../01_Resources/55_Identification_and_Consumer_Protection/README.md}}
-\end{frame}
-\begin{frame}{A Methodological Teaching Can Become an Unjustified Rule}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Correlation and causation differ: does that warrant dismissing testimony?
-\item Credible comparisons matter: who disappears when support narrows?
-\item A local effect has a defined population: whose burden lies outside it?
-\end{slidebullets}
-\vfill
-\note{The first-edition Mixtape teaches distinctions relevant to causal assertions; the extra rules for refusing inquiry require their own premises (Cunningham, 2021, §§1.2–1.3, 9.6, chapters 6–7). Its institutional emphasis and the Remix discussion of efficient imputation also support more informative investigation. The criticism concerns treating a preferred causal design as the exclusive admission requirement for a complaint. Credible records can warrant inquiry while attribution remains unresolved. The full crosswalk connects six teachings to their potential institutional misuse.
-
-First edition: \url{https://mixtape-1ed.netlify.app/} ; Remix §10.12: \url{https://mixtape.scunning.com/10-complex_diff_in_diff} ; M9 §9.86. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Who Bears the Cost of Waiting?}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item A credible mechanism threatens a serious personal burden.
-\item The demanded test frequently misses that burden.
-\item A feasible inquiry or safeguard imposes smaller or reversible burdens.
-\item Affected people can reasonably reject an automatic rule of continued exposure.
-\end{slidebullets}
-\vfill
-\note{The maxim is to continue a profitable practice without safeguards until affected people supply a conventionally significant causal estimate. Under the stated premises, that rule makes weak information a burden imposed on the exposed person. The institution ought to adopt the justified response and continue investigating. A serious objection could concern deprivation, blocked access, or false attribution caused by intervention. Compare actual personal consequences rather than treating a corporate accounting loss as itself a person’s injury. The argument applies reasonable rejection; it does not derive a universal p-value cutoff from contractualism.
-
-(Scanlon, 1998, chapter 5; Douglas, 2000). M9 §9.86. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Investigate the Household Obligation}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Trace commitment, cancellation, approval, and billing dates.
-\item Distinguish requested recovery from collected charges.
-\item Include household accounts, guarantees, offsets, and contrary cases.
-\item State which finding would change the proposed response.
-\end{slidebullets}
-\vfill
-\note{A proposed project can create questions about infrastructure recovery before an operating facility appears in a dataset. Seek tariffs, project records, consumer-counsel filings, billing histories, and appropriately collected household accounts. Document selection and missing records; preserve source context and competing explanations. The selected 2026 utility disclosures motivate mechanisms but do not establish realized effects in the paper’s 2020–2025 panel. Qualitative reporting standards support transparent sampling, reflexivity, analysis, and links to source evidence. A credible concern can warrant this investigation without establishing the causal allegation or the final remedy.
-
-(O’Brien et al., 2014, Table 1). \url{https://doi.org/10.1097/ACM.0000000000000388} ; M5 §5.27; M9 §9.86.5.}
 \end{frame}
 \begin{frame}{A Decision with Consumer Outcomes}
 \usebeamercolor[fg]{normal text}

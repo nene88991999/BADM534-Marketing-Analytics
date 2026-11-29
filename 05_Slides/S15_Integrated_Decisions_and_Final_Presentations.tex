@@ -7,6 +7,27 @@
 \begin{frame}
 \titlepage
 \end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/public_council.png}};
+\end{tikzpicture}
+\note{A recommendation needs to explain its consequences to the people who bear them.
+
+Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
+\end{frame}
+\begin{frame}{A Complete Decision Proposal}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Identify the action and its feasible alternative.
+\item Define the population and horizon.
+\item State the recommendation in plain language.
+\end{slidebullets}
+\vfill
+\note{The proposal should be understandable before its model is introduced. The comparison gives the technical work a purpose and identifies whose outcomes require evaluation.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
 \begin{frame}{An Integrated Marketing Decision}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -16,7 +37,54 @@
 \item State the costs, customer outcomes, and uncertainty that affect the choice.
 \end{slidebullets}
 \vfill
-\note{A marketing decision may draw on a descriptive assessment, a predictive model, a causal comparison, and a scenario. Connecting these components requires explaining how each contributes to the recommendation while retaining its population, assumptions, and scope of inference.}
+\note{A marketing decision may draw on a descriptive assessment, a predictive model, a causal comparison, and a scenario. Connecting these components requires explaining how each contributes to the recommendation while retaining its population, assumptions, and scope of inference.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{A Decision Requires Several Kinds of Support}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S15_evidence.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small A recommendation remains answerable to evidence and affected people.\par}
+\note{Integration means making the inferential connections explicit. Avoid treating a checklist of methods as a recommendation. Explain why the available evidence supports this action, under these conditions, for the people concerned.
+
+Marketing Analytics Lecture Notes, corresponding module.}
+\end{frame}
+\begin{frame}{The Outcome Represents a Particular Object}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Trace the record to the event it measures.
+\item Identify missing people or states.
+\item Explain why the measure fits the claim.
+\end{slidebullets}
+\vfill
+\note{Measurement is an argument about representation. A correct calculation becomes relevant only when the recorded outcome corresponds to the proposed claim and decision.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{The Inference Connecting Evidence and Action}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Separate descriptive, predictive, and causal claims.
+\item State the consequential assumption beside the result.
+\item Identify the additional normative premise.
+\end{slidebullets}
+\vfill
+\note{A recommendation can use several kinds of evidence without pretending they are interchangeable. State which step each source supports and where judgment enters.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
 \end{frame}
 \begin{frame}{The Evidence Behind the Recommendation}
 \usebeamercolor[fg]{normal text}
@@ -27,7 +95,22 @@
 \item Explain which result changes the recommended action.
 \end{slidebullets}
 \vfill
-\note{A result becomes decision-relevant when it changes a feasible choice under explicit costs or constraints. The audience should be able to assess the supporting comparison directly.}
+\note{A result becomes decision-relevant when it changes a feasible choice under explicit costs or constraints. The audience should be able to assess the supporting comparison directly.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{A Figure with a Decision Consequence}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Use a common scale and population.
+\item Explain the mechanism behind the pattern.
+\item Show the comparison that could change the action.
+\end{slidebullets}
+\vfill
+\note{A visual should expose the evidence the recommendation uses. Detailed output remains available for inspection, while the central comparison stays visible.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
 \end{frame}
 \begin{frame}{A Calculation the Audience Can Check}
 \usebeamercolor[fg]{normal text}
@@ -38,18 +121,35 @@
 \item Retain complete code and data definitions with the result.
 \end{slidebullets}
 \vfill
-\note{A hand-checkable calculation complements complete reproducible code. It provides independent evidence about the unit, denominator, and direction of the computation.}
+\note{A hand-checkable calculation complements complete reproducible code. It provides independent evidence about the unit, denominator, and direction of the computation.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
 \end{frame}
-\begin{frame}{A Result That Could Change the Decision}
+\begin{frame}{A Calculation Another Person Can Reconstruct}
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
-\item Identify the most consequential uncertain parameter.
-\item Show the threshold at which the preferred action changes.
-\item Consider a feasible test that could resolve that uncertainty.
+\item Preserve inputs, transformations, and outputs.
+\item Verify a simple case independently.
+\item Record consequential assumptions and software versions.
 \end{slidebullets}
 \vfill
-\note{Sensitivity should connect uncertainty to action. A wide parameter range is useful when it reveals whether the decision is stable or fragile.}
+\note{Reproduction makes the calculation inspectable. The validity of its data and assumptions remains a substantive question. A trustworthy workflow connects both forms of assessment.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{The Distribution Behind an Average}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Identify gains and burdens across relevant people.
+\item Report the group omitted by a convenient aggregate.
+\item Explain who bears uncertainty.
+\end{slidebullets}
+\vfill
+\note{An average benefit can coexist with a serious burden for a smaller group. The moral argument needs the affected person’s reason for objecting, not only the population total.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
 \end{frame}
 \begin{frame}{Customer Consequences}
 \usebeamercolor[fg]{normal text}
@@ -60,7 +160,257 @@
 \item Explain how customers can refuse or correct the proposed interaction.
 \end{slidebullets}
 \vfill
-\note{The relevant customer outcome depends on the product and action. A higher platform metric can conceal costs outside the optimized objective.}
+\note{The relevant customer outcome depends on the product and action. A higher platform metric can conceal costs outside the optimized objective.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{Who May Choose the Objective?}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Distinguish the sponsor’s preference from the analyst’s duty.
+\item Identify the customer’s authority over their own choice.
+\item Examine conflicts of interest in the evidence.
+\end{slidebullets}
+\vfill
+\note{An analyst’s employment explains an incentive but does not justify every objective. Public claims and customer interventions require reasons responsive to the people they affect.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{The Person Exceeds the Recorded Response}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Observed behavior informs empirical claims.
+\item Practical standing supplies reasons for respect.
+\item A complete statistical fit does not settle moral authority.
+\end{slidebullets}
+\vfill
+\note{The Kantian distinction between phenomena and noumena concerns the limits of theoretical knowledge (Kant, 1781/1787). Its marketing application resists treating a behavioral representation as a complete account of the person. Practical justification has its own premises.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{Commercial Success and a Defensible End}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Identify the objective the system optimizes.
+\item Describe a person’s strongest objection.
+\item Compare a feasible less burdensome alternative.
+\end{slidebullets}
+\vfill
+\note{Technical effectiveness can intensify an objectionable practice. Evaluate the end and procedure directly before treating an accuracy improvement as a reason for deployment.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{Different Decisions Need Different Evidence}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item An inquiry, interim protection, and a final remedy differ.
+\item Compare the consequences of false alarms and missed harm.
+\item Preserve the distinction between suspicion and established causation.
+\end{slidebullets}
+\vfill
+\note{A single significance threshold cannot settle every institutional decision. The appropriate standard depends on what the action imposes, how reversible it is, and the reasons of those affected.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{An Institution’s Process Can Change the Interpretation}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Trace decisions through documents and accounts.
+\item Distinguish intentions, permissions, and realized obligations.
+\item Preserve contradictory evidence and context.
+\end{slidebullets}
+\vfill
+\note{Institutional detail can show why a measured indicator differs from a household burden. Qualitative evidence is strongest when its analytical approach and inferential scope are explicit.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{A Restricted Record and a Public Claim}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Identify who can inspect and reproduce the result.
+\item Examine release and publication conditions.
+\item Match public reliance to available scrutiny.
+\end{slidebullets}
+\vfill
+\note{Confidentiality can protect legitimate interests while limiting independent challenge. The relevant question is whether the restriction and the reliance placed on the result can be justified to affected people.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{A Principle Stated in General Terms}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Name the circumstances, action, and end.
+\item Apply the principle to comparable people.
+\item Explain why a person could reasonably reject it.
+\end{slidebullets}
+\vfill
+\note{A maxim makes the proposed conduct available for assessment. Kantian universalization and Scanlonian reasonable rejection use different philosophical tests; state the test and premises rather than blending them into a score.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{The Strongest Reply Matters}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Give the objection its most defensible form.
+\item Identify whether it changes a factual or moral premise.
+\item Revise the action when the reply succeeds.
+\end{slidebullets}
+\vfill
+\note{A robust argument should survive a serious alternative explanation or moral complaint. A reply that merely repeats commercial benefit does not answer an objection about authority or severe personal burden.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{A Decision Defended Before Its Stakeholders}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A team proposes deployment of a marketing system using a course case. Other groups take the perspective of customers, an analyst, and an institution responsible for oversight.
+\item Ought the decision proceed, change, or wait? Defend one action to those affected.
+\item Discuss in a small group and give one reason for your initial judgment.
+\end{slidebullets}
+\vfill
+\note{A team proposes deployment of a marketing system using a course case. Other groups take the perspective of customers, an analyst, and an institution responsible for oversight.
+
+\href{activities/S15.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{Evidence for the Comparison}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item The proposal specifies its action and comparison.
+\item The evidence identifies both supported claims and unresolved risk.
+\item Affected people can raise distinct reasonable complaints.
+\end{slidebullets}
+\vfill
+\note{Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+
+\href{activities/S15.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{A Defensible Group Response}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Defend the proposal in a brief connected argument.
+\item Develop a serious objection from another stakeholder’s position.
+\item Revise the action, principle, or evidence plan in response.
+\end{slidebullets}
+\vfill
+\note{Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+\href{activities/S15.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{The Strongest Challenge}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Which premise is doing the most work?
+\item Does the alternative impose a more serious personal burden?
+\item What would trigger suspension after deployment?
+\end{slidebullets}
+\vfill
+\note{Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+\href{activities/S15.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{Reasons for the Revised Decision}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Name the action justified under the stated conditions.
+\item Explain the strongest unresolved objection.
+\item Assign responsibility for observation, challenge, and revision.
+\end{slidebullets}
+\vfill
+\note{A complete recommendation connects a decision to evidence and reasons owed to people. The quality of the response depends on whether it addresses the objection’s mechanism and consequence. A revision can improve the proposal without abandoning the supported analysis.
+
+\href{activities/S15.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/return_to_market.png}};
+\end{tikzpicture}
+\note{Deployment supplies new evidence and new reasons. A decision remains open to correction after it succeeds commercially.
+
+Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
+\end{frame}
+\begin{frame}{Deployment Remains a Revisable Decision}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S15_revision.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Revision criteria include customer objections as well as performance.\par}
+\note{Set the observation window, responsible decision maker, and feasible corrective action before deployment. An intervention can meet a commercial target and still require revision when its burden or procedure is unjustifiable. A continuing decision needs continuing reasons.
+
+Marketing Analytics Lecture Notes, corresponding module.}
+\end{frame}
+\begin{frame}{The Cost of Being Wrong}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Name the person bearing each type of error.
+\item Compare severity, duration, and reversibility.
+\item State why the proposed response is proportionate.
+\end{slidebullets}
+\vfill
+\note{Corporate losses can reach workers, suppliers, or shareholders through specific mechanisms. Trace those effects instead of treating an accounting loss as either automatically overriding or automatically irrelevant to human interests.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{A Result That Could Change the Decision}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Identify the most consequential uncertain parameter.
+\item Show the threshold at which the preferred action changes.
+\item Consider a feasible test that could resolve that uncertainty.
+\end{slidebullets}
+\vfill
+\note{Sensitivity should connect uncertainty to action. A wide parameter range is useful when it reveals whether the decision is stable or fragile.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{A New Setting Creates a New Claim}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Compare the institutions and available alternatives.
+\item Identify the mechanism expected to persist.
+\item Specify the validation needed before transfer.
+\end{slidebullets}
+\vfill
+\note{A result travels through an argument about the new setting. Similar data columns or a familiar model class do not establish that the same intervention has the same consequences.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{A Feasible Stopping Rule}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Choose an observable trigger for review.
+\item Give someone authority to suspend the action.
+\item Preserve a route for customer challenge.
+\end{slidebullets}
+\vfill
+\note{A stopping rule requires an operational response. Monitoring a statistic without the authority or capacity to act can leave affected people exposed despite a warning.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
 \end{frame}
 \begin{frame}{Regulatory Scope}
 \usebeamercolor[fg]{normal text}
@@ -71,18 +421,22 @@
 \item Match the evidence supporting a claim to what customers will understand.
 \end{slidebullets}
 \vfill
-\note{The primary-source record should identify the effective date and consequential exclusions. A legal conclusion for one sector or jurisdiction should not be transferred mechanically to another.}
+\note{The primary-source record should identify the effective date and consequential exclusions. A legal conclusion for one sector or jurisdiction should not be transferred mechanically to another.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
 \end{frame}
-\begin{frame}{Presentation Discussion}
+\begin{frame}{A Public Explanation with Honest Scope}
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
-\item Is the recommendation supported for the stated population?
-\item What analytical or customer risk has the largest consequence?
-\item Which part of the result can be reproduced independently?
+\item State the finding and its consequential uncertainty.
+\item Keep the recommendation’s premise visible.
+\item Correct a misleading claim at the point of reliance.
 \end{slidebullets}
 \vfill
-\note{Feedback should name an observable gap in the evidence or a specific counterexample. The strongest response supplies a corrected comparison or explains why the original remains valid.}
+\note{Public communication should preserve what changes the interpretation. Institutional prestige increases reach, which makes a missing qualification practically consequential.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
 \end{frame}
 \begin{frame}{A Deployment Comparison}
 \usebeamercolor[fg]{normal text}
@@ -93,7 +447,164 @@
 \item Set a response when quality or customer outcomes deteriorate.
 \end{slidebullets}
 \vfill
-\note{A policy that changes exposure can also change future training data. Evaluation after deployment needs versioned inputs, outcomes, and policy rules.}
+\note{A policy that changes exposure can also change future training data. Evaluation after deployment needs versioned inputs, outcomes, and policy rules.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
+\end{frame}
+\begin{frame}{Whose Loss Supplies a Reason?}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.73\textheight}
+\input{../06_Lecture_Notes/figures/M09_human_burdens_and_corporate_losses.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Compare personal burdens and feasible alternatives before deciding who bears uncertainty.\par}
+\note{Moral agency, moral patiency, and legal personality answer distinct questions (Hess, 2013; Kelley, 2025). Corporate protections can rest on individual interests (Pasternak, 2017). Under the fixed-payment case, the remaining objection concerns shareholder surplus, with no additional hypothetical worker or supplier loss. Compare serious consumer burdens with each shareholder's actual complaint and legitimate expectations (Scanlon, 1998, chapter 5). Do not count the same loss twice as corporate harm and shareholder harm. Stronger corporate-standing accounts remain an objection to consider (Silver, 2019), but do not establish priority for profit over serious personal injury. Inverse power informs which harms remain difficult to detect; it does not choose the moral response. Records requests, reversible safeguards, accusations, and sanctions require different justifications. M9 §§9.83.1–9.83.4.
+
+\url{../01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/README.md} ; \url{../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md}}
+\end{frame}
+\begin{frame}{How Agreements Can Shape the Public Record}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
+\input{../06_Lecture_Notes/figures/M09_restricted_research.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Identify actual terms: access, permitted analysis, and publication are separate gates.\par}
+\note{An NDA may concern confidentiality alone; a data-use or research agreement may add scope, linkage, review, or publication terms. Distinguish a fixed review for disclosure risks from discretionary sponsor approval. Selection at publication can change the visible literature even when the preselection estimator is unbiased. Unknown terms do not reveal hidden results. Contract provisions have been studied in clinical research (Mello et al., 2005); no marketing prevalence claim follows. M9 §9.65 distinguishes ICMJE guidance and AEA policy, with their applicable scope.
+
+M9 §§9.60–9.65. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
+\end{frame}
+\begin{frame}{Opening Can Follow Economic Exposure}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.73\textheight}
+\input{../06_Lecture_Notes/figures/M06_project_windows.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small The baseline and donor population change the comparison.\par}
+\note{Measuring from before commitments gives a completed-project increment of 10, from which equal canceled and unexposed donor weights subtract 3. Starting after commitments instead measures the additional operating increment of 4. The canceled-project costs are constant over this shorter interval and consequently contribute no change to that DiD. The effect of the window therefore depends on dated obligations and donor weights, which are needed for an assessment of the paper.
+
+\url{../03_Data_and_Code/Bad_Controls/README.md}}
+\end{frame}
+\begin{frame}{Different Questions Have Different Rejection Regions}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
+\input{../06_Lecture_Notes/figures/M06_null_and_harm_regions.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Fixed Gaussian SE: USD 1.059/MWh; 5\% tests; illustrative margin USD 2/MWh.\par}
+\note{Both regions use the same fixed reported uncertainty. The zero-null test detects values far enough from zero. Evidence excluding an increase of two dollars per MWh instead requires a sufficiently low estimate. The point estimate of 1.749 satisfies neither rejection condition. This distinguishes tests of different hypotheses without changing the data. The reference exposure is 100 times 456/6804, a ratio of reported means. M6 §§6.47–6.49.
+
+\url{../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md}}
+\end{frame}
+\begin{frame}{A Fitted Response Leaves Its Mechanism Open}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.69\textheight}
+\input{../06_Lecture_Notes/figures/M04_heterogeneity_equivalence.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small An imposed restriction shift is offset by the latent taste distribution.\par}
+\note{The account data establish the fitted distribution. The taste-versus-restriction shifts are constructed. They show non-identification under this observation equation. Contracts, alternatives, or new variation could distinguish the mechanisms. A hypothetical harmful and harmless state with the same data distribution also have the same flagging probability under any data-only rule. No misconduct is measured in these accounts.
+
+M4 §4.31.2. \url{../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md}}
+\end{frame}
+\begin{frame}{Small Weight Changes Can Change the First Item}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
+\input{../06_Lecture_Notes/figures/M07_goal_blend.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Synthetic item scores. Relevance and goal scores stay fixed.\par}
+\note{A recommendation can be discontinuous in a tuning weight. Sensitivity analysis should report the ranking itself, not only smooth average scores.
+
+M7, Section 7.12.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md}}
+\end{frame}
+\begin{frame}{Average and Marginal Returns Can Disagree}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
+\input{../06_Lecture_Notes/figures/M08_marginal_returns.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Synthetic known response curves. Total spending is fixed at 60 thousand dollars.\par}
+\note{The response curves are 100 times one minus exp(-sA/20) and 80 times one minus exp(-sB/40). The interior allocation equalizes marginal returns.
+
+M8, Section 8.4, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}}
+\end{frame}
+\begin{frame}{Compare Reasons for Rejecting Each Principle}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.7\textheight}
+\input{../06_Lecture_Notes/figures/M09_reasonable_rejection.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Compare affected positions and feasible alternatives; answer the strongest objection.\par}
+\note{Reasonable rejection is a judgment about reasons under principles of general regulation (Scanlon, 1998). It is not a vote or an automatic veto. In this hypothetical case, optional offers preserve persuasion without imposing it as a condition of exit. The comparison assumes necessary protections can be supplied at reasonable cost. A surviving objection requires revising the alternative or the conclusion.
+
+M9 §§9.30–9.32; selected readings on reasons and stakeholder obligations. \url{../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md}}
+\end{frame}
+\begin{frame}{A Decision That Remains Answerable}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item State the action justified by the current evidence.
+\item Identify the strongest unresolved reason against it.
+\item Name the observation or objection that warrants revision.
+\end{slidebullets}
+\vfill
+\note{A defensible recommendation ends with its supported consequence and a concrete path for reconsideration. Continued measurement serves that responsibility rather than replacing it.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
 \end{frame}
 \begin{frame}{An Evidence-Based Recommendation}
 \usebeamercolor[fg]{normal text}
@@ -104,6 +615,8 @@
 \item Identify the next concrete extension supported by the evidence.
 \end{slidebullets}
 \vfill
-\note{A conditional recommendation can be decisive when its conditions are measurable. The final decision should remain traceable to the data, assumptions, and customer outcomes.}
+\note{A conditional recommendation can be decisive when its conditions are measurable. The final decision should remain traceable to the data, assumptions, and customer outcomes.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md}{M8 lecture notes}}
 \end{frame}
 \end{document}

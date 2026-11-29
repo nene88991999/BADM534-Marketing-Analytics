@@ -23,7 +23,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   Links RFM summaries to a probability model (Pareto/NBD plus gamma-gamma) so that recency, frequency and monetary value map into CLV through 'iso-value' curves.
   *Use in wiki:* Academic anchor that turns M2's descriptive RFM into M4's CLV; instructor background plus a figure to show in class.
   [Open-access copy](http://www.brucehardie.com/papers/rfm_clv_2005-02-16.pdf)
-  *Note:* The fetched PDF is the authors' February 2005 working-paper version and does not name the journal. Publication in JMR 42(4), 2005, is from instructor knowledge and was not verified here; no DOI seen.
+  *Note:* The linked PDF is the authors' February 2005 working-paper version. It does not establish the journal metadata or DOI; verify those separately when citing the published article.
 
 - [recommended] **[Google Analytics demo account](https://support.google.com/analytics/answer/6367342)** (2026). Google. *Analytics Help*
   `documentation` · `intro` · `access: free-registration`
@@ -43,7 +43,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   Defines cohort settings in GA4: inclusion criteria, return criteria, granularity, and standard, rolling or cumulative calculation.
   *Use in wiki:* Concept page for cohort retention; students then build the same table from Online Retail II in pandas.
   Tools: Google Analytics 4
-  *Note:* No verified Python cohort-analysis tutorial was found before the search budget ran out (gap).
+  *Note:* GA4 documentation specifies cohort settings. A Python implementation must define equivalent inclusion, return, and observation rules explicitly.
 
 ## Collecting Data from APIs
 
@@ -152,7 +152,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   Practical introduction to the why and how of good graphics, from perception and honesty to workflow, with a full draft readable online.
   *Use in wiki:* Assign Chapter 1 ('Look at data') for perception and honesty principles; skip the R code.
   Tools: R, ggplot2
-  *Note:* Code is R/ggplot2, not Python. The online text is a 2018-04-25 draft. The full subtitle and the free-access status are from instructor knowledge; the page shows purchase links but no license.
+  *Note:* The online version is dated April 25, 2018 and uses R/ggplot2. The reviewed page supplies purchase links without an explicit redistribution license.
 
 - [recommended] **[The Visual Display of Quantitative Information (2nd ed.)](https://www.edwardtufte.com/book/the-visual-display-of-quantitative-information/)** (2001). Tufte, E.R. *Graphics Press*
   `book` · `intro` · `access: paid`
@@ -212,8 +212,8 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
 - [core] **[storytelling with data: a data visualization guide for business professionals](https://www.storytellingwithdata.com/books)** (2015). Knaflic, C.N. *Wiley*
   `book` · `intro` · `access: paid`
   Business-oriented guide to context, choosing visuals, removing clutter, focusing attention and telling a story. The companion site adds free makeovers, a chart guide, a podcast and sample chapters.
-  *Use in wiki:* Core M2 reading for the blog-post deliverable; use SWD 'makeovers' as before-and-after critique exercises.
-  *Note:* Year and publisher (2015, Wiley) are from instructor knowledge; the books page links to Wiley but shows no dates. Free chart guide: https://www.storytellingwithdata.com/chart-guide . Workbook 'let's practice!' has exercise solutions on the site.
+  *Use in wiki:* Use the visual makeovers as M2 exercises in choosing comparisons and directing attention to evidence.
+  *Note:* The reviewed books page links to Wiley without establishing a publication date. The free chart guide is at https://www.storytellingwithdata.com/chart-guide; the workbook's site includes exercise solutions.
 
 - [core] **[The Minto Pyramid Principle: Logic in Writing, Thinking and Problem Solving](https://www.barbaraminto.com/)** (1996). Minto, B. *Minto International (barbaraminto.com)*
   `book` · `intro` · `access: paid`

@@ -4,42 +4,38 @@ By Nathan Yang
 
 [Combined Deck](Marketing_Analytics_Lectures.pdf) | [Session Plan](SESSION_PLAN.md) | [Lecture Notes](../06_Lecture_Notes/README.md) | [Course Map](../COURSE_MAP.md)
 
-Fifteen 170-minute meetings cover the eight core modules and Marketing Dialectics. There are 13 instructional meetings and two provisional presentation meetings, with no guest speakers. The [Spring 2027 syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) supplies confirmed logistics; assessment requirements remain pending.
+Fifteen decks provide 45 slides per 170-minute meeting, for 675 slides in total. Each session develops a managerial decision through conceptual explanations, editable TikZ figures, worked comparisons, and a 25-minute midpoint activity. Complete calculations and runnable Python remain in the linked notes and data folders.
+
+The [Spring 2027 syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) supplies confirmed logistics. Sessions 8 and 15 are evidence and presentation workshops; graded presentation requirements remain pending. There are no guest speakers.
 
 ## Session Decks
 
-| Session | Topic | PDF | Markdown | LaTeX |
-| --- | --- | --- | --- | --- |
-| 01 | Marketing Decisions and AI-Assisted Coding | [Slides](S01_Marketing_Decisions_and_AI_Coding.pdf) | [Companion](S01_Marketing_Decisions_and_AI_Coding.md) | [Source](S01_Marketing_Decisions_and_AI_Coding.tex) |
-| 02 | Customer Data and Measurement | [Slides](S02_Customer_Data_and_Measurement.pdf) | [Companion](S02_Customer_Data_and_Measurement.md) | [Source](S02_Customer_Data_and_Measurement.tex) |
-| 03 | Visualization and Data Quality | [Slides](S03_Visualization_and_Data_Quality.pdf) | [Companion](S03_Visualization_and_Data_Quality.md) | [Source](S03_Visualization_and_Data_Quality.tex) |
-| 04 | Regression and Marketing Interpretation | [Slides](S04_Regression_and_Marketing_Interpretation.pdf) | [Companion](S04_Regression_and_Marketing_Interpretation.md) | [Source](S04_Regression_and_Marketing_Interpretation.tex) |
-| 05 | Conjoint and Product Design | [Slides](S05_Conjoint_and_Product_Design.pdf) | [Companion](S05_Conjoint_and_Product_Design.md) | [Source](S05_Conjoint_and_Product_Design.tex) |
-| 06 | Segmentation and Customer Lifetime Value | [Slides](S06_Segmentation_and_Customer_Lifetime_Value.pdf) | [Companion](S06_Segmentation_and_Customer_Lifetime_Value.md) | [Source](S06_Segmentation_and_Customer_Lifetime_Value.tex) |
-| 07 | Text, Social Media, and Networks | [Slides](S07_Text_Social_Media_and_Networks.pdf) | [Companion](S07_Text_Social_Media_and_Networks.md) | [Source](S07_Text_Social_Media_and_Networks.tex) |
-| 08 | Project Evidence and Midterm Presentations | [Slides](S08_Project_Evidence_and_Midterm_Presentations.pdf) | [Companion](S08_Project_Evidence_and_Midterm_Presentations.md) | [Source](S08_Project_Evidence_and_Midterm_Presentations.tex) |
-| 09 | Experiments and Incremental Value | [Slides](S09_Experiments_and_Incremental_Value.pdf) | [Companion](S09_Experiments_and_Incremental_Value.md) | [Source](S09_Experiments_and_Incremental_Value.tex) |
-| 10 | Causal Comparisons and Policy Evaluation | [Slides](S10_Causal_Comparisons_and_Policy_Evaluation.pdf) | [Companion](S10_Causal_Comparisons_and_Policy_Evaluation.md) | [Source](S10_Causal_Comparisons_and_Policy_Evaluation.tex) |
-| 11 | Prediction, Validation, and Marketing Actions | [Slides](S11_Prediction_Validation_and_Marketing_Actions.pdf) | [Companion](S11_Prediction_Validation_and_Marketing_Actions.md) | [Source](S11_Prediction_Validation_and_Marketing_Actions.tex) |
-| 12 | Recommendation Systems and Customer Goals | [Slides](S12_Recommendation_Systems_and_Customer_Goals.pdf) | [Companion](S12_Recommendation_Systems_and_Customer_Goals.md) | [Source](S12_Recommendation_Systems_and_Customer_Goals.tex) |
-| 13 | Adaptive Recommendations and Marketing Budgets | [Slides](S13_Adaptive_Recommendations_and_Marketing_Budgets.pdf) | [Companion](S13_Adaptive_Recommendations_and_Marketing_Budgets.md) | [Source](S13_Adaptive_Recommendations_and_Marketing_Budgets.tex) |
-| 14 | Generative AI, Consumer Choice, and Regulation | [Slides](S14_Generative_AI_Consumer_Choice_and_Regulation.pdf) | [Companion](S14_Generative_AI_Consumer_Choice_and_Regulation.md) | [Source](S14_Generative_AI_Consumer_Choice_and_Regulation.tex) |
-| 15 | Integrated Decisions and Final Presentations | [Slides](S15_Integrated_Decisions_and_Final_Presentations.pdf) | [Companion](S15_Integrated_Decisions_and_Final_Presentations.md) | [Source](S15_Integrated_Decisions_and_Final_Presentations.tex) |
+| Session | Topic | PDF | Companion | LaTeX | Activity |
+| --- | --- | --- | --- | --- | --- |
+| 01 | Marketing Decisions and AI-Assisted Coding | [Slides](S01_Marketing_Decisions_and_AI_Coding.pdf) | [Notes](S01_Marketing_Decisions_and_AI_Coding.md) | [Source](S01_Marketing_Decisions_and_AI_Coding.tex) | [Worksheet](activities/S01.md) |
+| 02 | Customer Data and Measurement | [Slides](S02_Customer_Data_and_Measurement.pdf) | [Notes](S02_Customer_Data_and_Measurement.md) | [Source](S02_Customer_Data_and_Measurement.tex) | [Worksheet](activities/S02.md) |
+| 03 | Visualization and Data Quality | [Slides](S03_Visualization_and_Data_Quality.pdf) | [Notes](S03_Visualization_and_Data_Quality.md) | [Source](S03_Visualization_and_Data_Quality.tex) | [Worksheet](activities/S03.md) |
+| 04 | Regression and Marketing Interpretation | [Slides](S04_Regression_and_Marketing_Interpretation.pdf) | [Notes](S04_Regression_and_Marketing_Interpretation.md) | [Source](S04_Regression_and_Marketing_Interpretation.tex) | [Worksheet](activities/S04.md) |
+| 05 | Conjoint and Product Design | [Slides](S05_Conjoint_and_Product_Design.pdf) | [Notes](S05_Conjoint_and_Product_Design.md) | [Source](S05_Conjoint_and_Product_Design.tex) | [Worksheet](activities/S05.md) |
+| 06 | Segmentation and Customer Lifetime Value | [Slides](S06_Segmentation_and_Customer_Lifetime_Value.pdf) | [Notes](S06_Segmentation_and_Customer_Lifetime_Value.md) | [Source](S06_Segmentation_and_Customer_Lifetime_Value.tex) | [Worksheet](activities/S06.md) |
+| 07 | Text, Social Media, and Networks | [Slides](S07_Text_Social_Media_and_Networks.pdf) | [Notes](S07_Text_Social_Media_and_Networks.md) | [Source](S07_Text_Social_Media_and_Networks.tex) | [Worksheet](activities/S07.md) |
+| 08 | Project Evidence and Midterm Presentations | [Slides](S08_Project_Evidence_and_Midterm_Presentations.pdf) | [Notes](S08_Project_Evidence_and_Midterm_Presentations.md) | [Source](S08_Project_Evidence_and_Midterm_Presentations.tex) | [Worksheet](activities/S08.md) |
+| 09 | Experiments and Incremental Value | [Slides](S09_Experiments_and_Incremental_Value.pdf) | [Notes](S09_Experiments_and_Incremental_Value.md) | [Source](S09_Experiments_and_Incremental_Value.tex) | [Worksheet](activities/S09.md) |
+| 10 | Causal Comparisons and Policy Evaluation | [Slides](S10_Causal_Comparisons_and_Policy_Evaluation.pdf) | [Notes](S10_Causal_Comparisons_and_Policy_Evaluation.md) | [Source](S10_Causal_Comparisons_and_Policy_Evaluation.tex) | [Worksheet](activities/S10.md) |
+| 11 | Prediction, Validation, and Marketing Actions | [Slides](S11_Prediction_Validation_and_Marketing_Actions.pdf) | [Notes](S11_Prediction_Validation_and_Marketing_Actions.md) | [Source](S11_Prediction_Validation_and_Marketing_Actions.tex) | [Worksheet](activities/S11.md) |
+| 12 | Recommendation Systems and Customer Goals | [Slides](S12_Recommendation_Systems_and_Customer_Goals.pdf) | [Notes](S12_Recommendation_Systems_and_Customer_Goals.md) | [Source](S12_Recommendation_Systems_and_Customer_Goals.tex) | [Worksheet](activities/S12.md) |
+| 13 | Adaptive Recommendations and Marketing Budgets | [Slides](S13_Adaptive_Recommendations_and_Marketing_Budgets.pdf) | [Notes](S13_Adaptive_Recommendations_and_Marketing_Budgets.md) | [Source](S13_Adaptive_Recommendations_and_Marketing_Budgets.tex) | [Worksheet](activities/S13.md) |
+| 14 | Generative AI, Consumer Choice, and Regulation | [Slides](S14_Generative_AI_Consumer_Choice_and_Regulation.pdf) | [Notes](S14_Generative_AI_Consumer_Choice_and_Regulation.md) | [Source](S14_Generative_AI_Consumer_Choice_and_Regulation.tex) | [Worksheet](activities/S14.md) |
+| 15 | Integrated Decisions and Final Presentations | [Slides](S15_Integrated_Decisions_and_Final_Presentations.pdf) | [Notes](S15_Integrated_Decisions_and_Final_Presentations.md) | [Source](S15_Integrated_Decisions_and_Final_Presentations.tex) | [Worksheet](activities/S15.md) |
 
-## Cases and Practice
+## Class Discussion and Reproduction
 
-The [course map](../COURSE_MAP.md#worked-examples-and-practice) links recurring cases to notes, complete Python, and practice. Sessions 6 and 14 use subscription-fee salience to compare commercial retention with the customer's current reasons to purchase. The synthetic arithmetic accompanies a source-based Kantian and Scanlonian assessment; it estimates no effect in the published study.
+Slides 22–26 support the midpoint activity at minutes 75–100. Students identify the decision, assess the supplied evidence, develop a comparison, consider the strongest objection, and defend or revise their conclusion. A ten-minute break follows. The [session plan](SESSION_PLAN.md) provides the complete meeting rhythm.
 
-Sessions 9 and 14 connect inverse power to weak detection, household reassurance, and heterogeneity adjustment. The full arguments and numerical qualifications remain in M6 and M9. Project discussions examine both the strength of evidence and the treatment of affected people.
+The [course map](../COURSE_MAP.md#worked-examples-and-practice) links recurring cases to their data, complete Python, and extended practice. Each Markdown companion preserves projected text, equations, tables, figure descriptions, substantive presenter notes, and source references.
 
-## Format and Editing
+## Figures, Artwork, and Editing
 
-The decks use the supplied 16:9 Beamer format with parchment backgrounds, Illinois colors, editable TikZ, and Chinese ink-and-color artwork. [Art direction](ART_DIRECTION.md) records the brushwork research and visual conventions. [Artwork provenance](assets/PROVENANCE.md) identifies the four generated illustrations and their prompts.
+The decks follow the 16:9 parchment Beamer template and Illinois palette. Thirty-one new conceptual TikZ figures supplement the analytical figures shared with the lecture notes. Thirty distinct Chinese ink-and-color illustrations provide two scenes per meeting. [Art direction](ART_DIRECTION.md) records the brushwork conventions; [provenance and prompts](assets/PROVENANCE.md) identify the generated artwork. Artistic scenes are conceptual analogies. Quantitative comparisons remain in editable analytical figures.
 
-Edit [source/sessions.json](source/sessions.json) and [theme.tex](theme.tex), then use [the build commands](BUILD.md) to refresh LaTeX, Markdown, and PDF together. Follow [AGENTS.md](AGENTS.md) when revising content or using these materials with an assistant.
-
-Markdown companions identify the session and module, learning objectives, slide-number anchors, chart descriptions, definitions, equations, and referenced resources. Record the version in `session_plan.json`; identify omissions when preparing a shorter summary and link related labs when available.
-
-## Identification and Grounds for Investigation
-
-Session 10 compares causal targets, power, pre-trend diagnostics, and sparse comparison groups. Session 14 evaluates a causal-proof requirement through Scanlonian reasons and a qualitative household-cost inquiry. The [reading route](../01_Resources/55_Identification_and_Consumer_Protection/README.md) and [complete Python](../03_Data_and_Code/Identification_and_Protection/README.md) retain both the precision-cost case and the delayed-harm counterexample.
+Edit [session sources](source/sessions.json), [the common theme](theme.tex), and the relevant figure source. Follow [the build commands](BUILD.md) to regenerate LaTeX, Markdown, and PDF together. [AGENTS.md](AGENTS.md) records the editing and verification conventions.

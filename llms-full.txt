@@ -12,7 +12,7 @@ Generated from course.json and the source files identified below. This file cont
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-11-28",
+  "updated_on": "2026-11-29",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -22,7 +22,7 @@ Generated from course.json and the source files identified below. This file cont
       15
     ],
     "presentation_meetings_status": "provisional; no assessment requirements released",
-    "ethics_and_regulation": "integrated across M1\u2013M8, with M9 Marketing Dialectics in the existing 75-minute Session 14 block"
+    "ethics_and_regulation": "integrated across M1\u2013M8, with M9 Marketing Dialectics developed throughout Session 14 and recurring cases"
   },
   "current_syllabus": "02_Syllabus/Marketing_Analytics_Syllabus.md",
   "current_schedule": "05_Slides/SESSION_PLAN.md",
@@ -511,12 +511,28 @@ Generated from course.json and the source files identified below. This file cont
     "03_Data_and_Code/Identification_and_Protection/README.md",
     "08_Wiki/scanlon/README.md",
     "08_Wiki/scanlon/GUIDE.md",
-    "08_Wiki/scanlon/AGENTS.md"
+    "08_Wiki/scanlon/AGENTS.md",
+    "05_Slides/activities/README.md",
+    "05_Slides/activities/S01.md",
+    "05_Slides/activities/S02.md",
+    "05_Slides/activities/S03.md",
+    "05_Slides/activities/S04.md",
+    "05_Slides/activities/S05.md",
+    "05_Slides/activities/S06.md",
+    "05_Slides/activities/S07.md",
+    "05_Slides/activities/S08.md",
+    "05_Slides/activities/S09.md",
+    "05_Slides/activities/S10.md",
+    "05_Slides/activities/S11.md",
+    "05_Slides/activities/S12.md",
+    "05_Slides/activities/S13.md",
+    "05_Slides/activities/S14.md",
+    "05_Slides/activities/S15.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-11-28",
+    "updated_on": "2026-11-29",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -560,12 +576,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-11-28-identification-and-consumer-protection",
+    "revision": "2026-11-29-conceptual-lectures-and-writing-alignment",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 171,
-    "pages": 751,
+    "pages": 750,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -694,7 +710,7 @@ Generated from course.json and the source files identified below. This file cont
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
   "lectures": {
     "status": "available",
-    "updated_on": "2026-11-28",
+    "updated_on": "2026-11-29",
     "index": "05_Slides/README.md",
     "combined_pdf": "05_Slides/Marketing_Analytics_Lectures.pdf",
     "session_plan": "05_Slides/SESSION_PLAN.md",
@@ -703,11 +719,18 @@ Generated from course.json and the source files identified below. This file cont
     "author": "Nathan Yang",
     "meetings": 15,
     "minutes_per_meeting": 170,
-    "slides": 605,
+    "slides": 675,
     "art_direction": "05_Slides/ART_DIRECTION.md",
     "artwork_provenance": "05_Slides/assets/PROVENANCE.md",
     "calendar_status": "available; Spring 2027 dates verified against the official academic calendar and course listing",
-    "presentation_requirements_status": "not released"
+    "presentation_requirements_status": "not released",
+    "slides_per_meeting": 45,
+    "midpoint_activity_minutes": 25,
+    "midpoint_activity_start_minute": 75,
+    "activity_index": "05_Slides/activities/README.md",
+    "artwork_count": 30,
+    "new_conceptual_figures": 31,
+    "conceptual_figure_index": "05_Slides/figures/README.md"
   },
   "term": "Spring 2027",
   "instructor_email": "ncyang@illinois.edu",
@@ -1282,7 +1305,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-11-28-scanlonian-scrutiny-app",
+  "revision": "2026-11-29-conceptual-lectures-and-writing-alignment",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2037,7 +2060,9 @@ By Nathan Yang
 
 Marketing decisions, AI-assisted coding, and philosophical reasoning about evidence, purposes, and obligations.
 
-**Status:** course preparation, with lecture notes and 15 session decks covering the eight core modules and Marketing Dialectics. The [Spring 2027 syllabus](02_Syllabus/Marketing_Analytics_Syllabus.md) and dated meeting plan are available. Assignments, grading rules, and assessment policies remain pending. The [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) is published on GitHub Pages and provides interactive article assessment. The [electricity lesson](08_Wiki/pilot/README.md) remains a separate local pilot; the broader wiki remains pending. Resource recommendations and teaching suggestions are not assigned work.
+The course provides lecture notes, 15 conceptual session decks of 45 slides each, and a midpoint activity for every meeting. The [Spring 2027 syllabus](02_Syllabus/Marketing_Analytics_Syllabus.md) and dated meeting plan are available. Assignments, grading rules, and assessment policies remain pending.
+
+[Scanlonian Scrutiny](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) provides interactive article assessment on GitHub Pages. The [electricity lesson](08_Wiki/pilot/README.md) remains a local pilot, and the broader wiki remains pending. Reading recommendations and practice guides establish no assigned work.
 
 ## Start Here
 
@@ -2046,8 +2071,8 @@ Marketing decisions, AI-assisted coding, and philosophical reasoning about evide
 - **Coding agents:** read [AGENTS.md](AGENTS.md) and [course.json](course.json) before interpreting course requirements or changing files.
 - **One-file LLM context:** download [llms-full.txt](llms-full.txt). It contains the navigation guides and compact resource metadata, with source paths for follow-up reading.
 - **Instructor:** use [CONTRIBUTING.md](CONTRIBUTING.md) to add materials and publish reviewed updates, following the [course writing guide](WRITING_STYLE.md).
-- **Lecture notes:** begin with the [Preface](06_Lecture_Notes/Preface.md) on analytical tools and philosophical reasoning, then read the [lecture notes](06_Lecture_Notes/README.md), with editable TikZ figures, complete Python code, [recurring mHealth cases](03_Data_and_Code/mHealth/recurring_examples/README.md), [McDonald's availability cases](03_Data_and_Code/McBroken/README.md), [generative-AI demand cases](03_Data_and_Code/GenAI_Demand/README.md), and [synthetic numerical examples](03_Data_and_Code/Lecture_Examples/README.md).
-- **Lectures:** read the [15 session decks](05_Slides/README.md) and [170-minute meeting plans](05_Slides/SESSION_PLAN.md), with [ethics and regulation](06_Lecture_Notes/ETHICS_AND_REGULATION.md) throughout.
+- **Lecture notes:** begin with the [Preface](06_Lecture_Notes/Preface.md), then use the [module notes](06_Lecture_Notes/README.md) for explanations, editable TikZ figures, and complete runnable Python.
+- **Lectures:** use the [45-slide session decks](05_Slides/README.md), [midpoint worksheets](05_Slides/activities/README.md), and [170-minute meeting plans](05_Slides/SESSION_PLAN.md). Ethics and regulation recur throughout the methods.
 - **Research library:** browse the [resource guide](01_Resources/README.md) and the [additional module catalog](01_Resources/00_Index/README.md). These overlapping collections retain their original provenance.
 
 ## Course Folders
@@ -2058,9 +2083,9 @@ Marketing decisions, AI-assisted coding, and philosophical reasoning about evide
 | [02_Syllabus](02_Syllabus/README.md) | Spring 2027 syllabus, confirmed logistics, and policy status |
 | [03_Data_and_Code](03_Data_and_Code/README.md) | Course datasets, dictionaries, scripts, notebooks, and code snippets |
 | [04_Assignments](04_Assignments/README.md) | Assignment briefs, rubrics, and assessment-specific AI rules |
-| [05_Slides](05_Slides/README.md) | Fifteen session decks, editable LaTeX, Markdown companions, and meeting plans |
+| [05_Slides](05_Slides/README.md) | Fifteen 45-slide decks, editable LaTeX and TikZ, Markdown companions, and midpoint activities |
 | [06_Lecture_Notes](06_Lecture_Notes/README.md) | Searchable written explanations and worked examples |
-| [07_Labs](07_Labs/README.md) | Course-tested notebooks, code, and environments |
+| [07_Labs](07_Labs/README.md) | Guided practice with linked code and verification records |
 | [08_Wiki](08_Wiki/README.md) | Scanlonian article-assessment app, electricity lesson pilot, and wiki development |
 
 ## Working with an LLM
@@ -2162,6 +2187,12 @@ Use explicit `\noindent` for the first prose paragraph after LaTeX headings, inc
 Choose figures that reveal a mechanism, pattern, or tradeoff that benefits from visual reasoning. Explain what a point or curve represents, what varies, and what stays fixed. Give standalone exhibits the units, population or synthetic setup, comparison, and uncertainty needed for interpretation. Keep analytical diagrams editable in TikZ and retain text descriptions. Use informative labels and line styles alongside color.
 
 Slides state the decision, comparison, and result concisely; presenter notes develop the reasoning and consequential conditions. Preserve readable type and open space. Rebuild Markdown companions and PDFs from their maintained sources, then inspect changed pages and neighboring page breaks.
+
+Each meeting uses 40–50 slides, including its cover and artwork, within 170 minutes. Develop the conceptual argument in the projected material. Keep complete programs, derivations, and extended comparisons in the linked notes and code. A diagram should expose a consequential relationship, such as a competing explanation, a change in the eligible population, or a conflict between commercial and customer outcomes.
+
+Place a substantive discussion or in-class activity near the middle of every meeting. Give students a decision, enough evidence to reason about it, a concrete task, and a comparison that could change their answer. Allow time for individual judgment, discussion, and a reasoned response. Activities are learning opportunities; they do not establish grading requirements.
+
+Use original Chinese ink-and-color illustrations throughout the decks, with distinct scenes for distinct ideas. Preserve the parchment background, Illinois palette, brush variation, dry-brush breaks, restrained washes, and open space. Keep analytical figures editable in TikZ. Artwork provides an analogy; numerical and causal claims need their own evidence.
 
 ## Maintained Sources
 
@@ -2286,6 +2317,8 @@ Marketing Analytics connects a managerial decision to evidence, implementation, 
 ## Notes and Learning Workflow
 
 Read the [Preface](06_Lecture_Notes/Preface.md), then the relevant [module notes](06_Lecture_Notes/README.md). The two PDF volumes include linked contents, editable TikZ figures, complete Python, and an alphabetized [glossary](06_Lecture_Notes/Glossary.md).
+
+Each [session deck](05_Slides/README.md) contains 45 conceptual slides. The [midpoint activity](05_Slides/activities/README.md) connects the class discussion to evidence and a reasoned decision; the notes and example folders supply the full calculation.
 
 Define the decision and observation unit, inspect inputs, implement small steps, verify calculations, and explain the supported conclusion. AI assistance does not replace responsibility for those choices. [Coding resources](01_Resources/09_AI_Assisted_Coding/README.md) and the [Student and LLM Guide](LLM_GUIDE.md) support this workflow.
 
@@ -2413,6 +2446,10 @@ When writing an explanation or revising course prose, follow [WRITING_STYLE.md](
 
 > Read the AI_Workflows README and the relevant M6–M8 note sections. Identify what changes across conditions, which outcomes guided development, and what evidence remains independent. Reproduce the relevant synthetic calculation, then explain which additional observations would be needed for a claim about actual model performance or business value.
 
+### Work Through a Class Activity
+
+> Read the session companion and its midpoint worksheet in 05_Slides/activities. Ask me to identify the decision, evidence, comparison, and strongest objection. Let me answer before offering feedback. Use the linked notes and code to check the comparison, and distinguish a supported conclusion from a remaining assumption.
+
 ### Prepare for Class
 
 > Use only the materials I provide to make a study outline for this module. Cite the supporting file and heading for each topic. Separate course requirements from optional background. Ask me five questions and wait for my answers before giving explanations.
@@ -2509,7 +2546,7 @@ Add released assignments to `released_assignments` in [course.json](../course.js
 
 Course datasets, data dictionaries, scripts, notebook examples, and code snippets for Marketing Analytics. Keep each example's data and code together in a subfolder organized by module or topic.
 
-**Status:** [synthetic lecture examples](Lecture_Examples/README.md) now cover the numerical cases in all eight modules, with verified Python calculations and small CSV files. Candidate datasets are in the [resource library's dataset guide](../01_Resources/10_Datasets_and_Project_Resources/Dataset_Guide/README.md) and [additional dataset collection](../01_Resources/20_Datasets/README.md).
+[Synthetic lecture examples](Lecture_Examples/README.md) provide hand-checkable calculations and small CSV files for all eight core modules. The [conceptual session decks](../05_Slides/README.md) link to complete programs here and in the notes. Candidate datasets are in the [resource library's dataset guide](../01_Resources/10_Datasets_and_Project_Resources/Dataset_Guide/README.md) and [additional dataset collection](../01_Resources/20_Datasets/README.md).
 
 The [mHealth food-log collection](mHealth/README.md) provides actual 2016 food entries and daily summaries with replacement user IDs, fixed ages, and perturbed weights. Its GitHub release contains the full compressed teaching files. The data dictionary, checksum-verified downloader, and agent guide are in the course folder. Read the transformation and sampling notes before analysis.
 
@@ -2733,6 +2770,8 @@ By Nathan Yang
 
 Both PDF volumes have linked contents and a glossary. Markdown modules provide searchable prose, figure descriptions, source links, and complete runnable Python. TikZ sources produce vector figures in the PDFs and matching PNG previews in Markdown. The [course map](../COURSE_MAP.md) connects examples, readings, and practice across modules; the [syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) establishes current coverage and logistics.
 
+The [45-slide session decks](../05_Slides/README.md) develop the conceptual comparisons for class. The notes retain the derivations, complete programs, and extended cases needed to reproduce and scrutinize those comparisons. [Midpoint worksheets](../05_Slides/activities/README.md) connect the class discussions to the relevant evidence.
+
 ## Modules and Syllabus Coverage
 
 | Module | Notes and Core Coverage | Cases and Figures |
@@ -2755,7 +2794,7 @@ M9 §9.7 examines a recommendation to make prepaid subscription fees salient (Iy
 
 ## Measurement Traditions and Evidence for Protection
 
-M6 §§6.52–6.55 separates identification, detection, and grounds for inquiry, with [complete synthetic Python](../03_Data_and_Code/Identification_and_Protection/README.md). M9 §9.86 evaluates causal teachings, reasonable protection, and a household-cost investigation. M6 §§6.33–6.34 develops inverse power (Andrews, 1989); §6.46 examines detection after heterogeneity adjustment. M8 §8.31.1 and M9 §§9.26, 9.83 assess the HBS reassurance and compare human burdens with residual shareholder returns. [Evidence standards practice](../07_Labs/Evidence_Standards/README.md) connects these calculations to reasons for investigation or protection. The [course map](../COURSE_MAP.md#recurring-decisions) supplies the other recurring case routes.
+M6 §§6.52–6.55 separate identification, detection, and grounds for inquiry, with [complete synthetic Python](../03_Data_and_Code/Identification_and_Protection/README.md). M9 §9.86 evaluates causal teachings, reasonable protection, and a household-cost investigation. M6 §§6.33–6.34 develops inverse power (Andrews, 1989); §6.46 examines detection after heterogeneity adjustment. M8 §8.31.1 and M9 §§9.26, 9.83 assess the HBS reassurance and compare human burdens with residual shareholder returns. [Evidence standards practice](../07_Labs/Evidence_Standards/README.md) connects these calculations to reasons for investigation or protection. The [course map](../COURSE_MAP.md#recurring-decisions) supplies the other recurring case routes.
 
 ## Editing and Building
 
@@ -3495,45 +3534,41 @@ By Nathan Yang
 
 [Combined Deck](Marketing_Analytics_Lectures.pdf) | [Session Plan](SESSION_PLAN.md) | [Lecture Notes](../06_Lecture_Notes/README.md) | [Course Map](../COURSE_MAP.md)
 
-Fifteen 170-minute meetings cover the eight core modules and Marketing Dialectics. There are 13 instructional meetings and two provisional presentation meetings, with no guest speakers. The [Spring 2027 syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) supplies confirmed logistics; assessment requirements remain pending.
+Fifteen decks provide 45 slides per 170-minute meeting, for 675 slides in total. Each session develops a managerial decision through conceptual explanations, editable TikZ figures, worked comparisons, and a 25-minute midpoint activity. Complete calculations and runnable Python remain in the linked notes and data folders.
+
+The [Spring 2027 syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) supplies confirmed logistics. Sessions 8 and 15 are evidence and presentation workshops; graded presentation requirements remain pending. There are no guest speakers.
 
 ## Session Decks
 
-| Session | Topic | PDF | Markdown | LaTeX |
-| --- | --- | --- | --- | --- |
-| 01 | Marketing Decisions and AI-Assisted Coding | [Slides](S01_Marketing_Decisions_and_AI_Coding.pdf) | [Companion](S01_Marketing_Decisions_and_AI_Coding.md) | [Source](S01_Marketing_Decisions_and_AI_Coding.tex) |
-| 02 | Customer Data and Measurement | [Slides](S02_Customer_Data_and_Measurement.pdf) | [Companion](S02_Customer_Data_and_Measurement.md) | [Source](S02_Customer_Data_and_Measurement.tex) |
-| 03 | Visualization and Data Quality | [Slides](S03_Visualization_and_Data_Quality.pdf) | [Companion](S03_Visualization_and_Data_Quality.md) | [Source](S03_Visualization_and_Data_Quality.tex) |
-| 04 | Regression and Marketing Interpretation | [Slides](S04_Regression_and_Marketing_Interpretation.pdf) | [Companion](S04_Regression_and_Marketing_Interpretation.md) | [Source](S04_Regression_and_Marketing_Interpretation.tex) |
-| 05 | Conjoint and Product Design | [Slides](S05_Conjoint_and_Product_Design.pdf) | [Companion](S05_Conjoint_and_Product_Design.md) | [Source](S05_Conjoint_and_Product_Design.tex) |
-| 06 | Segmentation and Customer Lifetime Value | [Slides](S06_Segmentation_and_Customer_Lifetime_Value.pdf) | [Companion](S06_Segmentation_and_Customer_Lifetime_Value.md) | [Source](S06_Segmentation_and_Customer_Lifetime_Value.tex) |
-| 07 | Text, Social Media, and Networks | [Slides](S07_Text_Social_Media_and_Networks.pdf) | [Companion](S07_Text_Social_Media_and_Networks.md) | [Source](S07_Text_Social_Media_and_Networks.tex) |
-| 08 | Project Evidence and Midterm Presentations | [Slides](S08_Project_Evidence_and_Midterm_Presentations.pdf) | [Companion](S08_Project_Evidence_and_Midterm_Presentations.md) | [Source](S08_Project_Evidence_and_Midterm_Presentations.tex) |
-| 09 | Experiments and Incremental Value | [Slides](S09_Experiments_and_Incremental_Value.pdf) | [Companion](S09_Experiments_and_Incremental_Value.md) | [Source](S09_Experiments_and_Incremental_Value.tex) |
-| 10 | Causal Comparisons and Policy Evaluation | [Slides](S10_Causal_Comparisons_and_Policy_Evaluation.pdf) | [Companion](S10_Causal_Comparisons_and_Policy_Evaluation.md) | [Source](S10_Causal_Comparisons_and_Policy_Evaluation.tex) |
-| 11 | Prediction, Validation, and Marketing Actions | [Slides](S11_Prediction_Validation_and_Marketing_Actions.pdf) | [Companion](S11_Prediction_Validation_and_Marketing_Actions.md) | [Source](S11_Prediction_Validation_and_Marketing_Actions.tex) |
-| 12 | Recommendation Systems and Customer Goals | [Slides](S12_Recommendation_Systems_and_Customer_Goals.pdf) | [Companion](S12_Recommendation_Systems_and_Customer_Goals.md) | [Source](S12_Recommendation_Systems_and_Customer_Goals.tex) |
-| 13 | Adaptive Recommendations and Marketing Budgets | [Slides](S13_Adaptive_Recommendations_and_Marketing_Budgets.pdf) | [Companion](S13_Adaptive_Recommendations_and_Marketing_Budgets.md) | [Source](S13_Adaptive_Recommendations_and_Marketing_Budgets.tex) |
-| 14 | Generative AI, Consumer Choice, and Regulation | [Slides](S14_Generative_AI_Consumer_Choice_and_Regulation.pdf) | [Companion](S14_Generative_AI_Consumer_Choice_and_Regulation.md) | [Source](S14_Generative_AI_Consumer_Choice_and_Regulation.tex) |
-| 15 | Integrated Decisions and Final Presentations | [Slides](S15_Integrated_Decisions_and_Final_Presentations.pdf) | [Companion](S15_Integrated_Decisions_and_Final_Presentations.md) | [Source](S15_Integrated_Decisions_and_Final_Presentations.tex) |
+| Session | Topic | PDF | Companion | LaTeX | Activity |
+| --- | --- | --- | --- | --- | --- |
+| 01 | Marketing Decisions and AI-Assisted Coding | [Slides](S01_Marketing_Decisions_and_AI_Coding.pdf) | [Notes](S01_Marketing_Decisions_and_AI_Coding.md) | [Source](S01_Marketing_Decisions_and_AI_Coding.tex) | [Worksheet](activities/S01.md) |
+| 02 | Customer Data and Measurement | [Slides](S02_Customer_Data_and_Measurement.pdf) | [Notes](S02_Customer_Data_and_Measurement.md) | [Source](S02_Customer_Data_and_Measurement.tex) | [Worksheet](activities/S02.md) |
+| 03 | Visualization and Data Quality | [Slides](S03_Visualization_and_Data_Quality.pdf) | [Notes](S03_Visualization_and_Data_Quality.md) | [Source](S03_Visualization_and_Data_Quality.tex) | [Worksheet](activities/S03.md) |
+| 04 | Regression and Marketing Interpretation | [Slides](S04_Regression_and_Marketing_Interpretation.pdf) | [Notes](S04_Regression_and_Marketing_Interpretation.md) | [Source](S04_Regression_and_Marketing_Interpretation.tex) | [Worksheet](activities/S04.md) |
+| 05 | Conjoint and Product Design | [Slides](S05_Conjoint_and_Product_Design.pdf) | [Notes](S05_Conjoint_and_Product_Design.md) | [Source](S05_Conjoint_and_Product_Design.tex) | [Worksheet](activities/S05.md) |
+| 06 | Segmentation and Customer Lifetime Value | [Slides](S06_Segmentation_and_Customer_Lifetime_Value.pdf) | [Notes](S06_Segmentation_and_Customer_Lifetime_Value.md) | [Source](S06_Segmentation_and_Customer_Lifetime_Value.tex) | [Worksheet](activities/S06.md) |
+| 07 | Text, Social Media, and Networks | [Slides](S07_Text_Social_Media_and_Networks.pdf) | [Notes](S07_Text_Social_Media_and_Networks.md) | [Source](S07_Text_Social_Media_and_Networks.tex) | [Worksheet](activities/S07.md) |
+| 08 | Project Evidence and Midterm Presentations | [Slides](S08_Project_Evidence_and_Midterm_Presentations.pdf) | [Notes](S08_Project_Evidence_and_Midterm_Presentations.md) | [Source](S08_Project_Evidence_and_Midterm_Presentations.tex) | [Worksheet](activities/S08.md) |
+| 09 | Experiments and Incremental Value | [Slides](S09_Experiments_and_Incremental_Value.pdf) | [Notes](S09_Experiments_and_Incremental_Value.md) | [Source](S09_Experiments_and_Incremental_Value.tex) | [Worksheet](activities/S09.md) |
+| 10 | Causal Comparisons and Policy Evaluation | [Slides](S10_Causal_Comparisons_and_Policy_Evaluation.pdf) | [Notes](S10_Causal_Comparisons_and_Policy_Evaluation.md) | [Source](S10_Causal_Comparisons_and_Policy_Evaluation.tex) | [Worksheet](activities/S10.md) |
+| 11 | Prediction, Validation, and Marketing Actions | [Slides](S11_Prediction_Validation_and_Marketing_Actions.pdf) | [Notes](S11_Prediction_Validation_and_Marketing_Actions.md) | [Source](S11_Prediction_Validation_and_Marketing_Actions.tex) | [Worksheet](activities/S11.md) |
+| 12 | Recommendation Systems and Customer Goals | [Slides](S12_Recommendation_Systems_and_Customer_Goals.pdf) | [Notes](S12_Recommendation_Systems_and_Customer_Goals.md) | [Source](S12_Recommendation_Systems_and_Customer_Goals.tex) | [Worksheet](activities/S12.md) |
+| 13 | Adaptive Recommendations and Marketing Budgets | [Slides](S13_Adaptive_Recommendations_and_Marketing_Budgets.pdf) | [Notes](S13_Adaptive_Recommendations_and_Marketing_Budgets.md) | [Source](S13_Adaptive_Recommendations_and_Marketing_Budgets.tex) | [Worksheet](activities/S13.md) |
+| 14 | Generative AI, Consumer Choice, and Regulation | [Slides](S14_Generative_AI_Consumer_Choice_and_Regulation.pdf) | [Notes](S14_Generative_AI_Consumer_Choice_and_Regulation.md) | [Source](S14_Generative_AI_Consumer_Choice_and_Regulation.tex) | [Worksheet](activities/S14.md) |
+| 15 | Integrated Decisions and Final Presentations | [Slides](S15_Integrated_Decisions_and_Final_Presentations.pdf) | [Notes](S15_Integrated_Decisions_and_Final_Presentations.md) | [Source](S15_Integrated_Decisions_and_Final_Presentations.tex) | [Worksheet](activities/S15.md) |
 
-## Cases and Practice
+## Class Discussion and Reproduction
 
-The [course map](../COURSE_MAP.md#worked-examples-and-practice) links recurring cases to notes, complete Python, and practice. Sessions 6 and 14 use subscription-fee salience to compare commercial retention with the customer's current reasons to purchase. The synthetic arithmetic accompanies a source-based Kantian and Scanlonian assessment; it estimates no effect in the published study.
+Slides 22–26 support the midpoint activity at minutes 75–100. Students identify the decision, assess the supplied evidence, develop a comparison, consider the strongest objection, and defend or revise their conclusion. A ten-minute break follows. The [session plan](SESSION_PLAN.md) provides the complete meeting rhythm.
 
-Sessions 9 and 14 connect inverse power to weak detection, household reassurance, and heterogeneity adjustment. The full arguments and numerical qualifications remain in M6 and M9. Project discussions examine both the strength of evidence and the treatment of affected people.
+The [course map](../COURSE_MAP.md#worked-examples-and-practice) links recurring cases to their data, complete Python, and extended practice. Each Markdown companion preserves projected text, equations, tables, figure descriptions, substantive presenter notes, and source references.
 
-## Format and Editing
+## Figures, Artwork, and Editing
 
-The decks use the supplied 16:9 Beamer format with parchment backgrounds, Illinois colors, editable TikZ, and Chinese ink-and-color artwork. [Art direction](ART_DIRECTION.md) records the brushwork research and visual conventions. [Artwork provenance](assets/PROVENANCE.md) identifies the four generated illustrations and their prompts.
+The decks follow the 16:9 parchment Beamer template and Illinois palette. Thirty-one new conceptual TikZ figures supplement the analytical figures shared with the lecture notes. Thirty distinct Chinese ink-and-color illustrations provide two scenes per meeting. [Art direction](ART_DIRECTION.md) records the brushwork conventions; [provenance and prompts](assets/PROVENANCE.md) identify the generated artwork. Artistic scenes are conceptual analogies. Quantitative comparisons remain in editable analytical figures.
 
-Edit [source/sessions.json](source/sessions.json) and [theme.tex](theme.tex), then use [the build commands](BUILD.md) to refresh LaTeX, Markdown, and PDF together. Follow [AGENTS.md](AGENTS.md) when revising content or using these materials with an assistant.
-
-Markdown companions identify the session and module, learning objectives, slide-number anchors, chart descriptions, definitions, equations, and referenced resources. Record the version in `session_plan.json`; identify omissions when preparing a shorter summary and link related labs when available.
-
-## Identification and Grounds for Investigation
-
-Session 10 compares causal targets, power, pre-trend diagnostics, and sparse comparison groups. Session 14 evaluates a causal-proof requirement through Scanlonian reasons and a qualitative household-cost inquiry. The [reading route](../01_Resources/55_Identification_and_Consumer_Protection/README.md) and [complete Python](../03_Data_and_Code/Identification_and_Protection/README.md) retain both the precision-cost case and the delayed-harm counterexample.
+Edit [session sources](source/sessions.json), [the common theme](theme.tex), and the relevant figure source. Follow [the build commands](BUILD.md) to regenerate LaTeX, Markdown, and PDF together. [AGENTS.md](AGENTS.md) records the editing and verification conventions.
 
 ---
 
@@ -3547,7 +3582,9 @@ Read the root `AGENTS.md`, `course.json`, the session plan, and the relevant mod
 
 Follow the course [writing guide](../WRITING_STYLE.md) in projected text, captions, and presenter notes. State the comparison directly on the slide and develop the explanatory reasoning in the notes. Preserve consequential conditions without repeating generic qualifications.
 
-The plan has 15 meetings of 170 minutes, based on the historical syllabus. It includes 13 instructional meetings and two provisional presentation meetings. There are no guest speakers. The Spring 2027 meeting dates are available in the session plan. Graded presentation requirements, weights, deadlines, and course-wide AI policy remain pending. Preserve that distinction when answering students.
+The released Spring 2027 plan has 15 meetings of 170 minutes. Each deck contains 40–50 slides; the current collection has 45 per meeting. Sessions 8 and 15 support evidence and presentation workshops. There are no guest speakers. Graded presentation requirements, weights, deadlines, and course-wide AI policy remain pending.
+
+Use projected slides for concepts, mechanisms, comparisons, and interpretation. Link complete calculations and runnable Python in the notes and example folders. Every meeting needs a substantive midpoint discussion or activity. The current activities occupy slides 22–26 and minutes 75–100, followed by a ten-minute break. Preserve the 170-minute total and synchronize the source, worksheet, companion, and session plan when changing the sequence.
 
 Begin with the managerial decision, then the information, comparison, method, and consequence. Keep claims consistent across projected text, presenter notes, Markdown companions, code, and the full module notes. Define populations, denominators, units, horizons, and synthetic inputs. Keep consequential assumptions beside the result.
 
@@ -3563,7 +3600,7 @@ Use title case. Omit draft labels, preparation remarks, cover footers, and narra
 
 ## Editing and Verification
 
-Edit `source/sessions.json` as the primary slide content. The builder generates same-stem `.tex` and `.md` companions and compiles each PDF. Edit `theme.tex` for shared layout and `../06_Lecture_Notes/figures/` for shared diagrams. The Markdown companions must include projected text, equations, tables, code, substantive notes, and figure descriptions.
+Edit `source/sessions.json` as the primary slide content. The builder generates same-stem `.tex` and `.md` companions and compiles each PDF. Edit `theme.tex` for shared layout, `figures/` for slide-specific conceptual diagrams, and `../06_Lecture_Notes/figures/` for shared analytical figures. The Markdown companions must include projected text, equations, tables, code, substantive notes, and figure descriptions.
 
 Keep runnable examples in `../03_Data_and_Code`, with inputs, outputs, and commands. Short projected snippets supplement the full programs. Run affected code, check figures against aggregate tables, compile all affected decks, and inspect every changed page. Check presenter mode when modifying notes layout. Keep build files and preview images in ignored directories.
 
@@ -4516,483 +4553,149 @@ All files are generated by the three offline course programs. Public pageviews a
 
 ## Source: 05_Slides/SESSION_PLAN.md
 
-# Session Plan
+# Marketing Analytics Session Plan
 
 By Nathan Yang
 
-Meetings are Wednesdays, 15:30-18:20, in Wohlers Hall, Room 243, for Spring 2027. The 15 meeting dates follow the [official course listing](https://courses.illinois.edu/schedule/2027/spring/BADM/534) and [Senate academic calendar](https://senate.illinois.edu/academic_calendars/2026-2027ac.pdf). There is no class on March 17 during spring break. The course has 13 instructional meetings and two provisional presentation meetings, with no guest speakers. Presentation requirements, assessment weights, and course-wide AI rules remain unset. The ten-minute breaks below are proposed allocations.
+## Meetings and Materials
 
-The total is 2,550 scheduled minutes (42.5 hours), including 150 minutes of breaks. The eight core modules and Marketing Dialectics chapter share 2,400 minutes of instruction, applied work, discussion, and provisional presentations. The [machine-readable plan](session_plan.json) records each block.
+The course meets on 15 Wednesdays from January 20 through May 5, 2027, excluding March 17 for spring break. Each meeting runs from 15:30 to 18:20 in Wohlers Hall, Room 243. The [syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) records confirmed logistics and course requirements. There are no guest speakers.
 
-## Meeting Sequence
+Each deck contains 45 slides, including the cover and two artistic illustrations. Projected material develops concepts, mechanisms, and interpretation. The linked lecture notes and example folders contain the complete calculations, Python programs, and extended cases. Sessions 8 and 15 support evidence and presentation workshops; graded presentation requirements remain pending.
 
-| Session | Date | Module | Focus | Minutes | Slides |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Jan 20 | M1 | [Marketing Decisions and AI-Assisted Coding](S01_Marketing_Decisions_and_AI_Coding.md) | 170 | 38 |
-| 02 | Jan 27 | M2 | [Customer Data and Measurement](S02_Customer_Data_and_Measurement.md) | 170 | 36 |
-| 03 | Feb 3 | M2 | [Visualization and Data Quality](S03_Visualization_and_Data_Quality.md) | 170 | 27 |
-| 04 | Feb 10 | M3 | [Regression and Marketing Interpretation](S04_Regression_and_Marketing_Interpretation.md) | 170 | 30 |
-| 05 | Feb 17 | M4 | [Conjoint and Product Design](S05_Conjoint_and_Product_Design.md) | 170 | 35 |
-| 06 | Feb 24 | M4 | [Segmentation and Customer Lifetime Value](S06_Segmentation_and_Customer_Lifetime_Value.md) | 170 | 33 |
-| 07 | Mar 3 | M5 | [Text, Social Media, and Networks](S07_Text_Social_Media_and_Networks.md) | 170 | 50 |
-| 08 | Mar 10 | M1-M5 | [Project Evidence and Midterm Presentations](S08_Project_Evidence_and_Midterm_Presentations.md) | 170 | 11 |
-| 09 | Mar 24 | M6 | [Experiments and Incremental Value](S09_Experiments_and_Incremental_Value.md) | 170 | 50 |
-| 10 | Mar 31 | M6 | [Causal Comparisons and Policy Evaluation](S10_Causal_Comparisons_and_Policy_Evaluation.md) | 170 | 35 |
-| 11 | Apr 7 | M7 | [Prediction, Validation, and Marketing Actions](S11_Prediction_Validation_and_Marketing_Actions.md) | 170 | 62 |
-| 12 | Apr 14 | M7 | [Recommendation Systems and Customer Goals](S12_Recommendation_Systems_and_Customer_Goals.md) | 170 | 18 |
-| 13 | Apr 21 | M8 | [Adaptive Recommendations and Marketing Budgets](S13_Adaptive_Recommendations_and_Marketing_Budgets.md) | 170 | 23 |
-| 14 | Apr 28 | M8, M9 | [Generative AI, Consumer Choice, and Regulation](S14_Generative_AI_Consumer_Choice_and_Regulation.md) | 170 | 147 |
-| 15 | May 5 | M1-M8 | [Integrated Decisions and Final Presentations](S15_Integrated_Decisions_and_Final_Presentations.md) | 170 | 10 |
+## Meeting Rhythm
 
-## Meeting Activities
+| Elapsed Minutes | Clock Time | Slides | Purpose |
+| --- | --- | --- | --- |
+| 0–20 | 15:30–15:50 | 1–7 | State the decision and establish the comparison |
+| 20–55 | 15:50–16:25 | 8–16 | Develop the mechanism and examine evidence |
+| 55–75 | 16:25–16:45 | 17–21 | Compare interpretations and competing explanations |
+| 75–100 | 16:45–17:10 | 22–26 | Discuss the midpoint case in small groups |
+| 100–110 | 17:10–17:20 | 27 | Break |
+| 110–140 | 17:20–17:50 | 28–36 | Apply the comparison and examine its consequences |
+| 140–170 | 17:50–18:20 | 37–45 | Defend, challenge, and revise the decision |
 
-### 01. Marketing Decisions and AI-Assisted Coding
+The midpoint activity allocates 3 minutes to the decision, 5 to evidence, 7 to group analysis, 6 to the strongest objection, and 4 to a reasoned response. Each worksheet supplies a case, evidence links, questions, and an interpretation to assess. Slide 27 provides a visual pause; its companion explains the conceptual analogy.
 
-**Meeting:** January 20, 2027, 15:30-18:20; Wohlers Hall, Room 243.
+## Sessions and Midpoint Activities
 
-**Python and Evidence:** Implement and assess order aggregation; record model, input, parser, and scoring versions. Recompute the synthetic recommendation in optional follow-up practice. Assess execution, method, reported numbers, and interpretation separately. Reconstruct published failure denominators and assess silent errors.
+| Meeting | Date | Module | Conceptual Focus | Midpoint Activity |
+| --- | --- | --- | --- | --- |
+| 01 | 2027-01-20 | M1 | [Marketing Decisions and AI-Assisted Coding](S01_Marketing_Decisions_and_AI_Coding.md) | [A Revenue Total That Survives Review](activities/S01.md) |
+| 02 | 2027-01-27 | M2 | [Customer Data and Measurement](S02_Customer_Data_and_Measurement.md) | [A Cancellation Rate with an Honest Denominator](activities/S02.md) |
+| 03 | 2027-02-03 | M2 | [Visualization and Data Quality](S03_Visualization_and_Data_Quality.md) | [A Nutrition Chart with a Defensible Comparison](activities/S03.md) |
+| 04 | 2027-02-10 | M3 | [Regression and Marketing Interpretation](S04_Regression_and_Marketing_Interpretation.md) | [Which Variables Belong in the Comparison?](activities/S04.md) |
+| 05 | 2027-02-17 | M4 | [Conjoint and Product Design](S05_Conjoint_and_Product_Design.md) | [A Launch That Customers Can Decline](activities/S05.md) |
+| 06 | 2027-02-24 | M4 | [Segmentation and Customer Lifetime Value](S06_Segmentation_and_Customer_Lifetime_Value.md) | [A Reminder About a Fee Already Paid](activities/S06.md) |
+| 07 | 2027-03-03 | M5 | [Text, Social Media, and Networks](S07_Text_Social_Media_and_Networks.md) | [What Does a Utility Statement Establish?](activities/S07.md) |
+| 08 | 2027-03-10 | M1-M5 | [Project Evidence and Midterm Presentations](S08_Project_Evidence_and_Midterm_Presentations.md) | [A Recommendation Under Peer Scrutiny](activities/S08.md) |
+| 09 | 2027-03-24 | M6 | [Experiments and Incremental Value](S09_Experiments_and_Incremental_Value.md) | [An Experiment That Can Answer the Decision](activities/S09.md) |
+| 10 | 2027-03-31 | M6 | [Causal Comparisons and Policy Evaluation](S10_Causal_Comparisons_and_Policy_Evaluation.md) | [A Control Group Exposed Before Opening](activities/S10.md) |
+| 11 | 2027-04-07 | M7 | [Prediction, Validation, and Marketing Actions](S11_Prediction_Validation_and_Marketing_Actions.md) | [A Forecast Threshold and the People It Misses](activities/S11.md) |
+| 12 | 2027-04-14 | M7 | [Recommendation Systems and Customer Goals](S12_Recommendation_Systems_and_Customer_Goals.md) | [A Recommendation with a Customer-Owned Goal](activities/S12.md) |
+| 13 | 2027-04-21 | M8 | [Adaptive Recommendations and Marketing Budgets](S13_Adaptive_Recommendations_and_Marketing_Budgets.md) | [A Budget with Competing Claims](activities/S13.md) |
+| 14 | 2027-04-28 | M8, M9 | [Generative AI, Consumer Choice, and Regulation](S14_Generative_AI_Consumer_Choice_and_Regulation.md) | [A Scanlonian Assessment of an Article](activities/S14.md) |
+| 15 | 2027-05-05 | M1-M8 | [Integrated Decisions and Final Presentations](S15_Integrated_Decisions_and_Final_Presentations.md) | [A Decision Defended Before Its Stakeholders](activities/S15.md) |
 
-**Application:** Compare persona and row weights, trace a recommendation to its inputs, and specify the evidence needed for a coupon decision. Distinguish cancellation events, definitions, and evidence. Compare task information and development feedback on the fixed mHealth logging roster. Statistical evidence and the independence unit in generated code. Execution feedback, independent verification, and the meaning of complete output. Reconstruct an AI-assisted recommendation through five argument steps and identify a condition for revision. Examine the worth of the objective, empirical representation, and Kantian limits alongside practical justification.
+## Decisions and Comparisons
 
-**Ethics and Regulation:** Data minimization, authorized processing, and verifiable AI code.
+### Session 01: Marketing Decisions and AI-Assisted Coding
 
-| Elapsed Minutes | Activity |
-| --- | --- |
-| 0–15 | Managerial Case |
-| 15–40 | Concepts and Mechanisms |
-| 40–45 | Definitions, Inference, and Evidence |
-| 45–70 | Worked Comparison, Workflow Configuration, and Hidden Errors |
-| 70–80 | Break |
-| 80–125 | Python Exercise |
-| 125–140 | Response Weights and Statistical Evidence |
-| 140–155 | Campaign Specification and Interpretation |
-| 155–170 | Ethics, Analytical Arguments, and Decision Discussion |
+Specify a renewal decision, distinguish response from incremental value, and verify a customer table before accepting an AI-assisted recommendation.
 
-### 02. Customer Data and Measurement
+[M1. Marketing Decisions, Data, and AI-Assisted Python](../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md) | [Synthetic Lecture Examples](../03_Data_and_Code/Lecture_Examples/README.md)
 
-**Meeting:** January 27, 2027, 15:30-18:20; Wohlers Hall, Room 243.
+### Session 02: Customer Data and Measurement
 
-**Python and Evidence:** Build roster-first summaries; assess missing text, zero-match calls, and selected denominators in the earnings-call case. Assess the synthetic cancellation queue, exclusion reasons, and fixed subscription denominator. Use the optional Digital Usage lab for the complete geographic analysis.
+Define cancellation, eligibility, and observation windows. Trace how collection and release rules change the evidence available about customers.
 
-**Application:** Compare restaurant coverage and conference-call disclosure using explicitly observed populations. Compare requests with recorded completion and preserve unknown states. Digital-usage comparisons distinguish geographic activity from individual service needs.
+[M2. Customer Data, Measurement, and Visualization](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md) | [Cancellation Records and Customer Evidence](../03_Data_and_Code/Ontology_and_Evidence/README.md)
 
-**Ethics and Regulation:** Missingness, sample exclusions, and customer representation.
+### Session 03: Visualization and Data Quality
 
-| Elapsed Minutes | Activity |
-| --- | --- |
-| 0–15 | Managerial Case |
-| 15–45 | Concepts and Mechanisms |
-| 45–70 | Worked Comparison |
-| 70–80 | Break |
-| 80–125 | Python Exercise |
-| 125–140 | Cancellation Records and the Review Queue |
-| 140–148 | Digital Usage, Measurement, and Index Verification |
-| 148–155 | Application and Interpretation |
-| 155–170 | Data Production, Selective Access, and Household Claims |
+Compare like populations, preserve paired outcomes, and use nutrition knowledge to assess records without concealing changes in coverage.
 
-### 03. Visualization and Data Quality
+[M2. Customer Data, Measurement, and Visualization](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md) | [Statistical Graphics for Marketing Decisions](../03_Data_and_Code/Statistical_Graphics/README.md)
 
-**Meeting:** February 3, 2027, 15:30-18:20; Wohlers Hall, Room 243.
+### Session 04: Regression and Marketing Interpretation
 
-**Python and Evidence:** Assess selected research evidence and claim follow-up alongside chart denominators and nutrition screens. Preserve customer pairs and reproduce a mean-change interval. Use the optional Digital Usage lab for the complete geographic analysis.
+Explain what a regression coefficient compares. Examine demand information, interactions, uncertainty, and the causal roles of proposed controls.
 
-**Application:** Compare nutrition screens and public-page identity changes without changing the measurement claim. Compare map footprints with reachable graph nodes. Digital-usage comparisons distinguish geographic activity from individual service needs.
+[M3. Regression, Interpretation, and Marketing Decisions](../06_Lecture_Notes/modules/M03_Regression.md) | [Bad Controls and Project Exposure](../03_Data_and_Code/Bad_Controls/README.md)
 
-**Ethics and Regulation:** Chart claims, denominator choices, and coverage.
+### Session 05: Conjoint and Product Design
 
-| Elapsed Minutes | Activity |
-| --- | --- |
-| 0–15 | Managerial Case |
-| 15–45 | Concepts and Mechanisms |
-| 45–70 | Worked Comparison |
-| 70–80 | Break |
-| 80–125 | Python Exercise |
-| 125–140 | Map Footprints and Reachable Locations |
-| 140–145 | Chart Interpretation and Sampling Scope |
-| 145–155 | Digital Usage Maps and Geographic Denominators |
-| 155–170 | Ethics and Decision Discussion |
+Connect product attributes to choice and substitution. Assess the outside option, concept-screening evidence, and the assumptions behind monetary value.
 
-### 04. Regression and Marketing Interpretation
+[M4. Product Preferences, Customer Segments, and Lifetime Value](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md) | [Synthetic Consumers and Product Screening](../03_Data_and_Code/Synthetic_Consumers/README.md)
 
-**Meeting:** February 10, 2027, 15:30-18:20; Wohlers Hall, Room 243.
+### Session 06: Segmentation and Customer Lifetime Value
 
-**Python and Evidence:** Reproduce OLS and assess exact-day matching, specification, and uncertainty. Use the optional Digital Usage lab for the complete geographic analysis. Reconstruct paired mHealth logging and compare user and day uncertainty. Check variance and sample construction separately from the coefficient.
+Choose a defensible similarity measure and retention event. Connect lifetime value and pooling to customer burdens, including pressure from prepaid fees.
 
-**Application:** Separate customer response from source bias, then interpret price coefficients when managers observe demand before setting price. Digital-usage comparisons distinguish geographic activity from individual service needs. Same descriptive change with different reported precision. Complete regression output can conceal an incorrect uncertainty calculation. P-value distributions and utility-average versus household outcomes.
+[M4. Product Preferences, Customer Segments, and Lifetime Value](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md) | [Heterogeneity and Consumer Protection](../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md)
 
-**Ethics and Regulation:** Substantiation and the distinction between association and benefit; measurement and household burdens.
+### Session 07: Text, Social Media, and Networks
 
-| Elapsed Minutes | Activity |
-| --- | --- |
-| 0–15 | Managerial Case |
-| 15–45 | Concepts and Mechanisms |
-| 45–70 | Worked Comparison: Causal Paths and Regression Controls |
-| 70–80 | Break |
-| 80–125 | Python Exercise and Paired Inference |
-| 125–135 | Response Coefficients and Source Bias |
-| 135–145 | Price Coefficients and Interpretation |
-| 145–155 | Digital Usage and Conditional Income Associations |
-| 155–170 | Ethics, Evidence, and Decision Discussion |
+Move from a source passage to a supported interpretation. Compare label accuracy, coverage, network explanations, and utility statements about cost recovery.
 
-### 05. Conjoint and Product Design
+[M5. Text, Social Media, and Customer Networks](../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md) | [Utility Disclosures and Household Costs](../03_Data_and_Code/Utility_Cost_Recovery/README.md)
 
-**Meeting:** February 17, 2027, 15:30-18:20; Wohlers Hall, Room 243.
+### Session 08: Project Evidence and Midterm Presentations
 
-**Python and Evidence:** Calculate choice probabilities and compare human and synthetic sampling costs at a common accuracy target.
+Defend a recommendation through its data, comparison, assumptions, and consequences. Use peer objections to identify which premise needs revision.
 
-**Application:** Use 20 minutes for synthetic concept screening and human validation, followed by 10 minutes for demand information, pricing objectives, and customer surplus. Compare fixed purchase laws under two ordered monetary value systems; distinguish ranking from welfare.
+[Course Map](../COURSE_MAP.md) | [Lecture Notes](../06_Lecture_Notes/README.md)
 
-**Ethics and Regulation:** Price completeness and the attributes customers actually evaluate.
+### Session 09: Experiments and Incremental Value
 
-| Elapsed Minutes | Activity |
-| --- | --- |
-| 0–15 | Managerial Case |
-| 15–45 | Concepts and Mechanisms |
-| 45–70 | Worked Comparison |
-| 70–80 | Break |
-| 80–110 | Choice Probabilities and Product Economics |
-| 110–125 | Human and Synthetic Research Budgets |
-| 125–145 | Synthetic Concept Screening and Human Validation |
-| 145–155 | Demand Information, Pricing, and Consumer Surplus |
-| 155–170 | Valuation Premises, Ethics, and Decision Discussion |
+Define assignment and incremental contribution, then compare uncertainty with effects that would matter. Distinguish weak detection from justified reassurance.
 
-### 06. Segmentation and Customer Lifetime Value
+[M6. Causal Effects and Marketing Experiments](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md) | [Statistical Inference and AI-Assisted Analysis](../03_Data_and_Code/Statistical_Inference/README.md)
 
-**Meeting:** February 24, 2027, 15:30-18:20; Wohlers Hall, Room 243.
+### Session 10: Causal Comparisons and Policy Evaluation
 
-**Python and Evidence:** Fit customer segments or research-mechanism clusters; assess stability and reproduce lifetime value. CPU algorithm comparison is optional follow-up practice. Use the optional Digital Usage lab for the complete geographic analysis.
+Match the comparison group to treatment exposure and the target effect. Assess staggered timing, failed projects, power, and grounds for further investigation.
 
-**Application:** Use 15 minutes for weighted centers, final labels, and computational comparisons. In the retention block, compare lifetime value with current customer value and sunk-cost salience. Geographic usage remains distinct from individual service needs.
+[M6. Causal Effects and Marketing Experiments](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md) | [Bad Controls and Project Exposure](../03_Data_and_Code/Bad_Controls/README.md)
 
-**Ethics and Regulation:** Retention, consumer agency, and effective cancellation.
+### Session 11: Prediction, Validation, and Marketing Actions
 
-| Elapsed Minutes | Activity |
-| --- | --- |
-| 0–15 | Managerial Case |
-| 15–45 | Concepts and Mechanisms |
-| 45–70 | Worked Comparison |
-| 70–80 | Break |
-| 80–125 | Python Exercise |
-| 125–140 | Clustering Optimization and Final Labels |
-| 140–155 | Retention Definitions and Interpretation |
-| 155–165 | Geographic Usage Groups and Service Evidence |
-| 165–170 | Ethics and Decision Discussion |
+Evaluate forecasts on the intended deployment population. Connect ranking, calibration, uncertainty, and computational choices to consequential decisions.
 
-### 07. Text, Social Media, and Networks
+[M7. Prediction, Machine Learning, and Marketing Actions](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md) | [Conformal Prediction: Data and Code](../03_Data_and_Code/Conformal_Prediction/README.md)
 
-**Meeting:** March 3, 2027, 15:30-18:20; Wohlers Hall, Room 243.
+### Session 12: Recommendation Systems and Customer Goals
 
-**Python and Evidence:** Assess pricing-source support and reproduce the four-zone compression calculation; compare original and compressed access.
+Examine candidate eligibility, ranking, exposure, and customer goals. Assess whether an explanation accurately describes the rule that produced the recommendation.
 
-**Application:** Compare pricing evidence, anchor sensitivity, and network interpretation. Retain original origins, group sizes, and access denominators when compressing a graph. Compare replacement text coordinates and recorded-category targets within the existing mHealth discussion.
+[M7. Prediction, Machine Learning, and Marketing Actions](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md) | [Recurring mHealth Examples](../03_Data_and_Code/mHealth/recurring_examples/README.md)
 
-**Ethics and Regulation:** Evidence for labels, review authenticity, and limits of institutional interpretation.
+### Session 13: Adaptive Recommendations and Marketing Budgets
 
-| Elapsed Minutes | Activity |
-| --- | --- |
-| 0–15 | Managerial Case |
-| 15–35 | Text Constructs and Representations |
-| 35–45 | Anchors, Rating Distributions, and Persona Weights |
-| 45–70 | Earnings-Call Exposure and Meaning |
-| 70–80 | Break |
-| 80–115 | Earnings-Call Python and Construct Checks |
-| 115–125 | Network Compression and Original Access |
-| 125–140 | mHealth Text Applications |
-| 140–155 | Retail Alternatives and Network Access |
-| 155–170 | Ethics and Decision Discussion |
+Compare marginal returns under a shared budget and examine recommendation feedback. Justify the objective, safeguards, and conditions for revision.
 
-### 08. Project Evidence and Midterm Presentations
+[M8. Current Topics and Integrated Marketing Decisions](../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md) | [Synthetic Lecture Examples](../03_Data_and_Code/Lecture_Examples/README.md)
 
-**Meeting:** March 10, 2027, 15:30-18:20; Wohlers Hall, Room 243.
+### Session 14: Generative AI, Consumer Choice, and Regulation
 
-**Python and Evidence:** Presentation blocks and evidence-based discussion; no new graded requirement is introduced.
+Reconstruct factual and normative premises, compare individual burdens, and assess reasonable rejection. Apply the argument to public reassurance, pricing, and research access.
 
-**Application:** Critique an mHealth paid-plan scenario and identify the next useful evidence.
+[Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md) | [M8. Current Topics and Integrated Marketing Decisions](../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md)
 
-**Ethics and Regulation:** Evidence scope and customer consequences.
+### Session 15: Integrated Decisions and Final Presentations
 
-| Elapsed Minutes | Activity |
-| --- | --- |
-| 0–15 | Evidence Clinic |
-| 15–75 | Presentation Discussion |
-| 75–85 | Break |
-| 85–145 | Presentation Discussion |
-| 145–170 | Synthesis and Customer Consequences |
+Defend an integrated marketing decision to affected people. State the evidence, strongest objection, feasible alternative, and conditions for continuing or revising the action.
 
-### 09. Experiments and Incremental Value
+[Course Map](../COURSE_MAP.md) | [Lecture Notes](../06_Lecture_Notes/README.md)
 
-**Meeting:** March 24, 2027, 15:30-18:20; Wohlers Hall, Room 243.
+## Recurring Cases
 
-**Python and Evidence:** Reproduce experiment calculations and specify purchase, return, and cancellation outcomes. Compare customer-row and store-mean tests under a known zero effect. Calculate prompt effects on additive and proportional-failure scales.
+mHealth connects observation, nutrition-informed assessment, customer goals, and recommendation across the methods. The electricity-cost case develops progressively: measurement in Session 2, displays in Session 3, qualitative evidence in Session 7, power in Session 9, exposure and controls in Session 10, and justification of public claims in Session 14. Subscription-fee salience connects segmentation and lifetime value in Session 6 to individual reasons in Session 14. These sequences preserve the distinction between a commercial result, a causal claim, and a justified action.
 
-**Application:** Compare fixed and adaptive research designs, treatment effects, AI-generated proposals, and customer outcomes. Interpret the information-by-feedback interaction at a fixed model version. Store assignment, shared shocks, false positives, and Monte Carlo uncertainty. A workflow comparison changes the opportunity to execute, revise, and verify. Statistical detection versus profit, table-based power, and unsupported mechanism interpretations. Inverse power (Andrews, 1989), specified harmful alternatives, and the information required before interpreting nonrejection as reassurance. Compare observationally equivalent price models and specify the randomized cells that distinguish them.
+## Requirements and Interpretation
 
-**Ethics and Regulation:** Defensible treatment designs and informed customer choice; meaningful harms left unresolved by a weak test.
-
-| Elapsed Minutes | Activity |
-| --- | --- |
-| 0–15 | Managerial Case |
-| 15–45 | Concepts and Mechanisms |
-| 45–70 | Worked Comparison, Workflow Contrasts, and Outcome Scales |
-| 70–80 | Break |
-| 80–125 | Python Exercise and Store Assignment |
-| 125–135 | Fixed and Adaptive Research Designs |
-| 135–155 | Treatment Effects and Customer Outcomes |
-| 155–170 | Identification, Symmetric Scrutiny, and Decision Discussion |
-
-### 10. Causal Comparisons and Policy Evaluation
-
-**Meeting:** March 31, 2027, 15:30-18:20; Wohlers Hall, Room 243.
-
-**Python and Evidence:** Compute policy values and diagnose a deliberately unsupported recommendation action.
-
-**Application:** Compare policy values and discount support; select the staggered-adoption comparison for power, target weights, and evidence for inquiry. Connect phantom-project exposure to household records and counterfactuals.
-
-**Ethics and Regulation:** Treatment paths, comparison populations, and selection.
-
-| Elapsed Minutes | Activity |
-| --- | --- |
-| 0–15 | Managerial Case |
-| 15–45 | Concepts and Mechanisms |
-| 45–70 | Worked Comparison |
-| 70–80 | Break |
-| 80–125 | Python Exercise |
-| 125–145 | Discount Response and Uncertainty |
-| 145–155 | Phantom Projects, Comparison Windows, and Donor Exposure |
-| 155–170 | Household Cost Evidence, Access, and Counterfactuals |
-
-### 11. Prediction, Validation, and Marketing Actions
-
-**Meeting:** April 7, 2027, 15:30-18:20; Wohlers Hall, Room 243.
-
-**Python and Evidence:** Construct demand intervals and complaint-label sets, then evaluate omitted auxiliary bias separately from sampling variance. Hand-check reconstruction, coordinate alignment, and review decisions; full representation programs are optional practice. Evaluate constructed mHealth errors with total-only and per-user checks.
-
-**Application:** Use twenty minutes for anomaly diagnosis and ten minutes for forecast and grader comparisons. Trace graph-label use within the validation block and preserve every evaluation denominator. Separate total reconstruction, component errors, feature interpretation, and routing outcomes. Assess customer-level outputs, actions, and the checker using a fixed logging task. Compare word and character representations on unseen mHealth descriptions, keeping geometry and classifier outcomes separate. Checker validity depends on the required population, fields, and numerical target.
-
-**Ethics and Regulation:** Evidence for diagnoses, meaningful customer choice, review access, and consequences of incorrect routing.
-
-| Elapsed Minutes | Activity |
-| --- | --- |
-| 0–15 | Managerial Case |
-| 15–25 | Validation and Regularization |
-| 25–30 | Graph Labels and Permitted Information |
-| 30–45 | Training Mixtures and Conditional Evaluation |
-| 45–60 | Prediction and Decision Comparisons |
-| 60–70 | Inference Efficiency and Customer Resolution |
-| 70–80 | Break |
-| 80–100 | Demand Intervals and Complaint Routing |
-| 100–115 | Reconstruction, Alignment, and Representation Evaluation |
-| 115–125 | Omitted Auxiliary Bias |
-| 125–145 | Anomaly Diagnosis |
-| 145–155 | Workflow Outputs and Constructed Checker Tests |
-| 155–170 | Ethics and Decision Discussion |
-
-### 12. Recommendation Systems and Customer Goals
-
-**Meeting:** April 14, 2027, 15:30-18:20; Wohlers Hall, Room 243.
-
-**Python and Evidence:** Compare ranking objectives using the same candidates and observed outcome definitions.
-
-**Application:** Separate experimentally measured behavior from model-dependent consumer welfare.
-
-**Ethics and Regulation:** Customer control, privacy, and the objective of personalization.
-
-| Elapsed Minutes | Activity |
-| --- | --- |
-| 0–15 | Managerial Case |
-| 15–45 | Concepts and Mechanisms |
-| 45–70 | Worked Comparison |
-| 70–80 | Break |
-| 80–125 | Python Exercise |
-| 125–155 | Application and Interpretation |
-| 155–170 | Ethics and Decision Discussion |
-
-### 13. Adaptive Recommendations and Marketing Budgets
-
-**Meeting:** April 21, 2027, 15:30-18:20; Wohlers Hall, Room 243.
-
-**Python and Evidence:** Compare list objectives and solve a budget allocation with an independent grid check.
-
-**Application:** Compare known-function decision objectives within the existing application block, alongside feedback and forecast interpretation. Evaluate service restoration under profit and population access.
-
-**Ethics and Regulation:** Attention, adaptive feedback, and platform incentives.
-
-| Elapsed Minutes | Activity |
-| --- | --- |
-| 0–15 | Managerial Case |
-| 15–45 | Concepts and Mechanisms |
-| 45–70 | Worked Comparison |
-| 70–80 | Break |
-| 80–125 | Python Exercise |
-| 125–135 | Service Restoration and Customer Access |
-| 135–140 | Feedback and Forecast Interpretation |
-| 140–155 | Discount Objectives and Customer Outcomes |
-| 155–170 | Ethics and Decision Discussion |
-
-### 14. Generative AI, Consumer Choice, and Regulation
-
-**Meeting:** April 28, 2027, 15:30-18:20; Wohlers Hall, Room 243.
-
-**Python and Evidence:** Compare synthetic pricing objectives and signal accuracy, then evaluate customer incidence and renewal. Use the optional Digital Usage lab for the complete geographic analysis. Explain the scope of a joint advertising test and the further evidence needed for welfare. Calculate the hypothetical break-even loss for additional review.
-
-**Application:** Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy.
-
-**Ethics and Regulation:** Kantian and Confucian conduct; Scanlonian reasons and reasonable rejection; stakeholder standing, public voice, and truthful claims.
-
-| Elapsed Minutes | Activity |
-| --- | --- |
-| 0–20 | Demand, Workflow Cost, and Undetected Decision Errors |
-| 20–25 | Recommendation Review and Export |
-| 25–50 | AI-Assisted Experiments |
-| 50–60 | Personalized Pricing, Welfare Identification, and Benchmarks |
-| 60–70 | Wendy's Pricing Case and Evidence |
-| 70–80 | Break |
-| 80–90 | Kantian, Confucian, and Scanlonian Evaluation |
-| 90–95 | Premises for Proportionate Protection Under Uncertainty |
-| 95–100 | Evidence, Artifacts, and Research Agreements |
-| 100–110 | Reasonable Objections and the Decision to Proceed |
-| 110–130 | Pricing, Renewal, and Reproducible Calculation |
-| 130–155 | Pricing Policy, Cancellation, and Environmental Claims |
-| 155–165 | Digital Channels and Meaningful Customer Choice |
-| 165–170 | Revised Conclusion and Conditions for Revision |
-
-The three-reading communication comparison is optional ungraded practice. Use the existing research-reassurance discussion for nonrejection and a household objection.
-
-### 15. Integrated Decisions and Final Presentations
-
-**Meeting:** May 5, 2027, 15:30-18:20; Wohlers Hall, Room 243.
-
-**Python and Evidence:** Presentation blocks with evidence, reproducibility, and customer-outcome discussion.
-
-**Application:** Compare recommendations using decision thresholds and identify the next useful test.
-
-**Ethics and Regulation:** Integrated customer outcomes and regulatory scope.
-
-| Elapsed Minutes | Activity |
-| --- | --- |
-| 0–15 | Evidence Clinic |
-| 15–75 | Presentation Discussion |
-| 75–85 | Break |
-| 85–145 | Presentation Discussion |
-| 145–170 | Synthesis and Customer Consequences |
-## Coverage and Course Requirements
-
-The sequence follows M1–M8, with M9 Marketing Dialectics integrated into Session 14, in the [course map](../COURSE_MAP.md). The mHealth cases recur across the modules; restaurant availability, generative-AI demand, and earnings-call pricing communication supply additional comparisons. Ethics and regulation appear throughout, with a 75-minute block in Session 14. The [ethics guide](../06_Lecture_Notes/ETHICS_AND_REGULATION.md) identifies the corresponding notes and checked public sources.
-
-The [syllabus planning document](../02_Syllabus/TEACHING_PLAN.md) records the educational structure. It does not release deadlines or graded work. The [syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) provides confirmed logistics and course coverage. Use [course.json](../course.json) for release pointers and outstanding assessment policies.
-
-## Repeated Evidence and the Electricity Case
-
-Session 4 uses the worked comparison for repeated p-values and the ethics discussion for utility averages and household burdens. Session 9 compares significance with profit and evaluates the electricity paper using its own tables. Session 14 examines equivalence, public reassurance, ontology, and household authority within the existing Marketing Dialectics discussion. Longer simulations and source critique remain [optional ungraded practice](../07_Labs/Statistical_Inference/README.md).
-
-## Project Exposure and Household Costs
-
-Sessions 9 and 14 connect operational treatment to project requests, investment, cancellation, and cost recovery. The worked comparison shows how a nominally untreated donor can bear project costs. Household expenditure is distinguished from average revenue per MWh. These examples extend the existing methods and ethics discussions within the established 170-minute allocations.
-
-## Philosophical Arguments in Session 14
-
-Minutes 80–90 compare Kantian, Confucian, and Scanlonian reasons; minutes 90–95 connect premises to an ought conclusion; minutes 95–100 examine stakeholder reasons and public voice. These labels refine existing discussion blocks. Selected figures and arguments support the meeting; the full extended cases remain optional reading and practice.
-
-## Qualitative Evidence and the Utility Case
-
-Session 7 integrates source retrieval, contextual coding, negative cases, and the investment-to-bill diagram into the existing earnings-call block. Session 14 connects institutional evidence to household reasons and the scope of public reassurance. The complete collection and independent review are [optional practice](../07_Labs/Qualitative_Evidence/README.md).
-
-## Pricing Reasons and Antitrust Proof
-
-Session 9 uses the targeted-exposure example within minutes 135–155. Session 14 selects the demand-completion and burden comparison within minutes 50–60, a Kantian or Scanlonian pricing argument within minutes 80–110, and antitrust evidence in the existing policy discussion. The deck supplies alternative cases for these blocks; the full reconstruction and extended legal argument are optional ungraded practice. The fifteen 170-minute meetings and released assessment status remain unchanged.
-
-The [pricing practice](../07_Labs/Scanlon_Pricing/README.md) connects M4 §4.28, M6 §6.37, M8 §8.32, and M9 §§9.34–9.39. Students distinguish customer harm, reasonable rejection, legal elements, and a damages model matched to the alleged conduct. Students distinguish an instrumentally rational choice from a reasonable principle. They assess measurement quality alongside the worth of the goal, then compare personalized pricing, dynamic-pricing communication, and data-center reassurance.
-
-## Analytical Arguments and Conditions for Revision
-
-Sessions 1, 5, 9, and 14 use a common five-step exercise: define the claim, expose its premises, construct a counterexample, assess the missing premise, and revise the conclusion. Session 1 uses minutes 155–165 for an AI-generated recommendation; Session 5 uses minutes 155–165 for ordinal rankings and monetary values; Session 9 uses minutes 155–165 for historical fit and identification. Session 14 incorporates the argument sequence at minutes 90–95 and conditions for revision at minutes 165–170. Select the case suited to the discussion from the extended deck. The fifteen meeting dates, 170-minute durations, and ten-minute breaks are preserved.
-
-M1 §1.20, M4 §4.29, M6 §6.38, and M9 §9.40 supply the connected explanations. The [optional argument practice](../07_Labs/Philosophical_Arguments/README.md) contains the longer exercise and a reusable record. The two [complete Python examples](../03_Data_and_Code/Analytical_Arguments/README.md) distinguish observational equivalence from identification and ordinal rankings from welfare valuations. Three editable TikZ figures support the comparisons. No additional graded requirement or AI-use policy is established.
-
-M1 and [M9 §9.41](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md) place the worth of the objective, the phenomena–noumena distinction (Kant, 1781/1787), and the practical standing of affected people before optimization. Sessions 1 and 14 connect the limits of empirical representation to separate arguments about ends, authority, and obligations. A fourth editable diagram distinguishes further empirical inquiry from the noumenal limiting concept (Kant, 1781/1787) and practical justification.
-
-[M9 §§9.41–9.43](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md) distinguish acknowledged epistemic limits from unknown unknowns and assess interpretations through an ontological spectrum. Electricity reassurance, personalized pricing, and cancellation connect to limits of cognition (Kant, 1781/1787), observational justification (Sellars, 1956), critical realism (Bhaskar, 2007), intentionality (Husserl, 1970), and normative reasons (Scanlon, 2009). Publication selection toward tractable questions remains a hypothesis separate from verified evidence of selection by result strength. Session 14 uses selected cases within its existing discussion blocks; the extended comparisons are optional practice.
-
-## Explanation, Prediction, and Learning Evaluation
-
-The [electricity pilot and optional practice](../07_Labs/AI_Augmented_Learning/README.md) connect four representations to an independent prediction and a defended objection. Session 1 uses five minutes within 155–170; Session 2 uses 148–155; Session 9 uses five minutes within 45–70 for the factorial comparison; Session 14 uses three minutes within its ethics discussion. Select these examples within the existing blocks. Longer calculations and transfer tasks remain optional. The fifteen dates and 170-minute meetings retain their existing allocations.
-
-## Conflicts of Interest and Consumer Control
-
-Session 1 adds the analyst’s incentives and duties to the existing final discussion. Session 11 connects prediction to the choice of a defensible objective. Session 14 uses a selected feed comparison within the existing Marketing Dialectics block: identify the duty, distinguish reward learning from neural and clinical claims, compare reasonable objections, and defend a stopping requirement. The extended source review and code are optional practice in [Conflicts of Interest](../07_Labs/Conflicts_of_Interest/README.md). These selections retain all 15 meetings and their 170-minute allocations.
-
-## Bad Controls and Thoughtful Research Design
-
-Session 4 uses the existing worked-comparison block (minutes 45–70) to contrast causal paths and regression adjustment. Session 10 uses minutes 145–155 to compare project timing, donor exposure, and convenient sample windows. Session 14 uses minutes 95–100 to assess the reasons owed to households excluded from an operating-facility comparison. The extended treatment-affected-covariate derivation and full coding exercises remain [optional ungraded practice](../07_Labs/Bad_Controls/README.md). Selected slides fit these existing blocks; the 15 meeting dates, 170-minute durations, and breaks are retained.
-
-## Data, Truth, and Institutional Evidence
-
-M2 §§2.30–2.31 trace data production and compare identical public records with opposite synthetic population effects. Use the Session 2 discussion block at minutes 155–170 for the two diagrams and the interpretation; the complete code and weighting extension are optional practice. Session 10 uses its existing minutes 155–170 for billing records, project linkage, and causal counterfactuals. Session 14 uses minutes 95–100 for the artifact analogy, distinct norms, and a Scanlonian argument about evidential responsibility, with the fuller reading and exercise outside that short comparison. The six added slides are selected discussion aids within the existing schedule; the 15 meetings remain 170 minutes each.
-
-The [categorized guide](../01_Resources/45_Data_Truth_and_Norms/README.md), [program](../03_Data_and_Code/Data_Production/README.md), and [optional ungraded practice](../07_Labs/Data_Truth_and_Norms/README.md) distinguish accurate records, representative evidence, causal identification, and permissible recommendations. Existing household billing and public expenditure data correct the claim that such information is never collected or released. The research problem concerns adequate linkage, access, and counterfactual design.
-
-## Evidence Standards and Unequal Error Costs
-
-The [optional lab](../07_Labs/Evidence_Standards/README.md) links M1 §1.23, M2 §2.32, M3 §3.22, M4 §4.30, M5 §5.28, M6 §§6.44–6.45, M7 §7.48, M8 §8.34, and M9 §§9.55–9.59.
-
-- **Session 01:** Use five minutes of the opening decision discussion for measurement and disciplinary authority.
-- **Session 02:** Use five minutes of measurement discussion for the interest, its representation, and the action standard.
-- **Session 04:** Use five minutes of interpretation discussion to distinguish unbiasedness and decision consequences.
-- **Session 05:** Use ten minutes of the existing product-design discussion for heterogeneous demand, markups, and customer reasons; extended sensitivity is optional practice.
-- **Session 07:** Use five minutes of existing qualitative-evidence discussion to match mechanism evidence to a proportionate inquiry.
-- **Session 09:** Use ten minutes within the 45–70 worked-comparison block and fifteen minutes within the 80–125 Python block for exact error costs. Use the remaining time for selected experiment examples; extended cases are optional practice.
-- **Session 10:** Use five minutes within 155–170 for the evidence needed for records, protection, and remedy.
-- **Session 11:** Use five minutes of prediction discussion for customer error costs and calibrated thresholds.
-- **Session 13:** Use five minutes of policy discussion for investigation, protection, and remedy.
-- **Session 14:** Use 90–95 for the premises of protection under uncertainty, 95–100 for evidentiary standards, and 100–110 for pricing burdens and the strongest reply. Select these slides within existing discussion; the full deck is a case library, and extended comparisons are optional practice.
-
-These allocations select among the existing examples within each 170-minute meeting. The full decks retain alternatives and detailed follow-up; the complete code and extended philosophical comparisons remain available for optional practice.
-
-## Data Artifacts and Restricted Research
-
-Session 2 uses minutes 155–170 to compare events, records, versions, and copies through synthetic retention and pending-request counts. Session 14 selects the artifact and NDA comparison within minutes 95–110: should the study be conducted, published, and used for public decisions? The extended agreement comparison and complete Python are optional practice in [Data, Truth, and Norms](../07_Labs/Data_Truth_and_Norms/README.md). These choices fit the existing 170-minute meetings; the full Session 14 deck remains a case library.
-
-## Hierarchical Pooling and Consumer Protection
-
-Session 6 selects the released-account comparison and conditional update within minutes 45–70. Session 14 selects the precision, detection, and reasonable-protection comparison within minutes 90–110. These are alternatives within existing blocks; the full deck is a case library. Complete programs and philosophical exercises remain [optional practice](../07_Labs/Evidence_Standards/README.md).
-
-## Statistical Virtues and Ontological Adequacy
-
-Session 1 selects the target-and-claim comparison within the existing definitions and argument discussion. Session 14 selects the conceptual diagram and one recurring case within minutes 90–110. The extended readings and written argument remain optional practice; the full Session 14 deck is a case library. These selections preserve the 170-minute allocations.
-
-## Marketing Publications and Online Engagement
-
-Session 7 selects the engagement and evidence-classification discussion within minutes 155–170. Session 14 selects the evidence diagram and one company case within minutes 80–110, using the existing feed example when a numerical comparison is helpful. These are alternatives within existing blocks; the full Session 14 deck remains a case library. The [extended reading and argument exercise](../07_Labs/Conflicts_of_Interest/README.md#marketing-publications-and-unwanted-continuation) is optional practice. Meeting lengths and course requirements are unchanged.
-
-## Price Theory Within Existing Discussion Blocks
-
-Session 5 can use its final 15-minute discussion for the budget comparison in M9 §9.77. Session 14 selects the argument diagram and one pricing, engagement, or infrastructure case within the existing 75-minute ethics block. Its extended deck is a case library; the full set of examples is available as optional follow-up. The [reading guide](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md) and [argument practice](../07_Labs/Scanlon_Pricing/README.md#price-theory-and-moral-permission) support that selection. Dates, durations, and assessment rules retain their released status.
-
-## Modern Power and Harm Bounds
-
-Session 9 selects the null-region diagram and residential price comparison within the existing 155–170 discussion, with full code assigned only as optional practice. Session 14 selects the four-owner price comparison and the reasons owed to households within its existing 75-minute ethics block. The [modern-method guide](../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md) distinguishes executed scalar calculations from design-dependent procedures requiring the utility panel. These selections preserve the 15 dated meetings and their 170-minute allocations.
-
-## Research Responsibility in the Existing Ethics Discussion
-
-Session 14's existing research-communication case connects the categorical reassurance, the paper's own interpretive errors, and the obligation to correct them. Select the claim-and-evidence comparison within the existing ethics block. The 130-slide case library and 170-minute meeting retain their existing scope.
-
-## Data Artifacts, Responsibility, and Independent Scrutiny
-
-M9 §§9.60.3, 9.63.4–9.63.5, and 9.65.2–9.65.8 connect dataset creation to corporate standing, NDA terms, responsibility, and maxims. The [Kilts policy case](../01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/KILTS_CASE.md) separates documented restrictions from claims about suppression. M2 §2.35 supplies a complete Python assessment of the public insurance artifact; M9 §9.84 examines replication, correction, and the distinction between unreliable evidence and personal culpability. The [research-integrity sources](../01_Resources/52_Research_Integrity_and_Replication/README.md) record publication statuses as of November 27, 2026.
-
-Sessions 2 and 14 include these cases within their existing measurement and ethical-reasoning activities. The expanded decks provide alternative examples; the 170-minute meetings, dates, and pending assessment policies remain unchanged. The [optional replication exercise](../07_Labs/Research_Integrity/README.md) and [artifact exercise](../07_Labs/Data_Truth_and_Norms/README.md) require a defensible inference, maxim, and allocation of responsibility.
-
-## Source Records and Reasoned Decisions
-
-Select the evidence-record slides within the existing application and discussion blocks in Sessions 1, 2, 7, and 11. Session 14 uses the authority diagram, reported-price table, and reasonable-objection discussion within its existing ethics allocation. The [optional 25–35 minute exercise](../07_Labs/Evidence_Governance/README.md) can replace another application or be used independently. Slide banks provide alternative cases within the 170-minute meetings; no additional meeting or graded requirement is introduced.
-
-## Subscription Fees and Present Judgment
-
-Session 6 compares current purchase value and lifetime value. Session 14 evaluates the recommendation to make prepaid fees salient through Kantian respect and Scanlonian reasonable rejection. [M9 §9.7](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#971-paid-commitment-and-the-next-purchase) contains the source evidence, complete synthetic Python, and the alternative of communicating prospective benefits. Both discussions use existing session blocks.
-
-## Identification and the Right to an Inquiry
-
-Session 10 selects the synthetic staggered-design comparison within the existing worked-example block. Session 14 selects the reasons for investigation within the existing uncertainty discussion. The [reading route](../01_Resources/55_Identification_and_Consumer_Protection/README.md) and [optional practice](../07_Labs/Evidence_Standards/README.md#identification-and-the-cost-of-waiting) develop the complete calculation and household investigation. The deck remains a library of alternative cases within the 170-minute meetings.
+Worksheets are public class activities. They establish no grading weights, submission deadlines, attendance rule, or permission for assessed AI use. Released assignment briefs supply those requirements. Maintain the difference between observed findings and synthetic comparisons, preserve consequential qualifications, and verify legal propositions against their jurisdiction, coverage, and current status.
 
 ---
 
@@ -5004,7 +4707,9 @@ By Nathan Yang
 
 ## Meeting Structure
 
-The Spring 2027 course meets Wednesdays, 15:30-18:20, in Wohlers Hall, Room 243, from January 20 through May 5. Excluding March 17 for spring break gives 15 meetings of 170 minutes. The [syllabus](Marketing_Analytics_Syllabus.md) records the confirmed course details. Use 13 meetings for instruction and applied work and retain two provisional presentation meetings. There are no guest speakers. The [session plan](../05_Slides/SESSION_PLAN.md) allocates the time and links all 15 slide decks.
+The Spring 2027 course meets Wednesdays, 15:30-18:20, in Wohlers Hall, Room 243, from January 20 through May 5. Excluding March 17 for spring break gives 15 meetings of 170 minutes. Each meeting has a 45-slide deck centered on concepts, mechanisms, and interpretation. Sessions 8 and 15 support evidence and presentation workshops. There are no guest speakers. The [syllabus](Marketing_Analytics_Syllabus.md) records the confirmed course details.
+
+Every meeting includes a 25-minute activity at minutes 75–100, followed by a ten-minute break. Students examine evidence, develop a comparison, answer an objection, and defend or revise a decision. The [session plan](../05_Slides/SESSION_PLAN.md) allocates all 170 minutes and links each worksheet. Complete calculations and Python remain available in the lecture notes and example folders.
 
 The calendar dates are verified against the official university calendar and course listing. Graded presentation requirements, assessment weights, deadlines, attendance and late-work rules, and course-wide AI rules remain to be set. The current syllabus and schedule are linked in [course.json](../course.json).
 
@@ -5033,7 +4738,7 @@ Students should also be able to distinguish firm outcomes from customer value, i
 
 Use mHealth across M1–M8, preserving the distinction between logged behavior and health outcomes. Restaurant availability, earnings calls, subscription demand, and synthetic cases provide complementary observation units. The [course map](../COURSE_MAP.md#worked-examples-and-practice) links every example to its code, notes, and practice. Each data application retains inputs, restrictions, expected outputs, and verification scope.
 
-Session 6 connects lifetime value to the subscription-fee case. Session 14 examines the maxim of making a sunk fee salient to induce further spending, using the paper's recommendation, a synthetic comparison, and a feasible alternative that supports prospective judgment. These discussions fit the existing blocks; no meeting is added.
+Session 6 connects lifetime value to a midpoint discussion of prepaid fees. Session 14 examines the maxim of making a sunk fee salient to induce further spending, using the paper's recommendation, a synthetic comparison, and a feasible alternative that supports prospective judgment.
 
 ## Measurement, Error Costs, and Reasonable Protection
 
@@ -5049,7 +4754,7 @@ Sessions 5 and 14 connect willingness to pay, rational addiction, compensation, 
 
 ## Ethics and Material Selection
 
-Ethics recurs within the methods. The [integration guide](../06_Lecture_Notes/ETHICS_AND_REGULATION.md) connects representation, claims, pricing, experimentation, and regulation. Session 14 reserves 75 minutes for Marketing Dialectics, customer outcomes, and regulatory scope; its final 15 minutes compare reasoned recommendations. Select cases from the fuller slide and note collection to fit those allocations.
+Ethics recurs within the methods. The [integration guide](../06_Lecture_Notes/ETHICS_AND_REGULATION.md) connects representation, claims, pricing, experimentation, and regulation. Session 14 develops factual and normative premises, individual burdens, feasible alternatives, and reasons for rejection. Its midpoint activity applies the [local Scanlonian scrutiny app](../08_Wiki/scanlon/README.md) to an article; the later discussion connects the assessment to public claims, confidential evidence, and responsibility for correction.
 
 Update [session sources](../05_Slides/source/sessions.json), notes, and planning documents together when coverage changes. Legal propositions require primary sources, jurisdiction, coverage, status, and effective dates. Reading recommendations and optional labs establish no grading or AI-use rule.
 
@@ -5425,9 +5130,9 @@ Students use AI-assisted Python to specify questions, verify calculations, and i
 
 ## Class Format and Materials
 
-Meetings combine explanation, worked examples, Python, and discussion. Students predict results, inspect code, and defend or revise conclusions. The 15 meetings last 170 minutes each, including two project discussion and presentation sessions whose requirements will be specified separately.
+Each 170-minute meeting combines conceptual explanations, visual comparisons, worked examples, and a 25-minute midpoint discussion or activity. Students predict results, assess evidence, and defend or revise conclusions. Each deck contains 45 slides. The 15 meetings include two project discussion and presentation sessions whose requirements will be specified separately.
 
-The [course repository](https://github.com/nene88991999/BADM534-Marketing-Analytics) provides [lecture notes](../06_Lecture_Notes/README.md), [session slides](../05_Slides/README.md), and [data with runnable Python](../03_Data_and_Code/README.md). Markdown companions support search and LLM use. Resource recommendations provide background; assigned readings will be identified separately.
+The [course repository](https://github.com/nene88991999/BADM534-Marketing-Analytics) provides downloadable [lecture notes](../06_Lecture_Notes/README.md), [slides and activity worksheets](../05_Slides/README.md), and [data with complete runnable Python](../03_Data_and_Code/README.md). Markdown companions support search and LLM use. Resource recommendations provide background; assigned readings will be identified separately.
 
 ---
 
@@ -6108,7 +5813,7 @@ A causal design can identify additional purchases. A customer-benefit claim also
 
 Transcendental illusion differs from a mistake that disappears once a faulty inference is corrected. The attraction of an unconditional explanation persists after criticism has exposed its source. The task of critique is to prevent that attraction from becoming an unjustified judgment. This distinction gives an important reason to revisit assumptions. Recognizing a tempting inference once does not guarantee that an attractive new result will cease to invite it.
 
-The three major divisions of the Dialectic concern the soul, the world as a whole, and God. The paralogisms examine inferences from the unity of thinking to claims about the soul as an object. The antinomies concern opposed arguments about the world considered as a completed totality. The ideal of pure reason concerns the supposed highest being and attempts to establish its existence. These are specific arguments within transcendental critique. A marketing application can adopt the practice of examining how a justified inference becomes an unsupported claim. The soul, the world as a whole, and God retain their specific roles in that argument; customer categories do not become those objects.
+The three major divisions of the Dialectic concern the soul, the world as a whole, and God. The paralogisms examine inferences from the unity of thinking to claims about the soul as an object. The antinomies concern opposed arguments about the world considered as a completed totality. The ideal of pure reason concerns the supposed highest being and attempts to establish its existence. These arguments examine how reason moves beyond the conditions supporting its claims. A marketing application adopts that discipline of examining the inference while retaining the distinction between these transcendental questions and empirical questions about customers.
 
 ### 9.2.2 Antinomies and the Shared Premise
 
@@ -6120,7 +5825,7 @@ A marketing model that predicts a purchase therefore does not settle a metaphysi
 
 ![Opposing claims can inherit the same unsupported premise; examining that premise can change the question.](../figures/M09_shared_premise.png)
 
-The marketing example places two claims above a shared assumption: observed clicks fully express customers' considered ends. One claim treats higher clicks as proof of a better fit with customers' goals; the other treats changed clicks as proof that those goals were overridden. Examining the shared assumption allows a more specific evaluation of information, goals, and control. This argument map is a contemporary analogy. It is not one of the four cosmological antinomies.
+Suppose two arguments share the assumption that observed clicks fully express customers' considered ends. One treats higher clicks as proof of a better fit with those ends; the other treats changed clicks as proof that the ends were overridden. Both conclusions depend on the same questionable representation of a person's purposes. Examining that premise directs attention to what the customer understands, wants, and can control. This contemporary analogy applies the practice of questioning a shared premise.
 
 ### 9.2.3 Regulative Ideas and Productive Inquiry
 
@@ -7648,7 +7353,7 @@ Privacy can support removing identifiers, secure access, or review for disclosur
 
 Section 2 requires monopoly power and exclusionary conduct for a monopolization claim. *Verizon v. Trinko*, 540 U.S. 398, 407 (2004), explains why monopoly pricing by itself is insufficient. A theory involving targeted exclusion must establish its own mechanism and legal requirements; a high personalized price does not supply them. Robinson–Patman has a different scope: its price-discrimination provisions concern qualifying sales of commodities and competitive injury, with defenses including cost justification and meeting competition. Recruitment services and movie admissions do not become covered commodities simply because their prices differ across customers. [*Trinko*](https://www.law.cornell.edu/supremecourt/text/02-682); [FTC guidance](https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/price-discrimination-robinson-patman-violations).
 
-Ezrachi and Stucke (2017) distinguish algorithms that carry out an existing agreement, a common intermediary, predictable strategic responses, and autonomous learning. Their taxonomy helps organize competing mechanisms and the evidence each requires. The possibility of tacit coordination creates a policy question where existing agreement requirements may leave a gap. It does not convert every independent pricing algorithm into an established Section 1 violation. [“Artificial Intelligence & Collusion,” §§III–IV](https://illinoislawreview.org/print/vol-2017-no-5/artificial-intelligence-collusion/).
+Algorithms can carry out an existing agreement, operate through a common intermediary, produce predictable strategic responses, or learn autonomously (Ezrachi and Stucke, 2017). Distinguishing these mechanisms identifies the evidence needed for a claim of coordination. The possibility of tacit coordination creates a policy question where existing agreement requirements may leave a gap. It does not convert every independent pricing algorithm into an established Section 1 violation. [“Artificial Intelligence & Collusion,” §§III–IV](https://illinoislawreview.org/print/vol-2017-no-5/artificial-intelligence-collusion/).
 
 ### 9.38.2 A Hypothetical Investigation
 
@@ -7907,7 +7612,7 @@ The same standard constrains criticism of these cases. An unmeasured burden rema
 
 ### 9.42.3 Agency Beyond a Behavioral Representation
 
-\noindent Suppose an automated purchasing service reliably chooses the same product a person would have selected. Agreement can establish useful predictive performance under the comparison used. The service's authority to commit the person, the person's understanding of its mandate, and the ability to withdraw delegation remain separate questions. A person may value delegation and have good reasons to avoid repeated choices. Preserving agency therefore requires attention to the terms of delegation and the person's reasons, rather than an assumption that more manual decisions always improve their position.
+\noindent Suppose an automated purchasing service reliably chooses the same product a person would have selected. Agreement can establish useful predictive performance under the comparison used. The service's authority to commit the person, the person's understanding of its mandate, and the ability to withdraw delegation remain separate questions. A person may value delegation and have good reasons to avoid repeated choices. Assess the terms of delegation and the person's reasons for choosing it. More manual decisions can impose a burden when the person has knowingly authorized assistance.
 
 A representation of response frequencies by deterministic plans also leaves the actual production of deliberation unspecified. Randomness alone establishes no authorship, and predictability alone establishes no absence of control. Experiments can examine defined aspects of comprehension, reconsideration, and response to reasons. They require operational conditions and provide correspondingly bounded conclusions. Their success cannot convert a mathematical representation into theoretical cognition of a noumenal self.
 
@@ -7982,7 +7687,7 @@ The same standard applies to the course's own critique. Ask students to formulat
 
 \noindent A marketing analyst is asked to recommend a feed design. The employer rewards advertising contribution, while some users want to finish a task and leave. The analyst's recommendation affects both parties, and the employer controls the budget for measuring consequences. The first question is which responsibilities govern the analyst's judgment. Accurate reporting, faithful execution of a consumer's instruction, and impartial evaluation of a customer-benefit claim can each create a responsibility that an engagement target threatens.
 
-Valsan distinguishes opposing interests in a transaction from an interest that interferes with judgment owed to another. On this account, the latter requires a duty-bearing relationship. The Institute of Medicine likewise treats a conflict as a risk to judgment concerning a primary responsibility; the conflict can exist before biased conduct is demonstrated. These accounts explain why sincerity alone provides an inadequate safeguard. [Valsan, 2016, §§III–IV](https://lawjournal.mcgill.ca/article/fiduciary-duties-conflict-of-interest-and-proper-exercise-of-judgment/); [Institute of Medicine, 2009, Summary](https://www.ncbi.nlm.nih.gov/books/NBK22926/).
+A conflict of interest can arise when an interest interferes with judgment owed to another. The duty-bearing relationship distinguishes this problem from ordinary opposing interests in a transaction [(Valsan, 2016, §§III–IV)](https://lawjournal.mcgill.ca/article/fiduciary-duties-conflict-of-interest-and-proper-exercise-of-judgment/). A conflict can also be understood as a risk to judgment concerning a primary responsibility, present before biased conduct is demonstrated [(Institute of Medicine, 2009, Summary)](https://www.ncbi.nlm.nih.gov/books/NBK22926/). Both accounts explain why sincerity alone provides an inadequate safeguard.
 
 Three situations need different arguments. A seller seeking a high price and a buyer seeking a low price have divergent interests. An analyst paid for favorable findings while responsible for a sound evaluation faces an interest that can compromise that responsibility. An adviser undertaking to serve a consumer while receiving commissions for steering purchases faces a conflict tied to the undertaking. The source of the duty must be stated in each case. An employment relationship does not automatically make every analyst a legal fiduciary to every customer. Ordinary commercial dealings remain subject to moral scrutiny concerning deception, manipulation, and imposed burdens.
 
@@ -8000,13 +7705,13 @@ The upper path connects the employer's reward to the analyst's choices about mea
 
 \noindent Explaining that a service earns more when a user stays longer can improve understanding of its incentive. The explanation leaves separate questions about stopping, appeal, and the analyst's rewards. Laboratory studies of advice disclosure identify circumstances in which disclosure encourages adviser exaggeration or moral licensing while recipients insufficiently adjust. The fourth study examines jointly presented unconflicted advice. These findings support evaluating the remedy's operation in its setting; they establish no universal effect of disclosure [(Cain et al., 2011)](https://www.cmu.edu/dietrich/sds/docs/loewenstein/WhenSunLightFails.pdf).
 
-A useful response combines truthful disclosure with changes to decision rights and incentives. An evaluator can have a fixed budget and compensation independent of the deployment result. A review process can require reporting customer outcomes and preserve the ability to publish adverse findings. Users can retain a stopping control that the growth team cannot silently disable. A conflicted decision maker may need to recuse when independent judgment cannot be secured within the role. Each measure should address a specified pressure rather than serve as evidence of ethical quality by its mere existence.
+A useful response combines truthful disclosure with changes to decision rights and incentives. An evaluator can have a fixed budget and compensation independent of the deployment result. A review process can require reporting customer outcomes and preserve the ability to publish adverse findings. Users can retain a stopping control that the growth team cannot silently disable. A conflicted decision maker may need to recuse when independent judgment cannot be secured within the role. Evaluate each measure against the pressure it is intended to address. A disclosure, review process, or stopping control has value only through the protection it supplies.
 
 ### 9.45.4 Benevolence and Dependence
 
 \noindent A platform may currently honor user preferences while retaining unilateral power to alter the terms of assistance. The republican account of nondomination directs attention to a capacity for interference that is not subject to the affected person's effective control. Its commercial application asks whether protection depends entirely on a provider's continuing goodwill. An enforceable stopping instruction, meaningful appeal, and viable alternatives can address different sources of dependence. A symbolic opt-out with substantial costs can leave the practical relation largely intact [(Lovett and Pettit, 2009, pp. 13–16)](https://bpb-us-e2.wpmucdn.com/sites.wustl.edu/dist/6/3556/files/2017/02/2009.-Neorepublicanism-2bzyex8.pdf).
 
-Whether platforms should acquire fiduciary duties is a further institutional question. Balkin develops an information-fiduciary proposal; Khan and Pozen challenge its capacity to reconcile platform incentives and competing obligations. These are legal and normative arguments, not a statement that all platforms already owe an identical fiduciary duty. For a marketing recommendation, identify the undertaking actually made and defend any additional obligation proposed. [Balkin, 2016, §§III–V](https://lawreview.law.ucdavis.edu/sites/g/files/dgvnsk15026/files/media/documents/49-4_Balkin.pdf); [Khan and Pozen, 2019](https://harvardlawreview.org/wp-content/uploads/2019/12/497-541_Online.pdf).
+Whether platforms should acquire fiduciary duties is a further institutional question. An information-fiduciary proposal would assign obligations to firms handling personal information [(Balkin, 2016, §§III–V)](https://lawreview.law.ucdavis.edu/sites/g/files/dgvnsk15026/files/media/documents/49-4_Balkin.pdf). Its capacity to reconcile platform incentives and competing obligations remains contested [(Khan and Pozen, 2019)](https://harvardlawreview.org/wp-content/uploads/2019/12/497-541_Online.pdf). Assessing a marketing recommendation requires identifying the undertaking actually made, the duty already owed, and the grounds for any additional obligation proposed.
 
 ## 9.46 Infinite Scroll, Reward Learning, and Consumer Purposes
 
@@ -8721,7 +8426,7 @@ The humanity formulation supplies another question: does the action respect the 
 
 ![A maxim states a circumstance, action, and purpose. Universalization examines the principle's coherence, respect for humanity examines treatment of persons, and contractualism examines objections to a general principle. The conclusions depend on explicit reasons and a faithful description of the action.](../figures/M09_maxims_and_data.png)
 
-Contractualism asks whether a general principle permitting the practice could be reasonably rejected by affected individuals, considering their burdens and alternatives (Scanlon, 1998, chapter 5). This supplies a related route to criticism, with a different justificatory structure from the universal-law test. A customer can object to a reassurance insulated from scrutiny because of the exposure and loss of contestability it imposes. The analyst should develop that person's reasons rather than treating a higher average profit or a majority vote as sufficient justification.
+Contractualism asks whether a general principle permitting the practice could be reasonably rejected by affected individuals, considering their burdens and alternatives (Scanlon, 1998, chapter 5). This supplies a related route to criticism, with a different justificatory structure from the universal-law test. A customer can object to a reassurance insulated from scrutiny because of the exposure and loss of contestability it imposes. The analyst must develop that person's reasons and answer the objection. A higher average profit or a majority vote leaves this justificatory task unresolved.
 
 The resulting obligation can be stated as a defensible maxim: when public decisions depend on an empirical claim, preserve an adequate route for independent challenge and correct established defects so that affected people can assess the reasons offered to them. Human privacy and legitimate confidentiality determine how that route is provided. They require a defended restriction, a responsible decision maker, and an opportunity for criticism that can make a difference.
 
@@ -10247,6 +9952,8 @@ After editing inputs or logic, rerun both programs and the independent tests. Up
 # Labs and Code
 
 These public exercises are optional, ungraded practice. Released assignment briefs determine any graded use and applicable AI permissions. Each guide identifies inputs, commands, expected checks, and interpretation; the [course map](../COURSE_MAP.md#worked-examples-and-practice) links the corresponding modules and complete programs.
+
+The [in-class worksheets](../05_Slides/activities/README.md) provide shorter discussions for the midpoint of each meeting. The exercises below develop the corresponding calculations and arguments in greater detail.
 
 | Practice | Analytical Task |
 | --- | --- |
@@ -12416,11 +12123,11 @@ The [cancellation case](../03_Data_and_Code/Ontology_and_Evidence/README.md) sup
 
 ## Representation and Decision Metrics
 
-The [representation examples](../03_Data_and_Code/Representation_Evaluation/README.md) supply exact reference values for a style-scale control, component-error display, routing table, and two vector decompositions. Keep the same four cases and two positive-case denominator visible. Use separate labeled scales for reconstruction error and recall. The algebra, input JSON, and text descriptions should remain accessible without interaction. These specifications extend the pending design; no site has been deployed.
+The [representation examples](../03_Data_and_Code/Representation_Evaluation/README.md) supply exact reference values for a style-scale control, component-error display, routing table, and two vector decompositions. Keep the same four cases and two positive-case denominator visible. Use separate labeled scales for reconstruction error and recall. The algebra, input JSON, and text descriptions should remain accessible without interaction. This representation interaction remains a design specification.
 
 ## Task Context and Workflow Evaluation
 
-The [workflow example](../03_Data_and_Code/Agent_Workflows/README.md) supplies a future static page that exposes the roster, date interval, customer-level output, and checker result. Keep task definitions, input hashes, full code, and expected outputs available as separate downloads. A student can predict the consequence of omitting zero-log users or swapping two customer counts before revealing the result. Distinguish the measured logging table from the hypothetical cost example and the unexecuted model protocol. Targeted context links and stable module anchors can support agents without a server-side agent framework. No site has been deployed.
+The [workflow example](../03_Data_and_Code/Agent_Workflows/README.md) supplies a future static page that exposes the roster, date interval, customer-level output, and checker result. Keep task definitions, input hashes, full code, and expected outputs available as separate downloads. A student can predict the consequence of omitting zero-log users or swapping two customer counts before revealing the result. Distinguish the measured logging table from the hypothetical cost example and the unexecuted model protocol. Targeted context links and stable module anchors can support agents without a server-side agent framework. This workflow interaction remains a design specification.
 
 ## Evidence and Action in the Pilot
 
@@ -15647,7 +15354,7 @@ Choose a precise claim from a paper, an AI-generated report, or a proposed marke
 4. **Assess the missing premise.** Explain what rules out the counterexample and why that additional restriction or principle deserves acceptance.
 5. **Revise the conclusion.** State what follows and identify evidence or reasons that would strengthen, weaken, or reverse it.
 
-Record the argument in [ARGUMENT_RECORD.md](ARGUMENT_RECORD.md), applying the same five-step scrutiny to your own criticism. A counterexample need not be common to invalidate a universal inference, but showing that it describes the actual setting requires empirical support. State which of these tasks your evidence addresses.
+Record the argument in [ARGUMENT_RECORD.md](ARGUMENT_RECORD.md) and scrutinize the premises of your own criticism. A counterexample can invalidate a universal inference even when it is uncommon. Establishing that it describes the actual setting requires empirical support. State which conclusion the evidence supports.
 
 ## Equal Fit and Different Policy Effects
 
@@ -15997,7 +15704,7 @@ The optional `collect.py --download` command retrieves the fixed public source l
 
 ## Code Before Comparing
 
-Two readers independently fill copies of `data/reviewer_template.csv` after reading the relevant source contexts. Preserve both records before discussion. Identify which disagreements concern the definition, the unit of text, or substantive interpretation; revise the codebook and revisit affected claims. If working alone, record that status and compare alternative readings without calling them independent coding. O'Connor and Joffe (2020) support deliberation about coding consistency; Braun and Clarke (2021) explain why this is not a universal requirement for every qualitative approach.
+Two readers independently fill copies of `data/reviewer_template.csv` after reading the relevant source contexts. Preserve both records before discussion. Identify which disagreements concern the definition, the unit of text, or substantive interpretation; revise the codebook and revisit affected claims. If working alone, record that status and compare alternative readings without calling them independent coding. Deliberation about coding consistency can clarify a structured comparison (O'Connor and Joffe, 2020). Its role depends on the qualitative approach and its account of interpretation (Braun and Clarke, 2021).
 
 Build a comparison matrix with sources as rows and recovery, allocation, timing, and offsets as columns. Keep subsidiary and customer-class differences visible. This adapts the within-case and between-case comparisons of Gale et al. (2013). Explain why the Evergy call and release constitute one corporate source family and why a transcript mirror adds no independent observation.
 
@@ -19983,6 +19690,899 @@ Follow the root course guide, `08_Wiki/AGENTS.md`, and `WRITING_STYLE.md`.
 
 ---
 
+## Source: 05_Slides/activities/README.md
+
+# In-Class Activities
+
+Each 25-minute activity begins at minute 75 of its 170-minute session. The five phases address the decision, evidence, comparison, strongest objection, and reasoned response. The worksheets are public discussion material; graded requirements are specified in released assignment briefs.
+
+| Session | Activity |
+| --- | --- |
+| 01 | [A Revenue Total That Survives Review](S01.md) |
+| 02 | [A Cancellation Rate with an Honest Denominator](S02.md) |
+| 03 | [A Nutrition Chart with a Defensible Comparison](S03.md) |
+| 04 | [Which Variables Belong in the Comparison?](S04.md) |
+| 05 | [A Launch That Customers Can Decline](S05.md) |
+| 06 | [A Reminder About a Fee Already Paid](S06.md) |
+| 07 | [What Does a Utility Statement Establish?](S07.md) |
+| 08 | [A Recommendation Under Peer Scrutiny](S08.md) |
+| 09 | [An Experiment That Can Answer the Decision](S09.md) |
+| 10 | [A Control Group Exposed Before Opening](S10.md) |
+| 11 | [A Forecast Threshold and the People It Misses](S11.md) |
+| 12 | [A Recommendation with a Customer-Owned Goal](S12.md) |
+| 13 | [A Budget with Competing Claims](S13.md) |
+| 14 | [A Scanlonian Assessment of an Article](S14.md) |
+| 15 | [A Decision Defended Before Its Stakeholders](S15.md) |
+
+[Session Plan](../SESSION_PLAN.md) | [Complete Notes](../../06_Lecture_Notes/README.md)
+
+---
+
+## Source: 05_Slides/activities/S01.md
+
+# A Revenue Total That Survives Review
+
+By Nathan Yang
+
+Session 01. 25 minutes, beginning 75 minutes into the meeting.
+
+## Decision
+
+An AI assistant joins orders to a customer lookup and reports revenue by segment. The code executes, and the overall result looks plausible.
+
+Would you accept the segment totals? Name the first check you would require.
+
+## Evidence
+
+- The intended unit is an order.
+- The lookup can contain several rows for one customer.
+- Some eligible customers have no orders.
+
+## Group Response
+
+- Draw the intended relationship between the tables.
+- Construct the smallest example that exposes a duplicate join.
+- Specify checks for total revenue and the customer denominator.
+
+## Challenge
+
+- Can the total be correct while revenue is assigned to the wrong customer?
+- Which check would expose that error?
+- What result would justify accepting the output?
+
+## Interpretation
+
+Agreement with an aggregate is only one verification condition. Different assignment errors can cancel in a total. A robust test preserves the intended key, records unmatched accounts, and independently checks both amounts and their allocation.
+
+## Time Allocation
+
+| Minutes | Work |
+| --- | --- |
+| 0–3 | Initial judgment |
+| 3–8 | Evidence and premises |
+| 8–15 | Group response |
+| 15–21 | Challenge and comparison |
+| 21–25 | Revision and discussion |
+
+## Related Materials
+
+[Session companion](../S01_Marketing_Decisions_and_AI_Coding.md)
+
+- [M1. Marketing Decisions, Data, and AI-Assisted Python](../../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md)
+- [Synthetic Lecture Examples](../../03_Data_and_Code/Lecture_Examples/README.md)
+- [Food-Log Variables](../../03_Data_and_Code/mHealth/DATA_DICTIONARY.md)
+- [AI Workflow Evaluation](../../03_Data_and_Code/Agent_Workflows/README.md)
+- [Evidence, Claims, and Decisions](../../03_Data_and_Code/Evidence_Governance/README.md)
+
+---
+
+## Source: 05_Slides/activities/S02.md
+
+# A Cancellation Rate with an Honest Denominator
+
+By Nathan Yang
+
+Session 02. 25 minutes, beginning 75 minutes into the meeting.
+
+## Decision
+
+A subscription manager wants to report successful cancellation. The file contains requests, completed actions, pending requests, and accounts whose observation window is incomplete.
+
+Which accounts belong in the cancellation-rate denominator, and which outcomes remain unknown?
+
+## Evidence
+
+- A request date differs from a completed cancellation date.
+- Pending status is observed uncertainty.
+- An incomplete window supplies no completed outcome.
+
+## Group Response
+
+- Define the event and eligible starting population.
+- Specify how pending and incomplete cases enter the report.
+- Write a claim supported by the proposed rate.
+
+## Challenge
+
+- What happens if pending requests are dropped?
+- Could processing delays differ by customer group?
+- Which additional record would resolve the ambiguity?
+
+## Interpretation
+
+The denominator determines whose experience counts. Pending requests require follow-up or a clearly defined observation horizon. The report should separate operational completion from customers’ time, continued payments, and ability to leave.
+
+## Time Allocation
+
+| Minutes | Work |
+| --- | --- |
+| 0–3 | Initial judgment |
+| 3–8 | Evidence and premises |
+| 8–15 | Group response |
+| 15–21 | Challenge and comparison |
+| 21–25 | Revision and discussion |
+
+## Related Materials
+
+[Session companion](../S02_Customer_Data_and_Measurement.md)
+
+- [M2. Customer Data, Measurement, and Visualization](../../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+- [Cancellation Records and Customer Evidence](../../03_Data_and_Code/Ontology_and_Evidence/README.md)
+- [Data Production and Access](../../03_Data_and_Code/Data_Production/README.md)
+- [Earnings Calls: Pricing Communication](../../03_Data_and_Code/Earnings_Calls/README.md)
+
+---
+
+## Source: 05_Slides/activities/S03.md
+
+# A Nutrition Chart with a Defensible Comparison
+
+By Nathan Yang
+
+Session 03. 25 minutes, beginning 75 minutes into the meeting.
+
+## Decision
+
+Two mHealth charts summarize recorded intake under different screening rules. One uses all observed logging days; the other retains only days passing a nutrition plausibility screen.
+
+Would you change the chart, the screening rule, or the claim? Explain why.
+
+## Evidence
+
+- A logged day differs from a complete day of intake.
+- A flag can reflect an entry error or incomplete recording.
+- Screening changes the retained population.
+
+## Group Response
+
+- Specify the population and denominator for each chart.
+- Choose a common comparison that addresses the question.
+- Describe a figure that shows the consequence of screening.
+
+## Challenge
+
+- Who disappears under the stricter screen?
+- Does a narrower distribution establish better measurement?
+- Which physiological inputs does the screen require?
+
+## Interpretation
+
+Nutrition knowledge can improve data assessment when the screen matches the population and available inputs. A cleaner-looking chart is insufficient evidence of validity. The comparison should reveal which records and people the restriction removes.
+
+## Time Allocation
+
+| Minutes | Work |
+| --- | --- |
+| 0–3 | Initial judgment |
+| 3–8 | Evidence and premises |
+| 8–15 | Group response |
+| 15–21 | Challenge and comparison |
+| 21–25 | Revision and discussion |
+
+## Related Materials
+
+[Session companion](../S03_Visualization_and_Data_Quality.md)
+
+- [M2. Customer Data, Measurement, and Visualization](../../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+- [Statistical Graphics for Marketing Decisions](../../03_Data_and_Code/Statistical_Graphics/README.md)
+- [Recurring mHealth Examples](../../03_Data_and_Code/mHealth/recurring_examples/README.md)
+- [Digital Usage and Customer Access](../../03_Data_and_Code/Digital_Usage/README.md)
+
+---
+
+## Source: 05_Slides/activities/S04.md
+
+# Which Variables Belong in the Comparison?
+
+By Nathan Yang
+
+Session 04. 25 minutes, beginning 75 minutes into the meeting.
+
+## Decision
+
+A retailer studies the effect of a promotion on purchases. Candidate controls include prior spending, exposure to the promotion, and a service contact that occurred afterward.
+
+Which controls would you retain for the stated effect, and which would change the question?
+
+## Evidence
+
+- Prior spending precedes assignment.
+- Exposure can depend on assignment and customer behavior.
+- A later service contact can be a consequence of treatment.
+
+## Group Response
+
+- Draw plausible causal paths for the candidate controls.
+- Define whether the target is the total effect or a direct effect.
+- Choose a specification and explain the role of each control.
+
+## Challenge
+
+- What if the promotion itself causes the service contact?
+- Would a smaller coefficient answer the same question?
+- Did adding the control also change the sample?
+
+## Interpretation
+
+The appropriate adjustment follows the causal question. A useful pre-treatment predictor can improve precision under a randomized design, while conditioning on a mediator can remove part of the total effect. Explain the mechanism rather than ranking specifications by their number of controls.
+
+## Time Allocation
+
+| Minutes | Work |
+| --- | --- |
+| 0–3 | Initial judgment |
+| 3–8 | Evidence and premises |
+| 8–15 | Group response |
+| 15–21 | Challenge and comparison |
+| 21–25 | Revision and discussion |
+
+## Related Materials
+
+[Session companion](../S04_Regression_and_Marketing_Interpretation.md)
+
+- [M3. Regression, Interpretation, and Marketing Decisions](../../06_Lecture_Notes/modules/M03_Regression.md)
+- [Bad Controls and Project Exposure](../../03_Data_and_Code/Bad_Controls/README.md)
+- [Digital Usage and Customer Access](../../03_Data_and_Code/Digital_Usage/README.md)
+- [Human and Synthetic Evidence for Product Design](../../03_Data_and_Code/Auxiliary_Data/README.md)
+
+---
+
+## Source: 05_Slides/activities/S05.md
+
+# A Launch That Customers Can Decline
+
+By Nathan Yang
+
+Session 05. 25 minutes, beginning 75 minutes into the meeting.
+
+## Decision
+
+A subscription firm uses a conjoint model to evaluate a premium bundle. The proposed survey forces a choice between its own bundles and the business case counts all premium sales as new sales.
+
+Would you launch the bundle after accounting for substitution and the option to decline?
+
+## Evidence
+
+- The market contains rival products and a no-purchase option.
+- Some premium buyers would otherwise buy an existing bundle.
+- Features can change variable cost as well as demand.
+
+## Group Response
+
+- Redesign the choice task around the market alternatives.
+- Specify the contribution comparison for the full assortment.
+- Identify the evidence needed before launching.
+
+## Challenge
+
+- Could the new bundle sell well while reducing total contribution?
+- Does acceptance show that the targeting procedure is justified?
+- What customer objection would change the design?
+
+## Interpretation
+
+A launch effect depends on where sales come from. Human validation should address the proposed alternatives, price presentation, and target population. A profitable offer remains subject to a separate argument about the procedure used to induce acceptance.
+
+## Time Allocation
+
+| Minutes | Work |
+| --- | --- |
+| 0–3 | Initial judgment |
+| 3–8 | Evidence and premises |
+| 8–15 | Group response |
+| 15–21 | Challenge and comparison |
+| 21–25 | Revision and discussion |
+
+## Related Materials
+
+[Session companion](../S05_Conjoint_and_Product_Design.md)
+
+- [M4. Product Preferences, Customer Segments, and Lifetime Value](../../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
+- [Synthetic Consumers and Product Screening](../../03_Data_and_Code/Synthetic_Consumers/README.md)
+- [Human and Synthetic Evidence for Product Design](../../03_Data_and_Code/Auxiliary_Data/README.md)
+- [Prices, Budgets, and Justification](../../03_Data_and_Code/Price_Theory_and_Justification/README.md)
+
+---
+
+## Source: 05_Slides/activities/S06.md
+
+# A Reminder About a Fee Already Paid
+
+By Nathan Yang
+
+Session 06. 25 minutes, beginning 75 minutes into the meeting.
+
+## Decision
+
+A subscription retailer proposes reminding members of a prepaid fee to increase purchases. The reminder can make past expenditure salient even when the next purchase provides little current value.
+
+Ought the firm send this reminder? Compare it with a message about current benefits.
+
+## Evidence
+
+- The fee is already paid under either current choice.
+- The next purchase has its own benefits and costs.
+- Retained revenue does not identify the customer’s reason to buy.
+
+## Group Response
+
+- State a principle permitting the proposed reminder.
+- Describe the member’s strongest reasonable objection.
+- Design a feasible alternative communication.
+
+## Challenge
+
+- Would the message help evaluate prospective benefits?
+- Could the same commercial gain arise through pressure to recover a sunk cost?
+- Which evidence would distinguish those mechanisms?
+
+## Interpretation
+
+The philosophical objection concerns the means used to influence a current choice. A reminder that clarifies available benefits differs from a message designed to make an irrecoverable payment dictate further spending. Evaluate the particular message and its evidence rather than inferring harm from every reminder.
+
+## Time Allocation
+
+| Minutes | Work |
+| --- | --- |
+| 0–3 | Initial judgment |
+| 3–8 | Evidence and premises |
+| 8–15 | Group response |
+| 15–21 | Challenge and comparison |
+| 21–25 | Revision and discussion |
+
+## Related Materials
+
+[Session companion](../S06_Segmentation_and_Customer_Lifetime_Value.md)
+
+- [M4. Product Preferences, Customer Segments, and Lifetime Value](../../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
+- [Heterogeneity and Consumer Protection](../../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md)
+- [Subscription Fees and the Next Purchase](../../03_Data_and_Code/Sunk_Cost_Salience/README.md)
+- [Clustering Optimization and Customer Segments](../../03_Data_and_Code/Clustering_Optimization/README.md)
+
+---
+
+## Source: 05_Slides/activities/S07.md
+
+# What Does a Utility Statement Establish?
+
+By Nathan Yang
+
+Session 07. 25 minutes, beginning 75 minutes into the meeting.
+
+## Decision
+
+A text-search system retrieves passages about infrastructure spending and cost recovery. A proposed conclusion states that the search proves residential bills have already increased.
+
+Which claim about residential cost recovery does the statement support?
+
+## Evidence
+
+- A plan to seek recovery differs from an approved tariff.
+- Approval differs from a charge actually collected.
+- Guarantees and offsets can change residential exposure.
+
+## Group Response
+
+- Define separate codes for intention, approval, and collection.
+- Specify the source context needed for each passage.
+- Write the strongest claim the retrieved evidence supports.
+
+## Challenge
+
+- Which passage would challenge the proposed interpretation?
+- Can a missing keyword establish absence of cost recovery?
+- What document would connect recovery to a household bill?
+
+## Interpretation
+
+The earnings-call corpus supplies qualitative evidence about a process. Its prevalence depends on coverage, speaking opportunities, and disclosure incentives. A source trail lets another reader examine the step from an excerpt to a cost-allocation claim.
+
+## Time Allocation
+
+| Minutes | Work |
+| --- | --- |
+| 0–3 | Initial judgment |
+| 3–8 | Evidence and premises |
+| 8–15 | Group response |
+| 15–21 | Challenge and comparison |
+| 21–25 | Revision and discussion |
+
+## Related Materials
+
+[Session companion](../S07_Text_Social_Media_and_Networks.md)
+
+- [M5. Text, Social Media, and Customer Networks](../../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md)
+- [Utility Disclosures and Household Costs](../../03_Data_and_Code/Utility_Cost_Recovery/README.md)
+- [Utility Disclosures, Qualitative Evidence, and Affordability](../../07_Labs/Qualitative_Evidence/README.md)
+- [Retail Availability and Customer Access](../../03_Data_and_Code/Retail_Accessibility/README.md)
+- [Network Compression and Customer Decisions](../../03_Data_and_Code/Graph_Coarsening/README.md)
+
+---
+
+## Source: 05_Slides/activities/S08.md
+
+# A Recommendation Under Peer Scrutiny
+
+By Nathan Yang
+
+Session 08. 25 minutes, beginning 75 minutes into the meeting.
+
+## Decision
+
+A team recommends expanding an intervention because customers exposed to it spend more. The analysis uses a convenient recent sample and a model with high predictive accuracy.
+
+Which premise would you challenge before accepting the recommendation?
+
+## Evidence
+
+- Exposure was selected rather than randomly assigned.
+- The dataset records purchases and observed customers.
+- The recommendation also claims customers benefit.
+
+## Group Response
+
+- Separate the descriptive, causal, and welfare claims.
+- Identify the weakest consequential premise.
+- Propose one feasible improvement that could change the decision.
+
+## Challenge
+
+- Can selection explain the spending difference?
+- Who is absent from the observation roster?
+- What would a customer reasonably object to even if the effect were positive?
+
+## Interpretation
+
+Peer scrutiny should explain why a concern matters and what evidence would resolve it. A different method is useful only when it addresses the missing comparison. The resulting recommendation can be narrower without discarding the evidence that remains informative.
+
+## Time Allocation
+
+| Minutes | Work |
+| --- | --- |
+| 0–3 | Initial judgment |
+| 3–8 | Evidence and premises |
+| 8–15 | Group response |
+| 15–21 | Challenge and comparison |
+| 21–25 | Revision and discussion |
+
+## Related Materials
+
+[Session companion](../S08_Project_Evidence_and_Midterm_Presentations.md)
+
+- [Course Map](../../COURSE_MAP.md)
+- [Lecture Notes](../../06_Lecture_Notes/README.md)
+- [Data and Sample Code](../../03_Data_and_Code/README.md)
+- [Philosophical Arguments and Stakeholder Reasons](../../07_Labs/Philosophical_Arguments/README.md)
+
+---
+
+## Source: 05_Slides/activities/S09.md
+
+# An Experiment That Can Answer the Decision
+
+By Nathan Yang
+
+Session 09. 25 minutes, beginning 75 minutes into the meeting.
+
+## Decision
+
+A team plans a test of a marketing intervention. It proposes the largest available sample, a conventional significance threshold, and a claim of no harm whenever the null is not rejected.
+
+What result would justify action, and what would justify reassurance?
+
+## Evidence
+
+- The customer burden has an economically relevant scale.
+- Repeated observations can share customers or stores.
+- A near-zero estimate can coexist with substantial uncertainty.
+
+## Group Response
+
+- Define a meaningful harmful effect before choosing the sample.
+- Specify assignment, dependence, and the relevant power calculation.
+- State what result could support a small-harm claim.
+
+## Challenge
+
+- Which meaningful harms would often remain undetected?
+- Does the outcome represent the burden in the public claim?
+- Would interim protection require the same evidence as a final causal finding?
+
+## Interpretation
+
+Prospective or inverse-power reasoning makes the effect size and probability of detection explicit (Andrews, 1989). The electricity example illustrates why weak evidence can leave important harm unexcluded. The result supports an assessment of the assurance’s warrant, not an automatic estimate of the true harm.
+
+## Time Allocation
+
+| Minutes | Work |
+| --- | --- |
+| 0–3 | Initial judgment |
+| 3–8 | Evidence and premises |
+| 8–15 | Group response |
+| 15–21 | Challenge and comparison |
+| 21–25 | Revision and discussion |
+
+## Related Materials
+
+[Session companion](../S09_Experiments_and_Incremental_Value.md)
+
+- [M6. Causal Effects and Marketing Experiments](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
+- [Statistical Inference and AI-Assisted Analysis](../../03_Data_and_Code/Statistical_Inference/README.md)
+- [Evidence Thresholds and the Costs of Error](../../03_Data_and_Code/Evidence_Standards/README.md)
+- [Recurring mHealth Examples](../../03_Data_and_Code/mHealth/recurring_examples/README.md)
+
+---
+
+## Source: 05_Slides/activities/S10.md
+
+# A Control Group Exposed Before Opening
+
+By Nathan Yang
+
+Session 10. 25 minutes, beginning 75 minutes into the meeting.
+
+## Decision
+
+A study dates treatment at a facility’s opening. Utilities can invest earlier, and some planned facilities never open. The proposed controls include places with cancelled projects.
+
+Would you retain this comparison group? Specify the project history you would investigate.
+
+## Evidence
+
+- Announcement, commitment, investment, and opening are different events.
+- A cancelled project can leave sunk infrastructure costs.
+- The party responsible for those costs depends on institutions.
+
+## Group Response
+
+- Define the economic exposure relevant to the household question.
+- Draw the timeline for opened and cancelled projects.
+- Specify which records are needed to evaluate the controls.
+
+## Challenge
+
+- Could households in a control area share the utility’s costs?
+- What if the investment was protected by a customer guarantee?
+- How does the recent observation window affect the target?
+
+## Interpretation
+
+A comparison is defensible through an institutional argument. The possibility of phantom projects motivates checking investment and allocation; it does not prove contamination in every area. Follow the pathway and retain evidence that rules it out.
+
+## Time Allocation
+
+| Minutes | Work |
+| --- | --- |
+| 0–3 | Initial judgment |
+| 3–8 | Evidence and premises |
+| 8–15 | Group response |
+| 15–21 | Challenge and comparison |
+| 21–25 | Revision and discussion |
+
+## Related Materials
+
+[Session companion](../S10_Causal_Comparisons_and_Policy_Evaluation.md)
+
+- [M6. Causal Effects and Marketing Experiments](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
+- [Bad Controls and Project Exposure](../../03_Data_and_Code/Bad_Controls/README.md)
+- [Identification, Detection, and Consumer Protection](../../03_Data_and_Code/Identification_and_Protection/README.md)
+- [McDonald's Ice-Cream Availability](../../03_Data_and_Code/McBroken/README.md)
+- [Discount Response Curves and Marketing Decisions](../../03_Data_and_Code/Dose_Response/README.md)
+
+---
+
+## Source: 05_Slides/activities/S11.md
+
+# A Forecast Threshold and the People It Misses
+
+By Nathan Yang
+
+Session 11. 25 minutes, beginning 75 minutes into the meeting.
+
+## Decision
+
+A service team chooses between models for detecting harmful billing errors. One has higher overall accuracy, while another identifies more affected customers but requires more manual review.
+
+Which threshold would you choose, and whose errors would that choice prioritize?
+
+## Evidence
+
+- Most accounts have no harmful billing error.
+- Accuracy weights correct decisions across all accounts.
+- Missed harm and an unnecessary review have different consequences.
+
+## Group Response
+
+- Specify the denominator for precision and recall.
+- Choose an action threshold under the review constraint.
+- Explain the reasons for the burden assigned to missed cases.
+
+## Challenge
+
+- Could a majority-class predictor look accurate while helping nobody affected?
+- What happens when error prevalence changes?
+- Which review alternative reduces both burdens?
+
+## Interpretation
+
+Predictive metrics answer different questions. A model’s ranking, probability calibration, and deployment threshold each influence the queue. A moral argument about the missed customer cannot be replaced by the aggregate accuracy statistic.
+
+## Time Allocation
+
+| Minutes | Work |
+| --- | --- |
+| 0–3 | Initial judgment |
+| 3–8 | Evidence and premises |
+| 8–15 | Group response |
+| 15–21 | Challenge and comparison |
+| 21–25 | Revision and discussion |
+
+## Related Materials
+
+[Session companion](../S11_Prediction_Validation_and_Marketing_Actions.md)
+
+- [M7. Prediction, Machine Learning, and Marketing Actions](../../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+- [Conformal Prediction: Data and Code](../../03_Data_and_Code/Conformal_Prediction/README.md)
+- [Anomaly Detection and Retail Diagnosis](../../03_Data_and_Code/Anomaly_Diagnosis/README.md)
+- [Inference Efficiency and Customer-Service Outcomes](../../03_Data_and_Code/Inference_Efficiency/README.md)
+- [Training Mixtures and Conditional Service Outcomes](../../03_Data_and_Code/Training_Data_Mixtures/README.md)
+- [Representation Quality and Customer Decisions](../../03_Data_and_Code/Representation_Evaluation/README.md)
+
+---
+
+## Source: 05_Slides/activities/S12.md
+
+# A Recommendation with a Customer-Owned Goal
+
+By Nathan Yang
+
+Session 12. 25 minutes, beginning 75 minutes into the meeting.
+
+## Decision
+
+An mHealth recommendation system ranks foods using past logging. The platform prefers repeated use; a customer wants a convenient meal consistent with a self-selected nutrition goal.
+
+Which list best serves the customer’s stated goal, and why?
+
+## Evidence
+
+- Recorded foods reflect previous exposure and logging.
+- Candidate availability limits the options.
+- A click differs from progress toward a chosen goal.
+
+## Group Response
+
+- Define the candidate set and the customer’s goal.
+- Explain the tradeoff in the proposed ranking.
+- Specify an outcome and time horizon for evaluation.
+
+## Challenge
+
+- Can the customer change or reject the goal?
+- What would an unseen alternative contribute?
+- Which claim about health exceeds the available evidence?
+
+## Interpretation
+
+The recommendation should support a feasible customer choice. A ranking based on recorded behavior may be useful without measuring usual intake or a causal health benefit. Evaluate the claim at the level actually supported by the data.
+
+## Time Allocation
+
+| Minutes | Work |
+| --- | --- |
+| 0–3 | Initial judgment |
+| 3–8 | Evidence and premises |
+| 8–15 | Group response |
+| 15–21 | Challenge and comparison |
+| 21–25 | Revision and discussion |
+
+## Related Materials
+
+[Session companion](../S12_Recommendation_Systems_and_Customer_Goals.md)
+
+- [M7. Prediction, Machine Learning, and Marketing Actions](../../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+- [Recurring mHealth Examples](../../03_Data_and_Code/mHealth/recurring_examples/README.md)
+- [Synthetic Lecture Examples](../../03_Data_and_Code/Lecture_Examples/README.md)
+- [Ethics and Regulation in Marketing Analytics](../../06_Lecture_Notes/ETHICS_AND_REGULATION.md)
+
+---
+
+## Source: 05_Slides/activities/S13.md
+
+# A Budget with Competing Claims
+
+By Nathan Yang
+
+Session 13. 25 minutes, beginning 75 minutes into the meeting.
+
+## Decision
+
+A firm can spend its next marketing budget on a high-return audience or improve access for an underserved group. Historical returns favor the first audience, but exposure and capacity differ.
+
+How would you allocate the next dollar under the shared budget?
+
+## Evidence
+
+- Average return differs from the next dollar’s return.
+- The historical audience was selected.
+- Access can matter independently of immediate revenue.
+
+## Group Response
+
+- Define the feasible allocations and marginal comparison.
+- Identify the evidence missing from the return estimate.
+- Defend a policy objective that addresses affected customers.
+
+## Challenge
+
+- Would equal exposure change the apparent return?
+- Who bears the cost while the firm learns?
+- Which limited experiment or service floor is feasible?
+
+## Interpretation
+
+An allocation can be commercially rational and still face a reasonable objection about access or experimental exposure. The proposed alternative must be feasible and its own burdens considered. A numerical optimum is conditional on the selected objective.
+
+## Time Allocation
+
+| Minutes | Work |
+| --- | --- |
+| 0–3 | Initial judgment |
+| 3–8 | Evidence and premises |
+| 8–15 | Group response |
+| 15–21 | Challenge and comparison |
+| 21–25 | Revision and discussion |
+
+## Related Materials
+
+[Session companion](../S13_Adaptive_Recommendations_and_Marketing_Budgets.md)
+
+- [M8. Current Topics and Integrated Marketing Decisions](../../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md)
+- [Synthetic Lecture Examples](../../03_Data_and_Code/Lecture_Examples/README.md)
+- [Evidence Thresholds and the Costs of Error](../../03_Data_and_Code/Evidence_Standards/README.md)
+- [Recurring mHealth Examples](../../03_Data_and_Code/mHealth/recurring_examples/README.md)
+
+---
+
+## Source: 05_Slides/activities/S14.md
+
+# A Scanlonian Assessment of an Article
+
+By Nathan Yang
+
+Session 14. 25 minutes, beginning 75 minutes into the meeting.
+
+## Decision
+
+Choose a public claim from the course’s electricity, pricing, or subscription cases. Assess the action or reassurance the article invites its audience to accept.
+
+Which proposed principle could an affected person reasonably reject?
+
+## Evidence
+
+- Separate the source’s words from your inference.
+- Identify the practice, affected people, and feasible alternative.
+- Distinguish uncertainty about an effect from permission to proceed.
+
+## Group Response
+
+- State a general principle governing the proposed action.
+- Develop the strongest individual complaint against it.
+- Evaluate the strongest reply and write a conditional ought conclusion.
+
+## Challenge
+
+- Whose voice or evidence is missing?
+- Does the corporate loss translate into a specific human burden?
+- What observation or argument would make you revise the conclusion?
+
+## Interpretation
+
+Reasonable rejection considers personal reasons for rejecting principles, including the burdens of alternatives (Scanlon, 1998). The browser app organizes passages and questions; the student supplies the interpretation and judgment. Empirical precision alone does not settle the proposed principle.
+
+## Time Allocation
+
+| Minutes | Work |
+| --- | --- |
+| 0–3 | Initial judgment |
+| 3–8 | Evidence and premises |
+| 8–15 | Group response |
+| 15–21 | Challenge and comparison |
+| 21–25 | Revision and discussion |
+
+## Related Materials
+
+[Session companion](../S14_Generative_AI_Consumer_Choice_and_Regulation.md)
+
+- [Marketing Dialectics](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md)
+- [M8. Current Topics and Integrated Marketing Decisions](../../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md)
+- [Scanlonian Scrutiny: Reading Guide](../../08_Wiki/scanlon/GUIDE.md)
+- [Public Communication and Publication](../../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md)
+- [Confidentiality, Research Independence, and Public Claims](../../01_Resources/45_Data_Truth_and_Norms/05_Restricted_Research/README.md)
+- [Philosophical Arguments and Stakeholder Reasons](../../07_Labs/Philosophical_Arguments/README.md)
+
+[Open Scanlonian Scrutiny](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/). The app runs locally and requires no account. Use its questions to develop and challenge your interpretation.
+
+---
+
+## Source: 05_Slides/activities/S15.md
+
+# A Decision Defended Before Its Stakeholders
+
+By Nathan Yang
+
+Session 15. 25 minutes, beginning 75 minutes into the meeting.
+
+## Decision
+
+A team proposes deployment of a marketing system using a course case. Other groups take the perspective of customers, an analyst, and an institution responsible for oversight.
+
+Ought the decision proceed, change, or wait? Defend one action to those affected.
+
+## Evidence
+
+- The proposal specifies its action and comparison.
+- The evidence identifies both supported claims and unresolved risk.
+- Affected people can raise distinct reasonable complaints.
+
+## Group Response
+
+- Defend the proposal in a brief connected argument.
+- Develop a serious objection from another stakeholder’s position.
+- Revise the action, principle, or evidence plan in response.
+
+## Challenge
+
+- Which premise is doing the most work?
+- Does the alternative impose a more serious personal burden?
+- What would trigger suspension after deployment?
+
+## Interpretation
+
+A complete recommendation connects a decision to evidence and reasons owed to people. The quality of the response depends on whether it addresses the objection’s mechanism and consequence. A revision can improve the proposal without abandoning the supported analysis.
+
+## Time Allocation
+
+| Minutes | Work |
+| --- | --- |
+| 0–3 | Initial judgment |
+| 3–8 | Evidence and premises |
+| 8–15 | Group response |
+| 15–21 | Challenge and comparison |
+| 21–25 | Revision and discussion |
+
+## Related Materials
+
+[Session companion](../S15_Integrated_Decisions_and_Final_Presentations.md)
+
+- [Course Map](../../COURSE_MAP.md)
+- [Lecture Notes](../../06_Lecture_Notes/README.md)
+- [Data and Sample Code](../../03_Data_and_Code/README.md)
+- [Philosophical Arguments and Stakeholder Reasons](../../07_Labs/Philosophical_Arguments/README.md)
+- [Student and LLM Guide](../../LLM_GUIDE.md)
+
+---
+
 ## Resource Metadata: curated
 
 Source: 01_Resources/RESOURCE_CATALOG.json
@@ -22361,7 +22961,7 @@ Focus: News story from 6 November 2025 on Collins naming 'vibe coding' its 2025 
 
 Teaching Suggestion: One-line hook or sidebar on the wiki's AI landing page, showing how fast the term entered everyday language.
 
-Cautions: Collins's own word-of-the-year page and the BBC story would not load from this environment, so this is CNN's syndicated copy. Merriam-Webster also lists the term as slang or trending (https://www.merriam-webster.com/slang/vibe-coding): 'writing computer code in a somewhat careless fashion, with AI assistance.'
+Cautions: The linked source is CNN's syndicated account. Merriam-Webster also lists the term as slang or trending: https://www.merriam-webster.com/slang/vibe-coding.
 
 Rights or Access: open
 
@@ -22393,7 +22993,7 @@ Priority: core
 
 Focus: Argues that vibe coding means not reviewing the code. If you review, test and can explain the AI's code, that is ordinary software development. He also praises vibe coding for prototypes and for learning what models can do.
 
-Teaching Suggestion: Required reading paired with Karpathy's post; it supplies the course rule that anything submitted must be code you can explain.
+Teaching Suggestion: Pair with the original definition to discuss when generated code requires independent inspection and explanation. Assessment rules are specified in released assignment briefs.
 
 Rights or Access: open
 
@@ -22635,7 +23235,7 @@ Focus: Cross-disciplinary review from August 2026 (software engineering, HCI, la
 
 Teaching Suggestion: Instructor background for an evidence lecture; its 'new code vs. mature codebase' conjecture is a good discussion question.
 
-Cautions: Recent preprint, not peer reviewed. Its HTML version didn't expose the reference list in this pass.
+Cautions: August 2026 preprint. The reviewed HTML did not expose its reference list; check the full version before relying on individual cited findings.
 
 Rights or Access: open
 
@@ -22951,7 +23551,7 @@ Focus: 576,000 code samples from 16 LLMs: commercial models hallucinate nonexist
 
 Teaching Suggestion: Concrete rule for M1 setup labs: verify every pip install suggested by AI against PyPI before running it.
 
-Cautions: No standalone 'slopsquatting' source was verified in this pass; the Thoughtworks memo 'Coding Assistants Threaten the Software Supply Chain' (https://www.martinfowler.com/articles/exploring-gen-ai/software-supply-chain-attack-surface.html, May 2025) covers the same risk for practitioners.
+Cautions: A related practitioner discussion is 'Coding Assistants Threaten the Software Supply Chain' (May 2025): https://www.martinfowler.com/articles/exploring-gen-ai/software-supply-chain-attack-surface.html.
 
 Rights or Access: open
 
@@ -23143,7 +23743,7 @@ Priority: recommended
 
 Focus: 270 tasks from 90 papers in CS, social science and medicine test whether agents can reproduce published results from code and data. The best agent reached 21% on the hardest tasks.
 
-Teaching Suggestion: Frames the team project's GitHub deliverable: can an agent, or a classmate, reproduce your blog post's results from your repo?
+Teaching Suggestion: Evaluate whether another person or an agent can reproduce a reported result from the repository's data, code, and instructions.
 
 Cautions: v2 dated 22 June 2026.
 
@@ -23193,9 +23793,9 @@ Priority: core
 
 Focus: Field experiment with about 1,000 Turkish high school math students: unrestricted GPT-4 ('GPT Base') raised practice scores 48% but lowered later unassisted exam scores 17%. A tutor version with teacher-designed hints ('GPT Tutor') raised practice 127% with no exam penalty.
 
-Teaching Suggestion: Required reading for the course's AI policy: explains why labs use hint-first tutors and unassisted checkpoints. Also a clean M6 example of a three-arm field experiment.
+Teaching Suggestion: Use the three-arm field experiment to compare assisted practice, later unassisted performance, and tutor design. Relate the evidence to possible AI-use policies.
 
-Cautions: The PNAS pages wouldn't load from this environment, so the URL is the SSRN working paper 'Generative AI Can Harm Learning', linked from Wharton Knowledge (https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education/) and from Mollick's 'Post-apocalyptic education'. PNAS title and venue as given in the brief; DOI and full author list not verified here.
+Cautions: The accessible source is the SSRN working paper 'Generative AI Can Harm Learning'. The catalog's journal metadata, DOI, and complete author list require independent verification against the published version.
 
 Rights or Access: open
 
@@ -23335,7 +23935,7 @@ Focus: EEG study of 54 participants writing essays with an LLM, a search engine,
 
 Teaching Suggestion: Use as a critical-reading exercise: students evaluate the design (small sample, 18 in the crossover session, essay task, preprint) before accepting the headlines.
 
-Cautions: Not peer reviewed as of v2 (31 December 2025). MIT Media Lab project page: https://www.media.mit.edu/projects/your-brain-on-chatgpt/overview/. Published critiques couldn't be verified in this pass because the search budget ran out; the course should add one before assigning.
+Cautions: Version 2 is dated December 31, 2025 and is a preprint. Evaluate the small sample, essay task, and crossover selection before interpreting the findings. Project page: https://www.media.mit.edu/projects/your-brain-on-chatgpt/overview/.
 
 Rights or Access: open
 
@@ -23653,7 +24253,7 @@ Focus: Official list of approved AI tools and data classifications. For students
 
 Teaching Suggestion: Link from the wiki's 'Tools and accounts' page; Gemini (Internal and Public data) is the licensed path for Colab-adjacent work, and Claude and ChatGPT Edu are not on the student list.
 
-Cautions: Checked 2026-10-23: Claude isn't listed; ChatGPT is faculty and staff only. Gemini page (https://genai.illinois.edu/ai-apps-google-gemini/) says Public and Internal data only, Illinois-managed account required, and doesn't mention Gemini in Colab or Gemini CLI. Illinois Chat: https://chat.illinois.edu/. Students can get GitHub Copilot separately through GitHub Education (not verified here).
+Cautions: The October 23, 2026 listing omits Claude and restricts its ChatGPT offering to faculty and staff. The Gemini page permits Public and Internal data through an Illinois-managed account and does not specify Colab or CLI access: https://genai.illinois.edu/ai-apps-google-gemini/. Confirm current eligibility and data permissions before use. Illinois Chat: https://chat.illinois.edu/.
 
 Rights or Access: open
 
@@ -23885,7 +24485,7 @@ Priority: core
 
 Focus: Covers Claude Code's permission architecture (read-only by default in Manual mode; auto mode uses a classifier model to review actions), sandboxed bash, the working-directory boundary, prompt-injection protections, MCP server trust, isolation of cloud sessions, and best practices for untrusted content.
 
-Teaching Suggestion: Required reading for the 'running agents safely' wiki page. Students configure /permissions and /sandbox before the first assignment that touches course data.
+Teaching Suggestion: Use a bounded example to inspect permission and sandbox settings before allowing an agent to access course data. Follow the applicable assignment rules.
 
 Cautions: Related pages: https://code.claude.com/docs/en/permissions, https://code.claude.com/docs/en/permission-modes and https://code.claude.com/docs/en/sandboxing. As of v2.1.283, auto mode is the default starting permission mode for interactive terminal sessions, so instructors may want to recommend Manual mode or plan mode at first.
 
@@ -24103,7 +24703,7 @@ Focus: An open-source toolkit that runs inside an agent's chat as /speckit-* ski
 
 Teaching Suggestion: Use it for the team project kickoff: students write a constitution and spec for their analytics blog post before any code is generated.
 
-Cautions: Docs: https://github.github.io/spec-kit/. The README examples use Copilot, and other agents plug in through an integration key. I could not verify a GitHub blog post on spec-driven development because the search budget ran out.
+Cautions: Documentation: https://github.github.io/spec-kit/. The inspected README supplies Copilot examples and an integration key for other agents.
 
 Rights or Access: open
 
@@ -24355,7 +24955,7 @@ Focus: A campus-licensed ChatGPT workspace with the flagship model, data analysi
 
 Teaching Suggestion: Explain to students why institutional licenses differ from personal accounts. At UIUC the related 'Illinois ChatGPT' license is for faculty and staff only.
 
-Cautions: Launch post (May 30, 2024): https://openai.com/index/introducing-chatgpt-edu/. The page does not say whether Edu includes Codex, but the Codex pricing page lists Edu among the plans that include it. chatgpt.com/students could not be fetched (client error), so I could not verify any current consumer student offer.
+Cautions: The May 30, 2024 launch post describes ChatGPT Edu: https://openai.com/index/introducing-chatgpt-edu/. Check current plan documentation for tool availability. This entry establishes no current consumer student offer.
 
 Rights or Access: paid
 
@@ -27717,7 +28317,7 @@ Focus: Card transactions for 174 million US consumers measure paid adoption of g
 
 Teaching Suggestion: Anchor reading for an M8 session on competition in AI, and the source of the measurements reproduced on the synthetic panel in genai_demand_lab. Pairs with the Fradkin OpenRouter paper for the API side.
 
-Cautions: NBER working papers are paywalled for non-subscribers; UIUC has access. The PDF could not be fetched from the workspace, so the entry rests on the NBER abstract page. Fiserv appears in the author disclosures, not as a stated data source.
+Cautions: This summary is based on the NBER abstract page. Full-text access depends on the reader’s subscription or institutional entitlement. Fiserv appears in the author disclosures; the inspected record does not identify it as the data source.
 
 Rights or Access: paid
 
@@ -28139,7 +28739,7 @@ Focus: Links RFM summaries to a probability model (Pareto/NBD plus gamma-gamma) 
 
 Teaching Suggestion: Academic anchor that turns M2's descriptive RFM into M4's CLV; instructor background plus a figure to show in class.
 
-Cautions: The fetched PDF is the authors' February 2005 working-paper version and does not name the journal. Publication in JMR 42(4), 2005, is from instructor knowledge and was not verified here; no DOI seen.
+Cautions: The linked PDF is the authors' February 2005 working-paper version. It does not establish the journal metadata or DOI; verify those separately when citing the published article.
 
 Rights or Access: open
 
@@ -28175,7 +28775,7 @@ Focus: Defines cohort settings in GA4: inclusion criteria, return criteria, gran
 
 Teaching Suggestion: Concept page for cohort retention; students then build the same table from Online Retail II in pandas.
 
-Cautions: No verified Python cohort-analysis tutorial was found before the search budget ran out (gap).
+Cautions: GA4 documentation specifies cohort settings. A Python implementation must define equivalent inclusion, return, and observation rules explicitly.
 
 Rights or Access: open
 
@@ -28421,7 +29021,7 @@ Focus: Practical introduction to the why and how of good graphics, from percepti
 
 Teaching Suggestion: Assign Chapter 1 ('Look at data') for perception and honesty principles; skip the R code.
 
-Cautions: Code is R/ggplot2, not Python. The online text is a 2018-04-25 draft. The full subtitle and the free-access status are from instructor knowledge; the page shows purchase links but no license.
+Cautions: The online version is dated April 25, 2018 and uses R/ggplot2. The reviewed page supplies purchase links without an explicit redistribution license.
 
 Rights or Access: open
 
@@ -28437,9 +29037,9 @@ Priority: core
 
 Focus: Business-oriented guide to context, choosing visuals, removing clutter, focusing attention and telling a story. The companion site adds free makeovers, a chart guide, a podcast and sample chapters.
 
-Teaching Suggestion: Core M2 reading for the blog-post deliverable; use SWD 'makeovers' as before-and-after critique exercises.
+Teaching Suggestion: Use the visual makeovers as M2 exercises in choosing comparisons and directing attention to evidence.
 
-Cautions: Year and publisher (2015, Wiley) are from instructor knowledge; the books page links to Wiley but shows no dates. Free chart guide: https://www.storytellingwithdata.com/chart-guide . Workbook 'let's practice!' has exercise solutions on the site.
+Cautions: The reviewed books page links to Wiley without establishing a publication date. The free chart guide is at https://www.storytellingwithdata.com/chart-guide; the workbook's site includes exercise solutions.
 
 Rights or Access: paid
 
@@ -28739,7 +29339,7 @@ Focus: Review of probability, expectation and variance, the population regressio
 
 Teaching Suggestion: Optional deeper reading for students who want the 'why' behind OLS. The regression-anatomy Python example works as an in-class demo.
 
-Cautions: The online site is labeled the in-progress second edition and does not state access terms, but it is openly readable. The publisher (Yale University Press, 2021) is from recollection, not shown on the page.
+Cautions: The linked site provides the in-progress second edition. The inspected page does not establish reuse terms or the print edition’s publication metadata.
 
 Rights or Access: open
 
@@ -28847,7 +29447,7 @@ Focus: Adds estimators missing from statsmodels: PanelOLS (one- and two-way FE),
 
 Teaching Suggestion: Alternative to pyfixest for panel examples. It is also what QuantEcon uses for IV.
 
-Cautions: License (NCSA) taken from the GitHub repo page https://github.com/bashtage/linearmodels. The maintainer name is from recollection.
+Cautions: The repository identifies the NCSA license: https://github.com/bashtage/linearmodels. Confirm maintainer metadata against that record before citation.
 
 Rights or Access: open
 
@@ -28937,7 +29537,7 @@ Focus: Meta-analysis of published price elasticities and of what drives their si
 
 Teaching Suggestion: Benchmark for sanity-checking student estimates. If a regression returns a price elasticity of +0.3 or -15, that is a red flag.
 
-Cautions: The landing page has metadata only, with no abstract or DOI. The often-quoted mean elasticity of about -2.6 is from recollection; check it in the paper before quoting.
+Cautions: The inspected landing page provides metadata without an abstract or DOI. Verify the full paper before citing a numerical elasticity.
 
 Rights or Access: library
 
@@ -28991,7 +29591,7 @@ Focus: Classic monograph on sales response functions: functional forms (linear, 
 
 Teaching Suggestion: Instructor background for the 'sales response models' framing. Assign individual chapters through the UIUC library if needed.
 
-Cautions: Edition and year (2nd ed., 2001) are from recollection; the Springer page was not fetched.
+Cautions: The edition and publication year require verification against the publisher record.
 
 Rights or Access: library
 
@@ -29259,7 +29859,7 @@ Focus: Foundational review that brought conjoint analysis into consumer research
 
 Teaching Suggestion: Classic citation for the history of conjoint. Instructor background.
 
-Cautions: The 1990 Journal of Marketing follow-up by the same authors was not verified here.
+Cautions: This entry covers the 1978 review. Verify later editions or follow-up articles separately.
 
 Rights or Access: library
 
@@ -29395,7 +29995,7 @@ Priority: core
 
 Focus: Shows that LLM-simulated price and attribute experiments are confounded: changing the treatment in a prompt shifts unstated factors, which produces implausible demand curves in a 40-product study. Proposes 'unblinding' (revealing the design) and fine-tuning as fixes.
 
-Teaching Suggestion: Required reading before any synthetic conjoint or pricing exercise. It explains why naive prompts give wrong elasticities.
+Teaching Suggestion: Use before a synthetic conjoint or pricing exercise to examine how prompts, calibration, and the target population affect inferred elasticities.
 
 Rights or Access: open
 
@@ -29431,7 +30031,7 @@ Focus: Mega-study of 19 preregistered studies and 164 outcomes. Digital twins bu
 
 Teaching Suggestion: The most current large-scale validation (2025-26) of synthetic respondents. Use it as the critical counterweight in the synthetic-conjoint activity.
 
-Cautions: A more optimistic 2025 counterpoint is Maier et al., 'LLMs Reproduce Human Purchase Intent via Semantic Similarity Elicitation of Likert Ratings' (https://arxiv.org/abs/2510.08338). Its free-text-plus-embedding method reached about 90% of human test-retest reliability on 57 personal-care surveys. Some of its authors work in industry (Wiecki is, from recollection, at PyMC Labs).
+Cautions: For a contrasting assessment, see “LLMs Reproduce Human Purchase Intent via Semantic Similarity Elicitation of Likert Ratings” (Maier et al., 2025): https://arxiv.org/abs/2510.08338. The dedicated synthetic-consumer guide assesses the sample, benchmark, and implications for concept screening.
 
 Rights or Access: open
 
@@ -29557,7 +30157,7 @@ Focus: Introduces the BG/NBD buy-till-you-die model, a far easier-to-estimate al
 
 Teaching Suggestion: Primary academic anchor for the BG/NBD model used in the PyMC-Marketing lab.
 
-Cautions: The original Pareto/NBD paper (Schmittlein, Morrison & Colombo, 1987, Management Science) was not verified here.
+Cautions: This entry covers the BG/NBD formulation. Its assumptions should be compared explicitly with other models of repeat purchasing.
 
 Rights or Access: open
 
@@ -29643,7 +30243,7 @@ Focus: Short managerial book (about 150 pages) arguing that firms should identif
 
 Teaching Suggestion: Managerial framing for the CLV module, and a source of discussion prompts for blog-post write-ups.
 
-Cautions: The original edition dates from 2012 (from recollection). The Wharton School Press URL redirects to Penn Press.
+Cautions: The Wharton School Press URL redirects to Penn Press. Confirm the cited edition’s year against the publisher record.
 
 Rights or Access: paid
 
@@ -29949,7 +30549,7 @@ Focus: Shows that plugging LLM labels straight into regressions can bias estimat
 
 Teaching Suggestion: Instructor background and an advanced optional reading on why and how to correct regressions that use LLM-coded variables.
 
-Cautions: Related: Angelopoulos et al. (2023), 'Prediction-powered inference', Science 382(6671):669-674, doi 10.1126/science.adi6000 (Crossref-verified). The authors' DSL software was not verified here.
+Cautions: Related: 'Prediction-powered inference' (Angelopoulos et al., 2023), Science 382(6671):669–674, DOI 10.1126/science.adi6000. Bibliographic metadata were checked through Crossref; the DSL software has not been execution-tested for the course.
 
 Rights or Access: open
 
@@ -31165,7 +31765,7 @@ Focus: Google's geo-experiment tool (holdback, go-dark and heavy-up designs, mul
 
 Teaching Suggestion: Current-practice example of the 'experiment, then calibrate the MMM' loop. Its Colab notebooks can serve as an instructor demo.
 
-Cautions: Source: https://github.com/google/meridian-geox (license not verified). Notebooks: https://developers.google.com/meridian/geox/notebook . Year is when I found the 'now available' announcement; exact release date not verified. Google's older trimmed_match geo library (https://github.com/google/trimmed_match, Apache-2.0, research-only) covers matched-pair geo designs.
+Cautions: Source: https://github.com/google/meridian-geox; notebooks: https://developers.google.com/meridian/geox/notebook. The license and exact release date require verification. The older trimmed_match repository covers matched-pair geographic designs: https://github.com/google/trimmed_match.
 
 Rights or Access: open
 
@@ -31953,7 +32553,7 @@ Focus: Defines generative engine optimization: making content visible in LLM-gen
 
 Teaching Suggestion: The anchor reading for 'SEO becomes GEO'. Students rewrite a product page with GEO tactics and test their visibility in an LLM answer engine.
 
-Cautions: The ACM DL page (KDD) could not be fetched, and the project page cites the work only as arXiv. GEO-bench is at huggingface.co/datasets/GEO-optim/geo-bench.
+Cautions: The inspected project page identifies an arXiv version. Conference metadata requires verification against the publisher record. GEO-bench: https://huggingface.co/datasets/GEO-optim/geo-bench.
 
 Rights or Access: open
 
@@ -32059,7 +32659,7 @@ Focus: Apple's official documentation for the ATT permission that apps must requ
 
 Teaching Suggestion: Primary source for the ATT shock to mobile ad targeting and attribution, to pair with a discussion of how platforms shifted to modeled conversions and MMM.
 
-Cautions: The page is JavaScript-rendered, so the fetch returned only metadata. The iOS 14.5 and 2021 dates are standard knowledge, not quoted from the page. No academic ATT study was verified in this pass (search budget ran out).
+Cautions: The reviewed JavaScript page exposed metadata only. Verify implementation requirements and release dates against full official documentation before treating ATT as an empirical intervention.
 
 Rights or Access: open
 
@@ -32597,7 +33197,7 @@ Focus: Shows that injecting a small share of poisoned training examples can make
 
 Teaching Suggestion: Supports the course rule that AI-written code is reviewed and tested, not trusted; pairs with the slopsquatting and code-security readings in this folder.
 
-Cautions: Also on the MBA 542 Module 8 reading list. The author list is from recollection of the arXiv entry; confirm it before citing. IEEE Xplore record: https://ieeexplore.ieee.org/document/10556436.
+Cautions: Confirm author metadata against the IEEE record before citation: https://ieeexplore.ieee.org/document/10556436.
 
 Rights or Access: open
 
@@ -34899,7 +35499,7 @@ Priority: optional
 
 Focus: Digital publication of visual essays that explain ideas with data; still active, with new stories through October 2026.
 
-Teaching Suggestion: Examples of data storytelling for the M2 Pyramid Principle and visualization module, and models for the team blog-post deliverable.
+Teaching Suggestion: Compare examples of data storytelling in M2, focusing on the question, visual comparison, and evidence supporting the conclusion.
 
 Cautions: Whether the stories' code is open source was not verified.
 

@@ -1,6 +1,6 @@
 # M4. Product Preferences, Customer Segments, and Lifetime Value
 
-A subscription retailer chooses a bundle, customers to serve, and acquisition or retention spending. These decisions interact: an attractive feature may be costly, and high initial spending may coexist with low retention. Conjoint analysis estimates attribute tradeoffs, clustering describes similarity, and lifetime value translates future behavior into expected contribution.
+A subscription retailer must choose a product bundle and decide how much to spend on acquiring and retaining its customers. An attractive feature can raise demand while reducing contribution through its cost. Customers with high initial spending may also leave quickly. Conjoint analysis estimates attribute tradeoffs, clustering describes customer similarity, and lifetime value connects future behavior to expected contribution. Together, these comparisons help the retailer assess a bundle and the customers it can serve profitably.
 
 ## 4.1 Product Design Requires Tradeoffs
 
@@ -1638,7 +1638,7 @@ if __name__ == "__main__":
 
 \noindent A retailer can use geographic usage patterns to choose where to investigate service needs. A cluster groups areas with similar measured application activity. Whether customers need assistance is a separate outcome, which requires observations of their requested tasks and preferred channels. Assigning an individual a capability label from the area's cluster would substitute a geographic description for person-level evidence.
 
-Use all 1,253 released Illinois areas and the two indices, with equal area weights. Set $k=3$ to construct an interpretable comparison rather than claim that three latent customer types exist. Standardize each index by its Illinois mean and population standard deviation, then minimize within-cluster squared Euclidean distance. Thirty random starts and a fixed seed reduce dependence on a particular initialization. Names 1–3 order fitted groups by mean MCI and carry no welfare or ability ranking.
+Use all 1,253 released Illinois areas and the two indices, with equal area weights. Set $k=3$ for a descriptive comparison. This choice fixes the number of fitted groups; it does not establish three latent customer types. Standardize each index by its Illinois mean and population standard deviation, then minimize within-cluster squared Euclidean distance. Thirty random starts and a fixed seed reduce dependence on a particular initialization. Names 1–3 order fitted groups by mean MCI and carry no welfare or ability ranking.
 
 | Geographic Group | Areas | Mean MCI | Mean CCI |
 | --- | ---: | ---: | ---: |
@@ -1873,7 +1873,7 @@ A markup calculation also requires a model of conduct and costs. For a single-pr
 
 $$\frac{p-c}{p}=\frac{1}{|\varepsilon|}.$$
 
-A smaller absolute elasticity implies a larger implied markup under these conditions. Integration over heterogeneity has no general tendency to lower markups or excuse conduct. Multiproduct ownership and substitution change the relevant pricing equations. The object of scrutiny is the supported demand and conduct interpretation, including its uncertainty, rather than integration as a mathematical operation.
+A smaller absolute elasticity implies a larger implied markup under these conditions. Integration over heterogeneity has no general tendency to lower markups or excuse conduct. Multiproduct ownership and substitution change the relevant pricing equations. Assess the demand and conduct interpretation, including the assumptions and uncertainty that support an implied markup.
 
 ### 4.30.2 Precision Conditional on Restrictions
 

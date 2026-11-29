@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=2.8cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (event) at (0,0) {Customer action};
+\node[concept] (capture) at (3.5,0) {Collection rule};
+\node[concept] (record) at (7,0) {Stored record};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (sponsor) at (3.5,1.7) {Purpose and incentives};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (release) at (7,-1.7) {Released dataset};
+\node[concept] (claim) at (3.5,-1.7) {Public claim};
+\draw[link] (event) -- (capture);
+\draw[link] (capture) -- (record);
+\draw[link] (sponsor) -- (capture);
+\draw[link] (record) -- (release);
+\draw[link] (sponsor) -- (record);
+\draw[link] (release) -- (claim);
+\end{tikzpicture}

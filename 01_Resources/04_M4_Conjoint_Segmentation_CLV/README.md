@@ -38,7 +38,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   Foundational review that brought conjoint analysis into consumer research. It covers preference models, data collection, stimulus construction, estimation and reliability.
   *Use in wiki:* Classic citation for the history of conjoint. Instructor background.
   DOI [10.1086/208721](https://doi.org/10.1086/208721)
-  *Note:* The 1990 Journal of Marketing follow-up by the same authors was not verified here.
+  *Note:* This entry covers the 1978 review. Verify later editions or follow-up articles separately.
 
 - [optional] **[Polyhedral Methods for Adaptive Choice-Based Conjoint Analysis](https://mitsloan.mit.edu/shared/ods/documents/?PublicationDocumentID=4040)** (2004). Toubia, O.; Hauser, J. R.; Simester, D. I. *Journal of Marketing Research 41(1), 116-131*
   `paper` · `advanced` · `access: open`
@@ -123,7 +123,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   `paper` · `intermediate` · `access: open` · `AI angle`
   Mega-study of 19 preregistered studies and 164 outcomes. Digital twins built from 500+ answers per person beat a generic LLM only slightly and correlate weakly with real answers (mean r = 0.20). Five distortions are documented: insufficient individuation, stereotyping, representation bias, ideological bias and hyper-rationality.
   *Use in wiki:* The most current large-scale validation (2025-26) of synthetic respondents. Use it as the critical counterweight in the synthetic-conjoint activity.
-  *Note:* A more optimistic 2025 counterpoint is Maier et al., 'LLMs Reproduce Human Purchase Intent via Semantic Similarity Elicitation of Likert Ratings' (https://arxiv.org/abs/2510.08338). Its free-text-plus-embedding method reached about 90% of human test-retest reliability on 57 personal-care surveys. Some of its authors work in industry (Wiecki is, from recollection, at PyMC Labs).
+  *Note:* For a contrasting assessment, see “LLMs Reproduce Human Purchase Intent via Semantic Similarity Elicitation of Likert Ratings” (Maier et al., 2025): https://arxiv.org/abs/2510.08338. The dedicated synthetic-consumer guide assesses the sample, benchmark, and implications for concept screening.
 
 - [core] **[Frontiers: Can Large Language Models Capture Human Preferences?](https://arxiv.org/abs/2305.02531)** (2024). Goli, A.; Singh, A. *Marketing Science (arXiv preprint 'Can LLMs Capture Human Preferences?')*
   `paper` · `intermediate` · `access: open` · `AI angle`
@@ -134,7 +134,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
 - [core] **[The Challenge of Using LLMs to Simulate Human Behavior: A Causal Inference Perspective](https://arxiv.org/abs/2312.15524)** (2023). Gui, G.; Toubia, O. *arXiv:2312.15524 (v3, Nov 2025); SSRN*
   `paper` · `advanced` · `access: open` · `AI angle`
   Shows that LLM-simulated price and attribute experiments are confounded: changing the treatment in a prompt shifts unstated factors, which produces implausible demand curves in a 40-product study. Proposes 'unblinding' (revealing the design) and fine-tuning as fixes.
-  *Use in wiki:* Required reading before any synthetic conjoint or pricing exercise. It explains why naive prompts give wrong elasticities.
+  *Use in wiki:* Use before a synthetic conjoint or pricing exercise to examine how prompts, calibration, and the target population affect inferred elasticities.
   DOI [10.2139/ssrn.4650172](https://doi.org/10.2139/ssrn.4650172)
 
 - [core] **[Using LLMs for Market Research](https://papers.ssrn.com/abstract=4395751)** (2023). Brand, J.; Israeli, A.; Ngwe, D. *Harvard Business School Working Paper 23-062 (SSRN, revised Apr 2026)*
@@ -207,7 +207,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   Introduces the BG/NBD buy-till-you-die model, a far easier-to-estimate alternative to the Pareto/NBD for non-contractual repeat purchasing, illustrated on CDNOW.
   *Use in wiki:* Primary academic anchor for the BG/NBD model used in the PyMC-Marketing lab.
   DOI [10.1287/mksc.1040.0098](https://doi.org/10.1287/mksc.1040.0098) · [Open-access copy](https://www.brucehardie.com/papers/018/fader_et_al_mksc_05.pdf)
-  *Note:* The original Pareto/NBD paper (Schmittlein, Morrison & Colombo, 1987, Management Science) was not verified here.
+  *Note:* This entry covers the BG/NBD formulation. Its assumptions should be compared explicitly with other models of repeat purchasing.
 
 - [core] **[Bruce Hardie's technical notes on BG/NBD, Pareto/NBD, sBG and Gamma-Gamma models (with Excel implementations)](https://www.brucehardie.com/notes/)**. Fader, P. S.; Hardie, B. G. S. *brucehardie.com*
   `website` · `intermediate` · `access: open`
@@ -220,7 +220,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   `book` · `intro` · `access: paid`
   Short managerial book (about 150 pages) arguing that firms should identify and focus on their most valuable customers using CLV, with examples such as Starbucks and Nordstrom. The 2020 edition adds a new preface and afterword.
   *Use in wiki:* Managerial framing for the CLV module, and a source of discussion prompts for blog-post write-ups.
-  *Note:* The original edition dates from 2012 (from recollection). The Wharton School Press URL redirects to Penn Press.
+  *Note:* The Wharton School Press URL redirects to Penn Press. Confirm the cited edition’s year against the publisher record.
 
 - [recommended] **[Customer-Based Corporate Valuation for Publicly Traded Non-Contractual Firms](https://journals.sagepub.com/doi/abs/10.1177/0022243718802843)** (2018). McCarthy, D. M.; Fader, P. S. *Journal of Marketing Research 55(5), 617-635*
   `paper` · `advanced` · `access: open`

@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=2.8cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (history) at (0,0) {Information available};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (decision) at (4,0) {Forecast origin};
+\node[concept] (future) at (8,0) {Future outcome};
+\node[concept] (train) at (0,-1.7) {Training and development};
+\node[concept] (test) at (8,-1.7) {Held-out evaluation};
+\draw[link] (history) -- (decision);
+\draw[link] (decision) -- (future);
+\draw[link] (train) -- (history);
+\draw[link] (future) -- (test);
+\end{tikzpicture}

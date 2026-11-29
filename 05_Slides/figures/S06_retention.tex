@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=2.8cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (active) at (0,0) {Recorded activity};
+\node[concept] (gap) at (4,0) {No recorded activity};
+\node[concept] (return) at (8,1.2) {Later activity};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (cancel) at (8,-1.2) {Confirmed cancellation};
+\draw[link] (active) -- (gap);
+\draw[link] (gap) -- (return);
+\draw[link] (gap) -- (cancel);
+\end{tikzpicture}

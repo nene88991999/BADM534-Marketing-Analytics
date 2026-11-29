@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=2.8cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (practice) at (0,0) {Practice and feasible alternative};
+\node[concept] (burden) at (3.5,1.4) {Each person’s burden};
+\node[concept] (principle) at (3.5,-1.4) {Proposed general principle};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (objection) at (7,0) {Assess reasons for rejection};
+\node[concept] (ought) at (10.5,0) {Justified action};
+\draw[link] (practice) -- (burden);
+\draw[link] (practice) -- (principle);
+\draw[link] (burden) -- (objection);
+\draw[link] (principle) -- (objection);
+\draw[link] (objection) -- (ought);
+\end{tikzpicture}

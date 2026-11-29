@@ -11,7 +11,7 @@
 \begin{tikzpicture}[remember picture,overlay]
 \node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/decision_river.png}};
 \end{tikzpicture}
-\note{A useful analysis connects the available evidence to a feasible decision. Different markets can require different products, margins, and forecasts.
+\note{The usefulness of a forecast depends on which action the merchant can change.
 
 Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 \end{frame}
@@ -28,34 +28,6 @@ Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 
 M1, Section 1.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
 \end{frame}
-\begin{frame}{Which Ends Deserve Pursuit?}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Who selected the objective, and with what authority?
-\item Which people bear its burdens or lose a choice?
-\item Which reasons matter even when they are difficult to quantify?
-\item An accurate algorithm can advance an objectionable end.
-\end{slidebullets}
-\vfill
-\note{Empirical analysis informs consequences and feasibility, while philosophical reasoning supplies the premises about ends, authority, and obligations. The limit of theoretical knowledge to objects of possible experience (Kant, 1781/1787) means that an empirical model does not exhaust the person represented. This limit differs from a missing variable that remains open to investigation. Practical respect has its own justification in the Groundwork (Kant, 1785), developed alongside these distinctions in M9 §9.41.
-
-M1 §1.20 and M9 §9.41. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
-\begin{frame}{Who Chooses the Objective?}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item The sponsor rewards one outcome; consumers may value another.
-\item Identify the duty governing the analyst’s judgment.
-\item Examine outcomes and alternatives before estimating effects.
-\item Give affected people a way to challenge the recommendation.
-\end{slidebullets}
-\vfill
-\note{A seller and buyer can have opposing interests. A conflict of interest arises when an incentive threatens judgment owed under a responsibility. An analyst who is rewarded for favorable findings while responsible for accurate evaluation faces such a pressure. A correct calculation can still answer a question chosen to omit consumer burdens. Ask who funds measurement, chooses the horizon, and can require a redesign.
-
-M1 §1.22 and M9 §9.45. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
-\end{frame}
 \begin{frame}{Analytical Questions}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -69,6 +41,25 @@ M1 §1.22 and M9 §9.45. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialecti
 \note{The same customer records can support different analytical objects. Predictive performance evaluates forecasts under the represented conditions. A targeting policy also needs the untreated comparison and relevant costs.
 
 M1, Section 1.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
+\end{frame}
+\begin{frame}{The Decision Determines the Comparison}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S01_decisions.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Forecasting, causal comparison, and justification answer different questions.\par}
+\note{Inventory depends on demand under the conditions expected at deployment. Targeting requires the change caused by contact. Whether a permissible purpose and procedure justify contact requires reasons beyond that change. The same account data can inform all three questions without making their conclusions interchangeable.
+
+Marketing Analytics Lecture Notes, corresponding module.}
 \end{frame}
 \begin{frame}{Incremental Contribution}
 \usebeamercolor[fg]{normal text}
@@ -109,23 +100,6 @@ M1, Section 1.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mod
 \note{A customer with five order lines receives five times the weight of a customer with one line in a line-level mean. Define whether the managerial comparison concerns orders or equally weighted customers.
 
 M1, Section 1.2, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
-\end{frame}
-\begin{frame}[fragile]{Python Objects and Order Totals}
-\usebeamercolor[fg]{normal text}
-\noindent Three synthetic product lines belong to two orders.
-\begin{lstlisting}
-lines = [('A', 2, 10), ('A', 1, 5), ('B', 1, 12)]
-orders = {}
-for order, quantity, price in lines:
-    orders[order] = orders.get(order, 0) + quantity * price
-total = sum(orders.values())
-aov = total / len(orders)
-assert (total, aov) == (37, 18.5)
-\end{lstlisting}
-{\small Check: total sales are 37 dollars and average order value is 18.50 dollars.\par}
-\note{Each tuple stores an order ID, a quantity, and a unit price, and the dictionary accumulates the resulting sales by order. Dividing total sales by the two distinct orders gives average order sales; using the three lines as the denominator would instead give average line sales. The data structure must preserve the unit required by the decision.
-
-M1, Section 1.3, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
 \end{frame}
 \begin{frame}{Functions and Data Contracts}
 \usebeamercolor[fg]{normal text}
@@ -213,6 +187,25 @@ M1, Section 1.5, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mod
 \note{The response to a failed analysis depends on the unresolved distinction. Ask for the smallest check that could distinguish a calculation error from missing information. A new model can improve implementation while leaving the missing-information problem unchanged. A validated category summary can also remove unnecessary prose generation when the decision only needs category totals.
 
 Marketing Analytics Lecture Notes, M1 §1.12.}
+\end{frame}
+\begin{frame}{Four Independent Questions About AI Output}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S01_checks.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Passing one check leaves the other questions open.\par}
+\note{A duplicate join can execute while doubling revenue. An exact total can still use purchasers as the denominator for a claim about all accounts. Correct measurement can support an action customers reasonably reject. Each failure requires a different response.
+
+Marketing Analytics Lecture Notes, corresponding module.}
 \end{frame}
 \begin{frame}{Statistical Choices in Generated Code}
 \usebeamercolor[fg]{normal text}
@@ -309,6 +302,79 @@ M1, Section 1.5, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mod
 
 (Li et al., 2026, §§8–9). Original course applications: \url{../01_Resources/35_Agent_Workflow_Evaluation/README.md} \url{../03_Data_and_Code/Agent_Workflows/README.md}}
 \end{frame}
+\begin{frame}{A Revenue Total That Survives Review}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item An AI assistant joins orders to a customer lookup and reports revenue by segment. The code executes, and the overall result looks plausible.
+\item Would you accept the segment totals? Name the first check you would require.
+\item Discuss in a small group and give one reason for your initial judgment.
+\end{slidebullets}
+\vfill
+\note{An AI assistant joins orders to a customer lookup and reports revenue by segment. The code executes, and the overall result looks plausible.
+
+\href{activities/S01.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}{M1 lecture notes}}
+\end{frame}
+\begin{frame}{Evidence for the Comparison}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item The intended unit is an order.
+\item The lookup can contain several rows for one customer.
+\item Some eligible customers have no orders.
+\end{slidebullets}
+\vfill
+\note{Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+
+\href{activities/S01.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}{M1 lecture notes}}
+\end{frame}
+\begin{frame}{A Defensible Group Response}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Draw the intended relationship between the tables.
+\item Construct the smallest example that exposes a duplicate join.
+\item Specify checks for total revenue and the customer denominator.
+\end{slidebullets}
+\vfill
+\note{Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+\href{activities/S01.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}{M1 lecture notes}}
+\end{frame}
+\begin{frame}{The Strongest Challenge}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Can the total be correct while revenue is assigned to the wrong customer?
+\item Which check would expose that error?
+\item What result would justify accepting the output?
+\end{slidebullets}
+\vfill
+\note{Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+\href{activities/S01.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}{M1 lecture notes}}
+\end{frame}
+\begin{frame}{Reasons for the Revised Decision}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A unique-key assertion tests the lookup relationship.
+\item Reconcile order totals before and after the join.
+\item Check customer assignment and missingness separately from the total.
+\end{slidebullets}
+\vfill
+\note{Agreement with an aggregate is only one verification condition. Different assignment errors can cancel in a total. A robust test preserves the intended key, records unmatched accounts, and independently checks both amounts and their allocation.
+
+\href{activities/S01.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}{M1 lecture notes}}
+\end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/tested_bridge.png}};
+\end{tikzpicture}
+\note{A completed analytical artifact still needs independent checks of the joints connecting inputs, calculations, and interpretation.
+
+Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
+\end{frame}
 \begin{frame}{mHealth Records}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -340,19 +406,6 @@ M1, Section 1.8, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mod
 \note{An inner join would remove more than half the cohort days. Missing calendar days are separate from unmatched rows in a join. The fixed cohort rule preserves within-user histories.
 
 M1, Section 1.8.2, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
-\end{frame}
-\begin{frame}{Coding Exercise: An Order Assessment}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Implement aggregation with a coding assistant.
-\item Add a return, a missing identifier, and a duplicated lookup key.
-\item Report how each change affects rows, totals, and exceptions.
-\end{slidebullets}
-\vfill
-\note{Use the small example in session\_examples.py in the Lecture Examples folder S01. Retain the original three-line example as a hand-check. The output should distinguish accepted records from records requiring a decision.
-
-M1, Section 1.5, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
 \end{frame}
 \begin{frame}{Versioned Evidence}
 \usebeamercolor[fg]{normal text}
@@ -448,7 +501,7 @@ Course agent guide and ETHICS\_AND\_REGULATION.md, M1.}
 
 M1 §1.20. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
 \end{frame}
-\begin{frame}{Test the Argument and Revise the Conclusion}
+\begin{frame}{Arguments and Reasons for Revision}
 \usebeamercolor[fg]{normal text}
 \centering
 \begingroup
@@ -467,7 +520,7 @@ M1 §1.20. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.m
 
 M1 §1.20. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
 \end{frame}
-\begin{frame}{Preserve the Argument Across Representations}
+\begin{frame}{Arguments Across Representations}
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
@@ -524,6 +577,47 @@ M1, Section 1.21, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mo
 \note{Preserve the passage or table, its version, the calculation, the claim, and the decision. A checksum establishes which bytes were used. The analyst must still assess whether the sentence follows from the evidence and whether the action can be justified to affected people. Human authority to approve a decision does not establish its empirical premise.
 
 M1, Section 1.25. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md;} (JustinTSmith, 2026). \url{https://github.com/JustinTSmith/Agent-Epistemic-Engine/tree/ae6ad9296c5a85b787978b121d76408197d5c3da}}
+\end{frame}
+\begin{frame}{Which Ends Deserve Pursuit?}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Who selected the objective, and with what authority?
+\item Which people bear its burdens or lose a choice?
+\item Which reasons matter even when they are difficult to quantify?
+\item An accurate algorithm can advance an objectionable end.
+\end{slidebullets}
+\vfill
+\note{Empirical analysis informs consequences and feasibility, while philosophical reasoning supplies the premises about ends, authority, and obligations. The limit of theoretical knowledge to objects of possible experience (Kant, 1781/1787) means that an empirical model does not exhaust the person represented. This limit differs from a missing variable that remains open to investigation. Practical respect has its own justification in the Groundwork (Kant, 1785), developed alongside these distinctions in M9 §9.41.
+
+M1 §1.20 and M9 §9.41. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
+\end{frame}
+\begin{frame}{Who Chooses the Objective?}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item The sponsor rewards one outcome; consumers may value another.
+\item Identify the duty governing the analyst’s judgment.
+\item Examine outcomes and alternatives before estimating effects.
+\item Give affected people a way to challenge the recommendation.
+\end{slidebullets}
+\vfill
+\note{A seller and buyer can have opposing interests. A conflict of interest arises when an incentive threatens judgment owed under a responsibility. An analyst who is rewarded for favorable findings while responsible for accurate evaluation faces such a pressure. A correct calculation can still answer a question chosen to omit consumer burdens. Ask who funds measurement, chooses the horizon, and can require a redesign.
+
+M1 §1.22 and M9 §9.45. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
+\end{frame}
+\begin{frame}{A Useful Revision Condition}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Name an observation that would change the recommendation.
+\item State who will check it and when.
+\item Keep the original result available for comparison.
+\end{slidebullets}
+\vfill
+\note{A revision condition turns a vague commitment to learning into a decision rule. A changed effect, an unexpected customer burden, or a failed measurement assumption may each require a different response. Preserve that distinction when reviewing AI output.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}{M1 lecture notes}}
 \end{frame}
 \begin{frame}{Decision Discussion}
 \usebeamercolor[fg]{normal text}

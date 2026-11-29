@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=2.8cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (signal) at (0,1.2) {Manager observes demand};
+\node[concept] (price) at (4,1.2) {Manager chooses price};
+\node[concept] (sales) at (8,0) {Observed sales};
+\node[concept] (other) at (0,-1.2) {Customer needs and alternatives};
+\draw[link] (signal) -- (price);
+\draw[link] (signal) -- (sales);
+\draw[link] (price) -- (sales);
+\draw[link] (other) -- (sales);
+\end{tikzpicture}

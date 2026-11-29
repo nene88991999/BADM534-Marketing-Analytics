@@ -229,7 +229,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   A campus-licensed ChatGPT workspace with the flagship model, data analysis, custom GPTs, an admin console and SSO. OpenAI states that Edu data and conversations are not used for training. It is sold to institutions through sales, with no individual student offer on the page.
   *Use in wiki:* Explain to students why institutional licenses differ from personal accounts. At UIUC the related 'Illinois ChatGPT' license is for faculty and staff only.
   Tools: chatgpt
-  *Note:* Launch post (May 30, 2024): https://openai.com/index/introducing-chatgpt-edu/. The page does not say whether Edu includes Codex, but the Codex pricing page lists Edu among the plans that include it. chatgpt.com/students could not be fetched (client error), so I could not verify any current consumer student offer.
+  *Note:* The May 30, 2024 launch post describes ChatGPT Edu: https://openai.com/index/introducing-chatgpt-edu/. Check current plan documentation for tool availability. This entry establishes no current consumer student offer.
 
 - [optional] **[Cursor for Students](https://www.cursor.com/students)** (2026). Cursor (Anysphere). *cursor.com*
   `website` · `intro` · `access: freemium` · `AI angle`
@@ -338,7 +338,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   An open-source toolkit that runs inside an agent's chat as /speckit-* skills: constitution (project principles), specify, plan, tasks, implement and converge, plus optional bug-fix and idea-assessment extensions. It turns 'vibe coding' into a spec, then plan, then tasks, then implement workflow.
   *Use in wiki:* Use it for the team project kickoff: students write a constitution and spec for their analytics blog post before any code is generated.
   Tools: spec-kit, copilot, claude-code
-  *Note:* Docs: https://github.github.io/spec-kit/. The README examples use Copilot, and other agents plug in through an integration key. I could not verify a GitHub blog post on spec-driven development because the search budget ran out.
+  *Note:* Documentation: https://github.github.io/spec-kit/. The inspected README supplies Copilot examples and an integration key for other agents.
 
 - [recommended] **[Spec-Driven Development with Coding Agents (DeepLearning.AI short course)](https://www.deeplearning.ai/courses/spec-driven-development-with-coding-agents)** (2026). Everitt, P. (JetBrains). *DeepLearning.AI*
   `course` · `intro` · `access: free-registration` · `AI angle`
@@ -449,7 +449,7 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
 - [core] **[Claude Code security (permission modes, prompt-injection safeguards, MCP and cloud security)](https://code.claude.com/docs/en/security)** (2026). Anthropic. *code.claude.com*
   `documentation` · `intermediate` · `access: open` · `AI angle`
   Covers Claude Code's permission architecture (read-only by default in Manual mode; auto mode uses a classifier model to review actions), sandboxed bash, the working-directory boundary, prompt-injection protections, MCP server trust, isolation of cloud sessions, and best practices for untrusted content.
-  *Use in wiki:* Required reading for the 'running agents safely' wiki page. Students configure /permissions and /sandbox before the first assignment that touches course data.
+  *Use in wiki:* Use a bounded example to inspect permission and sandbox settings before allowing an agent to access course data. Follow the applicable assignment rules.
   Tools: claude-code
   *Note:* Related pages: https://code.claude.com/docs/en/permissions, https://code.claude.com/docs/en/permission-modes and https://code.claude.com/docs/en/sandboxing. As of v2.1.283, auto mode is the default starting permission mode for interactive terminal sessions, so instructors may want to recommend Manual mode or plan mode at first.
 

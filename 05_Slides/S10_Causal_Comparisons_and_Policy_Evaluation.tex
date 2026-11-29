@@ -7,6 +7,14 @@
 \begin{frame}
 \titlepage
 \end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/unfinished_bridge.png}};
+\end{tikzpicture}
+\note{Investment can create obligations even when a planned facility never opens. Exposure needs an institutional definition.
+
+Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
+\end{frame}
 \begin{frame}{A Repair-Policy Question}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -172,22 +180,6 @@ M6, Section 6.7.2, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/m
 
 M6, Section 6.7.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}}
 \end{frame}
-\begin{frame}[fragile]{A Common-Population Calculation}
-\usebeamercolor[fg]{normal text}
-\noindent Synthetic clicks and logging probabilities identify the two policy values.
-\begin{lstlisting}
-n = 1000
-value_a = (270 / 0.90 + 10 / 0.10) / n
-value_b = (25 / 0.10 + 180 / 0.90) / n
-raw_a = 280 / 500
-raw_b = 205 / 500
-assert (value_a, value_b) == (0.40, 0.45)
-\end{lstlisting}
-{\small The raw ranking and policy-value ranking disagree.\par}
-\note{An independent check averages the two group-specific response rates under equal population weights. The small-probability cells receive large weights and contribute substantial uncertainty.
-
-M6, Section 6.7.2, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}}
-\end{frame}
 \begin{frame}{Support and Weight Concentration}
 \usebeamercolor[fg]{normal text}
 \vfill
@@ -263,6 +255,117 @@ Neither & 1.335 & 6.4 & 0.0 \\
 
 \url{../03_Data_and_Code/Dose_Response/README.md;} \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}}
 \end{frame}
+\begin{frame}{Exposure Can Precede an Opening}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S10_timing.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Opening status alone can misclassify exposure to infrastructure costs.\par}
+\note{An opening-based design requires an account of earlier investment, anticipated demand, cancellation, and who bears sunk costs. This is a possible institutional pathway, not proof that every cancelled project raises residential bills. Contract, tariff, and billing evidence determine its relevance.
+
+Marketing Analytics Lecture Notes, corresponding module.}
+\end{frame}
+\begin{frame}{A Comparison Group Must Match the Question}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{figures/S10_targets.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Each proposed control group needs an exposure argument.\par}
+\note{A control label does not establish a clean counterfactual. Check economic exposure before choosing a convenient dataset and period. The effect of opening, the effect of project announcement, and the effect of utility investment are distinct estimands.
+
+Marketing Analytics Lecture Notes, corresponding module.}
+\end{frame}
+\begin{frame}{A Control Group Exposed Before Opening}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A study dates treatment at a facility’s opening. Utilities can invest earlier, and some planned facilities never open. The proposed controls include places with cancelled projects.
+\item Would you retain this comparison group? Specify the project history you would investigate.
+\item Discuss in a small group and give one reason for your initial judgment.
+\end{slidebullets}
+\vfill
+\note{A study dates treatment at a facility’s opening. Utilities can invest earlier, and some planned facilities never open. The proposed controls include places with cancelled projects.
+
+\href{activities/S10.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}{M6 lecture notes}}
+\end{frame}
+\begin{frame}{Evidence for the Comparison}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Announcement, commitment, investment, and opening are different events.
+\item A cancelled project can leave sunk infrastructure costs.
+\item The party responsible for those costs depends on institutions.
+\end{slidebullets}
+\vfill
+\note{Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+
+\href{activities/S10.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}{M6 lecture notes}}
+\end{frame}
+\begin{frame}{A Defensible Group Response}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Define the economic exposure relevant to the household question.
+\item Draw the timeline for opened and cancelled projects.
+\item Specify which records are needed to evaluate the controls.
+\end{slidebullets}
+\vfill
+\note{Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+\href{activities/S10.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}{M6 lecture notes}}
+\end{frame}
+\begin{frame}{The Strongest Challenge}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Could households in a control area share the utility’s costs?
+\item What if the investment was protected by a customer guarantee?
+\item How does the recent observation window affect the target?
+\end{slidebullets}
+\vfill
+\note{Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+\href{activities/S10.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}{M6 lecture notes}}
+\end{frame}
+\begin{frame}{Reasons for the Revised Decision}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Choose the estimand before the convenient time window.
+\item Evaluate exposure at the relevant utility and customer level.
+\item Keep announcement effects, opening effects, and cost allocation distinct.
+\end{slidebullets}
+\vfill
+\note{A comparison is defensible through an institutional argument. The possibility of phantom projects motivates checking investment and allocation; it does not prove contamination in every area. Follow the pathway and retain evidence that rules it out.
+
+\href{activities/S10.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}{M6 lecture notes}}
+\end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/narrow_pass.png}};
+\end{tikzpicture}
+\note{A highly selected comparison can answer a narrower question. Describe the excluded people and the grounds for applying the result to them.
+
+Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
+\end{frame}
 \begin{frame}{Partial Pooling and Store-Level Bias}
 \usebeamercolor[fg]{normal text}
 \centering
@@ -295,19 +398,6 @@ Neither & 1.335 & 6.4 & 0.0 \\
 \note{The chain-wide outcome may change less than the treated-store outcome. Assignment and outcome aggregation should follow the managerial decision.
 
 M6, Section 6.10, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}}
-\end{frame}
-\begin{frame}{Coding Exercise: Policy Value}
-\usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Reproduce raw rates and inverse-propensity values.
-\item Check them using within-group averages.
-\item Set one logging probability to zero and explain the missing comparison.
-\end{slidebullets}
-\vfill
-\note{Run session\_examples.py in the Lecture Examples folder S10. A correct implementation flags unsupported target actions. Silently dropping the unsupported group changes the target population.
-
-M6, Section 6.11, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}}
 \end{frame}
 \begin{frame}{Information and Exposure}
 \usebeamercolor[fg]{normal text}
@@ -386,7 +476,7 @@ ETHICS\_AND\_REGULATION.md, M6.}
 
 \url{../03_Data_and_Code/Bad_Controls/README.md}}
 \end{frame}
-\begin{frame}{Design the Study Before Selecting the Dataset}
+\begin{frame}{Research Design and Dataset Selection}
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
@@ -489,6 +579,51 @@ Synthetic scalar diagnostic. Passing means failing to reject zero at the two-sid
 \note{The true violation is held fixed. Increasing noise makes an insignificant diagnostic more likely. This calculation concerns a single pre-trend contrast, with a known Gaussian standard error. It is distinct from selecting final effect estimates after a joint pre-trend test. Such selection can distort estimates and coverage when pre- and post-period estimators are related (Roth, 2022). A passed test needs an assessment of which violations it could detect. The next decision is whether the design supports the relevant claim and what further evidence would resolve the uncertainty.
 
 (Roth, 2022), §§II–III. \url{https://www.jonathandroth.com/assets/files/roth_pretrends_testing.pdf} ; M6 §6.54.}
+\end{frame}
+\begin{frame}{Causal Assertion and Protection Require Reasons}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
+\input{../06_Lecture_Notes/figures/M09_identification_and_protection.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small A credible concern can justify investigation before a precise causal estimate exists.\par}
+\note{An institution can decline to assert a causal effect and still owe a reasonable inquiry. A household’s concern does not become morally relevant only when it fits an event-study design. Separate the threshold for requesting information, the threshold for asserting causation, and the grounds for a remedy. Each action has different burdens. A methodological convention cannot decide which person should bear uncertainty. Decision theory and inductive risk make the consequences of error relevant to the choice; reasonable rejection requires attention to affected persons.
+
+(Manski, 2021; Douglas, 2000; Scanlon, 1998, chapter 5). Reading links: \url{../01_Resources/55_Identification_and_Consumer_Protection/README.md}}
+\end{frame}
+\begin{frame}{A Methodological Teaching Can Become an Unjustified Rule}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Correlation and causation differ: does that warrant dismissing testimony?
+\item Credible comparisons matter: who disappears when support narrows?
+\item A local effect has a defined population: whose burden lies outside it?
+\end{slidebullets}
+\vfill
+\note{The first-edition Mixtape teaches distinctions relevant to causal assertions; the extra rules for refusing inquiry require their own premises (Cunningham, 2021, §§1.2–1.3, 9.6, chapters 6–7). Its institutional emphasis and the Remix discussion of efficient imputation also support more informative investigation. The criticism concerns treating a preferred causal design as the exclusive admission requirement for a complaint. Credible records can warrant inquiry while attribution remains unresolved. The full crosswalk connects six teachings to their potential institutional misuse.
+
+First edition: \url{https://mixtape-1ed.netlify.app/} ; Remix §10.12: \url{https://mixtape.scunning.com/10-complex_diff_in_diff} ; M9 §9.86. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
+\end{frame}
+\begin{frame}{An Inquiry Matched to the Unresolved Mechanism}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Trace investment, recovery requests, approval, and billing.
+\item Compare contracts and the relevant customer classes.
+\item Retain evidence of guarantees and offsets.
+\end{slidebullets}
+\vfill
+\note{An institutional inquiry can proceed while a causal magnitude remains uncertain. The records must distinguish anticipated recovery from approved and collected amounts, and account for arrangements that protect households.
+
+Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}{M6 lecture notes}}
 \end{frame}
 \begin{frame}{Causal-Design Discussion}
 \usebeamercolor[fg]{normal text}

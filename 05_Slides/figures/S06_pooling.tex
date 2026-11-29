@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=2.8cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (group) at (0,1.4) {Estimated population distribution};
+\node[concept] (history) at (0,-1.4) {Individual purchase history};
+\node[concept] (coefficient) at (4,0) {Individual response estimate};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (action) at (8,0) {Targeted action};
+\draw[link] (group) -- (coefficient);
+\draw[link] (history) -- (coefficient);
+\draw[link] (coefficient) -- (action);
+\end{tikzpicture}

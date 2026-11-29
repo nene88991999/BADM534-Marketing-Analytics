@@ -4,7 +4,9 @@ By Nathan Yang
 
 ## Meeting Structure
 
-The Spring 2027 course meets Wednesdays, 15:30-18:20, in Wohlers Hall, Room 243, from January 20 through May 5. Excluding March 17 for spring break gives 15 meetings of 170 minutes. The [syllabus](Marketing_Analytics_Syllabus.md) records the confirmed course details. Use 13 meetings for instruction and applied work and retain two provisional presentation meetings. There are no guest speakers. The [session plan](../05_Slides/SESSION_PLAN.md) allocates the time and links all 15 slide decks.
+The Spring 2027 course meets Wednesdays, 15:30-18:20, in Wohlers Hall, Room 243, from January 20 through May 5. Excluding March 17 for spring break gives 15 meetings of 170 minutes. Each meeting has a 45-slide deck centered on concepts, mechanisms, and interpretation. Sessions 8 and 15 support evidence and presentation workshops. There are no guest speakers. The [syllabus](Marketing_Analytics_Syllabus.md) records the confirmed course details.
+
+Every meeting includes a 25-minute activity at minutes 75–100, followed by a ten-minute break. Students examine evidence, develop a comparison, answer an objection, and defend or revise a decision. The [session plan](../05_Slides/SESSION_PLAN.md) allocates all 170 minutes and links each worksheet. Complete calculations and Python remain available in the lecture notes and example folders.
 
 The calendar dates are verified against the official university calendar and course listing. Graded presentation requirements, assessment weights, deadlines, attendance and late-work rules, and course-wide AI rules remain to be set. The current syllabus and schedule are linked in [course.json](../course.json).
 
@@ -33,7 +35,7 @@ Students should also be able to distinguish firm outcomes from customer value, i
 
 Use mHealth across M1–M8, preserving the distinction between logged behavior and health outcomes. Restaurant availability, earnings calls, subscription demand, and synthetic cases provide complementary observation units. The [course map](../COURSE_MAP.md#worked-examples-and-practice) links every example to its code, notes, and practice. Each data application retains inputs, restrictions, expected outputs, and verification scope.
 
-Session 6 connects lifetime value to the subscription-fee case. Session 14 examines the maxim of making a sunk fee salient to induce further spending, using the paper's recommendation, a synthetic comparison, and a feasible alternative that supports prospective judgment. These discussions fit the existing blocks; no meeting is added.
+Session 6 connects lifetime value to a midpoint discussion of prepaid fees. Session 14 examines the maxim of making a sunk fee salient to induce further spending, using the paper's recommendation, a synthetic comparison, and a feasible alternative that supports prospective judgment.
 
 ## Measurement, Error Costs, and Reasonable Protection
 
@@ -49,6 +51,6 @@ Sessions 5 and 14 connect willingness to pay, rational addiction, compensation, 
 
 ## Ethics and Material Selection
 
-Ethics recurs within the methods. The [integration guide](../06_Lecture_Notes/ETHICS_AND_REGULATION.md) connects representation, claims, pricing, experimentation, and regulation. Session 14 reserves 75 minutes for Marketing Dialectics, customer outcomes, and regulatory scope; its final 15 minutes compare reasoned recommendations. Select cases from the fuller slide and note collection to fit those allocations.
+Ethics recurs within the methods. The [integration guide](../06_Lecture_Notes/ETHICS_AND_REGULATION.md) connects representation, claims, pricing, experimentation, and regulation. Session 14 develops factual and normative premises, individual burdens, feasible alternatives, and reasons for rejection. Its midpoint activity applies the [local Scanlonian scrutiny app](../08_Wiki/scanlon/README.md) to an article; the later discussion connects the assessment to public claims, confidential evidence, and responsibility for correction.
 
 Update [session sources](../05_Slides/source/sessions.json), notes, and planning documents together when coverage changes. Legal propositions require primary sources, jurisdiction, coverage, status, and effective dates. Reading recommendations and optional labs establish no grading or AI-use rule.

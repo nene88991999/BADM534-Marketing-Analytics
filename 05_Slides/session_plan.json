@@ -1,7 +1,7 @@
 {
   "title": "Marketing Analytics",
   "author": "Nathan Yang",
-  "updated_on": "2026-11-28",
+  "updated_on": "2026-11-29",
   "status": "Spring 2027 meeting calendar; assessment and presentation requirements pending",
   "basis": "Course Explorer section A (CRN 77732) and the amended Senate 2026-2027 academic calendar; 15 Wednesday meetings excluding spring break",
   "guest_speakers": false,
@@ -16,67 +16,83 @@
       "title": "Marketing Decisions and AI-Assisted Coding",
       "modules": "M1",
       "duration_minutes": 170,
-      "type": "instruction and applied work",
-      "slides": 38,
+      "type": "conceptual instruction and applied discussion",
+      "slides": 45,
       "companion": "S01_Marketing_Decisions_and_AI_Coding.md",
       "pdf": "S01_Marketing_Decisions_and_AI_Coding.pdf",
-      "python_activity": "Implement and assess order aggregation; record model, input, parser, and scoring versions. Recompute the synthetic recommendation in optional follow-up practice. Assess execution, method, reported numbers, and interpretation separately. Reconstruct published failure denominators and assess silent errors.",
-      "application": "Compare persona and row weights, trace a recommendation to its inputs, and specify the evidence needed for a coupon decision. Distinguish cancellation events, definitions, and evidence. Compare task information and development feedback on the fixed mHealth logging roster. Statistical evidence and the independence unit in generated code. Execution feedback, independent verification, and the meaning of complete output. Reconstruct an AI-assisted recommendation through five argument steps and identify a condition for revision. Examine the worth of the objective, empirical representation, and Kantian limits alongside practical justification. Identify who chooses the objective and which duties govern the analyst’s judgment. Explain how disciplinary institutions shape the choice of analytical questions. Trace sources, claims, and decisions in the electricity-cost communication example.",
+      "python_activity": "The linked notes and example folders provide complete Python for reproducing the session comparisons.",
+      "application": "Specify a renewal decision, distinguish response from incremental value, and verify a customer table before accepting an AI-assisted recommendation.",
       "ethics": "Data minimization, authorized processing, and verifiable AI code",
       "timing": [
         {
           "start_minute": 0,
-          "end_minute": 15,
-          "minutes": 15,
-          "activity": "Managerial Case"
+          "end_minute": 20,
+          "minutes": 20,
+          "activity": "Decision and conceptual comparison",
+          "slides": [
+            1,
+            7
+          ]
         },
         {
-          "start_minute": 15,
-          "end_minute": 40,
+          "start_minute": 20,
+          "end_minute": 55,
+          "minutes": 35,
+          "activity": "Mechanism and evidence",
+          "slides": [
+            8,
+            16
+          ]
+        },
+        {
+          "start_minute": 55,
+          "end_minute": 75,
+          "minutes": 20,
+          "activity": "Interpretation and competing explanations",
+          "slides": [
+            17,
+            21
+          ]
+        },
+        {
+          "start_minute": 75,
+          "end_minute": 100,
           "minutes": 25,
-          "activity": "Concepts and Mechanisms"
+          "activity": "A Revenue Total That Survives Review",
+          "slides": [
+            22,
+            26
+          ]
         },
         {
-          "start_minute": 40,
-          "end_minute": 45,
-          "minutes": 5,
-          "activity": "Definitions, Inference, and Evidence"
-        },
-        {
-          "start_minute": 45,
-          "end_minute": 70,
-          "minutes": 25,
-          "activity": "Worked Comparison, Workflow Configuration, and Hidden Errors"
-        },
-        {
-          "start_minute": 70,
-          "end_minute": 80,
+          "start_minute": 100,
+          "end_minute": 110,
           "minutes": 10,
-          "activity": "Break"
+          "activity": "Break",
+          "slides": [
+            27,
+            27
+          ]
         },
         {
-          "start_minute": 80,
-          "end_minute": 125,
-          "minutes": 45,
-          "activity": "Python Exercise"
-        },
-        {
-          "start_minute": 125,
+          "start_minute": 110,
           "end_minute": 140,
-          "minutes": 15,
-          "activity": "Response Weights and Statistical Evidence"
+          "minutes": 30,
+          "activity": "Application and substantive consequences",
+          "slides": [
+            28,
+            36
+          ]
         },
         {
           "start_minute": 140,
-          "end_minute": 155,
-          "minutes": 15,
-          "activity": "Campaign Specification and Interpretation"
-        },
-        {
-          "start_minute": 155,
           "end_minute": 170,
-          "minutes": 15,
-          "activity": "Ethics, Analytical Arguments, and Decision Discussion"
+          "minutes": 30,
+          "activity": "Justification, challenge, and decision",
+          "slides": [
+            37,
+            45
+          ]
         }
       ],
       "date": "2027-01-20",
@@ -84,219 +100,294 @@
       "econometric_coding_coverage": "Integrated within existing workflow or inference discussion; longer lab optional",
       "ai_augmented_learning_coverage": "Use five minutes within the existing 155–170 discussion to compare representations and preserve premises.",
       "evidence_standards_coverage": "Use five minutes of the opening decision discussion for measurement and disciplinary authority.",
-      "ontological_adequacy_coverage": "Select the target-and-claim comparison within the existing discussion; extended philosophical readings and written practice are optional."
+      "ontological_adequacy_coverage": "Select the target-and-claim comparison within the existing discussion; extended philosophical readings and written practice are optional.",
+      "midpoint_activity": {
+        "title": "A Revenue Total That Survives Review",
+        "start_minute": 75,
+        "end_minute": 100,
+        "first_slide": 22,
+        "last_slide": 26,
+        "duration_minutes": 25,
+        "worksheet": "activities/S01.md"
+      }
     },
     {
       "session": 2,
       "title": "Customer Data and Measurement",
       "modules": "M2",
       "duration_minutes": 170,
-      "type": "instruction and applied work",
-      "slides": 36,
+      "type": "conceptual instruction and applied discussion",
+      "slides": 45,
       "companion": "S02_Customer_Data_and_Measurement.md",
       "pdf": "S02_Customer_Data_and_Measurement.pdf",
-      "python_activity": "Build roster-first summaries; assess missing text, zero-match calls, and selected denominators in the earnings-call case. Assess the synthetic cancellation queue, exclusion reasons, and fixed subscription denominator. Use the optional Digital Usage lab for the complete geographic analysis. Optional synthetic disclosure comparison and bounds in M2 §2.31.",
-      "application": "Compare restaurant coverage and conference-call disclosure using explicitly observed populations. Compare requests with recorded completion and preserve unknown states. Digital-usage comparisons distinguish geographic activity from individual service needs. Distinguish an interest, its measure, and the standard for action. Distinguish status, submitted requests, dataset versions, and physical copies. Assess data artifacts, independent scrutiny, responsibility, and maxims using the replication and confidentiality cases. Preserve an original decision and a superseding correction.",
+      "python_activity": "The linked notes and example folders provide complete Python for reproducing the session comparisons.",
+      "application": "Define cancellation, eligibility, and observation windows. Trace how collection and release rules change the evidence available about customers.",
       "ethics": "Missingness, sample exclusions, and customer representation; responsibility for source evidence and correction",
       "timing": [
         {
           "start_minute": 0,
-          "end_minute": 15,
-          "minutes": 15,
-          "activity": "Managerial Case"
+          "end_minute": 20,
+          "minutes": 20,
+          "activity": "Decision and conceptual comparison",
+          "slides": [
+            1,
+            7
+          ]
         },
         {
-          "start_minute": 15,
-          "end_minute": 45,
-          "minutes": 30,
-          "activity": "Concepts and Mechanisms"
+          "start_minute": 20,
+          "end_minute": 55,
+          "minutes": 35,
+          "activity": "Mechanism and evidence",
+          "slides": [
+            8,
+            16
+          ]
         },
         {
-          "start_minute": 45,
-          "end_minute": 70,
+          "start_minute": 55,
+          "end_minute": 75,
+          "minutes": 20,
+          "activity": "Interpretation and competing explanations",
+          "slides": [
+            17,
+            21
+          ]
+        },
+        {
+          "start_minute": 75,
+          "end_minute": 100,
           "minutes": 25,
-          "activity": "Worked Comparison"
+          "activity": "A Cancellation Rate with an Honest Denominator",
+          "slides": [
+            22,
+            26
+          ]
         },
         {
-          "start_minute": 70,
-          "end_minute": 80,
+          "start_minute": 100,
+          "end_minute": 110,
           "minutes": 10,
-          "activity": "Break"
+          "activity": "Break",
+          "slides": [
+            27,
+            27
+          ]
         },
         {
-          "start_minute": 80,
-          "end_minute": 125,
-          "minutes": 45,
-          "activity": "Python Exercise"
-        },
-        {
-          "start_minute": 125,
+          "start_minute": 110,
           "end_minute": 140,
-          "minutes": 15,
-          "activity": "Cancellation Records and the Review Queue"
+          "minutes": 30,
+          "activity": "Application and substantive consequences",
+          "slides": [
+            28,
+            36
+          ]
         },
         {
           "start_minute": 140,
-          "end_minute": 148,
-          "minutes": 8,
-          "activity": "Digital Usage, Measurement, and Index Verification"
-        },
-        {
-          "start_minute": 148,
-          "end_minute": 155,
-          "minutes": 7,
-          "activity": "Application and Interpretation"
-        },
-        {
-          "start_minute": 155,
           "end_minute": 170,
-          "minutes": 15,
-          "activity": "Data Artifacts, Selective Access, and Household Claims"
+          "minutes": 30,
+          "activity": "Justification, challenge, and decision",
+          "slides": [
+            37,
+            45
+          ]
         }
       ],
       "date": "2027-01-27",
       "digital_usage_minutes": 8,
       "ai_augmented_learning_coverage": "Use minutes 148–155 for a prediction and bill calculation; extend percentages in optional practice.",
       "evidence_standards_coverage": "Use five minutes of measurement discussion for the interest, its representation, and the action standard.",
-      "artifact_coverage": "Use minutes 155–170 for dataset origin, identity, and the synthetic retention/request comparison; full code and selective-release extensions remain optional practice."
+      "artifact_coverage": "Use minutes 155–170 for dataset origin, identity, and the synthetic retention/request comparison; full code and selective-release extensions remain optional practice.",
+      "midpoint_activity": {
+        "title": "A Cancellation Rate with an Honest Denominator",
+        "start_minute": 75,
+        "end_minute": 100,
+        "first_slide": 22,
+        "last_slide": 26,
+        "duration_minutes": 25,
+        "worksheet": "activities/S02.md"
+      }
     },
     {
       "session": 3,
       "title": "Visualization and Data Quality",
       "modules": "M2",
       "duration_minutes": 170,
-      "type": "instruction and applied work",
-      "slides": 27,
+      "type": "conceptual instruction and applied discussion",
+      "slides": 45,
       "companion": "S03_Visualization_and_Data_Quality.md",
       "pdf": "S03_Visualization_and_Data_Quality.pdf",
-      "python_activity": "Assess selected research evidence and claim follow-up alongside chart denominators and nutrition screens. Preserve customer pairs and reproduce a mean-change interval. Use the optional Digital Usage lab for the complete geographic analysis.",
-      "application": "Compare nutrition screens and public-page identity changes without changing the measurement claim. Compare map footprints with reachable graph nodes. Digital-usage comparisons distinguish geographic activity from individual service needs.",
+      "python_activity": "The linked notes and example folders provide complete Python for reproducing the session comparisons.",
+      "application": "Compare like populations, preserve paired outcomes, and use nutrition knowledge to assess records without concealing changes in coverage.",
       "ethics": "Chart claims, denominator choices, and coverage",
       "timing": [
         {
           "start_minute": 0,
-          "end_minute": 15,
-          "minutes": 15,
-          "activity": "Managerial Case"
+          "end_minute": 20,
+          "minutes": 20,
+          "activity": "Decision and conceptual comparison",
+          "slides": [
+            1,
+            7
+          ]
         },
         {
-          "start_minute": 15,
-          "end_minute": 45,
-          "minutes": 30,
-          "activity": "Concepts and Mechanisms"
+          "start_minute": 20,
+          "end_minute": 55,
+          "minutes": 35,
+          "activity": "Mechanism and evidence",
+          "slides": [
+            8,
+            16
+          ]
         },
         {
-          "start_minute": 45,
-          "end_minute": 70,
+          "start_minute": 55,
+          "end_minute": 75,
+          "minutes": 20,
+          "activity": "Interpretation and competing explanations",
+          "slides": [
+            17,
+            21
+          ]
+        },
+        {
+          "start_minute": 75,
+          "end_minute": 100,
           "minutes": 25,
-          "activity": "Worked Comparison"
+          "activity": "A Nutrition Chart with a Defensible Comparison",
+          "slides": [
+            22,
+            26
+          ]
         },
         {
-          "start_minute": 70,
-          "end_minute": 80,
+          "start_minute": 100,
+          "end_minute": 110,
           "minutes": 10,
-          "activity": "Break"
+          "activity": "Break",
+          "slides": [
+            27,
+            27
+          ]
         },
         {
-          "start_minute": 80,
-          "end_minute": 125,
-          "minutes": 45,
-          "activity": "Python Exercise"
-        },
-        {
-          "start_minute": 125,
+          "start_minute": 110,
           "end_minute": 140,
-          "minutes": 15,
-          "activity": "Map Footprints and Reachable Locations"
+          "minutes": 30,
+          "activity": "Application and substantive consequences",
+          "slides": [
+            28,
+            36
+          ]
         },
         {
           "start_minute": 140,
-          "end_minute": 145,
-          "minutes": 5,
-          "activity": "Chart Interpretation and Sampling Scope"
-        },
-        {
-          "start_minute": 145,
-          "end_minute": 155,
-          "minutes": 10,
-          "activity": "Digital Usage Maps and Geographic Denominators"
-        },
-        {
-          "start_minute": 155,
           "end_minute": 170,
-          "minutes": 15,
-          "activity": "Ethics and Decision Discussion"
+          "minutes": 30,
+          "activity": "Justification, challenge, and decision",
+          "slides": [
+            37,
+            45
+          ]
         }
       ],
       "date": "2027-02-03",
-      "digital_usage_minutes": 10
+      "digital_usage_minutes": 10,
+      "midpoint_activity": {
+        "title": "A Nutrition Chart with a Defensible Comparison",
+        "start_minute": 75,
+        "end_minute": 100,
+        "first_slide": 22,
+        "last_slide": 26,
+        "duration_minutes": 25,
+        "worksheet": "activities/S03.md"
+      }
     },
     {
       "session": 4,
       "title": "Regression and Marketing Interpretation",
       "modules": "M3",
       "duration_minutes": 170,
-      "type": "instruction and applied work",
-      "slides": 30,
+      "type": "conceptual instruction and applied discussion",
+      "slides": 45,
       "companion": "S04_Regression_and_Marketing_Interpretation.md",
       "pdf": "S04_Regression_and_Marketing_Interpretation.pdf",
-      "python_activity": "Reproduce OLS and assess exact-day matching, specification, and uncertainty. Use the optional Digital Usage lab for the complete geographic analysis. Reconstruct paired mHealth logging and compare user and day uncertainty. Check variance and sample construction separately from the coefficient.",
-      "application": "Separate customer response from source bias, then interpret price coefficients when managers observe demand before setting price. Digital-usage comparisons distinguish geographic activity from individual service needs. Same descriptive change with different reported precision. Complete regression output can conceal an incorrect uncertainty calculation. P-value distributions and utility-average versus household outcomes. Bad controls, phantom-project exposure, and thoughtful sample design. Separate estimator properties from the consequences of a decision rule.",
+      "python_activity": "The linked notes and example folders provide complete Python for reproducing the session comparisons.",
+      "application": "Explain what a regression coefficient compares. Examine demand information, interactions, uncertainty, and the causal roles of proposed controls.",
       "ethics": "Substantiation and the distinction between association and benefit; measurement and household burdens",
       "timing": [
         {
           "start_minute": 0,
-          "end_minute": 15,
-          "minutes": 15,
-          "activity": "Managerial Case"
+          "end_minute": 20,
+          "minutes": 20,
+          "activity": "Decision and conceptual comparison",
+          "slides": [
+            1,
+            7
+          ]
         },
         {
-          "start_minute": 15,
-          "end_minute": 45,
-          "minutes": 30,
-          "activity": "Concepts and Mechanisms"
+          "start_minute": 20,
+          "end_minute": 55,
+          "minutes": 35,
+          "activity": "Mechanism and evidence",
+          "slides": [
+            8,
+            16
+          ]
         },
         {
-          "start_minute": 45,
-          "end_minute": 70,
+          "start_minute": 55,
+          "end_minute": 75,
+          "minutes": 20,
+          "activity": "Interpretation and competing explanations",
+          "slides": [
+            17,
+            21
+          ]
+        },
+        {
+          "start_minute": 75,
+          "end_minute": 100,
           "minutes": 25,
-          "activity": "Worked Comparison: Causal Paths and Regression Controls"
+          "activity": "Which Variables Belong in the Comparison?",
+          "slides": [
+            22,
+            26
+          ]
         },
         {
-          "start_minute": 70,
-          "end_minute": 80,
+          "start_minute": 100,
+          "end_minute": 110,
           "minutes": 10,
-          "activity": "Break"
+          "activity": "Break",
+          "slides": [
+            27,
+            27
+          ]
         },
         {
-          "start_minute": 80,
-          "end_minute": 125,
-          "minutes": 45,
-          "activity": "Python Exercise and Paired Inference"
+          "start_minute": 110,
+          "end_minute": 140,
+          "minutes": 30,
+          "activity": "Application and substantive consequences",
+          "slides": [
+            28,
+            36
+          ]
         },
         {
-          "start_minute": 125,
-          "end_minute": 135,
-          "minutes": 10,
-          "activity": "Response Coefficients and Source Bias"
-        },
-        {
-          "start_minute": 135,
-          "end_minute": 145,
-          "minutes": 10,
-          "activity": "Price Coefficients and Interpretation"
-        },
-        {
-          "start_minute": 145,
-          "end_minute": 155,
-          "minutes": 10,
-          "activity": "Digital Usage and Conditional Income Associations"
-        },
-        {
-          "start_minute": 155,
+          "start_minute": 140,
           "end_minute": 170,
-          "minutes": 15,
-          "activity": "Ethics, Evidence, and Decision Discussion"
+          "minutes": 30,
+          "activity": "Justification, challenge, and decision",
+          "slides": [
+            37,
+            45
+          ]
         }
       ],
       "date": "2027-02-10",
@@ -305,74 +396,99 @@
       "econometric_coding_coverage": "Integrated within existing workflow or inference discussion; longer lab optional",
       "statistical_claims_coverage": "Integrated in existing worked comparison and ethics discussion; full simulations and paper critique remain optional ungraded practice.",
       "bad_controls_practice": "../07_Labs/Bad_Controls/README.md",
-      "evidence_standards_coverage": "Use five minutes of interpretation discussion to distinguish unbiasedness and decision consequences."
+      "evidence_standards_coverage": "Use five minutes of interpretation discussion to distinguish unbiasedness and decision consequences.",
+      "midpoint_activity": {
+        "title": "Which Variables Belong in the Comparison?",
+        "start_minute": 75,
+        "end_minute": 100,
+        "first_slide": 22,
+        "last_slide": 26,
+        "duration_minutes": 25,
+        "worksheet": "activities/S04.md"
+      }
     },
     {
       "session": 5,
       "title": "Conjoint and Product Design",
       "modules": "M4",
       "duration_minutes": 170,
-      "type": "instruction and applied work",
-      "slides": 35,
+      "type": "conceptual instruction and applied discussion",
+      "slides": 45,
       "companion": "S05_Conjoint_and_Product_Design.md",
       "pdf": "S05_Conjoint_and_Product_Design.pdf",
-      "python_activity": "Calculate choice probabilities and compare human and synthetic sampling costs at a common accuracy target.",
-      "application": "Use 20 minutes for synthetic concept screening and human validation, followed by 10 minutes for demand information, pricing objectives, and customer surplus. Use the final discussion to compare budget-dependent willingness to pay with justified access.",
+      "python_activity": "The linked notes and example folders provide complete Python for reproducing the session comparisons.",
+      "application": "Connect product attributes to choice and substitution. Assess the outside option, concept-screening evidence, and the assumptions behind monetary value.",
       "ethics": "Price completeness and the attributes customers actually evaluate",
       "timing": [
         {
           "start_minute": 0,
-          "end_minute": 15,
-          "minutes": 15,
-          "activity": "Managerial Case"
+          "end_minute": 20,
+          "minutes": 20,
+          "activity": "Decision and conceptual comparison",
+          "slides": [
+            1,
+            7
+          ]
         },
         {
-          "start_minute": 15,
-          "end_minute": 45,
-          "minutes": 30,
-          "activity": "Concepts and Mechanisms"
+          "start_minute": 20,
+          "end_minute": 55,
+          "minutes": 35,
+          "activity": "Mechanism and evidence",
+          "slides": [
+            8,
+            16
+          ]
         },
         {
-          "start_minute": 45,
-          "end_minute": 70,
+          "start_minute": 55,
+          "end_minute": 75,
+          "minutes": 20,
+          "activity": "Interpretation and competing explanations",
+          "slides": [
+            17,
+            21
+          ]
+        },
+        {
+          "start_minute": 75,
+          "end_minute": 100,
           "minutes": 25,
-          "activity": "Worked Comparison"
+          "activity": "A Launch That Customers Can Decline",
+          "slides": [
+            22,
+            26
+          ]
         },
         {
-          "start_minute": 70,
-          "end_minute": 80,
-          "minutes": 10,
-          "activity": "Break"
-        },
-        {
-          "start_minute": 80,
+          "start_minute": 100,
           "end_minute": 110,
-          "minutes": 30,
-          "activity": "Choice Probabilities and Product Economics"
+          "minutes": 10,
+          "activity": "Break",
+          "slides": [
+            27,
+            27
+          ]
         },
         {
           "start_minute": 110,
-          "end_minute": 125,
-          "minutes": 15,
-          "activity": "Human and Synthetic Research Budgets"
+          "end_minute": 140,
+          "minutes": 30,
+          "activity": "Application and substantive consequences",
+          "slides": [
+            28,
+            36
+          ]
         },
         {
-          "start_minute": 125,
-          "end_minute": 145,
-          "minutes": 20,
-          "activity": "Synthetic Concept Screening and Human Validation"
-        },
-        {
-          "start_minute": 145,
-          "end_minute": 155,
-          "minutes": 10,
-          "activity": "Demand Information, Pricing, and Consumer Surplus"
-        },
-        {
-          "start_minute": 155,
+          "start_minute": 140,
           "end_minute": 170,
-          "minutes": 15,
-          "activity": "Valuation Premises, Ethics, and Decision Discussion"
+          "minutes": 30,
+          "activity": "Justification, challenge, and decision",
+          "slides": [
+            37,
+            45
+          ]
         }
       ],
       "date": "2027-02-17",
@@ -386,6 +502,15 @@
         "resources": "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md",
         "practice": "07_Labs/Scanlon_Pricing/README.md#price-theory-and-moral-permission",
         "selection": "Select the budget comparison within 155–170; full code and further argument are optional practice."
+      },
+      "midpoint_activity": {
+        "title": "A Launch That Customers Can Decline",
+        "start_minute": 75,
+        "end_minute": 100,
+        "first_slide": 22,
+        "last_slide": 26,
+        "duration_minutes": 25,
+        "worksheet": "activities/S05.md"
       }
     },
     {
@@ -393,145 +518,180 @@
       "title": "Segmentation and Customer Lifetime Value",
       "modules": "M4",
       "duration_minutes": 170,
-      "type": "instruction and applied work",
-      "slides": 33,
+      "type": "conceptual instruction and applied discussion",
+      "slides": 45,
       "companion": "S06_Segmentation_and_Customer_Lifetime_Value.md",
       "pdf": "S06_Segmentation_and_Customer_Lifetime_Value.pdf",
-      "python_activity": "Fit customer segments or research-mechanism clusters; assess stability and reproduce lifetime value. CPU algorithm comparison is optional follow-up practice. Use the optional Digital Usage lab for the complete geographic analysis.",
-      "application": "Use 15 minutes for weighted centers, final labels, and computational comparisons. In the retention block, compare lifetime value with current customer value and sunk-cost salience. Geographic usage remains distinct from individual service needs.",
+      "python_activity": "The linked notes and example folders provide complete Python for reproducing the session comparisons.",
+      "application": "Choose a defensible similarity measure and retention event. Connect lifetime value and pooling to customer burdens, including pressure from prepaid fees.",
       "ethics": "Retention, consumer agency, and effective cancellation",
       "timing": [
         {
           "start_minute": 0,
-          "end_minute": 15,
-          "minutes": 15,
-          "activity": "Managerial Case"
+          "end_minute": 20,
+          "minutes": 20,
+          "activity": "Decision and conceptual comparison",
+          "slides": [
+            1,
+            7
+          ]
         },
         {
-          "start_minute": 15,
-          "end_minute": 45,
-          "minutes": 30,
-          "activity": "Concepts and Mechanisms"
+          "start_minute": 20,
+          "end_minute": 55,
+          "minutes": 35,
+          "activity": "Mechanism and evidence",
+          "slides": [
+            8,
+            16
+          ]
         },
         {
-          "start_minute": 45,
-          "end_minute": 70,
+          "start_minute": 55,
+          "end_minute": 75,
+          "minutes": 20,
+          "activity": "Interpretation and competing explanations",
+          "slides": [
+            17,
+            21
+          ]
+        },
+        {
+          "start_minute": 75,
+          "end_minute": 100,
           "minutes": 25,
-          "activity": "Worked Comparison"
+          "activity": "A Reminder About a Fee Already Paid",
+          "slides": [
+            22,
+            26
+          ]
         },
         {
-          "start_minute": 70,
-          "end_minute": 80,
+          "start_minute": 100,
+          "end_minute": 110,
           "minutes": 10,
-          "activity": "Break"
+          "activity": "Break",
+          "slides": [
+            27,
+            27
+          ]
         },
         {
-          "start_minute": 80,
-          "end_minute": 125,
-          "minutes": 45,
-          "activity": "Python Exercise"
-        },
-        {
-          "start_minute": 125,
+          "start_minute": 110,
           "end_minute": 140,
-          "minutes": 15,
-          "activity": "Clustering Optimization and Final Labels"
+          "minutes": 30,
+          "activity": "Application and substantive consequences",
+          "slides": [
+            28,
+            36
+          ]
         },
         {
           "start_minute": 140,
-          "end_minute": 155,
-          "minutes": 15,
-          "activity": "Retention Definitions and Interpretation"
-        },
-        {
-          "start_minute": 155,
-          "end_minute": 165,
-          "minutes": 10,
-          "activity": "Geographic Usage Groups and Service Evidence"
-        },
-        {
-          "start_minute": 165,
           "end_minute": 170,
-          "minutes": 5,
-          "activity": "Ethics and Decision Discussion"
+          "minutes": 30,
+          "activity": "Justification, challenge, and decision",
+          "slides": [
+            37,
+            45
+          ]
         }
       ],
       "date": "2027-02-24",
       "digital_usage_minutes": 10,
-      "heterogeneity_coverage": "Select the account comparison and conditional update within minutes 45–70; complete reanalysis is optional practice."
+      "heterogeneity_coverage": "Select the account comparison and conditional update within minutes 45–70; complete reanalysis is optional practice.",
+      "midpoint_activity": {
+        "title": "A Reminder About a Fee Already Paid",
+        "start_minute": 75,
+        "end_minute": 100,
+        "first_slide": 22,
+        "last_slide": 26,
+        "duration_minutes": 25,
+        "worksheet": "activities/S06.md"
+      }
     },
     {
       "session": 7,
       "title": "Text, Social Media, and Networks",
       "modules": "M5",
       "duration_minutes": 170,
-      "type": "instruction and applied work",
-      "slides": 50,
+      "type": "conceptual instruction and applied discussion",
+      "slides": 45,
       "companion": "S07_Text_Social_Media_and_Networks.md",
       "pdf": "S07_Text_Social_Media_and_Networks.pdf",
-      "python_activity": "Assess pricing-source support and reproduce the four-zone compression calculation; compare original and compressed access. Trace retrieved text to the qualitative comparison matrix; full source collection is optional practice.",
-      "application": "Compare pricing evidence, anchor sensitivity, and network interpretation. Retain original origins, group sizes, and access denominators when compressing a graph. Compare replacement text coordinates and recorded-category targets within the existing mHealth discussion. Utility cost recovery, qualitative negative cases, and household reasons. Use credible qualitative mechanisms to justify proportionate inquiry. Distinguish retention from user benefit and defend a feasible stopping alternative. Separate source passages, coding, and household-cost inferences.",
+      "python_activity": "The linked notes and example folders provide complete Python for reproducing the session comparisons.",
+      "application": "Move from a source passage to a supported interpretation. Compare label accuracy, coverage, network explanations, and utility statements about cost recovery.",
       "ethics": "Evidence for labels, review authenticity, and limits of institutional interpretation",
       "timing": [
         {
           "start_minute": 0,
-          "end_minute": 15,
-          "minutes": 15,
-          "activity": "Managerial Case"
-        },
-        {
-          "start_minute": 15,
-          "end_minute": 35,
+          "end_minute": 20,
           "minutes": 20,
-          "activity": "Text Constructs and Representations"
+          "activity": "Decision and conceptual comparison",
+          "slides": [
+            1,
+            7
+          ]
         },
         {
-          "start_minute": 35,
-          "end_minute": 45,
-          "minutes": 10,
-          "activity": "Anchors, Rating Distributions, and Persona Weights"
-        },
-        {
-          "start_minute": 45,
-          "end_minute": 70,
-          "minutes": 25,
-          "activity": "Earnings-Call Exposure, Meaning, and Qualitative Evidence"
-        },
-        {
-          "start_minute": 70,
-          "end_minute": 80,
-          "minutes": 10,
-          "activity": "Break"
-        },
-        {
-          "start_minute": 80,
-          "end_minute": 115,
+          "start_minute": 20,
+          "end_minute": 55,
           "minutes": 35,
-          "activity": "Earnings-Call Python and Construct Checks"
+          "activity": "Mechanism and evidence",
+          "slides": [
+            8,
+            16
+          ]
         },
         {
-          "start_minute": 115,
-          "end_minute": 125,
+          "start_minute": 55,
+          "end_minute": 75,
+          "minutes": 20,
+          "activity": "Interpretation and competing explanations",
+          "slides": [
+            17,
+            21
+          ]
+        },
+        {
+          "start_minute": 75,
+          "end_minute": 100,
+          "minutes": 25,
+          "activity": "What Does a Utility Statement Establish?",
+          "slides": [
+            22,
+            26
+          ]
+        },
+        {
+          "start_minute": 100,
+          "end_minute": 110,
           "minutes": 10,
-          "activity": "Network Compression and Original Access"
+          "activity": "Break",
+          "slides": [
+            27,
+            27
+          ]
         },
         {
-          "start_minute": 125,
+          "start_minute": 110,
           "end_minute": 140,
-          "minutes": 15,
-          "activity": "mHealth Text Applications"
+          "minutes": 30,
+          "activity": "Application and substantive consequences",
+          "slides": [
+            28,
+            36
+          ]
         },
         {
           "start_minute": 140,
-          "end_minute": 155,
-          "minutes": 15,
-          "activity": "Retail Alternatives and Network Access"
-        },
-        {
-          "start_minute": 155,
           "end_minute": 170,
-          "minutes": 15,
-          "activity": "Ethics and Decision Discussion"
+          "minutes": 30,
+          "activity": "Justification, challenge, and decision",
+          "slides": [
+            37,
+            45
+          ]
         }
       ],
       "date": "2027-03-03",
@@ -547,6 +707,15 @@
         "selection": "Select one engagement case within 155–170; extended source assessment is optional practice.",
         "resources": "01_Resources/49_Online_Engagement_and_Agency/README.md",
         "practice": "07_Labs/Conflicts_of_Interest/README.md"
+      },
+      "midpoint_activity": {
+        "title": "What Does a Utility Statement Establish?",
+        "start_minute": 75,
+        "end_minute": 100,
+        "first_slide": 22,
+        "last_slide": 26,
+        "duration_minutes": 25,
+        "worksheet": "activities/S07.md"
       }
     },
     {
@@ -554,107 +723,178 @@
       "title": "Project Evidence and Midterm Presentations",
       "modules": "M1-M5",
       "duration_minutes": 170,
-      "type": "provisional presentation meeting",
-      "slides": 11,
+      "type": "evidence and presentation workshop; presentation requirements pending",
+      "slides": 45,
       "companion": "S08_Project_Evidence_and_Midterm_Presentations.md",
       "pdf": "S08_Project_Evidence_and_Midterm_Presentations.pdf",
-      "python_activity": "Presentation blocks and evidence-based discussion; no new graded requirement is introduced.",
-      "application": "Critique an mHealth paid-plan scenario and identify the next useful evidence.",
+      "python_activity": "The linked notes and example folders provide complete Python for reproducing the session comparisons.",
+      "application": "Defend a recommendation through its data, comparison, assumptions, and consequences. Use peer objections to identify which premise needs revision.",
       "ethics": "Evidence scope and customer consequences",
       "timing": [
         {
           "start_minute": 0,
-          "end_minute": 15,
-          "minutes": 15,
-          "activity": "Evidence Clinic"
+          "end_minute": 20,
+          "minutes": 20,
+          "activity": "Decision and conceptual comparison",
+          "slides": [
+            1,
+            7
+          ]
         },
         {
-          "start_minute": 15,
+          "start_minute": 20,
+          "end_minute": 55,
+          "minutes": 35,
+          "activity": "Mechanism and evidence",
+          "slides": [
+            8,
+            16
+          ]
+        },
+        {
+          "start_minute": 55,
           "end_minute": 75,
-          "minutes": 60,
-          "activity": "Presentation Discussion"
+          "minutes": 20,
+          "activity": "Interpretation and competing explanations",
+          "slides": [
+            17,
+            21
+          ]
         },
         {
           "start_minute": 75,
-          "end_minute": 85,
-          "minutes": 10,
-          "activity": "Break"
-        },
-        {
-          "start_minute": 85,
-          "end_minute": 145,
-          "minutes": 60,
-          "activity": "Presentation Discussion"
-        },
-        {
-          "start_minute": 145,
-          "end_minute": 170,
+          "end_minute": 100,
           "minutes": 25,
-          "activity": "Synthesis and Customer Consequences"
+          "activity": "A Recommendation Under Peer Scrutiny",
+          "slides": [
+            22,
+            26
+          ]
+        },
+        {
+          "start_minute": 100,
+          "end_minute": 110,
+          "minutes": 10,
+          "activity": "Break",
+          "slides": [
+            27,
+            27
+          ]
+        },
+        {
+          "start_minute": 110,
+          "end_minute": 140,
+          "minutes": 30,
+          "activity": "Application and substantive consequences",
+          "slides": [
+            28,
+            36
+          ]
+        },
+        {
+          "start_minute": 140,
+          "end_minute": 170,
+          "minutes": 30,
+          "activity": "Justification, challenge, and decision",
+          "slides": [
+            37,
+            45
+          ]
         }
       ],
-      "date": "2027-03-10"
+      "date": "2027-03-10",
+      "midpoint_activity": {
+        "title": "A Recommendation Under Peer Scrutiny",
+        "start_minute": 75,
+        "end_minute": 100,
+        "first_slide": 22,
+        "last_slide": 26,
+        "duration_minutes": 25,
+        "worksheet": "activities/S08.md"
+      }
     },
     {
       "session": 9,
       "title": "Experiments and Incremental Value",
       "modules": "M6",
       "duration_minutes": 170,
-      "type": "instruction and applied work",
-      "slides": 50,
+      "type": "conceptual instruction and applied discussion",
+      "slides": 45,
       "companion": "S09_Experiments_and_Incremental_Value.md",
       "pdf": "S09_Experiments_and_Incremental_Value.pdf",
-      "python_activity": "Reproduce experiment calculations and specify purchase, return, and cancellation outcomes. Compare customer-row and store-mean tests under a known zero effect. Calculate prompt effects on additive and proportional-failure scales. Compare naive and population-weighted pricing contrasts under unequal exposure. Compare exact normal error probabilities and expected loss under two opposing cost specifications.",
-      "application": "Compare fixed and adaptive research designs, treatment effects, AI-generated proposals, and customer outcomes. Interpret the information-by-feedback interaction at a fixed model version. Store assignment, shared shocks, false positives, and Monte Carlo uncertainty. A workflow comparison changes the opportunity to execute, revise, and verify. Statistical detection versus profit, table-based power, and unsupported mechanism interpretations. Inverse power (Andrews, 1989), specified harmful alternatives, and the information required before interpreting nonrejection as reassurance. Compare observationally equivalent price models and specify the randomized cells that distinguish them. Compare Type I and Type II errors under explicit, asymmetric loss specifications.",
+      "python_activity": "The linked notes and example folders provide complete Python for reproducing the session comparisons.",
+      "application": "Define assignment and incremental contribution, then compare uncertainty with effects that would matter. Distinguish weak detection from justified reassurance.",
       "ethics": "Defensible treatment designs and informed customer choice; meaningful harms left unresolved by a weak test. Compare the individual reasons for accepting experimental risk.",
       "timing": [
         {
           "start_minute": 0,
-          "end_minute": 15,
-          "minutes": 15,
-          "activity": "Managerial Case"
-        },
-        {
-          "start_minute": 15,
-          "end_minute": 45,
-          "minutes": 30,
-          "activity": "Concepts and Mechanisms"
-        },
-        {
-          "start_minute": 45,
-          "end_minute": 70,
-          "minutes": 25,
-          "activity": "Worked Comparison, Workflow Contrasts, and Outcome Scales"
-        },
-        {
-          "start_minute": 70,
-          "end_minute": 80,
-          "minutes": 10,
-          "activity": "Break"
-        },
-        {
-          "start_minute": 80,
-          "end_minute": 125,
-          "minutes": 45,
-          "activity": "Python Exercise and Store Assignment"
-        },
-        {
-          "start_minute": 125,
-          "end_minute": 135,
-          "minutes": 10,
-          "activity": "Fixed and Adaptive Research Designs"
-        },
-        {
-          "start_minute": 135,
-          "end_minute": 155,
+          "end_minute": 20,
           "minutes": 20,
-          "activity": "Treatment Effects and Customer Outcomes"
+          "activity": "Decision and conceptual comparison",
+          "slides": [
+            1,
+            7
+          ]
         },
         {
-          "start_minute": 155,
+          "start_minute": 20,
+          "end_minute": 55,
+          "minutes": 35,
+          "activity": "Mechanism and evidence",
+          "slides": [
+            8,
+            16
+          ]
+        },
+        {
+          "start_minute": 55,
+          "end_minute": 75,
+          "minutes": 20,
+          "activity": "Interpretation and competing explanations",
+          "slides": [
+            17,
+            21
+          ]
+        },
+        {
+          "start_minute": 75,
+          "end_minute": 100,
+          "minutes": 25,
+          "activity": "An Experiment That Can Answer the Decision",
+          "slides": [
+            22,
+            26
+          ]
+        },
+        {
+          "start_minute": 100,
+          "end_minute": 110,
+          "minutes": 10,
+          "activity": "Break",
+          "slides": [
+            27,
+            27
+          ]
+        },
+        {
+          "start_minute": 110,
+          "end_minute": 140,
+          "minutes": 30,
+          "activity": "Application and substantive consequences",
+          "slides": [
+            28,
+            36
+          ]
+        },
+        {
+          "start_minute": 140,
           "end_minute": 170,
-          "minutes": 15,
-          "activity": "Identification, Symmetric Scrutiny, and Decision Discussion"
+          "minutes": 30,
+          "activity": "Justification, challenge, and decision",
+          "slides": [
+            37,
+            45
+          ]
         }
       ],
       "date": "2027-03-24",
@@ -672,6 +912,15 @@
         ],
         "resources": "../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md",
         "selection": "Select the null-region figure and price comparison within existing discussion; complete coding and source review are optional ungraded practice."
+      },
+      "midpoint_activity": {
+        "title": "An Experiment That Can Answer the Decision",
+        "start_minute": 75,
+        "end_minute": 100,
+        "first_slide": 22,
+        "last_slide": 26,
+        "duration_minutes": 25,
+        "worksheet": "activities/S09.md"
       }
     },
     {
@@ -679,158 +928,181 @@
       "title": "Causal Comparisons and Policy Evaluation",
       "modules": "M6",
       "duration_minutes": 170,
-      "type": "instruction and applied work",
-      "slides": 35,
+      "type": "conceptual instruction and applied discussion",
+      "slides": 45,
       "companion": "S10_Causal_Comparisons_and_Policy_Evaluation.md",
       "pdf": "S10_Causal_Comparisons_and_Policy_Evaluation.pdf",
-      "python_activity": "Compute policy values and diagnose a deliberately unsupported recommendation action.",
-      "application": "Compare policy values and discount support; select the staggered-adoption comparison for power, target weights, and evidence for inquiry. Connect phantom-project exposure to household records and counterfactuals.",
+      "python_activity": "The linked notes and example folders provide complete Python for reproducing the session comparisons.",
+      "application": "Match the comparison group to treatment exposure and the target effect. Assess staggered timing, failed projects, power, and grounds for further investigation.",
       "ethics": "Treatment paths, comparison populations, and selection",
       "timing": [
         {
           "start_minute": 0,
-          "end_minute": 15,
-          "minutes": 15,
-          "activity": "Managerial Case"
-        },
-        {
-          "start_minute": 15,
-          "end_minute": 45,
-          "minutes": 30,
-          "activity": "Concepts and Mechanisms"
-        },
-        {
-          "start_minute": 45,
-          "end_minute": 70,
-          "minutes": 25,
-          "activity": "Worked Comparison"
-        },
-        {
-          "start_minute": 70,
-          "end_minute": 80,
-          "minutes": 10,
-          "activity": "Break"
-        },
-        {
-          "start_minute": 80,
-          "end_minute": 125,
-          "minutes": 45,
-          "activity": "Python Exercise"
-        },
-        {
-          "start_minute": 125,
-          "end_minute": 145,
+          "end_minute": 20,
           "minutes": 20,
-          "activity": "Discount Response and Uncertainty"
+          "activity": "Decision and conceptual comparison",
+          "slides": [
+            1,
+            7
+          ]
         },
         {
-          "start_minute": 145,
-          "end_minute": 155,
+          "start_minute": 20,
+          "end_minute": 55,
+          "minutes": 35,
+          "activity": "Mechanism and evidence",
+          "slides": [
+            8,
+            16
+          ]
+        },
+        {
+          "start_minute": 55,
+          "end_minute": 75,
+          "minutes": 20,
+          "activity": "Interpretation and competing explanations",
+          "slides": [
+            17,
+            21
+          ]
+        },
+        {
+          "start_minute": 75,
+          "end_minute": 100,
+          "minutes": 25,
+          "activity": "A Control Group Exposed Before Opening",
+          "slides": [
+            22,
+            26
+          ]
+        },
+        {
+          "start_minute": 100,
+          "end_minute": 110,
           "minutes": 10,
-          "activity": "Phantom Projects, Comparison Windows, and Donor Exposure"
+          "activity": "Break",
+          "slides": [
+            27,
+            27
+          ]
         },
         {
-          "start_minute": 155,
+          "start_minute": 110,
+          "end_minute": 140,
+          "minutes": 30,
+          "activity": "Application and substantive consequences",
+          "slides": [
+            28,
+            36
+          ]
+        },
+        {
+          "start_minute": 140,
           "end_minute": 170,
-          "minutes": 15,
-          "activity": "Household Cost Evidence, Access, and Counterfactuals"
+          "minutes": 30,
+          "activity": "Justification, challenge, and decision",
+          "slides": [
+            37,
+            45
+          ]
         }
       ],
       "date": "2027-03-31",
       "bad_controls_practice": "../07_Labs/Bad_Controls/README.md",
       "evidence_standards_coverage": "Use five minutes within 155–170 for the evidence needed for records, protection, and remedy.",
-      "identification_coverage": "Select the power comparison within existing worked-example time and the inquiry argument within the existing decision discussion. Extended calculations and source review are optional practice."
+      "identification_coverage": "Select the power comparison within existing worked-example time and the inquiry argument within the existing decision discussion. Extended calculations and source review are optional practice.",
+      "midpoint_activity": {
+        "title": "A Control Group Exposed Before Opening",
+        "start_minute": 75,
+        "end_minute": 100,
+        "first_slide": 22,
+        "last_slide": 26,
+        "duration_minutes": 25,
+        "worksheet": "activities/S10.md"
+      }
     },
     {
       "session": 11,
       "title": "Prediction, Validation, and Marketing Actions",
       "modules": "M7",
       "duration_minutes": 170,
-      "type": "instruction and applied work",
-      "slides": 62,
+      "type": "conceptual instruction and applied discussion",
+      "slides": 45,
       "companion": "S11_Prediction_Validation_and_Marketing_Actions.md",
       "pdf": "S11_Prediction_Validation_and_Marketing_Actions.pdf",
-      "python_activity": "Construct demand intervals and complaint-label sets, then evaluate omitted auxiliary bias separately from sampling variance. Hand-check reconstruction, coordinate alignment, and review decisions; full representation programs are optional practice. Evaluate constructed mHealth errors with total-only and per-user checks.",
-      "application": "Use twenty minutes for anomaly diagnosis and ten minutes for forecast and grader comparisons. Trace graph-label use within the validation block and preserve every evaluation denominator. Separate total reconstruction, component errors, feature interpretation, and routing outcomes. Assess customer-level outputs, actions, and the checker using a fixed logging task. Compare word and character representations on unseen mHealth descriptions, keeping geometry and classifier outcomes separate. Checker validity depends on the required population, fields, and numerical target. Separate predicted engagement from a defensible objective and stopping requirement. Evaluate prediction thresholds through customer error costs and reasons. Compare eight constructed claims under record and quantity checks.",
+      "python_activity": "The linked notes and example folders provide complete Python for reproducing the session comparisons.",
+      "application": "Evaluate forecasts on the intended deployment population. Connect ranking, calibration, uncertainty, and computational choices to consequential decisions.",
       "ethics": "Evidence for diagnoses, meaningful customer choice, review access, and consequences of incorrect routing",
       "timing": [
         {
           "start_minute": 0,
-          "end_minute": 15,
-          "minutes": 15,
-          "activity": "Managerial Case"
-        },
-        {
-          "start_minute": 15,
-          "end_minute": 25,
-          "minutes": 10,
-          "activity": "Validation and Regularization"
-        },
-        {
-          "start_minute": 25,
-          "end_minute": 30,
-          "minutes": 5,
-          "activity": "Graph Labels and Permitted Information"
-        },
-        {
-          "start_minute": 30,
-          "end_minute": 45,
-          "minutes": 15,
-          "activity": "Training Mixtures and Conditional Evaluation"
-        },
-        {
-          "start_minute": 45,
-          "end_minute": 60,
-          "minutes": 15,
-          "activity": "Prediction and Decision Comparisons"
-        },
-        {
-          "start_minute": 60,
-          "end_minute": 70,
-          "minutes": 10,
-          "activity": "Inference Efficiency and Customer Resolution"
-        },
-        {
-          "start_minute": 70,
-          "end_minute": 80,
-          "minutes": 10,
-          "activity": "Break"
-        },
-        {
-          "start_minute": 80,
-          "end_minute": 100,
+          "end_minute": 20,
           "minutes": 20,
-          "activity": "Demand Intervals and Complaint Routing"
+          "activity": "Decision and conceptual comparison",
+          "slides": [
+            1,
+            7
+          ]
+        },
+        {
+          "start_minute": 20,
+          "end_minute": 55,
+          "minutes": 35,
+          "activity": "Mechanism and evidence",
+          "slides": [
+            8,
+            16
+          ]
+        },
+        {
+          "start_minute": 55,
+          "end_minute": 75,
+          "minutes": 20,
+          "activity": "Interpretation and competing explanations",
+          "slides": [
+            17,
+            21
+          ]
+        },
+        {
+          "start_minute": 75,
+          "end_minute": 100,
+          "minutes": 25,
+          "activity": "A Forecast Threshold and the People It Misses",
+          "slides": [
+            22,
+            26
+          ]
         },
         {
           "start_minute": 100,
-          "end_minute": 115,
-          "minutes": 15,
-          "activity": "Reconstruction, Alignment, and Representation Evaluation"
-        },
-        {
-          "start_minute": 115,
-          "end_minute": 125,
+          "end_minute": 110,
           "minutes": 10,
-          "activity": "Omitted Auxiliary Bias"
+          "activity": "Break",
+          "slides": [
+            27,
+            27
+          ]
         },
         {
-          "start_minute": 125,
-          "end_minute": 145,
-          "minutes": 20,
-          "activity": "Anomaly Diagnosis"
+          "start_minute": 110,
+          "end_minute": 140,
+          "minutes": 30,
+          "activity": "Application and substantive consequences",
+          "slides": [
+            28,
+            36
+          ]
         },
         {
-          "start_minute": 145,
-          "end_minute": 155,
-          "minutes": 10,
-          "activity": "Workflow Outputs and Constructed Checker Tests"
-        },
-        {
-          "start_minute": 155,
+          "start_minute": 140,
           "end_minute": 170,
-          "minutes": 15,
-          "activity": "Ethics and Decision Discussion"
+          "minutes": 30,
+          "activity": "Justification, challenge, and decision",
+          "slides": [
+            37,
+            45
+          ]
         }
       ],
       "date": "2027-04-07",
@@ -840,233 +1112,290 @@
       "representation_evaluation_minutes": 15,
       "agent_workflow_minutes": 10,
       "econometric_coding_coverage": "Integrated within existing workflow or inference discussion; longer lab optional",
-      "evidence_standards_coverage": "Use five minutes of prediction discussion for customer error costs and calibrated thresholds."
+      "evidence_standards_coverage": "Use five minutes of prediction discussion for customer error costs and calibrated thresholds.",
+      "midpoint_activity": {
+        "title": "A Forecast Threshold and the People It Misses",
+        "start_minute": 75,
+        "end_minute": 100,
+        "first_slide": 22,
+        "last_slide": 26,
+        "duration_minutes": 25,
+        "worksheet": "activities/S11.md"
+      }
     },
     {
       "session": 12,
       "title": "Recommendation Systems and Customer Goals",
       "modules": "M7",
       "duration_minutes": 170,
-      "type": "instruction and applied work",
-      "slides": 18,
+      "type": "conceptual instruction and applied discussion",
+      "slides": 45,
       "companion": "S12_Recommendation_Systems_and_Customer_Goals.md",
       "pdf": "S12_Recommendation_Systems_and_Customer_Goals.pdf",
-      "python_activity": "Compare ranking objectives using the same candidates and observed outcome definitions.",
-      "application": "Separate experimentally measured behavior from model-dependent consumer welfare.",
+      "python_activity": "The linked notes and example folders provide complete Python for reproducing the session comparisons.",
+      "application": "Examine candidate eligibility, ranking, exposure, and customer goals. Assess whether an explanation accurately describes the rule that produced the recommendation.",
       "ethics": "Customer control, privacy, and the objective of personalization",
       "timing": [
         {
           "start_minute": 0,
-          "end_minute": 15,
-          "minutes": 15,
-          "activity": "Managerial Case"
+          "end_minute": 20,
+          "minutes": 20,
+          "activity": "Decision and conceptual comparison",
+          "slides": [
+            1,
+            7
+          ]
         },
         {
-          "start_minute": 15,
-          "end_minute": 45,
-          "minutes": 30,
-          "activity": "Concepts and Mechanisms"
+          "start_minute": 20,
+          "end_minute": 55,
+          "minutes": 35,
+          "activity": "Mechanism and evidence",
+          "slides": [
+            8,
+            16
+          ]
         },
         {
-          "start_minute": 45,
-          "end_minute": 70,
+          "start_minute": 55,
+          "end_minute": 75,
+          "minutes": 20,
+          "activity": "Interpretation and competing explanations",
+          "slides": [
+            17,
+            21
+          ]
+        },
+        {
+          "start_minute": 75,
+          "end_minute": 100,
           "minutes": 25,
-          "activity": "Worked Comparison"
+          "activity": "A Recommendation with a Customer-Owned Goal",
+          "slides": [
+            22,
+            26
+          ]
         },
         {
-          "start_minute": 70,
-          "end_minute": 80,
+          "start_minute": 100,
+          "end_minute": 110,
           "minutes": 10,
-          "activity": "Break"
+          "activity": "Break",
+          "slides": [
+            27,
+            27
+          ]
         },
         {
-          "start_minute": 80,
-          "end_minute": 125,
-          "minutes": 45,
-          "activity": "Python Exercise"
-        },
-        {
-          "start_minute": 125,
-          "end_minute": 155,
+          "start_minute": 110,
+          "end_minute": 140,
           "minutes": 30,
-          "activity": "Application and Interpretation"
+          "activity": "Application and substantive consequences",
+          "slides": [
+            28,
+            36
+          ]
         },
         {
-          "start_minute": 155,
+          "start_minute": 140,
           "end_minute": 170,
-          "minutes": 15,
-          "activity": "Ethics and Decision Discussion"
+          "minutes": 30,
+          "activity": "Justification, challenge, and decision",
+          "slides": [
+            37,
+            45
+          ]
         }
       ],
-      "date": "2027-04-14"
+      "date": "2027-04-14",
+      "midpoint_activity": {
+        "title": "A Recommendation with a Customer-Owned Goal",
+        "start_minute": 75,
+        "end_minute": 100,
+        "first_slide": 22,
+        "last_slide": 26,
+        "duration_minutes": 25,
+        "worksheet": "activities/S12.md"
+      }
     },
     {
       "session": 13,
       "title": "Adaptive Recommendations and Marketing Budgets",
       "modules": "M8",
       "duration_minutes": 170,
-      "type": "instruction and applied work",
-      "slides": 23,
+      "type": "conceptual instruction and applied discussion",
+      "slides": 45,
       "companion": "S13_Adaptive_Recommendations_and_Marketing_Budgets.md",
       "pdf": "S13_Adaptive_Recommendations_and_Marketing_Budgets.pdf",
-      "python_activity": "Compare list objectives and solve a budget allocation with an independent grid check.",
-      "application": "Compare known-function decision objectives within the existing application block, alongside feedback and forecast interpretation. Evaluate service restoration under profit and population access. Match evidence and procedural safeguards to investigation, protection, or remedy.",
+      "python_activity": "The linked notes and example folders provide complete Python for reproducing the session comparisons.",
+      "application": "Compare marginal returns under a shared budget and examine recommendation feedback. Justify the objective, safeguards, and conditions for revision.",
       "ethics": "Attention, adaptive feedback, and platform incentives",
       "timing": [
         {
           "start_minute": 0,
-          "end_minute": 15,
-          "minutes": 15,
-          "activity": "Managerial Case"
+          "end_minute": 20,
+          "minutes": 20,
+          "activity": "Decision and conceptual comparison",
+          "slides": [
+            1,
+            7
+          ]
         },
         {
-          "start_minute": 15,
-          "end_minute": 45,
-          "minutes": 30,
-          "activity": "Concepts and Mechanisms"
+          "start_minute": 20,
+          "end_minute": 55,
+          "minutes": 35,
+          "activity": "Mechanism and evidence",
+          "slides": [
+            8,
+            16
+          ]
         },
         {
-          "start_minute": 45,
-          "end_minute": 70,
+          "start_minute": 55,
+          "end_minute": 75,
+          "minutes": 20,
+          "activity": "Interpretation and competing explanations",
+          "slides": [
+            17,
+            21
+          ]
+        },
+        {
+          "start_minute": 75,
+          "end_minute": 100,
           "minutes": 25,
-          "activity": "Worked Comparison"
+          "activity": "A Budget with Competing Claims",
+          "slides": [
+            22,
+            26
+          ]
         },
         {
-          "start_minute": 70,
-          "end_minute": 80,
+          "start_minute": 100,
+          "end_minute": 110,
           "minutes": 10,
-          "activity": "Break"
+          "activity": "Break",
+          "slides": [
+            27,
+            27
+          ]
         },
         {
-          "start_minute": 80,
-          "end_minute": 125,
-          "minutes": 45,
-          "activity": "Python Exercise"
-        },
-        {
-          "start_minute": 125,
-          "end_minute": 135,
-          "minutes": 10,
-          "activity": "Service Restoration and Customer Access"
-        },
-        {
-          "start_minute": 135,
+          "start_minute": 110,
           "end_minute": 140,
-          "minutes": 5,
-          "activity": "Feedback and Forecast Interpretation"
+          "minutes": 30,
+          "activity": "Application and substantive consequences",
+          "slides": [
+            28,
+            36
+          ]
         },
         {
           "start_minute": 140,
-          "end_minute": 155,
-          "minutes": 15,
-          "activity": "Discount Objectives and Customer Outcomes"
-        },
-        {
-          "start_minute": 155,
           "end_minute": 170,
-          "minutes": 15,
-          "activity": "Ethics and Decision Discussion"
+          "minutes": 30,
+          "activity": "Justification, challenge, and decision",
+          "slides": [
+            37,
+            45
+          ]
         }
       ],
       "date": "2027-04-21",
-      "evidence_standards_coverage": "Use five minutes of policy discussion for investigation, protection, and remedy."
+      "evidence_standards_coverage": "Use five minutes of policy discussion for investigation, protection, and remedy.",
+      "midpoint_activity": {
+        "title": "A Budget with Competing Claims",
+        "start_minute": 75,
+        "end_minute": 100,
+        "first_slide": 22,
+        "last_slide": 26,
+        "duration_minutes": 25,
+        "worksheet": "activities/S13.md"
+      }
     },
     {
       "session": 14,
       "title": "Generative AI, Consumer Choice, and Regulation",
       "modules": "M8, M9",
       "duration_minutes": 170,
-      "type": "instruction and applied work",
-      "slides": 147,
+      "type": "conceptual instruction and applied discussion",
+      "slides": 45,
       "companion": "S14_Generative_AI_Consumer_Choice_and_Regulation.md",
       "pdf": "S14_Generative_AI_Consumer_Choice_and_Regulation.pdf",
-      "python_activity": "Compare synthetic pricing objectives and signal accuracy, then evaluate customer incidence and renewal. Use the optional Digital Usage lab for the complete geographic analysis. Explain the scope of a joint advertising test and the further evidence needed for welfare. Calculate the hypothetical break-even loss for additional review.",
-      "application": "Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy.",
+      "python_activity": "The linked notes and example folders provide complete Python for reproducing the session comparisons.",
+      "application": "Reconstruct factual and normative premises, compare individual burdens, and assess reasonable rejection. Apply the argument to public reassurance, pricing, and research access.",
       "ethics": "Kantian and Confucian conduct; Scanlonian reasons and reasonable rejection; stakeholder standing, public voice, and truthful claims. Pricing authority, antitrust evidence, and access to critical replication. Measurement quality, worthy objectives, and reasonableness across pricing and data-center claims. Whether research under an NDA ought to exist, separating conduct, publication, and public reliance. Responsibility for source evidence and correction; personal burdens and residual profit.",
       "timing": [
         {
           "start_minute": 0,
           "end_minute": 20,
           "minutes": 20,
-          "activity": "Demand, Workflow Cost, and Undetected Decision Errors"
+          "activity": "Decision and conceptual comparison",
+          "slides": [
+            1,
+            7
+          ]
         },
         {
           "start_minute": 20,
-          "end_minute": 25,
-          "minutes": 5,
-          "activity": "Recommendation Review and Export"
+          "end_minute": 55,
+          "minutes": 35,
+          "activity": "Mechanism and evidence",
+          "slides": [
+            8,
+            16
+          ]
         },
         {
-          "start_minute": 25,
-          "end_minute": 50,
-          "minutes": 25,
-          "activity": "AI-Assisted Experiments"
+          "start_minute": 55,
+          "end_minute": 75,
+          "minutes": 20,
+          "activity": "Interpretation and competing explanations",
+          "slides": [
+            17,
+            21
+          ]
         },
         {
-          "start_minute": 50,
-          "end_minute": 60,
-          "minutes": 10,
-          "activity": "Personalized Pricing, Welfare Identification, and Benchmarks"
-        },
-        {
-          "start_minute": 60,
-          "end_minute": 70,
-          "minutes": 10,
-          "activity": "Wendy's Pricing Case and Evidence"
-        },
-        {
-          "start_minute": 70,
-          "end_minute": 80,
-          "minutes": 10,
-          "activity": "Break"
-        },
-        {
-          "start_minute": 80,
-          "end_minute": 90,
-          "minutes": 10,
-          "activity": "Kantian, Confucian, and Scanlonian Evaluation"
-        },
-        {
-          "start_minute": 90,
-          "end_minute": 95,
-          "minutes": 5,
-          "activity": "Premises for Proportionate Protection Under Uncertainty"
-        },
-        {
-          "start_minute": 95,
+          "start_minute": 75,
           "end_minute": 100,
-          "minutes": 5,
-          "activity": "Evidence, Artifacts, and Research Agreements"
+          "minutes": 25,
+          "activity": "A Scanlonian Assessment of an Article",
+          "slides": [
+            22,
+            26
+          ]
         },
         {
           "start_minute": 100,
           "end_minute": 110,
           "minutes": 10,
-          "activity": "Reasonable Objections and the Decision to Proceed"
+          "activity": "Break",
+          "slides": [
+            27,
+            27
+          ]
         },
         {
           "start_minute": 110,
-          "end_minute": 130,
-          "minutes": 20,
-          "activity": "Pricing, Renewal, and Reproducible Calculation"
+          "end_minute": 140,
+          "minutes": 30,
+          "activity": "Application and substantive consequences",
+          "slides": [
+            28,
+            36
+          ]
         },
         {
-          "start_minute": 130,
-          "end_minute": 155,
-          "minutes": 25,
-          "activity": "Pricing Policy, Cancellation, and Environmental Claims"
-        },
-        {
-          "start_minute": 155,
-          "end_minute": 165,
-          "minutes": 10,
-          "activity": "Digital Channels and Meaningful Customer Choice"
-        },
-        {
-          "start_minute": 165,
+          "start_minute": 140,
           "end_minute": 170,
-          "minutes": 5,
-          "activity": "Revised Conclusion and Conditions for Revision"
+          "minutes": 30,
+          "activity": "Justification, challenge, and decision",
+          "slides": [
+            37,
+            45
+          ]
         }
       ],
       "date": "2027-04-28",
@@ -1142,53 +1471,111 @@
         "resources": "../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md",
         "selection": "Select the null-region figure and price comparison within existing discussion; complete coding and source review are optional ungraded practice."
       },
-      "identification_coverage": "Select the power comparison within existing worked-example time and the inquiry argument within the existing decision discussion. Extended calculations and source review are optional practice."
+      "identification_coverage": "Select the power comparison within existing worked-example time and the inquiry argument within the existing decision discussion. Extended calculations and source review are optional practice.",
+      "midpoint_activity": {
+        "title": "A Scanlonian Assessment of an Article",
+        "start_minute": 75,
+        "end_minute": 100,
+        "first_slide": 22,
+        "last_slide": 26,
+        "duration_minutes": 25,
+        "worksheet": "activities/S14.md"
+      }
     },
     {
       "session": 15,
       "title": "Integrated Decisions and Final Presentations",
       "modules": "M1-M8",
       "duration_minutes": 170,
-      "type": "provisional presentation meeting",
-      "slides": 10,
+      "type": "evidence and presentation workshop; presentation requirements pending",
+      "slides": 45,
       "companion": "S15_Integrated_Decisions_and_Final_Presentations.md",
       "pdf": "S15_Integrated_Decisions_and_Final_Presentations.pdf",
-      "python_activity": "Presentation blocks with evidence, reproducibility, and customer-outcome discussion.",
-      "application": "Compare recommendations using decision thresholds and identify the next useful test.",
+      "python_activity": "The linked notes and example folders provide complete Python for reproducing the session comparisons.",
+      "application": "Defend an integrated marketing decision to affected people. State the evidence, strongest objection, feasible alternative, and conditions for continuing or revising the action.",
       "ethics": "Integrated customer outcomes and regulatory scope",
       "timing": [
         {
           "start_minute": 0,
-          "end_minute": 15,
-          "minutes": 15,
-          "activity": "Evidence Clinic"
+          "end_minute": 20,
+          "minutes": 20,
+          "activity": "Decision and conceptual comparison",
+          "slides": [
+            1,
+            7
+          ]
         },
         {
-          "start_minute": 15,
+          "start_minute": 20,
+          "end_minute": 55,
+          "minutes": 35,
+          "activity": "Mechanism and evidence",
+          "slides": [
+            8,
+            16
+          ]
+        },
+        {
+          "start_minute": 55,
           "end_minute": 75,
-          "minutes": 60,
-          "activity": "Presentation Discussion"
+          "minutes": 20,
+          "activity": "Interpretation and competing explanations",
+          "slides": [
+            17,
+            21
+          ]
         },
         {
           "start_minute": 75,
-          "end_minute": 85,
-          "minutes": 10,
-          "activity": "Break"
-        },
-        {
-          "start_minute": 85,
-          "end_minute": 145,
-          "minutes": 60,
-          "activity": "Presentation Discussion"
-        },
-        {
-          "start_minute": 145,
-          "end_minute": 170,
+          "end_minute": 100,
           "minutes": 25,
-          "activity": "Synthesis and Customer Consequences"
+          "activity": "A Decision Defended Before Its Stakeholders",
+          "slides": [
+            22,
+            26
+          ]
+        },
+        {
+          "start_minute": 100,
+          "end_minute": 110,
+          "minutes": 10,
+          "activity": "Break",
+          "slides": [
+            27,
+            27
+          ]
+        },
+        {
+          "start_minute": 110,
+          "end_minute": 140,
+          "minutes": 30,
+          "activity": "Application and substantive consequences",
+          "slides": [
+            28,
+            36
+          ]
+        },
+        {
+          "start_minute": 140,
+          "end_minute": 170,
+          "minutes": 30,
+          "activity": "Justification, challenge, and decision",
+          "slides": [
+            37,
+            45
+          ]
         }
       ],
-      "date": "2027-05-05"
+      "date": "2027-05-05",
+      "midpoint_activity": {
+        "title": "A Decision Defended Before Its Stakeholders",
+        "start_minute": 75,
+        "end_minute": 100,
+        "first_slide": 22,
+        "last_slide": 26,
+        "duration_minutes": 25,
+        "worksheet": "activities/S15.md"
+      }
     }
   ],
   "term": "Spring 2027",
@@ -1202,5 +1589,7 @@
       "date": "2027-03-17",
       "reason": "Spring break"
     }
-  ]
+  ],
+  "slides_per_meeting": 45,
+  "total_slides": 675
 }

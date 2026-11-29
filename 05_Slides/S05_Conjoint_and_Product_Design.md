@@ -8,27 +8,31 @@ Session 05. M4. 170 minutes.
 
 ## Learning Objectives
 
-- Design choice tasks and calculate probabilities, willingness to pay, and incremental demand.
-- Evaluate synthetic concept screens against independent human outcomes.
-- Allocate human and synthetic responses at a common accuracy target.
-- Assess heterogeneous demand, welfare assumptions, and competing pricing objectives.
+- Explain choice probabilities, substitution, and the outside option.
+- Connect attribute tradeoffs to willingness to pay under stated assumptions.
+- Evaluate concept screening and the allocation of human research effort.
 - Distinguish predicted acceptance, monetary welfare, and justified terms of exchange.
 
 ## Related Materials
 
-- [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
-- [Runnable small examples](../03_Data_and_Code/Lecture_Examples/session_examples.py)
-- [Ethics and regulation](../06_Lecture_Notes/ETHICS_AND_REGULATION.md)
-- [AI workflow calculations](../03_Data_and_Code/AI_Workflows/README.md)
-- [Synthetic Consumer Examples](../03_Data_and_Code/Synthetic_Consumers/README.md)
-- [Human and Synthetic Evidence](../03_Data_and_Code/Auxiliary_Data/README.md)
-- [Auxiliary Data: Optional Practice](../07_Labs/Auxiliary_Data/README.md)
-- [Pricing Information and Competition](../03_Data_and_Code/Pricing_Competition/README.md)
-- [Analytical Arguments: Python and Results](../03_Data_and_Code/Analytical_Arguments/README.md)
-- [Five-Step Argument Practice](../07_Labs/Philosophical_Arguments/README.md)
-- [Evidence Standards and Optional Practice](../07_Labs/Evidence_Standards/README.md)
-- [Chicago Price Theory and Moral Justification](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md)
-- [Prices, Budgets, and Compensation](../03_Data_and_Code/Price_Theory_and_Justification/README.md)
+- [M4. Product Preferences, Customer Segments, and Lifetime Value](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
+- [Synthetic Consumers and Product Screening](../03_Data_and_Code/Synthetic_Consumers/README.md)
+- [Human and Synthetic Evidence for Product Design](../03_Data_and_Code/Auxiliary_Data/README.md)
+- [Prices, Budgets, and Justification](../03_Data_and_Code/Price_Theory_and_Justification/README.md)
+
+[Midpoint activity: A Launch That Customers Can Decline](activities/S05.md)
+
+## Meeting Rhythm
+
+| Elapsed Minutes | Slides | Focus |
+| --- | --- | --- |
+| 0–20 | 1–7 | Decision and conceptual comparison |
+| 20–55 | 8–16 | Mechanism and evidence |
+| 55–75 | 17–21 | Interpretation and competing explanations |
+| 75–100 | 22–26 | A Launch That Customers Can Decline |
+| 100–110 | 27–27 | Break |
+| 110–140 | 28–36 | Application and substantive consequences |
+| 140–170 | 37–45 | Justification, challenge, and decision |
 
 ## Slide 1: Conjoint and Product Design
 
@@ -36,11 +40,11 @@ Marketing Analytics. By Nathan Yang.
 
 ## Slide 2: Customers Compare Product Bundles
 
-![Customers compare distinct tea, fruit, and delivery offerings in a riverside market. The scene represents choice among available product bundles.](assets/product_choices.png)
+![Customers compare bundles at several market stalls.](assets/product_choices.png)
 
-Customers compare distinct tea, fruit, and delivery offerings in a riverside market. The scene represents choice among available product bundles.
+Customers compare bundles at several market stalls.
 
-Product design changes a choice set. Sales of a new bundle can replace purchases of existing bundles or attract customers who previously chose the outside option.
+A bundle competes with other products and the option to leave without buying.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
@@ -64,7 +68,17 @@ Perfect correlation between price and quality prevents their separate interpreta
 
 Source: M4, Section 4.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 5: Utility and Price
+## Slide 5: A Forced Choice Changes the Question
+
+- A forced task asks which listed option wins.
+- A purchase decision also permits abstention.
+- Match the choice set to the intended market.
+
+Removing the outside option can make every respondent appear to demand a product. Market simulation then combines estimated tradeoffs with an unsupported category-participation rule.
+
+Source: Marketing Analytics Lecture Notes. [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
+
+## Slide 6: Utility and Price
 
 Systematic utility combines product features and price.
 
@@ -78,7 +92,7 @@ Coefficients describe tradeoffs within the specified design. Alternative-specifi
 
 Source: M4, Section 4.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 6: Logit Choice Probabilities
+## Slide 7: Logit Choice Probabilities
 
 Normalize probabilities over the alternatives available to customer $i$.
 
@@ -92,7 +106,7 @@ Probabilities sum to one within each choice set. The multinomial logit model imp
 
 Source: M4, Section 4.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 7: Willingness to Pay
+## Slide 8: Willingness to Pay
 
 Under linear price utility, equate a feature gain with a price increase.
 
@@ -106,7 +120,7 @@ A near-zero price coefficient makes the ratio unstable. WTP is conditional on th
 
 Source: M4, Section 4.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 8: Two Bundles and an Outside Option
+## Slide 9: Two Bundles and an Outside Option
 
 | Option | Quality | Price | Utility |
 | --- | --- | --- | --- |
@@ -120,7 +134,19 @@ The outside utility is normalized to zero. Prices and coefficients determine the
 
 Source: M4, Section 4.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 9: A Launch Redistributes Existing Sales
+## Slide 10: A New Product Draws from Several Alternatives
+
+New-product sales combine cannibalization, business stealing, and category expansion.
+
+**Figure description:** Three sources of a new bundle’s sales enter from existing own products, rival products, and the outside option.
+
+[Editable TikZ](figures/S05_substitution.tex)
+
+The source of new sales determines their incremental contribution. A sale moved from a high-margin own product can reduce profit even when the launch sells well. Retain the outside option and compare the entire assortment under a common population.
+
+Source: Marketing Analytics Lecture Notes, corresponding module.
+
+## Slide 11: A Launch Redistributes Existing Sales
 
 Synthetic logit model. New bundle C has A's modeled attributes.
 
@@ -132,7 +158,7 @@ The difference between C share and incremental category demand is substitution f
 
 Source: M4, Section 4.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 10: Incremental Contribution
+## Slide 12: Incremental Contribution
 
 - Attach contribution margins to each simulated purchase.
 - Compare the full product portfolio before and after launch.
@@ -142,26 +168,17 @@ Under the supplied margins of 4 dollars for A and C and 3 for B, expected contri
 
 Source: M4, Section 4.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 11: A Probability Check
+## Slide 13: The Launch Comparison Uses the Whole Assortment
 
-Calculate the synthetic baseline shares.
+- Hold the potential-customer population fixed.
+- Compare contribution before and after the launch.
+- Include displaced sales and variable costs.
 
-```python
-from math import exp
-utilities = {'A': 0.2, 'B': -0.6, 'Outside': 0.0}
-weights = {k: exp(v) for k,v in utilities.items()}
-shares = {k: v/sum(weights.values())
-          for k,v in weights.items()}
-assert abs(sum(shares.values()) - 1) < 1e-12
-```
+New-product revenue alone omits losses on existing products. The launch comparison must aggregate the alternatives under a common horizon and cost definition before supporting an investment decision.
 
-A has about 44.1% share, B 19.8%, and the outside option 36.1%.
+Source: Marketing Analytics Lecture Notes. [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
 
-For very large utilities, subtracting the maximum utility before exponentiation improves numerical stability without changing probabilities.
-
-Source: M4, Section 4.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
-
-## Slide 12: Substitution Assumptions
+## Slide 14: Substitution Assumptions
 
 - A close copy can draw mostly from its nearest competitor.
 - Basic logit instead preserves relative odds among existing alternatives.
@@ -171,18 +188,7 @@ Nested and mixed logit models relax substitution patterns under additional struc
 
 Source: M4, Section 4.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 13: Coding Exercise: A Product Launch
-
-- Add C to the synthetic profile table.
-- Calculate portfolio share and contribution before and after launch.
-- Compare C's share with the change in category participation.
-- Check a case with no outside option.
-
-Use session_examples.py in the Lecture Examples folder S05. With no outside option, purchase incidence is one by construction. That change should be visible in the program and interpretation.
-
-Source: M4, Section 4.10, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
-
-## Slide 14: Validation and Market Transfer
+## Slide 15: Validation and Market Transfer
 
 - Hold out respondents or tasks according to the intended use.
 - Check coding, price units, and probabilities.
@@ -192,7 +198,7 @@ A survey share is conditional on the experiment. Real demand also depends on who
 
 Source: M4, Section 4.4, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 15: mHealth Product Economics
+## Slide 16: mHealth Product Economics
 
 - Food logs reveal recorded use and category histories.
 - A paid-plan choice model needs additional price and preference evidence.
@@ -202,7 +208,7 @@ The lecture notes use an imposed paid-plan logit example separately from observe
 
 Source: M4, Section 4.11, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 16: AI-Assisted Conjoint Analysis
+## Slide 17: AI-Assisted Conjoint Analysis
 
 - Provide the choice-set identifier and the selected alternative.
 - Require probabilities to sum to one within each task.
@@ -213,7 +219,7 @@ A code generator may accidentally normalize probabilities over the full dataset 
 
 Source: M4, Section 4.10, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 17: Synthetic Consumers in Concept Screening
+## Slide 18: Synthetic Consumers in Concept Screening
 
 - A shortlist directs the budget for human product research.
 - Generated reactions can suggest benefits and objections.
@@ -223,7 +229,7 @@ The concept-screening study compares 57 personal-care concepts with 9,300 U.S. h
 
 Source: (Maier et al., 2025, Table 1, Appendix A.3). https://arxiv.org/abs/2510.08338v3
 
-## Slide 18: Distribution Fit and Product Selection
+## Slide 19: Distribution Fit and Product Selection
 
 Six synthetic concepts, 100 invented ratings each. Overall category shares match, while the preferred concepts differ.
 
@@ -235,7 +241,7 @@ Across the equally weighted synthetic concepts, every candidate matches the refe
 
 Source: M4 §4.23, M5 §5.23, and M7 §7.36. ../03_Data_and_Code/Synthetic_Consumers/README.md
 
-## Slide 19: A Screening Rule Needs a Decision Metric
+## Slide 20: A Screening Rule Needs a Decision Metric
 
 | Pattern | Mean KS | Correlation | Top Two Retained |
 | --- | --- | --- | --- |
@@ -249,7 +255,7 @@ KS similarity is one minus the maximum cumulative-probability difference, averag
 
 Source: M4 §4.23, M5 §5.23, and M7 §7.36. ../03_Data_and_Code/Synthetic_Consumers/README.md
 
-## Slide 20: New Concepts and Human Validation
+## Slide 21: New Concepts and Human Validation
 
 - Separate anchor development, configuration selection, and final concepts.
 - Freeze the complete measurement procedure before final human outcomes.
@@ -259,7 +265,67 @@ The complete procedure includes prompts, model version, generation settings, emb
 
 Source: M4 §4.23, M5 §5.23, and M7 §7.36. ../03_Data_and_Code/Synthetic_Consumers/README.md
 
-## Slide 21: Feature and Price Comparisons
+## Slide 22: A Launch That Customers Can Decline
+
+- A subscription firm uses a conjoint model to evaluate a premium bundle. The proposed survey forces a choice between its own bundles and the business case counts all premium sales as new sales.
+- Would you launch the bundle after accounting for substitution and the option to decline?
+- Discuss in a small group and give one reason for your initial judgment.
+
+A subscription firm uses a conjoint model to evaluate a premium bundle. The proposed survey forces a choice between its own bundles and the business case counts all premium sales as new sales.
+
+Source: [Midpoint activity](activities/S05.md). [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
+
+## Slide 23: Evidence for the Comparison
+
+- The market contains rival products and a no-purchase option.
+- Some premium buyers would otherwise buy an existing bundle.
+- Features can change variable cost as well as demand.
+
+Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+
+Source: [Midpoint activity](activities/S05.md). [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
+
+## Slide 24: A Defensible Group Response
+
+- Redesign the choice task around the market alternatives.
+- Specify the contribution comparison for the full assortment.
+- Identify the evidence needed before launching.
+
+Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+
+Source: [Midpoint activity](activities/S05.md). [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
+
+## Slide 25: The Strongest Challenge
+
+- Could the new bundle sell well while reducing total contribution?
+- Does acceptance show that the targeting procedure is justified?
+- What customer objection would change the design?
+
+Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+
+Source: [Midpoint activity](activities/S05.md). [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
+
+## Slide 26: Reasons for the Revised Decision
+
+- Retain relevant alternatives and category participation.
+- Include displaced contribution and incremental cost.
+- Evaluate the procedure’s authority and customer consequences.
+
+A launch effect depends on where sales come from. Human validation should address the proposed alternatives, price presentation, and target population. A profitable offer remains subject to a separate argument about the procedure used to induce acceptance.
+
+Source: [Midpoint activity](activities/S05.md). [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
+
+## Slide 27: The Option to Leave
+
+![A customer can enter a tea market or take an unobstructed path home.](assets/choice_exit.png)
+
+A customer can enter a tea market or take an unobstructed path home.
+
+An outside option is both a demand alternative and part of a feasible choice. Its quality matters when interpreting willingness to pay.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
+
+## Slide 28: Feature and Price Comparisons
 
 Invented means. Auxiliary bias includes an overall shift and a price effect.
 
@@ -271,7 +337,7 @@ Feature and price are each coded -1 and +1. The imposed primary coefficients are
 
 Source: (Jasin et al., 2026). https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298
 
-## Slide 22: Research Accuracy and Source Allocation
+## Slide 29: Research Accuracy and Source Allocation
 
 Source precision is response count divided by known noise variance:
 
@@ -285,7 +351,7 @@ Here t = N_P / sigma_P squared and s = N_A / sigma_A squared. The loss sums squa
 
 Source: (Jasin et al., 2026). https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298
 
-## Slide 23: The Cost of Informative Responses
+## Slide 30: The Cost of Informative Responses
 
 The saving depends on source costs, noise, and which response features bias can imitate.
 
@@ -297,7 +363,7 @@ The information-cost ratio is auxiliary cost times auxiliary variance divided by
 
 Source: (Jasin et al., 2026). https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298
 
-## Slide 24: Accuracy and Research Cost
+## Slide 31: Accuracy and Research Cost
 
 | Design | Primary | Auxiliary | Cost | MSE |
 | --- | --- | --- | --- | --- |
@@ -310,7 +376,7 @@ With both source variances set to one, the mixed allocation places 54 primary an
 
 Source: (Jasin et al., 2026). https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298
 
-## Slide 25: Customer Alternatives and AI Pricing
+## Slide 32: Customer Alternatives and AI Pricing
 
 - Customer value depends on the offered outcome and implementation effort.
 - Better tools can make internal analysis a stronger alternative.
@@ -320,7 +386,7 @@ Under a quasilinear comparison, the buyer price ceiling is delivered value minus
 
 Source: Marketing Analytics Lecture Notes, M4 §4.16.
 
-## Slide 26: Information and the Pricing Objective
+## Slide 33: Information and the Pricing Objective
 
 Two synthetic restaurants: expected demand intercept $\widehat a$, cost $c=2$, substitution $\delta=0.5$.
 
@@ -334,7 +400,7 @@ Demand has two equally likely states with intercepts 10 and 14, and a common sig
 
 Source: Original synthetic model. M4 Section 4.26. ../03_Data_and_Code/Pricing_Competition/README.md
 
-## Slide 27: Profits and Consumer Surplus
+## Slide 34: Profits and Consumer Surplus
 
 Synthetic market; dollars per market-day. Costs and preferences stay fixed.
 
@@ -346,7 +412,7 @@ Within independent pricing, perfect information raises profit from 29.63 to 30.8
 
 Source: Original synthetic model. M4 Section 4.26. ../03_Data_and_Code/Pricing_Competition/README.md
 
-## Slide 28: Price Presentation and Customer Understanding
+## Slide 35: Price Presentation and Customer Understanding
 
 - A base price and a mandatory fee determine the total paid.
 - A stated-choice task can reveal different responses to equivalent totals.
@@ -356,7 +422,19 @@ The FTC's fee rule addresses live-event tickets and short-term lodging. Its scop
 
 Source: FTC Rule on Unfair or Deceptive Fees FAQ. https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions
 
-## Slide 29: The Same Ranking Leaves Welfare Unresolved
+## Slide 36: Demand, Value, and Permission
+
+A fitted purchase probability does not supply every premise of a welfare claim.
+
+**Figure description:** Three comparisons attach choice, value, and permission to their distinct supporting premises.
+
+[Editable TikZ](figures/S05_values.tex)
+
+Willingness to pay incorporates purchasing power and available alternatives. A demand fit can inform response while leaving monetary welfare and permissible targeting unresolved. Identify the additional value and authority premises at the point where the recommendation uses them.
+
+Source: Marketing Analytics Lecture Notes, corresponding module.
+
+## Slide 37: The Same Ranking Leaves Welfare Unresolved
 
 Same purchases and ranking: USD 4.80 gain or USD 4.90 loss per customer.
 
@@ -368,7 +446,7 @@ Synthetic one-product purchases have baseline probabilities (.40,.30,.20,.10) an
 
 Source: M4 §4.29. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 30: Identify the Valuation Premise
+## Slide 38: The Valuation Premise
 
 - More top-ranked purchases can coexist with more bottom-ranked purchases.
 - Cardinal value gaps determine the balance.
@@ -379,7 +457,7 @@ If every cumulative change is nonnegative, consumption value weakly rises for ev
 
 Source: M4 §4.29. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md
 
-## Slide 31: Heterogeneous Demand and the Pricing Interpretation
+## Slide 39: Heterogeneous Demand and the Pricing Interpretation
 
 - Limited alternatives can produce accurately predicted price insensitivity.
 - Flexible fit leaves preference, dependence, and market power to be distinguished.
@@ -389,7 +467,7 @@ Integrating individual choice probabilities constructs aggregate demand under a 
 
 Source: ../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md
 
-## Slide 32: Integration Has No General Markup Direction
+## Slide 40: Integration Has No General Markup Direction
 
 For an interior single-product profit maximum with differentiable demand and constant marginal cost:
 
@@ -403,7 +481,7 @@ Here p is price, c is constant marginal cost, and epsilon is the own-price elast
 
 Source: ../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md
 
-## Slide 33: A Reservation Price Includes Purchasing Power
+## Slide 41: A Reservation Price Includes Purchasing Power
 
 - Synthetic budgets: USD 100 and USD 1,000; identical service increment.
 - Reservation payments: USD 18.13 and USD 181.27.
@@ -413,7 +491,7 @@ The one-period example uses u(m,x)=log(m)+0.2x, where x indicates service access
 
 Source: ../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md
 
-## Slide 34: Which Principle Gives the Higher Bid Priority?
+## Slide 42: Which Principle Gives the Higher Bid Priority?
 
 - Explain cost recovery, scarce capacity, and the outside option.
 - Include excluded people and feasible allocation alternatives.
@@ -423,7 +501,27 @@ Monetary valuation combines willingness and ability to pay (Dworkin, 1980, pp. 1
 
 Source: ../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md
 
-## Slide 35: Product-Design Discussion
+## Slide 43: A High Willingness to Pay Has Several Sources
+
+- Value, income, urgency, and alternatives can affect payment.
+- A fitted demand curve does not distinguish them automatically.
+- Targeting needs a defended use of that information.
+
+Interpreting willingness to pay as a sufficient moral reason to charge more requires an additional premise. A customer under necessity may have a strong reason to object even when the price is accurately predicted to be accepted.
+
+Source: Marketing Analytics Lecture Notes. [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
+
+## Slide 44: The Human Validation Question
+
+- Check the decision on people facing the relevant choice.
+- Preserve groups poorly represented by synthetic responses.
+- Compare rankings and economic consequences.
+
+Agreement between a language model and selected survey summaries can support a limited screening use. A launch decision requires validation for the new alternatives, population, and outcome. Synthetic agreement alone cannot authorize treatment of actual consumers.
+
+Source: Marketing Analytics Lecture Notes. [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
+
+## Slide 45: Product-Design Discussion
 
 - How much of C's demand comes from existing products?
 - Which design change would identify the price tradeoff?

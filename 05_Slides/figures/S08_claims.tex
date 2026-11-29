@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=4.0cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (a0) at (0,0.0) {A descriptive difference};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (b0) at (6,0.0) {Population and measurement};
+\node[concept] (a1) at (0,-1.4) {An intervention effect};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (b1) at (6,-1.4) {Counterfactual comparison};
+\node[concept] (a2) at (0,-2.8) {A customer-benefit claim};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (b2) at (6,-2.8) {Valuation and distribution};
+\node[concept] (a3) at (0,-4.199999999999999) {A permissible action};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (b3) at (6,-4.199999999999999) {Reasons and authority};
+\draw[link] (a0) -- (b0);
+\draw[link] (a1) -- (b1);
+\draw[link] (a2) -- (b2);
+\draw[link] (a3) -- (b3);
+\end{tikzpicture}

@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Latex, every node/.style={font=\small,align=center},
+concept/.style={draw=IlliniBlue,line width=.8pt,text width=2.8cm,minimum height=.8cm,inner sep=5pt},
+link/.style={->,draw=IlliniBlue,line width=1pt}]
+\node[concept] (evidence) at (0,0) {New observation};
+\node[concept] (measure) at (4,1.6) {Revise the measure};
+\node[concept] (effect) at (4,0) {Revise the effect};
+\node[concept,draw=IlliniOrange,line width=1.4pt] (principle) at (4,-1.6) {Revise the proposed principle};
+\node[concept] (decision) at (8,0) {Reconsider the action};
+\draw[link] (evidence) -- (measure);
+\draw[link] (evidence) -- (effect);
+\draw[link] (evidence) -- (principle);
+\draw[link] (measure) -- (decision);
+\draw[link] (effect) -- (decision);
+\draw[link] (principle) -- (decision);
+\end{tikzpicture}
