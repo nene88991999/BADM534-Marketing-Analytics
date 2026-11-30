@@ -9,9 +9,10 @@
 \end{frame}
 \begin{frame}[plain]
 \begin{tikzpicture}[remember picture,overlay]
-\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/recommendation_garden.png}};
+\node[anchor=north,inner sep=0pt] at (current page.north) {\includegraphics[width=\paperwidth,height=.81\paperheight,keepaspectratio]{assets/exposure_feedback.png}};
+\node[anchor=south west,inner sep=0pt,text width=.92\paperwidth,align=left,text=IlliniBlue] at ([xshift=.65cm,yshift=.32cm]current page.south west) {{\fontsize{16}{19}\selectfont\bfseries Exposure Shapes What is Learned\par}\vspace{.10cm}{\fontsize{12}{14.5}\selectfont Repeated recommendations can reinforce the same observed choices.\par}};
 \end{tikzpicture}
-\note{Repeated exposure changes what is learned and what remains unexplored.
+\note{Repeated exposure generates more observations for the same options. Evaluate how the policy changes the evidence available for later rankings and whether exploration reaches useful alternatives.
 
 Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 \end{frame}
@@ -380,7 +381,8 @@ Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M08_Current
 \end{frame}
 \begin{frame}[plain]
 \begin{tikzpicture}[remember picture,overlay]
-\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/shared_reservoir.png}};
+\node[anchor=north,inner sep=0pt] at (current page.north) {\includegraphics[width=\paperwidth,height=.81\paperheight,keepaspectratio]{assets/shared_reservoir.png}};
+\node[anchor=south west,inner sep=0pt,text width=.92\paperwidth,align=left,text=IlliniBlue] at ([xshift=.65cm,yshift=.32cm]current page.south west) {{\fontsize{16}{19}\selectfont\bfseries One Budget, Several Uses\par}\vspace{.10cm}{\fontsize{12}{14.5}\selectfont Resources used for one objective are unavailable to another.\par}};
 \end{tikzpicture}
 \note{Resources assigned to one use are unavailable to another. Compare marginal consequences and the people dependent on each use.
 

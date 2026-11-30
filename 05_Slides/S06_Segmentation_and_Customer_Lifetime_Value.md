@@ -40,9 +40,11 @@ Marketing Analytics. By Nathan Yang.
 
 ## Slide 2: Useful Groups and Individual Differences
 
+Useful segments can still contain important individual differences.
+
 ![A gardener observes several groves under different soil and sunlight.](assets/distinct_groves.png)
 
-A gardener observes several groves under different soil and sunlight.
+**Image description:** A gardener observes several groves under different soil and sunlight.
 
 Grouping can inform a decision while leaving meaningful differences within each group.
 
@@ -332,9 +334,11 @@ Source: [Midpoint activity](activities/S06.md). [M4 lecture notes](../06_Lecture
 
 ## Slide 27: A Payment Already Made
 
+A payment already made does not increase the value of the next purchase.
+
 ![A traveler with a prepaid ferry token considers a boat and an open path to another destination.](assets/prepaid_ferry.png)
 
-A traveler with a prepaid ferry token considers a boat and an open path to another destination.
+**Image description:** A traveler with a prepaid ferry token considers a boat and an open path to another destination.
 
 A sunk payment is common to the current alternatives. Its salience can alter behavior without increasing the value of the next purchase.
 

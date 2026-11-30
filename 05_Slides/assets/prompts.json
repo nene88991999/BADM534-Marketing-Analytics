@@ -26,16 +26,140 @@
       "path": "assets/decision_river.png"
     },
     {
-      "id": "product_choices",
-      "path": "assets/product_choices.png"
+      "id": "inspected_joint",
+      "path": "assets/inspected_joint.png"
     },
     {
-      "id": "experiment_bridges",
-      "path": "assets/experiment_bridges.png"
+      "id": "observation_net",
+      "path": "assets/observation_net.png"
     },
     {
-      "id": "recommendation_garden",
-      "path": "assets/recommendation_garden.png"
+      "id": "restricted_record",
+      "path": "assets/restricted_record.png"
+    },
+    {
+      "id": "proportional_views",
+      "path": "assets/proportional_views.png"
+    },
+    {
+      "id": "paired_threads",
+      "path": "assets/paired_threads.png"
+    },
+    {
+      "id": "crowded_market",
+      "path": "assets/crowded_market.png"
+    },
+    {
+      "id": "hidden_currents",
+      "path": "assets/hidden_currents.png"
+    },
+    {
+      "id": "product_attributes",
+      "path": "assets/product_attributes.png"
+    },
+    {
+      "id": "choice_exit",
+      "path": "assets/choice_exit.png"
+    },
+    {
+      "id": "distinct_groves",
+      "path": "assets/distinct_groves.png"
+    },
+    {
+      "id": "prepaid_ferry",
+      "path": "assets/prepaid_ferry.png"
+    },
+    {
+      "id": "context_scrolls",
+      "path": "assets/context_scrolls.png"
+    },
+    {
+      "id": "distant_islands",
+      "path": "assets/distant_islands.png"
+    },
+    {
+      "id": "missing_premise",
+      "path": "assets/missing_premise.png"
+    },
+    {
+      "id": "versioned_record",
+      "path": "assets/versioned_record.png"
+    },
+    {
+      "id": "random_assignment",
+      "path": "assets/random_assignment.png"
+    },
+    {
+      "id": "missed_storm",
+      "path": "assets/missed_storm.png"
+    },
+    {
+      "id": "unfinished_bridge",
+      "path": "assets/unfinished_bridge.png"
+    },
+    {
+      "id": "common_support",
+      "path": "assets/common_support.png"
+    },
+    {
+      "id": "forecast_cutoff",
+      "path": "assets/forecast_cutoff.png"
+    },
+    {
+      "id": "prediction_spread",
+      "path": "assets/prediction_spread.png"
+    },
+    {
+      "id": "recommendation_library",
+      "path": "assets/recommendation_library.png"
+    },
+    {
+      "id": "customer_destination",
+      "path": "assets/customer_destination.png"
+    },
+    {
+      "id": "exposure_feedback",
+      "path": "assets/exposure_feedback.png"
+    },
+    {
+      "id": "shared_reservoir",
+      "path": "assets/shared_reservoir.png"
+    },
+    {
+      "id": "unequal_burdens",
+      "path": "assets/unequal_burdens.png"
+    },
+    {
+      "id": "open_evidence",
+      "path": "assets/open_evidence.png"
+    },
+    {
+      "id": "stakeholder_reach",
+      "path": "assets/stakeholder_reach.png"
+    },
+    {
+      "id": "revisable_decision",
+      "path": "assets/revisable_decision.png"
+    },
+    {
+      "id": "tobacco_autonomy",
+      "path": "assets/tobacco_autonomy.png"
+    },
+    {
+      "id": "tobacco_delayed_harm",
+      "path": "assets/tobacco_delayed_harm.png"
+    },
+    {
+      "id": "meal_total_cost",
+      "path": "assets/meal_total_cost.png"
+    },
+    {
+      "id": "delivery_burdens",
+      "path": "assets/delivery_burdens.png"
+    },
+    {
+      "id": "checkout_exit",
+      "path": "assets/checkout_exit.png"
     }
   ],
   "updated_on": "2026-11-29",
@@ -146,6 +270,129 @@
         "return_to_market",
         "Create one original 16:9 landscape illustration for a Marketing Analytics lecture. Ancient Chinese freehand ink and pale-color painting on warm parchment RGB 234,220,201. Calligraphic strokes swell and taper, dry-brush flying-white breaks describe bark and rocks, textured cun strokes give mountains form; broad diluted washes for distance, lost edges, and substantial unpainted mist or water. Ink near Illinois navy #13294B, sparse transparent orange #FF5F05 accents. Refined but loose brushwork, airy composition readable across a classroom. No text, numerals, charts, calligraphy, seals, logos, signatures, uniform fine outlines, airbrush, Western splashes, or dense sepia grunge. Original conceptual scene, no claim to depict a historical event.  Subject: A scholar with a modest closed modern tablet tucked under one arm returns through a broad ancient market lane, listening to a shopkeeper and a customer while porters and craftspeople work in the distance. The everyday market and people's purposes matter more than the device. A river and pale mountains open the scene beyond the lane. Calm reflective conclusion, restrained navy ink and orange accents."
       ]
+    ]
+  },
+  "content_alignment_revision_2026_11_29": {
+    "tool": "Built-in image_gen",
+    "new_images": 22,
+    "retained_images": 13,
+    "prompts": [
+      {
+        "id": "inspected_joint",
+        "replaces": "tested_bridge",
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: An intimate oblique still life of traditional wooden bridge joinery on a workbench. One fitted mortise-and-tenon joint and its matching separated pieces show how the structure is held together. A small square, pegs, and a short unmarked straightedge rest nearby. One orange cord traces the load-bearing connection. Broad pale background; no landscape. The functional joint, rather than a grand finished bridge, dominates."
+      },
+      {
+        "id": "restricted_record",
+        "replaces": "archive_windows",
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: A close oblique view of a dark wooden archive cabinet with a clear glass door secured by a small brass lock. Loose blank parchment sheets and a rolled record are visible inside. A single key lies inside the locked cabinet. Outside, an empty reading tray catches the light. Make the barrier between a visible claim and an inspectable record the main feature; no surrounding building."
+      },
+      {
+        "id": "paired_threads",
+        "replaces": "paired_journeys",
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: A lyrical close view of several continuous silk threads stretched across pale paper, each connecting a small ceramic bead on the left to its matching bead on the right. Threads curve and cross in the middle but retain their individual navy or orange shade and texture. Beads have distinctive shapes and subtly changed position between the two ends. Treat this as tangible textile art with loose ends and organic brushwork, not a graph; no axes or grid."
+      },
+      {
+        "id": "product_attributes",
+        "replaces": "product_choices",
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: A restrained still life of four unbranded tea-serving bundles on a long woven mat: a clay pot with a bamboo handle and two cups, a glazed ceramic pot with a side handle and one cup, a plain metal kettle and a large cup, and a small porcelain pot with matching cups. Use material, handle, capacity and accessories as visibly different attributes. Leave an empty patch of mat beside the offerings. No shops or people; products large and distinct."
+      },
+      {
+        "id": "context_scrolls",
+        "replaces": "voices_pavilion",
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: An opened parchment scroll on a low, plain surface. A narrow torn strip is gently raised above the precise gap it came from. Several broad abstract ink strokes continue across the tear when the strip is placed back, like the branch of a painted reed. Isolated, the strip contains only an ambiguous fragment. Fine orange silk ties lie beside the source scroll. Blank paper and ink forms only, no writing. Focus closely on fragment and surrounding context."
+      },
+      {
+        "id": "missing_premise",
+        "replaces": "evidence_council",
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: A small stone arch viewed close and slightly from below. The two curved sides nearly meet but one keystone-shaped space at the crown is empty. A temporary wooden support underneath holds the stones. The missing keystone rests in the foreground on pale paper, with a very restrained orange edge. Make the gap and the dependency on temporary support clear. No landscape, people or inscriptions."
+      },
+      {
+        "id": "versioned_record",
+        "replaces": "ledger_revision",
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: A studio still life of two thin translucent paper sheets partly overlapping. The lower sheet bears a sparse ink drawing of a wooden bridge joint; an upper tracing sheet revises one visible connection with a small orange line. A short unmarked ruler, brush and two paperweights keep the original visible. No written symbols or architectural labels. Emphasize a specific localized correction and the intact earlier drawing."
+      },
+      {
+        "id": "random_assignment",
+        "replaces": "experiment_bridges",
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: An overhead still life of one large shallow ceramic bowl containing mixed seeds of several shapes and colors, above two smaller matching bowls. Two natural trails of mixed seeds lead from the common bowl into the two smaller bowls. Each receiving bowl visibly contains a mixture of types. A small plain dice-shaped wooden object with simple dot pips lies to one side to suggest chance. Botanical ink texture, plenty of empty paper, no hands, no arrows, no perfect symmetry or exact numerical counts."
+      },
+      {
+        "id": "common_support",
+        "replaces": "narrow_pass",
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: An abstract ink-and-color composition with two large translucent irregular washes: deep diluted navy on the left and pale orange on the right. Their narrow shared central region is clearly visible. Fine seed-like marks extend far beyond the overlap within each wash. Organic absorbent edges, varied density, empty paper around the composition. No circles drawn as geometric outlines, no graph axes, no dots forming a chart, no text. The entire visual is a hand-painted pattern about limited overlap."
+      },
+      {
+        "id": "forecast_cutoff",
+        "replaces": "future_harbor",
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: A low waterfront storehouse seen from inside through a wide open doorway. A few sharply painted empty crates and a closed blank order ledger occupy the near side of the threshold. Beyond the threshold, the harbor dissolves into mist; several arriving cargo boats are only faint silhouettes. A thin orange mooring line ends at the near threshold. No people or mountains. Strong contrast between information clearly present now and uncertain arrivals beyond it."
+      },
+      {
+        "id": "prediction_spread",
+        "replaces": "uncertain_weather",
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: A shallow fan of hand-painted branching water channels spreading from one clear spring in the foreground into several possible-looking misty routes farther away. Near the spring the channel is sharply defined; in the distance its faint navy and orange wash traces spread into multiple overlapping courses. A small empty grain store sits on one bank, suggesting a decision that depends on water conditions. This is an imagined landscape with uncertain distant routes, not a map or statistical diagram; no people or mountains."
+      },
+      {
+        "id": "customer_destination",
+        "replaces": "chosen_path",
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: An overhead ink painting of a simple garden with a clear path from an entry gate to a quiet open reading bench beside a pond. A small orange cloth marker rests on the bench to mark the intended destination. An ornate side path loops through abundant decorative lanterns and returns toward the entrance without reaching the bench. The direct route remains open and visibly leads to the marked destination. No people, writing or mountains. Clear spatial contrast, sparse composition."
+      },
+      {
+        "id": "exposure_feedback",
+        "replaces": "recommendation_garden",
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: A bird’s-eye Chinese watercolor garden with one deeply worn circular walking route and several delicate branching paths covered by fallen leaves. The dark worn route keeps returning to the same central flowering bed. Small orange leaves accumulate along this repeated route. The unused branches reach other distinct groves. No people, buildings, mountains or arrows. Make cumulative wear and unexplored alternatives visually unmistakable."
+      },
+      {
+        "id": "unequal_burdens",
+        "replaces": "deliberation_courtyard",
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: An austere object study: a broad horizontal wooden beam rests on two visibly different supports, a solid stone pedestal at one end and a delicate white porcelain vessel at the other. The porcelain has a fine visible crack where it bears the load; the stone remains intact. A few small orange leaves on the beam. No scales, coins, people, buildings or writing. The two supports and their different vulnerability are clear, with ample empty paper."
+      },
+      {
+        "id": "open_evidence",
+        "replaces": "open_archive",
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: An open shallow wooden archive cabinet viewed close-up, its glass door swung fully aside. Rolled and opened blank parchment records are laid out on a broad accessible table. A small clear magnifying lens reveals visible paper fibers in one sheet. An untied orange cord and a key lie outside the cabinet. No people or writing. Illuminate the inspectable material and open physical access; no background landscape."
+      },
+      {
+        "id": "stakeholder_reach",
+        "replaces": "public_council",
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: A wide bird’s-eye shoreline landscape. A small empty commercial pier at the center sends gentle concentric ripples across the water toward a household jetty, a reed bed with a bird nest, and irrigated fields on another bank. All are linked by the same water. Avoid mountains and figures. Let one pale orange ripple quietly connect the distant shores; organic brushwork rather than exact circles. The viewpoint reveals consequences extending past the commercial site."
+      },
+      {
+        "id": "revisable_decision",
+        "replaces": "return_to_market",
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: A close landscape of an adjustable wooden irrigation sluice at a branching channel. The lifted gate and removable wooden slats are clearly visible, with a handwheel but no person. One channel feeds a healthy planting bed; another has pooled excess water beside a small seedling. Pale orange cord marks the mechanism that can be adjusted. Sparse reeds and pale paper, no mountains or buildings. Emphasize a functioning decision that remains reversible after consequences are observed."
+      },
+      {
+        "id": "tobacco_autonomy",
+        "replaces": null,
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: An allegorical still life of a single lit cigarette beside an open brass compass on warm paper. A thin smoke ribbon curls around the compass face and partly obscures the needle’s direction. A small orange silk ribbon lies loose beside them. No brand, lettering, women or period costumes; avoid glamour and advertising styling. The cigarette is small and ordinary, the obstructed orientation is the focus. Restrained fine ink and watercolor; clearly a contemporary conceptual painting rather than an archival advertisement."
+      },
+      {
+        "id": "tobacco_delayed_harm",
+        "replaces": null,
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: A spare allegorical still life with a small cigarette burned down near the left edge of the central composition. Its gray smoke drifts a long way across pale paper and gradually suggests two branching winter-tree forms like the paired lungs, loosely evoked rather than an anatomical drawing. Two empty tea cups sit beneath the distant branches, one with a pale orange rim. No graphic injury, people, medical labels, logos or writing. The long passage across empty paper suggests time and consequences beyond the purchase."
+      },
+      {
+        "id": "meal_total_cost",
+        "replaces": null,
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: A contemporary unbranded paper takeaway meal box, chopsticks and a small cup sit on a plain surface. A long blank receipt emerges from under the box, partly folded so that several small coins are concealed beneath its folds while a few coins remain visible. A thin orange brush line runs along the receipt and disappears beneath the fold. Large readable objects, no numerical prices, letters, interface, brands or people. Suggest a meal’s full cost becoming visible only when the paper is unfolded, without recreating any actual company screen."
+      },
+      {
+        "id": "delivery_burdens",
+        "replaces": null,
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: A continuous wide still-life composition with three equally legible clusters: a modest household rice bowl and a few coins on the left, a restaurant wok and ladle in the center, an insulated delivery bag beside part of a bicycle wheel on the right. A single pale orange ribbon passes through the empty spaces connecting the three clusters. No people, logos or text. Objects visibly correspond to customer, restaurant and courier; varied calligraphic strokes and restrained washes, no scenic background."
+      },
+      {
+        "id": "checkout_exit",
+        "replaces": null,
+        "prompt": "Use case: stylized-concept. Asset type: original watercolor illustration for a university Marketing Analytics lecture, landscape 16:9. Create a finished, refined Chinese ink-and-pale-color painting on warm parchment RGB 234,220,201. Use pressure-sensitive calligraphic contours, broken dry-brush marks, visible paper between strokes, layered dilute washes and selective wet-in-wet edges. Main ink Illinois navy #13294B, sparing Illini orange #FF5F05, subtle warm-gray washes. Clear large focal forms readable in a classroom, generous negative space, varied visual rhythm. This is a conceptual painting, not a chart or historical document. No people, scholars, faces, pavilions, laptops, default mountain backdrop, decorative seals, signatures, text, letters, numbers, labels, logos, borders, or watermark. Do not make a photorealistic render, flat vector diagram, or uniform blur. Keep all important subjects within the central 80 percent of the image, leaving the bottom 15 percent pale and empty for a separately typeset caption. Subject and composition: An abstract but tangible still life of a long orange silk ribbon running toward an unbranded takeaway box. Before the box the ribbon is folded into several tight loops around small wooden pegs. Beside the loops, a simple loose navy cord leads freely out into broad empty paper. The looping structure is clearly visible and avoidable, not a decorative bow. No people, brand names, prices, charts, arrows, text or mountains. Close overhead view, restrained ink texture; the conceptual contrast is an easy entrance and a burdensome onward route with an available alternative."
+      }
+    ],
+    "refinements": [
+      {
+        "id": "random_assignment",
+        "prompt": "Use case: precise-object-edit. This image is the edit target. Correct only the pips on the small wooden die to make it a plausible six-sided die: retain three pips diagonally on its top face, put five pips in a quincunx on the broad front/left visible face, and retain one central pip on the right visible face. Preserve the die's size, shape, perspective, texture and placement. Preserve every other part of the painting exactly: the three bowls of mixed seeds, branches, watercolor brushwork, parchment background, composition and navy/orange palette. No new elements, letters, labels or numbers."
+      }
     ]
   }
 }

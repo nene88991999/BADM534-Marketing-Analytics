@@ -32,7 +32,19 @@ def source_tex(source):
 def frame_tex(s):
     kind=s['kind']
     if kind=='art':
-        body = '\\begin{frame}[plain]\n\\begin{tikzpicture}[remember picture,overlay]\n\\node[inner sep=0pt] at (current page.center) {\\includegraphics[width=\\paperwidth,height=\\paperheight,keepaspectratio]{assets/'+s['image']+'.png}};\n\\end{tikzpicture}\n'
+        # Keep the complete painting above a separately typeset interpretation.
+        # The image contains no labels; its title and caption remain accessible text.
+        if not s.get('caption'):
+            raise ValueError('Artwork needs a projected conceptual caption: '+s['image'])
+        body = ('\\begin{frame}[plain]\n\\begin{tikzpicture}[remember picture,overlay]\n'
+                '\\node[anchor=north,inner sep=0pt] at (current page.north) '
+                '{\\includegraphics[width=\\paperwidth,height=.81\\paperheight,keepaspectratio]'
+                '{assets/'+s['image']+'.png}};\n'
+                '\\node[anchor=south west,inner sep=0pt,text width=.92\\paperwidth,'
+                'align=left,text=IlliniBlue] at ([xshift=.65cm,yshift=.32cm]current page.south west) '
+                '{{\\fontsize{16}{19}\\selectfont\\bfseries '+esc(s['title'])+'\\par}'
+                '\\vspace{.10cm}{\\fontsize{12}{14.5}\\selectfont '+esc(s['caption'])+'\\par}};\n'
+                '\\end{tikzpicture}\n')
     else:
         body='\\begin{frame}'+('[fragile]' if kind=='code' else '')+'{'+esc(s['title'])+'}\n\\usebeamercolor[fg]{normal text}\n'
         if kind=='bullets':
@@ -81,7 +93,7 @@ def companion(session):
         if k=='bullets': lines+=['- '+x for x in s['bullets']]
         elif k=='equation': lines += [s['intro'],'','$$',s['equation'],'$$','',s['interpretation']]
         elif k=='figure': lines += [s['caption'],'','**Figure description:** '+s['description'],'',f"[Editable TikZ]({s['figure']})"]
-        elif k=='art': lines += [f"![{s['description']}](assets/{s['image']}.png)",'',s['description']]
+        elif k=='art': lines += [s['caption'],'',f"![{s['description']}](assets/{s['image']}.png)",'','**Image description:** '+s['description']]
         elif k=='image': lines += [f"![{s['description']}]({s['image_path']})",'',s['caption']]
         elif k=='code': lines += [s['intro'],'','```python',s['code'].rstrip(),'```','',s['check']]
         elif k=='table':

@@ -35,13 +35,17 @@ Historical case. M1–M9. 170 minutes. Alternative class sequence; no additional
 
 Marketing Analytics. By Nathan Yang.
 
-## Slide 2: Choice and the Path Ahead
+## Slide 2: Independence and Dependence
 
-![Chinese ink-and-color landscape with branching paths and open space, used as a metaphor for the conditions of choice.](assets/choice_exit.png)
+An appeal to independence can promote dependence.
 
-Chinese ink-and-color landscape with branching paths and open space, used as a metaphor for the conditions of choice.
+![Cigarette smoke partly obscures the needle of an open compass beside a loose orange ribbon.](assets/tobacco_autonomy.png)
 
-A person can choose among products while the surrounding practice shapes which alternatives appear attractive. Ask what a seller owes someone whose future ability to leave may be affected. This illustration is a conceptual metaphor, not historical evidence.
+**Image description:** Cigarette smoke partly obscures the needle of an open compass beside a loose orange ribbon.
+
+Advertising can attach a commercial product to the language of independence while dependence narrows later choices. Evaluate the historical messages with the archived advertisements and distinguish the appeal from the health consequences.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
 ## Slide 3: The Commercial Decision
 
@@ -437,13 +441,17 @@ A Scanlonian comparison evaluates principles through personal reasons (Scanlon, 
 
 The case criticizes a commercial appropriation of equality. It does not blame women’s emancipation or deny women’s capacity for judgment. The strongest objection concerns a seller using that valued ideal to promote a harmful, dependence-producing product.
 
-## Slide 44: People Beyond the Sales Table
+## Slide 44: Costs Beyond the Sale
 
-![Chinese ink-and-color scene of people gathered around a pavilion, with open space and varied brushwork.](assets/voices_pavilion.png)
+Health consequences unfold over decades and extend to families.
 
-Chinese ink-and-color scene of people gathered around a pavilion, with open space and varied brushwork.
+![Smoke drifts from a spent cigarette toward paired branching forms above two empty cups.](assets/tobacco_delayed_harm.png)
 
-The people affected include prospective customers, family members, workers, and others. Their reasons require a concrete account. This illustration is a metaphor for public justification, not a historical reconstruction.
+**Image description:** Smoke drifts from a spent cigarette toward paired branching forms above two empty cups.
+
+Lung-cancer mortality concerns deaths occurring long after exposure and burdens borne by families as well as purchasers. Interpret the historical mortality series with its population, latency, and competing explanations; the painting supplies no quantitative attribution.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
 ## Slide 45: What the Firm Ought to Do
 

@@ -38,13 +38,15 @@ Session 15. M1-M8. 170 minutes.
 
 Marketing Analytics. By Nathan Yang.
 
-## Slide 2: A Decision Before Affected People
+## Slide 2: Include People Beyond the Transaction
 
-![A market council hears a resident explaining the consequences of a proposed change.](assets/public_council.png)
+A commercial decision can impose costs beyond its customers.
 
-A market council hears a resident explaining the consequences of a proposed change.
+![Ripples from a commercial pier reach a household landing, a reed bed, and fields across the same water.](assets/stakeholder_reach.png)
 
-A recommendation needs to explain its consequences to the people who bear them.
+**Image description:** Ripples from a commercial pier reach a household landing, a reed bed, and fields across the same water.
+
+Identify people whose lives change even when they do not appear in the transaction data. Explain the pathway of each burden and the authority affected people have to contest the decision.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
@@ -290,13 +292,15 @@ A complete recommendation connects a decision to evidence and reasons owed to pe
 
 Source: [Midpoint activity](activities/S15.md). [M8 lecture notes](../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md)
 
-## Slide 27: A Decision Reconsidered
+## Slide 27: Keep the Decision Open to Revision
 
-![A merchant returns to a market and listens to customers beside the same open ledger.](assets/return_to_market.png)
+Observed consequences should change how a policy operates.
 
-A merchant returns to a market and listens to customers beside the same open ledger.
+![An adjustable sluice divides water between a planting bed and a channel where excess water has pooled.](assets/revisable_decision.png)
 
-Deployment supplies new evidence and new reasons. A decision remains open to correction after it succeeds commercially.
+**Image description:** An adjustable sluice divides water between a planting bed and a channel where excess water has pooled.
+
+Monitor the consequences of deployment and specify who can pause or revise the policy. Commercial success leaves open whether the decision remains justified to those affected.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 

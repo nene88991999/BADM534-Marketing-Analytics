@@ -9,7 +9,8 @@
 \end{frame}
 \begin{frame}[plain]
 \begin{tikzpicture}[remember picture,overlay]
-\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/decision_river.png}};
+\node[anchor=north,inner sep=0pt] at (current page.north) {\includegraphics[width=\paperwidth,height=.81\paperheight,keepaspectratio]{assets/decision_river.png}};
+\node[anchor=south west,inner sep=0pt,text width=.92\paperwidth,align=left,text=IlliniBlue] at ([xshift=.65cm,yshift=.32cm]current page.south west) {{\fontsize{16}{19}\selectfont\bfseries A Merchant Chooses a Market\par}\vspace{.10cm}{\fontsize{12}{14.5}\selectfont A forecast is useful when it improves an available decision.\par}};
 \end{tikzpicture}
 \note{The usefulness of a forecast depends on which action the merchant can change.
 
@@ -369,9 +370,10 @@ M1, Section 1.5, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mod
 \end{frame}
 \begin{frame}[plain]
 \begin{tikzpicture}[remember picture,overlay]
-\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/tested_bridge.png}};
+\node[anchor=north,inner sep=0pt] at (current page.north) {\includegraphics[width=\paperwidth,height=.81\paperheight,keepaspectratio]{assets/inspected_joint.png}};
+\node[anchor=south west,inner sep=0pt,text width=.92\paperwidth,align=left,text=IlliniBlue] at ([xshift=.65cm,yshift=.32cm]current page.south west) {{\fontsize{16}{19}\selectfont\bfseries Check the Connections\par}\vspace{.10cm}{\fontsize{12}{14.5}\selectfont A convincing output still depends on its inputs and transformations.\par}};
 \end{tikzpicture}
-\note{A completed analytical artifact still needs independent checks of the joints connecting inputs, calculations, and interpretation.
+\note{An analytical result depends on joins, units, transformations, and interpretation. Independent checks should examine these connections, including a hand-calculated example.
 
 Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 \end{frame}

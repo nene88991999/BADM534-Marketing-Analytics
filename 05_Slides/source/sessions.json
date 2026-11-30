@@ -17,7 +17,8 @@
         "image": "decision_river",
         "description": "A merchant compares routes to different markets.",
         "notes": "The usefulness of a forecast depends on which action the merchant can change.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "A forecast is useful when it improves an available decision."
       },
       {
         "kind": "bullets",
@@ -313,11 +314,12 @@
       },
       {
         "kind": "art",
-        "title": "A Calculation Worth Checking",
-        "image": "tested_bridge",
-        "description": "A craftsperson tests a bridge model beside the real bridge.",
-        "notes": "A completed analytical artifact still needs independent checks of the joints connecting inputs, calculations, and interpretation.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "title": "Check the Connections",
+        "image": "inspected_joint",
+        "description": "A fitted wooden joint sits beside its separated pieces, pegs, and measuring tools.",
+        "notes": "An analytical result depends on joins, units, transformations, and interpretation. Independent checks should examine these connections, including a hand-calculated example.",
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "A convincing output still depends on its inputs and transformations."
       },
       {
         "kind": "bullets",
@@ -630,7 +632,8 @@
         "image": "observation_net",
         "description": "A fisher records a selected catch while smaller fish remain in the river.",
         "notes": "The recorded sample depends on the collection process. The analogy concerns selection, not the numerical size of any bias.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "The collection process determines whose behavior becomes data."
       },
       {
         "kind": "bullets",
@@ -919,11 +922,12 @@
       },
       {
         "kind": "art",
-        "title": "Who Can Examine the Record?",
-        "image": "archive_windows",
-        "description": "An archive keeper receives a household ledger through an open window beside a closed shutter.",
-        "notes": "Access determines who can inspect a record and challenge the public claim based on it.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "title": "Access to the Record",
+        "image": "restricted_record",
+        "description": "Records and a key sit inside a locked glass cabinet; the reading tray outside is empty.",
+        "notes": "Access restrictions determine who can inspect a record, reproduce a transformation, and challenge an interpretation. Public confidence also depends on the institutions governing access.",
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "A public claim can rest on evidence that outsiders cannot inspect."
       },
       {
         "kind": "figure",
@@ -1248,7 +1252,8 @@
         "image": "proportional_views",
         "description": "Travelers examine a mountain through differently positioned wooden frames.",
         "notes": "An unchanged object can appear different under a changed frame. A statistical graphic needs a defensible scale and comparison.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "A visual comparison depends on its scale and frame."
       },
       {
         "kind": "bullets",
@@ -1514,11 +1519,12 @@
       },
       {
         "kind": "art",
-        "title": "Following the Same People",
-        "image": "paired_journeys",
-        "description": "Two travelers leave and return along paired paths.",
-        "notes": "A change within the same people differs from a comparison between unrelated groups. Preserve identity when the question concerns change.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "title": "Preserve the Pairing",
+        "image": "paired_threads",
+        "description": "Continuous silk threads connect distinctive beads at two points, preserving each pair through crossings.",
+        "notes": "A before-and-after comparison within the same people uses the identity connecting their observations. Separate group averages can change because the composition of the groups changes.",
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "Change within the same people requires linked observations."
       },
       {
         "kind": "figure",
@@ -1841,7 +1847,8 @@
         "image": "crowded_market",
         "description": "A merchant hangs lanterns while a festival crowd approaches the market.",
         "notes": "Sales and promotion can increase together because managers anticipate demand. The association combines the response to promotion with the reason for choosing it.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "Managers often promote when they already expect demand to rise."
       },
       {
         "kind": "bullets",
@@ -2123,7 +2130,8 @@
         "image": "hidden_currents",
         "description": "Boats encounter different currents on the same river.",
         "notes": "Observed movement combines the chosen action with surrounding conditions. Regression requires an account of those conditions before a causal interpretation.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "Observed responses combine the intervention with surrounding conditions."
       },
       {
         "kind": "bullets",
@@ -2453,11 +2461,12 @@
     "slides": [
       {
         "kind": "art",
-        "title": "Customers Compare Product Bundles",
-        "image": "product_choices",
-        "description": "Customers compare bundles at several market stalls.",
-        "notes": "A bundle competes with other products and the option to leave without buying.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "title": "Compare Product Attributes",
+        "image": "product_attributes",
+        "description": "Four tea-serving bundles differ in material, size, handle, and included cups; an empty space remains beside them.",
+        "notes": "A conjoint design varies product attributes systematically. Choice also depends on price and an outside option; the still life supplies the product analogy, while the experimental design supplies the comparison.",
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "Customers trade off features, price, and the option to leave."
       },
       {
         "kind": "bullets",
@@ -2773,7 +2782,8 @@
         "image": "choice_exit",
         "description": "A customer can enter a tea market or take an unobstructed path home.",
         "notes": "An outside option is both a demand alternative and part of a feasible choice. Its quality matters when interpreting willingness to pay.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "The option to decline is part of the choice set."
       },
       {
         "kind": "figure",
@@ -3095,7 +3105,8 @@
         "image": "distinct_groves",
         "description": "A gardener observes several groves under different soil and sunlight.",
         "notes": "Grouping can inform a decision while leaving meaningful differences within each group.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "Useful segments can still contain important individual differences."
       },
       {
         "kind": "bullets",
@@ -3406,7 +3417,8 @@
         "image": "prepaid_ferry",
         "description": "A traveler with a prepaid ferry token considers a boat and an open path to another destination.",
         "notes": "A sunk payment is common to the current alternatives. Its salience can alter behavior without increasing the value of the next purchase.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "A payment already made does not increase the value of the next purchase."
       },
       {
         "kind": "equation",
@@ -3720,11 +3732,12 @@
     "slides": [
       {
         "kind": "art",
-        "title": "Accounts Need Context",
-        "image": "voices_pavilion",
-        "description": "Residents and a merchant compare their accounts around an open pavilion table.",
-        "notes": "A source passage has a speaker, a setting, and a purpose. Interpretation must preserve those connections.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "title": "Keep the Passage in Context",
+        "image": "context_scrolls",
+        "description": "A torn strip fits into a larger ink painting, completing strokes that are ambiguous in isolation.",
+        "notes": "Interpret a passage with its speaker, surrounding exchange, date, and institutional setting. A keyword or isolated sentence may omit the qualification that governs its meaning.",
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "A fragment changes meaning when its source and setting disappear."
       },
       {
         "kind": "bullets",
@@ -3991,7 +4004,8 @@
         "image": "distant_islands",
         "description": "Island villages have unequal bridge connections despite their physical proximity.",
         "notes": "A network defines reachable relationships. Geographic proximity and graph access answer different questions.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "Geographic proximity does not guarantee network access."
       },
       {
         "kind": "bullets",
@@ -4287,11 +4301,12 @@
     "slides": [
       {
         "kind": "art",
-        "title": "A Recommendation and Its Missing Premise",
-        "image": "evidence_council",
-        "description": "A group examines a ledger, goods, and an empty space before agreeing with a proposal.",
-        "notes": "A convincing calculation can leave a premise unresolved. Identify the observation or reason that would complete the inference.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "title": "Supply the Missing Premise",
+        "image": "missing_premise",
+        "description": "An incomplete stone arch rests on temporary support; its missing keystone lies nearby.",
+        "notes": "State the premise connecting a calculated result to the recommended action. Predictive accuracy alone does not establish customer benefit, causal effectiveness, or permission to act.",
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "A calculation supports a recommendation only with a justified inference."
       },
       {
         "kind": "bullets",
@@ -4569,11 +4584,12 @@
       },
       {
         "kind": "art",
-        "title": "A Reason to Revise",
-        "image": "ledger_revision",
-        "description": "Two readers compare an original ledger with a corrected copy in an open study.",
-        "notes": "A revision should preserve the earlier record and identify the premise changed by the correction.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "title": "Preserve the Earlier Record",
+        "image": "versioned_record",
+        "description": "A translucent tracing sheet revises one joint in an ink drawing while leaving the original visible underneath.",
+        "notes": "Preserve the earlier analysis, locate the changed observation or assumption, and explain its consequence for the decision. Traceability makes a correction available for independent scrutiny.",
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "A correction should identify what changed and why."
       },
       {
         "kind": "figure",
@@ -4877,11 +4893,12 @@
     "slides": [
       {
         "kind": "art",
-        "title": "Comparable Markets Receive Different Assignments",
-        "image": "experiment_bridges",
-        "description": "Two routes deliver comparable packages to separate markets.",
-        "notes": "Assignment supplies a comparison only under the relevant design and exposure conditions.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "title": "Assignment Creates the Comparison",
+        "image": "random_assignment",
+        "description": "Mixed seeds from one common bowl are distributed into two smaller bowls beside a small die.",
+        "notes": "Random assignment makes treatment independent of potential outcomes in expectation under the design. Realized groups can still differ, and valid inference must respect the unit of assignment and exposure.",
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "Random assignment separates treatment choice from expected outcomes."
       },
       {
         "kind": "bullets",
@@ -5161,7 +5178,8 @@
         "image": "missed_storm",
         "description": "A watchkeeper studies a still pond while clouds gather beyond a ridge.",
         "notes": "A quiet indicator can miss a consequential change. Detection depends on the indicator, noise, and the size of the change.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "A quiet indicator can miss a consequential change."
       },
       {
         "kind": "figure",
@@ -5494,7 +5512,8 @@
         "image": "unfinished_bridge",
         "description": "A partly built bridge ends before reaching a village, while residents carry materials toward its foundations.",
         "notes": "Investment can create obligations even when a planned facility never opens. Exposure needs an institutional definition.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "Costs can arise before a planned facility ever opens."
       },
       {
         "kind": "bullets",
@@ -5780,11 +5799,12 @@
       },
       {
         "kind": "art",
-        "title": "The People a Comparison Leaves Out",
-        "image": "narrow_pass",
-        "description": "Travelers pass through a narrow mountain opening while another group waits on a different route.",
-        "notes": "A highly selected comparison can answer a narrower question. Describe the excluded people and the grounds for applying the result to them.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "title": "Who Remains Comparable?",
+        "image": "common_support",
+        "description": "Two broad translucent ink washes share a narrow overlap; seed-like marks extend beyond it on both sides.",
+        "notes": "Restricting a comparison to common support changes the population addressed by the estimate. State whose outcomes remain represented and whether the policy decision concerns a broader population.",
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "A narrower comparison can leave affected people outside the evidence."
       },
       {
         "kind": "figure",
@@ -6116,11 +6136,12 @@
     "slides": [
       {
         "kind": "art",
-        "title": "A Forecast Before the Boats Arrive",
-        "image": "future_harbor",
-        "description": "A harbor keeper plans storage while boats are still beyond the mist.",
-        "notes": "A forecast can use only information available when the decision is made.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "title": "Forecast at the Decision Time",
+        "image": "forecast_cutoff",
+        "description": "Crates and an order ledger are clear in a storehouse foreground; arriving boats are partly hidden in harbor mist.",
+        "notes": "Define the information available when the forecast is used. Future outcomes and later revisions belong outside the training features for that decision.",
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "Use the information available before the outcome arrives."
       },
       {
         "kind": "bullets",
@@ -6415,11 +6436,12 @@
       },
       {
         "kind": "art",
-        "title": "Preparation Under Uncertainty",
-        "image": "uncertain_weather",
-        "description": "A farmer prepares both an open field and a sheltered storage area beneath uncertain skies.",
-        "notes": "Uncertainty affects how much protection is worth providing. The action depends on consequences as well as forecast quality.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "title": "Act Under Uncertainty",
+        "image": "prediction_spread",
+        "description": "A clear foreground stream spreads into several faint, overlapping courses beside a grain store.",
+        "notes": "A forecast distribution supports decisions about capacity, protection, or abstention. The chosen action depends on the losses attached to different outcomes and the coverage of the uncertainty statement.",
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "The cost of an error matters alongside forecast accuracy."
       },
       {
         "kind": "equation",
@@ -6758,7 +6780,8 @@
         "image": "recommendation_library",
         "description": "A reader considers several scrolls while an attendant selects a few from a large library.",
         "notes": "A recommendation begins with the options made available. Accurate ranking within a restricted selection can still omit a useful alternative.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "Ranking begins with the alternatives a system makes available."
       },
       {
         "kind": "bullets",
@@ -7023,11 +7046,12 @@
       },
       {
         "kind": "art",
-        "title": "A Customer Chooses a Destination",
-        "image": "chosen_path",
-        "description": "A traveler points toward a quiet destination while a guide offers several open paths.",
-        "notes": "Customer goals supply a reason for ranking alternatives. The guide remains answerable to the destination the traveler chooses.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "title": "Respect the Customer’s Goal",
+        "image": "customer_destination",
+        "description": "A direct garden path reaches an orange-marked bench; an ornate side path loops back toward the entrance.",
+        "notes": "A system can maximize engagement while delaying the customer’s goal. Define success from the customer’s intended outcome and preserve the ability to choose a different route.",
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "A useful recommendation serves the destination the customer chooses."
       },
       {
         "kind": "figure",
@@ -7336,11 +7360,12 @@
     "slides": [
       {
         "kind": "art",
-        "title": "Recommendations Shape Future Paths",
-        "image": "recommendation_garden",
-        "description": "A gardener observes a well-traveled path and a less familiar route through varied trees.",
-        "notes": "Repeated exposure changes what is learned and what remains unexplored.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "title": "Exposure Shapes What is Learned",
+        "image": "exposure_feedback",
+        "description": "A deeply worn garden loop returns to one flower bed while leaf-covered branches lead toward other groves.",
+        "notes": "Repeated exposure generates more observations for the same options. Evaluate how the policy changes the evidence available for later rankings and whether exploration reaches useful alternatives.",
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "Repeated recommendations can reinforce the same observed choices."
       },
       {
         "kind": "bullets",
@@ -7670,7 +7695,8 @@
         "image": "shared_reservoir",
         "description": "A keeper allocates water from one reservoir among several garden channels.",
         "notes": "Resources assigned to one use are unavailable to another. Compare marginal consequences and the people dependent on each use.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "Resources used for one objective are unavailable to another."
       },
       {
         "kind": "bullets",
@@ -7980,11 +8006,12 @@
     "slides": [
       {
         "kind": "art",
-        "title": "Reasons Owed to Other People",
-        "image": "deliberation_courtyard",
-        "description": "Residents, merchants, and officials deliberate in an open courtyard at the same table.",
-        "notes": "The affected person can ask why a principle should govern their treatment. Institutional authority does not replace that justification.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "title": "Consider Unequal Burdens",
+        "image": "unequal_burdens",
+        "description": "A level beam rests on stone and fragile porcelain; the porcelain support shows a fine crack.",
+        "notes": "A uniform rule can impose unequal burdens because people differ in resources, dependence, and feasible alternatives. Assess the reasons each affected person has to reject the rule; aggregate performance does not settle that comparison.",
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "The same policy can impose very different personal costs."
       },
       {
         "kind": "bullets",
@@ -8247,11 +8274,12 @@
       },
       {
         "kind": "art",
-        "title": "An Argument Open to Challenge",
-        "image": "open_archive",
-        "description": "An archive opens toward a public courtyard where several readers compare records.",
-        "notes": "A public claim gains warrant through inspectable evidence and reasoned challenge. Access and correction affect who can participate.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "title": "Make Evidence Inspectable",
+        "image": "open_evidence",
+        "description": "An open cabinet, unrolled records, an untied cord, and a magnifying lens occupy an accessible table.",
+        "notes": "A public claim should expose the observations and transformations needed to examine it, subject to justified protection of people. Access, correction procedures, and reproducible code determine how others can challenge the inference.",
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "Independent scrutiny requires access to records and transformations."
       },
       {
         "kind": "bullets",
@@ -8553,11 +8581,12 @@
     "slides": [
       {
         "kind": "art",
-        "title": "A Decision Before Affected People",
-        "image": "public_council",
-        "description": "A market council hears a resident explaining the consequences of a proposed change.",
-        "notes": "A recommendation needs to explain its consequences to the people who bear them.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "title": "Include People Beyond the Transaction",
+        "image": "stakeholder_reach",
+        "description": "Ripples from a commercial pier reach a household landing, a reed bed, and fields across the same water.",
+        "notes": "Identify people whose lives change even when they do not appear in the transaction data. Explain the pathway of each burden and the authority affected people have to contest the decision.",
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "A commercial decision can impose costs beyond its customers."
       },
       {
         "kind": "bullets",
@@ -8834,11 +8863,12 @@
       },
       {
         "kind": "art",
-        "title": "A Decision Reconsidered",
-        "image": "return_to_market",
-        "description": "A merchant returns to a market and listens to customers beside the same open ledger.",
-        "notes": "Deployment supplies new evidence and new reasons. A decision remains open to correction after it succeeds commercially.",
-        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md."
+        "title": "Keep the Decision Open to Revision",
+        "image": "revisable_decision",
+        "description": "An adjustable sluice divides water between a planting bed and a channel where excess water has pooled.",
+        "notes": "Monitor the consequences of deployment and specify who can pause or revise the policy. Commercial success leaves open whether the decision remains justified to those affected.",
+        "source": "Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.",
+        "caption": "Observed consequences should change how a policy operates."
       },
       {
         "kind": "figure",

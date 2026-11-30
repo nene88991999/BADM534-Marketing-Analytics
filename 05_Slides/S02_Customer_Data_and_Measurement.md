@@ -40,9 +40,11 @@ Marketing Analytics. By Nathan Yang.
 
 ## Slide 2: What Reaches the Record?
 
+The collection process determines whose behavior becomes data.
+
 ![A fisher records a selected catch while smaller fish remain in the river.](assets/observation_net.png)
 
-A fisher records a selected catch while smaller fish remain in the river.
+**Image description:** A fisher records a selected catch while smaller fish remain in the river.
 
 The recorded sample depends on the collection process. The analogy concerns selection, not the numerical size of any bias.
 
@@ -310,13 +312,15 @@ The denominator determines whose experience counts. Pending requests require fol
 
 Source: [Midpoint activity](activities/S02.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
 
-## Slide 27: Who Can Examine the Record?
+## Slide 27: Access to the Record
 
-![An archive keeper receives a household ledger through an open window beside a closed shutter.](assets/archive_windows.png)
+A public claim can rest on evidence that outsiders cannot inspect.
 
-An archive keeper receives a household ledger through an open window beside a closed shutter.
+![Records and a key sit inside a locked glass cabinet; the reading tray outside is empty.](assets/restricted_record.png)
 
-Access determines who can inspect a record and challenge the public claim based on it.
+**Image description:** Records and a key sit inside a locked glass cabinet; the reading tray outside is empty.
+
+Access restrictions determine who can inspect a record, reproduce a transformation, and challenge an interpretation. Public confidence also depends on the institutions governing access.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 

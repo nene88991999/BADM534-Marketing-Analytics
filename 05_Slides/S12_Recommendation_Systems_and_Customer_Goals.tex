@@ -9,7 +9,8 @@
 \end{frame}
 \begin{frame}[plain]
 \begin{tikzpicture}[remember picture,overlay]
-\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/recommendation_library.png}};
+\node[anchor=north,inner sep=0pt] at (current page.north) {\includegraphics[width=\paperwidth,height=.81\paperheight,keepaspectratio]{assets/recommendation_library.png}};
+\node[anchor=south west,inner sep=0pt,text width=.92\paperwidth,align=left,text=IlliniBlue] at ([xshift=.65cm,yshift=.32cm]current page.south west) {{\fontsize{16}{19}\selectfont\bfseries Which Options Are Offered?\par}\vspace{.10cm}{\fontsize{12}{14.5}\selectfont Ranking begins with the alternatives a system makes available.\par}};
 \end{tikzpicture}
 \note{A recommendation begins with the options made available. Accurate ranking within a restricted selection can still omit a useful alternative.
 
@@ -343,9 +344,10 @@ M7, Section 7.15, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mo
 \end{frame}
 \begin{frame}[plain]
 \begin{tikzpicture}[remember picture,overlay]
-\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/chosen_path.png}};
+\node[anchor=north,inner sep=0pt] at (current page.north) {\includegraphics[width=\paperwidth,height=.81\paperheight,keepaspectratio]{assets/customer_destination.png}};
+\node[anchor=south west,inner sep=0pt,text width=.92\paperwidth,align=left,text=IlliniBlue] at ([xshift=.65cm,yshift=.32cm]current page.south west) {{\fontsize{16}{19}\selectfont\bfseries Respect the Customer’s Goal\par}\vspace{.10cm}{\fontsize{12}{14.5}\selectfont A useful recommendation serves the destination the customer chooses.\par}};
 \end{tikzpicture}
-\note{Customer goals supply a reason for ranking alternatives. The guide remains answerable to the destination the traveler chooses.
+\note{A system can maximize engagement while delaying the customer’s goal. Define success from the customer’s intended outcome and preserve the ability to choose a different route.
 
 Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 \end{frame}

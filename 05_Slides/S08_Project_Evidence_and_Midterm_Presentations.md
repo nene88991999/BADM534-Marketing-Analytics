@@ -37,13 +37,15 @@ Session 08. M1-M5. 170 minutes.
 
 Marketing Analytics. By Nathan Yang.
 
-## Slide 2: A Recommendation and Its Missing Premise
+## Slide 2: Supply the Missing Premise
 
-![A group examines a ledger, goods, and an empty space before agreeing with a proposal.](assets/evidence_council.png)
+A calculation supports a recommendation only with a justified inference.
 
-A group examines a ledger, goods, and an empty space before agreeing with a proposal.
+![An incomplete stone arch rests on temporary support; its missing keystone lies nearby.](assets/missing_premise.png)
 
-A convincing calculation can leave a premise unresolved. Identify the observation or reason that would complete the inference.
+**Image description:** An incomplete stone arch rests on temporary support; its missing keystone lies nearby.
+
+State the premise connecting a calculated result to the recommended action. Predictive accuracy alone does not establish customer benefit, causal effectiveness, or permission to act.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
@@ -290,13 +292,15 @@ Peer scrutiny should explain why a concern matters and what evidence would resol
 
 Source: [Midpoint activity](activities/S08.md). [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
 
-## Slide 27: A Reason to Revise
+## Slide 27: Preserve the Earlier Record
 
-![Two readers compare an original ledger with a corrected copy in an open study.](assets/ledger_revision.png)
+A correction should identify what changed and why.
 
-Two readers compare an original ledger with a corrected copy in an open study.
+![A translucent tracing sheet revises one joint in an ink drawing while leaving the original visible underneath.](assets/versioned_record.png)
 
-A revision should preserve the earlier record and identify the premise changed by the correction.
+**Image description:** A translucent tracing sheet revises one joint in an ink drawing while leaving the original visible underneath.
+
+Preserve the earlier analysis, locate the changed observation or assumption, and explain its consequence for the decision. Traceability makes a correction available for independent scrutiny.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 

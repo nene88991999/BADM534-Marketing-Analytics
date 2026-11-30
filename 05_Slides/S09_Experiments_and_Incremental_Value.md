@@ -39,13 +39,15 @@ Session 09. M6. 170 minutes.
 
 Marketing Analytics. By Nathan Yang.
 
-## Slide 2: Comparable Markets Receive Different Assignments
+## Slide 2: Assignment Creates the Comparison
 
-![Two routes deliver comparable packages to separate markets.](assets/experiment_bridges.png)
+Random assignment separates treatment choice from expected outcomes.
 
-Two routes deliver comparable packages to separate markets.
+![Mixed seeds from one common bowl are distributed into two smaller bowls beside a small die.](assets/random_assignment.png)
 
-Assignment supplies a comparison only under the relevant design and exposure conditions.
+**Image description:** Mixed seeds from one common bowl are distributed into two smaller bowls beside a small die.
+
+Random assignment makes treatment independent of potential outcomes in expectation under the design. Realized groups can still differ, and valid inference must respect the unit of assignment and exposure.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
@@ -324,9 +326,11 @@ Source: [Midpoint activity](activities/S09.md). [M6 lecture notes](../06_Lecture
 
 ## Slide 27: A Quiet Signal and an Approaching Storm
 
+A quiet indicator can miss a consequential change.
+
 ![A watchkeeper studies a still pond while clouds gather beyond a ridge.](assets/missed_storm.png)
 
-A watchkeeper studies a still pond while clouds gather beyond a ridge.
+**Image description:** A watchkeeper studies a still pond while clouds gather beyond a ridge.
 
 A quiet indicator can miss a consequential change. Detection depends on the indicator, noise, and the size of the change.
 

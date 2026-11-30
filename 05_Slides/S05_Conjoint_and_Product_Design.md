@@ -38,13 +38,15 @@ Session 05. M4. 170 minutes.
 
 Marketing Analytics. By Nathan Yang.
 
-## Slide 2: Customers Compare Product Bundles
+## Slide 2: Compare Product Attributes
 
-![Customers compare bundles at several market stalls.](assets/product_choices.png)
+Customers trade off features, price, and the option to leave.
 
-Customers compare bundles at several market stalls.
+![Four tea-serving bundles differ in material, size, handle, and included cups; an empty space remains beside them.](assets/product_attributes.png)
 
-A bundle competes with other products and the option to leave without buying.
+**Image description:** Four tea-serving bundles differ in material, size, handle, and included cups; an empty space remains beside them.
+
+A conjoint design varies product attributes systematically. Choice also depends on price and an outside option; the still life supplies the product analogy, while the experimental design supplies the comparison.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
@@ -317,9 +319,11 @@ Source: [Midpoint activity](activities/S05.md). [M4 lecture notes](../06_Lecture
 
 ## Slide 27: The Option to Leave
 
+The option to decline is part of the choice set.
+
 ![A customer can enter a tea market or take an unobstructed path home.](assets/choice_exit.png)
 
-A customer can enter a tea market or take an unobstructed path home.
+**Image description:** A customer can enter a tea market or take an unobstructed path home.
 
 An outside option is both a demand alternative and part of a feasible choice. Its quality matters when interpreting willingness to pay.
 

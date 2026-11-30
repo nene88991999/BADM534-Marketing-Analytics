@@ -40,13 +40,15 @@ Session 14. M8, M9. 170 minutes.
 
 Marketing Analytics. By Nathan Yang.
 
-## Slide 2: Reasons Owed to Other People
+## Slide 2: Consider Unequal Burdens
 
-![Residents, merchants, and officials deliberate in an open courtyard at the same table.](assets/deliberation_courtyard.png)
+The same policy can impose very different personal costs.
 
-Residents, merchants, and officials deliberate in an open courtyard at the same table.
+![A level beam rests on stone and fragile porcelain; the porcelain support shows a fine crack.](assets/unequal_burdens.png)
 
-The affected person can ask why a principle should govern their treatment. Institutional authority does not replace that justification.
+**Image description:** A level beam rests on stone and fragile porcelain; the porcelain support shows a fine crack.
+
+A uniform rule can impose unequal burdens because people differ in resources, dependence, and feasible alternatives. Assess the reasons each affected person has to reject the rule; aggregate performance does not settle that comparison.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
@@ -316,13 +318,15 @@ Reasonable rejection considers personal reasons for rejecting principles, includ
 
 Source: [Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32.
 
-## Slide 27: An Argument Open to Challenge
+## Slide 27: Make Evidence Inspectable
 
-![An archive opens toward a public courtyard where several readers compare records.](assets/open_archive.png)
+Independent scrutiny requires access to records and transformations.
 
-An archive opens toward a public courtyard where several readers compare records.
+![An open cabinet, unrolled records, an untied cord, and a magnifying lens occupy an accessible table.](assets/open_evidence.png)
 
-A public claim gains warrant through inspectable evidence and reasoned challenge. Access and correction affect who can participate.
+**Image description:** An open cabinet, unrolled records, an untied cord, and a magnifying lens occupy an accessible table.
+
+A public claim should expose the observations and transformations needed to examine it, subject to justified protection of people. Access, correction procedures, and reproducible code determine how others can challenge the inference.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 

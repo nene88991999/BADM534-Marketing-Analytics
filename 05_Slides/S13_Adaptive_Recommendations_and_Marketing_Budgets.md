@@ -38,13 +38,15 @@ Session 13. M8. 170 minutes.
 
 Marketing Analytics. By Nathan Yang.
 
-## Slide 2: Recommendations Shape Future Paths
+## Slide 2: Exposure Shapes What is Learned
 
-![A gardener observes a well-traveled path and a less familiar route through varied trees.](assets/recommendation_garden.png)
+Repeated recommendations can reinforce the same observed choices.
 
-A gardener observes a well-traveled path and a less familiar route through varied trees.
+![A deeply worn garden loop returns to one flower bed while leaf-covered branches lead toward other groves.](assets/exposure_feedback.png)
 
-Repeated exposure changes what is learned and what remains unexplored.
+**Image description:** A deeply worn garden loop returns to one flower bed while leaf-covered branches lead toward other groves.
+
+Repeated exposure generates more observations for the same options. Evaluate how the policy changes the evidence available for later rankings and whether exploration reaches useful alternatives.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
@@ -327,9 +329,11 @@ Source: [Midpoint activity](activities/S13.md). [M8 lecture notes](../06_Lecture
 
 ## Slide 27: One Budget, Several Uses
 
+Resources used for one objective are unavailable to another.
+
 ![A keeper allocates water from one reservoir among several garden channels.](assets/shared_reservoir.png)
 
-A keeper allocates water from one reservoir among several garden channels.
+**Image description:** A keeper allocates water from one reservoir among several garden channels.
 
 Resources assigned to one use are unavailable to another. Compare marginal consequences and the people dependent on each use.
 

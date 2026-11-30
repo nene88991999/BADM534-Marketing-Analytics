@@ -40,9 +40,11 @@ Marketing Analytics. By Nathan Yang.
 
 ## Slide 2: A View Depends on Its Frame
 
+A visual comparison depends on its scale and frame.
+
 ![Travelers examine a mountain through differently positioned wooden frames.](assets/proportional_views.png)
 
-Travelers examine a mountain through differently positioned wooden frames.
+**Image description:** Travelers examine a mountain through differently positioned wooden frames.
 
 An unchanged object can appear different under a changed frame. A statistical graphic needs a defensible scale and comparison.
 
@@ -308,13 +310,15 @@ Nutrition knowledge can improve data assessment when the screen matches the popu
 
 Source: [Midpoint activity](activities/S03.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
 
-## Slide 27: Following the Same People
+## Slide 27: Preserve the Pairing
 
-![Two travelers leave and return along paired paths.](assets/paired_journeys.png)
+Change within the same people requires linked observations.
 
-Two travelers leave and return along paired paths.
+![Continuous silk threads connect distinctive beads at two points, preserving each pair through crossings.](assets/paired_threads.png)
 
-A change within the same people differs from a comparison between unrelated groups. Preserve identity when the question concerns change.
+**Image description:** Continuous silk threads connect distinctive beads at two points, preserving each pair through crossings.
+
+A before-and-after comparison within the same people uses the identity connecting their observations. Separate group averages can change because the composition of the groups changes.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 

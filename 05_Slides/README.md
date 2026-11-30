@@ -36,7 +36,7 @@ The [course map](../COURSE_MAP.md#worked-examples-and-practice) links recurring 
 
 ## Figures, Artwork, and Editing
 
-The decks follow the 16:9 parchment Beamer template and Illinois palette. Thirty-one new conceptual TikZ figures supplement the analytical figures shared with the lecture notes. Thirty distinct Chinese ink-and-color illustrations provide two scenes per meeting. [Art direction](ART_DIRECTION.md) records the brushwork conventions; [provenance and prompts](assets/PROVENANCE.md) identify the generated artwork. Artistic scenes are conceptual analogies. Quantitative comparisons remain in editable analytical figures.
+The decks follow the 16:9 parchment Beamer template and Illinois palette. Thirty-one conceptual TikZ figures supplement the analytical figures shared with the lecture notes. Thirty-five distinct Chinese ink-and-color illustrations provide two scenes per scheduled meeting and five additional images for the tobacco and Grubhub cases. Each painting has a projected title and concise conceptual caption. Subjects include linked threads for paired observations, overlapping washes for common support, a missing keystone for an unresolved premise, and a folded receipt for price disclosure. [Art direction](ART_DIRECTION.md) records the brushwork and composition conventions; [provenance and prompts](assets/PROVENANCE.md) identify the generated artwork. Quantitative comparisons remain in editable analytical figures.
 
 Edit [session sources](source/sessions.json), [the common theme](theme.tex), and the relevant figure source. Follow [the build commands](BUILD.md) to regenerate LaTeX, Markdown, and PDF together. [AGENTS.md](AGENTS.md) records the editing and verification conventions.
 
@@ -44,8 +44,8 @@ Edit [session sources](source/sessions.json), [the common theme](theme.tex), and
 
 [Tobacco Advertising and Consumer Agency: PDF](C01_Tobacco_Advertising.pdf) | [Complete Companion](C01_Tobacco_Advertising.md) | [Editable LaTeX](C01_Tobacco_Advertising.tex)
 
-This alternative 170-minute sequence has 45 slides, original ad images, nine editable TikZ diagrams, two existing Chinese ink-and-color illustrations, and a midpoint activity on slides 22–26. It is separate from the 15 scheduled meeting decks and the 675-slide combined file. [Detailed notes](../06_Lecture_Notes/Tobacco_Advertising_Case.pdf) and [complete Python](../03_Data_and_Code/Tobacco_Advertising/README.md) supply the calculations.
+This alternative 170-minute sequence has 45 slides, original ad images, nine editable TikZ diagrams, two Chinese ink-and-color illustrations about dependence and delayed health consequences, and a midpoint activity on slides 22–26. It is separate from the 15 scheduled meeting decks and the 675-slide combined file. [Detailed notes](../06_Lecture_Notes/Tobacco_Advertising_Case.pdf) and [complete Python](../03_Data_and_Code/Tobacco_Advertising/README.md) supply the calculations.
 
 ## Grubhub Case
 
-[C02: Fees, Exit, and Consumer Agency](C02_Grubhub.pdf) contains 45 slides for an alternative 170-minute sequence, with a 25-minute activity on slides 22–26 and a ten-minute break. It adds no calendar meeting. The [Markdown companion](C02_Grubhub.md), [full notes](../06_Lecture_Notes/cases/Grubhub.md), and [data and code](../03_Data_and_Code/Grubhub/README.md) supply the evidence and complete calculations.
+[C02: Fees, Exit, and Consumer Agency](C02_Grubhub.pdf) contains 45 slides for an alternative 170-minute sequence, with a 25-minute activity on slides 22–26 and a ten-minute break. Three paintings connect total-price disclosure, the burdens on customers, restaurants, and couriers, and the ability to leave. It adds no calendar meeting. The [Markdown companion](C02_Grubhub.md), [full notes](../06_Lecture_Notes/cases/Grubhub.md), and [data and code](../03_Data_and_Code/Grubhub/README.md) supply the evidence and complete calculations.

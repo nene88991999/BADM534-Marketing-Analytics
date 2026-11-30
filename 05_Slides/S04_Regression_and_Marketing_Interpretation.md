@@ -40,9 +40,11 @@ Marketing Analytics. By Nathan Yang.
 
 ## Slide 2: A Busy Market and a Marketing Decision
 
+Managers often promote when they already expect demand to rise.
+
 ![A merchant hangs lanterns while a festival crowd approaches the market.](assets/crowded_market.png)
 
-A merchant hangs lanterns while a festival crowd approaches the market.
+**Image description:** A merchant hangs lanterns while a festival crowd approaches the market.
 
 Sales and promotion can increase together because managers anticipate demand. The association combines the response to promotion with the reason for choosing it.
 
@@ -317,9 +319,11 @@ Source: [Midpoint activity](activities/S04.md). [M3 lecture notes](../06_Lecture
 
 ## Slide 27: Conditions Behind an Observed Response
 
+Observed responses combine the intervention with surrounding conditions.
+
 ![Boats encounter different currents on the same river.](assets/hidden_currents.png)
 
-Boats encounter different currents on the same river.
+**Image description:** Boats encounter different currents on the same river.
 
 Observed movement combines the chosen action with surrounding conditions. Regression requires an account of those conditions before a causal interpretation.
 

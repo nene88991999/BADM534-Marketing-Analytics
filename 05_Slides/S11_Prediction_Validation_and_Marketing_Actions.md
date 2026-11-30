@@ -40,13 +40,15 @@ Session 11. M7. 170 minutes.
 
 Marketing Analytics. By Nathan Yang.
 
-## Slide 2: A Forecast Before the Boats Arrive
+## Slide 2: Forecast at the Decision Time
 
-![A harbor keeper plans storage while boats are still beyond the mist.](assets/future_harbor.png)
+Use the information available before the outcome arrives.
 
-A harbor keeper plans storage while boats are still beyond the mist.
+![Crates and an order ledger are clear in a storehouse foreground; arriving boats are partly hidden in harbor mist.](assets/forecast_cutoff.png)
 
-A forecast can use only information available when the decision is made.
+**Image description:** Crates and an order ledger are clear in a storehouse foreground; arriving boats are partly hidden in harbor mist.
+
+Define the information available when the forecast is used. Future outcomes and later revisions belong outside the training features for that decision.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
@@ -325,13 +327,15 @@ Predictive metrics answer different questions. A model’s ranking, probability 
 
 Source: [Midpoint activity](activities/S11.md). [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
 
-## Slide 27: Preparation Under Uncertainty
+## Slide 27: Act Under Uncertainty
 
-![A farmer prepares both an open field and a sheltered storage area beneath uncertain skies.](assets/uncertain_weather.png)
+The cost of an error matters alongside forecast accuracy.
 
-A farmer prepares both an open field and a sheltered storage area beneath uncertain skies.
+![A clear foreground stream spreads into several faint, overlapping courses beside a grain store.](assets/prediction_spread.png)
 
-Uncertainty affects how much protection is worth providing. The action depends on consequences as well as forecast quality.
+**Image description:** A clear foreground stream spreads into several faint, overlapping courses beside a grain store.
+
+A forecast distribution supports decisions about capacity, protection, or abstention. The chosen action depends on the losses attached to different outcomes and the coverage of the uncertainty statement.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 

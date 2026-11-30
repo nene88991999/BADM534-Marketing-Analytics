@@ -39,13 +39,15 @@ Session 07. M5. 170 minutes.
 
 Marketing Analytics. By Nathan Yang.
 
-## Slide 2: Accounts Need Context
+## Slide 2: Keep the Passage in Context
 
-![Residents and a merchant compare their accounts around an open pavilion table.](assets/voices_pavilion.png)
+A fragment changes meaning when its source and setting disappear.
 
-Residents and a merchant compare their accounts around an open pavilion table.
+![A torn strip fits into a larger ink painting, completing strokes that are ambiguous in isolation.](assets/context_scrolls.png)
 
-A source passage has a speaker, a setting, and a purpose. Interpretation must preserve those connections.
+**Image description:** A torn strip fits into a larger ink painting, completing strokes that are ambiguous in isolation.
+
+Interpret a passage with its speaker, surrounding exchange, date, and institutional setting. A keyword or isolated sentence may omit the qualification that governs its meaning.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
@@ -317,9 +319,11 @@ Source: [Midpoint activity](activities/S07.md). [M5 lecture notes](../06_Lecture
 
 ## Slide 27: Distance and Connection
 
+Geographic proximity does not guarantee network access.
+
 ![Island villages have unequal bridge connections despite their physical proximity.](assets/distant_islands.png)
 
-Island villages have unequal bridge connections despite their physical proximity.
+**Image description:** Island villages have unequal bridge connections despite their physical proximity.
 
 A network defines reachable relationships. Geographic proximity and graph access answer different questions.
 

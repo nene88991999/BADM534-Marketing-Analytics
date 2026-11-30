@@ -41,9 +41,11 @@ Marketing Analytics. By Nathan Yang.
 
 ## Slide 2: Costs Before Completion
 
+Costs can arise before a planned facility ever opens.
+
 ![A partly built bridge ends before reaching a village, while residents carry materials toward its foundations.](assets/unfinished_bridge.png)
 
-A partly built bridge ends before reaching a village, while residents carry materials toward its foundations.
+**Image description:** A partly built bridge ends before reaching a village, while residents carry materials toward its foundations.
 
 Investment can create obligations even when a planned facility never opens. Exposure needs an institutional definition.
 
@@ -322,13 +324,15 @@ A comparison is defensible through an institutional argument. The possibility of
 
 Source: [Midpoint activity](activities/S10.md). [M6 lecture notes](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
 
-## Slide 27: The People a Comparison Leaves Out
+## Slide 27: Who Remains Comparable?
 
-![Travelers pass through a narrow mountain opening while another group waits on a different route.](assets/narrow_pass.png)
+A narrower comparison can leave affected people outside the evidence.
 
-Travelers pass through a narrow mountain opening while another group waits on a different route.
+![Two broad translucent ink washes share a narrow overlap; seed-like marks extend beyond it on both sides.](assets/common_support.png)
 
-A highly selected comparison can answer a narrower question. Describe the excluded people and the grounds for applying the result to them.
+**Image description:** Two broad translucent ink washes share a narrow overlap; seed-like marks extend beyond it on both sides.
+
+Restricting a comparison to common support changes the population addressed by the estimate. State whose outcomes remain represented and whether the policy decision concerns a broader population.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 

@@ -9,9 +9,10 @@
 \end{frame}
 \begin{frame}[plain]
 \begin{tikzpicture}[remember picture,overlay]
-\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/evidence_council.png}};
+\node[anchor=north,inner sep=0pt] at (current page.north) {\includegraphics[width=\paperwidth,height=.81\paperheight,keepaspectratio]{assets/missing_premise.png}};
+\node[anchor=south west,inner sep=0pt,text width=.92\paperwidth,align=left,text=IlliniBlue] at ([xshift=.65cm,yshift=.32cm]current page.south west) {{\fontsize{16}{19}\selectfont\bfseries Supply the Missing Premise\par}\vspace{.10cm}{\fontsize{12}{14.5}\selectfont A calculation supports a recommendation only with a justified inference.\par}};
 \end{tikzpicture}
-\note{A convincing calculation can leave a premise unresolved. Identify the observation or reason that would complete the inference.
+\note{State the premise connecting a calculated result to the recommended action. Predictive accuracy alone does not establish customer benefit, causal effectiveness, or permission to act.
 
 Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 \end{frame}
@@ -336,9 +337,10 @@ Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M04_Conjoin
 \end{frame}
 \begin{frame}[plain]
 \begin{tikzpicture}[remember picture,overlay]
-\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/ledger_revision.png}};
+\node[anchor=north,inner sep=0pt] at (current page.north) {\includegraphics[width=\paperwidth,height=.81\paperheight,keepaspectratio]{assets/versioned_record.png}};
+\node[anchor=south west,inner sep=0pt,text width=.92\paperwidth,align=left,text=IlliniBlue] at ([xshift=.65cm,yshift=.32cm]current page.south west) {{\fontsize{16}{19}\selectfont\bfseries Preserve the Earlier Record\par}\vspace{.10cm}{\fontsize{12}{14.5}\selectfont A correction should identify what changed and why.\par}};
 \end{tikzpicture}
-\note{A revision should preserve the earlier record and identify the premise changed by the correction.
+\note{Preserve the earlier analysis, locate the changed observation or assumption, and explain its consequence for the decision. Traceability makes a correction available for independent scrutiny.
 
 Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 \end{frame}

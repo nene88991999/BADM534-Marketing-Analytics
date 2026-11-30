@@ -9,9 +9,10 @@
 \end{frame}
 \begin{frame}[plain]
 \begin{tikzpicture}[remember picture,overlay]
-\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/future_harbor.png}};
+\node[anchor=north,inner sep=0pt] at (current page.north) {\includegraphics[width=\paperwidth,height=.81\paperheight,keepaspectratio]{assets/forecast_cutoff.png}};
+\node[anchor=south west,inner sep=0pt,text width=.92\paperwidth,align=left,text=IlliniBlue] at ([xshift=.65cm,yshift=.32cm]current page.south west) {{\fontsize{16}{19}\selectfont\bfseries Forecast at the Decision Time\par}\vspace{.10cm}{\fontsize{12}{14.5}\selectfont Use the information available before the outcome arrives.\par}};
 \end{tikzpicture}
-\note{A forecast can use only information available when the decision is made.
+\note{Define the information available when the forecast is used. Future outcomes and later revisions belong outside the training features for that decision.
 
 Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 \end{frame}
@@ -373,9 +374,10 @@ M7 §7.22. \url{../03_Data_and_Code/LLM_Revalidation/README.md}}
 \end{frame}
 \begin{frame}[plain]
 \begin{tikzpicture}[remember picture,overlay]
-\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/uncertain_weather.png}};
+\node[anchor=north,inner sep=0pt] at (current page.north) {\includegraphics[width=\paperwidth,height=.81\paperheight,keepaspectratio]{assets/prediction_spread.png}};
+\node[anchor=south west,inner sep=0pt,text width=.92\paperwidth,align=left,text=IlliniBlue] at ([xshift=.65cm,yshift=.32cm]current page.south west) {{\fontsize{16}{19}\selectfont\bfseries Act Under Uncertainty\par}\vspace{.10cm}{\fontsize{12}{14.5}\selectfont The cost of an error matters alongside forecast accuracy.\par}};
 \end{tikzpicture}
-\note{Uncertainty affects how much protection is worth providing. The action depends on consequences as well as forecast quality.
+\note{A forecast distribution supports decisions about capacity, protection, or abstention. The chosen action depends on the losses attached to different outcomes and the coverage of the uncertainty statement.
 
 Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 \end{frame}

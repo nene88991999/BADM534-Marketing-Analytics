@@ -8,6 +8,7 @@ import hashlib
 import importlib.util
 import json
 import re
+import unicodedata
 from urllib.parse import unquote
 
 from pypdf import PdfReader
@@ -26,6 +27,15 @@ def local_file(base, target):
     path.relative_to(ROOT)
     require(path.is_file(), f'Missing file: {path.relative_to(ROOT)}')
     return path
+
+
+def check_art_caption(slide, page, label):
+    for field in ('caption', 'description', 'notes'):
+        require(bool(slide.get(field)), f'{label}: artwork has no {field}')
+    normalize = lambda text: ' '.join(unicodedata.normalize('NFKC', text).split())
+    projected = normalize(page.extract_text())
+    require(normalize(slide['title']) in projected, f'{label}: artwork title is absent from PDF')
+    require(normalize(slide['caption']) in projected, f'{label}: artwork caption is absent from PDF')
 
 
 def main():
@@ -76,7 +86,25 @@ def main():
         require(tex.count(r'\begin{frame}') == count, f'{label}: LaTeX frame count differs')
         pdf = PdfReader(local_file(HERE, s['stem'] + '.pdf'))
         require(len(pdf.pages) == count, f'{label}: PDF page count differs')
+        for n, slide in enumerate(s['slides'], 1):
+            if slide['kind'] == 'art':
+                check_art_caption(slide, pdf.pages[n], f'{label}, slide {n + 1}')
         counts.append(count)
+    core_art_count = len(arts)
+    for case_file in ('tobacco_case.json', 'grubhub_case.json'):
+        case = json.loads((HERE / 'source' / case_file).read_text())
+        pdf = PdfReader(local_file(HERE, case['stem'] + '.pdf'))
+        require(len(pdf.pages) == len(case['slides']) + 1 == 45,
+                f"{case['stem']}: case slide count differs")
+        companion = local_file(HERE, case['stem'] + '.md')
+        files.add(companion)
+        for n, slide in enumerate(case['slides'], 1):
+            if slide['kind'] == 'art':
+                arts.add(slide['image'])
+                local_file(HERE, f"assets/{slide['image']}.png")
+                check_art_caption(slide, pdf.pages[n], f"{case['stem']}, slide {n + 1}")
+                require(slide['caption'] in companion.read_text(),
+                        f"{case['stem']}: companion lacks artwork caption")
     files.update([HERE / 'README.md', HERE / 'SESSION_PLAN.md', HERE / 'activities/README.md'])
     checked_links = 0
     for path in files:
@@ -86,6 +114,7 @@ def main():
             local_file(path.parent, target)
             checked_links += 1
     require(arts == {a['id'] for a in manifest}, 'Artwork manifest and session usage differ')
+    require(course['lectures']['artwork_count'] == len(arts), 'Course artwork count differs')
     for a in manifest:
         data = local_file(HERE / 'assets', a['file']).read_bytes()
         require(hashlib.sha256(data).hexdigest() == a['sha256'], f"Artwork hash differs: {a['id']}")
@@ -94,7 +123,9 @@ def main():
     require(course['lectures']['slides'] == sum(counts), 'Course metadata has a stale slide count')
     print(json.dumps({'sessions': len(sessions), 'slides': sum(counts), 'slides_per_session': counts,
                       'minutes_per_session': 170, 'midpoint_activities': len(sessions),
-                      'distinct_artworks': len(arts), 'distinct_tikz_sources': len(figures),
+                      'distinct_artworks': len(arts), 'scheduled_session_artworks': core_art_count,
+                      'case_artworks': len(arts) - core_art_count,
+                      'distinct_tikz_sources': len(figures),
                       'local_links_checked': checked_links}, indent=2))
 
 

@@ -41,9 +41,11 @@ Marketing Analytics. By Nathan Yang.
 
 ## Slide 2: A Merchant Chooses a Market
 
+A forecast is useful when it improves an available decision.
+
 ![A merchant compares routes to different markets.](assets/decision_river.png)
 
-A merchant compares routes to different markets.
+**Image description:** A merchant compares routes to different markets.
 
 The usefulness of a forecast depends on which action the merchant can change.
 
@@ -316,13 +318,15 @@ Agreement with an aggregate is only one verification condition. Different assign
 
 Source: [Midpoint activity](activities/S01.md). [M1 lecture notes](../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md)
 
-## Slide 27: A Calculation Worth Checking
+## Slide 27: Check the Connections
 
-![A craftsperson tests a bridge model beside the real bridge.](assets/tested_bridge.png)
+A convincing output still depends on its inputs and transformations.
 
-A craftsperson tests a bridge model beside the real bridge.
+![A fitted wooden joint sits beside its separated pieces, pegs, and measuring tools.](assets/inspected_joint.png)
 
-A completed analytical artifact still needs independent checks of the joints connecting inputs, calculations, and interpretation.
+**Image description:** A fitted wooden joint sits beside its separated pieces, pegs, and measuring tools.
+
+An analytical result depends on joins, units, transformations, and interpretation. Independent checks should examine these connections, including a hand-calculated example.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 

@@ -9,7 +9,8 @@
 \end{frame}
 \begin{frame}[plain]
 \begin{tikzpicture}[remember picture,overlay]
-\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/proportional_views.png}};
+\node[anchor=north,inner sep=0pt] at (current page.north) {\includegraphics[width=\paperwidth,height=.81\paperheight,keepaspectratio]{assets/proportional_views.png}};
+\node[anchor=south west,inner sep=0pt,text width=.92\paperwidth,align=left,text=IlliniBlue] at ([xshift=.65cm,yshift=.32cm]current page.south west) {{\fontsize{16}{19}\selectfont\bfseries A View Depends on Its Frame\par}\vspace{.10cm}{\fontsize{12}{14.5}\selectfont A visual comparison depends on its scale and frame.\par}};
 \end{tikzpicture}
 \note{An unchanged object can appear different under a changed frame. A statistical graphic needs a defensible scale and comparison.
 
@@ -353,9 +354,10 @@ Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M02_Custome
 \end{frame}
 \begin{frame}[plain]
 \begin{tikzpicture}[remember picture,overlay]
-\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/paired_journeys.png}};
+\node[anchor=north,inner sep=0pt] at (current page.north) {\includegraphics[width=\paperwidth,height=.81\paperheight,keepaspectratio]{assets/paired_threads.png}};
+\node[anchor=south west,inner sep=0pt,text width=.92\paperwidth,align=left,text=IlliniBlue] at ([xshift=.65cm,yshift=.32cm]current page.south west) {{\fontsize{16}{19}\selectfont\bfseries Preserve the Pairing\par}\vspace{.10cm}{\fontsize{12}{14.5}\selectfont Change within the same people requires linked observations.\par}};
 \end{tikzpicture}
-\note{A change within the same people differs from a comparison between unrelated groups. Preserve identity when the question concerns change.
+\note{A before-and-after comparison within the same people uses the identity connecting their observations. Separate group averages can change because the composition of the groups changes.
 
 Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 \end{frame}

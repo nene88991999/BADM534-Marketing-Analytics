@@ -1,40 +1,45 @@
 # Artwork Provenance
 
-Thirty original digital illustrations accompany the lectures. Four were generated on November 2, 2026 and refined in a second pass. Twenty-six were generated on November 29, 2026. All used the built-in image-generation tool. The images depict conceptual decisions and make no claim to show measured data or historical events.
+Thirty-five original digital illustrations accompany the lectures: thirty in the fifteen scheduled sessions, two in the tobacco case, and three in the Grubhub case. Twenty-two images were generated with the built-in image-generation tool on November 29, 2026 for specific conceptual relationships; thirteen earlier images remain in use. Each image has a projected title and conceptual caption, a text description, and an interpretation in its Markdown companion.
 
-The visual conventions emphasize calligraphic variation, dry-brush breaks, textured mountain strokes, diluted distant washes, open paper, and restrained Illinois orange accents. The [art direction](../ART_DIRECTION.md) records the museum sources and technique. No museum artwork was copied into these assets.
+The visual conventions emphasize calligraphic variation, dry-brush breaks, restrained washes, open paper, and Illinois navy and orange. Subjects include objects, interiors, landscapes, and abstract patterns. The [art direction](../ART_DIRECTION.md) records the museum sources and technique. No museum artwork was copied into these assets. These conceptual paintings supply no numerical evidence, historical reconstruction, or documentation of an observed company practice.
 
-| File | Session | Concept |
+| File | Deck / Slide | Conceptual Connection |
 | --- | --- | --- |
-| [decision_river.png](decision_river.png) | 01 | A merchant compares routes to different markets. |
-| [tested_bridge.png](tested_bridge.png) | 01 | A craftsperson tests a bridge model beside the real bridge. |
-| [observation_net.png](observation_net.png) | 02 | A fisher records a selected catch while smaller fish remain in the river. |
-| [archive_windows.png](archive_windows.png) | 02 | An archive keeper receives a household ledger through an open window beside a closed shutter. |
-| [proportional_views.png](proportional_views.png) | 03 | Travelers examine a mountain through differently positioned wooden frames. |
-| [paired_journeys.png](paired_journeys.png) | 03 | Two travelers leave and return along paired paths. |
-| [crowded_market.png](crowded_market.png) | 04 | A merchant hangs lanterns while a festival crowd approaches the market. |
-| [hidden_currents.png](hidden_currents.png) | 04 | Boats encounter different currents on the same river. |
-| [product_choices.png](product_choices.png) | 05 | Customers compare bundles at several market stalls. |
-| [choice_exit.png](choice_exit.png) | 05 | A customer can enter a tea market or take an unobstructed path home. |
-| [distinct_groves.png](distinct_groves.png) | 06 | A gardener observes several groves under different soil and sunlight. |
-| [prepaid_ferry.png](prepaid_ferry.png) | 06 | A traveler with a prepaid ferry token considers a boat and an open path to another destination. |
-| [voices_pavilion.png](voices_pavilion.png) | 07 | Residents and a merchant compare their accounts around an open pavilion table. |
-| [distant_islands.png](distant_islands.png) | 07 | Island villages have unequal bridge connections despite their physical proximity. |
-| [evidence_council.png](evidence_council.png) | 08 | A group examines a ledger, goods, and an empty space before agreeing with a proposal. |
-| [ledger_revision.png](ledger_revision.png) | 08 | Two readers compare an original ledger with a corrected copy in an open study. |
-| [experiment_bridges.png](experiment_bridges.png) | 09 | Two routes deliver comparable packages to separate markets. |
-| [missed_storm.png](missed_storm.png) | 09 | A watchkeeper studies a still pond while clouds gather beyond a ridge. |
-| [unfinished_bridge.png](unfinished_bridge.png) | 10 | A partly built bridge ends before reaching a village, while residents carry materials toward its foundations. |
-| [narrow_pass.png](narrow_pass.png) | 10 | Travelers pass through a narrow mountain opening while another group waits on a different route. |
-| [future_harbor.png](future_harbor.png) | 11 | A harbor keeper plans storage while boats are still beyond the mist. |
-| [uncertain_weather.png](uncertain_weather.png) | 11 | A farmer prepares both an open field and a sheltered storage area beneath uncertain skies. |
-| [recommendation_library.png](recommendation_library.png) | 12 | A reader considers several scrolls while an attendant selects a few from a large library. |
-| [chosen_path.png](chosen_path.png) | 12 | A traveler points toward a quiet destination while a guide offers several open paths. |
-| [recommendation_garden.png](recommendation_garden.png) | 13 | A gardener observes a well-traveled path and a less familiar route through varied trees. |
-| [shared_reservoir.png](shared_reservoir.png) | 13 | A keeper allocates water from one reservoir among several garden channels. |
-| [deliberation_courtyard.png](deliberation_courtyard.png) | 14 | Residents, merchants, and officials deliberate in an open courtyard at the same table. |
-| [open_archive.png](open_archive.png) | 14 | An archive opens toward a public courtyard where several readers compare records. |
-| [public_council.png](public_council.png) | 15 | A market council hears a resident explaining the consequences of a proposed change. |
-| [return_to_market.png](return_to_market.png) | 15 | A merchant returns to a market and listens to customers beside the same open ledger. |
+| [decision_river.png](decision_river.png) | [S01 / 2](../S01_Marketing_Decisions_and_AI_Coding.md) | A forecast is useful when it improves an available decision. |
+| [inspected_joint.png](inspected_joint.png) | [S01 / 27](../S01_Marketing_Decisions_and_AI_Coding.md) | A convincing output still depends on its inputs and transformations. |
+| [observation_net.png](observation_net.png) | [S02 / 2](../S02_Customer_Data_and_Measurement.md) | The collection process determines whose behavior becomes data. |
+| [restricted_record.png](restricted_record.png) | [S02 / 27](../S02_Customer_Data_and_Measurement.md) | A public claim can rest on evidence that outsiders cannot inspect. |
+| [proportional_views.png](proportional_views.png) | [S03 / 2](../S03_Visualization_and_Data_Quality.md) | A visual comparison depends on its scale and frame. |
+| [paired_threads.png](paired_threads.png) | [S03 / 27](../S03_Visualization_and_Data_Quality.md) | Change within the same people requires linked observations. |
+| [crowded_market.png](crowded_market.png) | [S04 / 2](../S04_Regression_and_Marketing_Interpretation.md) | Managers often promote when they already expect demand to rise. |
+| [hidden_currents.png](hidden_currents.png) | [S04 / 27](../S04_Regression_and_Marketing_Interpretation.md) | Observed responses combine the intervention with surrounding conditions. |
+| [product_attributes.png](product_attributes.png) | [S05 / 2](../S05_Conjoint_and_Product_Design.md) | Customers trade off features, price, and the option to leave. |
+| [choice_exit.png](choice_exit.png) | [S05 / 27](../S05_Conjoint_and_Product_Design.md) | The option to decline is part of the choice set. |
+| [distinct_groves.png](distinct_groves.png) | [S06 / 2](../S06_Segmentation_and_Customer_Lifetime_Value.md) | Useful segments can still contain important individual differences. |
+| [prepaid_ferry.png](prepaid_ferry.png) | [S06 / 27](../S06_Segmentation_and_Customer_Lifetime_Value.md) | A payment already made does not increase the value of the next purchase. |
+| [context_scrolls.png](context_scrolls.png) | [S07 / 2](../S07_Text_Social_Media_and_Networks.md) | A fragment changes meaning when its source and setting disappear. |
+| [distant_islands.png](distant_islands.png) | [S07 / 27](../S07_Text_Social_Media_and_Networks.md) | Geographic proximity does not guarantee network access. |
+| [missing_premise.png](missing_premise.png) | [S08 / 2](../S08_Project_Evidence_and_Midterm_Presentations.md) | A calculation supports a recommendation only with a justified inference. |
+| [versioned_record.png](versioned_record.png) | [S08 / 27](../S08_Project_Evidence_and_Midterm_Presentations.md) | A correction should identify what changed and why. |
+| [random_assignment.png](random_assignment.png) | [S09 / 2](../S09_Experiments_and_Incremental_Value.md) | Random assignment separates treatment choice from expected outcomes. |
+| [missed_storm.png](missed_storm.png) | [S09 / 27](../S09_Experiments_and_Incremental_Value.md) | A quiet indicator can miss a consequential change. |
+| [unfinished_bridge.png](unfinished_bridge.png) | [S10 / 2](../S10_Causal_Comparisons_and_Policy_Evaluation.md) | Costs can arise before a planned facility ever opens. |
+| [common_support.png](common_support.png) | [S10 / 27](../S10_Causal_Comparisons_and_Policy_Evaluation.md) | A narrower comparison can leave affected people outside the evidence. |
+| [forecast_cutoff.png](forecast_cutoff.png) | [S11 / 2](../S11_Prediction_Validation_and_Marketing_Actions.md) | Use the information available before the outcome arrives. |
+| [prediction_spread.png](prediction_spread.png) | [S11 / 27](../S11_Prediction_Validation_and_Marketing_Actions.md) | The cost of an error matters alongside forecast accuracy. |
+| [recommendation_library.png](recommendation_library.png) | [S12 / 2](../S12_Recommendation_Systems_and_Customer_Goals.md) | Ranking begins with the alternatives a system makes available. |
+| [customer_destination.png](customer_destination.png) | [S12 / 27](../S12_Recommendation_Systems_and_Customer_Goals.md) | A useful recommendation serves the destination the customer chooses. |
+| [exposure_feedback.png](exposure_feedback.png) | [S13 / 2](../S13_Adaptive_Recommendations_and_Marketing_Budgets.md) | Repeated recommendations can reinforce the same observed choices. |
+| [shared_reservoir.png](shared_reservoir.png) | [S13 / 27](../S13_Adaptive_Recommendations_and_Marketing_Budgets.md) | Resources used for one objective are unavailable to another. |
+| [unequal_burdens.png](unequal_burdens.png) | [S14 / 2](../S14_Generative_AI_Consumer_Choice_and_Regulation.md) | The same policy can impose very different personal costs. |
+| [open_evidence.png](open_evidence.png) | [S14 / 27](../S14_Generative_AI_Consumer_Choice_and_Regulation.md) | Independent scrutiny requires access to records and transformations. |
+| [stakeholder_reach.png](stakeholder_reach.png) | [S15 / 2](../S15_Integrated_Decisions_and_Final_Presentations.md) | A commercial decision can impose costs beyond its customers. |
+| [revisable_decision.png](revisable_decision.png) | [S15 / 27](../S15_Integrated_Decisions_and_Final_Presentations.md) | Observed consequences should change how a policy operates. |
+| [tobacco_autonomy.png](tobacco_autonomy.png) | [C01 / 2](../C01_Tobacco_Advertising.md) | An appeal to independence can promote dependence. |
+| [tobacco_delayed_harm.png](tobacco_delayed_harm.png) | [C01 / 44](../C01_Tobacco_Advertising.md) | Health consequences unfold over decades and extend to families. |
+| [meal_total_cost.png](meal_total_cost.png) | [C02 / 2](../C02_Grubhub.md) | Customers need the full price before they commit. |
+| [delivery_burdens.png](delivery_burdens.png) | [C02 / 21](../C02_Grubhub.md) | One order affects customers, restaurants, and couriers. |
+| [checkout_exit.png](checkout_exit.png) | [C02 / 37](../C02_Grubhub.md) | A policy should preserve a reasonable way to leave. |
 
-[Prompts and refinement instructions](prompts.json) preserve the generation record. [The asset manifest](manifest.json) supplies file hashes and session assignments. Each scene has a text description and substantive interpretation in the session companion.
+[The prompt record](prompts.json) preserves the exact generation instructions and earlier prompt history. [The active asset manifest](manifest.json) records file hashes, dimensions, deck locations, captions, and image descriptions. Earlier assets superseded by the revision are retained locally outside the public release.

@@ -9,7 +9,8 @@
 \end{frame}
 \begin{frame}[plain]
 \begin{tikzpicture}[remember picture,overlay]
-\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/observation_net.png}};
+\node[anchor=north,inner sep=0pt] at (current page.north) {\includegraphics[width=\paperwidth,height=.81\paperheight,keepaspectratio]{assets/observation_net.png}};
+\node[anchor=south west,inner sep=0pt,text width=.92\paperwidth,align=left,text=IlliniBlue] at ([xshift=.65cm,yshift=.32cm]current page.south west) {{\fontsize{16}{19}\selectfont\bfseries What Reaches the Record?\par}\vspace{.10cm}{\fontsize{12}{14.5}\selectfont The collection process determines whose behavior becomes data.\par}};
 \end{tikzpicture}
 \note{The recorded sample depends on the collection process. The analogy concerns selection, not the numerical size of any bias.
 
@@ -359,9 +360,10 @@ ETHICS\_AND\_REGULATION.md, M2.}
 \end{frame}
 \begin{frame}[plain]
 \begin{tikzpicture}[remember picture,overlay]
-\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/archive_windows.png}};
+\node[anchor=north,inner sep=0pt] at (current page.north) {\includegraphics[width=\paperwidth,height=.81\paperheight,keepaspectratio]{assets/restricted_record.png}};
+\node[anchor=south west,inner sep=0pt,text width=.92\paperwidth,align=left,text=IlliniBlue] at ([xshift=.65cm,yshift=.32cm]current page.south west) {{\fontsize{16}{19}\selectfont\bfseries Access to the Record\par}\vspace{.10cm}{\fontsize{12}{14.5}\selectfont A public claim can rest on evidence that outsiders cannot inspect.\par}};
 \end{tikzpicture}
-\note{Access determines who can inspect a record and challenge the public claim based on it.
+\note{Access restrictions determine who can inspect a record, reproduce a transformation, and challenge an interpretation. Public confidence also depends on the institutions governing access.
 
 Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 \end{frame}

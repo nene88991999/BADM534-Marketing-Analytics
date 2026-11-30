@@ -20,6 +20,8 @@ Use the November 2026 reference deck's 16:9 Beamer layout with 14-point base tex
 
 Keep `theme.tex` as the common style. Preserve editable TikZ for analytical diagrams and exact Illinois palette values. Follow `ART_DIRECTION.md` for Chinese ink-and-color illustrations. Use textured brushwork, restrained washes, open space, and atmospheric distance. Keep quantitative information in analytical figures and text.
 
+Choose each artistic subject for a specific relationship in the slide's argument. Vary objects, scenery, interiors, and abstract patterns; people are useful when their action carries that relationship. Every `art` slide needs a concise projected `caption`, an accurate `description`, and substantive `notes`. The common renderer preserves the complete painting above editable text. Use case-specific imagery for case decks and keep illustrations distinct from historical or empirical evidence.
+
 Use title case. Omit draft labels, preparation remarks, cover footers, and narration about what a slide or module will do. Substantive presenter notes follow the same prose conventions. Avoid em dashes and stock contrast constructions.
 
 ## Editing and Verification

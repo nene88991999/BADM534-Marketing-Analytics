@@ -39,9 +39,11 @@ Marketing Analytics. By Nathan Yang.
 
 ## Slide 2: Which Options Are Offered?
 
+Ranking begins with the alternatives a system makes available.
+
 ![A reader considers several scrolls while an attendant selects a few from a large library.](assets/recommendation_library.png)
 
-A reader considers several scrolls while an attendant selects a few from a large library.
+**Image description:** A reader considers several scrolls while an attendant selects a few from a large library.
 
 A recommendation begins with the options made available. Accurate ranking within a restricted selection can still omit a useful alternative.
 
@@ -307,13 +309,15 @@ The recommendation should support a feasible customer choice. A ranking based on
 
 Source: [Midpoint activity](activities/S12.md). [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
 
-## Slide 27: A Customer Chooses a Destination
+## Slide 27: Respect the Customer’s Goal
 
-![A traveler points toward a quiet destination while a guide offers several open paths.](assets/chosen_path.png)
+A useful recommendation serves the destination the customer chooses.
 
-A traveler points toward a quiet destination while a guide offers several open paths.
+![A direct garden path reaches an orange-marked bench; an ornate side path loops back toward the entrance.](assets/customer_destination.png)
 
-Customer goals supply a reason for ranking alternatives. The guide remains answerable to the destination the traveler chooses.
+**Image description:** A direct garden path reaches an orange-marked bench; an ornate side path loops back toward the entrance.
+
+A system can maximize engagement while delaying the customer’s goal. Define success from the customer’s intended outcome and preserve the ability to choose a different route.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 

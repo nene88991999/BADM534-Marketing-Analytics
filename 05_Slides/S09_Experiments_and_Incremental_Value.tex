@@ -9,9 +9,10 @@
 \end{frame}
 \begin{frame}[plain]
 \begin{tikzpicture}[remember picture,overlay]
-\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/experiment_bridges.png}};
+\node[anchor=north,inner sep=0pt] at (current page.north) {\includegraphics[width=\paperwidth,height=.81\paperheight,keepaspectratio]{assets/random_assignment.png}};
+\node[anchor=south west,inner sep=0pt,text width=.92\paperwidth,align=left,text=IlliniBlue] at ([xshift=.65cm,yshift=.32cm]current page.south west) {{\fontsize{16}{19}\selectfont\bfseries Assignment Creates the Comparison\par}\vspace{.10cm}{\fontsize{12}{14.5}\selectfont Random assignment separates treatment choice from expected outcomes.\par}};
 \end{tikzpicture}
-\note{Assignment supplies a comparison only under the relevant design and exposure conditions.
+\note{Random assignment makes treatment independent of potential outcomes in expectation under the design. Realized groups can still differ, and valid inference must respect the unit of assignment and exposure.
 
 Original conceptual illustration. 05\_Slides/assets/PROVENANCE.md.}
 \end{frame}
@@ -362,7 +363,8 @@ R=(1-\pi)\alpha C_{FP}+\pi\beta C_{FN}
 \end{frame}
 \begin{frame}[plain]
 \begin{tikzpicture}[remember picture,overlay]
-\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/missed_storm.png}};
+\node[anchor=north,inner sep=0pt] at (current page.north) {\includegraphics[width=\paperwidth,height=.81\paperheight,keepaspectratio]{assets/missed_storm.png}};
+\node[anchor=south west,inner sep=0pt,text width=.92\paperwidth,align=left,text=IlliniBlue] at ([xshift=.65cm,yshift=.32cm]current page.south west) {{\fontsize{16}{19}\selectfont\bfseries A Quiet Signal and an Approaching Storm\par}\vspace{.10cm}{\fontsize{12}{14.5}\selectfont A quiet indicator can miss a consequential change.\par}};
 \end{tikzpicture}
 \note{A quiet indicator can miss a consequential change. Detection depends on the indicator, noise, and the size of the change.
 

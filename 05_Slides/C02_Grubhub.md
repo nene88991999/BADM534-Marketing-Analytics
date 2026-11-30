@@ -35,13 +35,17 @@ Grubhub case. M1–M9. 170 minutes. Alternative class sequence; no additional sc
 
 Marketing Analytics. By Nathan Yang.
 
-## Slide 2: The Cost of a Choice
+## Slide 2: Know the Total Before Choosing
 
-![Chinese ink-and-color market scene with layered stalls and open space.](assets/crowded_market.png)
+Customers need the full price before they commit.
 
-Chinese ink-and-color market scene with layered stalls and open space.
+![A takeaway meal rests on a folded receipt that conceals part of a small collection of coins.](assets/meal_total_cost.png)
 
-A customer compares offers under limited time and information. The image is a conceptual analogy. Prices, information timing, and the ability to leave determine the practical choice.
+**Image description:** A takeaway meal rests on a folded receipt that conceals part of a small collection of coins.
+
+Separate the advertised price, early disclosures, cart total, and final payment. The historical case and current observations supply distinct evidence about when customers can see the relevant costs.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
 ## Slide 3: The Platform’s Decision
 
@@ -210,11 +214,15 @@ Data are shaped by institutional purposes. An internally consistent table can om
 
 ## Slide 21: Whose Reasons Count?
 
-![Chinese ink-and-color pavilion with distinct voices represented by figures in open space.](assets/voices_pavilion.png)
+One order affects customers, restaurants, and couriers.
 
-Chinese ink-and-color pavilion with distinct voices represented by figures in open space.
+![A household bowl, a restaurant wok, and a delivery bag with bicycle wheel are connected by one pale ribbon.](assets/delivery_burdens.png)
 
-A budget-constrained customer, a restaurant owner, and a delivery worker may raise different objections. The illustration introduces the activity’s comparison of personal burdens and feasible alternatives.
+**Image description:** A household bowl, a restaurant wok, and a delivery bag with bicycle wheel are connected by one pale ribbon.
+
+A budget-constrained customer, a restaurant owner, and a delivery worker may object for different reasons. Specify the personal burden, the feasible alternative, and whose consent or remedy addresses it.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
 ## Slide 22: Activity: Recommend a Policy
 
@@ -345,13 +353,17 @@ A single active-status field can combine these states. Predicting it precisely d
 
 The conversion policy explores 10% of the time. The constrained policy admits only interfaces with assumed understanding at least 0.80. Those probabilities are known in the illustration; a real constraint would require separate measurement and uncertainty.
 
-## Slide 37: A Goal Worth Pursuing
+## Slide 37: Choose a Justifiable Objective
 
-![Chinese ink-and-color courtyard with figures pausing in deliberation.](assets/deliberation_courtyard.png)
+A policy should preserve a reasonable way to leave.
 
-Chinese ink-and-color courtyard with figures pausing in deliberation.
+![An orange ribbon loops around pegs on its way to a takeaway box; a loose navy cord leads into open space.](assets/checkout_exit.png)
 
-An objective directs an adaptive policy before any optimization occurs. Ask whether the objective can be justified to the person whose choice the policy changes.
+**Image description:** An orange ribbon loops around pegs on its way to a takeaway box; a loose navy cord leads into open space.
+
+An adaptive policy optimizes the objective supplied to it. Evaluate total-price comprehension and the ability to leave alongside completion rates, and distinguish a simulated design from observed platform behavior.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
 ## Slide 38: State the Maxim
 

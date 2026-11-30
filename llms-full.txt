@@ -792,7 +792,7 @@ Generated from course.json and the source files identified below. This file cont
     "midpoint_activity_minutes": 25,
     "midpoint_activity_start_minute": 75,
     "activity_index": "05_Slides/activities/README.md",
-    "artwork_count": 30,
+    "artwork_count": 35,
     "new_conceptual_figures": 31,
     "conceptual_figure_index": "05_Slides/figures/README.md",
     "additional_case_decks": [
@@ -810,7 +810,11 @@ Generated from course.json and the source files identified below. This file cont
         "minutes": 170,
         "scheduled_meeting": false
       }
-    ]
+    ],
+    "scheduled_session_artwork_count": 30,
+    "case_artwork_count": 5,
+    "artwork_captioned_slides": 35,
+    "artwork_updated_on": "2026-11-29"
   },
   "term": "Spring 2027",
   "instructor_email": "ncyang@illinois.edu",
@@ -3755,7 +3759,7 @@ The [course map](../COURSE_MAP.md#worked-examples-and-practice) links recurring 
 
 ## Figures, Artwork, and Editing
 
-The decks follow the 16:9 parchment Beamer template and Illinois palette. Thirty-one new conceptual TikZ figures supplement the analytical figures shared with the lecture notes. Thirty distinct Chinese ink-and-color illustrations provide two scenes per meeting. [Art direction](ART_DIRECTION.md) records the brushwork conventions; [provenance and prompts](assets/PROVENANCE.md) identify the generated artwork. Artistic scenes are conceptual analogies. Quantitative comparisons remain in editable analytical figures.
+The decks follow the 16:9 parchment Beamer template and Illinois palette. Thirty-one conceptual TikZ figures supplement the analytical figures shared with the lecture notes. Thirty-five distinct Chinese ink-and-color illustrations provide two scenes per scheduled meeting and five additional images for the tobacco and Grubhub cases. Each painting has a projected title and concise conceptual caption. Subjects include linked threads for paired observations, overlapping washes for common support, a missing keystone for an unresolved premise, and a folded receipt for price disclosure. [Art direction](ART_DIRECTION.md) records the brushwork and composition conventions; [provenance and prompts](assets/PROVENANCE.md) identify the generated artwork. Quantitative comparisons remain in editable analytical figures.
 
 Edit [session sources](source/sessions.json), [the common theme](theme.tex), and the relevant figure source. Follow [the build commands](BUILD.md) to regenerate LaTeX, Markdown, and PDF together. [AGENTS.md](AGENTS.md) records the editing and verification conventions.
 
@@ -3763,11 +3767,11 @@ Edit [session sources](source/sessions.json), [the common theme](theme.tex), and
 
 [Tobacco Advertising and Consumer Agency: PDF](C01_Tobacco_Advertising.pdf) | [Complete Companion](C01_Tobacco_Advertising.md) | [Editable LaTeX](C01_Tobacco_Advertising.tex)
 
-This alternative 170-minute sequence has 45 slides, original ad images, nine editable TikZ diagrams, two existing Chinese ink-and-color illustrations, and a midpoint activity on slides 22–26. It is separate from the 15 scheduled meeting decks and the 675-slide combined file. [Detailed notes](../06_Lecture_Notes/Tobacco_Advertising_Case.pdf) and [complete Python](../03_Data_and_Code/Tobacco_Advertising/README.md) supply the calculations.
+This alternative 170-minute sequence has 45 slides, original ad images, nine editable TikZ diagrams, two Chinese ink-and-color illustrations about dependence and delayed health consequences, and a midpoint activity on slides 22–26. It is separate from the 15 scheduled meeting decks and the 675-slide combined file. [Detailed notes](../06_Lecture_Notes/Tobacco_Advertising_Case.pdf) and [complete Python](../03_Data_and_Code/Tobacco_Advertising/README.md) supply the calculations.
 
 ## Grubhub Case
 
-[C02: Fees, Exit, and Consumer Agency](C02_Grubhub.pdf) contains 45 slides for an alternative 170-minute sequence, with a 25-minute activity on slides 22–26 and a ten-minute break. It adds no calendar meeting. The [Markdown companion](C02_Grubhub.md), [full notes](../06_Lecture_Notes/cases/Grubhub.md), and [data and code](../03_Data_and_Code/Grubhub/README.md) supply the evidence and complete calculations.
+[C02: Fees, Exit, and Consumer Agency](C02_Grubhub.pdf) contains 45 slides for an alternative 170-minute sequence, with a 25-minute activity on slides 22–26 and a ten-minute break. Three paintings connect total-price disclosure, the burdens on customers, restaurants, and couriers, and the ability to leave. It adds no calendar meeting. The [Markdown companion](C02_Grubhub.md), [full notes](../06_Lecture_Notes/cases/Grubhub.md), and [data and code](../03_Data_and_Code/Grubhub/README.md) supply the evidence and complete calculations.
 
 ---
 
@@ -3794,6 +3798,8 @@ Integrate new ethics and regulation material wherever it affects the methods and
 Use the November 2026 reference deck's 16:9 Beamer layout with 14-point base text, sans-serif typography, parchment RGB 234/220/201, Illinois Blue text, Illini Orange bullets and rules, and generous space. The reference's content does not establish course requirements. The earlier white-background guide is superseded.
 
 Keep `theme.tex` as the common style. Preserve editable TikZ for analytical diagrams and exact Illinois palette values. Follow `ART_DIRECTION.md` for Chinese ink-and-color illustrations. Use textured brushwork, restrained washes, open space, and atmospheric distance. Keep quantitative information in analytical figures and text.
+
+Choose each artistic subject for a specific relationship in the slide's argument. Vary objects, scenery, interiors, and abstract patterns; people are useful when their action carries that relationship. Every `art` slide needs a concise projected `caption`, an accurate `description`, and substantive `notes`. The common renderer preserves the complete painting above editable text. Use case-specific imagery for case decks and keep illustrations distinct from historical or empirical evidence.
 
 Use title case. Omit draft labels, preparation remarks, cover footers, and narration about what a slide or module will do. Substantive presenter notes follow the same prose conventions. Avoid em dashes and stock contrast constructions.
 
@@ -22027,13 +22033,17 @@ Historical case. M1–M9. 170 minutes. Alternative class sequence; no additional
 
 Marketing Analytics. By Nathan Yang.
 
-## Slide 2: Choice and the Path Ahead
+## Slide 2: Independence and Dependence
 
-![Chinese ink-and-color landscape with branching paths and open space, used as a metaphor for the conditions of choice.](assets/choice_exit.png)
+An appeal to independence can promote dependence.
 
-Chinese ink-and-color landscape with branching paths and open space, used as a metaphor for the conditions of choice.
+![Cigarette smoke partly obscures the needle of an open compass beside a loose orange ribbon.](assets/tobacco_autonomy.png)
 
-A person can choose among products while the surrounding practice shapes which alternatives appear attractive. Ask what a seller owes someone whose future ability to leave may be affected. This illustration is a conceptual metaphor, not historical evidence.
+**Image description:** Cigarette smoke partly obscures the needle of an open compass beside a loose orange ribbon.
+
+Advertising can attach a commercial product to the language of independence while dependence narrows later choices. Evaluate the historical messages with the archived advertisements and distinguish the appeal from the health consequences.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
 ## Slide 3: The Commercial Decision
 
@@ -22429,13 +22439,17 @@ A Scanlonian comparison evaluates principles through personal reasons (Scanlon, 
 
 The case criticizes a commercial appropriation of equality. It does not blame women’s emancipation or deny women’s capacity for judgment. The strongest objection concerns a seller using that valued ideal to promote a harmful, dependence-producing product.
 
-## Slide 44: People Beyond the Sales Table
+## Slide 44: Costs Beyond the Sale
 
-![Chinese ink-and-color scene of people gathered around a pavilion, with open space and varied brushwork.](assets/voices_pavilion.png)
+Health consequences unfold over decades and extend to families.
 
-Chinese ink-and-color scene of people gathered around a pavilion, with open space and varied brushwork.
+![Smoke drifts from a spent cigarette toward paired branching forms above two empty cups.](assets/tobacco_delayed_harm.png)
 
-The people affected include prospective customers, family members, workers, and others. Their reasons require a concrete account. This illustration is a metaphor for public justification, not a historical reconstruction.
+**Image description:** Smoke drifts from a spent cigarette toward paired branching forms above two empty cups.
+
+Lung-cancer mortality concerns deaths occurring long after exposure and burdens borne by families as well as purchasers. Interpret the historical mortality series with its population, latency, and competing explanations; the painting supplies no quantitative attribution.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
 ## Slide 45: What the Firm Ought to Do
 
@@ -23345,13 +23359,17 @@ Grubhub case. M1–M9. 170 minutes. Alternative class sequence; no additional sc
 
 Marketing Analytics. By Nathan Yang.
 
-## Slide 2: The Cost of a Choice
+## Slide 2: Know the Total Before Choosing
 
-![Chinese ink-and-color market scene with layered stalls and open space.](assets/crowded_market.png)
+Customers need the full price before they commit.
 
-Chinese ink-and-color market scene with layered stalls and open space.
+![A takeaway meal rests on a folded receipt that conceals part of a small collection of coins.](assets/meal_total_cost.png)
 
-A customer compares offers under limited time and information. The image is a conceptual analogy. Prices, information timing, and the ability to leave determine the practical choice.
+**Image description:** A takeaway meal rests on a folded receipt that conceals part of a small collection of coins.
+
+Separate the advertised price, early disclosures, cart total, and final payment. The historical case and current observations supply distinct evidence about when customers can see the relevant costs.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
 ## Slide 3: The Platform’s Decision
 
@@ -23520,11 +23538,15 @@ Data are shaped by institutional purposes. An internally consistent table can om
 
 ## Slide 21: Whose Reasons Count?
 
-![Chinese ink-and-color pavilion with distinct voices represented by figures in open space.](assets/voices_pavilion.png)
+One order affects customers, restaurants, and couriers.
 
-Chinese ink-and-color pavilion with distinct voices represented by figures in open space.
+![A household bowl, a restaurant wok, and a delivery bag with bicycle wheel are connected by one pale ribbon.](assets/delivery_burdens.png)
 
-A budget-constrained customer, a restaurant owner, and a delivery worker may raise different objections. The illustration introduces the activity’s comparison of personal burdens and feasible alternatives.
+**Image description:** A household bowl, a restaurant wok, and a delivery bag with bicycle wheel are connected by one pale ribbon.
+
+A budget-constrained customer, a restaurant owner, and a delivery worker may object for different reasons. Specify the personal burden, the feasible alternative, and whose consent or remedy addresses it.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
 ## Slide 22: Activity: Recommend a Policy
 
@@ -23655,13 +23677,17 @@ A single active-status field can combine these states. Predicting it precisely d
 
 The conversion policy explores 10% of the time. The constrained policy admits only interfaces with assumed understanding at least 0.80. Those probabilities are known in the illustration; a real constraint would require separate measurement and uncertainty.
 
-## Slide 37: A Goal Worth Pursuing
+## Slide 37: Choose a Justifiable Objective
 
-![Chinese ink-and-color courtyard with figures pausing in deliberation.](assets/deliberation_courtyard.png)
+A policy should preserve a reasonable way to leave.
 
-Chinese ink-and-color courtyard with figures pausing in deliberation.
+![An orange ribbon loops around pegs on its way to a takeaway box; a loose navy cord leads into open space.](assets/checkout_exit.png)
 
-An objective directs an adaptive policy before any optimization occurs. Ask whether the objective can be justified to the person whose choice the policy changes.
+**Image description:** An orange ribbon loops around pegs on its way to a takeaway box; a loose navy cord leads into open space.
+
+An adaptive policy optimizes the objective supplied to it. Evaluate total-price comprehension and the ability to leave alongside completion rates, and distinguish a simulated design from observed platform behavior.
+
+Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
 ## Slide 38: State the Maxim
 
