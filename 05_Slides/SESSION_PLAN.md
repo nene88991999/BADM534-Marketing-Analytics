@@ -161,3 +161,5 @@ Session 5 connects representations to product decisions; Session 11 checks compo
 ## Induction and Reasons for Protection
 
 Session 11 distinguishes numerical convergence from support for future prediction. Session 14 connects the chicken example to the nuance trap, heterogeneous demand, and institutional cost recovery. Both midpoint worksheets include a question about evidence that distinguishes competing processes, within their existing 25-minute allocation. The 45-slide, 170-minute sequences are preserved.
+
+Sessions 11 and 14 use the Nike comparison within their existing application and challenge periods. Each retains 45 slides and 170 minutes; the midpoint activity remains at minutes 75–100.

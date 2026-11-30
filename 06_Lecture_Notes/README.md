@@ -83,3 +83,5 @@ The case is included before the glossary in both note volumes. Three boxed call 
 ## Induction and Explanatory Scope
 
 M9 §9.67.6 connects the chicken example to the nuance trap, heterogeneity, and household-cost interpretation. M7 §7.1.1 distinguishes numerical convergence from support for a future prediction. An editable TikZ diagram and glossary entries separate repeated observations, competing mechanisms, and the reasons for action.
+
+M7 §7.1.2 and M9 §9.67.7 connect Nike’s channel reversal to the chicken analogy. The acquisition, management accounts, and reported outcomes have distinct evidentiary roles. An editable TikZ diagram identifies conditions a channel decision can change.

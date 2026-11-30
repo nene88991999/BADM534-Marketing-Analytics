@@ -2,12 +2,12 @@
   "verified_on": "2026-11-30",
   "artifacts": {
     "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": {
-      "pages": 825,
-      "sha256": "724da63ea6ce3d0cfb3ff18b7849b9e093c1d9499bbd5d4513207d76211a2e68"
+      "pages": 826,
+      "sha256": "9bc1f4800b4573207d8d1c0cb83b1c0137e840b4c76ff15f1b964805378329ad"
     },
     "06_Lecture_Notes/Marketing_Dialectics.pdf": {
-      "pages": 268,
-      "sha256": "3d5a3725314cffb0dfb360e5a3ea8fc71fba4c1ad2f76157c5ac1c394afb38a4"
+      "pages": 269,
+      "sha256": "fd9434416213e074f1c562c503ca1eabb681708573df93ebf1bf586a5a4cc70b"
     },
     "02_Syllabus/Marketing_Analytics_Syllabus.pdf": {
       "pages": 2,
@@ -15,7 +15,7 @@
     },
     "05_Slides/Marketing_Analytics_Lectures.pdf": {
       "pages": 675,
-      "sha256": "ad2cb1c85fb8092b2a33aa96f94d5c20f78d20bc4edca127856831dab801bf95"
+      "sha256": "beaa28c8b0380f707c429eeae53755c61e72f086200283f4e55b69c7ae82d67e"
     },
     "05_Slides/S01_Marketing_Decisions_and_AI_Coding.pdf": {
       "pages": 45,
@@ -59,7 +59,7 @@
     },
     "05_Slides/S11_Prediction_Validation_and_Marketing_Actions.pdf": {
       "pages": 45,
-      "sha256": "43b564526adf2db9ac62b96f97acc00e84c34b8afea5a929b4d263e380379571"
+      "sha256": "9a5ba10870ccc98673b17a12e92bef719e0e774467102542a9fbbbe770400d32"
     },
     "05_Slides/S12_Recommendation_Systems_and_Customer_Goals.pdf": {
       "pages": 45,
@@ -71,7 +71,7 @@
     },
     "05_Slides/S14_Generative_AI_Consumer_Choice_and_Regulation.pdf": {
       "pages": 45,
-      "sha256": "f6f60c5f5c0c5e5ee10b6881599d75202ce8d0254be1c95bc2b88eeb415c2f32"
+      "sha256": "f63cfa34a4f21641c3e377cf0c437fa1e04f4ece585160c40c9fbe19014b797f"
     },
     "05_Slides/S15_Integrated_Decisions_and_Final_Presentations.pdf": {
       "pages": 45,
@@ -129,36 +129,38 @@
     "distinct_artworks": 37,
     "scheduled_session_artworks": 30,
     "case_artworks": 7,
-    "distinct_tikz_sources": 164,
-    "local_links_checked": 960,
-    "changed_markdown_local_links_checked": 20,
-    "new_section_pdf_destinations_verified": true,
-    "note_pages": {
-      "complete": 825,
-      "dialectics": 268
-    },
+    "distinct_tikz_sources": 165,
+    "local_links_checked": 967,
     "combined_deck_text_matches_sessions": true,
+    "new_section_pdf_destinations_verified": true,
+    "changed_markdown_local_links_checked": 21,
     "python_source_blocks": 158,
+    "new_source_files": 6,
+    "source_hashes_verified": true,
+    "note_pages": {
+      "complete": 826,
+      "dialectics": 269
+    },
+    "scope": "Conceptual Nike comparison and public source interpretation. No new empirical estimates or downloaded code execution.",
+    "build_tools": {
+      "pandoc": "2.12",
+      "tex": "Tectonic",
+      "pdf_render": "Poppler"
+    },
     "visual_review": {
       "notes_pdf_pages": {
         "Marketing_Analytics_Lecture_Notes": [
-          2,
+          170,
+          171,
           402,
-          701,
-          702,
+          403,
+          404,
           703,
-          809,
-          812,
-          816
+          704
         ],
         "Marketing_Dialectics": [
-          2,
-          144,
           145,
-          146,
-          252,
-          255,
-          259
+          146
         ]
       },
       "session_pdf_pages": {
@@ -166,17 +168,11 @@
           44
         ],
         "S14": [
-          31
+          32
         ]
       },
-      "figure_preview": "M09_induction_and_mechanism.png",
-      "finding": "The revised diagram and text are readable without overlap or clipping on reviewed pages."
-    },
-    "scope": "Conceptual exposition, activities, figure, glossary, and navigation; no numerical examples changed.",
-    "build_tools": {
-      "pandoc": "2.12",
-      "tex": "Tectonic",
-      "pdf_render": "Poppler"
+      "figure_preview": "M07_nike_channel_scope.png",
+      "finding": "Reviewed text and diagram are readable with no overlap or clipping. Presenter notes were revised without changing their layout."
     }
   },
   "execution_scope": "Replaced 17 generic illustrations in the scheduled decks and created five distinct case illustrations. Added editable conceptual captions to all 35 artwork slides. Rebuilt the 15 session decks, two case decks, and combined 675-slide volume. Inspected all changed artwork pages and two Session 14 presenter pages. Numerical analyses and non-art slide content were unchanged; no empirical code was rerun.",
@@ -366,7 +362,7 @@
     },
     "execution_scope": "Three original synthetic examples cover observational discount responses, randomized store-level partial pooling, and imposed revenue/profit/complaint objectives. Seven independent tests and saved-output reconciliation passed. Conditional interval coverage was evaluated across 200 samples; the intervals omit nuisance uncertainty and smoothing bias. All new figures and slides were visually reviewed. After shortening two cross-references, the final module endings and four contents pages were rechecked. Historical checks in other fields concern earlier revisions."
   },
-  "latest_revision": "2026-11-30-induction-nuance-and-protection",
+  "latest_revision": "2026-11-30-nike-induction-and-channel-scope",
   "retail_accessibility_checks_2026_11_18": {
     "verified_on": "2026-11-18",
     "artifacts": {
@@ -3251,6 +3247,77 @@
       "pandoc": "2.12",
       "tex": "Tectonic",
       "pdf_render": "Poppler"
+    }
+  },
+  "nike_induction_2026_11_30": {
+    "sessions": 15,
+    "slides": 675,
+    "slides_per_session": [
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45
+    ],
+    "minutes_per_session": 170,
+    "midpoint_activities": 15,
+    "distinct_artworks": 37,
+    "scheduled_session_artworks": 30,
+    "case_artworks": 7,
+    "distinct_tikz_sources": 165,
+    "local_links_checked": 967,
+    "combined_deck_text_matches_sessions": true,
+    "new_section_pdf_destinations_verified": true,
+    "changed_markdown_local_links_checked": 21,
+    "python_source_blocks": 158,
+    "new_source_files": 6,
+    "source_hashes_verified": true,
+    "note_pages": {
+      "complete": 826,
+      "dialectics": 269
+    },
+    "scope": "Conceptual Nike comparison and public source interpretation. No new empirical estimates or downloaded code execution.",
+    "build_tools": {
+      "pandoc": "2.12",
+      "tex": "Tectonic",
+      "pdf_render": "Poppler"
+    },
+    "visual_review": {
+      "notes_pdf_pages": {
+        "Marketing_Analytics_Lecture_Notes": [
+          170,
+          171,
+          402,
+          403,
+          404,
+          703,
+          704
+        ],
+        "Marketing_Dialectics": [
+          145,
+          146
+        ]
+      },
+      "session_pdf_pages": {
+        "S11": [
+          44
+        ],
+        "S14": [
+          32
+        ]
+      },
+      "figure_preview": "M07_nike_channel_scope.png",
+      "finding": "Reviewed text and diagram are readable with no overlap or clipping. Presenter notes were revised without changing their layout."
     }
   }
 }

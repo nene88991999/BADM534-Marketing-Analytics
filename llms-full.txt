@@ -578,7 +578,8 @@ Generated from course.json and the source files identified below. This file cont
     "01_Resources/58_Abstraction_Institutions_and_Explanation/READINGS.md",
     "01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md",
     "01_Resources/58_Abstraction_Institutions_and_Explanation/DISCUSSION.md",
-    "01_Resources/58_Abstraction_Institutions_and_Explanation/RETRIEVAL.md"
+    "01_Resources/58_Abstraction_Institutions_and_Explanation/RETRIEVAL.md",
+    "01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -1420,7 +1421,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-11-30-induction-nuance-and-protection",
+  "revision": "2026-11-30-nike-induction-and-channel-scope",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2304,8 +2305,8 @@ Generated from course.json and the source files identified below. This file cont
     "case_comparison": "01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md",
     "discussion": "01_Resources/58_Abstraction_Institutions_and_Explanation/DISCUSSION.md",
     "retrieval": "01_Resources/58_Abstraction_Institutions_and_Explanation/RETRIEVAL.md",
-    "source_records": 31,
-    "new_local_artifacts": 17,
+    "source_records": 37,
+    "new_local_artifacts": 23,
     "existing_local_artifacts": 9,
     "records_without_local_full_text": 5,
     "modules": [
@@ -2316,19 +2317,31 @@ Generated from course.json and the source files identified below. This file cont
       "M7",
       "M9"
     ],
-    "scope": "Disciplined abstraction, measurement validity, institutional inquiry, and explicit heterogeneity operations. Connects existing electricity and pricing evidence; no new empirical results. Source originals remain in the local reading library.",
+    "scope": "Disciplined abstraction, measurement validity, institutional inquiry, heterogeneity, and predictive scope. Connects electricity, pricing, and Nike\u2019s channel strategy; no new empirical estimates. Source originals remain in the local reading library.",
     "focus_passage": "Healy (2017), pp. 122\u2013123: added detail and explanatory scope",
     "heterogeneity_connection": "Mixture-of-normals choice specification and the existing constructed observational-equivalence example; distinguishes fit, explanation, and conditional pooling.",
     "sections": [
       "M7 \u00a77.1.1",
-      "M9 \u00a79.67.6"
+      "M9 \u00a79.67.6",
+      "M7 \u00a77.1.2",
+      "M9 \u00a79.67.7"
     ],
     "sessions": [
       11,
       14
     ],
     "induction_source": "https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_6",
-    "figure": "06_Lecture_Notes/figures/M09_induction_and_mechanism.tex"
+    "figure": "06_Lecture_Notes/figures/M09_induction_and_mechanism.tex",
+    "nike_comparison": "01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md",
+    "nike_sources": [
+      "N01",
+      "N02",
+      "N03",
+      "N04",
+      "N05",
+      "N06"
+    ],
+    "nike_scope": "Corporate strategic reversal and predictive scope; no identified causal effect of Zodiac or measured consumer harm."
   }
 }
 ```
@@ -2721,6 +2734,8 @@ The [standalone qualitative case](06_Lecture_Notes/cases/Utility_Calls_and_House
 [The reading route](01_Resources/58_Abstraction_Institutions_and_Explanation/README.md) connects measurement in M2, heterogeneity in M4, institutional text evidence in M5, power in M6, and reasonable justification in M9. The [comparison](01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md) distinguishes additional controls, flexible distributions, pooling, and integration. A [25-minute discussion](01_Resources/58_Abstraction_Institutions_and_Explanation/DISCUSSION.md) can accompany the utility-call or pricing example.
 
 The [induction comparison](06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9676-repetition-induction-and-the-nuance-trap) connects M7 §7.1.1 to Marketing Dialectics. Sessions 11 and 14 distinguish computational convergence, predictive support, and the justification of action under uncertainty.
+
+[Nike and predictive scope](01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md) connects M4 customer value, M7 validation, and M9 induction. The case distinguishes a forecast within an existing marketplace from evidence supporting a change to that marketplace.
 
 ---
 
@@ -3177,6 +3192,8 @@ The case is included before the glossary in both note volumes. Three boxed call 
 ## Induction and Explanatory Scope
 
 M9 §9.67.6 connects the chicken example to the nuance trap, heterogeneity, and household-cost interpretation. M7 §7.1.1 distinguishes numerical convergence from support for a future prediction. An editable TikZ diagram and glossary entries separate repeated observations, competing mechanisms, and the reasons for action.
+
+M7 §7.1.2 and M9 §9.67.7 connect Nike’s channel reversal to the chicken analogy. The acquisition, management accounts, and reported outcomes have distinct evidentiary roles. An editable TikZ diagram identifies conditions a channel decision can change.
 
 ---
 
@@ -3967,6 +3984,8 @@ Build from `source/utility_case.json` using `build_utility_case.py --tectonic PA
 ## Induction and Explanatory Scope
 
 Sessions 11 and 14 connect numerical convergence, repeated observations, and the justification for a future safety claim. The shared conceptual diagram traces one feeding history to two possible processes. The existing midpoint worksheets ask which additional observation would distinguish competing explanations and who bears the cost of waiting.
+
+Sessions 11 and 14 apply the induction comparison to Nike’s channel strategy, with an editable diagram and source-linked presenter notes. The midpoint challenge can use the same example within its existing time allocation.
 
 ---
 
@@ -5142,6 +5161,8 @@ Session 5 connects representations to product decisions; Session 11 checks compo
 ## Induction and Reasons for Protection
 
 Session 11 distinguishes numerical convergence from support for future prediction. Session 14 connects the chicken example to the nuance trap, heterogeneous demand, and institutional cost recovery. Both midpoint worksheets include a question about evidence that distinguishes competing processes, within their existing 25-minute allocation. The 45-slide, 170-minute sequences are preserved.
+
+Sessions 11 and 14 use the Nike comparison within their existing application and challenge periods. Each retains 45 slides and 170 minutes; the midpoint activity remains at minutes 75–100.
 
 ---
 
@@ -8988,6 +9009,14 @@ In the electricity case, a favorable historical estimate can leave exposure unde
 The moral question concerns who bears the cost while the uncertainty remains. A principle requiring complete explanatory closure before any inquiry can leave residents or consumers exposed throughout that delay. Affected people can reasonably demand that the institution justify the timing and scope of its response, taking account of the burdens of both action and inaction (Scanlon, 1998, chapter 5). A targeted request for records and a finding of liability have different consequences and require different support. The absence of certainty leaves a decision to justify; it does not authorize indefinite reassurance or establish wrongdoing.
 
 The [primary chapter and related reading guide](../../01_Resources/58_Abstraction_Institutions_and_Explanation/READINGS.md#d05-on-induction) support the distinction between repeated observations, explanatory discrimination, and a reasonable decision under uncertainty.
+
+### 9.67.7 Nike and the Premise Behind a Strategic Forecast
+
+\noindent A reliable prediction of purchasing under an existing arrangement leaves a further question about what the firm ought to change. The [Nike comparison in M7 §7.1.2](M07_Prediction_and_Machine_Learning.md#712-nike-customer-forecasts-and-a-changed-marketplace) connects that question to the chicken's inference. Past purchases can reflect product appeal, retail access, promotions, and accumulated brand investment. Treating the transaction record as a complete account of the customer relationship can give an observed regularity authority over decisions that alter its supporting conditions. The ontological error concerns the omitted relationship between the person, the product, and the marketplace.
+
+The nuance trap arises if a request for more customer detail postpones examination of that relationship. A richer estimate of a person's purchasing propensity leaves open whether a retailer introduced the product, whether an offer displaced a wholesale sale, or whether a different channel better serves the person's needs. Additional detail earns explanatory weight through its bearing on those questions (Healy, 2017). The inference to future stability also needs an account of why the relevant conditions will persist (Russell, 1912). Nike's public strategic reversal makes the distinction concrete, while the internal contribution of Zodiac's forecasting remains unidentified by the cited disclosures.
+
+Commercial success supplies no complete justification for a channel policy. Affected people can ask whether the proposed arrangement preserves practical access, useful product advice, comparison, and meaningful choice. These are questions to investigate, rather than documented harms inferred from Nike's revenue decline. A Scanlonian assessment asks whether the principle governing the decision can be justified to those bearing its burdens, including consumers and workers, and considers feasible alternatives (Scanlon, 1998, chapter 5). Equating a customer's predicted financial value with the weight of that person's reasons would require a further moral premise. Accurate prediction cannot supply it.
 
 ## 9.68 Worked Assessments of the Missing Object
 
@@ -20931,6 +20960,8 @@ Which threshold would you choose, and whose errors would that choice prioritize?
 
 A repeated favorable outcome can be compatible with different generating processes. Identify two accounts consistent with the supplied evidence. Propose one additional observation that would distinguish them, then explain whether waiting for it is reasonable for the person exposed to harm. Additional detail should change a disputed premise; numerical convergence alone leaves the premise unresolved. [Induction and the nuance trap](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9676-repetition-induction-and-the-nuance-trap) supplies the conceptual comparison. Use this question within the existing challenge-and-comparison period.
 
+For the [Nike comparison](../../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md), distinguish a customer forecast from the effect of changing distribution. Identify one institutional fact that could change the recommendation and one affected person whose reasons the forecast omits. Use this example within the existing six-minute challenge phase.
+
 ## Interpretation
 
 Predictive metrics answer different questions. A model’s ranking, probability calibration, and deployment threshold each influence the queue. A moral argument about the missed customer cannot be replaced by the aggregate accuracy statistic.
@@ -21103,6 +21134,8 @@ Which proposed principle could an affected person reasonably reject?
 ## Repetition and the Missing Premise
 
 A repeated favorable outcome can be compatible with different generating processes. Identify two accounts consistent with the supplied evidence. Propose one additional observation that would distinguish them, then explain whether waiting for it is reasonable for the person exposed to harm. Additional detail should change a disputed premise; numerical convergence alone leaves the premise unresolved. [Induction and the nuance trap](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9676-repetition-induction-and-the-nuance-trap) supplies the conceptual comparison. Use this question within the existing challenge-and-comparison period.
+
+For the [Nike comparison](../../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md), distinguish a customer forecast from the effect of changing distribution. Identify one institutional fact that could change the recommendation and one affected person whose reasons the forecast omits. Use this example within the existing six-minute challenge phase.
 
 ## Interpretation
 
@@ -25422,6 +25455,8 @@ Begin with A01, B02, C01, D01, and R06 in the [reading guide](READINGS.md). Add 
 
 The synthesis applies these sources to the course cases. The philosophical readings do not establish new empirical findings about electricity utilities or pricing practices. The institutional records and reproducible calculations provide the evidence for those applications.
 
+[Nike, Zodiac, and the conditions behind a forecast](NIKE_AND_PREDICTIVE_SCOPE.md) connects the chicken analogy to a direct-channel strategy. Six primary sources distinguish the forecasting capability, management explanations, reported outcomes, and unresolved causal attribution.
+
 ---
 
 ## Source: 01_Resources/58_Abstraction_Institutions_and_Explanation/READINGS.md
@@ -25690,6 +25725,46 @@ Related [mixture-of-normals choice-model documentation](https://github.com/cran/
 
 **Reading scope:** Existing pinned documentation and source crosswalk; downloaded source not executed. The related mixture-model specification was also inspected at the pinned commit, without execution. **Access:** Existing course copy.
 
+## Nike and the Conditions Behind Customer Forecasts
+
+The [source comparison](NIKE_AND_PREDICTIVE_SCOPE.md) connects these records to M4, M7 §7.1.2, and M9 §9.67.7.
+
+### N01: NIKE, Inc. Acquires Data Analytics Leader Zodiac
+
+Nike (2018). [Primary source](https://investors.nike.com/news-events/press-releases/detail/134/nike-inc-acquires-data-analytics-leader-zodiac).
+
+**Reading scope:** Complete acquisition release; strategic purpose. No model performance evaluation or transaction valuation is supplied. **Access:** New local copy.
+
+### N02: What this Wharton Professor Wants Students to Know About Customer Centricity
+
+The Wharton School (2019). [Primary source](https://statistics.wharton.upenn.edu/story/what-this-wharton-professor-wants-students-to-know-about-customer-centricity/).
+
+**Reading scope:** Interview sections on transaction records, lifetime value, and the sale of Zodiac; participant account of the product capability. **Access:** New local copy.
+
+### N03: FY20 Q4 Earnings Release Conference Call Transcript
+
+Nike (2020). [Primary source](https://investors.nike.com/_assets/_c1ae3c3b1d1d94e474a36d1f679ed34e/nike/db/938/9383/webcast_transcript/NIKE-Inc.-Q4FY20-OFFICIAL-Transcript-with-QA-FINAL.pdf).
+
+**Reading scope:** June 25, 2020, pp. 3–6: digital strategy, closures, persistence, and channel economics. **Access:** New local copy.
+
+### N04: FY25 Q2 Earnings Release Conference Call Transcript
+
+Nike (2024). [Primary source](https://investors.nike.com/_assets/_5c5e7dfb9b8f3a4f8235c64466d81cf9/nike/db/938/9401/webcast_transcript/NIKE-Inc-Q2FY25-OFFICIAL-Transcript_-FINAL.pdf).
+
+**Reading scope:** December 19, 2024, PDF pp. 3–6 and 9: leadership diagnosis and marketplace reset. Management interpretation, not a causal estimate of Zodiac. **Access:** New local copy.
+
+### N05: Fiscal 2025 Form 10-K
+
+Nike (2025). [Primary source](https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-25-000047/nke-20250531.htm).
+
+**Reading scope:** Management discussion, printed pp. 29 and 34: NIKE Direct downturn, traffic, markdowns, and product-supply actions. **Access:** New local copy.
+
+### N06: Fiscal 2026 Form 10-K
+
+Nike (2026). [Primary source](https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000088/nke-20260531.htm).
+
+**Reading scope:** Management discussion, printed p. 33: continued Direct decline alongside wholesale growth and nearly flat reported company revenue. **Access:** New local copy.
+
 ---
 
 ## Source: 01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md
@@ -25768,6 +25843,8 @@ Consider a principle under which a technically elaborate model is sufficient to 
 
 A defensible response can begin with a proportionate request for information. State the suspected mechanism, the affected people, the evidence sought, and the conditions for closing or extending the inquiry. A factual conclusion should track the evidence obtained. The [uncertainty readings](READINGS.md#uncertainty-and-reasons-for-action) distinguish the consequences of error from evidence about truth (Douglas, 2000; Manski, 2021).
 
+[The Nike comparison](NIKE_AND_PREDICTIVE_SCOPE.md) adds a decision that can change the conditions behind recorded behavior. A direct-channel purchase forecast leaves a further comparison between new demand and sales displaced from retailers. M7 §7.1.2 and M9 §9.67.7 connect this issue to induction and affected persons’ reasons.
+
 ---
 
 ## Source: 01_Resources/58_Abstraction_Institutions_and_Explanation/DISCUSSION.md
@@ -25824,12 +25901,12 @@ The collection starts from the requested Sociological Theory article, its three 
 
 | Access Category | Records | Contents |
 | --- | ---: | --- |
-| Newly downloaded | 17 | 14 PDFs, one pinned repository ZIP, two web-page snapshots |
+| Newly downloaded | 23 | 16 PDFs, one pinned repository ZIP, six web-page snapshots |
 | Existing course copies linked | 9 | Seven PDFs, one author DOCX manuscript, one package-documentation file |
 | No local full-text copy | 5 | One web-readable PDF with a failed local download; four records assessed from abstracts or metadata |
-| Total | 31 | These records overlap with other course catalogs and should not be added to their counts as unique readings |
+| Total | 37 | These records overlap with other course catalogs and should not be added to their counts as unique readings |
 
-The 26 available local artifacts include 21 PDFs. New originals are grouped under `readings/01_Abstraction/`, `02_Measurement/`, `03_Institutional_Inquiry/`, and `04_Uncertainty_and_Reasons/`. The heterogeneity records use existing course copies or identify access gaps. The [catalog](catalog.json) gives relative paths, source URLs, versions, byte sizes, SHA-256 hashes, and inspection scope. Existing copies remain in their original folders to preserve provenance.
+The 32 available local artifacts include 23 PDFs. New originals are grouped under `readings/01_Abstraction/`, `02_Measurement/`, `03_Institutional_Inquiry/`, and `04_Uncertainty_and_Reasons/`. The heterogeneity records use existing course copies or identify access gaps. The [catalog](catalog.json) gives relative paths, source URLs, versions, byte sizes, SHA-256 hashes, and inspection scope. Existing copies remain in their original folders to preserve provenance.
 
 ## Access Gaps
 
@@ -25862,6 +25939,47 @@ The public synthesis distinguishes a source’s methodological claim from its ap
 ## Induction Reading
 
 The complete 1912 chapter was read in its public transcription. The local HTML snapshot records that source version. The course application distinguishes the philosophical problem of induction, observational equivalence in the constructed pricing example, and institutional scope in the electricity example.
+
+## Nike Disclosures
+
+Six primary sources were downloaded under `readings/05_Nike/`. The acquisition release and university interview establish the public capability description. The 2020 and 2024 calls supply contemporaneous strategy and later management diagnosis. The 2025 and 2026 annual reports supply subsequent operating outcomes and their stated context. Inspection covers the sections identified in N01–N06, with no claim to have independently validated Zodiac forecasts or identified their contribution to Nike’s results.
+
+---
+
+## Source: 01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md
+
+# Nike, Zodiac, and the Conditions Behind a Forecast
+
+A distribution decision changes where customers encounter and buy products. A forecast based on transaction histories requires additional support before it can justify that change. The [detailed comparison in M7 §7.1.2](../../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md#712-nike-customer-forecasts-and-a-changed-marketplace) connects Nike's channel strategy to induction. [M9 §9.67.7](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9677-nike-and-the-premise-behind-a-strategic-forecast) examines the explanatory and moral premises.
+
+## Public Evidence and Its Scope
+
+| Source | What the Record Establishes | What Remains Unresolved |
+| --- | --- | --- |
+| [Nike (2018)](https://investors.nike.com/news-events/press-releases/detail/134/nike-inc-acquires-data-analytics-leader-zodiac) | Zodiac acquisition within the Consumer Direct Offense | Purchase forecasts, deployment decisions, and the acquisition's causal contribution to later results |
+| [The Wharton School (2019)](https://statistics.wharton.upenn.edu/story/what-this-wharton-professor-wants-students-to-know-about-customer-centricity/) | Participant account of transaction-based customer lifetime value | Independent validation of the models used inside Nike |
+| [Nike (2020), pp. 3–6](https://investors.nike.com/_assets/_c1ae3c3b1d1d94e474a36d1f679ed34e/nike/db/938/9383/webcast_transcript/NIKE-Inc.-Q4FY20-OFFICIAL-Transcript-with-QA-FINAL.pdf) | Direct-channel strategy and management's interpretation of digital growth, including continued growth during initial reopening | Whether the proposed channel arrangement would preserve the conditions supporting demand |
+| [Nike (2024), pp. 4, 9](https://investors.nike.com/_assets/_5c5e7dfb9b8f3a4f8235c64466d81cf9/nike/db/938/9401/webcast_transcript/NIKE-Inc-Q2FY25-OFFICIAL-Transcript_-FINAL.pdf) | Management's diagnosis of demand capture and direct/wholesale conflict | Independent estimates of those mechanisms and responsibility for particular modeling choices |
+| [Nike (2025), pp. 29, 34](https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-25-000047/nke-20250531.htm) | Direct-sales deterioration during a product and marketplace reset | Effects of the acquisition separated from other strategic and market changes |
+| [Nike (2026), p. 33](https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000088/nke-20260531.htm) | Continued Direct weakness alongside wholesale growth | A controlled comparison of alternative channel strategies |
+
+The records establish an acquisition, a strategic commitment, and a later reversal. They provide no causal estimate of harm attributable to Zodiac and no public assessment of its forecast errors. Nike's Direct measure includes owned stores and digital sales. Company revenue, Direct revenue, and digital revenue are different outcomes. Fiscal years end on May 31; the December 2024 call reports the second quarter of fiscal 2025.
+
+## The Chicken Analogy
+
+The chicken's history leaves the reason for continued feeding unsettled. A purchase history can likewise leave the contribution of the surrounding marketplace unsettled. Nike adds a decision that can change this marketplace. Expanding direct distribution can alter discovery, service, and substitution, so the decision requires evidence about those changes. This is an application of the induction argument, with no claim that Nike's managers, customers, or Zodiac correspond to a farmer intending harm.
+
+## Questions for Discussion
+
+1. Which observed pattern supported the strategy, and what had to persist for it to remain informative?
+2. Could the same direct sales reflect both additional brand demand and purchases displaced from other channels? What information would distinguish them?
+3. Which evidence would justify a pilot, and which would justify a broad change in distribution?
+4. How could interviews and retailer records reveal mechanisms absent from a direct transaction history?
+5. Whose access or service could change, and how should their reasons enter the decision?
+
+## Source Access
+
+Catalog entries N01–N06 identify six primary sources. The complete disclosures and interview are retained in the Dropbox reading library under `readings/05_Nike/`, excluded from Git. Published course files retain the synthesis, bibliographic metadata, and public links. No proprietary Zodiac data or code is available in this comparison.
 
 ---
 

@@ -45,3 +45,5 @@ Error consequences can inform the threshold for action while factual claims rema
 Begin with A01, B02, C01, D01, and R06 in the [reading guide](READINGS.md). Add S01 and S03 for conceptual specificity and the value of description; R03 for prior dependence; D02 and D04 for uncertainty and reasonable rejection. A07 provides an empiricist reply that limits belief to empirical adequacy. The opposing positions help students identify which premise their criticism must address.
 
 The synthesis applies these sources to the course cases. The philosophical readings do not establish new empirical findings about electricity utilities or pricing practices. The institutional records and reproducible calculations provide the evidence for those applications.
+
+[Nike, Zodiac, and the conditions behind a forecast](NIKE_AND_PREDICTIVE_SCOPE.md) connects the chicken analogy to a direct-channel strategy. Six primary sources distinguish the forecasting capability, management explanations, reported outcomes, and unresolved causal attribution.

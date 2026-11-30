@@ -6417,7 +6417,7 @@
           "What happens when error prevalence changes?",
           "Which review alternative reduces both burdens?"
         ],
-        "notes": "Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined. Ask whether another variable would distinguish the competing mechanisms or only describe the same history more closely. Name the evidence that would change the inference and the cost of waiting for it.",
+        "notes": "Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined. Ask whether another variable would distinguish the competing mechanisms or only describe the same history more closely. Name the evidence that would change the inference and the cost of waiting for it. Nike’s direct-channel comparison supplies an optional example of a decision that changes those conditions; identify the evidence needed to distinguish additional demand from channel substitution.",
         "source": "[Midpoint activity](activities/S11.md). [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)",
         "activity_phase": 4,
         "activity_minutes": 6
@@ -6639,15 +6639,14 @@
         "figure_height": 0.62
       },
       {
-        "kind": "bullets",
-        "title": "Convergence Within a Model",
-        "bullets": [
-          "A stable computation answers a question within its model.",
-          "Repeated success can leave a future change unexplained.",
-          "Seek evidence that distinguishes the competing processes."
-        ],
-        "notes": "A feeding history can fit continued care and preparation for slaughter before the outcomes diverge. More detailed records of feeding do not by themselves justify a safety claim. Relevant information about purpose or arrangements can change the inference. Numerical convergence, predictive support, and a justified action have distinct requirements. An accurate model may still send too few serious complaints to human review if the threshold reflects staffing expense alone. Costs borne by customers belong in the decision. Recorded labels can omit people unable to file a complaint, so calibration on those labels has limited scope. M6 §6.44 changes error costs while holding information fixed; M7 §7.48 applies that reasoning to service decisions. A willingness to accept an offer can be predictable while its exploitation remains objectionable.",
-        "source": "(Russell, 1912), [On Induction](https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_6); M7 §7.1.1 and M9 §9.67.6. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+        "kind": "figure",
+        "title": "Nike: Forecasts and a Changed Marketplace",
+        "figure": "../06_Lecture_Notes/figures/M07_nike_channel_scope.tex",
+        "figure_height": 0.66,
+        "caption": "A channel decision can change the conditions behind a forecast.",
+        "description": "Retail access, brand investment, and promotions contribute to recorded purchases. Records inform a customer forecast and a proposed channel shift. The shift can change reach, discovery, and incentives, affecting future purchases. Conceptual relationships to investigate, not estimated effects or a diagram of Zodiac software.",
+        "notes": "Nike acquired Zodiac in 2018 as part of its direct strategy. The acquired business used transaction histories to estimate customer lifetime value (Nike, 2018; The Wharton School, 2019). A useful customer forecast leaves a further question about demand under a changed distribution arrangement. The chicken analogy concerns the inference from a recurring pattern to the conditions that sustain it. Nike adds the possibility that the decision itself changes those conditions. Numerical convergence does not settle that premise. A pilot should compare outcomes across channels, including purchases lost through changes in discovery or service. The public disclosures establish a strategic reversal without identifying the causal contribution of Zodiac.",
+        "source": "[Nike source record](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md); M7 §7.1.2 and M9 §9.67.7."
       },
       {
         "kind": "bullets",
@@ -6669,10 +6668,11 @@
       "[Training Mixtures and Conditional Service Outcomes](../03_Data_and_Code/Training_Data_Mixtures/README.md)",
       "[Representation Quality and Customer Decisions](../03_Data_and_Code/Representation_Evaluation/README.md)",
       "[Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)",
-      "[Induction, Nuance, and Consumer Protection](../01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md#repetition-induction-and-a-reason-to-investigate)"
+      "[Induction, Nuance, and Consumer Protection](../01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md#repetition-induction-and-a-reason-to-investigate)",
+      "[Nike, Zodiac, and Predictive Scope](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md)"
     ],
     "practice": "Construct demand intervals and complaint-label sets, then evaluate omitted auxiliary bias separately from sampling variance.",
-    "application": "Use twenty minutes for anomaly diagnosis and ten minutes for forecast and grader comparisons. Trace graph-label use within the validation block and preserve every evaluation denominator. Distinguish numerical convergence, a supported prediction, and reasons for acting under uncertainty.",
+    "application": "Use twenty minutes for anomaly diagnosis and ten minutes for forecast and grader comparisons. Trace graph-label use within the validation block and preserve every evaluation denominator. Distinguish numerical convergence, a supported prediction, and reasons for acting under uncertainty. Use Nike’s channel reversal to examine whether a decision changes the conditions behind a forecast.",
     "activity": {
       "title": "A Forecast Threshold and the People It Misses",
       "start_minute": 75,
@@ -8249,7 +8249,7 @@
           "Does the corporate loss translate into a specific human burden?",
           "What observation or argument would make you revise the conclusion?"
         ],
-        "notes": "Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined. Ask whether another variable would distinguish the competing mechanisms or only describe the same history more closely. Name the evidence that would change the inference and the cost of waiting for it.",
+        "notes": "Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined. Ask whether another variable would distinguish the competing mechanisms or only describe the same history more closely. Name the evidence that would change the inference and the cost of waiting for it. Nike’s direct-channel comparison supplies an optional example of a decision that changes those conditions; identify the evidence needed to distinguish additional demand from channel substitution.",
         "source": "[Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32.",
         "activity_phase": 4,
         "activity_minutes": 6
@@ -8302,7 +8302,7 @@
         "figure": "figures/S14_publicity.tex",
         "caption": "The public claim must preserve uncertainty that changes its interpretation.",
         "description": "An uncertain estimate can be turned into categorical reassurance and amplified by institutional publicity. Correction targets the claim at the same public stage.",
-        "notes": "A statement that a test failed to detect an effect differs from a bound excluding an economically meaningful harm. Public prominence raises the practical consequences of that inferential change. The electricity case compares the reported uncertainty with the HBS coverage’s reassurance, preserving the distinction between the empirical result and its public interpretation.",
+        "notes": "A statement that a test failed to detect an effect differs from a bound excluding an economically meaningful harm. Public prominence raises the practical consequences of that inferential change. The electricity case compares the reported uncertainty with the HBS coverage’s reassurance, preserving the distinction between the empirical result and its public interpretation. In the electricity case, new 2026 disclosures raise questions about future costs and allocations beyond the 2020–2025 historical window. They do not overturn that coefficient by themselves. PSEG's February 2025 residential-bill statement concerns wholesale capacity and procurement, which is a separate channel from construction cost recovery. M6 §6.36 develops the causal comparison.",
         "source": "Marketing Analytics Lecture Notes, corresponding module.",
         "figure_height": 0.68
       },
@@ -8318,14 +8318,14 @@
       },
       {
         "kind": "bullets",
-        "title": "Mechanism Evidence and Public Reassurance",
+        "title": "Nike and the Chicken’s Missing Premise",
         "bullets": [
-          "Calls and filings document recovery plans and competing claims.",
-          "The electricity paper itself permits recovery and positive spillovers.",
-          "Assess the scope of reassurance separately from the historical coefficient."
+          "2020: digital growth supported a more direct strategy.",
+          "2024: management described demand capture and channel conflict.",
+          "Which conditions behind the purchase history would survive?"
         ],
-        "notes": "New 2026 disclosures raise questions about future costs and allocations beyond the 2020–2025 historical window. They do not overturn that coefficient by themselves. PSEG's February 2025 residential-bill statement concerns wholesale capacity and procurement, which is a separate channel from construction cost recovery. M6 §6.36 develops the causal comparison.",
-        "source": "M5 §5.27. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md M9 §9.33. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+        "notes": "Management interpreted digital growth as a lasting shift in 2020 and later described weaknesses in demand creation and the direct/wholesale relationship (Nike, 2020, pp. 3–6; Nike, 2024). These are management accounts. They do not establish that Zodiac forecasts caused the reversal. A numerical model can converge while the strategic premise remains unresolved. Ask which observation would distinguish incremental demand from channel substitution. Consumer access and service require their own evidence; corporate losses alone do not establish consumer harm.",
+        "source": "[Nike source record](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md); M9 §9.67.7."
       },
       {
         "kind": "bullets",
@@ -8471,10 +8471,11 @@
       "[Confidentiality, Research Independence, and Public Claims](../01_Resources/45_Data_Truth_and_Norms/05_Restricted_Research/README.md)",
       "[Philosophical Arguments and Stakeholder Reasons](../07_Labs/Philosophical_Arguments/README.md)",
       "[Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)",
-      "[Induction, Nuance, and Consumer Protection](../01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md#repetition-induction-and-a-reason-to-investigate)"
+      "[Induction, Nuance, and Consumer Protection](../01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md#repetition-induction-and-a-reason-to-investigate)",
+      "[Nike, Zodiac, and Predictive Scope](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md)"
     ],
     "practice": "Defend a recommendation using factual and normative premises, an affected person's strongest objection, and a feasible alternative. Extended numerical and philosophical cases are optional practice.",
-    "application": "Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy. Distinguish numerical convergence, a supported prediction, and reasons for acting under uncertainty.",
+    "application": "Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy. Distinguish numerical convergence, a supported prediction, and reasons for acting under uncertainty. Use Nike’s channel reversal to examine whether a decision changes the conditions behind a forecast.",
     "activity": {
       "title": "A Scanlonian Assessment of an Article",
       "start_minute": 75,

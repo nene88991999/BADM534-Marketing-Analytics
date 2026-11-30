@@ -8,12 +8,12 @@ The collection starts from the requested Sociological Theory article, its three 
 
 | Access Category | Records | Contents |
 | --- | ---: | --- |
-| Newly downloaded | 17 | 14 PDFs, one pinned repository ZIP, two web-page snapshots |
+| Newly downloaded | 23 | 16 PDFs, one pinned repository ZIP, six web-page snapshots |
 | Existing course copies linked | 9 | Seven PDFs, one author DOCX manuscript, one package-documentation file |
 | No local full-text copy | 5 | One web-readable PDF with a failed local download; four records assessed from abstracts or metadata |
-| Total | 31 | These records overlap with other course catalogs and should not be added to their counts as unique readings |
+| Total | 37 | These records overlap with other course catalogs and should not be added to their counts as unique readings |
 
-The 26 available local artifacts include 21 PDFs. New originals are grouped under `readings/01_Abstraction/`, `02_Measurement/`, `03_Institutional_Inquiry/`, and `04_Uncertainty_and_Reasons/`. The heterogeneity records use existing course copies or identify access gaps. The [catalog](catalog.json) gives relative paths, source URLs, versions, byte sizes, SHA-256 hashes, and inspection scope. Existing copies remain in their original folders to preserve provenance.
+The 32 available local artifacts include 23 PDFs. New originals are grouped under `readings/01_Abstraction/`, `02_Measurement/`, `03_Institutional_Inquiry/`, and `04_Uncertainty_and_Reasons/`. The heterogeneity records use existing course copies or identify access gaps. The [catalog](catalog.json) gives relative paths, source URLs, versions, byte sizes, SHA-256 hashes, and inspection scope. Existing copies remain in their original folders to preserve provenance.
 
 ## Access Gaps
 
@@ -46,3 +46,7 @@ The public synthesis distinguishes a source’s methodological claim from its ap
 ## Induction Reading
 
 The complete 1912 chapter was read in its public transcription. The local HTML snapshot records that source version. The course application distinguishes the philosophical problem of induction, observational equivalence in the constructed pricing example, and institutional scope in the electricity example.
+
+## Nike Disclosures
+
+Six primary sources were downloaded under `readings/05_Nike/`. The acquisition release and university interview establish the public capability description. The 2020 and 2024 calls supply contemporaneous strategy and later management diagnosis. The 2025 and 2026 annual reports supply subsequent operating outcomes and their stated context. Inspection covers the sections identified in N01–N06, with no claim to have independently validated Zodiac forecasts or identified their contribution to Nike’s results.

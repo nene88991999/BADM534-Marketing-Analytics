@@ -122,6 +122,8 @@ A useful analysis would estimate or specify segment-specific preferences, margin
 
 For practice, recompute the subscription value with $r=0.85$ and verify the result before acquisition cost is subtracted. Add an immediate $60 contribution and explain the change in timing. In the conjoint example, remove the outside option and observe that simulated purchase incidence becomes one by construction. In the clustering example, compare similarity using category shares instead of spending levels and explain which managerial question the new representation serves.
 
+A customer-value forecast inherits the marketplace in which the customer's history was observed. Changing distribution can alter discovery, service, and channel substitution. The [Nike comparison](M07_Prediction_and_Machine_Learning.md#712-nike-customer-forecasts-and-a-changed-marketplace) examines the additional evidence needed to turn a customer forecast into a distribution decision.
+
 ## 4.10 AI-Assisted Implementation and Readings
 
 Ask a coding assistant to calculate choice probabilities from a supplied profile table, check that they sum to one, and separate a new product's share from incremental category demand. For clustering, require documented transformations, segment profiles, and a sensitivity comparison. For CLV, request an explicit payment timeline and verify the closed-form calculation against a long finite sum. These checks catch common mistakes that can survive apparently reasonable charts.

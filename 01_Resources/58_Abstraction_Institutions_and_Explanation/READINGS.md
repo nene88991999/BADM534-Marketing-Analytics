@@ -261,3 +261,43 @@ The hierarchical normal model gives an explicit conditional pooling operation. T
 Related [mixture-of-normals choice-model documentation](https://github.com/cran/bayesm/blob/453ae30857cf09a0c537f4deab64ed193493c8c9/man/rhierMnlRwMixture.Rd) specifies the latent coefficient distribution and its restrictions. It supports the distinction between distributional flexibility and a substantive account of consumer differences.
 
 **Reading scope:** Existing pinned documentation and source crosswalk; downloaded source not executed. The related mixture-model specification was also inspected at the pinned commit, without execution. **Access:** Existing course copy.
+
+## Nike and the Conditions Behind Customer Forecasts
+
+The [source comparison](NIKE_AND_PREDICTIVE_SCOPE.md) connects these records to M4, M7 §7.1.2, and M9 §9.67.7.
+
+### N01: NIKE, Inc. Acquires Data Analytics Leader Zodiac
+
+Nike (2018). [Primary source](https://investors.nike.com/news-events/press-releases/detail/134/nike-inc-acquires-data-analytics-leader-zodiac).
+
+**Reading scope:** Complete acquisition release; strategic purpose. No model performance evaluation or transaction valuation is supplied. **Access:** New local copy.
+
+### N02: What this Wharton Professor Wants Students to Know About Customer Centricity
+
+The Wharton School (2019). [Primary source](https://statistics.wharton.upenn.edu/story/what-this-wharton-professor-wants-students-to-know-about-customer-centricity/).
+
+**Reading scope:** Interview sections on transaction records, lifetime value, and the sale of Zodiac; participant account of the product capability. **Access:** New local copy.
+
+### N03: FY20 Q4 Earnings Release Conference Call Transcript
+
+Nike (2020). [Primary source](https://investors.nike.com/_assets/_c1ae3c3b1d1d94e474a36d1f679ed34e/nike/db/938/9383/webcast_transcript/NIKE-Inc.-Q4FY20-OFFICIAL-Transcript-with-QA-FINAL.pdf).
+
+**Reading scope:** June 25, 2020, pp. 3–6: digital strategy, closures, persistence, and channel economics. **Access:** New local copy.
+
+### N04: FY25 Q2 Earnings Release Conference Call Transcript
+
+Nike (2024). [Primary source](https://investors.nike.com/_assets/_5c5e7dfb9b8f3a4f8235c64466d81cf9/nike/db/938/9401/webcast_transcript/NIKE-Inc-Q2FY25-OFFICIAL-Transcript_-FINAL.pdf).
+
+**Reading scope:** December 19, 2024, PDF pp. 3–6 and 9: leadership diagnosis and marketplace reset. Management interpretation, not a causal estimate of Zodiac. **Access:** New local copy.
+
+### N05: Fiscal 2025 Form 10-K
+
+Nike (2025). [Primary source](https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-25-000047/nke-20250531.htm).
+
+**Reading scope:** Management discussion, printed pp. 29 and 34: NIKE Direct downturn, traffic, markdowns, and product-supply actions. **Access:** New local copy.
+
+### N06: Fiscal 2026 Form 10-K
+
+Nike (2026). [Primary source](https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000088/nke-20260531.htm).
+
+**Reading scope:** Management discussion, printed p. 33: continued Direct decline alongside wholesale growth and nearly flat reported company revenue. **Access:** New local copy.

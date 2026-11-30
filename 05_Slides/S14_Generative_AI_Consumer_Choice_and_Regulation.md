@@ -23,6 +23,7 @@ Session 14. M8, M9. 170 minutes.
 - [Philosophical Arguments and Stakeholder Reasons](../07_Labs/Philosophical_Arguments/README.md)
 - [Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)
 - [Induction, Nuance, and Consumer Protection](../01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md#repetition-induction-and-a-reason-to-investigate)
+- [Nike, Zodiac, and Predictive Scope](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md)
 
 [Midpoint activity: A Scanlonian Assessment of an Article](activities/S14.md)
 
@@ -307,7 +308,7 @@ Source: [Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lec
 - Does the corporate loss translate into a specific human burden?
 - What observation or argument would make you revise the conclusion?
 
-Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined. Ask whether another variable would distinguish the competing mechanisms or only describe the same history more closely. Name the evidence that would change the inference and the cost of waiting for it.
+Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined. Ask whether another variable would distinguish the competing mechanisms or only describe the same history more closely. Name the evidence that would change the inference and the cost of waiting for it. Nike’s direct-channel comparison supplies an optional example of a decision that changes those conditions; identify the evidence needed to distinguish additional demand from channel substitution.
 
 Source: [Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32.
 
@@ -363,7 +364,7 @@ The public claim must preserve uncertainty that changes its interpretation.
 
 [Editable TikZ](figures/S14_publicity.tex)
 
-A statement that a test failed to detect an effect differs from a bound excluding an economically meaningful harm. Public prominence raises the practical consequences of that inferential change. The electricity case compares the reported uncertainty with the HBS coverage’s reassurance, preserving the distinction between the empirical result and its public interpretation.
+A statement that a test failed to detect an effect differs from a bound excluding an economically meaningful harm. Public prominence raises the practical consequences of that inferential change. The electricity case compares the reported uncertainty with the HBS coverage’s reassurance, preserving the distinction between the empirical result and its public interpretation. In the electricity case, new 2026 disclosures raise questions about future costs and allocations beyond the 2020–2025 historical window. They do not overturn that coefficient by themselves. PSEG's February 2025 residential-bill statement concerns wholesale capacity and procurement, which is a separate channel from construction cost recovery. M6 §6.36 develops the causal comparison.
 
 Source: Marketing Analytics Lecture Notes, corresponding module.
 
@@ -379,15 +380,15 @@ The example concerns induction: an observed regularity does not by itself establ
 
 Source: (Russell, 1912), [On Induction](https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_6); (Healy, 2017, pp. 120–123), [article](https://doi.org/10.1177/0735275117709046); M9 §9.67.6. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 32: Mechanism Evidence and Public Reassurance
+## Slide 32: Nike and the Chicken’s Missing Premise
 
-- Calls and filings document recovery plans and competing claims.
-- The electricity paper itself permits recovery and positive spillovers.
-- Assess the scope of reassurance separately from the historical coefficient.
+- 2020: digital growth supported a more direct strategy.
+- 2024: management described demand capture and channel conflict.
+- Which conditions behind the purchase history would survive?
 
-New 2026 disclosures raise questions about future costs and allocations beyond the 2020–2025 historical window. They do not overturn that coefficient by themselves. PSEG's February 2025 residential-bill statement concerns wholesale capacity and procurement, which is a separate channel from construction cost recovery. M6 §6.36 develops the causal comparison.
+Management interpreted digital growth as a lasting shift in 2020 and later described weaknesses in demand creation and the direct/wholesale relationship (Nike, 2020, pp. 3–6; Nike, 2024). These are management accounts. They do not establish that Zodiac forecasts caused the reversal. A numerical model can converge while the strategic premise remains unresolved. Ask which observation would distinguish incremental demand from channel substitution. Consumer access and service require their own evidence; corporate losses alone do not establish consumer harm.
 
-Source: M5 §5.27. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md M9 §9.33. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+Source: [Nike source record](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md); M9 §9.67.7.
 
 ## Slide 33: When Ought a Research Claim Be Published?
 
