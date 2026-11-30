@@ -122,3 +122,7 @@ The [worked case](03_Data_and_Code/Grubhub/README.md) spans M1–M9 through obse
 ## Utility Calls and Household Costs
 
 The [standalone qualitative case](06_Lecture_Notes/cases/Utility_Calls_and_Household_Costs.md) develops text retrieval and directed coding in M5, exposure and timing in M6, and proportionate inquiry in M9. The [source-linked Python example](03_Data_and_Code/Utility_Cost_Recovery/README.md) preserves forecasts, requests, approvals, offsets, and household payments as distinct evidence objects. [C03](05_Slides/C03_Utility_Calls_and_Household_Costs.md) is a 45-slide alternative sequence with a 25-minute [activity](07_Labs/Qualitative_Evidence/CASE_STUDY.md); it adds no calendar meeting.
+
+## Abstraction and the Interpretation of Harm
+
+[The reading route](01_Resources/58_Abstraction_Institutions_and_Explanation/README.md) connects measurement in M2, heterogeneity in M4, institutional text evidence in M5, power in M6, and reasonable justification in M9. The [comparison](01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md) distinguishes additional controls, flexible distributions, pooling, and integration. A [25-minute discussion](01_Resources/58_Abstraction_Institutions_and_Explanation/DISCUSSION.md) can accompany the utility-call or pricing example.

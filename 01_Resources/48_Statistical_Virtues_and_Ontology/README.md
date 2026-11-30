@@ -175,3 +175,7 @@ The 16 records in [catalog.json](catalog.json) use IDs V01–V16 local to this f
 **Application:** Ask whether a representation of isolated responses loses the directedness and meaning of an action. Keep phenomenological and realist arguments distinct.
 
 **Inspection:** Primary HTML §22 inspected. This excerpt does not include §9 on mathematization; no claim to have inspected that section.
+
+## Abstraction and Conceptual Specificity
+
+[The related reading collection](../58_Abstraction_Institutions_and_Explanation/README.md) examines whether a statistical representation preserves the concept and mechanism relevant to a decision. Its electricity and pricing comparison asks which observations could challenge an interpretation and which additional detail would clarify it. An empiricist reply is included in the [annotations](../58_Abstraction_Institutions_and_Explanation/READINGS.md).

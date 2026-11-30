@@ -212,3 +212,7 @@ The [11-source collection](51_Modern_Power_and_Harm_Bounds/README.md) covers 201
 ## Grubhub and Consumer Agency
 
 [Folder 57](57_Grubhub_and_Consumer_Agency/README.md) connects the complaint, entered order, current observations, and philosophical readings to a complete case with reproducible code.
+
+## Abstraction, Institutions, and Explanation
+
+[The reading collection](58_Abstraction_Institutions_and_Explanation/README.md) connects the discipline of abstraction to electricity-cost interpretation and heterogeneity methods. Thirty records cover the requested theoretical essay and its symposium, measurement validity, institutional evidence, inverse power, and reasons for action. Sixteen new files supplement nine existing course copies; five records lack a local full text. The [case comparison](58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md) and [25-minute discussion](58_Abstraction_Institutions_and_Explanation/DISCUSSION.md) ask what each additional variable, model component, or institutional record contributes.

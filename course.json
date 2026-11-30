@@ -564,7 +564,12 @@
     "06_Lecture_Notes/cases/Utility_Calls_and_Household_Costs.md",
     "05_Slides/C03_Utility_Calls_and_Household_Costs.md",
     "07_Labs/Qualitative_Evidence/CASE_STUDY.md",
-    "03_Data_and_Code/Utility_Cost_Recovery/results/case/README.md"
+    "03_Data_and_Code/Utility_Cost_Recovery/results/case/README.md",
+    "01_Resources/58_Abstraction_Institutions_and_Explanation/README.md",
+    "01_Resources/58_Abstraction_Institutions_and_Explanation/READINGS.md",
+    "01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md",
+    "01_Resources/58_Abstraction_Institutions_and_Explanation/DISCUSSION.md",
+    "01_Resources/58_Abstraction_Institutions_and_Explanation/RETRIEVAL.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -1406,7 +1411,7 @@
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-11-30-virtual-twin-interventions-and-customer-reasons",
+  "revision": "2026-11-30-abstraction-institutions-and-explanation",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2281,5 +2286,26 @@
     "verification": "03_Data_and_Code/Utility_Cost_Recovery/VERIFICATION.md",
     "notes_pages": 17,
     "release_checks": "03_Data_and_Code/Utility_Cost_Recovery/REPLICATION_CHECKS.json"
+  },
+  "abstraction_and_institutional_explanation": {
+    "updated_on": "2026-11-30",
+    "guide": "01_Resources/58_Abstraction_Institutions_and_Explanation/README.md",
+    "catalog": "01_Resources/58_Abstraction_Institutions_and_Explanation/catalog.json",
+    "annotated_readings": "01_Resources/58_Abstraction_Institutions_and_Explanation/READINGS.md",
+    "case_comparison": "01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md",
+    "discussion": "01_Resources/58_Abstraction_Institutions_and_Explanation/DISCUSSION.md",
+    "retrieval": "01_Resources/58_Abstraction_Institutions_and_Explanation/RETRIEVAL.md",
+    "source_records": 30,
+    "new_local_artifacts": 16,
+    "existing_local_artifacts": 9,
+    "records_without_local_full_text": 5,
+    "modules": [
+      "M2",
+      "M4",
+      "M5",
+      "M6",
+      "M9"
+    ],
+    "scope": "Disciplined abstraction, measurement validity, institutional inquiry, and explicit heterogeneity operations. Connects existing electricity and pricing evidence; no new empirical results. Source originals remain in the local reading library."
   }
 }

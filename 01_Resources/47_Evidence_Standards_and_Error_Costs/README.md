@@ -96,3 +96,7 @@ The [philosophical guide](../48_Statistical_Virtues_and_Ontology/README.md) exte
 ## Identification and Qualitative Inquiry
 
 The [staggered-design extension](../55_Identification_and_Consumer_Protection/README.md) distinguishes the power of a valid test, the population an estimator represents, and the threshold for opening an investigation. M9 §9.86 applies inductive risk and reasonable rejection to the requirement that consumers first produce a significant causal estimate.
+
+## Complexity and the Consumer-Harm Question
+
+[The abstraction and heterogeneity comparison](../58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md) separates controls, distributional flexibility, partial pooling, and integration. It connects the documented conditional update to the question of which consumer burdens remain detectable. The [reading collection](../58_Abstraction_Institutions_and_Explanation/READINGS.md) includes prior sensitivity and work that relaxes exact exclusion restrictions, preserving the evidence needed to assess the scope of the criticism.

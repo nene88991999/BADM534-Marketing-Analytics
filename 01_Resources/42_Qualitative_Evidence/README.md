@@ -29,3 +29,7 @@ The [standalone case](../../06_Lecture_Notes/cases/Utility_Calls_and_Household_C
 | (PJM, 2025), [March 24 FERC filing](https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2025/20250324-el25-49-000.pdf) | pp. 7–8; docket EL25-49-000 | Local and regional transmission obligations complicate geographic controls. This is a party filing, not an order deciding every disputed charge. |
 
 Primary-source URLs, dates, document identities, and the relevant mechanisms were rechecked on November 30, 2026. The public adaptation retains source links and original explanations. [HBS coverage](https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple) is treated as a distinct communication object: its broad opening reassurance is compared with its own later qualifications and the institutional evidence. No inference about authors' motives follows from this comparison.
+
+## Institutional Detail and Explanation
+
+[Abstraction, institutions, and consumer harm](../58_Abstraction_Institutions_and_Explanation/README.md) asks which institutional observations change a premise or distinguish competing mechanisms. Its [comparison activity](../58_Abstraction_Institutions_and_Explanation/DISCUSSION.md) links the utility-call case to the meaning of heterogeneity in pricing models. Each requested detail should explain a specific relationship between the observed record and the household burden.
