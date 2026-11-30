@@ -3356,3 +3356,7 @@ A national campaign date does not by itself identify a control population. Femal
 ## 6.57 Disclosure Timing and the Assigned Population
 
 The [Grubhub case](../cases/Grubhub.md) randomizes disclosure timing in a clearly labeled simulation while holding the economic offer fixed. Completion and understanding are measured for all assigned participants. Selecting purchasers can introduce bias through post-assignment behavior. The example retains both effects and their intervals, together with a prospective sample-size calculation for a meaningful difference.
+
+## 6.58 Household Spending and the Choice of Comparison
+
+The [public household-budget case](../cases/Data_Centers_and_Household_Budgets.md) fits comparison areas using pre-project spending and preserves 108 specified contrasts. Its most negative discretionary comparison is a 3.01% apparel decline over November 2024–April 2025. Other categories increase, removing an influential donor reverses the twelve-month apparel sign, and repeating the same search elsewhere commonly produces larger declines. These facts distinguish a signal deserving examination from a validated causal effect. The complete code connects held-out prediction, donor sensitivity, temporal dependence, and institutional timing to the economic comparison.

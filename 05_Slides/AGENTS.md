@@ -41,3 +41,7 @@ Use “assessment” for data-quality and evidence checks, and “evaluation” 
 ## Grubhub Alternative Sequence
 
 Edit `source/grubhub_case.json` and run `build_grubhub_case.py` for the 45-slide, 170-minute Grubhub case. Preserve the midpoint activity on slides 22–26, historical procedural status, current observations favorable to the platform, and explicit synthetic labels.
+
+## Household-Budget Alternative Sequence
+
+Edit `source/household_case.json` and run `build_household_case.py` for C03. Keep the 45-slide, 170-minute sequence, midpoint activity, full sensitivity record, and distinction between a spending comparison and causal household harm. Colossus belongs to xAI, outside the earlier price paper's four-owner subgroup. The case challenges broad household interpretations and does not establish that the earlier authors observed and withheld this result.

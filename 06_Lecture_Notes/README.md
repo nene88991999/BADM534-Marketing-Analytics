@@ -73,3 +73,7 @@ The complete case is included before the glossary in both note volumes. Its heal
 ## Virtual Twins and the Authority to Represent
 
 M4 §4.23.4 introduces customer commitments; M7 §§7.36.3–7.36.5 develops component interventions, continuity tests, and complete Python reanalysis; M8 §8.11 examines migration; M9 §9.18.5 separates prediction, representation, authorization, and possible artificial moral standing. [Inputs, code, and model outputs](../03_Data_and_Code/Virtual_Twins/README.md) support [optional practice](../07_Labs/Virtual_Twins/README.md).
+
+## Data Centers and Household Budgets
+
+The [third case](cases/Data_Centers_and_Household_Budgets.md) is included in both note volumes and available as a [standalone PDF](Data_Centers_and_Household_Budgets_Case.pdf). Eight editable TikZ figures connect household budgets, a public spending comparison, design sensitivity, and Scanlonian reasoning. Complete Python accompanies the analysis. The case examines a household outcome absent from the earlier utility-price study and criticizes the substitution of convenient measurement for household burden.

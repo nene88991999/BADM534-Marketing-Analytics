@@ -59,3 +59,7 @@ The [course map](COURSE_MAP.md#recurring-decisions) connects mHealth, household 
 ## Grubhub: Fees and Consumer Agency
 
 The [Grubhub case](03_Data_and_Code/Grubhub/README.md) combines historical enforcement records, 30 current menu observations, three pilot bags, and separate synthetic experiments. [Detailed notes](06_Lecture_Notes/cases/Grubhub.md), a [45-slide alternative session](05_Slides/C02_Grubhub.pdf), and [public practice](07_Labs/Grubhub/README.md) connect analytics with informed choice and reasonable objections.
+
+## Data Centers and Household Budgets
+
+The [third case](03_Data_and_Code/Data_Centers_and_Household_Spending/README.md) examines public card-spending indexes around the Colossus rollout. A fragile apparel decline motivates scrutiny of household burdens and the choice of outcome; the complete specification record preserves mixed results and unresolved attribution. [Detailed notes](06_Lecture_Notes/cases/Data_Centers_and_Household_Budgets.md), a [45-slide alternative session](05_Slides/C03_Data_Centers_and_Household_Budgets.md), and [practice](07_Labs/Data_Centers_and_Household_Budgets/README.md) connect measurement, institutional evidence, and reasonable objections.

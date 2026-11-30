@@ -1,0 +1,231 @@
+{
+  "verified_on": "2026-11-30",
+  "numerical_tests_passed": 7,
+  "independent_six_month_gap_log_points": -3.0573051863555127,
+  "course_python_blocks_checked": 159,
+  "case_pages": 22,
+  "case_slides": 45,
+  "visual_check": "All case slides and standalone note pages; affected integrated-volume anchors and contents entries.",
+  "new_local_links_resolve": true,
+  "raw_checksums_match": true,
+  "case_asset_hashes_match": true,
+  "calendar_meetings": 15,
+  "causal_attribution_established": false,
+  "files": [
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/data/raw/Affinity - City - Monthly.csv",
+      "bytes": 873723,
+      "sha256": "0061bcfd4682640f39241476e001e36b2eb3776767485e168ed792abc84257c2"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/data/raw/GeoIDs - City.csv",
+      "bytes": 2631,
+      "sha256": "17b7559869d0c2d2d636fd898e23ee2c0fad215a691b35a2b5946c029581efd3"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/data/raw/GeoIDs - County.csv",
+      "bytes": 165189,
+      "sha256": "f27a110eb519b42c680d21f4d8f6ce8782ccc62b8441bfa65a3934997475d98d"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/results/comparison_weights.csv",
+      "bytes": 1715,
+      "sha256": "764b0f88ae5b767ac1327202941ab7b198c043191e7d61b58822e21a12d9803e"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/results/conditional_stability.csv",
+      "bytes": 682,
+      "sha256": "d084cccf2daf6a07b9df64c359e1da0806df214c430bc8893994154fd11598d3"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/results/coverage.csv",
+      "bytes": 1510,
+      "sha256": "684e6887cc9c1b35a3efa6814a32b1d8b34c30df1c81f64cd32fbb9192be8529"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/results/figures/search_placebos.png",
+      "bytes": 78835,
+      "sha256": "e0ea45e41a8ea70043bb9ac4029262d409aee4260c83c39ffaddfd06e4d96b4a"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/results/figures/specification_ranges.png",
+      "bytes": 137054,
+      "sha256": "b93ddde63d0403fc9426f0615afbcd9bae1bcce2dd4486b7e631e94d8b512c7e"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/results/figures/spending_paths.png",
+      "bytes": 342348,
+      "sha256": "686307294bda058adb8b6dbd8c410f93c841ed581ee8ae198140a4930ac6dde2"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/results/leave_one_out.csv",
+      "bytes": 1185,
+      "sha256": "122d368f73c29d44752b33d24c4d73000e72c064d906d70dab377598dcb35f8a"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/results/monthly_paths.csv",
+      "bytes": 64783,
+      "sha256": "14e036513b89868ced1cf0a8c72f5d4fd9134a6ba4b72f7713371b0f4a3db88b"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/results/placebo_specifications.csv",
+      "bytes": 527625,
+      "sha256": "882c1b27daa1a16e3a1fb1f384c594a3eeeb2690dc80d162bd62d4c9a06da181"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/results/placebo_statistics.csv",
+      "bytes": 4627,
+      "sha256": "7264b325fa28dbd4e755f9dbdaa60c14750f957203981a9321dba3bdda31bc6d"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/results/preperiod_validation.csv",
+      "bytes": 855,
+      "sha256": "d82969d69a9b3551fd591abe010a2bd57b84ec8aed4e532318fcb6ea6689e035"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/results/primary_results.csv",
+      "bytes": 722,
+      "sha256": "fcce3f1feb31394bcd8f7336f875dbccb0b3b8730f81245d41dec3a10fdf4dcd"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/results/ranked_discretionary_estimates.csv",
+      "bytes": 5382,
+      "sha256": "c2d7fe3199a042b8e1d17cf402d9054e6bc4488e175036bbfa42e1c4b7e1d8b9"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/results/specifications.csv",
+      "bytes": 10541,
+      "sha256": "869230c33b25fdc9f6e0456519690730508cd892d48fbff4d62c71e1aecc32ba"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/results/summary.json",
+      "bytes": 3291,
+      "sha256": "75e1b68bfeecec20d92094467c5e729b422f74e861c68edf97125035027e7f75"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/study.py",
+      "bytes": 16706,
+      "sha256": "3b93ee080dea9ddd688ce98d954f64b3b6d59086a94ad856d2db7711ebaa0502"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/sync_notes.py",
+      "bytes": 9550,
+      "sha256": "79c6bc39cd304652618e503bae9db847454b4d060e6f248c4a9c4d8555f2d9f9"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Centers_and_Household_Spending/test_study.py",
+      "bytes": 4442,
+      "sha256": "39ad9010455e759309b1403d4e2b4679a85e999638521e9e1fcf8f76fbf06e37"
+    },
+    {
+      "path": "05_Slides/C03_Data_Centers_and_Household_Budgets.pdf",
+      "bytes": 5028503,
+      "sha256": "54874b9a58a6c6e0db7d2dd6d4492d6fc92f9b1465d8bde1b90b1793a660575b"
+    },
+    {
+      "path": "06_Lecture_Notes/Data_Centers_and_Household_Budgets_Case.pdf",
+      "bytes": 117731,
+      "sha256": "708c57ce04916d90f28564d9b29e3f4d01ccd41ae01d187cc3a868278857e41f"
+    },
+    {
+      "path": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
+      "bytes": 5435395,
+      "sha256": "161fb305dec53241cfe9287030f7671ad63e531fbc312eaf99ec6b9efe235ce6"
+    },
+    {
+      "path": "06_Lecture_Notes/Marketing_Dialectics.pdf",
+      "bytes": 3333096,
+      "sha256": "2affffc75fca85216bb4a5b9840349b71fac6e33ad5661578f0cd1d36ac2cffa"
+    },
+    {
+      "path": "06_Lecture_Notes/figures/M09_household_apparel_path.png",
+      "bytes": 54789,
+      "sha256": "5bb86a887e272d43ea65ea12724568cf379defaa6b0f34dd19fc12ed4ecb6347"
+    },
+    {
+      "path": "06_Lecture_Notes/figures/M09_household_apparel_path.tex",
+      "bytes": 2919,
+      "sha256": "6f0fa80647789c706b0632bcc819615e66d6bcb8d8e2a42d220e2f888ed9dc85"
+    },
+    {
+      "path": "06_Lecture_Notes/figures/M09_household_budget_paths.png",
+      "bytes": 55588,
+      "sha256": "1432260c2bef5c1753caf17932001e65bd2cdcaffda732c6f3e05e99f6c85afc"
+    },
+    {
+      "path": "06_Lecture_Notes/figures/M09_household_budget_paths.tex",
+      "bytes": 832,
+      "sha256": "8a15411c61404ab54f4e7b9f743c24fa14cd62dee3072664d3f87c28ade0e303"
+    },
+    {
+      "path": "06_Lecture_Notes/figures/M09_household_donor_sensitivity.png",
+      "bytes": 30122,
+      "sha256": "b12a8bbc9d8f261caf98a483de9ff26e84efbe7e400dfa4c7aeec201a43a8590"
+    },
+    {
+      "path": "06_Lecture_Notes/figures/M09_household_donor_sensitivity.tex",
+      "bytes": 598,
+      "sha256": "9e9c94f4d4ff2754ef15eb4aef5026fe10249e87473b634c6fd3c7494868ad64"
+    },
+    {
+      "path": "06_Lecture_Notes/figures/M09_household_incidence_and_agency.png",
+      "bytes": 78008,
+      "sha256": "ec25a509b28ef5033d19f23b16c5bc8323e12b88e49f3d28613adbcde7d9f67b"
+    },
+    {
+      "path": "06_Lecture_Notes/figures/M09_household_incidence_and_agency.tex",
+      "bytes": 1068,
+      "sha256": "4703d81cbdafada56b08b76ef85b4277dd1aa5496b63bd09cb9e59773b55e652"
+    },
+    {
+      "path": "06_Lecture_Notes/figures/M09_household_ontology.png",
+      "bytes": 69334,
+      "sha256": "7c85aa841e280bc64ed06a3c93cdc4d419176d1ec61ba9e12bc4847ed7b2b5f7"
+    },
+    {
+      "path": "06_Lecture_Notes/figures/M09_household_ontology.tex",
+      "bytes": 981,
+      "sha256": "8128711d4cd99083a50b4ca94d9db3a5a9d0e04875fd21f0002cbc92d1ddc994"
+    },
+    {
+      "path": "06_Lecture_Notes/figures/M09_household_project_timeline.png",
+      "bytes": 82666,
+      "sha256": "39f8f1243236014d9008bd99adeeaa216df053a5c86260f2b12a3d3394319df9"
+    },
+    {
+      "path": "06_Lecture_Notes/figures/M09_household_project_timeline.tex",
+      "bytes": 940,
+      "sha256": "e40fdc057c7dd8f9a885f68952bd6467a0b2ef453a7b62a608ea17f335da254d"
+    },
+    {
+      "path": "06_Lecture_Notes/figures/M09_household_reasons_and_action.png",
+      "bytes": 84287,
+      "sha256": "0f1c0495d3e052c1c55b402fb469c05d2c890c925477ccadfe8ab4138dbe3a0d"
+    },
+    {
+      "path": "06_Lecture_Notes/figures/M09_household_reasons_and_action.tex",
+      "bytes": 937,
+      "sha256": "e0d522c3639a1a8e96f4f7a5c7feb4c01ef570feabd534ac62d44fb5899584ba"
+    },
+    {
+      "path": "06_Lecture_Notes/figures/M09_household_search_placebos.png",
+      "bytes": 34308,
+      "sha256": "e3f527693afec82af699d728f8a6ac9879e22480a1ab37617240f3156804c2c8"
+    },
+    {
+      "path": "06_Lecture_Notes/figures/M09_household_search_placebos.tex",
+      "bytes": 764,
+      "sha256": "2afbb307977e198cffd3606591b5aaf59c296e7f7932160357f4e860ccbebe85"
+    },
+    {
+      "path": "06_Lecture_Notes/figures/M09_household_specifications.png",
+      "bytes": 48112,
+      "sha256": "039e398a6a17e21b97f44dfc39f0d818a62ecd061bb8b6d031589ace867fcdd5"
+    },
+    {
+      "path": "06_Lecture_Notes/figures/M09_household_specifications.tex",
+      "bytes": 3644,
+      "sha256": "8750091db1c98ac1c616c911410cdf68040f06486d2c11af7e82c1da60ddd8e9"
+    }
+  ]
+}

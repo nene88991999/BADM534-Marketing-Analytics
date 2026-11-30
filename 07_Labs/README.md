@@ -48,3 +48,7 @@ The [replication and deliberation activity](Tobacco_Advertising/README.md) conne
 ## Virtual Twins and Customer Reasons
 
 [Optional ungraded practice](Virtual_Twins/README.md) reproduces component and continuity tests on fictional records, examines format and answer-order failures, and develops a Scanlonian argument about simulated approval. The 25-minute activity fits Session 12's existing midpoint slot.
+
+## Household Budgets and Public Claims
+
+The [third-case activity](Data_Centers_and_Household_Budgets/README.md) asks students to interpret mixed spending results, reconstruct utility cost timing, assess personal objections, and revise a public claim. It takes 25 minutes and supports optional ungraded practice, with a complete replication extension.

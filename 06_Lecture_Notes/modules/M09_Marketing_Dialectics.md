@@ -3505,3 +3505,7 @@ The evidence supports scrutiny of the persuasive means and the seriousness of th
 ## 9.88 Fee Disclosure, Exit, and Reasonable Objections
 
 The [Grubhub case](../cases/Grubhub.md) connects historical allegations, an entered court order, current observations, and separate synthetic decisions. A Scanlonian argument asks whether a consumer can reasonably reject avoidable burdens on comparison and exit, given transparent cost recovery as a feasible alternative. The current early disclosures and observed fee waiver remain part of the assessment. Conversion gains alone leave the justification to the affected person unresolved.
+
+## 9.89 Household Burden and the Ontology of a Price Claim
+
+An average utility price, a household bill, affordability, and agency require different evidence and reasons. The ontologically lazy inference allows the conveniently observed price ratio to stand for these wider household consequences. A precise estimate does not supply the missing premises. The [household-budget case](../cases/Data_Centers_and_Household_Budgets.md) develops a public spending analysis the earlier utility study could have considered and evaluates its own negative result with the same scrutiny. Its fragile apparel decline supports inquiry into bills and household adjustments while leaving causal attribution unresolved. The Scanlonian question concerns the principle under which an analyst may reassure people who bear a risk but lack the records or authority needed to challenge that reassurance.

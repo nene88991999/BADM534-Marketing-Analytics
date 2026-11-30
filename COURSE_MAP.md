@@ -118,3 +118,7 @@ The [complete case](03_Data_and_Code/Tobacco_Advertising/README.md) carries arch
 ## Grubhub: Fees, Exit, and Consumer Agency
 
 The [worked case](03_Data_and_Code/Grubhub/README.md) spans M1–M9 through observed prices, source interpretation, descriptive regression, clusters, text retrieval, and separate synthetic choice, retention, experiment, prediction, and adaptive-policy calculations. The [method map](03_Data_and_Code/Grubhub/METHOD_MAP.md) states the supported question for each module. [Notes](06_Lecture_Notes/cases/Grubhub.md) and a [45-slide alternative session](05_Slides/C02_Grubhub.md) connect the calculations to informed choice and reasonable rejection.
+
+## Data Centers and Household Budgets
+
+The [third worked case](03_Data_and_Code/Data_Centers_and_Household_Spending/README.md) connects M1 reproducibility, M2 measurement and visualization, M3 interpretation, M6 comparisons and uncertainty, M7 held-out validation, and M9 ontology and reasonable objections. The [detailed notes](06_Lecture_Notes/cases/Data_Centers_and_Household_Budgets.md) preserve all spending specifications and institutional evidence. The [45-slide alternative sequence](05_Slides/C03_Data_Centers_and_Household_Budgets.md) asks students to distinguish a household-outcome question omitted from the earlier study from a demonstrated causal counterexample to its coefficient.

@@ -197,6 +197,12 @@ Generated from course.json and the source files identified below. This file cont
       "path": "07_Labs/Virtual_Twins/README.md",
       "status": "available as public optional ungraded practice",
       "graded": false
+    },
+    {
+      "id": "household-budgets",
+      "path": "07_Labs/Data_Centers_and_Household_Budgets/README.md",
+      "status": "available as public optional ungraded practice",
+      "graded": false
     }
   ],
   "module_map": "COURSE_MAP.md",
@@ -569,7 +575,17 @@ Generated from course.json and the source files identified below. This file cont
     "03_Data_and_Code/Virtual_Twins/VERIFICATION.md",
     "03_Data_and_Code/Virtual_Twins/results/README.md",
     "01_Resources/29_Synthetic_Consumer_Research/FUNCTIONAL_SELVES.md",
-    "07_Labs/Virtual_Twins/README.md"
+    "07_Labs/Virtual_Twins/README.md",
+    "03_Data_and_Code/Data_Centers_and_Household_Spending/README.md",
+    "03_Data_and_Code/Data_Centers_and_Household_Spending/AGENTS.md",
+    "03_Data_and_Code/Data_Centers_and_Household_Spending/PROTOCOL.md",
+    "03_Data_and_Code/Data_Centers_and_Household_Spending/DATA_DICTIONARY.md",
+    "03_Data_and_Code/Data_Centers_and_Household_Spending/VERIFICATION.md",
+    "03_Data_and_Code/Data_Centers_and_Household_Spending/results/README.md",
+    "06_Lecture_Notes/cases/Data_Centers_and_Household_Budgets.md",
+    "05_Slides/C03_Data_Centers_and_Household_Budgets.md",
+    "07_Labs/Data_Centers_and_Household_Budgets/README.md",
+    "01_Resources/58_Data_Centers_and_Household_Spending/README.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -622,8 +638,8 @@ Generated from course.json and the source files identified below. This file cont
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
-    "figures_count": 193,
-    "pages": 808,
+    "figures_count": 201,
+    "pages": 830,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -658,7 +674,7 @@ Generated from course.json and the source files identified below. This file cont
     "bad_control_examples": "03_Data_and_Code/Bad_Controls/README.md",
     "data_production_examples": "03_Data_and_Code/Data_Production/README.md",
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
-    "python_source_blocks": 157,
+    "python_source_blocks": 159,
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 293,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
@@ -667,7 +683,8 @@ Generated from course.json and the source files identified below. This file cont
     "identification_and_protection": "03_Data_and_Code/Identification_and_Protection/README.md",
     "tobacco_case": "06_Lecture_Notes/Tobacco_Advertising_Case.pdf",
     "grubhub_case": "06_Lecture_Notes/Grubhub_Case.pdf",
-    "virtual_twins": "03_Data_and_Code/Virtual_Twins/README.md"
+    "virtual_twins": "03_Data_and_Code/Virtual_Twins/README.md",
+    "household_budget_case": "06_Lecture_Notes/Data_Centers_and_Household_Budgets_Case.pdf"
   },
   "datasets": [
     {
@@ -784,6 +801,20 @@ Generated from course.json and the source files identified below. This file cont
         "M8",
         "M9"
       ]
+    },
+    {
+      "id": "household-spending",
+      "index": "03_Data_and_Code/Data_Centers_and_Household_Spending/README.md",
+      "manifest": "03_Data_and_Code/Data_Centers_and_Household_Spending/source_manifest.json",
+      "data_type": "Actual public nominal residence-based card-spending aggregates; descriptive comparisons with unresolved causal attribution",
+      "modules": [
+        "M1",
+        "M2",
+        "M3",
+        "M6",
+        "M7",
+        "M9"
+      ]
     }
   ],
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
@@ -807,7 +838,7 @@ Generated from course.json and the source files identified below. This file cont
     "midpoint_activity_minutes": 25,
     "midpoint_activity_start_minute": 75,
     "activity_index": "05_Slides/activities/README.md",
-    "artwork_count": 35,
+    "artwork_count": 37,
     "new_conceptual_figures": 31,
     "conceptual_figure_index": "05_Slides/figures/README.md",
     "additional_case_decks": [
@@ -824,12 +855,19 @@ Generated from course.json and the source files identified below. This file cont
         "slides": 45,
         "minutes": 170,
         "scheduled_meeting": false
+      },
+      {
+        "id": "C03",
+        "pdf": "05_Slides/C03_Data_Centers_and_Household_Budgets.pdf",
+        "slides": 45,
+        "minutes": 170,
+        "scheduled_meeting": false
       }
     ],
     "scheduled_session_artwork_count": 30,
-    "case_artwork_count": 5,
-    "artwork_captioned_slides": 35,
-    "artwork_updated_on": "2026-11-29"
+    "case_artwork_count": 7,
+    "artwork_captioned_slides": 37,
+    "artwork_updated_on": "2026-11-30"
   },
   "term": "Spring 2027",
   "instructor_email": "ncyang@illinois.edu",
@@ -918,7 +956,7 @@ Generated from course.json and the source files identified below. This file cont
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 251,
+    "pages": 273,
     "figures_count": 41,
     "updated_on": "2026-11-30",
     "glossary": "06_Lecture_Notes/Glossary.md",
@@ -2246,6 +2284,29 @@ Generated from course.json and the source files identified below. This file cont
     "diagnostic_prompts": 27,
     "software_tests": 14,
     "figures": 5
+  },
+  "household_budgets": {
+    "status": "available",
+    "index": "03_Data_and_Code/Data_Centers_and_Household_Spending/README.md",
+    "source_manifest": "03_Data_and_Code/Data_Centers_and_Household_Spending/source_manifest.json",
+    "protocol": "03_Data_and_Code/Data_Centers_and_Household_Spending/PROTOCOL.md",
+    "verification": "03_Data_and_Code/Data_Centers_and_Household_Spending/VERIFICATION.md",
+    "notes": "06_Lecture_Notes/cases/Data_Centers_and_Household_Budgets.md",
+    "notes_pdf": "06_Lecture_Notes/Data_Centers_and_Household_Budgets_Case.pdf",
+    "slides": "05_Slides/C03_Data_Centers_and_Household_Budgets.pdf",
+    "slide_companion": "05_Slides/C03_Data_Centers_and_Household_Budgets.md",
+    "activity": "07_Labs/Data_Centers_and_Household_Budgets/README.md",
+    "resources": "01_Resources/58_Data_Centers_and_Household_Spending/README.md",
+    "source_commit": "f624a1d3eb7a0a30a12e07b0d8b12922ca352438",
+    "source_vintage": "2026-11-28",
+    "specifications": 108,
+    "discretionary_specifications": 54,
+    "causal_attribution_established": false,
+    "case_id": "C03",
+    "additional_calendar_meeting": false,
+    "notes_pages": 22,
+    "figures": 8,
+    "verified_on": "2026-11-30"
   }
 }
 ```
@@ -2315,6 +2376,10 @@ The [course map](COURSE_MAP.md#recurring-decisions) connects mHealth, household 
 ## Grubhub: Fees and Consumer Agency
 
 The [Grubhub case](03_Data_and_Code/Grubhub/README.md) combines historical enforcement records, 30 current menu observations, three pilot bags, and separate synthetic experiments. [Detailed notes](06_Lecture_Notes/cases/Grubhub.md), a [45-slide alternative session](05_Slides/C02_Grubhub.pdf), and [public practice](07_Labs/Grubhub/README.md) connect analytics with informed choice and reasonable objections.
+
+## Data Centers and Household Budgets
+
+The [third case](03_Data_and_Code/Data_Centers_and_Household_Spending/README.md) examines public card-spending indexes around the Colossus rollout. A fragile apparel decline motivates scrutiny of household burdens and the choice of outcome; the complete specification record preserves mixed results and unresolved attribution. [Detailed notes](06_Lecture_Notes/cases/Data_Centers_and_Household_Budgets.md), a [45-slide alternative session](05_Slides/C03_Data_Centers_and_Household_Budgets.md), and [practice](07_Labs/Data_Centers_and_Household_Budgets/README.md) connect measurement, institutional evidence, and reasonable objections.
 
 ---
 
@@ -2624,6 +2689,10 @@ The [complete case](03_Data_and_Code/Tobacco_Advertising/README.md) carries arch
 ## Grubhub: Fees, Exit, and Consumer Agency
 
 The [worked case](03_Data_and_Code/Grubhub/README.md) spans M1–M9 through observed prices, source interpretation, descriptive regression, clusters, text retrieval, and separate synthetic choice, retention, experiment, prediction, and adaptive-policy calculations. The [method map](03_Data_and_Code/Grubhub/METHOD_MAP.md) states the supported question for each module. [Notes](06_Lecture_Notes/cases/Grubhub.md) and a [45-slide alternative session](05_Slides/C02_Grubhub.md) connect the calculations to informed choice and reasonable rejection.
+
+## Data Centers and Household Budgets
+
+The [third worked case](03_Data_and_Code/Data_Centers_and_Household_Spending/README.md) connects M1 reproducibility, M2 measurement and visualization, M3 interpretation, M6 comparisons and uncertainty, M7 held-out validation, and M9 ontology and reasonable objections. The [detailed notes](06_Lecture_Notes/cases/Data_Centers_and_Household_Budgets.md) preserve all spending specifications and institutional evidence. The [45-slide alternative sequence](05_Slides/C03_Data_Centers_and_Household_Budgets.md) asks students to distinguish a household-outcome question omitted from the earlier study from a demonstrated causal counterexample to its coefficient.
 
 ---
 
@@ -2987,6 +3056,10 @@ The [historical tobacco case](Tobacco_Advertising/README.md) keeps 36 original a
 
 [Virtual Twins](Virtual_Twins/README.md) contains 680 fixed fictional prompts, local model outputs, scripted controls, complete Python, and editable figures. Its component and continuity tests distinguish a changed choice from a changed self-report, assess answer-order and basic-task controls, and connect model migration to the authority to represent a customer. The recorded analysis runs without an AI account.
 
+## Data Centers and Household Budgets
+
+[Public inputs and complete Python](Data_Centers_and_Household_Spending/README.md) reproduce 108 spending comparisons, donor sensitivity, held-out prediction, conditional time-series intervals, and the same specification search across comparison areas. The case uses actual public aggregates and distinguishes a fragile negative signal from causal household harm. Its [protocol](Data_Centers_and_Household_Spending/PROTOCOL.md) and [source manifest](Data_Centers_and_Household_Spending/source_manifest.json) preserve the design and data vintage.
+
 ---
 
 ## Source: 06_Lecture_Notes/README.md
@@ -3066,6 +3139,10 @@ The complete case is included before the glossary in both note volumes. Its heal
 ## Virtual Twins and the Authority to Represent
 
 M4 §4.23.4 introduces customer commitments; M7 §§7.36.3–7.36.5 develops component interventions, continuity tests, and complete Python reanalysis; M8 §8.11 examines migration; M9 §9.18.5 separates prediction, representation, authorization, and possible artificial moral standing. [Inputs, code, and model outputs](../03_Data_and_Code/Virtual_Twins/README.md) support [optional practice](../07_Labs/Virtual_Twins/README.md).
+
+## Data Centers and Household Budgets
+
+The [third case](cases/Data_Centers_and_Household_Budgets.md) is included in both note volumes and available as a [standalone PDF](Data_Centers_and_Household_Budgets_Case.pdf). Eight editable TikZ figures connect household budgets, a public spending comparison, design sensitivity, and Scanlonian reasoning. Complete Python accompanies the analysis. The case examines a household outcome absent from the earlier utility-price study and criticizes the substitution of convenient measurement for household burden.
 
 ---
 
@@ -3823,7 +3900,7 @@ The [course map](../COURSE_MAP.md#worked-examples-and-practice) links recurring 
 
 ## Figures, Artwork, and Editing
 
-The decks follow the 16:9 parchment Beamer template and Illinois palette. Thirty-one conceptual TikZ figures supplement the analytical figures shared with the lecture notes. Thirty-five distinct Chinese ink-and-color illustrations provide two scenes per scheduled meeting and five additional images for the tobacco and Grubhub cases. Each painting has a projected title and concise conceptual caption. Subjects include linked threads for paired observations, overlapping washes for common support, a missing keystone for an unresolved premise, and a folded receipt for price disclosure. [Art direction](ART_DIRECTION.md) records the brushwork and composition conventions; [provenance and prompts](assets/PROVENANCE.md) identify the generated artwork. Quantitative comparisons remain in editable analytical figures.
+The decks follow the 16:9 parchment Beamer template and Illinois palette. Thirty-one conceptual TikZ figures supplement the analytical figures shared with the lecture notes. Thirty-seven distinct Chinese ink-and-color illustrations provide two scenes per scheduled meeting and seven additional images across the three cases. Each painting has a projected title and concise conceptual caption. Subjects include linked threads for paired observations, overlapping washes for common support, a missing keystone for an unresolved premise, and a folded receipt for price disclosure. [Art direction](ART_DIRECTION.md) records the brushwork and composition conventions; [provenance and prompts](assets/PROVENANCE.md) identify the generated artwork. Quantitative comparisons remain in editable analytical figures.
 
 Edit [session sources](source/sessions.json), [the common theme](theme.tex), and the relevant figure source. Follow [the build commands](BUILD.md) to regenerate LaTeX, Markdown, and PDF together. [AGENTS.md](AGENTS.md) records the editing and verification conventions.
 
@@ -3840,6 +3917,10 @@ This alternative 170-minute sequence has 45 slides, original ad images, nine edi
 ## Virtual Twins
 
 Sessions 5, 11, 12, and 14 connect customer commitments, component interventions, model migration, and the authority to represent. Five editable TikZ figures accompany the worked comparisons in the notes. Session 12's [midpoint activity](activities/S12.md) asks students to distinguish the retained goal from approval produced after its removal. [Code and recorded model outputs](../03_Data_and_Code/Virtual_Twins/README.md) support account-free reanalysis.
+
+## Data Centers and Household Budgets
+
+[C03: Data Centers and Household Budgets](C03_Data_Centers_and_Household_Budgets.pdf) supplies 45 slides over 170 minutes, with eight editable TikZ figures and two original Chinese ink-and-color illustrations. Slides 22–26 provide a 25-minute [activity](../07_Labs/Data_Centers_and_Household_Budgets/README.md), followed by a ten-minute break. The [companion](C03_Data_Centers_and_Household_Budgets.md), [detailed notes](../06_Lecture_Notes/cases/Data_Centers_and_Household_Budgets.md), and [public data and code](../03_Data_and_Code/Data_Centers_and_Household_Spending/README.md) preserve the mixed findings and the distinction between measurement and household harm. The deck is an alternative case sequence within the existing course calendar.
 
 ---
 
@@ -3888,6 +3969,10 @@ Use “assessment” for data-quality and evidence checks, and “evaluation” 
 ## Grubhub Alternative Sequence
 
 Edit `source/grubhub_case.json` and run `build_grubhub_case.py` for the 45-slide, 170-minute Grubhub case. Preserve the midpoint activity on slides 22–26, historical procedural status, current observations favorable to the platform, and explicit synthetic labels.
+
+## Household-Budget Alternative Sequence
+
+Edit `source/household_case.json` and run `build_household_case.py` for C03. Keep the 45-slide, 170-minute sequence, midpoint activity, full sensitivity record, and distinction between a spending comparison and causal household harm. Colossus belongs to xAI, outside the earlier price paper's four-owner subgroup. The case challenges broad household interpretations and does not establish that the earlier authors observed and withheld this result.
 
 ---
 
@@ -4999,6 +5084,10 @@ The [45-slide historical case](C01_Tobacco_Advertising.md) supplies an alternati
 ## Virtual Twins Across the Meetings
 
 Session 5 connects representations to product decisions; Session 11 checks component interventions and controls; Session 12 develops the experiment and its 25-minute midpoint discussion; Session 14 examines the authority to represent. [Complete inputs and code](../03_Data_and_Code/Virtual_Twins/README.md) support independent reproduction. The decks retain 45 slides and 170 minutes per meeting.
+
+## Alternative Household-Budget Sequence
+
+[C03: Data Centers and Household Budgets](C03_Data_Centers_and_Household_Budgets.md) provides 45 slides over 170 minutes. Minutes 0–35 develop the household decision, measurement, and project timing; 35–75 cover comparison design and specification selection; 75–100 are the [group activity](../07_Labs/Data_Centers_and_Household_Budgets/README.md); 100–110 are a break; 110–145 examine sensitivity, institutional evidence, and the earlier price claim; 145–170 connect ontology, reasonable objections, and accountable investigation. It can replace an instructor-selected case sequence without adding a meeting or establishing grading requirements.
 
 ---
 
@@ -9624,6 +9713,10 @@ The evidence supports scrutiny of the persuasive means and the seriousness of th
 
 The [Grubhub case](../cases/Grubhub.md) connects historical allegations, an entered court order, current observations, and separate synthetic decisions. A Scanlonian argument asks whether a consumer can reasonably reject avoidable burdens on comparison and exit, given transparent cost recovery as a feasible alternative. The current early disclosures and observed fee waiver remain part of the assessment. Conversion gains alone leave the justification to the affected person unresolved.
 
+## 9.89 Household Burden and the Ontology of a Price Claim
+
+An average utility price, a household bill, affordability, and agency require different evidence and reasons. The ontologically lazy inference allows the conveniently observed price ratio to stand for these wider household consequences. A precise estimate does not supply the missing premises. The [household-budget case](../cases/Data_Centers_and_Household_Budgets.md) develops a public spending analysis the earlier utility study could have considered and evaluates its own negative result with the same scrutiny. Its fragile apparel decline supports inquiry into bills and household adjustments while leaving causal attribution unresolved. The Scanlonian question concerns the principle under which an analyst may reassure people who bear a risk but lack the records or authority needed to challenge that reassurance.
+
 ---
 
 ## Source: 01_Resources/16_AI_Experimentation_and_Pricing/README.md
@@ -10347,6 +10440,10 @@ The [replication and deliberation activity](Tobacco_Advertising/README.md) conne
 ## Virtual Twins and Customer Reasons
 
 [Optional ungraded practice](Virtual_Twins/README.md) reproduces component and continuity tests on fictional records, examines format and answer-order failures, and develops a Scanlonian argument about simulated approval. The 25-minute activity fits Session 12's existing midpoint slot.
+
+## Household Budgets and Public Claims
+
+The [third-case activity](Data_Centers_and_Household_Budgets/README.md) asks students to interpret mixed spending results, reconstruct utility cost timing, assess personal objections, and revise a public claim. It takes 25 minutes and supports optional ungraded practice, with a complete replication extension.
 
 ---
 
@@ -24257,6 +24354,1399 @@ Then evaluate the strongest competing argument: simulations could lower research
 ## Optional Extension
 
 Add a new fictional history and freeze its probes before examining outputs. Use a held-out product decision, preserve malformed responses, and compare both answer orders. Fresh inference instructions and immutable model files are documented in the example README. The existing records are sufficient for the complete lab without an AI account or model download.
+
+---
+
+## Source: 03_Data_and_Code/Data_Centers_and_Household_Spending/README.md
+
+# Data Centers and Household Budgets
+
+By Nathan Yang
+
+The third course case investigates whether the arrival of Colossus in Memphis coincided with reduced discretionary spending by Shelby County residents. It uses frozen public Affinity Solutions spending indexes released by Opportunity Insights, a documented comparison plan, and public institutional records. The findings identify a fragile apparel-spending decline; they do not establish that data-center entry caused household harm.
+
+## Findings
+
+The most negative of 54 specified discretionary comparisons is an apparel gap of **−3.01%** for November 2024–April 2025 under the synthetic comparison. The corresponding twelve-month gap is **−2.54%**. The primary recreation comparison is **+13.80%**, and accommodation and food services is **+2.93%**. Five of the 54 discretionary comparisons are negative. Removing Cleveland from the synthetic comparison changes the twelve-month apparel estimate to **+1.89%**; removing Jacksonville changes it to **−5.04%**.
+
+These are relative changes in nominal card-spending indexes, not dollars lost per household or causal welfare effects. The method retains every specified comparison and ranks the negative results explicitly. Forty-four of fifty comparison areas produce an equally or more negative minimum when subjected to the same specification search. That diagnostic supplies no randomization p-value because the areas were not randomly assigned.
+
+The ethical and scientific standard concerns how the evidence is produced and communicated. The public-data case makes the household outcome explicit, exposes design choices, includes contrary findings, and links conclusions to the institution that would transmit the cost. Its transparent procedures do not make its causal identification stronger than an independently validated utility study.
+
+## Materials
+
+The case also supplies a household-outcome analysis the earlier utility-price study could have considered. The six-month apparel window falls within 2020–2025; the frozen public-data vintage is November 28, 2026. It challenges the sufficiency of the chosen outcome for broad household reassurance. It does not show that the earlier authors observed and withheld this result.
+
+- [Detailed notes](../../06_Lecture_Notes/cases/Data_Centers_and_Household_Budgets.md) and [notes PDF](../../06_Lecture_Notes/Data_Centers_and_Household_Budgets_Case.pdf).
+- [45-slide deck](../../05_Slides/C03_Data_Centers_and_Household_Budgets.pdf) and [complete slide companion](../../05_Slides/C03_Data_Centers_and_Household_Budgets.md).
+- [Analysis plan](PROTOCOL.md), [data dictionary](DATA_DICTIONARY.md), [source manifest](source_manifest.json), and [source guide](../../01_Resources/58_Data_Centers_and_Household_Spending/README.md).
+- [Results](results/README.md), [verification](VERIFICATION.md), and [midpoint activity](../../07_Labs/Data_Centers_and_Household_Budgets/README.md).
+
+## Reproduce the Analysis
+
+Use Python 3.13.5, the version used for verification. From this directory:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python study.py
+python -m unittest discover -s . -p test_study.py -v
+python sync_notes.py
+```
+
+The three frozen CSV inputs are included. `python study.py --download` retrieves the same files from a pinned public commit and verifies SHA-256 checksums before analysis. The ordinary run requires no account, API key, private data, or network connection. It regenerates the CSV tables, JSON summary, and three figures in `results/`. The notes include the complete analysis and test programs.
+
+`sync_notes.py` copies the full programs and generated analytical figures into the notes' source and preserves their captions. Build the PDFs with the repository's `06_Lecture_Notes/build_notes.py` and `05_Slides/build_household_case.py`; see their command-line help. TeX, Pandoc, and Poppler are presentation dependencies, separate from the statistical environment.
+
+## Public Data and Attribution
+
+Spending data provider: **Affinity Solutions**. Public release: **Opportunity Insights Economic Tracker**, commit `f624a1d3eb7a0a30a12e07b0d8b12922ca352438`. Cite the [tracker](https://tracktherecovery.org) and its [accompanying paper](https://opportunityinsights.org/wp-content/uploads/2020/05/tracker_paper.pdf) (Chetty et al., 2020). The upstream [reuse instructions](https://github.com/OpportunityInsights/EconomicTracker/blob/f624a1d3eb7a0a30a12e07b0d8b12922ca352438/README.md) permit use with provider attribution and these links. Access to the public aggregates does not grant access to the underlying transactions.
+
+The sample has residence-based city-area indexes, represented by a county in Memphis. No identifiable consumer data or actual household billing panel is included. Source documents remain linked; the original analysis code and figures are maintained here. The two existing resource catalogs are unchanged by this case-specific source manifest.
+
+---
+
+## Source: 03_Data_and_Code/Data_Centers_and_Household_Spending/AGENTS.md
+
+# Agent Guide for Data Centers and Household Budgets
+
+Read `PROTOCOL.md`, `DATA_DICTIONARY.md`, and `results/README.md` before interpreting an estimate. This is the third teaching case, with actual public card-spending aggregates and original code.
+
+- Keep the complete 108-estimate specification grid, 54 ranked discretionary estimates, and placebo grid. A selected negative estimate is exploratory.
+- Describe the result as a spending comparison unless additional evidence establishes causal attribution. No empirical finding of misconduct, electricity-bill pass-through, or household welfare loss is established by this package.
+- Preserve positive outcomes, the Cleveland omission that reverses the apparel sign, and institutional facts about rate timing and connection-cost payment.
+- City ID 20 means Shelby County in this release. Do not relabel it as the City of Memphis or the full metropolitan statistical area.
+- Do not sum category indexes or multiply an index gap by population to create a dollar harm estimate.
+- The source files are pinned and checksum verified. Preserve exact CSV bytes. The source data's public-use terms require attribution to Affinity Solutions and Opportunity Insights.
+- `study.py` is original course code. The weights use pre-period observations only. Keep the fit window, ridge penalty, and outcome roles documented when changing them.
+- After changes, run the analysis, independent tests, and `sync_notes.py`; rebuild the notes and case deck. The standard course schedule remains unchanged.
+- Use the existing paper's actual estimates and HBS's separately authored coverage when contrasting claims. Transparent reporting is not proof of superior causal identification.
+
+---
+
+## Source: 03_Data_and_Code/Data_Centers_and_Household_Spending/PROTOCOL.md
+
+# Data-Center Entry and Household Spending
+
+## Question and Population
+
+Do discretionary card expenditures by Shelby County residents fall after the arrival of xAI's Colossus facility? A second question asks whether the change can be attributed to data-center entry and residential electricity costs. The first question is observable with public spending indexes. The second requires a credible counterfactual and evidence connecting the project to household bills.
+
+The Opportunity Insights Economic Tracker identifies its Memphis series with Shelby County, Tennessee, FIPS 47157. Transactions are assigned by the cardholder's residential ZIP code. The sample comprises cards represented by Affinity Solutions, aggregated by the provider. It is neither a household panel available to the analyst nor a census of spending.
+
+## Design Record
+
+This protocol was written on November 30, 2026, after inspecting source documentation, column names, geography, date coverage, and missingness, and before calculating post-event spending contrasts. It is a dated local analysis plan, not an independently registered protocol. All specified estimates remain in the released results, including positive estimates.
+
+The pinned input is EconomicTracker commit `f624a1d3eb7a0a30a12e07b0d8b12922ca352438`, dated November 28, 2026. Final monthly observations extend through June 2026; July 2026 is provisional. All provisional rows are excluded. The metadata name 53 cities; 52 have observations throughout the analysis interval. The excluded city's identity and reason will be reported by the coverage check.
+
+## Exposure and Timing
+
+Colossus is a new large facility in a county that already had data centers. No claim of first county entry is made. Utility discussions began in March 2024. A June 2024 announcement, an October 28, 2024 supplier confirmation of the operational 100,000-GPU cluster, and a May 5, 2025 utility confirmation of 150 MW grid service are different milestones. The latter two records establish operation by their publication dates; they do not establish exact first-operation or first-connection dates.
+
+The fixed pre-period is January 2022 through February 2024, before the documented utility discussions. The primary post-period is November 2024 through October 2025, the first twelve complete months following the supplier confirmation. Sensitivities begin in July 2024 and June 2025. Each uses six- and twelve-month horizons. The intervening months remain visible in the plots and are excluded from the baseline average. These timing alternatives assess exposure ambiguity; none is selected by its coefficient.
+
+## Outcomes and Units
+
+The primary outcome is arts, entertainment, and recreation (`spend_aer`). Apparel and accessories (`spend_aap`) and accommodation and food services (`spend_acf`) are complementary discretionary categories. Accommodation and food services combines travel and dining, and apparel includes necessities. Retail excluding grocery (`spend_retail_no_grocery`), total card spending (`spend_all`), and grocery spending (`spend_grf`) provide broader comparisons. Grocery is affected by household budgets and is not assumed to be an unaffected negative control.
+
+The released values are fractional changes relative to the provider's January 2020 baseline. Convert each value x into `100 * log(1 + x)`. Differences are log points; `100 * (exp(gap / 100) - 1)` expresses a relative percentage gap. No baseline dollar weights are available, so category indexes are neither summed into dollars nor described as a household loss amount. The indexes are nominal and seasonally adjusted. Common category inflation cancels in a same-category geographic log contrast; differential local prices and household composition can still matter.
+
+## Comparison Construction
+
+Candidate comparison areas are all cities with complete observations for every specified outcome and month from January 2022 through May 2026, excluding Memphis and Nashville. Nashville is excluded because it shares TVA wholesale exposure. The remaining cities are comparison areas, not certified data-center-free controls. Other local data-center entry, shared suppliers, migration, and different economic shocks can contaminate the comparison.
+
+Three methods use pre-period spending alone:
+
+1. **Equal comparison:** equal weights across all eligible areas.
+2. **Matched comparison:** equal weights across the five areas with the closest pre-period paths in the three discretionary categories.
+3. **Synthetic comparison (primary):** nonnegative weights summing to one minimize mean squared discrepancies in those same three pre-period paths, with a fixed ridge penalty of 0.05 times the squared weight norm. Paths are centered within the pre-period and divided by each Memphis category's pre-period standard deviation. The same weights apply to all six outcomes.
+
+For each outcome, subtract the pre-period mean of the Memphis-minus-comparison gap from the mean post-period gap. This is a descriptive difference in changes. A causal interpretation requires the weighted comparison to recover Shelby County's path without the project, absence of relevant spillovers, and stable measurement. Those conditions are investigated rather than imposed as established facts.
+
+## Checks and Specification Search
+
+Report all 108 combinations of six outcomes, three methods, three post-period starting dates, and two horizons. Rank the 54 discretionary combinations separately. Feature the largest negative estimate only with its method, category, dates, full specification range, and agreement across alternatives. The minimum is an exploratory order statistic, not an unbiased effect estimate.
+
+Assess pre-period forecasting by fitting January 2022 through August 2023 and predicting September 2023 through February 2024. Refit the primary weights on the full pre-period for the main estimates. Recompute after removing each of the five largest-weight comparison areas. Apply the identical primary method to each eligible comparison area as a placebo target, excluding Memphis and Nashville throughout. Report ranks as descriptive diagnostics; geographic exchangeability is not established, so ranks are not randomization p-values.
+
+A moving-block bootstrap of the twelve primary post-period monthly gaps, with circular three-month blocks, supplies a conditional time-series stability interval. It holds the baseline and fitted comparison fixed. It does not estimate uncertainty from nonrandom location choice, changing card coverage, or the missing causal counterfactual. No household-level standard error is available from these public aggregates. Report six-month-block sensitivity as well.
+
+## Mechanism and Decision
+
+The utility's 2023 budget proposed rate increases before xAI arrived. The 2024 annual report describes the local multi-year increases and an October 2024 TVA wholesale increase. The May 2025 utility statement says xAI paid for specified transmission upgrades and the new substation. These facts constrain a claim that a spending decline was caused by shifting this project's connection costs onto households. They do not settle all generation, capacity, environmental, or future costs.
+
+A negative spending contrast can justify examining bill burdens, disconnections, local prices, employment, and household interviews. A positive or imprecise contrast does not establish absence of consumer harm. The study will state what the observed comparison supports and what additional evidence is needed for attribution. No result will be presented as proof of misconduct or a national welfare effect.
+
+---
+
+## Source: 03_Data_and_Code/Data_Centers_and_Household_Spending/DATA_DICTIONARY.md
+
+# Data Dictionary
+
+## Frozen Inputs
+
+| File | Unit | Contents |
+| --- | --- | --- |
+| `Affinity - City - Monthly.csv` | City area × month | Provider spending indexes and provisional flag; 4,108 rows across 52 observed areas |
+| `GeoIDs - City.csv` | City metadata record | Names, states, representative coordinates, and 2019 population; 53 records |
+| `GeoIDs - County.csv` | County | FIPS identifiers and the city-to-county crosswalk; 3,142 records |
+
+`year` and `month` identify the calendar month. `day_endofmonth` is retained in the source. `cityid` is an Opportunity Insights identifier. `freq=m` identifies the monthly release. `provisional=1` marks provisional rows, which the analysis excludes. A dot in an original CSV is missing, never zero.
+
+Memphis, city ID 20, maps to Shelby County, Tennessee, FIPS 47157. The data describe spending by cardholders residing in the geography, including their purchases elsewhere. They do not describe only purchases at Memphis merchants. Indianapolis is in the metadata but has no observations in this spending snapshot. Nashville is excluded from comparison fitting because it shares TVA wholesale exposure. Fifty complete comparison areas remain.
+
+## Spending Variables
+
+| Source Column | Interpretation | Role |
+| --- | --- | --- |
+| `spend_aer` | Arts, entertainment, and recreation | Primary outcome |
+| `spend_aap` | Apparel and accessories | Complementary discretionary outcome |
+| `spend_acf` | Accommodation and food services | Complementary discretionary outcome |
+| `spend_retail_no_grocery` | Retail excluding grocery | Broader comparison |
+| `spend_all` | Total card spending | Broader comparison |
+| `spend_grf` | Grocery spending | Budget comparison, not an unaffected outcome |
+
+Values are fractional changes from the provider's January 6–February 2, 2020 reference period, with seasonal adjustment. An input of 0.20 denotes an index 20% above that reference. The program computes `100*log(1+x)` and analyzes changes in that log index. It uses the `spend_` columns; similarly named `spend_s_` columns do not supply the same seasonal treatment. The index contains no household-level dollar denominator. Category shares and individual income are unobserved in these files.
+
+The provider's underlying high-frequency release changes from daily to weekly observations in June 2022. The study consistently uses the publisher's monthly files. The final available month is June 2026; July 2026 is provisional. The common analysis frame ends in May 2026 so that all three specified twelve-month windows are complete.
+
+## Released Results
+
+`gap_log_points` is the post-period mean of the target-minus-comparison log-index gap, less its January 2022–February 2024 mean. `relative_gap_pct = 100*(exp(gap_log_points/100)-1)`. This is a ratio-of-geometric-means comparison, not an arithmetic percentage-point change, a cash total, or a causal estimate.
+
+`observed_change_log_points` and `comparison_change_log_points` retain both components. `method` records equal weights, five matched areas, or the fixed-penalty synthetic comparison. `start`, `end`, and `months` define the post-period. `rank` orders the 54 discretionary estimates from most negative to most positive.
+
+`conditional_low` and `conditional_high` are percentiles of circular moving-block resampled monthly gaps, holding the baseline and fitted weights fixed. They describe time-series stability conditional on the constructed comparison. They are not causal confidence limits. `holdout_rmse` is the root mean squared prediction discrepancy in six pre-arrival months omitted during fitting. Placebo rows identify the comparison area treated as a target; these areas are not assumed unexposed to all data-center growth.
+
+---
+
+## Source: 03_Data_and_Code/Data_Centers_and_Household_Spending/VERIFICATION.md
+
+# Replication and Presentation Checks
+
+Verified on November 30, 2026, with Python 3.13.5 and the versions in `requirements.txt`. The analysis uses actual public area-level aggregates. No household microdata, synthetic empirical outcomes, or external AI calls enter the spending calculation.
+
+## Numerical Verification
+
+`python study.py` completed from the included, checksum-verified source files. It produced all 108 planned comparisons, 54 ranked discretionary comparisons, 5,400 geographic placebo comparisons, and the documented sensitivity results. The selected six-month apparel gap was independently reconstructed from the raw fractional indexes and released weights: −3.05730519 log points, or −3.01104228%. The reconstruction agrees with the released result within numerical rounding.
+
+`python -m unittest discover -s . -p test_study.py -v` passed seven checks:
+
+1. Nonnegative weights sum to one, and the comparison population has the specified exclusions.
+2. Direct calculations from the raw indexes recover all six primary estimates.
+3. Perturbing post-period observations leaves fitted weights unchanged.
+4. A separate synthetic benchmark with a known ten-log-point change is recovered exactly.
+5. The complete specification grid has no duplicate design cells, and observed-minus-comparison changes reproduce each gap.
+6. Repeating the selection rule across every placebo target reproduces the released minima.
+7. Resampling a constant series returns its known value.
+
+The synthetic benchmark in the tests evaluates code behavior. It is separate from the observed public-data findings. A passing calculation does not validate causal attribution.
+
+## Figures and Documents
+
+Eight editable TikZ figures were generated from the declared mechanisms and released tables. The plotted apparel path, specification points, donor omissions, and placebo distribution use the same CSV records as the reported calculations. Figure previews and PDF diagrams use Illinois Blue `#13294B` and Illini Orange `#FF5F05`, with labels and line styles supplementing color.
+
+The 45-slide deck and all 22 standalone case-note pages were rendered and visually inspected. The integrated volumes were rebuilt, and their changed contents entries, module additions, case entry, and transition to the glossary were checked. The complete notes have 830 pages; Marketing Dialectics has 273. The new deck has no overfull-box warnings. No overfull-box errors were found in the final notes-build output. Some underfull line-spacing warnings remain without visible clipping or overlap on the inspected pages.
+
+The two original conceptual paintings have exact prompts, hashes, dimensions, descriptions, and locations in the slides' asset records. Neither image is presented as historical or empirical evidence.
+
+`python scripts/check_lecture_code.py` verified 159 matching, syntactically valid Python source blocks across the course, including the two complete programs in this case. The new deck, source, companion, worksheet, and session metadata agree on 45 slides, 170 minutes, the activity at minutes 75–100, and the break at 100–110. The calendar retains fifteen meetings.
+
+## Interpretation
+
+The strongest negative comparison remains accompanied by the positive primary recreation result, the donor omission that reverses the apparel sign, both conditional stability intervals, and the full geographic search diagnostic. The utility records preserve the earlier rate plan and specified connection costs paid by the company. These conditions materially limit causal interpretation.
+
+The case concerns a new xAI facility, outside the earlier paper's four-owner subgroup. Its six-month spending window lies within 2020–2025, while its exact estimates use the November 28, 2026 data vintage. The analysis demonstrates a household-outcome question the earlier study could have considered. It establishes neither that the authors observed and withheld the result nor a causal refutation of their utility-price coefficient.
+
+The [release checks](release_checks.json) record hashes for the public inputs, programs, generated results, figures, and final PDFs.
+
+---
+
+## Source: 03_Data_and_Code/Data_Centers_and_Household_Spending/results/README.md
+
+# Spending Comparisons and Their Interpretation
+
+The executed public-data analysis uses Shelby County card-spending indexes and fifty comparison areas. The pre-period is January 2022–February 2024. The primary post-period is November 2024–October 2025. All figures use nominal, seasonally adjusted spending indexes from Affinity Solutions via Opportunity Insights.
+
+| Outcome | Synthetic Gap, Log Points | Relative Gap |
+| --- | ---: | ---: |
+| Arts, entertainment, and recreation | +12.93 | +13.80% |
+| Apparel and accessories | −2.58 | −2.54% |
+| Accommodation and food services | +2.89 | +2.93% |
+| Retail excluding grocery | +1.12 | +1.12% |
+| Total card spending | +3.95 | +4.03% |
+| Grocery | +0.56 | +0.56% |
+
+The most negative discretionary estimate in the planned grid is −3.06 log points, equivalent to −3.01%, for apparel over November 2024–April 2025. The observed apparel change is −4.64 log points and the synthetic comparison change is −1.59. This decline is a signal for further assessment; the public aggregates do not identify its cause.
+
+## Sensitivity and Uncertainty
+
+Five of 54 discretionary estimates are negative. The twelve-month apparel estimate changes from −2.58 log points to +1.88 when Cleveland is omitted from the fitted comparison. Omitting Jacksonville instead gives −5.18 log points. The corresponding percentage range is approximately −5.04% to +1.89%. The omitted-area results are sensitivity diagnostics and are not selected to define the primary estimate.
+
+Pre-period held-out root mean squared discrepancy for synthetic apparel is 9.64 log points. The three-month-block conditional stability interval for the twelve-month apparel gap is [−6.28, +0.87] log points; the six-month-block interval is [−5.04, −0.12]. The change matters. Neither interval accounts for nonrandom entry, unobserved local shocks, baseline uncertainty, or the unobserved causal counterfactual.
+
+Forty-four of fifty geographic placebo targets have an equally or more negative minimum after the same 54-specification search. The minimum found in Memphis is therefore not unusual under this diagnostic. Geography is not randomized, and some comparison areas may have actual data-center exposure. The rank is descriptive.
+
+## Tables and Figures
+
+- `primary_results.csv`: six outcomes under the primary synthetic comparison and twelve-month window.
+- `specifications.csv`: all 108 specified contrasts, including observed and comparison changes.
+- `ranked_discretionary_estimates.csv`: all 54 discretionary contrasts in ascending order.
+- `comparison_weights.csv`: all weights, city names, and states for each method.
+- `monthly_paths.csv`: observed, aligned comparison, and gap by month, outcome, and method.
+- `coverage.csv`: every metadata city, eligibility, and exclusion reason.
+- `preperiod_validation.csv`: six-month held-out predictive discrepancies.
+- `leave_one_out.csv`: omission of each of the five largest-weight comparison areas.
+- `conditional_stability.csv`: three- and six-month-block conditional intervals.
+- `placebo_specifications.csv` and `placebo_statistics.csv`: the full 5,400 placebo contrasts and their summaries.
+- `summary.json`: machine-readable headline values and interpretation status.
+- `figures/`: spending paths, specification ranges, and search-placebo distribution, with the plotted values recoverable from the corresponding CSVs.
+
+No table estimates a dollar loss per household, a causal electricity-cost channel, or a national consumer-welfare effect.
+
+---
+
+## Source: 06_Lecture_Notes/cases/Data_Centers_and_Household_Budgets.md
+
+# Data Centers and Household Budgets
+
+By Nathan Yang
+
+## The Household Decision
+
+A household must keep the lights on while deciding what remains available for clothing, recreation, meals, saving, and debt repayment. A utility can increase its revenue without revealing which of these adjustments its customers make. Evaluating data-center growth therefore requires asking who finances the additional infrastructure and how the resulting obligations change people's available choices. A price per unit of electricity answers only part of that question.
+
+The public-data study examines card spending by Shelby County residents around the arrival of the Colossus facility. Its largest negative discretionary comparison is an apparel gap of 3.01% over six months. That finding merits examination, but it is sensitive to the comparison group and does not establish a causal household loss. Other categories increase. A scientifically appropriate assessment preserves these differences and investigates the mechanism before making a broader claim.
+
+The relevant decision is whether regulators, utilities, and researchers ought to collect more direct evidence of household burdens and require an explanation of cost allocation. A decision to investigate can be justified before the available data establish a causal effect. Public accusations and categorical assurances carry additional evidentiary responsibilities. The distinction allows consumer protection to proceed without making the result depend on the analyst's preferred conclusion.
+
+## A Budget Mechanism
+
+The household budget separates expenditure displacement from other ways of absorbing a higher bill. In a common period and currency, write
+
+$$
+Y+L=E+N+D+S,
+$$
+
+where $Y$ is disposable income, $L$ is net new borrowing, $E$ is electricity expenditure, $N$ is other essential expenditure, $D$ is discretionary expenditure, and $S$ is net saving. Rearranging changes gives $\Delta D=\Delta Y+\Delta L-\Delta E-\Delta N-\Delta S$. With the other components fixed, a higher electricity bill displaces discretionary purchases dollar for dollar. Households can instead borrow, reduce saving, use less electricity, or cut other necessities. The same bill increase can therefore produce different spending responses and personal burdens.
+
+Data-center entry may also raise local employment, construction income, or tax revenue. Aggregate spending combines these channels with any cost imposed on residents. An increase in a county average can coexist with severe losses for particular households. A decline in spending can arise from income shocks, local prices, migration, changing card coverage, or purchases moving between categories. Neither direction by itself identifies the electricity-cost channel.
+
+![Data-center entry can affect spending through electricity bills and through employment and income. Local conditions affect both entry and spending. The household budget determines which adjustment absorbs a higher bill.](../figures/M09_household_budget_paths.png)
+
+Controlling for income measured after entry can remove part of entry's effect while leaving confounding unresolved. Estimating the total effect and identifying the bill-mediated component are separate tasks. The latter requires additional information about cost allocation, bills, and the conditions determining household adjustments. The [bad-controls examples](../../03_Data_and_Code/Bad_Controls/README.md) make that distinction explicit.
+
+## Public Data and the Observation Unit
+
+Affinity Solutions supplies the anonymous card-spending aggregates released through Opportunity Insights. Transactions are assigned to the cardholder's residential ZIP code. In the public crosswalk, the area called Memphis corresponds to Shelby County, Tennessee, FIPS 47157. Spending by these residents can occur elsewhere. The observation is an area-month index, rather than an observed household or a sale at a Memphis retailer [(Chetty et al., 2020)](https://opportunityinsights.org/wp-content/uploads/2020/05/tracker_paper.pdf).
+
+The frozen release contains 52 observed city areas. Indianapolis appears in the 53-city metadata but has no spending observations in this snapshot. Excluding Nashville because of shared TVA wholesale exposure leaves fifty comparison areas with complete data for the specified outcomes and months. County files supply total spending only; the city files make the category comparisons possible. The public availability of a series therefore determines which questions can be investigated without purchasing additional data.
+
+The primary outcome is arts, entertainment, and recreation. Apparel and accessories and accommodation and food services are complementary discretionary categories. Apparel includes necessities, and accommodation and food services combines dining and travel. These categories are useful budget indicators but do not define the full moral significance of a household's purchases. Retail excluding grocery, total card spending, and grocery spending provide additional comparisons.
+
+The indexes are nominal, seasonally adjusted changes relative to January 6–February 2, 2020. The analysis uses final monthly observations and excludes provisional records. A value of 0.20 means that the provider's index is 20% above its reference. Category dollar weights and individual bills are unavailable. Adding category indexes, multiplying a percentage gap by the county population, or treating a ZIP-income category as individual income would manufacture a quantity absent from the data.
+
+## A Project Has Several Dates
+
+Utility discussions began in March 2024, followed by a public announcement in June. A supplier confirmed the operational 100,000-GPU cluster on October 28, 2024. The utility confirmed 150 MW of grid service on May 5, 2025. These records establish different stages of exposure. Publication dates establish that operation or connection had occurred by then; they do not identify exact first-operation dates [(City of Memphis, 2024; NVIDIA, 2024; MLGW, 2025)](../../01_Resources/58_Data_Centers_and_Household_Spending/README.md).
+
+![The timeline separates a 2023 rate proposal, March 2024 utility discussions, June 2024 announcement, October 2024 operational confirmation, and May 2025 grid-service confirmation. The pre-period ends before the utility discussions.](../figures/M09_household_project_timeline.png)
+
+The pre-period is January 2022–February 2024. The primary post-period is November 2024–October 2025, twelve complete months after the supplier confirmation. Sensitivities begin in July 2024 and June 2025 and use six- and twelve-month horizons. Colossus is a new facility in a county that already hosted data centers. The comparison concerns this project's arrival and rollout, rather than first county entry or an economy without data centers.
+
+Earlier investment and anticipation can matter before an opening. The same issue arises for a proposed project that never operates: absence of an active facility does not establish absence of infrastructure exposure. A credible control screen must examine the relevant project and utility history. It cannot infer a clean comparison from a zero in an operating-capacity field.
+
+## Constructing the Comparison Before Reading Its Sign
+
+The analysis plan was written after checking source documentation and coverage and before calculating the spending contrasts. Its record is available in the [replication package](../../03_Data_and_Code/Data_Centers_and_Household_Spending/PROTOCOL.md). Three comparison methods use only pre-period spending: equal weights over eligible areas, equal weights over the five closest pre-period paths, and a nonnegative synthetic comparison. The same weights apply to every outcome within a method.
+
+To compare proportional changes across areas, transform the source index $x_{it}$ into $y_{it}=100\log(1+x_{it})$. For target area $T$, comparison areas $j$, and weights $w_j$ summing to one, calculate
+
+$$
+\widehat{\delta}=\frac{1}{H}\sum_{t\in\mathcal P}
+\left(y_{Tt}-\sum_jw_jy_{jt}\right)
+-\frac{1}{B}\sum_{t\in\mathcal B}
+\left(y_{Tt}-\sum_jw_jy_{jt}\right).
+$$
+
+Here $\mathcal B$ contains the 26 baseline months, $\mathcal P$ contains the $H$ post-period months, and $\widehat{\delta}$ is a log-point difference in changes. Subtracting the baseline gap aligns the comparison's level with the target's earlier average. The relative percentage gap is $100[\exp(\widehat{\delta}/100)-1]$. This transformation does not turn the comparison into a household dollar loss.
+
+Synthetic weights minimize squared discrepancies in the three discretionary pre-period paths. Each path is centered and scaled by the corresponding Memphis pre-period standard deviation. A fixed ridge penalty of 0.05 times the squared weight norm limits concentration. The penalty is fixed before inspecting the post-period contrasts. The largest fitted weights are Jacksonville, 22.22%; Cleveland, 18.70%; and Minneapolis, 12.68%.
+
+A causal interpretation would require the weighted comparison to recover the spending path Shelby County would have followed without the project. Local economic shocks, changing card coverage, other data-center activity, and electricity-market spillovers remain consequential threats. The complete weight table makes the comparison inspectable. It does not certify that these cities are unexposed controls [(Abadie, 2021)](https://economics.mit.edu/sites/default/files/publications/jel.20191450.pdf).
+
+## The Apparel Decline
+
+Among 54 specified discretionary comparisons, the most negative is the synthetic apparel estimate for November 2024–April 2025. Apparel falls 4.64 log points relative to its baseline mean; the aligned comparison falls 1.59. Their difference is −3.06 log points, equivalent to a **3.01% relative decline**. The corresponding twelve-month relative gap is **−2.54%**. The negative result identifies a category and period deserving scrutiny.
+
+![Apparel card-spending paths in Shelby County and the aligned synthetic comparison. The comparison is fitted before March 2024. The two vertical markers distinguish the end of that pre-period and the start of the primary post-period.](../figures/M09_household_apparel_path.png)
+
+The twelve-month synthetic results differ substantially across categories:
+
+| Outcome | Gap in Log Points | Relative Gap |
+| --- | ---: | ---: |
+| Arts, entertainment, and recreation | +12.93 | +13.80% |
+| Apparel and accessories | −2.58 | −2.54% |
+| Accommodation and food services | +2.89 | +2.93% |
+| Retail excluding grocery | +1.12 | +1.12% |
+| Total card spending | +3.95 | +4.03% |
+| Grocery | +0.56 | +0.56% |
+
+The denominator is the aligned comparison for the same outcome, with January 2022–February 2024 as the baseline and November 2024–October 2025 as the post-period. These differences describe nominal indexes. They do not establish a general contraction in discretionary spending, an electricity-cost mechanism, or an absence of harm in households whose experience disappears in aggregation.
+
+## A Negative Specification Needs a Robust Interpretation
+
+The full grid contains six outcomes, three methods, three starting dates, and two horizons. Five of the 54 discretionary comparisons are negative. Reporting only the smallest estimate would conceal how often reasonable alternatives produce a different account. A specification display makes that dependence visible; the present display is descriptive and does not implement a joint causal test [(Simonsohn et al., 2020)](https://www.nature.com/articles/s41562-020-0912-z).
+
+![All 108 specified spending contrasts. Each outcome has eighteen comparisons. Orange points preserve the full range; blue diamonds mark the primary synthetic method and twelve-month window.](../figures/M09_household_specifications.png)
+
+The twelve-month apparel estimate becomes +1.88 log points, or **+1.89%**, when Cleveland is removed and the synthetic weights are refitted. Removing Jacksonville gives −5.18 log points, or **−5.04%**. The larger negative estimate is part of the sensitivity record, alongside the positive estimate. A defensible reason to omit a comparison area must concern exposure, measurement, or comparability. The desired sign supplies no such reason.
+
+![Omitting each of the five largest-weight comparison areas changes the twelve-month apparel gap. The Cleveland omission reverses its sign. The dashed line shows the original estimate.](../figures/M09_household_donor_sensitivity.png)
+
+The synthetic apparel comparison has a held-out pre-period root mean squared discrepancy of 9.64 log points. Those six months were excluded during fitting and all precede the documented utility discussions. This is a direct warning about forecasting stability. It prevents a smooth fitted path from being treated as sufficient evidence that the later comparison is reliable.
+
+## Uncertainty About Time and About the Counterfactual
+
+Resampling three-month blocks of the twelve primary post-period apparel gaps produces a conditional stability interval of [−6.28, +0.87] log points. Six-month blocks give [−5.04, −0.12]. Both calculations hold the baseline and fitted comparison fixed. The difference between them is relevant; choosing the interval that excludes zero would hide uncertainty about temporal dependence.
+
+These intervals do not account for nonrandom entry, changing card composition, baseline uncertainty, or error in the missing no-project path. They therefore cannot be labeled causal confidence intervals. Conversely, an interval containing zero does not establish an economically negligible effect. The scope of the uncertainty calculation belongs beside the number.
+
+The same specification search is applied to fifty comparison areas as placebo targets. Forty-four produce a minimum at least as negative as the Memphis minimum. This makes the selected decline unexceptional under the diagnostic. The exercise does not assign treatment randomly or establish that all comparison areas lacked data-center growth. Its rank describes the search procedure and supplies no randomization p-value.
+
+![Geographic placebo minima after searching the same 54 discretionary specifications. The Memphis minimum is compared with the whole distribution. Forty-four of fifty placebo minima are equally or more negative.](../figures/M09_household_search_placebos.png)
+
+## Institutional Evidence Can Change the Interpretation
+
+The 2023 utility budget proposed a multi-year rate increase before xAI arrived. The 2024 annual report records a 4% local increase and a separate October 2024 TVA wholesale increase of approximately 5.25%, excluding fuel and purchased power. Timing therefore rules out treating the pre-existing local rate plan as a response caused by Colossus. It leaves broader growth and wholesale-cost questions open [(MLGW, 2023, 2024)](../../01_Resources/58_Data_Centers_and_Household_Spending/README.md).
+
+The May 2025 utility statement attributes specified transmission upgrades and the new substation to xAI's expenditure and reports payment of the prevailing industrial rate. These statements support an account of those connection costs. They do not establish who ultimately bears every generation, capacity, environmental, or future investment cost. The scientific response is to identify the cost category and supporting record before asserting pass-through [(MLGW, 2025)](https://www.mlgw.com/images/content/files/pdf/new/5-5-25%20xAI%20Update.pdf).
+
+Public statements should be read as institutional evidence with a source, date, purpose, and scope. The utility's description can be checked against rate schedules, capital accounts, contracts, and regulatory decisions. Household interviews can reveal borrowing, deferred purchases, or difficulty keeping service that a county index misses. Contradictory evidence should lead to a revised mechanism or a narrower claim, rather than deletion of the inconvenient passage.
+
+## Comparing the Earlier Price Claim
+
+The earlier paper studies utility electricity prices, with positive overall residential estimates and an imprecise four-owner subgroup estimate. Its outcome and sample differ from the Memphis spending comparison [(Rana et al., 2026)](../../01_Resources/41_Statistical_Claims_and_Decisions/RanaKapsNetessine_WorkingPaper2026.pdf). The HBS coverage nevertheless states that the four companies' centers have not raised consumer electricity costs. That categorical subgroup reassurance exceeds the reported precision [(Kost, 2026)](https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple).
+
+For the four-owner slope, 0.158 with standard error 0.160 gives the fixed-normal 95% interval [−0.156, 0.472], in dollars per MWh per exposure percentage point. The course's [inverse-power calculation](../../03_Data_and_Code/Statistical_Inference/README.md) retains the published clustering and shows limited sensitivity to specified positive alternatives. Nonrejection leaves those alternatives unresolved. It supplies no economic threshold under which a household burden should count as harmless.
+
+| Question | Unsupported Extension | Scientifically Appropriate Practice |
+| --- | --- | --- |
+| What was measured? | A utility average represents every household's burden | State the outcome, population, units, and omitted experiences |
+| What does uncertainty imply? | An imprecise estimate establishes no cost increase | Report plausible effects and the relevant detection comparison |
+| Why choose a specification? | Select the comparison that delivers the preferred conclusion | Explain the design and preserve consequential alternatives |
+| Does timing identify a cause? | A post-opening change must come from entry | Reconstruct investment, rate approval, connection, and billing dates |
+| What may be communicated? | Translate a narrow result into a categorical public verdict | Match the strength of the claim to the evidence |
+
+The same standard applies to the counter-study. Its −3.01% apparel gap cannot be transformed into proof that Colossus harmed households. Its positive spending results cannot establish that households were unharmed. Open inputs, advance design choices, and complete sensitivity reporting make this workflow more scientifically appropriate for evaluating the proposed household-spending claim than a conclusion-driven search. They do not establish that its causal design dominates the earlier utility study, and they are not findings about the intentions of individual researchers.
+
+## A Household Outcome the Earlier Study Could Have Examined
+
+The case provides a counterexample to the choice of a utility price as the sufficient empirical object for assessing household consequences. Public spending aggregates allow a different question: do residents change purchases that may absorb pressure on their budgets? The earlier study does not examine this household-spending outcome. Its inclusion could have exposed the distance between a price estimate and a claim about affordability, even if its findings remained inconclusive.
+
+The six-month apparel comparison covers November 2024–April 2025, within the earlier study's 2020–2025 period. The frozen data vintage used here is November 28, 2026. The earlier authors could have considered this outcome family; these exact calculations use a later release. Colossus is operated by xAI, outside the earlier paper’s four-owner subgroup. The negative comparison and its sensitivity demonstrate the value of examining the omitted question. They establish neither a contradiction of the earlier utility-price coefficient nor that the authors observed and withheld this result.
+
+An exemplar assessment would place both outcomes within the household budget mechanism, explain their different populations and units, and investigate which people bear the costs. That broader inquiry gives a resident's concern a place in the analysis before it has been reduced to the variable most convenient to estimate. Its scientific and ethical value comes from matching evidence and claims to the people affected.
+
+## Ontological Laziness in a Claim of Harmlessness
+
+The central ontological criticism concerns the object the research claims to understand. Average utility revenue per MWh, a household's electricity bill, its ability to meet essential needs, and its authority over consequential choices are distinct objects. A well-measured price ratio does not collapse those distinctions. The ontologically lazy step is allowing the conveniently observed ratio to define the household burden whose moral importance motivated the inquiry.
+
+The earlier paper's price estimand can support a bounded price question. Its interpretation becomes ontologically inadequate when a small share of historical price growth is offered as an economically reassuring account of household consequences. The categorical subgroup reassurance in the HBS coverage extends that substitution further. A household can experience a serious burden even when its cost increase is a small part of a larger aggregate trend. Historical growth supplies an accounting denominator; it does not supply the household's income, needs, alternatives, or a justified tolerance for harm.
+
+![An average utility price, an actual household bill, affordability, and agency require different information. Each transition adds a substantive premise. Accurate measurement of the first object does not establish the others.](../figures/M09_household_ontology.png)
+
+This is a criticism of the inferential substitution in the paper's broader interpretation and its public communication. It does not require speculating about the authors' motives or denying the legitimate use of utility data. The failure lies in permitting statistical tractability to settle what counts as the relevant human consequence. Methodological precision cannot repair a claim about the wrong object.
+
+The spending study exposes a further observable margin, but its own index remains an artifact of card coverage, merchant classification, aggregation, and public-release rules. A person who finances a higher bill through debt may keep spending unchanged while losing security. A person who cuts electricity use may preserve clothing purchases while living in an unsafe home. Neither experience is represented adequately by a positive county spending estimate. An ontologically serious analysis keeps those people within the question even when their burdens remain outside the available dataset.
+
+The practical obligation is to defend the mapping from each observable to each claim. Household bills, debt, service interruptions, essential consumption, and testimony supply different evidence about burden and agency. Some normative reasons, including a person's claim to an explanation and an opportunity to contest an imposed cost, do not acquire their importance from statistical detectability. The [measurement and ontology discussions](../modules/M09_Marketing_Dialectics.md) develop that distinction.
+
+## Scientific Reasons and Moral Reasons
+
+A consumer may reasonably object to a principle permitting consequential reassurance when the underlying evidence leaves material burdens unresolved. That objection is especially strong when residents cannot avoid the utility, finance competing research, or obtain the records needed to challenge the assertion. A firm or its employees can also object to an unsupported causal accusation that imposes personal costs. The available alternative is an accurate account of what is known, combined with proportionate investigation and safeguards.
+
+This is an application of contractualist reasoning: compare principles through the reasons of the people who would bear their burdens. An analyst's desire for a decisive result, a firm's preference for favorable publicity, and an institution's prestige do not by themselves answer a resident's objection. The analyst ought to disclose the scope and fragility of a claim and support feasible inquiry into potentially serious harm. This argument applies the framework; it is not a claim that the source prescribes a particular econometric test [(Scanlon, 1998, chapter 5)](https://www.hup.harvard.edu/books/9780674004238).
+
+![An empirical premise and a normative premise jointly support a proportionate action. The negative spending signal motivates inquiry, while uncertainty constrains the public causal claim. Evidence, justification, and the action remain distinct.](../figures/M09_household_reasons_and_action.png)
+
+The ethical advantage of the workflow lies in its willingness to revise the claim and expose the reasons supporting action. It avoids turning statistical authority into either blanket permission or automatic condemnation. A resident can have a sound complaint about an imposed risk before researchers can estimate a county-wide spending effect precisely. That complaint still needs a faithful account of the practice, the possible burden, the feasible alternative, and the person to whom justification is owed.
+
+## Evidence That Could Establish More
+
+A stronger study would link verified utility exposure and rate-effective dates to an anonymized household panel containing electricity bills, income, debt, and category spending. It would preserve people who leave the sample, distinguish connection costs from system-wide procurement, and identify a comparison whose exposure history can be defended. Multiple verified projects would permit assessment of heterogeneity across institutions and customers. Event timing should follow the economic mechanism rather than the first date that is convenient to download.
+
+The public case already supplies a replicable negative signal, identifies the assumptions carrying it, and shows exactly what weakens its interpretation. It supports requesting the missing evidence and testing the proposed mechanism. Its contribution to consumer protection is a more accountable investigation: people receive a reasoned account of the risk, the evidence, and the basis for revising the decision.
+
+## Replicable Python
+
+Run `python study.py` from [the case directory](../../03_Data_and_Code/Data_Centers_and_Household_Spending/README.md). The three pinned CSV inputs are included, and `--download` retrieves checksum-verified replacements. The complete programs below reconstruct the tables, uncertainty diagnostics, figures, and independent checks.
+
+<!-- PYTHON_PIPELINE_START -->
+
+### Spending Comparisons and Sensitivity
+
+Python source: [study.py](../../03_Data_and_Code/Data_Centers_and_Household_Spending/study.py)
+
+```python
+"""Public spending comparisons around the arrival of Colossus in Memphis.
+
+Run: python study.py [--download]
+The comparisons are descriptive; the program does not certify causal attribution.
+"""
+from pathlib import Path
+import argparse
+import hashlib
+import json
+import os
+import urllib.parse
+import urllib.request
+
+import numpy as np
+import pandas as pd
+from scipy.optimize import minimize
+
+ROOT = Path(__file__).resolve().parent
+RAW = ROOT / "data" / "raw"
+OUT = ROOT / "results"
+COMMIT = "f624a1d3eb7a0a30a12e07b0d8b12922ca352438"
+FILES = {
+    "Affinity - City - Monthly.csv": "0061bcfd4682640f39241476e001e36b2eb3776767485e168ed792abc84257c2",
+    "GeoIDs - City.csv": "17b7559869d0c2d2d636fd898e23ee2c0fad215a691b35a2b5946c029581efd3",
+    "GeoIDs - County.csv": "f27a110eb519b42c680d21f4d8f6ce8782ccc62b8441bfa65a3934997475d98d",
+}
+LABELS = {
+    "spend_aer": "Arts, Entertainment, and Recreation",
+    "spend_aap": "Apparel and Accessories",
+    "spend_acf": "Accommodation and Food Services",
+    "spend_retail_no_grocery": "Retail Excluding Grocery",
+    "spend_all": "Total Card Spending",
+    "spend_grf": "Grocery Spending",
+}
+CORE = list(LABELS)[:3]
+PRE_START, PRE_END = "2022-01-01", "2024-02-01"
+POST_START = "2024-11-01"
+STARTS = ["2024-07-01", POST_START, "2025-06-01"]
+METHODS = ["equal", "matched5", "synthetic"]
+SEED = 5342026
+
+
+def save_csv(frame, name):
+    frame.to_csv(OUT / name, index=False, float_format="%.10g", lineterminator="\n")
+
+
+def json_write(name, value):
+    (OUT / name).write_text(json.dumps(value, indent=2, allow_nan=False) + "\n")
+
+
+def inputs(download=False):
+    RAW.mkdir(parents=True, exist_ok=True)
+    for name, expected in FILES.items():
+        path = RAW / name
+        if download:
+            url = (f"https://raw.githubusercontent.com/OpportunityInsights/"
+                   f"EconomicTracker/{COMMIT}/data/" + urllib.parse.quote(name))
+            with urllib.request.urlopen(url, timeout=60) as response:
+                body = response.read()
+            if hashlib.sha256(body).hexdigest() != expected:
+                raise ValueError(f"Source checksum changed: {name}")
+            path.write_bytes(body)
+        if not path.exists():
+            raise FileNotFoundError(f"Run python study.py --download: {name}")
+        if hashlib.sha256(path.read_bytes()).hexdigest() != expected:
+            raise ValueError(f"Local checksum mismatch: {name}")
+
+
+def prepare():
+    data = pd.read_csv(RAW / "Affinity - City - Monthly.csv", na_values=["."])
+    geo = pd.read_csv(RAW / "GeoIDs - City.csv").set_index("cityid")
+    crosswalk = pd.read_csv(RAW / "GeoIDs - County.csv")
+    assert crosswalk.loc[crosswalk.cityid.eq(20), "countyfips"].tolist() == [47157]
+    data["date"] = pd.to_datetime(data[["year", "month"]].assign(day=1))
+    assert not data.duplicated(["cityid", "date"]).any()
+    final = data.loc[data.provisional.eq(0)].copy()
+    dates = pd.date_range(PRE_START, "2026-05-01", freq="MS")
+    coverage, eligible = [], []
+    for city in geo.index:
+        block = final.loc[final.cityid.eq(city)].set_index("date").reindex(dates)
+        valid = bool(block[list(LABELS)].notna().all().all())
+        reason = "eligible" if valid else "incomplete monthly coverage"
+        if city == 20:
+            reason = "target: Shelby County"
+        elif city == 30:
+            reason = "excluded: shared TVA wholesale exposure"
+        elif valid:
+            eligible.append(int(city))
+        coverage.append({"cityid": city, "cityname": geo.loc[city, "cityname"],
+                         "complete": valid, "reason": reason})
+    assert final.loc[final.cityid.eq(20) & final.date.isin(dates), list(LABELS)].notna().all().all()
+    assert (final[list(LABELS)].dropna() > -1).all().all()
+    series = {k: (100 * np.log1p(final.pivot(index="date", columns="cityid", values=k))).sort_index()
+              for k in LABELS}
+    save_csv(pd.DataFrame(coverage), "coverage.csv")
+    return series, geo, eligible, {
+        "source_rows": len(data), "source_cities": int(data.cityid.nunique()),
+        "metadata_cities": len(geo), "comparison_areas": len(eligible),
+        "latest_final_month": str(final.date.max().date()),
+        "latest_source_month": str(data.date.max().date()),
+        "target_county_fips": "47157", "target_county_name": "Shelby County, Tennessee",
+        "source_is_household_microdata": False, "causal_attribution_established": False,
+    }
+
+
+def weights(series, target, donors, method, end=PRE_END):
+    """Fit all outcome weights with pre-period information only."""
+    frames = [series[k].loc[PRE_START:end, [target] + donors] for k in CORE]
+    matrix = []
+    for frame in frames:
+        centered = frame - frame.mean()
+        scale = max(float(centered[target].std(ddof=0)), 1e-8)
+        matrix.append(centered.to_numpy() / scale)
+    joined = np.vstack(matrix)
+    y, x = joined[:, 0], joined[:, 1:]
+    n = len(donors)
+    w = np.ones(n) / n
+    if method == "matched5":
+        positions = np.argsort(np.mean((x - y[:, None]) ** 2, axis=0), kind="stable")[:5]
+        w = np.zeros(n)
+        w[positions] = 1 / len(positions)
+    elif method == "synthetic":
+        def objective(v):
+            residual = x @ v - y
+            return float(np.mean(residual ** 2) + 0.05 * (v @ v))
+
+        def gradient(v):
+            return 2 * x.T @ (x @ v - y) / len(y) + 0.1 * v
+
+        solved = minimize(objective, w, jac=gradient, method="SLSQP",
+                          bounds=[(0, 1)] * n,
+                          constraints={"type": "eq", "fun": lambda v: v.sum() - 1,
+                                       "jac": lambda v: np.ones(n)},
+                          options={"ftol": 1e-12, "maxiter": 2000})
+        if not solved.success:
+            raise RuntimeError(solved.message)
+        w = np.clip(solved.x, 0, 1)
+        w /= w.sum()
+    elif method != "equal":
+        raise ValueError(method)
+    return pd.Series(w, index=donors)
+
+
+def paths(series, target, w, baseline_end=PRE_END):
+    result = {}
+    for key in LABELS:
+        frame = series[key]
+        comparison = frame[w.index].to_numpy() @ w.to_numpy()
+        gap = frame[target] - comparison
+        offset = gap.loc[PRE_START:baseline_end].mean()
+        result[key] = pd.DataFrame({"observed": frame[target], "comparison": comparison + offset,
+                                    "gap": gap - offset}, index=frame.index)
+    return result
+
+
+def specifications(all_paths, target):
+    rows = []
+    for method, by_outcome in all_paths.items():
+        for key, frame in by_outcome.items():
+            for start in STARTS:
+                for horizon in [6, 12]:
+                    months = pd.date_range(start, periods=horizon, freq="MS")
+                    sample = frame.loc[months]
+                    assert len(sample) == horizon and sample.notna().all().all()
+                    gap = float(sample.gap.mean())
+                    pre = frame.loc[PRE_START:PRE_END]
+                    observed = float(sample.observed.mean() - pre.observed.mean())
+                    benchmark = float(sample.comparison.mean() - pre.comparison.mean())
+                    rows.append({"target": target, "outcome": key, "method": method,
+                                 "start": start, "months": horizon,
+                                 "end": str(months[-1].date()), "gap_log_points": gap,
+                                 "relative_gap_pct": 100 * np.expm1(gap / 100),
+                                 "observed_change_log_points": observed,
+                                 "comparison_change_log_points": benchmark})
+    return pd.DataFrame(rows)
+
+
+def stability_interval(values, block, rng, draws=5000):
+    """Conditional stability of a fixed comparison, not a causal confidence interval."""
+    values = np.asarray(values)
+    starts = rng.integers(0, len(values), size=(draws, int(np.ceil(len(values) / block))))
+    indexes = (starts[:, :, None] + np.arange(block)) % len(values)
+    samples = values[indexes.reshape(draws, -1)[:, :len(values)]].mean(axis=1)
+    return np.quantile(samples, [0.025, 0.975])
+
+
+def draw_figures(all_paths, spec, placebo, stability):
+    os.environ.setdefault("MPLCONFIGDIR", str(OUT / ".mplcache"))
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 11,
+                         "axes.spines.top": False, "axes.spines.right": False,
+                         "figure.facecolor": "#EADCC9", "axes.facecolor": "#EADCC9",
+                         "text.color": "#13294B", "axes.labelcolor": "#13294B"})
+    figdir = OUT / "figures"
+    figdir.mkdir(exist_ok=True)
+    fig, axes = plt.subplots(3, 1, figsize=(10, 8), sharex=True)
+    for ax, key in zip(axes, CORE):
+        frame = all_paths["synthetic"][key].loc[PRE_START:"2026-05-01"]
+        ax.plot(frame.index, frame.observed, color="#FF5F05", label="Shelby County")
+        ax.plot(frame.index, frame.comparison, "--", color="#13294B", label="Synthetic comparison")
+        ax.axvspan(pd.Timestamp("2024-03-01"), pd.Timestamp("2024-11-01"), color="grey", alpha=.13)
+        ax.axvline(pd.Timestamp(POST_START), color="#13294B", linestyle=":")
+        ax.set_title(LABELS[key], loc="left", fontsize=12)
+        ax.set_ylabel("Log index × 100")
+    axes[0].legend(frameon=False, ncol=2, fontsize=10)
+    fig.suptitle("Discretionary Card Spending Around Colossus", fontsize=17)
+    fig.text(.5, .012, "Nominal residence-based indexes. Shading: project arrival and rollout. Dotted line: primary post-period.", ha="center", fontsize=9)
+    fig.tight_layout(rect=(0, .03, 1, .96))
+    fig.savefig(figdir / "spending_paths.png", dpi=180)
+    plt.close(fig)
+
+    fig, ax = plt.subplots(figsize=(10, 6))
+    for i, (key, label) in enumerate(LABELS.items()):
+        selected = spec.loc[spec.outcome.eq(key)].sort_values("gap_log_points")
+        y = np.linspace(i-.2, i+.2, len(selected))
+        ax.scatter(selected.gap_log_points, y, color="#FF5F05", alpha=.75, s=22)
+        primary = selected.loc[selected.method.eq("synthetic") & selected.start.eq(POST_START) & selected.months.eq(12)]
+        ax.scatter(primary.gap_log_points, [i], color="#13294B", marker="D", s=55, zorder=4)
+    ax.axvline(0, color="grey", lw=1)
+    ax.set_yticks(range(6), list(LABELS.values()))
+    ax.invert_yaxis()
+    ax.set_xlabel("Memphis-minus-comparison change (log points)")
+    ax.set_title("All 108 Specified Comparisons", loc="left", fontsize=17)
+    fig.text(.98, .02, "Orange: 18 estimates per outcome. Blue diamond: primary method and window. Descriptive comparisons.", ha="right", fontsize=9)
+    fig.tight_layout(rect=(0, .06, 1, 1))
+    fig.savefig(figdir / "specification_ranges.png", dpi=180)
+    plt.close(fig)
+
+    fig, ax = plt.subplots(figsize=(9, 4.8))
+    values = placebo.loc[placebo.statistic.eq("minimum_discretionary"), "gap_log_points"]
+    observed = spec.loc[spec.outcome.isin(CORE), "gap_log_points"].min()
+    ax.hist(values, bins=12, color="#13294B", alpha=.8)
+    ax.axvline(observed, color="#FF5F05", lw=2, label="Memphis minimum")
+    ax.set_xlabel("Smallest gap across 54 discretionary specifications (log points)")
+    ax.set_ylabel("Comparison areas")
+    ax.set_title("Searching for a Decline Also Finds Placebo Declines", loc="left", fontsize=15)
+    ax.legend(frameon=False)
+    fig.text(.5, .015, "Geographic placebos are diagnostics; nonrandom locations prevent a randomization interpretation.", ha="center", fontsize=9)
+    fig.tight_layout(rect=(0, .04, 1, 1))
+    fig.savefig(figdir / "search_placebos.png", dpi=180)
+    plt.close(fig)
+
+
+def main(download=False):
+    OUT.mkdir(parents=True, exist_ok=True)
+    inputs(download)
+    series, geo, donors, coverage = prepare()
+    w = {m: weights(series, 20, donors, m) for m in METHODS}
+    all_paths = {m: paths(series, 20, v) for m, v in w.items()}
+    spec = specifications(all_paths, 20)
+    save_csv(spec, "specifications.csv")
+    ranking = spec.loc[spec.outcome.isin(CORE)].sort_values("gap_log_points", kind="stable").reset_index(drop=True)
+    ranking.insert(0, "rank", np.arange(1, len(ranking) + 1))
+    save_csv(ranking, "ranked_discretionary_estimates.csv")
+    weights_table = pd.DataFrame(w).rename_axis("cityid").join(geo[["cityname", "stateabbrev"]]).reset_index()
+    save_csv(weights_table, "comparison_weights.csv")
+    time_rows = []
+    for method, by_outcome in all_paths.items():
+        for key, frame in by_outcome.items():
+            part = frame.loc[PRE_START:"2026-05-01"].reset_index()
+            part["outcome"], part["method"] = key, method
+            time_rows.append(part)
+    save_csv(pd.concat(time_rows), "monthly_paths.csv")
+
+    validation, stability, leaveout = [], [], []
+    rng = np.random.default_rng(SEED)
+    primary_months = pd.date_range(POST_START, periods=12, freq="MS")
+    for method in METHODS:
+        train_w = weights(series, 20, donors, method, end="2023-08-01")
+        heldout = paths(series, 20, train_w, baseline_end="2023-08-01")
+        for key in LABELS:
+            errors = heldout[key].loc["2023-09-01":PRE_END, "gap"]
+            validation.append({"method": method, "outcome": key,
+                               "holdout_rmse": float(np.sqrt(np.mean(errors ** 2))),
+                               "holdout_mean_gap": float(errors.mean())})
+    for key in LABELS:
+        frame = all_paths["synthetic"][key]
+        for block in [3, 6]:
+            low, high = stability_interval(frame.loc[primary_months, "gap"], block, rng)
+            stability.append({"outcome": key, "block_months": block,
+                              "gap_log_points": float(frame.loc[primary_months, "gap"].mean()),
+                              "conditional_low": low, "conditional_high": high})
+    for omitted in w["synthetic"].sort_values(ascending=False).head(5).index:
+        other = [i for i in donors if i != omitted]
+        alt = paths(series, 20, weights(series, 20, other, "synthetic"))
+        for key in LABELS:
+            leaveout.append({"omitted_cityid": omitted, "omitted_city": geo.loc[omitted, "cityname"],
+                             "outcome": key, "gap_log_points": float(alt[key].loc[primary_months, "gap"].mean())})
+    save_csv(pd.DataFrame(validation), "preperiod_validation.csv")
+    save_csv(pd.DataFrame(stability), "conditional_stability.csv")
+    save_csv(pd.DataFrame(leaveout), "leave_one_out.csv")
+
+    placebo_rows, placebo_full = [], []
+    for target in donors:
+        other = [i for i in donors if i != target]
+        fitted = {m: paths(series, target, weights(series, target, other, m)) for m in METHODS}
+        pspec = specifications(fitted, target)
+        placebo_full.append(pspec)
+        pcore = pspec.loc[pspec.outcome.isin(CORE)]
+        primary = pspec.loc[pspec.outcome.eq("spend_aer") & pspec.method.eq("synthetic") & pspec.start.eq(POST_START) & pspec.months.eq(12)]
+        for statistic, value in [("primary_recreation", primary.gap_log_points.iloc[0]),
+                                 ("minimum_discretionary", pcore.gap_log_points.min())]:
+            placebo_rows.append({"target": target, "cityname": geo.loc[target, "cityname"],
+                                 "statistic": statistic, "gap_log_points": value})
+    placebo = pd.DataFrame(placebo_rows)
+    save_csv(placebo, "placebo_statistics.csv")
+    save_csv(pd.concat(placebo_full), "placebo_specifications.csv")
+    primary = spec.loc[spec.method.eq("synthetic") & spec.start.eq(POST_START) & spec.months.eq(12)]
+    save_csv(primary, "primary_results.csv")
+    minimum = ranking.iloc[0].to_dict()
+    minimum["rank"] = int(minimum["rank"])
+    minimum["target"] = int(minimum["target"])
+    minimum["months"] = int(minimum["months"])
+    summary = {**coverage, "seed": SEED, "source_commit": COMMIT,
+               "pre_months": 26, "primary_post_months": 12,
+               "specifications": len(spec), "discretionary_specifications": len(ranking),
+               "negative_discretionary_estimates": int((ranking.gap_log_points < 0).sum()),
+               "largest_observed_decline": minimum,
+               "placebo_minima_at_least_as_negative": int((placebo.loc[placebo.statistic.eq("minimum_discretionary"), "gap_log_points"] <= minimum["gap_log_points"]).sum()),
+               "placebo_targets": len(donors),
+               "primary": primary.to_dict("records")}
+    json_write("summary.json", summary)
+    draw_figures(all_paths, spec, placebo, pd.DataFrame(stability))
+    print(json.dumps(summary, indent=2))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--download", action="store_true")
+    main(parser.parse_args().download)
+```
+
+### Independent Numerical Checks
+
+Python source: [test_study.py](../../03_Data_and_Code/Data_Centers_and_Household_Spending/test_study.py)
+
+```python
+"""Independent checks: python -m unittest discover -s . -p 'test_study.py' -v."""
+import unittest
+import numpy as np
+import pandas as pd
+import study
+
+
+class StudyChecks(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        study.inputs()
+        cls.series, cls.geo, cls.donors, cls.coverage = study.prepare()
+        cls.w = study.weights(cls.series, 20, cls.donors, "synthetic")
+
+    def test_weights_and_population(self):
+        self.assertAlmostEqual(float(self.w.sum()), 1.0, places=12)
+        self.assertGreaterEqual(float(self.w.min()), 0)
+        self.assertEqual(len(self.donors), 50)
+        self.assertNotIn(20, self.donors)
+        self.assertNotIn(30, self.donors)
+        self.assertNotIn(18, self.donors)
+
+    def test_manual_reconstruction_from_raw_fractional_indexes(self):
+        raw = pd.read_csv(study.RAW / "Affinity - City - Monthly.csv", na_values=["."])
+        raw["date"] = pd.to_datetime(raw[["year", "month"]].assign(day=1))
+        rows = raw.loc[raw.provisional.eq(0)].set_index(["date", "cityid"])
+        output = pd.read_csv(study.OUT / "primary_results.csv").set_index("outcome")
+        for key in study.LABELS:
+            differences = []
+            for start, end in [(study.PRE_START, study.PRE_END), ("2024-11-01", "2025-10-01")]:
+                gaps = []
+                for date in pd.date_range(start, end, freq="MS"):
+                    observed = 1 + rows.loc[(date, 20), key]
+                    log_comparison = sum(float(weight) * np.log(1 + rows.loc[(date, city), key])
+                                         for city, weight in self.w.items())
+                    gaps.append(100 * (np.log(observed) - log_comparison))
+                differences.append(np.mean(gaps))
+            self.assertAlmostEqual(differences[1] - differences[0], output.loc[key, "gap_log_points"], places=7)
+
+    def test_post_period_cannot_change_weights(self):
+        altered = {k: v.copy() for k, v in self.series.items()}
+        for frame in altered.values():
+            frame.loc["2024-03-01":, :] += 1000
+        other = study.weights(altered, 20, self.donors, "synthetic")
+        np.testing.assert_allclose(other, self.w, atol=1e-12)
+
+    def test_synthetic_known_change(self):
+        dates = pd.date_range("2022-01-01", "2026-05-01", freq="MS")
+        frame = pd.DataFrame({1: np.zeros(len(dates)), 2: np.zeros(len(dates)), 3: np.zeros(len(dates))}, index=dates)
+        frame.loc["2024-11-01":, 1] = -10
+        synthetic = {key: frame.copy() for key in study.LABELS}
+        w = study.weights(synthetic, 1, [2, 3], "synthetic")
+        calculated = study.paths(synthetic, 1, w)["spend_aer"]
+        self.assertAlmostEqual(calculated.loc["2024-11-01":"2025-10-01", "gap"].mean(), -10)
+        self.assertAlmostEqual(calculated.loc[study.PRE_START:study.PRE_END, "gap"].mean(), 0)
+
+    def test_complete_specification_grid(self):
+        spec = pd.read_csv(study.OUT / "specifications.csv")
+        rank = pd.read_csv(study.OUT / "ranked_discretionary_estimates.csv")
+        self.assertEqual(len(spec), 108)
+        self.assertEqual(len(rank), 54)
+        self.assertFalse(spec.duplicated(["outcome", "method", "start", "months"]).any())
+        self.assertTrue(rank.gap_log_points.is_monotonic_increasing)
+        self.assertAlmostEqual(rank.gap_log_points.iloc[0], spec.loc[spec.outcome.isin(study.CORE), "gap_log_points"].min())
+        np.testing.assert_allclose(spec.observed_change_log_points - spec.comparison_change_log_points,
+                                   spec.gap_log_points, atol=1e-7)
+
+    def test_placebo_selection_comparison(self):
+        all_specs = pd.read_csv(study.OUT / "placebo_specifications.csv")
+        summaries = pd.read_csv(study.OUT / "placebo_statistics.csv")
+        self.assertEqual(len(all_specs), 5400)
+        self.assertEqual(set(all_specs.target), set(self.donors))
+        selected = all_specs.loc[all_specs.outcome.isin(study.CORE)].groupby("target").gap_log_points.min()
+        released = summaries.loc[summaries.statistic.eq("minimum_discretionary")].set_index("target").gap_log_points
+        np.testing.assert_allclose(selected.sort_index(), released.sort_index())
+
+    def test_fixed_series_bootstrap(self):
+        lower, upper = study.stability_interval(np.full(12, -7.0), 3, np.random.default_rng(12))
+        self.assertEqual(lower, -7)
+        self.assertEqual(upper, -7)
+
+
+if __name__ == "__main__":
+    unittest.main()
+```
+
+<!-- PYTHON_PIPELINE_END -->
+
+---
+
+## Source: 05_Slides/C03_Data_Centers_and_Household_Budgets.md
+
+# Data Centers and Household Budgets
+
+By Nathan Yang
+
+Case 03. M1–M9. 170 minutes. Alternative class sequence; no additional scheduled meeting.
+
+[PDF](C03_Data_Centers_and_Household_Budgets.pdf) | [LaTeX](C03_Data_Centers_and_Household_Budgets.tex) | [Session Plan](SESSION_PLAN.md)
+
+## Learning Objectives
+
+- Reproduce public spending comparisons with explicit outcomes, populations, timing, and units.
+- Evaluate specification selection, counterfactual stability, and institutional mechanisms.
+- Develop a Scanlonian argument connecting household evidence to a proportionate decision.
+
+## Related Materials
+
+- [Detailed notes](../06_Lecture_Notes/cases/Data_Centers_and_Household_Budgets.md)
+- [Notes PDF](../06_Lecture_Notes/Data_Centers_and_Household_Budgets_Case.pdf)
+- [Data and complete Python](../03_Data_and_Code/Data_Centers_and_Household_Spending/README.md)
+
+[Midpoint activity: Household Burdens and Public Claims](../07_Labs/Data_Centers_and_Household_Budgets/README.md)
+
+## Meeting Rhythm
+
+| Elapsed Minutes | Slides | Focus |
+| --- | --- | --- |
+| 0–35 | 1–10 | Household decision, measurement, and project timing |
+| 35–75 | 11–21 | Comparison design, outcomes, and specification selection |
+| 75–100 | 22–26 | Group activity and public-claim revision |
+| 100–110 | 27–27 | Break |
+| 110–145 | 28–36 | Sensitivity, institutional evidence, and the earlier price claim |
+| 145–170 | 37–45 | Ontology, reasonable objections, and accountable investigation |
+
+## Slide 1: Data Centers and Household Budgets
+
+Marketing Analytics. By Nathan Yang.
+
+## Slide 2: What Remains in the Household Budget?
+
+An electricity obligation changes the choices a household can afford.
+
+![A lamp, meter, cloth, and a few coins occupy the foreground; a server building stands across the water.](assets/household_electricity_budget.png)
+
+**Image description:** A lamp, meter, cloth, and a few coins occupy the foreground; a server building stands across the water.
+
+The illustration connects an essential service with purchases and savings that may absorb a higher bill. It depicts a budget mechanism, rather than an observed household or an actual facility. The analysis begins with the people bearing the obligation.
+
+## Slide 3: The Decision Facing Residents
+
+- Who finances the additional infrastructure?
+- Which household choices absorb a higher bill?
+- What evidence justifies investigation or reassurance?
+
+A resident may face a consequential cost without the ability to change utilities or obtain the underlying allocation records. The decision concerns investigation, explanation, and protection. A county spending comparison can inform that decision while leaving causal attribution unresolved.
+
+## Slide 4: Several Margins Can Absorb a Higher Bill
+
+Within the same household, period, and currency:
+
+$$
+Y+L=E+N+D+S
+$$
+
+Income and borrowing finance electricity, other necessities, discretionary purchases, and saving.
+
+Y is disposable income, L is net new borrowing, E is electricity expenditure, N is other essentials, D is discretionary expenditure, and S is net saving. Holding the other terms fixed, a one-dollar increase in E displaces one dollar of D. Actual households can instead change borrowing, saving, electricity use, or other necessities. The identity does not estimate their response.
+
+## Slide 5: Entry Has Several Paths to Spending
+
+Aggregate spending combines cost, income, and local economic channels.
+
+**Figure description:** Entry connects to bills and income, both of which affect household adjustments. Local economic conditions influence entry and spending.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_household_budget_paths.tex)
+
+Construction employment can increase spending while electricity obligations burden other households. Post-entry income may mediate part of the total effect. Controlling for it changes the question and does not automatically resolve confounding.
+
+## Slide 6: A Unit Price Leaves Incidence Unresolved
+
+- Utility revenue divided by MWh describes an average.
+- Actual bills also depend on use, tariffs, and fixed charges.
+- Affordability depends on resources, needs, and alternatives.
+
+A precisely estimated average unit price does not identify how costs are distributed or how households meet them. An affordability claim requires additional evidence and normative premises. The same distinction applies when an average card-spending index is interpreted as a complete account of welfare.
+
+## Slide 7: The Public Spending Record
+
+- Affinity Solutions card-spending aggregates.
+- Transactions assigned to the resident’s ZIP code.
+- Memphis city-area ID 20 corresponds to Shelby County.
+
+The observation is an area-month index. Purchases by these residents can occur outside the area. The source does not provide individual household bills or a household spending panel. City-area categories support the discretionary comparison; the county file supplies total spending only.
+
+Source: [Public data, institutional records, and methods](../01_Resources/58_Data_Centers_and_Household_Spending/README.md)
+
+## Slide 8: Coverage Defines the Comparison
+
+- 52 areas have observations; Indianapolis is absent.
+- Exclude Nashville because of shared TVA exposure.
+- 50 eligible comparison areas remain.
+
+The metadata list 53 city areas, but the frozen spending file contains 52. The analysis requires complete observations for the stated outcomes and dates. These checks establish data coverage. They do not establish that comparison areas lacked data-center activity or electricity-market spillovers.
+
+Source: [Reproducible tables](../03_Data_and_Code/Data_Centers_and_Household_Spending/results/README.md)
+
+## Slide 9: Define the Outcomes Before Their Signs
+
+- Primary: arts, entertainment, and recreation.
+- Complementary: apparel; accommodation and food.
+- Context: retail, all spending, and grocery.
+
+Apparel includes necessities, while accommodation and food services combines dining and travel. The categories indicate possible budget adjustments but do not define the whole moral importance of a purchase. Nominal seasonally adjusted indexes use January 6–February 2, 2020 as their reference. Adding category indexes would create a meaningless total.
+
+## Slide 10: A Project Has Several Dates
+
+Investment, operation, grid service, and household billing have different dates.
+
+**Figure description:** The diagram places a 2023 rate proposal before 2024 utility discussions and announcement, then distinguishes October 2024 operational confirmation from May 2025 grid-service confirmation.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_household_project_timeline.tex)
+
+The operational confirmation comes from a supplier, and the grid-service confirmation comes from the utility. Each public date establishes that the event had occurred by then. The analysis does not treat either as an exact activation date. Colossus is a new facility in a county with earlier data centers.
+
+## Slide 11: Fix the Windows Before Comparing Results
+
+- Baseline: January 2022–February 2024.
+- Primary post-period: November 2024–October 2025.
+- Sensitivity: three starts and two horizons.
+
+The baseline ends before documented utility discussions. The three post-period starts are July 2024, November 2024, and June 2025, each examined over six and twelve months. These alternatives represent announcement, operational confirmation, and grid-service confirmation. The locally dated plan preceded calculation of the spending contrasts; it is not an external registration.
+
+Source: [Analysis plan](../03_Data_and_Code/Data_Centers_and_Household_Spending/PROTOCOL.md)
+
+## Slide 12: Three Comparisons Use the Same Baseline
+
+- Equal weights across fifty areas.
+- Equal weights across five closest earlier paths.
+- Nonnegative synthetic weights fitted to earlier paths.
+
+All fitting uses the pre-period. The synthetic comparison fits the three discretionary outcomes together after centering and scaling by Memphis pre-period standard deviations. A fixed penalty of 0.05 times the squared weight norm limits concentration. Each method applies one common weight vector to all outcomes.
+
+Source: [Synthetic-control design considerations (Abadie, 2021)](https://economics.mit.edu/sites/default/files/publications/jel.20191450.pdf)
+
+## Slide 13: Fitting a Path Requires a Credible Comparison
+
+- Weights reproduce selected earlier patterns.
+- Earlier similarity does not certify later comparability.
+- Exposure histories and local shocks still matter.
+
+The largest synthetic weights are Jacksonville, 22.22%; Cleveland, 18.70%; and Minneapolis, 12.68%. Their influence makes the substantive reasons for inclusion important. A reproducible optimization can solve the numerical problem while leaving the economic comparison poorly justified.
+
+## Slide 14: Compare Changes in the Log Index
+
+Transform the published fractional index with $y=100\log(1+x)$, then calculate:
+
+$$
+\widehat{\delta}=\overline{(y_T-\sum_j w_jy_j)}_{\rm post}-\overline{(y_T-\sum_j w_jy_j)}_{\rm pre}
+$$
+
+The result is a log-point difference in changes for the same outcome.
+
+The baseline contains 26 months. The post average uses the stated six- or twelve-month horizon. The weights sum to one and are fitted before the exposure window. Subtracting the earlier gap aligns levels; it does not establish the missing path without the project.
+
+## Slide 15: An Index Gap Has a Specific Meaning
+
+- Convert log points with $100[\exp(\widehat{\delta}/100)-1]$.
+- The comparison concerns nominal card spending.
+- Dollar losses require additional information.
+
+The converted gap is a relative difference against the aligned comparison path. Category dollar weights and household electricity bills are absent. Multiplying the gap by the population would not recover household losses. Inflation, migration, and changing card coverage can affect the index.
+
+## Slide 16: Apparel Spending Diverges
+
+The negative apparel comparison warrants examination of its timing and stability.
+
+**Figure description:** An orange Shelby County path and dashed blue synthetic path show monthly apparel spending. Vertical markers identify the end of the baseline and start of the primary post-period.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_household_apparel_path.tex)
+
+The picture preserves the earlier and later fluctuations. The six-month window from November 2024 through April 2025 gives the most negative of the specified discretionary comparisons. A visually suggestive difference still needs a credible no-project path and an institutional explanation.
+
+## Slide 17: The Largest Negative Discretionary Comparison
+
+| November 2024–April 2025 | Log-Point Change |
+| --- | --- |
+| Shelby County | −4.64 |
+| Aligned synthetic comparison | −1.59 |
+| Difference | −3.06 |
+
+The difference corresponds to a 3.01% relative apparel decline.
+
+Changes are relative to each series’ January 2022–February 2024 baseline mean. This is the minimum among 54 discretionary comparisons. Selecting it after seeing the full set makes it an exploratory finding. It does not estimate a household dollar loss or identify the electricity-cost mechanism.
+
+## Slide 18: The Primary Window Gives Mixed Outcomes
+
+| November 2024–October 2025 | Relative Gap |
+| --- | --- |
+| Arts and recreation | +13.80% |
+| Apparel | −2.54% |
+| Accommodation and food | +2.93% |
+| Retail excluding grocery | +1.12% |
+| All spending | +4.03% |
+| Grocery | +0.56% |
+
+Synthetic comparison; nominal indexes; 26-month baseline.
+
+The primary recreation outcome rises, as do the broader spending comparisons. These findings rule out describing this exercise as a general observed contraction in discretionary spending. A positive area average also leaves particular household losses unresolved.
+
+## Slide 19: Keep the Full Specification Set Visible
+
+Six outcomes, three methods, three starts, and two horizons produce 108 comparisons.
+
+**Figure description:** Orange points show all eighteen specifications within each outcome. Blue diamonds mark the synthetic twelve-month primary window; the vertical reference is zero.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_household_specifications.tex)
+
+The display describes how results change across specified choices. It does not implement a joint causal test. The method is useful because a selected minimum can look more compelling when the surrounding comparisons disappear.
+
+## Slide 20: Five of Fifty-Four Discretionary Comparisons Fall
+
+- The smallest estimate is an outcome of a search.
+- Alternative windows and comparisons often increase.
+- A desired sign supplies no reason to select a design.
+
+The 54 discretionary specifications combine three outcomes with three methods, three starts, and two horizons. The complete grid includes another 54 broader-outcome comparisons. Both the roles of the outcomes and the search procedure remain visible.
+
+Source: [Specification analysis (Simonsohn et al., 2020)](https://www.nature.com/articles/s41562-020-0912-z)
+
+## Slide 21: Evaluate a Proposed Public Claim
+
+- Proposed claim: “The project reduced household spending.”
+- Which population and outcome does this sentence imply?
+- Which additional premise would make its causal verb valid?
+
+This is a proposed classroom statement for criticism, not the empirical conclusion. It conflates an apparel index, overall household spending, and an effect caused by the project. Rewriting it requires the comparison, period, sensitivity, and scope to remain explicit.
+
+## Slide 22: Activity: Decide What the Evidence Justifies
+
+- Work in groups of three or four.
+- Choose a public statement and a proportionate next action.
+- Support both with explicit premises.
+
+Minutes 75–80. One person represents a resident, one evaluates the comparison, and one examines the utility record. An additional participant can test objections to the proposed principle. The task is ungraded practice; no assignment requirement follows from this sequence.
+
+Source: [Activity worksheet](../07_Labs/Data_Centers_and_Household_Budgets/README.md)
+
+## Slide 23: Activity: Read the Evidence Together
+
+- Apparel: −3.01% over the selected six months.
+- Primary recreation: +13.80% over twelve months.
+- Omitting Cleveland reverses the apparel sign.
+
+Minutes 80–85. Explain why the three statements can all be true. Identify the population, window, and comparison for each. A useful public sentence preserves the negative signal without allowing it to stand for every outcome or household.
+
+## Slide 24: Activity: Reconstruct the Cost Mechanism
+
+- The local rate plan predates the project.
+- The utility reports company payment for specified connection works.
+- Which unobserved cost could still reach households?
+
+Minutes 85–90. Separate the existing local rate plan from later wholesale costs and distinguish the stated connection works from all future system costs. Record the evidence needed to investigate the remaining channel. The available records do not prove comprehensive cost insulation or household pass-through.
+
+Source: [Public data, institutional records, and methods](../01_Resources/58_Data_Centers_and_Household_Spending/README.md)
+
+## Slide 25: Activity: State the Strongest Personal Objection
+
+- A resident faces a risk and lacks the underlying records.
+- An unsupported causal accusation can also impose personal costs.
+- What feasible principle addresses these objections?
+
+Minutes 90–95. Identify people and the burdens they bear, including workers or residents affected by institutional decisions. Prestige, profit, and a preferred statistical result do not independently settle the justification. Compare a categorical verdict with truthful communication and proportionate inquiry.
+
+## Slide 26: Activity: Rewrite the Claim
+
+- State the apparel comparison and its sensitivity.
+- Name the missing causal and household evidence.
+- Explain why further investigation is reasonable.
+
+Minutes 95–100. A supported answer reports a fragile decline in a nominal apparel index around the rollout and requests evidence on bills, allocation, and household adjustments. Groups should explain what finding would change their recommendation. Preserve the distinction between a reason to investigate and a proven causal harm.
+
+## Slide 27: A Selected Fragment Changes the Story
+
+The smallest estimate needs the surrounding comparisons to be understood.
+
+![A wooden frame isolates a torn section of one cloth roll while other rolls and a meter remain visible.](assets/selected_spending_fragment.png)
+
+**Image description:** A wooden frame isolates a torn section of one cloth roll while other rolls and a meter remain visible.
+
+Minutes 100–110 provide a break. The conceptual illustration represents selection from a larger record. The isolated tear is not empirical evidence. On return, the same selection rule will be applied to every comparison area.
+
+## Slide 28: Test Earlier Forecasting Stability
+
+- Fit through August 2023.
+- Hold out September 2023–February 2024.
+- Apparel root mean squared discrepancy: 9.64 log points.
+
+The six held-out months precede documented utility discussions and are excluded from fitting. Their discrepancy is a warning about stability in the missing future path. It is distinct from in-sample fit and from uncertainty caused by selecting a negative post-period result.
+
+Source: [Reproducible tables](../03_Data_and_Code/Data_Centers_and_Household_Spending/results/README.md)
+
+## Slide 29: One Comparison Area Reverses the Sign
+
+The twelve-month apparel result depends materially on donor composition.
+
+**Figure description:** Five dots show the apparel gap after separately omitting each of the five largest-weight donors. The original estimate is dashed. Omitting Cleveland produces a positive gap.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_household_donor_sensitivity.tex)
+
+The Cleveland omission gives +1.89%, while the Jacksonville omission gives −5.04%. Both changes are retained. A donor restriction should be justified by exposure, measurement, or comparability before its desired effect on the estimate is considered.
+
+## Slide 30: Conditional Stability Depends on Block Length
+
+| Resampled Block | Interval in Log Points |
+| --- | --- |
+| Three months | [−6.28, +0.87] |
+| Six months | [−5.04, −0.12] |
+
+Apparel, twelve-month window; fitted weights and baseline held fixed.
+
+The seed is fixed and each calculation uses 5,000 moving-block draws. These intervals describe stability under the stated resampling calculation. They omit location selection, counterfactual error, baseline uncertainty, and weight estimation. Choosing only the interval that excludes zero would conceal consequential temporal assumptions.
+
+## Slide 31: Apply the Same Search to Other Areas
+
+44 of 50 placebo minima are equally or more negative than Memphis.
+
+**Figure description:** A histogram shows each comparison area’s smallest discretionary gap across the same 54 specifications. An orange line marks the Memphis minimum.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_household_search_placebos.tex)
+
+The result makes the selected negative estimate unexceptional in this diagnostic. No randomization p-value follows: geographic exchangeability and absence of exposure in the comparison areas have not been established. The full placebo grid preserves the search for each area.
+
+## Slide 32: Institutional Records Constrain the Story
+
+- Local rate increases were planned before arrival.
+- Specified transmission and substation works were paid by xAI.
+- System-wide and future cost incidence require separate evidence.
+
+The October 2023 budget and 2024 annual report identify the earlier local rate plan. The May 2025 utility statement describes specific works funded by xAI and payment of the prevailing industrial rate. These records limit a simple pass-through story while leaving other cost categories open.
+
+Source: [Public data, institutional records, and methods](../01_Resources/58_Data_Centers_and_Household_Spending/README.md)
+
+## Slide 33: A Stronger Household Study Needs Linked Evidence
+
+- Actual bills, usage, income, debt, and spending.
+- Verified service areas and rate-effective dates.
+- Comparison households with defensible exposure histories.
+
+An anonymized panel could distinguish lower purchases from higher borrowing or reduced saving and identify losses hidden by area averages. Attrition and changing composition belong in the design. Multiple verified projects would allow comparison across institutions and customer groups.
+
+## Slide 34: The Earlier Paper Leaves a Material Effect Unresolved
+
+- Four-owner slope: 0.158; standard error: 0.160.
+- Fixed-normal 95% interval: [−0.156, 0.472].
+- Units: dollars per MWh per exposure percentage point.
+
+The earlier paper reports positive overall residential results and an imprecise four-owner subgroup estimate. The interval uses the published coefficient and standard error. Colossus is operated by xAI, outside that four-owner subgroup. The spending case examines a different outcome, operator, and observation unit.
+
+Source: [Reported-table assessment (Rana et al., 2026)](../01_Resources/41_Statistical_Claims_and_Decisions/CLAIM_ASSESSMENT.md)
+
+## Slide 35: Nonrejection Supplies No Harm Threshold
+
+- A weak test can leave meaningful increases unresolved.
+- Inverse power asks which alternatives the design could detect.
+- Economic harmlessness needs a justified substantive threshold.
+
+The course’s Andrews-based fixed-standard-error calculations assess sensitivity to specified positive alternatives. They retain the published clustering through the reported standard error and do not re-estimate the original design. Neither statistical insignificance nor a small share of historical growth defines an acceptable household burden.
+
+Source: [Inverse-power calculations](../03_Data_and_Code/Statistical_Inference/README.md)
+
+## Slide 36: Public Reassurance Extends the Claim
+
+- The HBS coverage says the four companies’ centers have not raised consumer costs.
+- The reported subgroup uncertainty leaves increases unresolved.
+- That categorical reassurance warrants correction.
+
+The HBS article is separately authored coverage. Its categorical subgroup statement is stronger than the statistical evidence. The criticism concerns the published inference and its possible influence on decisions; this case does not establish intent, a realized policy effect, or household losses caused by the coverage.
+
+Source: [HBS coverage (Kost, 2026)](https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple)
+
+## Slide 37: Price, Burden, and Agency Are Different Objects
+
+Each transition requires additional evidence or a justified premise.
+
+**Figure description:** Four boxes distinguish average utility price, actual household bill, affordability, and agency. Below the connecting arrows are usage and fees, income and debt, and feasible alternatives and voice.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_household_ontology.tex)
+
+The first object is an average measured ratio. The later objects include personal circumstances and normative claims. Measurement accuracy at the first stage cannot establish harmlessness at the last. The spending index also remains an aggregate that requires further interpretation.
+
+## Slide 38: Ontological Laziness Begins with Substitution
+
+- Convenient measurement can displace the object that matters.
+- Historical price growth supplies no tolerance for household harm.
+- People’s needs and authority remain relevant when unmeasured.
+
+The ontologically lazy move lets the available ratio define the household burden under discussion. A narrow price study remains useful for its bounded question. The failure arises when its broader interpretation or public communication uses that object to settle affordability or agency without the necessary premises. The same criticism applies to treating a county spending index as sufficient evidence of household welfare.
+
+## Slide 39: A Household Outcome the Authors Could Have Examined
+
+- Public spending data offer a feasible additional question.
+- The selected six-month window lies within 2020–2025.
+- The counterexample concerns the sufficiency of the outcome.
+
+The earlier study does not examine this household-spending outcome. Including it could have made the distance between unit prices and household adjustments explicit. The frozen vintage is November 28, 2026, so these exact estimates use a later release. The analysis does not establish that the authors saw and withheld the result, and the xAI case does not refute the separate four-owner coefficient.
+
+## Slide 40: Empirical and Moral Premises Support Action
+
+A fragile signal can support inquiry while limiting the causal claim.
+
+**Figure description:** An empirical premise and a normative premise lead to investigation of bills, contracts, and experience, paired with a public statement that causal harm remains unresolved.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_household_reasons_and_action.tex)
+
+Contractualist reasoning asks whether principles can be justified to the people bearing their burdens. A resident can object to categorical reassurance under unresolved risk, and a person affected by an unsupported accusation can also object. A truthful statement and proportionate investigation offer a feasible alternative.
+
+## Slide 41: Choose a Maxim Others Could Reasonably Accept
+
+- State what is known and what remains consequentially uncertain.
+- Seek the evidence needed by those exposed to serious burdens.
+- Revise the recommendation when its premises change.
+
+The maxim concerns the analyst’s conduct under uncertainty. Applying Scanlon’s framework requires comparing the personal objections to available principles. It does not derive a particular econometric test or numerical threshold from contractualism. Prestige and a preferred result are insufficient reasons to disregard those objections.
+
+Source: [Contractualist reasoning (Scanlon, 1998, chapter 5)](https://www.hup.harvard.edu/books/9780674004238)
+
+## Slide 42: Match the Action to the Evidentiary Burden
+
+- Requesting records can precede causal identification.
+- Safeguards should address plausible mechanisms and burdens.
+- Public accusations require support for their asserted facts.
+
+A single evidentiary threshold need not govern every decision. Inquiry, disclosure, temporary protection, and a finding of liability impose different burdens and require different justifications. The case develops a moral argument for investigation; it does not state a jurisdiction-specific legal standard.
+
+## Slide 43: Reproduce and Challenge the Comparison
+
+- Run the pinned public inputs and complete Python.
+- Verify units, joins, timing, and the independent calculations.
+- Explain a design change before inspecting its desired sign.
+
+The package includes the source CSV files, checksums, protocol, full 108-estimate grid, placebo calculations, and tests. The ordinary analysis runs offline. Complete Python appears in the detailed notes. Students can inspect or extend the analysis without transmitting data to an AI service.
+
+Source: [Data and code](../03_Data_and_Code/Data_Centers_and_Household_Spending/README.md)
+
+## Slide 44: Identify Evidence That Would Change the Judgment
+
+- Household bills and documented cost allocation.
+- A stable comparison with defensible exposure histories.
+- Accounts of borrowing, deferred purchases, or service loss.
+
+Quantitative and qualitative evidence can jointly test the proposed mechanism. Interviews should use transparent selection, preserve contrary accounts, and link excerpts to their context. A higher aggregate spending index would not settle those individual experiences, just as one negative category does not establish the mechanism.
+
+## Slide 45: The Supported Finding and the Responsibility
+
+- A fragile apparel decline merits examination.
+- The current comparison establishes neither causal harm nor harmlessness.
+- An accountable analysis justifies its outcome, claim, and action.
+
+The scientific contribution is an inspectable investigation of a household outcome absent from the earlier study. Its ethical contribution is a principle of giving affected people an honest account of the evidence and feasible inquiry. This is the sense in which the case provides an exemplar: a workflow that can revise its conclusion rather than depend on producing one preferred sign.
+
+---
+
+## Source: 07_Labs/Data_Centers_and_Household_Budgets/README.md
+
+# A Spending Decline and a Public Claim
+
+By Nathan Yang
+
+This optional activity accompanies slides 22–26 of the [third case](../../05_Slides/C03_Data_Centers_and_Household_Budgets.md). It occupies minutes 75–100 of a 170-minute alternative class sequence. It establishes no graded assignment requirement.
+
+## Evidence
+
+The synthetic comparison gives an apparel gap of −3.01% for November 2024–April 2025 and −2.54% over twelve months. The twelve-month recreation gap is +13.80%; accommodation and food services is +2.93%. Five of 54 discretionary comparisons are negative. Removing Cleveland reverses the twelve-month apparel sign; removing Jacksonville makes the decline larger. The [results](../../03_Data_and_Code/Data_Centers_and_Household_Spending/results/README.md) supply every estimate and the complete weight table.
+
+The utility proposed multi-year rate increases in October 2023, before the documented March 2024 discussions with xAI. Its May 2025 statement reports 150 MW of grid service and specified upgrades paid for by xAI. Costs outside those connection items remain a separate question. The [source guide](../../01_Resources/58_Data_Centers_and_Household_Spending/README.md) links each record.
+
+## Midpoint Discussion
+
+1. **Decision, 5 minutes.** Compare a request for household billing evidence, a temporary reporting safeguard, and a public statement that the project caused harm. State which decision the current evidence can justify.
+2. **Evidence, 5 minutes.** Reconstruct the −3.01% comparison from observed and comparison changes. Identify its population, outcome, dates, and denominator. Compare it with the recreation result and the Cleveland omission. Explain why it is not a dollar loss per household.
+3. **Institutional mechanism, 5 minutes.** Place the rate proposal, project discussions, operation, and grid service on a timeline. Separate the specified company-funded connection works from other potential costs. Identify a record needed to test household pass-through.
+4. **Strongest objection, 5 minutes.** One participant speaks for a resident with little bargaining power, another for a worker or other person affected by the project, and another for the analyst defending the public claim. State each person's strongest objection to the proposed principle.
+5. **Revision, 5 minutes.** Write a two-sentence public conclusion and a three-item evidence request. Preserve the negative signal, consequential contrary evidence, and the distinction between inquiry and causal accusation.
+
+## Replication Extension
+
+Run `python study.py` and the independent tests from [the case directory](../../03_Data_and_Code/Data_Centers_and_Household_Spending/README.md). Verify that the minimum selected from the discretionary table matches its labeled category and window. Compare the three- and six-month-block stability intervals. Explain why neither is a causal confidence interval.
+
+Then compare the case with the course's earlier price study and HBS coverage. Identify the ontologically lazy substitution in a claim that an average price result settles household harmlessness. Apply the same test to a claim that lower apparel spending proves household harm. Defend an action through an empirical premise, a normative premise, and a feasible alternative.
+
+---
+
+## Source: 01_Resources/58_Data_Centers_and_Household_Spending/README.md
+
+# Data Centers and Household Spending
+
+The [third case](../../06_Lecture_Notes/cases/Data_Centers_and_Household_Budgets.md) investigates a household-spending mechanism using public data. Its strongest planned negative comparison is a 3.01% apparel gap, with material sensitivity to the comparison group. The case develops a scientifically appropriate reporting process and a moral justification for further inquiry while preserving unresolved causal attribution.
+
+## Public Data
+
+[Affinity Solutions data through Opportunity Insights](https://github.com/OpportunityInsights/EconomicTracker/tree/f624a1d3eb7a0a30a12e07b0d8b12922ca352438) provide residence-based spending indexes. The city-level monthly files contain discretionary categories; the county files contain total spending only. The [dictionary](https://github.com/OpportunityInsights/EconomicTracker/blob/f624a1d3eb7a0a30a12e07b0d8b12922ca352438/docs/oi_tracker_data_dictionary.md) and [processing documentation](https://github.com/OpportunityInsights/EconomicTracker/blob/f624a1d3eb7a0a30a12e07b0d8b12922ca352438/docs/oi_tracker_data_documentation.md) explain indexing, geography, masking, and provider changes. The [reuse instructions](https://github.com/OpportunityInsights/EconomicTracker/blob/f624a1d3eb7a0a30a12e07b0d8b12922ca352438/README.md) require provider attribution and links to the tracker and accompanying paper.
+
+The [frozen inputs and complete code](../../03_Data_and_Code/Data_Centers_and_Household_Spending/README.md) include checksums and preserve every specified comparison. Underlying household transactions and bills remain unavailable to this analysis.
+
+## Institutional Timeline
+
+| Primary Record | Evidence and Scope |
+| --- | --- |
+| [City utility presentation, July 9, 2024](https://www.memphistn.gov/wp-content/uploads/2024/07/xAI-water-and-electric-7-9-24-final.pdf) | Utility availability discussions began in March 2024; requested power still required approvals |
+| [Supplier announcement, October 28, 2024](https://nvidianews.nvidia.com/news/spectrum-x-ethernet-networking-xai-colossus) | Confirms an operational 100,000-GPU cluster by that date; does not establish the exact first-operation date |
+| [Utility update, May 5, 2025](https://www.mlgw.com/images/content/files/pdf/new/5-5-25%20xAI%20Update.pdf) | Reports 150 MW grid service, specified upgrades funded by xAI, and payment of the prevailing industrial rate |
+| [Utility budget announcement, October 4, 2023](https://www.mlgw.com/news/news_fy24budget) | Proposes a multi-year rate increase before the project's arrival, including reliability and grid investments |
+| [Utility annual report for 2024, note 15](https://www.mlgw.com/images/content/files/pdf/about_pdf/2024AR.pdf) | Records the local multi-year rate action and the October 2024 TVA wholesale increase |
+
+These records permit a chronological assessment. They do not establish every eventual generation, capacity, environmental, or household cost. A contemporaneous utility statement is evidence to assess against accounts, contracts, rate orders, and household experience.
+
+## Methods and Interpretation
+
+- [(Abadie, 2021)](https://economics.mit.edu/sites/default/files/publications/jel.20191450.pdf) explains synthetic-control feasibility, comparison suitability, and diagnostic checks. The case uses an explicitly specified regularized comparison, with held-out pre-period prediction and donor omissions.
+- [(Simonsohn et al., 2020)](https://www.nature.com/articles/s41562-020-0912-z) motivates disclosure of specification dependence. The case preserves the full grid; its descriptive display and geographic ranks are not a reproduction of the paper's joint inferential procedure.
+- [(Meeks et al., 2026)](https://ceepr.mit.edu/workingpaper/who-pays-for-growth-evidence-from-datacenters-and-the-grid/) studies utility rate incidence and institutional heterogeneity. Its facility inventory uses a commercial source. It is related evidence, not a public-data replication performed by this case, and its utility outcome differs from household discretionary spending.
+- [(Scanlon, 1998)](https://www.hup.harvard.edu/books/9780674004238) supplies the framework for objections to misleading public assurances and proportionate inquiry into personal burdens. The application does not attribute a statistical rule to the philosophical source.
+
+## Contrast with the Existing Price Case
+
+The course's [paper companion](../41_Statistical_Claims_and_Decisions/PAPER_COMPANION.md), [power discussion](../41_Statistical_Claims_and_Decisions/HBS_REVIEW.md), and [HBS coverage](https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple) identify the earlier estimand and the overextended subgroup reassurance. The third case applies the same standard to an apparently adverse spending result. Its ontological criticism concerns substituting a convenient observable for household burden, affordability, and agency. It does not claim that transparency alone validates a causal counterfactual.
 
 ---
 

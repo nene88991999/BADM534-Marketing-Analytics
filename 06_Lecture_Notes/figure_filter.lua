@@ -15,7 +15,7 @@ function Para(el)
   end
 end
 function Header(el)
-  local prefix = PANDOC_STATE.input_files[1]:match("(M%d+)_") or (PANDOC_STATE.input_files[1]:match('Tobacco_Advertising') and 'C01') or (PANDOC_STATE.input_files[1]:match('Grubhub') and 'C02') or "module"
+  local prefix = PANDOC_STATE.input_files[1]:match("(M%d+)_") or (PANDOC_STATE.input_files[1]:match('Tobacco_Advertising') and 'C01') or (PANDOC_STATE.input_files[1]:match('Grubhub') and 'C02') or (PANDOC_STATE.input_files[1]:match('Data_Centers_and_Household_Budgets') and 'C03') or "module"
   el.identifier = prefix .. "-" .. el.identifier
   -- LaTeX supplies chapter and section numbers; retain explicit IDs in Markdown.
   if el.content[1] and el.content[1].t == 'Str' then

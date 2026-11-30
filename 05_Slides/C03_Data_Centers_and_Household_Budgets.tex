@@ -1,0 +1,563 @@
+\input{theme.tex}
+\title{Marketing Analytics}
+\subtitle{Data Centers and Household Budgets}
+\author{By Nathan Yang}
+\date{}
+\begin{document}
+\begin{frame}\titlepage\end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[anchor=north,inner sep=0pt] at (current page.north) {\includegraphics[width=\paperwidth,height=.81\paperheight,keepaspectratio]{assets/household_electricity_budget.png}};
+\node[anchor=south west,inner sep=0pt,text width=.92\paperwidth,align=left,text=IlliniBlue] at ([xshift=.65cm,yshift=.32cm]current page.south west) {{\fontsize{16}{19}\selectfont\bfseries What Remains in the Household Budget?\par}\vspace{.10cm}{\fontsize{12}{14.5}\selectfont An electricity obligation changes the choices a household can afford.\par}};
+\end{tikzpicture}
+\note{The illustration connects an essential service with purchases and savings that may absorb a higher bill. It depicts a budget mechanism, rather than an observed household or an actual facility. The analysis begins with the people bearing the obligation.}
+\end{frame}
+\begin{frame}{The Decision Facing Residents}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Who finances the additional infrastructure?
+\item Which household choices absorb a higher bill?
+\item What evidence justifies investigation or reassurance?
+\end{slidebullets}
+\vfill
+\note{A resident may face a consequential cost without the ability to change utilities or obtain the underlying allocation records. The decision concerns investigation, explanation, and protection. A county spending comparison can inform that decision while leaving causal attribution unresolved.}
+\end{frame}
+\begin{frame}{Several Margins Can Absorb a Higher Bill}
+\usebeamercolor[fg]{normal text}
+\noindent Within the same household, period, and currency:
+\medskip
+\[
+Y+L=E+N+D+S
+\]
+\medskip
+\noindent Income and borrowing finance electricity, other necessities, discretionary purchases, and saving.
+\note{Y is disposable income, L is net new borrowing, E is electricity expenditure, N is other essentials, D is discretionary expenditure, and S is net saving. Holding the other terms fixed, a one-dollar increase in E displaces one dollar of D. Actual households can instead change borrowing, saving, electricity use, or other necessities. The identity does not estimate their response.}
+\end{frame}
+\begin{frame}{Entry Has Several Paths to Spending}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.67\textheight}
+\input{../06_Lecture_Notes/figures/M09_household_budget_paths.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Aggregate spending combines cost, income, and local economic channels.\par}
+\note{Construction employment can increase spending while electricity obligations burden other households. Post-entry income may mediate part of the total effect. Controlling for it changes the question and does not automatically resolve confounding.}
+\end{frame}
+\begin{frame}{A Unit Price Leaves Incidence Unresolved}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Utility revenue divided by MWh describes an average.
+\item Actual bills also depend on use, tariffs, and fixed charges.
+\item Affordability depends on resources, needs, and alternatives.
+\end{slidebullets}
+\vfill
+\note{A precisely estimated average unit price does not identify how costs are distributed or how households meet them. An affordability claim requires additional evidence and normative premises. The same distinction applies when an average card-spending index is interpreted as a complete account of welfare.}
+\end{frame}
+\begin{frame}{The Public Spending Record}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Affinity Solutions card-spending aggregates.
+\item Transactions assigned to the resident’s ZIP code.
+\item Memphis city-area ID 20 corresponds to Shelby County.
+\end{slidebullets}
+\vfill
+\note{The observation is an area-month index. Purchases by these residents can occur outside the area. The source does not provide individual household bills or a household spending panel. City-area categories support the discretionary comparison; the county file supplies total spending only.
+
+\href{../01_Resources/58_Data_Centers_and_Household_Spending/README.md}{Public data, institutional records, and methods}}
+\end{frame}
+\begin{frame}{Coverage Defines the Comparison}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item 52 areas have observations; Indianapolis is absent.
+\item Exclude Nashville because of shared TVA exposure.
+\item 50 eligible comparison areas remain.
+\end{slidebullets}
+\vfill
+\note{The metadata list 53 city areas, but the frozen spending file contains 52. The analysis requires complete observations for the stated outcomes and dates. These checks establish data coverage. They do not establish that comparison areas lacked data-center activity or electricity-market spillovers.
+
+\href{../03_Data_and_Code/Data_Centers_and_Household_Spending/results/README.md}{Reproducible tables}}
+\end{frame}
+\begin{frame}{Define the Outcomes Before Their Signs}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Primary: arts, entertainment, and recreation.
+\item Complementary: apparel; accommodation and food.
+\item Context: retail, all spending, and grocery.
+\end{slidebullets}
+\vfill
+\note{Apparel includes necessities, while accommodation and food services combines dining and travel. The categories indicate possible budget adjustments but do not define the whole moral importance of a purchase. Nominal seasonally adjusted indexes use January 6–February 2, 2020 as their reference. Adding category indexes would create a meaningless total.}
+\end{frame}
+\begin{frame}{A Project Has Several Dates}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.67\textheight}
+\input{../06_Lecture_Notes/figures/M09_household_project_timeline.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Investment, operation, grid service, and household billing have different dates.\par}
+\note{The operational confirmation comes from a supplier, and the grid-service confirmation comes from the utility. Each public date establishes that the event had occurred by then. The analysis does not treat either as an exact activation date. Colossus is a new facility in a county with earlier data centers.}
+\end{frame}
+\begin{frame}{Fix the Windows Before Comparing Results}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Baseline: January 2022–February 2024.
+\item Primary post-period: November 2024–October 2025.
+\item Sensitivity: three starts and two horizons.
+\end{slidebullets}
+\vfill
+\note{The baseline ends before documented utility discussions. The three post-period starts are July 2024, November 2024, and June 2025, each examined over six and twelve months. These alternatives represent announcement, operational confirmation, and grid-service confirmation. The locally dated plan preceded calculation of the spending contrasts; it is not an external registration.
+
+\href{../03_Data_and_Code/Data_Centers_and_Household_Spending/PROTOCOL.md}{Analysis plan}}
+\end{frame}
+\begin{frame}{Three Comparisons Use the Same Baseline}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Equal weights across fifty areas.
+\item Equal weights across five closest earlier paths.
+\item Nonnegative synthetic weights fitted to earlier paths.
+\end{slidebullets}
+\vfill
+\note{All fitting uses the pre-period. The synthetic comparison fits the three discretionary outcomes together after centering and scaling by Memphis pre-period standard deviations. A fixed penalty of 0.05 times the squared weight norm limits concentration. Each method applies one common weight vector to all outcomes.
+
+\href{https://economics.mit.edu/sites/default/files/publications/jel.20191450.pdf}{Synthetic-control design considerations (Abadie, 2021)}}
+\end{frame}
+\begin{frame}{Fitting a Path Requires a Credible Comparison}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Weights reproduce selected earlier patterns.
+\item Earlier similarity does not certify later comparability.
+\item Exposure histories and local shocks still matter.
+\end{slidebullets}
+\vfill
+\note{The largest synthetic weights are Jacksonville, 22.22\%; Cleveland, 18.70\%; and Minneapolis, 12.68\%. Their influence makes the substantive reasons for inclusion important. A reproducible optimization can solve the numerical problem while leaving the economic comparison poorly justified.}
+\end{frame}
+\begin{frame}{Compare Changes in the Log Index}
+\usebeamercolor[fg]{normal text}
+\noindent Transform the published fractional index with $y=100\log(1+x)$, then calculate:
+\medskip
+\[
+\widehat{\delta}=\overline{(y_T-\sum_j w_jy_j)}_{\rm post}-\overline{(y_T-\sum_j w_jy_j)}_{\rm pre}
+\]
+\medskip
+\noindent The result is a log-point difference in changes for the same outcome.
+\note{The baseline contains 26 months. The post average uses the stated six- or twelve-month horizon. The weights sum to one and are fitted before the exposure window. Subtracting the earlier gap aligns levels; it does not establish the missing path without the project.}
+\end{frame}
+\begin{frame}{An Index Gap Has a Specific Meaning}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Convert log points with $100[\exp(\widehat{\delta}/100)-1]$.
+\item The comparison concerns nominal card spending.
+\item Dollar losses require additional information.
+\end{slidebullets}
+\vfill
+\note{The converted gap is a relative difference against the aligned comparison path. Category dollar weights and household electricity bills are absent. Multiplying the gap by the population would not recover household losses. Inflation, migration, and changing card coverage can affect the index.}
+\end{frame}
+\begin{frame}{Apparel Spending Diverges}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.67\textheight}
+\input{../06_Lecture_Notes/figures/M09_household_apparel_path.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small The negative apparel comparison warrants examination of its timing and stability.\par}
+\note{The picture preserves the earlier and later fluctuations. The six-month window from November 2024 through April 2025 gives the most negative of the specified discretionary comparisons. A visually suggestive difference still needs a credible no-project path and an institutional explanation.}
+\end{frame}
+\begin{frame}{The Largest Negative Discretionary Comparison}
+\usebeamercolor[fg]{normal text}
+\vfill
+\centering
+{\small\begin{tabular}{lr}
+\toprule
+November 2024–April 2025 & Log-Point Change \\
+\midrule
+Shelby County & −4.64 \\
+Aligned synthetic comparison & −1.59 \\
+Difference & −3.06 \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+The difference corresponds to a 3.01\% relative apparel decline.
+\vfill
+\note{Changes are relative to each series’ January 2022–February 2024 baseline mean. This is the minimum among 54 discretionary comparisons. Selecting it after seeing the full set makes it an exploratory finding. It does not estimate a household dollar loss or identify the electricity-cost mechanism.}
+\end{frame}
+\begin{frame}{The Primary Window Gives Mixed Outcomes}
+\usebeamercolor[fg]{normal text}
+\vfill
+\centering
+{\small\begin{tabular}{lr}
+\toprule
+November 2024–October 2025 & Relative Gap \\
+\midrule
+Arts and recreation & +13.80\% \\
+Apparel & −2.54\% \\
+Accommodation and food & +2.93\% \\
+Retail excluding grocery & +1.12\% \\
+All spending & +4.03\% \\
+Grocery & +0.56\% \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+Synthetic comparison; nominal indexes; 26-month baseline.
+\vfill
+\note{The primary recreation outcome rises, as do the broader spending comparisons. These findings rule out describing this exercise as a general observed contraction in discretionary spending. A positive area average also leaves particular household losses unresolved.}
+\end{frame}
+\begin{frame}{Keep the Full Specification Set Visible}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.67\textheight}
+\input{../06_Lecture_Notes/figures/M09_household_specifications.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Six outcomes, three methods, three starts, and two horizons produce 108 comparisons.\par}
+\note{The display describes how results change across specified choices. It does not implement a joint causal test. The method is useful because a selected minimum can look more compelling when the surrounding comparisons disappear.}
+\end{frame}
+\begin{frame}{Five of Fifty-Four Discretionary Comparisons Fall}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item The smallest estimate is an outcome of a search.
+\item Alternative windows and comparisons often increase.
+\item A desired sign supplies no reason to select a design.
+\end{slidebullets}
+\vfill
+\note{The 54 discretionary specifications combine three outcomes with three methods, three starts, and two horizons. The complete grid includes another 54 broader-outcome comparisons. Both the roles of the outcomes and the search procedure remain visible.
+
+\href{https://www.nature.com/articles/s41562-020-0912-z}{Specification analysis (Simonsohn et al., 2020)}}
+\end{frame}
+\begin{frame}{Evaluate a Proposed Public Claim}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Proposed claim: “The project reduced household spending.”
+\item Which population and outcome does this sentence imply?
+\item Which additional premise would make its causal verb valid?
+\end{slidebullets}
+\vfill
+\note{This is a proposed classroom statement for criticism, not the empirical conclusion. It conflates an apparel index, overall household spending, and an effect caused by the project. Rewriting it requires the comparison, period, sensitivity, and scope to remain explicit.}
+\end{frame}
+\begin{frame}{Activity: Decide What the Evidence Justifies}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Work in groups of three or four.
+\item Choose a public statement and a proportionate next action.
+\item Support both with explicit premises.
+\end{slidebullets}
+\vfill
+\note{Minutes 75–80. One person represents a resident, one evaluates the comparison, and one examines the utility record. An additional participant can test objections to the proposed principle. The task is ungraded practice; no assignment requirement follows from this sequence.
+
+\href{../07_Labs/Data_Centers_and_Household_Budgets/README.md}{Activity worksheet}}
+\end{frame}
+\begin{frame}{Activity: Read the Evidence Together}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Apparel: −3.01\% over the selected six months.
+\item Primary recreation: +13.80\% over twelve months.
+\item Omitting Cleveland reverses the apparel sign.
+\end{slidebullets}
+\vfill
+\note{Minutes 80–85. Explain why the three statements can all be true. Identify the population, window, and comparison for each. A useful public sentence preserves the negative signal without allowing it to stand for every outcome or household.}
+\end{frame}
+\begin{frame}{Activity: Reconstruct the Cost Mechanism}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item The local rate plan predates the project.
+\item The utility reports company payment for specified connection works.
+\item Which unobserved cost could still reach households?
+\end{slidebullets}
+\vfill
+\note{Minutes 85–90. Separate the existing local rate plan from later wholesale costs and distinguish the stated connection works from all future system costs. Record the evidence needed to investigate the remaining channel. The available records do not prove comprehensive cost insulation or household pass-through.
+
+\href{../01_Resources/58_Data_Centers_and_Household_Spending/README.md}{Public data, institutional records, and methods}}
+\end{frame}
+\begin{frame}{Activity: State the Strongest Personal Objection}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A resident faces a risk and lacks the underlying records.
+\item An unsupported causal accusation can also impose personal costs.
+\item What feasible principle addresses these objections?
+\end{slidebullets}
+\vfill
+\note{Minutes 90–95. Identify people and the burdens they bear, including workers or residents affected by institutional decisions. Prestige, profit, and a preferred statistical result do not independently settle the justification. Compare a categorical verdict with truthful communication and proportionate inquiry.}
+\end{frame}
+\begin{frame}{Activity: Rewrite the Claim}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item State the apparel comparison and its sensitivity.
+\item Name the missing causal and household evidence.
+\item Explain why further investigation is reasonable.
+\end{slidebullets}
+\vfill
+\note{Minutes 95–100. A supported answer reports a fragile decline in a nominal apparel index around the rollout and requests evidence on bills, allocation, and household adjustments. Groups should explain what finding would change their recommendation. Preserve the distinction between a reason to investigate and a proven causal harm.}
+\end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[anchor=north,inner sep=0pt] at (current page.north) {\includegraphics[width=\paperwidth,height=.81\paperheight,keepaspectratio]{assets/selected_spending_fragment.png}};
+\node[anchor=south west,inner sep=0pt,text width=.92\paperwidth,align=left,text=IlliniBlue] at ([xshift=.65cm,yshift=.32cm]current page.south west) {{\fontsize{16}{19}\selectfont\bfseries A Selected Fragment Changes the Story\par}\vspace{.10cm}{\fontsize{12}{14.5}\selectfont The smallest estimate needs the surrounding comparisons to be understood.\par}};
+\end{tikzpicture}
+\note{Minutes 100–110 provide a break. The conceptual illustration represents selection from a larger record. The isolated tear is not empirical evidence. On return, the same selection rule will be applied to every comparison area.}
+\end{frame}
+\begin{frame}{Test Earlier Forecasting Stability}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Fit through August 2023.
+\item Hold out September 2023–February 2024.
+\item Apparel root mean squared discrepancy: 9.64 log points.
+\end{slidebullets}
+\vfill
+\note{The six held-out months precede documented utility discussions and are excluded from fitting. Their discrepancy is a warning about stability in the missing future path. It is distinct from in-sample fit and from uncertainty caused by selecting a negative post-period result.
+
+\href{../03_Data_and_Code/Data_Centers_and_Household_Spending/results/README.md}{Reproducible tables}}
+\end{frame}
+\begin{frame}{One Comparison Area Reverses the Sign}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.67\textheight}
+\input{../06_Lecture_Notes/figures/M09_household_donor_sensitivity.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small The twelve-month apparel result depends materially on donor composition.\par}
+\note{The Cleveland omission gives +1.89\%, while the Jacksonville omission gives −5.04\%. Both changes are retained. A donor restriction should be justified by exposure, measurement, or comparability before its desired effect on the estimate is considered.}
+\end{frame}
+\begin{frame}{Conditional Stability Depends on Block Length}
+\usebeamercolor[fg]{normal text}
+\vfill
+\centering
+{\small\begin{tabular}{lr}
+\toprule
+Resampled Block & Interval in Log Points \\
+\midrule
+Three months & [−6.28, +0.87] \\
+Six months & [−5.04, −0.12] \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+Apparel, twelve-month window; fitted weights and baseline held fixed.
+\vfill
+\note{The seed is fixed and each calculation uses 5,000 moving-block draws. These intervals describe stability under the stated resampling calculation. They omit location selection, counterfactual error, baseline uncertainty, and weight estimation. Choosing only the interval that excludes zero would conceal consequential temporal assumptions.}
+\end{frame}
+\begin{frame}{Apply the Same Search to Other Areas}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.67\textheight}
+\input{../06_Lecture_Notes/figures/M09_household_search_placebos.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small 44 of 50 placebo minima are equally or more negative than Memphis.\par}
+\note{The result makes the selected negative estimate unexceptional in this diagnostic. No randomization p-value follows: geographic exchangeability and absence of exposure in the comparison areas have not been established. The full placebo grid preserves the search for each area.}
+\end{frame}
+\begin{frame}{Institutional Records Constrain the Story}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Local rate increases were planned before arrival.
+\item Specified transmission and substation works were paid by xAI.
+\item System-wide and future cost incidence require separate evidence.
+\end{slidebullets}
+\vfill
+\note{The October 2023 budget and 2024 annual report identify the earlier local rate plan. The May 2025 utility statement describes specific works funded by xAI and payment of the prevailing industrial rate. These records limit a simple pass-through story while leaving other cost categories open.
+
+\href{../01_Resources/58_Data_Centers_and_Household_Spending/README.md}{Public data, institutional records, and methods}}
+\end{frame}
+\begin{frame}{A Stronger Household Study Needs Linked Evidence}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Actual bills, usage, income, debt, and spending.
+\item Verified service areas and rate-effective dates.
+\item Comparison households with defensible exposure histories.
+\end{slidebullets}
+\vfill
+\note{An anonymized panel could distinguish lower purchases from higher borrowing or reduced saving and identify losses hidden by area averages. Attrition and changing composition belong in the design. Multiple verified projects would allow comparison across institutions and customer groups.}
+\end{frame}
+\begin{frame}{The Earlier Paper Leaves a Material Effect Unresolved}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Four-owner slope: 0.158; standard error: 0.160.
+\item Fixed-normal 95\% interval: [−0.156, 0.472].
+\item Units: dollars per MWh per exposure percentage point.
+\end{slidebullets}
+\vfill
+\note{The earlier paper reports positive overall residential results and an imprecise four-owner subgroup estimate. The interval uses the published coefficient and standard error. Colossus is operated by xAI, outside that four-owner subgroup. The spending case examines a different outcome, operator, and observation unit.
+
+\href{../01_Resources/41_Statistical_Claims_and_Decisions/CLAIM_ASSESSMENT.md}{Reported-table assessment (Rana et al., 2026)}}
+\end{frame}
+\begin{frame}{Nonrejection Supplies No Harm Threshold}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A weak test can leave meaningful increases unresolved.
+\item Inverse power asks which alternatives the design could detect.
+\item Economic harmlessness needs a justified substantive threshold.
+\end{slidebullets}
+\vfill
+\note{The course’s Andrews-based fixed-standard-error calculations assess sensitivity to specified positive alternatives. They retain the published clustering through the reported standard error and do not re-estimate the original design. Neither statistical insignificance nor a small share of historical growth defines an acceptable household burden.
+
+\href{../03_Data_and_Code/Statistical_Inference/README.md}{Inverse-power calculations}}
+\end{frame}
+\begin{frame}{Public Reassurance Extends the Claim}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item The HBS coverage says the four companies’ centers have not raised consumer costs.
+\item The reported subgroup uncertainty leaves increases unresolved.
+\item That categorical reassurance warrants correction.
+\end{slidebullets}
+\vfill
+\note{The HBS article is separately authored coverage. Its categorical subgroup statement is stronger than the statistical evidence. The criticism concerns the published inference and its possible influence on decisions; this case does not establish intent, a realized policy effect, or household losses caused by the coverage.
+
+\href{https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple}{HBS coverage (Kost, 2026)}}
+\end{frame}
+\begin{frame}{Price, Burden, and Agency Are Different Objects}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.67\textheight}
+\input{../06_Lecture_Notes/figures/M09_household_ontology.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Each transition requires additional evidence or a justified premise.\par}
+\note{The first object is an average measured ratio. The later objects include personal circumstances and normative claims. Measurement accuracy at the first stage cannot establish harmlessness at the last. The spending index also remains an aggregate that requires further interpretation.}
+\end{frame}
+\begin{frame}{Ontological Laziness Begins with Substitution}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Convenient measurement can displace the object that matters.
+\item Historical price growth supplies no tolerance for household harm.
+\item People’s needs and authority remain relevant when unmeasured.
+\end{slidebullets}
+\vfill
+\note{The ontologically lazy move lets the available ratio define the household burden under discussion. A narrow price study remains useful for its bounded question. The failure arises when its broader interpretation or public communication uses that object to settle affordability or agency without the necessary premises. The same criticism applies to treating a county spending index as sufficient evidence of household welfare.}
+\end{frame}
+\begin{frame}{A Household Outcome the Authors Could Have Examined}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Public spending data offer a feasible additional question.
+\item The selected six-month window lies within 2020–2025.
+\item The counterexample concerns the sufficiency of the outcome.
+\end{slidebullets}
+\vfill
+\note{The earlier study does not examine this household-spending outcome. Including it could have made the distance between unit prices and household adjustments explicit. The frozen vintage is November 28, 2026, so these exact estimates use a later release. The analysis does not establish that the authors saw and withheld the result, and the xAI case does not refute the separate four-owner coefficient.}
+\end{frame}
+\begin{frame}{Empirical and Moral Premises Support Action}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.67\textheight}
+\input{../06_Lecture_Notes/figures/M09_household_reasons_and_action.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small A fragile signal can support inquiry while limiting the causal claim.\par}
+\note{Contractualist reasoning asks whether principles can be justified to the people bearing their burdens. A resident can object to categorical reassurance under unresolved risk, and a person affected by an unsupported accusation can also object. A truthful statement and proportionate investigation offer a feasible alternative.}
+\end{frame}
+\begin{frame}{Choose a Maxim Others Could Reasonably Accept}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item State what is known and what remains consequentially uncertain.
+\item Seek the evidence needed by those exposed to serious burdens.
+\item Revise the recommendation when its premises change.
+\end{slidebullets}
+\vfill
+\note{The maxim concerns the analyst’s conduct under uncertainty. Applying Scanlon’s framework requires comparing the personal objections to available principles. It does not derive a particular econometric test or numerical threshold from contractualism. Prestige and a preferred result are insufficient reasons to disregard those objections.
+
+\href{https://www.hup.harvard.edu/books/9780674004238}{Contractualist reasoning (Scanlon, 1998, chapter 5)}}
+\end{frame}
+\begin{frame}{Match the Action to the Evidentiary Burden}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Requesting records can precede causal identification.
+\item Safeguards should address plausible mechanisms and burdens.
+\item Public accusations require support for their asserted facts.
+\end{slidebullets}
+\vfill
+\note{A single evidentiary threshold need not govern every decision. Inquiry, disclosure, temporary protection, and a finding of liability impose different burdens and require different justifications. The case develops a moral argument for investigation; it does not state a jurisdiction-specific legal standard.}
+\end{frame}
+\begin{frame}{Reproduce and Challenge the Comparison}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Run the pinned public inputs and complete Python.
+\item Verify units, joins, timing, and the independent calculations.
+\item Explain a design change before inspecting its desired sign.
+\end{slidebullets}
+\vfill
+\note{The package includes the source CSV files, checksums, protocol, full 108-estimate grid, placebo calculations, and tests. The ordinary analysis runs offline. Complete Python appears in the detailed notes. Students can inspect or extend the analysis without transmitting data to an AI service.
+
+\href{../03_Data_and_Code/Data_Centers_and_Household_Spending/README.md}{Data and code}}
+\end{frame}
+\begin{frame}{Identify Evidence That Would Change the Judgment}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Household bills and documented cost allocation.
+\item A stable comparison with defensible exposure histories.
+\item Accounts of borrowing, deferred purchases, or service loss.
+\end{slidebullets}
+\vfill
+\note{Quantitative and qualitative evidence can jointly test the proposed mechanism. Interviews should use transparent selection, preserve contrary accounts, and link excerpts to their context. A higher aggregate spending index would not settle those individual experiences, just as one negative category does not establish the mechanism.}
+\end{frame}
+\begin{frame}{The Supported Finding and the Responsibility}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item A fragile apparel decline merits examination.
+\item The current comparison establishes neither causal harm nor harmlessness.
+\item An accountable analysis justifies its outcome, claim, and action.
+\end{slidebullets}
+\vfill
+\note{The scientific contribution is an inspectable investigation of a household outcome absent from the earlier study. Its ethical contribution is a principle of giving affected people an honest account of the evidence and feasible inquiry. This is the sense in which the case provides an exemplar: a workflow that can revise its conclusion rather than depend on producing one preferred sign.}
+\end{frame}
+\end{document}

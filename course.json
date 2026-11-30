@@ -188,6 +188,12 @@
       "path": "07_Labs/Virtual_Twins/README.md",
       "status": "available as public optional ungraded practice",
       "graded": false
+    },
+    {
+      "id": "household-budgets",
+      "path": "07_Labs/Data_Centers_and_Household_Budgets/README.md",
+      "status": "available as public optional ungraded practice",
+      "graded": false
     }
   ],
   "module_map": "COURSE_MAP.md",
@@ -560,7 +566,17 @@
     "03_Data_and_Code/Virtual_Twins/VERIFICATION.md",
     "03_Data_and_Code/Virtual_Twins/results/README.md",
     "01_Resources/29_Synthetic_Consumer_Research/FUNCTIONAL_SELVES.md",
-    "07_Labs/Virtual_Twins/README.md"
+    "07_Labs/Virtual_Twins/README.md",
+    "03_Data_and_Code/Data_Centers_and_Household_Spending/README.md",
+    "03_Data_and_Code/Data_Centers_and_Household_Spending/AGENTS.md",
+    "03_Data_and_Code/Data_Centers_and_Household_Spending/PROTOCOL.md",
+    "03_Data_and_Code/Data_Centers_and_Household_Spending/DATA_DICTIONARY.md",
+    "03_Data_and_Code/Data_Centers_and_Household_Spending/VERIFICATION.md",
+    "03_Data_and_Code/Data_Centers_and_Household_Spending/results/README.md",
+    "06_Lecture_Notes/cases/Data_Centers_and_Household_Budgets.md",
+    "05_Slides/C03_Data_Centers_and_Household_Budgets.md",
+    "07_Labs/Data_Centers_and_Household_Budgets/README.md",
+    "01_Resources/58_Data_Centers_and_Household_Spending/README.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -613,8 +629,8 @@
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
-    "figures_count": 193,
-    "pages": 808,
+    "figures_count": 201,
+    "pages": 830,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -649,7 +665,7 @@
     "bad_control_examples": "03_Data_and_Code/Bad_Controls/README.md",
     "data_production_examples": "03_Data_and_Code/Data_Production/README.md",
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
-    "python_source_blocks": 157,
+    "python_source_blocks": 159,
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 293,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
@@ -658,7 +674,8 @@
     "identification_and_protection": "03_Data_and_Code/Identification_and_Protection/README.md",
     "tobacco_case": "06_Lecture_Notes/Tobacco_Advertising_Case.pdf",
     "grubhub_case": "06_Lecture_Notes/Grubhub_Case.pdf",
-    "virtual_twins": "03_Data_and_Code/Virtual_Twins/README.md"
+    "virtual_twins": "03_Data_and_Code/Virtual_Twins/README.md",
+    "household_budget_case": "06_Lecture_Notes/Data_Centers_and_Household_Budgets_Case.pdf"
   },
   "datasets": [
     {
@@ -775,6 +792,20 @@
         "M8",
         "M9"
       ]
+    },
+    {
+      "id": "household-spending",
+      "index": "03_Data_and_Code/Data_Centers_and_Household_Spending/README.md",
+      "manifest": "03_Data_and_Code/Data_Centers_and_Household_Spending/source_manifest.json",
+      "data_type": "Actual public nominal residence-based card-spending aggregates; descriptive comparisons with unresolved causal attribution",
+      "modules": [
+        "M1",
+        "M2",
+        "M3",
+        "M6",
+        "M7",
+        "M9"
+      ]
     }
   ],
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
@@ -798,7 +829,7 @@
     "midpoint_activity_minutes": 25,
     "midpoint_activity_start_minute": 75,
     "activity_index": "05_Slides/activities/README.md",
-    "artwork_count": 35,
+    "artwork_count": 37,
     "new_conceptual_figures": 31,
     "conceptual_figure_index": "05_Slides/figures/README.md",
     "additional_case_decks": [
@@ -815,12 +846,19 @@
         "slides": 45,
         "minutes": 170,
         "scheduled_meeting": false
+      },
+      {
+        "id": "C03",
+        "pdf": "05_Slides/C03_Data_Centers_and_Household_Budgets.pdf",
+        "slides": 45,
+        "minutes": 170,
+        "scheduled_meeting": false
       }
     ],
     "scheduled_session_artwork_count": 30,
-    "case_artwork_count": 5,
-    "artwork_captioned_slides": 35,
-    "artwork_updated_on": "2026-11-29"
+    "case_artwork_count": 7,
+    "artwork_captioned_slides": 37,
+    "artwork_updated_on": "2026-11-30"
   },
   "term": "Spring 2027",
   "instructor_email": "ncyang@illinois.edu",
@@ -909,7 +947,7 @@
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 251,
+    "pages": 273,
     "figures_count": 41,
     "updated_on": "2026-11-30",
     "glossary": "06_Lecture_Notes/Glossary.md",
@@ -2237,5 +2275,28 @@
     "diagnostic_prompts": 27,
     "software_tests": 14,
     "figures": 5
+  },
+  "household_budgets": {
+    "status": "available",
+    "index": "03_Data_and_Code/Data_Centers_and_Household_Spending/README.md",
+    "source_manifest": "03_Data_and_Code/Data_Centers_and_Household_Spending/source_manifest.json",
+    "protocol": "03_Data_and_Code/Data_Centers_and_Household_Spending/PROTOCOL.md",
+    "verification": "03_Data_and_Code/Data_Centers_and_Household_Spending/VERIFICATION.md",
+    "notes": "06_Lecture_Notes/cases/Data_Centers_and_Household_Budgets.md",
+    "notes_pdf": "06_Lecture_Notes/Data_Centers_and_Household_Budgets_Case.pdf",
+    "slides": "05_Slides/C03_Data_Centers_and_Household_Budgets.pdf",
+    "slide_companion": "05_Slides/C03_Data_Centers_and_Household_Budgets.md",
+    "activity": "07_Labs/Data_Centers_and_Household_Budgets/README.md",
+    "resources": "01_Resources/58_Data_Centers_and_Household_Spending/README.md",
+    "source_commit": "f624a1d3eb7a0a30a12e07b0d8b12922ca352438",
+    "source_vintage": "2026-11-28",
+    "specifications": 108,
+    "discretionary_specifications": 54,
+    "causal_attribution_established": false,
+    "case_id": "C03",
+    "additional_calendar_meeting": false,
+    "notes_pages": 22,
+    "figures": 8,
+    "verified_on": "2026-11-30"
   }
 }
