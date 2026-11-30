@@ -15,7 +15,7 @@ function Para(el)
   end
 end
 function Header(el)
-  local prefix = PANDOC_STATE.input_files[1]:match("(M%d+)_") or (PANDOC_STATE.input_files[1]:match('Tobacco_Advertising') and 'C01') or (PANDOC_STATE.input_files[1]:match('Grubhub') and 'C02') or "module"
+  local prefix = PANDOC_STATE.input_files[1]:match("(M%d+)_") or (PANDOC_STATE.input_files[1]:match('Tobacco_Advertising') and 'C01') or (PANDOC_STATE.input_files[1]:match('Grubhub') and 'C02') or (PANDOC_STATE.input_files[1]:match('Utility_Calls_and_Household_Costs') and 'C03') or "module"
   el.identifier = prefix .. "-" .. el.identifier
   -- LaTeX supplies chapter and section numbers; retain explicit IDs in Markdown.
   if el.content[1] and el.content[1].t == 'Str' then
@@ -29,7 +29,7 @@ function Header(el)
     return {pandoc.RawBlock('latex','\\Needspace{8\\baselineskip}'), el,
             pandoc.RawBlock('latex','\\noindent')}
   end
-  if prefix == 'C02' and el.level == 3 then
+  if (prefix == 'C02' and el.level == 3) or (prefix == 'C03' and (el.level == 2 or el.level == 3)) then
     return {pandoc.RawBlock('latex','\\Needspace{12\\baselineskip}'), el,
             pandoc.RawBlock('latex','\\noindent')}
   end

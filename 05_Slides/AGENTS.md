@@ -41,3 +41,7 @@ Use “assessment” for data-quality and evidence checks, and “evaluation” 
 ## Grubhub Alternative Sequence
 
 Edit `source/grubhub_case.json` and run `build_grubhub_case.py` for the 45-slide, 170-minute Grubhub case. Preserve the midpoint activity on slides 22–26, historical procedural status, current observations favorable to the platform, and explicit synthetic labels.
+
+## Utility-Call Alternative Sequence
+
+Edit `source/utility_case.json` and run `build_utility_case.py`. Preserve 45 slides, 170 minutes, the activity on slides 22–26, and the ten-minute break. Query coverage is evaluated on three known positive excerpts within the selected corpus; precision and population recall remain unestimated. The C03 sequence adds no meeting.

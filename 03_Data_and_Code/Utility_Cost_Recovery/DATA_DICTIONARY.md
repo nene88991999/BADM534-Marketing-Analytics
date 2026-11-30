@@ -22,3 +22,9 @@
 - `results/summary.json`: counts of selected documents, calls, source families, claims, stages, and directions. Denominators describe this teaching set only.
 
 The one missing machine-retrieved accounting source is separately source-checked through the web reader. It can support a documented qualitative annotation, but it is excluded from computed text counts.
+
+## Standalone Case Fields
+
+`data/case_retrieval_snapshot.json` contains one row per available document and retrieval rule. `candidate_windows` counts overlapping three-sentence windows. `known_excerpts` counts the preselected positive excerpt targets for that source; `known_excerpts_found` counts targets included in any selected window. `source_sha256` identifies the frozen source bytes. The two rules are defined in `case_study.py`; their names encode retrieval rules rather than judgments of consumer harm.
+
+`results/case/normalized_terms.csv` uses `words` as the denominator and reports `matches_per_1000_words`. Missing extracted sources have null denominators and counts. `source_matrix.csv` summarizes authored annotations by document; its zero household-record count describes this released dataset, not the world. Institutional references outside `sources.json` are not included in corpus counts.

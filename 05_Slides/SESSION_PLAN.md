@@ -153,3 +153,7 @@ The [45-slide historical case](C01_Tobacco_Advertising.md) supplies an alternati
 ## Virtual Twins Across the Meetings
 
 Session 5 connects representations to product decisions; Session 11 checks component interventions and controls; Session 12 develops the experiment and its 25-minute midpoint discussion; Session 14 examines the authority to represent. [Complete inputs and code](../03_Data_and_Code/Virtual_Twins/README.md) support independent reproduction. The decks retain 45 slides and 170 minutes per meeting.
+
+## Utility Calls and Household Costs
+
+[C03](C03_Utility_Calls_and_Household_Costs.md) is a 170-minute alternative sequence for M5, M6, and M9, with 45 slides and a 25-minute investigation at minutes 75–100. It deepens the utility evidence in Sessions 7 and 14 without changing the 15-meeting calendar. Students trace claims through recovery, allocation, approval, and household payment, then defend a proportionate inquiry.

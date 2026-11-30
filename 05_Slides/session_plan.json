@@ -1628,6 +1628,22 @@
       ],
       "source": "source/grubhub_case.json",
       "calendar_meeting": false
+    },
+    {
+      "id": "C03",
+      "title": "Utility Calls, Infrastructure Costs, and Household Bills",
+      "minutes": 170,
+      "slides": 45,
+      "activity_minutes": [
+        75,
+        100
+      ],
+      "break_minutes": [
+        100,
+        110
+      ],
+      "source": "source/utility_case.json",
+      "calendar_meeting": false
     }
   ]
 }

@@ -1,0 +1,16 @@
+\begin{tikzpicture}
+
+\node[box,text width=2.4cm] (e) at (0,0) {Evergy};
+\node[box,text width=2.4cm] (c) at (3.2,0) {CenterPoint};
+\node[box,text width=2.4cm] (s) at (6.4,0) {Southern};
+\node[box,text width=2.4cm] (p) at (9.6,0) {PSEG};
+\node[box,text width=2.4cm] (e1) at (0,-1.3) {Call + request};
+\node[box,text width=2.4cm] (c1) at (3.2,-1.3) {Call};
+\node[box,text width=2.4cm] (s1) at (6.4,-1.3) {Accounting policy};
+\node[box,text width=2.4cm] (p1) at (9.6,-1.3) {Call};
+\foreach \x in {e,c,s,p}{\draw[edge] (\x)--(\x1);}
+\node[orangebox,text width=2.8cm] (n) at (9.6,-3.2) {NJBPU\\Auction announcement};
+\draw[accent,<->] (p1)-- node[right,font=\footnotesize] {same event} (n);
+\node[align=left,text width=7cm] at (3,-3.2) {Five issuer families; six documents.\\Repeated sources are dependent evidence.};
+
+\end{tikzpicture}

@@ -1,0 +1,82 @@
+[
+  {
+    "source_id": "EVRG_CALL",
+    "rule": "recovery_and_bill",
+    "candidate_windows": 28,
+    "known_excerpts": 1,
+    "known_excerpts_found": 0,
+    "source_sha256": "9445c907e5ab6edab0281d1bff65bd11b5a5232ff3ede14b8a696d786b2929df"
+  },
+  {
+    "source_id": "EVRG_CALL",
+    "rule": "institutional_context",
+    "candidate_windows": 99,
+    "known_excerpts": 1,
+    "known_excerpts_found": 1,
+    "source_sha256": "9445c907e5ab6edab0281d1bff65bd11b5a5232ff3ede14b8a696d786b2929df"
+  },
+  {
+    "source_id": "CNP_CALL",
+    "rule": "recovery_and_bill",
+    "candidate_windows": 20,
+    "known_excerpts": 1,
+    "known_excerpts_found": 0,
+    "source_sha256": "f11b370a543594d348b82618353158dc692f3dc533ba319af1fb308193ae0cac"
+  },
+  {
+    "source_id": "CNP_CALL",
+    "rule": "institutional_context",
+    "candidate_windows": 51,
+    "known_excerpts": 1,
+    "known_excerpts_found": 0,
+    "source_sha256": "f11b370a543594d348b82618353158dc692f3dc533ba319af1fb308193ae0cac"
+  },
+  {
+    "source_id": "EVRG_REQUEST",
+    "rule": "recovery_and_bill",
+    "candidate_windows": 5,
+    "known_excerpts": 0,
+    "known_excerpts_found": 0,
+    "source_sha256": "c434ca650c23656e6c85d1e27f536a5f7f8aac6a1fad633444984a0cc6690fd2"
+  },
+  {
+    "source_id": "EVRG_REQUEST",
+    "rule": "institutional_context",
+    "candidate_windows": 11,
+    "known_excerpts": 0,
+    "known_excerpts_found": 0,
+    "source_sha256": "c434ca650c23656e6c85d1e27f536a5f7f8aac6a1fad633444984a0cc6690fd2"
+  },
+  {
+    "source_id": "NJBPU",
+    "rule": "recovery_and_bill",
+    "candidate_windows": 0,
+    "known_excerpts": 0,
+    "known_excerpts_found": 0,
+    "source_sha256": "eb6daaeafbf5f2254a9b10270610d909e2bec920b5f4190bddc49cabc6c44600"
+  },
+  {
+    "source_id": "NJBPU",
+    "rule": "institutional_context",
+    "candidate_windows": 19,
+    "known_excerpts": 0,
+    "known_excerpts_found": 0,
+    "source_sha256": "eb6daaeafbf5f2254a9b10270610d909e2bec920b5f4190bddc49cabc6c44600"
+  },
+  {
+    "source_id": "PSEG_CALL",
+    "rule": "recovery_and_bill",
+    "candidate_windows": 13,
+    "known_excerpts": 1,
+    "known_excerpts_found": 0,
+    "source_sha256": "25545af83c28fcc0f5e3a487db3b673892e113ca715425805883bb32d4da35e9"
+  },
+  {
+    "source_id": "PSEG_CALL",
+    "rule": "institutional_context",
+    "candidate_windows": 47,
+    "known_excerpts": 1,
+    "known_excerpts_found": 1,
+    "source_sha256": "25545af83c28fcc0f5e3a487db3b673892e113ca715425805883bb32d4da35e9"
+  }
+]

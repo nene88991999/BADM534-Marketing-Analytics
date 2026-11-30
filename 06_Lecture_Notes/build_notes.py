@@ -111,6 +111,7 @@ def main():
     cases = [
         ('Tobacco_Advertising', 'Tobacco Advertising and Consumer Agency', 'C01', 'C', 'November 29, 2026'),
         ('Grubhub', 'Grubhub: Fees, Exit, and Consumer Agency', 'C02', 'G', 'November 29, 2026'),
+        ('Utility_Calls_and_Household_Costs', 'Utility Calls, Infrastructure Costs, and Household Bills', 'C03', 'U', 'November 30, 2026'),
     ]
     for stem, title, prefix, figure_prefix, case_date in cases:
         case = ROOT/'cases'/f'{stem}.md'

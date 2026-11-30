@@ -66,3 +66,7 @@ The [Grubhub sequence](../05_Slides/C02_Grubhub.md) supplies an alternative 170-
 ## Virtual Twins and Continuing Customer Goals
 
 Session 5 connects virtual records to product decisions. Session 11 examines component interventions and basic-task controls. Session 12 uses a 25-minute midpoint exercise on retaining or erasing a customer's commitment, followed by reconstruction and migration comparisons. Session 14 distinguishes representation from authorization and possible artificial moral consideration. [Complete code and recorded outputs](../03_Data_and_Code/Virtual_Twins/README.md) support independent reproduction. All four meetings retain 45 slides and 170 minutes.
+
+## Utility-Call Case Option
+
+The [utility-call sequence](../05_Slides/C03_Utility_Calls_and_Household_Costs.md) provides an alternative 170-minute treatment of M5, M6, and M9. Its midpoint activity traces cost recovery through customer allocation and regulatory evidence. It adds no meeting or graded requirement to the released calendar.

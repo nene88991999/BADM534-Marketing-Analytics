@@ -1,0 +1,86 @@
+{
+  "verified_on": "2026-11-30",
+  "offline_analysis_executed": true,
+  "frozen_local_corpus_recomputed": true,
+  "cached_source_hashes_verified": 5,
+  "verbatim_excerpts_verified": 3,
+  "independent_tests_passed": 12,
+  "matching_python_blocks": 158,
+  "case_notes_pages": 17,
+  "case_slides": 45,
+  "case_minutes": 170,
+  "activity_minutes": [
+    75,
+    100
+  ],
+  "activity_slides": [
+    22,
+    26
+  ],
+  "tikz_figures": 8,
+  "original_illustrations": 2,
+  "rendered_visual_review": {
+    "all_case_note_pages": 17,
+    "all_case_slides": 45,
+    "full_notes_changed_and_neighbor_pages": [
+      12,
+      13,
+      14,
+      15,
+      783,
+      784,
+      785,
+      786,
+      787,
+      788,
+      789,
+      790,
+      791,
+      792,
+      793,
+      794,
+      795,
+      796,
+      797,
+      798,
+      799
+    ],
+    "dialectics_changed_and_neighbor_pages": [
+      4,
+      5,
+      6,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242
+    ],
+    "issues_resolved": [
+      "Diagram spacing",
+      "Bar chart margins",
+      "Heading and excerpt pagination"
+    ]
+  },
+  "new_pdf_overfull_warnings": 0,
+  "full_transcripts_published": false,
+  "independent_human_coders": 0,
+  "causal_effect_estimates": 0,
+  "artifact_sha256": {
+    "06_Lecture_Notes/Utility_Calls_and_Household_Costs_Case.pdf": "2c6d904898edbf951f1447826a9d6eed5cbcdd17972256d56d01e74936447679",
+    "05_Slides/C03_Utility_Calls_and_Household_Costs.pdf": "498268988ef87813635bb431f9eef4d63c851d2f4f9f7c057303c18536311a52",
+    "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": "8f6e44d6119a2678219d30b5084720d2353f0fc824fd5009371cf58a84a6fbff",
+    "06_Lecture_Notes/Marketing_Dialectics.pdf": "9d54c1ca385da56d4f7f00ed222e731537a295fb99f88d6676850baa59ccac0b"
+  }
+}

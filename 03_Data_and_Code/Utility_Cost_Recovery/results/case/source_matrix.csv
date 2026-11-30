@@ -1,0 +1,7 @@
+source_id,issuer,date,claims,stages,increase_claims,offset_claims,realized_household_bill_records,data_center_causal_share_estimated
+EVRG_CALL,Evergy,2026-02-19,2,forecast,1,1,0,False
+CNP_CALL,CenterPoint Energy,2026-07-28,2,proposal; request,1,1,0,False
+EVRG_REQUEST,Evergy,2026-11-03,2,forecast; request,1,1,0,False
+SO_10K,Southern Company,2026-02-19,1,accounting_mechanism,0,0,0,False
+NJBPU,New Jersey Board of Public Utilities,2025-02-12,2,approved_price_illustration; regulator_explanation,1,0,0,False
+PSEG_CALL,PSEG,2025-02-25,1,forecast,1,0,0,False

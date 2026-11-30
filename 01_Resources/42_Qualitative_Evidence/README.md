@@ -17,3 +17,15 @@ A household advocate needs to assess an assurance about electricity affordabilit
 The references and relevant methodological passages were checked on November 26, 2026. The Hsieh–Shannon directed-analysis discussion, SRQR table, Gale framework stages, and O'Connor–Joffe methodological discussion support the practices specified above. Braun–Clarke's publisher and repository records support the distinction between approaches. Full-text access varies; a university-hosted copy does not by itself grant republication rights. The course publishes original explanations and source links.
 
 The utility example's [source register](../../03_Data_and_Code/Utility_Cost_Recovery/sources.json) records issuer, date, document type, retrieval URL, original issuer URL where different, and rights. Its [codebook](../../03_Data_and_Code/Utility_Cost_Recovery/CODEBOOK.md) contains the applied procedure. The selected sources provide a teaching comparison, with no claim of saturation or representative coverage.
+
+## Institutional Readings for the Standalone Case
+
+The [standalone case](../../06_Lecture_Notes/cases/Utility_Calls_and_Household_Costs.md) connects the calls to three additional institutional references. These readings supply context and are outside the six-document retrieval denominator.
+
+| Source | Locator and Role | Consequential Scope |
+| --- | --- | --- |
+| (NARUC, 1992), [Electric Utility Cost Allocation Manual](https://efis.psc.mo.gov/Document/Display/81168) | Printed pp. 13, 26–30, 83 in the commission-hosted excerpt | Cost pools, functional classification, class allocation, and rate design require separate records. |
+| (JLARC, 2024), [Data Centers in Virginia](https://jlarc.virginia.gov/pdfs/reports/Rpt598.pdf) | Summary pp. v–vi; chapter 4 | Appropriate current allocation can coexist with projected future cost increases. Its prospective scenarios are not realized household outcomes. |
+| (PJM, 2025), [March 24 FERC filing](https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2025/20250324-el25-49-000.pdf) | pp. 7–8; docket EL25-49-000 | Local and regional transmission obligations complicate geographic controls. This is a party filing, not an order deciding every disputed charge. |
+
+Primary-source URLs, dates, document identities, and the relevant mechanisms were rechecked on November 30, 2026. The public adaptation retains source links and original explanations. [HBS coverage](https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple) is treated as a distinct communication object: its broad opening reassurance is compared with its own later qualifications and the institutional evidence. No inference about authors' motives follows from this comparison.

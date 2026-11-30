@@ -35,3 +35,18 @@ The reviewed electricity paper itself allows cost recovery and reports positive 
 ## Provenance and Rights
 
 The instructor's existing analysis supplied research leads. The public adaptation uses independently checked third-party disclosures and original code and paraphrases; private notes and manuscripts are excluded. [sources.json](sources.json) identifies the primary documents and retrieval renditions. Full transcripts and lengthy extracts remain local because no redistribution permission was established. Public outputs contain metadata, counts, short original paraphrases, citations, and three brief [verbatim excerpts](data/excerpts.json) reproduced in boxes in M5. The [manifest](manifest.json) records hashes and the [verification record](VERIFICATION.md) distinguishes executed work from proposed qualitative checks.
+
+## Standalone Case: Calls, Infrastructure, and Bills
+
+[Detailed notes](../../06_Lecture_Notes/cases/Utility_Calls_and_Household_Costs.md) | [Notes PDF](../../06_Lecture_Notes/Utility_Calls_and_Household_Costs_Case.pdf) | [45-slide sequence](../../05_Slides/C03_Utility_Calls_and_Household_Costs.md) | [Activity](../../07_Labs/Qualitative_Evidence/CASE_STUDY.md)
+
+The 170-minute alternative sequence develops institutional context, passage retrieval, directed coding, source triangulation, public claims, and a Scanlonian argument for proportionate inquiry. It preserves the six-document selection and ten annotations. Additional institutional readings in the resource guide are contextual references, outside the retrieval denominators.
+
+```sh
+python3 case_study.py
+python3 case_study.py --local-corpus
+```
+
+The first command reproduces the [case tables](results/case/README.md) offline from the frozen metadata. The second additionally requires the existing frozen local documents; it checks their hashes and extracted counts and reruns passage selection without network requests. If a newly retrieved source differs, the verification stops for review. `data/case_retrieval_snapshot.json` records the executed passage assessment with counts and source hashes. It contains no full transcript passages.
+
+The narrow rule finds zero of three known excerpts in 66 overlapping windows; the broader institutional rule finds two in 227 windows. The known targets are a partial positive benchmark, and the broader rule was designed using the selected examples. These are coverage diagnostics, with no estimated retrieval precision or generalization performance.

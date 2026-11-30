@@ -118,3 +118,7 @@ The [complete case](03_Data_and_Code/Tobacco_Advertising/README.md) carries arch
 ## Grubhub: Fees, Exit, and Consumer Agency
 
 The [worked case](03_Data_and_Code/Grubhub/README.md) spans M1–M9 through observed prices, source interpretation, descriptive regression, clusters, text retrieval, and separate synthetic choice, retention, experiment, prediction, and adaptive-policy calculations. The [method map](03_Data_and_Code/Grubhub/METHOD_MAP.md) states the supported question for each module. [Notes](06_Lecture_Notes/cases/Grubhub.md) and a [45-slide alternative session](05_Slides/C02_Grubhub.md) connect the calculations to informed choice and reasonable rejection.
+
+## Utility Calls and Household Costs
+
+The [standalone qualitative case](06_Lecture_Notes/cases/Utility_Calls_and_Household_Costs.md) develops text retrieval and directed coding in M5, exposure and timing in M6, and proportionate inquiry in M9. The [source-linked Python example](03_Data_and_Code/Utility_Cost_Recovery/README.md) preserves forecasts, requests, approvals, offsets, and household payments as distinct evidence objects. [C03](05_Slides/C03_Utility_Calls_and_Household_Costs.md) is a 45-slide alternative sequence with a 25-minute [activity](07_Labs/Qualitative_Evidence/CASE_STUDY.md); it adds no calendar meeting.

@@ -3,6 +3,7 @@ import unittest
 from decimal import Decimal
 from collect import VisibleText, extract, candidates
 from analyze import load_inputs, coverage, comparison_matrix, bill_calculations
+from case_study import passage_rows, normalized_terms, source_matrix
 
 
 class EvidenceChecks(unittest.TestCase):
@@ -61,6 +62,34 @@ class EvidenceChecks(unittest.TestCase):
         self.assertEqual(Decimal(nj['annualized_change_usd']), Decimal('322.44'))
         self.assertEqual(Decimal(ev['annualized_change_usd']), Decimal('207'))
         self.assertIsNone(ev['percent_change'])
+
+    def test_institutional_query_finds_supply_without_recovery_word(self):
+        text = ['The capacity auction will raise residential bills.']
+        self.assertEqual(passage_rows(text, 'recovery_and_bill'), [])
+        self.assertEqual(len(passage_rows(text, 'institutional_context')), 1)
+
+    def test_retrieval_preserves_denial_without_harm_label(self):
+        rows = passage_rows(['We will not recover investments through residential bills.'],
+                            'institutional_context')
+        self.assertIn('not recover', rows[0]['context'])
+        self.assertNotIn('harm', rows[0])
+
+    def test_term_rate_is_invariant_to_document_duplication(self):
+        from collect import PATTERNS
+        base = {k: 2 for k in PATTERNS}
+        first = dict(source_id='A', status='ok', words=100, **base)
+        second = dict(source_id='B', status='ok', words=200,
+                      **{k: 4 for k in PATTERNS})
+        rows = normalized_terms([first, second, dict(source_id='C', status='unavailable')])
+        self.assertEqual(rows[0]['matches_per_1000_words'], 20)
+        self.assertEqual(rows[6]['matches_per_1000_words'], 20)
+        self.assertIsNone(rows[12]['matches_per_1000_words'])
+
+    def test_claims_do_not_become_household_records(self):
+        sources, claims, _ = load_inputs()
+        rows = source_matrix(sources, claims)
+        self.assertEqual(sum(r['realized_household_bill_records'] for r in rows), 0)
+        self.assertFalse(any(r['data_center_causal_share_estimated'] for r in rows))
 
 
 if __name__ == '__main__':

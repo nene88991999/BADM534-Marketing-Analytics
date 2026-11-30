@@ -28,3 +28,11 @@ The bill calculations use the source documents' stated monthly usage and prices.
 ## Rendered Materials
 
 The lecture notes, standalone Marketing Dialectics chapter, Sessions 7 and 14, and the combined slide deck were rebuilt. The new sections, boxed excerpts, editable TikZ diagram, and changed slide pages were rendered for visual inspection. [The manifest](manifest.json) records the public input, code, and result hashes for this release.
+
+## Standalone Case Release: November 30, 2026
+
+`case_study.py` reproduced normalized lexical counts, a document-level evidence matrix, and two passage-retrieval assessments. Its `--local-corpus` mode verified all five frozen source hashes and recomputed their feature counts before reproducing the committed retrieval snapshot exactly. No network access or LLM service was used for this assessment. The narrow query selected 66 overlapping windows and retrieved zero of three known positive excerpts. The expanded query selected 227 and retrieved two. The CenterPoint target is present in the source but fails the nearby-bill condition. The query design used the selected examples; there is no held-out performance estimate or exhaustive relevance labeling.
+
+Twelve tests passed, covering the original eight checks plus supply-language retrieval, retention of denial, normalization under document duplication, and the distinction between claim counts and household observations. `scripts/check_lecture_code.py` verified 158 matching source blocks. The base claim annotations and six-document roster were preserved. The institutional reference readings remain outside the corpus denominator.
+
+The case uses three verbatim excerpt boxes, eight editable TikZ figures, two original metaphorical illustrations, and a 45-slide, 170-minute alternative sequence. The activity occupies slides 22–26 and minutes 75–100. It does not add a scheduled meeting. Rendering and final artifact checks are recorded in `REPLICATION_CHECKS.json`.

@@ -73,3 +73,9 @@ The complete case is included before the glossary in both note volumes. Its heal
 ## Virtual Twins and the Authority to Represent
 
 M4 §4.23.4 introduces customer commitments; M7 §§7.36.3–7.36.5 develops component interventions, continuity tests, and complete Python reanalysis; M8 §8.11 examines migration; M9 §9.18.5 separates prediction, representation, authorization, and possible artificial moral standing. [Inputs, code, and model outputs](../03_Data_and_Code/Virtual_Twins/README.md) support [optional practice](../07_Labs/Virtual_Twins/README.md).
+
+## Utility Calls, Infrastructure Costs, and Household Bills
+
+[Detailed Markdown](cases/Utility_Calls_and_Household_Costs.md) | [Standalone PDF](Utility_Calls_and_Household_Costs_Case.pdf) | [Data and Python](../03_Data_and_Code/Utility_Cost_Recovery/README.md) | [Slides](../05_Slides/C03_Utility_Calls_and_Household_Costs.md)
+
+The case is included before the glossary in both note volumes. Three boxed call excerpts, eight editable TikZ figures, complete case Python, and a midpoint investigation connect qualitative institutional context to the interpretation of household-cost claims. The corpus contains six selected documents and ten source-checked annotations, with no estimated data-center causal share.

@@ -1,0 +1,12 @@
+\begin{tikzpicture}
+
+\draw[edge] (0,0)--(12.7,0);
+\foreach \x/\label in {0/Forecast,3/Commitment,6/Opening,9/Approval,12/Payment}{
+ \draw[IlliniBlue,thick] (\x,-.12)--(\x,.12);
+ \node[align=center,text width=2.4cm] at (\x,.6) {\label};}
+\draw[IlliniOrange,very thick,dashed,->] (3,-.15)--(3,-1.6)--(9,-1.6);
+\node[orangebox,text width=3cm] at (6,-2.5) {Project cancelled\\Committed costs remain?};
+\node[align=center,text width=4cm] at (10,-2.5) {Guarantees and recovery\\decisions determine exposure};
+\node[align=center,text width=12cm] at (6,-4) {Schematic ordering varies by jurisdiction.\\Opening dates alone can misclassify the timing of exposure.};
+
+\end{tikzpicture}

@@ -321,3 +321,7 @@ The [case](cases/Grubhub.md) spans M1–M9 through frozen source checks, fee dec
 ## Virtual Consumer Twins
 
 The [functional-selves reading](../01_Resources/29_Synthetic_Consumer_Research/FUNCTIONAL_SELVES.md) supplies experimental proposals. The course [implementation](../03_Data_and_Code/Virtual_Twins/README.md) executes original fictional-history tests and preserves local model outputs. M4 §4.23.4, M7 §§7.36.3–7.36.5, M8 §8.11, and M9 §9.18.5 distinguish behavior under supplied records from human validity, authorization, and artificial moral consideration. The protocols do not transfer learned weights or establish long-term self-generated commitments.
+
+## Utility-Call Case and Institutional Context
+
+[Utility Calls, Infrastructure Costs, and Household Bills](cases/Utility_Calls_and_Household_Costs.md) extends M5 §5.27, M6 §6.36, and M9 §9.33 into an alternative case sequence. It reuses the verified six-document selection and adds an executed query comparison, normalized lexical counts, and institutional readings on allocation, regional exposure, and future costs. Public reassurance is evaluated against the scope of the evidence. The case and [activity](../07_Labs/Qualitative_Evidence/CASE_STUDY.md) are ungraded.

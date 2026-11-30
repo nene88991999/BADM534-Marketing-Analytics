@@ -1,0 +1,12 @@
+\begin{tikzpicture}
+
+\begin{axis}[ybar,bar width=18pt,width=13cm,height=5.6cm,
+ ymin=0,ymax=7,ytick={0,2,4,6},enlarge x limits=0.13,ylabel={Matches per 1,000 words},
+ symbolic x coords={Evergy call,CenterPoint,Evergy request,NJBPU,PSEG},
+ xtick=data,x tick label style={font=\footnotesize},
+ nodes near coords,point meta=y,nodes near coords style={font=\scriptsize},
+ ymajorgrids=true]
+\addplot[fill=IlliniBlue,draw=IlliniBlue] coordinates {(Evergy call,1.354) (CenterPoint,1.777) (Evergy request,5.819) (NJBPU,0.0) (PSEG,0.744)};
+\end{axis}
+
+\end{tikzpicture}

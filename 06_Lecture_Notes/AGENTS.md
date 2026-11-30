@@ -38,3 +38,7 @@ Use “assessment” for data-quality and evidence checks, and “evaluation” 
 ## Grubhub Case Sources
 
 Edit `cases/Grubhub.md` for the Grubhub case. It is included in both note volumes and built separately as `Grubhub_Case.pdf`. Run `../03_Data_and_Code/Grubhub/src/sync_notes.py` after changing code or generated figures. Preserve historical allegations, court obligations, current observations, and synthetic outcomes as distinct evidence.
+
+## Utility-Call Case Sources
+
+Edit `cases/Utility_Calls_and_Household_Costs.md` and the maintained programs in `../03_Data_and_Code/Utility_Cost_Recovery/`. The case builds into both note volumes and `Utility_Calls_and_Household_Costs_Case.pdf`. Keep its Python listing exactly synchronized with `case_study.py`. Figures use the `M05_utility_` prefix and the standalone figure prefix U. Preserve issuer-family dependence, evidence stages, offsets, query misses, and source timing.

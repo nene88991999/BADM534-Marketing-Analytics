@@ -1,0 +1,14 @@
+\begin{tikzpicture}
+
+\node[orangebox,text width=3.3cm] (a) at (0,0) {Utility capital};
+\node[orangebox,text width=3.3cm] (b) at (4.7,0) {Supply and capacity};
+\node[orangebox,text width=3.3cm] (c) at (9.4,0) {Unrealized demand};
+\node[box,text width=3.3cm] (a1) at (0,-1.55) {Rate base, depreciation,\\approved return};
+\node[box,text width=3.3cm] (b1) at (4.7,-1.55) {Procurement costs\\and supply charges};
+\node[box,text width=3.3cm] (c1) at (9.4,-1.55) {Committed costs and\\unfulfilled payments};
+\node[align=center,text width=3.3cm] (a2) at (0,-3.7) {Read the rate case\\and class allocation};
+\node[align=center,text width=3.3cm] (b2) at (4.7,-3.7) {Read auction decisions\\and effective tariffs};
+\node[align=center,text width=3.3cm] (c2) at (9.4,-3.7) {Read guarantees,\\exit fees, and\\recovery decisions};
+\foreach \x in {a,b,c}{\draw[edge] (\x)--(\x1);\draw[edge] (\x1)--(\x2);}
+
+\end{tikzpicture}

@@ -43,3 +43,7 @@ The visual conventions emphasize calligraphic variation, dry-brush breaks, restr
 | [checkout_exit.png](checkout_exit.png) | [C02 / 37](../C02_Grubhub.md) | A policy should preserve a reasonable way to leave. |
 
 [The prompt record](prompts.json) preserves the exact generation instructions and earlier prompt history. [The active asset manifest](manifest.json) records file hashes, dimensions, deck locations, captions, and image descriptions. Earlier assets superseded by the revision are retained locally outside the public release.
+
+## Utility-Call Case Illustrations
+
+[Shared channels](utility_shared_channels.png) uses a branching water system to connect infrastructure with allocation rules. [Documents and households](utility_documents_and_households.png) connects institutional documents with the residents whose reasons require consideration. Both are original digital ink-and-color illustrations generated with the built-in image-generation tool on November 30, 2026. They are conceptual analogies. [Exact prompts and provenance](utility_art_provenance.json) are retained alongside the assets.

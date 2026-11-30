@@ -1,0 +1,11 @@
+\begin{tikzpicture}
+
+\node[box,text width=3.5cm] (a) at (0,0) {Recovery + bill terms\\66 candidate windows};
+\node[box,text width=3.5cm] (b) at (5,0) {Expanded context\\227 candidate windows};
+\node[orangebox,text width=3.5cm] (c) at (0,-1.7) {0 of 3 known\\excerpts retrieved};
+\node[orangebox,text width=3.5cm] (d) at (5,-1.7) {2 of 3 known\\excerpts retrieved};
+\draw[edge] (a)--(c);\draw[edge] (b)--(d);
+\node[align=left,text width=3.1cm] at (9.6,-.8) {Tracker statement lacks nearby bill language.\\\medskip Read the full turn.};
+\node[align=center,text width=12cm] at (4.2,-3.2) {Overlapping windows; five selected documents.\\Three positive targets do not establish corpus-wide recall or precision.};
+
+\end{tikzpicture}

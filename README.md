@@ -59,3 +59,7 @@ The [course map](COURSE_MAP.md#recurring-decisions) connects mHealth, household 
 ## Grubhub: Fees and Consumer Agency
 
 The [Grubhub case](03_Data_and_Code/Grubhub/README.md) combines historical enforcement records, 30 current menu observations, three pilot bags, and separate synthetic experiments. [Detailed notes](06_Lecture_Notes/cases/Grubhub.md), a [45-slide alternative session](05_Slides/C02_Grubhub.pdf), and [public practice](07_Labs/Grubhub/README.md) connect analytics with informed choice and reasonable objections.
+
+## Utility Calls, Infrastructure Costs, and Household Bills
+
+The [third standalone case](06_Lecture_Notes/cases/Utility_Calls_and_Household_Costs.md) uses earnings calls and regulatory records to trace household cost recovery. [Reproducible Python](03_Data_and_Code/Utility_Cost_Recovery/README.md), a [45-slide alternative class sequence](05_Slides/C03_Utility_Calls_and_Household_Costs.md), and a [midpoint investigation](07_Labs/Qualitative_Evidence/CASE_STUDY.md) connect text analysis with institutional context and Marketing Dialectics.

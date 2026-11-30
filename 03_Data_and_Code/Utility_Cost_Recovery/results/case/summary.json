@@ -1,0 +1,29 @@
+{
+  "documents": 6,
+  "issuer_families": 5,
+  "calls": 3,
+  "coded_claims": 10,
+  "downloaded_documents": 5,
+  "after_2025_documents": 4,
+  "independent_human_coders": 0,
+  "rules": {
+    "institutional_context": {
+      "candidate_windows": 227,
+      "known_excerpts": 3,
+      "known_excerpts_found": 2
+    },
+    "recovery_and_bill": {
+      "candidate_windows": 66,
+      "known_excerpts": 3,
+      "known_excerpts_found": 0
+    }
+  },
+  "interpretation": "Overlapping windows from five selected documents; three known positive excerpts. No exhaustive relevance labels, population recall, or precision estimate.",
+  "input_hashes": {
+    "sources.json": "9c391333817b8ad7f1cda70a4a0accbfb4d72b5ce3e2b014b52d8f65f7b6b8ed",
+    "data/claims.json": "d030f83beb3f3a6a508d17835ee37859ba9d5043103bf26811863b8135de55ba",
+    "data/retrieval_snapshot.json": "6133ab529fcdbfc9c95987c7fe1bf7435771bdd523e260e0f805f89db4083066",
+    "data/excerpts.json": "6e8bce24dc4bd3e52dfdbb6b90bc85d7f5eb833f3160f0aa1c40664b3b9fa267",
+    "data/case_retrieval_snapshot.json": "9a5b36fa955a8ca916ed9284baca9018c357b32968bae046d0d6e1b83781622f"
+  }
+}

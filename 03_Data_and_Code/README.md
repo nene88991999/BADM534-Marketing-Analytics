@@ -225,3 +225,7 @@ The [historical tobacco case](Tobacco_Advertising/README.md) keeps 36 original a
 ## Virtual Twins and Customer Reasons
 
 [Virtual Twins](Virtual_Twins/README.md) contains 680 fixed fictional prompts, local model outputs, scripted controls, complete Python, and editable figures. Its component and continuity tests distinguish a changed choice from a changed self-report, assess answer-order and basic-task controls, and connect model migration to the authority to represent a customer. The recorded analysis runs without an AI account.
+
+## Utility-Call Case
+
+[Utility Calls and Household Costs](Utility_Cost_Recovery/README.md) provides the third standalone case. The collection and offline analysis reproduce a source matrix, bill illustrations, normalized lexical counts, and passage-retrieval diagnostics, with institutional interpretation in the linked notes.

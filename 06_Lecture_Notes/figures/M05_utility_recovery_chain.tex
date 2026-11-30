@@ -1,0 +1,13 @@
+\begin{tikzpicture}
+
+\node[box,text width=2.45cm] (i) at (0,0) {Approved\\investment};
+\node[box,text width=2.45cm] (r) at (3.5,0) {Recoverable\\annual costs};
+\node[box,text width=2.45cm] (a) at (7,0) {Residential\\allocation};
+\node[orangebox,text width=2.45cm] (b) at (10.5,0) {Tariff and\\household use};
+\draw[edge] (i)--(r);\draw[edge] (r)--(a);\draw[accent] (a)--(b);
+\node[box,text width=3cm] (o) at (3.5,-2) {Developer contributions\\and approved offsets};
+\draw[edge] (o)--(r);
+\node[align=center,text width=3cm] at (7,-2) {Class share and\\cost pool both matter};
+\node[align=center,text width=3cm] at (10.5,-2) {Actual dollars paid\\require billing records};
+
+\end{tikzpicture}

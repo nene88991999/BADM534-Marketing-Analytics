@@ -1,0 +1,11 @@
+\begin{tikzpicture}
+
+\node[box,text width=3cm] (f) at (0,0) {1. Forecast\\Management expectation};
+\node[box,text width=3cm] (r) at (4.5,0) {2. Request\\Utility application};
+\node[box,text width=3cm] (a) at (9,0) {3. Approval\\Regulatory order};
+\node[box,text width=3cm] (t) at (9,-2.2) {4. Effective tariff\\Charge and start date};
+\node[box,text width=3cm] (p) at (4.5,-2.2) {5. Realized payment\\Household record};
+\node[orangebox,text width=3cm] (c) at (0,-2.2) {6. Causal share\\Counterfactual comparison};
+\draw[edge] (f)--(r);\draw[edge] (r)--(a);\draw[edge] (a)--(t);\draw[edge] (t)--(p);\draw[accent] (p)--(c);
+
+\end{tikzpicture}

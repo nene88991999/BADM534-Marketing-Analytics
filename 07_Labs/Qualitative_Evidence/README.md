@@ -38,3 +38,7 @@ The household advocate may criticize an overbroad assurance while accepting that
 ## Evidence and the Proposed Action
 
 Use [Evidence Standards and Reasonable Protection](../Evidence_Standards/README.md) to distinguish an inquiry, a temporary safeguard, and a remedy. Compare the consequences of false alarms and missed harm, defend the interests included in the analysis, and answer the strongest reasonable objection. The complete synthetic calculation appears in M6 §6.44; M9 §§9.55–9.59 connects the decision to disciplinary history and institutional standards.
+
+## Standalone Case Activity
+
+[Who Pays, and What Record Comes Next?](CASE_STUDY.md) provides the 25-minute midpoint exercise for the 45-slide utility-call sequence. It combines independent coding, a source comparison, a targeted records request, and a reasoned recommendation. The optional extension compares two executed passage-retrieval rules.

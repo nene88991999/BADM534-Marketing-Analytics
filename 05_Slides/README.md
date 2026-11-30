@@ -36,7 +36,7 @@ The [course map](../COURSE_MAP.md#worked-examples-and-practice) links recurring 
 
 ## Figures, Artwork, and Editing
 
-The decks follow the 16:9 parchment Beamer template and Illinois palette. Thirty-one conceptual TikZ figures supplement the analytical figures shared with the lecture notes. Thirty-five distinct Chinese ink-and-color illustrations provide two scenes per scheduled meeting and five additional images for the tobacco and Grubhub cases. Each painting has a projected title and concise conceptual caption. Subjects include linked threads for paired observations, overlapping washes for common support, a missing keystone for an unresolved premise, and a folded receipt for price disclosure. [Art direction](ART_DIRECTION.md) records the brushwork and composition conventions; [provenance and prompts](assets/PROVENANCE.md) identify the generated artwork. Quantitative comparisons remain in editable analytical figures.
+The decks follow the 16:9 parchment Beamer template and Illinois palette. Thirty-one conceptual TikZ figures supplement the analytical figures shared with the lecture notes. Thirty-seven distinct Chinese ink-and-color illustrations provide two scenes per scheduled meeting and seven additional images for the tobacco, Grubhub, and utility-call cases. Each painting has a projected title and concise conceptual caption. Subjects include linked threads for paired observations, overlapping washes for common support, a missing keystone for an unresolved premise, and a folded receipt for price disclosure. [Art direction](ART_DIRECTION.md) records the brushwork and composition conventions; [provenance and prompts](assets/PROVENANCE.md) identify the generated artwork. Quantitative comparisons remain in editable analytical figures.
 
 Edit [session sources](source/sessions.json), [the common theme](theme.tex), and the relevant figure source. Follow [the build commands](BUILD.md) to regenerate LaTeX, Markdown, and PDF together. [AGENTS.md](AGENTS.md) records the editing and verification conventions.
 
@@ -53,3 +53,9 @@ This alternative 170-minute sequence has 45 slides, original ad images, nine edi
 ## Virtual Twins
 
 Sessions 5, 11, 12, and 14 connect customer commitments, component interventions, model migration, and the authority to represent. Five editable TikZ figures accompany the worked comparisons in the notes. Session 12's [midpoint activity](activities/S12.md) asks students to distinguish the retained goal from approval produced after its removal. [Code and recorded model outputs](../03_Data_and_Code/Virtual_Twins/README.md) support account-free reanalysis.
+
+## Utility-Call Case
+
+[C03: Utility Calls, Infrastructure Costs, and Household Bills](C03_Utility_Calls_and_Household_Costs.pdf) contains 45 slides for an alternative 170-minute sequence. Eight editable TikZ figures and two original ink-and-color paintings connect retrieval, cost allocation, institutional timing, and household reasons. The [companion](C03_Utility_Calls_and_Household_Costs.md) preserves substantive notes and sources. The [activity](../07_Labs/Qualitative_Evidence/CASE_STUDY.md) occupies slides 22–26 and minutes 75–100. It adds no calendar meeting.
+
+Build from `source/utility_case.json` using `build_utility_case.py --tectonic PATH`. The [detailed notes](../06_Lecture_Notes/Utility_Calls_and_Household_Costs_Case.pdf) contain complete case Python and boxed source excerpts.

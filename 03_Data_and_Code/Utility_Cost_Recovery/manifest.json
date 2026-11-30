@@ -1,28 +1,36 @@
 {
-  "release_date": "2026-11-26",
-  "python_version": "3.12.14",
-  "example": "Utility Disclosures and Household Costs",
+  "release_date": "2026-11-30",
+  "python_version": "3.13.5",
+  "example": "Utility Calls, Infrastructure Costs, and Household Bills",
   "hash_algorithm": "SHA-256",
   "files": {
-    ".gitignore": "046032151fe6113c18a8d7d9971c557e81129ca1ba244e5263d54b7e0e6f9643",
-    "AGENTS.md": "d8ec9ee638da7746d640e9451491e9692e5e7ae1c806a5e9ba7a1daa04923828",
+    "AGENTS.md": "0bb2d45e9ccc1d6dd0a4b67ca708ed16b7b1a833da0cf5b9ccc38c3deabad3bf",
     "CODEBOOK.md": "f2385b1c8617c9810d6f6760696d0a5291feb099d6815f5488c1119fc8d676b0",
-    "DATA_DICTIONARY.md": "57c1cbfa1e179613557ba7ffc2b7b75db282966f76fcdbdb070d70f430407759",
-    "README.md": "e83a30d109c7c003d889495944576071cccbd70b86e71dae1ca7b197f810f157",
-    "VERIFICATION.md": "13bd4445576a5eb9e36ac934755feb28b5e3cf347b3b08a30ba3e9a6c6226d6b",
+    "DATA_DICTIONARY.md": "bcb01eb62acacc0150d7d416cf332745db4d12233575ff5e598c17700bbc03b9",
+    "README.md": "ea0c00dbae78348d9b8381b7ce4534e39472324d9f8c5d41e2b3fa2e9d5ba232",
+    "REPLICATION_CHECKS.json": "5397fc495f0d5c032320907c9813fd50d0442db096564d82ae193d607fab42e6",
+    "VERIFICATION.md": "c748fc95b5d333a2cafbdcedc0c271bc64a499047d6c18e83022b4125d04801f",
     "analyze.py": "4e81d33c88d55cfbd006161c09304187b4cbfe6400fc39a547460e153558f9c9",
+    "case_study.py": "c488149a8bae0d6ef67db6dbe839c68e2784b019d4aea94f8f989a9459840239",
     "collect.py": "95408ffe091da81e28bc58afaec10d58d853eed72b4f720ab3764ea76f5bcec0",
+    "data/case_retrieval_snapshot.json": "9a5b36fa955a8ca916ed9284baca9018c357b32968bae046d0d6e1b83781622f",
     "data/claims.json": "d030f83beb3f3a6a508d17835ee37859ba9d5043103bf26811863b8135de55ba",
     "data/excerpts.json": "6e8bce24dc4bd3e52dfdbb6b90bc85d7f5eb833f3160f0aa1c40664b3b9fa267",
     "data/retrieval_snapshot.json": "6133ab529fcdbfc9c95987c7fe1bf7435771bdd523e260e0f805f89db4083066",
     "data/reviewer_template.csv": "969d0246d65c27f455474df8511d8b4d9c8c1213086fe70560dc36e155733bc5",
     "results/README.md": "8f3e06a43b9213580e4b2d0ddd1679bbb85f59934ad032936ffb8f912888f910",
     "results/bill_illustrations.csv": "a6f313395b4803e99e9c3938b5b8d13111ac9d87edeccef15f223369c44a7512",
+    "results/case/README.md": "448ef7b88b8635b5cc4ffb6f4e80454264b6c619adb46705fbc98ac77e6f4d0f",
+    "results/case/normalized_terms.csv": "c7c43b2fe9cce5f23802b57497d7152482ae57b77e633a940657ae0d3f7faeed",
+    "results/case/retrieval_comparison.csv": "c107d170a962ef087a299342903bebaaf95616adf55e6badf9f558c935c5a019",
+    "results/case/source_matrix.csv": "5b782603bb2575088fd1d3d306906c33aa98af7c4f94133747c6c5e8ab29fde0",
+    "results/case/summary.json": "547f3b7e039aa94344ae4882f1e9005b620019b2081478137a8cc75f7020c543",
     "results/coverage.csv": "046650a596c1e28828e84d0707955248a0178f3013b3eb1726e4ffbacad71e56",
     "results/evidence_matrix.csv": "807d3f7543e71bd42379f9a51838e9d9138ff99193b4dcf222d4274919a3e4d1",
     "results/summary.json": "6569759bb218a143ec92fe4e3f946868c055753b56628de938de8e9b1f4595a6",
     "sources.json": "9c391333817b8ad7f1cda70a4a0accbfb4d72b5ce3e2b014b52d8f65f7b6b8ed",
-    "test_examples.py": "bb7325d60880a8477d2f8b7f21609faac9b7018d63351be5e4439e0e8debf8bd"
+    "test_examples.py": "f34c76f33621724068f0f04db68700b9b552a36913d79204cc331f6f800e5ef4",
+    ".gitignore": "046032151fe6113c18a8d7d9971c557e81129ca1ba244e5263d54b7e0e6f9643"
   },
   "downloaded_source_hashes": {
     "EVRG_CALL": "9445c907e5ab6edab0281d1bff65bd11b5a5232ff3ede14b8a696d786b2929df",
@@ -35,5 +43,6 @@
     "SO_10K"
   ],
   "full_source_documents_published": false,
-  "independent_human_coding_completed": false
+  "independent_human_coding_completed": false,
+  "case_source": "06_Lecture_Notes/cases/Utility_Calls_and_Household_Costs.md"
 }
