@@ -33,6 +33,8 @@ New PDF files were checked for PDF signatures and parsed for page counts. Text-b
 
 The replication ZIP is pinned to commit `a1f83fbdb380d4c6298d0e0c758520a8d39536d9`. Its archive inventory and CRC were checked; its README and opening R transformations were inspected. Downloaded R code was not executed. The existing hierarchical-model documentation is tied to its course provenance and method crosswalk. This collection introduces no new empirical estimates and does not change the existing simulations.
 
+The model, priors, component count, and attribution in the pinned `rhierMnlRwMixture` documentation were also inspected for the explanatory-discrimination comparison. This related documentation is recorded under R06 and adds no local artifact.
+
 The saved versions differ from publication versions in several cases. The inverse-power file is the 1986 discussion paper for the 1989 publication; the institutional-inquiry working paper is dated 1990 for a 1991 publication; the randomization paper is an October 2017 revision preceding its 2018 publication. The aggregate-demand reading is the August 2007 working paper. These distinctions are retained in the catalog. The model-fiction chapter uses the 2020 year on the [author’s publication list](https://www.amiethomasson.org/publications); some bibliographic services index it under 2019.
 
 ## Publication and Rights

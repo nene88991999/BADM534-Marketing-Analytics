@@ -1420,7 +1420,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-11-30-abstraction-institutions-and-explanation",
+  "revision": "2026-11-30-heterogeneity-and-explanatory-discrimination",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2315,7 +2315,9 @@ Generated from course.json and the source files identified below. This file cont
       "M6",
       "M9"
     ],
-    "scope": "Disciplined abstraction, measurement validity, institutional inquiry, and explicit heterogeneity operations. Connects existing electricity and pricing evidence; no new empirical results. Source originals remain in the local reading library."
+    "scope": "Disciplined abstraction, measurement validity, institutional inquiry, and explicit heterogeneity operations. Connects existing electricity and pricing evidence; no new empirical results. Source originals remain in the local reading library.",
+    "focus_passage": "Healy (2017), pp. 122\u2013123: added detail and explanatory scope",
+    "heterogeneity_connection": "Mixture-of-normals choice specification and the existing constructed observational-equivalence example; distinguishes fit, explanation, and conditional pooling."
   }
 }
 ```
@@ -19054,6 +19056,10 @@ The [method crosswalk](METHOD_CROSSWALK.md) traces the hierarchical loop to `run
 
 [M9 §§9.66–9.69](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#966-statistical-virtues-and-ontological-laziness) evaluates the choice of object and error criterion behind the comparison. The population MSE, a harmed group's burden, and the reasons for protection have distinct roles. The [philosophical reading guide](../../01_Resources/48_Statistical_Virtues_and_Ontology/README.md) connects this distinction to abstraction, value capture, and justification. The calculation and its conditional scope are unchanged.
 
+## Flexible Description and Explanatory Discrimination
+
+The [reading comparison](../../01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md#flexible-description-and-explanatory-discrimination) connects the unchanged likelihood across imposed mechanisms to the distinction between added detail and explanatory clarity (Healy, 2017, pp. 122–123). A documented mixture-of-normals choice model supplies a related methodological reference (Rossi, 2025). This example’s coefficient-mixture calculation isolates interpretive ambiguity; additional components leave the constructed taste–restriction decomposition unresolved. The institutional task is to obtain evidence that distinguishes those mechanisms before drawing a conclusion about consumer harm.
+
 ---
 
 ## Source: 03_Data_and_Code/Heterogeneity_and_Consumer_Protection/DATA_DICTIONARY.md
@@ -25333,6 +25339,8 @@ The [inverse-power material](../41_Statistical_Claims_and_Decisions/README.md) a
 
 Flexible demand models can represent substantial variation across customers. The interpretation of that variation still depends on assumptions about prices, information, available alternatives, and the choice process. A model can fit purchases well while leaving restricted choice and preference variation observationally difficult to distinguish. Predictive success alone supplies no welfare interpretation (Shmueli, 2010). Concepts become more informative when their referents and conditions are specified closely enough to discipline an explanation (Ermakoff, 2017, pp. 128–130).
 
+The passage about losing clarity through added detail sharpens this concern (Healy, 2017, pp. 122–123). The [worked comparison](CASE_COMPARISON.md#flexible-description-and-explanatory-discrimination) links a documented mixture-of-normals choice model to the distinction between fitting variation and identifying its source. The existing additive-mechanism example shows why extra mixture components leave certain taste and constraint accounts observationally equivalent. Treating that unresolved variation as evidence of benign conduct would supply a conclusion that fit alone does not support.
+
 The course connects this issue directly to documented Bayesian methods. The [method crosswalk](../../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md) traces the conditional normal update in `bayesm` to a scalar pooling example (Rossi, 2025). Under the example’s fixed hyperparameters, harmful minority population, and posterior decision rule, pooling improves average squared error while reducing detection. The harmful population and decision rule are imposed teaching assumptions; the original application supplies the estimation operation. The distinction makes the criticism reproducible and identifies the institutional choice that creates the loss.
 
 Four operations require separate treatment: adding controls, fitting a more flexible heterogeneity distribution, shrinking group estimates, and integrating over latent quantities. They need not have the same effect on precision or detection. In the normal pooling example, greater prior dispersion weakens shrinkage. A general claim that more heterogeneity necessarily conceals harm would therefore conflict with the mechanism used to support it. The consequential question is whether the chosen representation and decision rule preserve evidence about the people exposed to the largest burdens.
@@ -25367,7 +25375,7 @@ Kieran Healy (2017). *Sociological Theory 35(2):118–127*. [Source](https://doi
 
 Abstraction selects relationships that make a claim intelligible and contestable. Unconstrained additions can obstruct explanation. Apply the test to each requested control or institutional detail: identify the relationship it changes and the evidence that could challenge the explanation. The essay supplies no theorem about Bayesian methods, power, or electricity costs.
 
-**Reading scope:** Full article, printed pp. 118–127. **Access:** New local copy.
+**Reading scope:** Full article, printed pp. 118–127; requested passage rechecked on pp. 122–123. **Access:** New local copy.
 
 ### A02: Three Kinds of Idealization
 
@@ -25607,7 +25615,9 @@ Peter E. Rossi; implementation contributions by Keunwoo Kim (2025). *bayesm 3.1-
 
 The hierarchical normal model gives an explicit conditional pooling operation. The course’s scalar calculation matches that operation while imposing its own population, hyperparameters, and decision rule. This supplies a direct methodological connection without attributing the synthetic harm result to the original application.
 
-**Reading scope:** Existing pinned documentation and source crosswalk; downloaded source not executed. **Access:** Existing course copy.
+Related [mixture-of-normals choice-model documentation](https://github.com/cran/bayesm/blob/453ae30857cf09a0c537f4deab64ed193493c8c9/man/rhierMnlRwMixture.Rd) specifies the latent coefficient distribution and its restrictions. It supports the distinction between distributional flexibility and a substantive account of consumer differences.
+
+**Reading scope:** Existing pinned documentation and source crosswalk; downloaded source not executed. The related mixture-model specification was also inspected at the pinned commit, without execution. **Access:** Existing course copy.
 
 ---
 
@@ -25629,6 +25639,22 @@ A useful addition to an analysis changes what can be learned about a stated deci
 | What conclusion follows before the missing link is resolved? | A specified mechanism may justify targeted inquiry | A specified estimation-and-decision mechanism may justify targeted inquiry |
 
 Measurement requires an argument connecting the indicator to the substantive concept (Cronbach and Meehl, 1955; Adcock and Collier, 2001). The distinction remains consequential even if computation is exact. A highly precise estimate of the wrong outcome leaves the decision-relevant question open.
+
+## Flexible Description and Explanatory Discrimination
+
+> “We lose information by adding detail.” (Healy, 2017, p. 122)
+
+The surrounding passage describes a framework whose apparent scope expands as its explanatory application narrows (Healy, 2017, pp. 122–123). For a pricing investigation, this suggests a precise question: does a richer account of consumer differences distinguish competing mechanisms, or does it permit the same observations to be described under several incompatible accounts? The concern is explanatory discrimination. Adding parameters does not literally remove observations or necessarily reduce statistical information.
+
+A direct methodological reference is the hierarchical multinomial logit with mixture-of-normals heterogeneity in `bayesm` (Rossi, 2025, [pinned model documentation](https://github.com/cran/bayesm/blob/453ae30857cf09a0c537f4deab64ed193493c8c9/man/rhierMnlRwMixture.Rd)). It represents coefficient variation through observed characteristics and latent normal components. A mixture can accommodate shapes a single normal distribution misses. Its mathematical restrictions remain explicit, while the economic meaning of the variation requires additional support. A component associated with weak price response does not by itself reveal whether consumers value the product highly, face costly alternatives, or encounter a restriction imposed by the firm.
+
+The [existing retail example](../../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md) isolates that interpretive problem. For account $j$, write an observed response coefficient as $\theta_j=\beta_j+\gamma$, where $\beta_j$ is a latent taste component and $\gamma$ is an imposed restriction component. Both components use the dimensionless log-sales/log-price coefficient scale. Under this constructed additive mechanism, increasing $\gamma$ by a constant and shifting the taste distribution downward by the same constant leaves the distribution of $\theta_j$ unchanged. The observed-data likelihood therefore cannot distinguish those accounts.
+
+The saved [comparison table](../../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/results/observational_equivalence.csv) verifies this equality for four imposed values under both one- and two-component distributions. These are synthetic interpretations of the fitted account responses, with no measured restriction or finding of misconduct. The ambiguity already occurs in the simpler model. Extra distributional detail does not resolve it. The course adaptation estimates a coefficient mixture by marginal maximum likelihood; it does not execute or replicate the multinomial-logit sampler cited above.
+
+The consequential mistake would be to turn the ability to fit variation into confidence that the variation has a benign explanation. A consumer burden could then be accommodated as another feature of the fitted distribution while its institutional source remains unexamined. A valid response identifies evidence with different implications under the competing accounts: an observed choice-set restriction, a change in access to alternatives, or an intervention whose predictions differ across the proposed mechanisms. The analyst must specify those implications before treating the additional record as informative.
+
+This distinction also applies to electricity costs. More detailed utility or regional categories do not by themselves connect a price series to a household obligation. A recovery order can supply that connection if it identifies the relevant charge, customer class, and period. The criterion is whether the addition resolves a premise needed for the substantive conclusion. A flexible description earns explanatory force through those connections.
 
 ## Four Different Operations in Heterogeneity Analysis
 
@@ -25689,7 +25715,7 @@ A proposal to examine a tariff should identify the disputed charge and recovery 
 
 Exchange your proposal with another group. Identify a possible observation that would weaken it. Ask whether the added detail clarifies the mechanism or simply accommodates another outcome. Check whether an aggregate summary conceals a group whose burden matters and whether evidence outside the original sample period is being used appropriately.
 
-For the pricing example, explain why a broader heterogeneity distribution can reduce shrinkage. For the electricity example, explain why a valid current cost allocation and a future exposure concern can coexist. The stronger argument preserves the distinction that changes its conclusion.
+For the pricing example, use the [explanatory-discrimination comparison](CASE_COMPARISON.md#flexible-description-and-explanatory-discrimination): identify two mechanisms compatible with the same fitted response distribution, then specify a record with different implications under those mechanisms. Explain why adding another mixture component would leave the constructed ambiguity unresolved. Separately, explain why a broader heterogeneity distribution can reduce shrinkage. For the electricity example, explain why a valid current cost allocation and a future exposure concern can coexist. The stronger argument preserves the distinction that changes its conclusion.
 
 ## Justify the Action: 6 Minutes
 
@@ -25743,6 +25769,8 @@ A05, R01, R05, and S02 have no detailed full-text assessment. A03 has selected w
 New PDF files were checked for PDF signatures and parsed for page counts. Text-bearing files were inspected through extracted passages. The scanned measurement and inverse-power sources were also rendered and visually inspected at the pages identified in the reading guide. Inspection of selected passages is distinguished from reading a complete work.
 
 The replication ZIP is pinned to commit `a1f83fbdb380d4c6298d0e0c758520a8d39536d9`. Its archive inventory and CRC were checked; its README and opening R transformations were inspected. Downloaded R code was not executed. The existing hierarchical-model documentation is tied to its course provenance and method crosswalk. This collection introduces no new empirical estimates and does not change the existing simulations.
+
+The model, priors, component count, and attribution in the pinned `rhierMnlRwMixture` documentation were also inspected for the explanatory-discrimination comparison. This related documentation is recorded under R06 and adds no local artifact.
 
 The saved versions differ from publication versions in several cases. The inverse-power file is the 1986 discussion paper for the 1989 publication; the institutional-inquiry working paper is dated 1990 for a 1991 publication; the randomization paper is an October 2017 revision preceding its 2018 publication. The aggregate-demand reading is the August 2007 working paper. These distinctions are retained in the catalog. The model-fiction chapter uses the 2020 year on the [author’s publication list](https://www.amiethomasson.org/publications); some bibliographic services index it under 2019.
 

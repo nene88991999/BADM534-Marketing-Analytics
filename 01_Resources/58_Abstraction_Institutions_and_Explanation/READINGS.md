@@ -10,7 +10,7 @@ Kieran Healy (2017). *Sociological Theory 35(2):118–127*. [Source](https://doi
 
 Abstraction selects relationships that make a claim intelligible and contestable. Unconstrained additions can obstruct explanation. Apply the test to each requested control or institutional detail: identify the relationship it changes and the evidence that could challenge the explanation. The essay supplies no theorem about Bayesian methods, power, or electricity costs.
 
-**Reading scope:** Full article, printed pp. 118–127. **Access:** New local copy.
+**Reading scope:** Full article, printed pp. 118–127; requested passage rechecked on pp. 122–123. **Access:** New local copy.
 
 ### A02: Three Kinds of Idealization
 
@@ -250,4 +250,6 @@ Peter E. Rossi; implementation contributions by Keunwoo Kim (2025). *bayesm 3.1-
 
 The hierarchical normal model gives an explicit conditional pooling operation. The course’s scalar calculation matches that operation while imposing its own population, hyperparameters, and decision rule. This supplies a direct methodological connection without attributing the synthetic harm result to the original application.
 
-**Reading scope:** Existing pinned documentation and source crosswalk; downloaded source not executed. **Access:** Existing course copy.
+Related [mixture-of-normals choice-model documentation](https://github.com/cran/bayesm/blob/453ae30857cf09a0c537f4deab64ed193493c8c9/man/rhierMnlRwMixture.Rd) specifies the latent coefficient distribution and its restrictions. It supports the distinction between distributional flexibility and a substantive account of consumer differences.
+
+**Reading scope:** Existing pinned documentation and source crosswalk; downloaded source not executed. The related mixture-model specification was also inspected at the pinned commit, without execution. **Access:** Existing course copy.

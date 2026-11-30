@@ -54,3 +54,7 @@ The [method crosswalk](METHOD_CROSSWALK.md) traces the hierarchical loop to `run
 ## Statistical Virtues and Ontological Scope
 
 [M9 §§9.66–9.69](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#966-statistical-virtues-and-ontological-laziness) evaluates the choice of object and error criterion behind the comparison. The population MSE, a harmed group's burden, and the reasons for protection have distinct roles. The [philosophical reading guide](../../01_Resources/48_Statistical_Virtues_and_Ontology/README.md) connects this distinction to abstraction, value capture, and justification. The calculation and its conditional scope are unchanged.
+
+## Flexible Description and Explanatory Discrimination
+
+The [reading comparison](../../01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md#flexible-description-and-explanatory-discrimination) connects the unchanged likelihood across imposed mechanisms to the distinction between added detail and explanatory clarity (Healy, 2017, pp. 122–123). A documented mixture-of-normals choice model supplies a related methodological reference (Rossi, 2025). This example’s coefficient-mixture calculation isolates interpretive ambiguity; additional components leave the constructed taste–restriction decomposition unresolved. The institutional task is to obtain evidence that distinguishes those mechanisms before drawing a conclusion about consumer harm.

@@ -16,7 +16,7 @@
     "access": "downloaded",
     "bytes": 201670,
     "sha256": "05aa0e50716b8882a9dd2e8b59ee3e3697aafe209922029bcbed4946aaa50166",
-    "inspection": "Full article, printed pp. 118–127.",
+    "inspection": "Full article, printed pp. 118–127; requested passage rechecked on pp. 122–123.",
     "teaching_use": "Abstraction selects relationships that make a claim intelligible and contestable. Unconstrained additions can obstruct explanation. Apply the test to each requested control or institutional detail: identify the relationship it changes and the evidence that could challenge the explanation. The essay supplies no theorem about Bayesian methods, power, or electricity costs.",
     "modules": [
       "M2",
@@ -724,6 +724,14 @@
       "M5",
       "M6",
       "M9"
+    ],
+    "related_documentation": [
+      {
+        "url": "https://github.com/cran/bayesm/blob/453ae30857cf09a0c537f4deab64ed193493c8c9/man/rhierMnlRwMixture.Rd",
+        "title": "Hierarchical Multinomial Logit with Mixture-of-Normals Heterogeneity",
+        "inspection": "Model, priors, component count, and author attribution inspected at pinned commit; source not executed or added as a new local artifact.",
+        "checked_on": "2026-11-30"
+      }
     ]
   },
   {

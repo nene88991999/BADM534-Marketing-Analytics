@@ -18,7 +18,7 @@ A proposal to examine a tariff should identify the disputed charge and recovery 
 
 Exchange your proposal with another group. Identify a possible observation that would weaken it. Ask whether the added detail clarifies the mechanism or simply accommodates another outcome. Check whether an aggregate summary conceals a group whose burden matters and whether evidence outside the original sample period is being used appropriately.
 
-For the pricing example, explain why a broader heterogeneity distribution can reduce shrinkage. For the electricity example, explain why a valid current cost allocation and a future exposure concern can coexist. The stronger argument preserves the distinction that changes its conclusion.
+For the pricing example, use the [explanatory-discrimination comparison](CASE_COMPARISON.md#flexible-description-and-explanatory-discrimination): identify two mechanisms compatible with the same fitted response distribution, then specify a record with different implications under those mechanisms. Explain why adding another mixture component would leave the constructed ambiguity unresolved. Separately, explain why a broader heterogeneity distribution can reduce shrinkage. For the electricity example, explain why a valid current cost allocation and a future exposure concern can coexist. The stronger argument preserves the distinction that changes its conclusion.
 
 ## Justify the Action: 6 Minutes
 
