@@ -8,12 +8,12 @@ The collection starts from the requested Sociological Theory article, its three 
 
 | Access Category | Records | Contents |
 | --- | ---: | --- |
-| Newly downloaded | 16 | 14 PDFs, one pinned repository ZIP, one author web-page snapshot |
+| Newly downloaded | 17 | 14 PDFs, one pinned repository ZIP, two web-page snapshots |
 | Existing course copies linked | 9 | Seven PDFs, one author DOCX manuscript, one package-documentation file |
 | No local full-text copy | 5 | One web-readable PDF with a failed local download; four records assessed from abstracts or metadata |
-| Total | 30 | These records overlap with other course catalogs and should not be added to their counts as unique readings |
+| Total | 31 | These records overlap with other course catalogs and should not be added to their counts as unique readings |
 
-The 25 available local artifacts include 21 PDFs. New originals are grouped under `readings/01_Abstraction/`, `02_Measurement/`, `03_Institutional_Inquiry/`, and `04_Uncertainty_and_Reasons/`. The heterogeneity records use existing course copies or identify access gaps. The [catalog](catalog.json) gives relative paths, source URLs, versions, byte sizes, SHA-256 hashes, and inspection scope. Existing copies remain in their original folders to preserve provenance.
+The 26 available local artifacts include 21 PDFs. New originals are grouped under `readings/01_Abstraction/`, `02_Measurement/`, `03_Institutional_Inquiry/`, and `04_Uncertainty_and_Reasons/`. The heterogeneity records use existing course copies or identify access gaps. The [catalog](catalog.json) gives relative paths, source URLs, versions, byte sizes, SHA-256 hashes, and inspection scope. Existing copies remain in their original folders to preserve provenance.
 
 ## Access Gaps
 
@@ -42,3 +42,7 @@ The saved versions differ from publication versions in several cases. The invers
 Original downloads remain in the instructor’s Dropbox library. This folder’s `.gitignore` excludes `readings/` and `.cache/`. Public course files contain original summaries, bibliographic metadata, source links, and teaching activities. Existing source copies retain their prior rights and publication treatment. An accessible author or university URL does not itself authorize redistributing the full work.
 
 The public synthesis distinguishes a source’s methodological claim from its application to the course cases. Abstract-only entries provide reading leads and limited context. They do not supply unsupported detailed claims about a method or its authors.
+
+## Induction Reading
+
+The complete 1912 chapter was read in its public transcription. The local HTML snapshot records that source version. The course application distinguishes the philosophical problem of induction, observational equivalence in the constructed pricing example, and institutional scope in the electricity example.

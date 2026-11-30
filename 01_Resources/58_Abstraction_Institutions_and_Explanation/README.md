@@ -30,6 +30,10 @@ Four operations require separate treatment: adding controls, fitting a more flex
 
 Two further checks sharpen the argument. Partial identification can leave posterior conclusions dependent on prior assumptions even when reduced-form quantities are accurately estimated (Moon and Schorfheide, 2012). Conversely, inference that allows departures from exact exclusion restrictions demonstrates that methodological rigor can accommodate uncertainty about identification (Conley et al., 2012). These readings support scrutiny of a particular inferential move, including its strongest defensible reply.
 
+## Induction and the Cost of Waiting
+
+[The chicken example](CASE_COMPARISON.md#repetition-induction-and-a-reason-to-investigate) separates a repeated favorable pattern from the justification for extending it (Russell, 1912). M9 §9.67.6, M7 §7.1.1, and Sessions 11 and 14 connect it to the nuance trap, heterogeneity, and institutional evidence. A new observation is useful when it distinguishes the processes relevant to the decision. The absence of certainty leaves the timing and burden of inquiry to be justified.
+
 ## Reasons for Investigation
 
 A household’s reason to avoid an unaffordable essential-service charge remains relevant when a model gives the burden little weight or estimates it imprecisely. A principle that postpones every inquiry until a conventional statistical threshold is met distributes the cost of uncertainty to people who may have little control over the evidence. Its justification requires considering their objections alongside the burdens of investigation, erroneous accusation, or an unnecessary remedy. Reasonable justification differs from agreement obtained under unequal bargaining power (Scanlon, 1998, pp. 192–193).

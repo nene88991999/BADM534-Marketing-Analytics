@@ -100,6 +100,14 @@ The post identifies the symposium’s companion essays and explains the journal 
 
 **Reading scope:** Complete author web post; archive saved. **Access:** New local copy.
 
+### D05: On Induction
+
+Bertrand Russell (1912). *The Problems of Philosophy*, chapter VI. [Primary text](https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_6).
+
+Repeated observations can produce an expectation without settling the grounds for extending it to an unobserved case. The chicken example makes this distinction concrete. The chapter also recognizes that a more refined understanding and additional evidence can change the inference. M9 §9.67.6 connects the argument to explanatory discrimination and decisions about protection.
+
+**Reading scope:** Complete chapter, including its concluding treatment of the inductive principle. **Access:** New local HTML snapshot.
+
 ## Constructs, Indicators, and Prediction
 
 ### B01: Construct Validity in Psychological Tests

@@ -79,3 +79,7 @@ M4 §4.23.4 introduces customer commitments; M7 §§7.36.3–7.36.5 develops com
 [Detailed Markdown](cases/Utility_Calls_and_Household_Costs.md) | [Standalone PDF](Utility_Calls_and_Household_Costs_Case.pdf) | [Data and Python](../03_Data_and_Code/Utility_Cost_Recovery/README.md) | [Slides](../05_Slides/C03_Utility_Calls_and_Household_Costs.md)
 
 The case is included before the glossary in both note volumes. Three boxed call excerpts, eight editable TikZ figures, complete case Python, and a midpoint investigation connect qualitative institutional context to the interpretation of household-cost claims. The corpus contains six selected documents and ten source-checked annotations, with no estimated data-center causal share.
+
+## Induction and Explanatory Scope
+
+M9 §9.67.6 connects the chicken example to the nuance trap, heterogeneity, and household-cost interpretation. M7 §7.1.1 distinguishes numerical convergence from support for a future prediction. An editable TikZ diagram and glossary entries separate repeated observations, competing mechanisms, and the reasons for action.

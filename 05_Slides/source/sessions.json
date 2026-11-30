@@ -6129,7 +6129,7 @@
     "stem": "S11_Prediction_Validation_and_Marketing_Actions",
     "module": "M7",
     "objectives": [
-      "Match validation to deployment and prevent temporal, customer, and label leakage.",
+      "Match validation to deployment, prevent leakage, and distinguish numerical convergence from support for a future prediction.",
       "Compare ranking, calibration, prediction coverage, and decision costs.",
       "Assess representations, source mixtures, and efficiency through the outcomes they support.",
       "Explain how a decision threshold allocates errors and burdens."
@@ -6417,7 +6417,7 @@
           "What happens when error prevalence changes?",
           "Which review alternative reduces both burdens?"
         ],
-        "notes": "Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.",
+        "notes": "Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined. Ask whether another variable would distinguish the competing mechanisms or only describe the same history more closely. Name the evidence that would change the inference and the cost of waiting for it.",
         "source": "[Midpoint activity](activities/S11.md). [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)",
         "activity_phase": 4,
         "activity_minutes": 6
@@ -6640,14 +6640,14 @@
       },
       {
         "kind": "bullets",
-        "title": "A Prediction Threshold Allocates Customer Burdens",
+        "title": "Convergence Within a Model",
         "bullets": [
-          "Ranking accuracy leaves the action threshold open.",
-          "Compare unnecessary review with unresolved customer harm.",
-          "Check calibration, missing complaints, group errors, and reasonable objections."
+          "A stable computation answers a question within its model.",
+          "Repeated success can leave a future change unexplained.",
+          "Seek evidence that distinguishes the competing processes."
         ],
-        "notes": "An accurate model may still send too few serious complaints to human review if the threshold reflects staffing expense alone. Costs borne by customers belong in the decision. Recorded labels can omit people unable to file a complaint, so calibration on those labels has limited scope. M6 §6.44 changes error costs while holding information fixed; M7 §7.48 applies that reasoning to service decisions. A willingness to accept an offer can be predictable while its exploitation remains objectionable.",
-        "source": "../03_Data_and_Code/Evidence_Standards/README.md"
+        "notes": "A feeding history can fit continued care and preparation for slaughter before the outcomes diverge. More detailed records of feeding do not by themselves justify a safety claim. Relevant information about purpose or arrangements can change the inference. Numerical convergence, predictive support, and a justified action have distinct requirements. An accurate model may still send too few serious complaints to human review if the threshold reflects staffing expense alone. Costs borne by customers belong in the decision. Recorded labels can omit people unable to file a complaint, so calibration on those labels has limited scope. M6 §6.44 changes error costs while holding information fixed; M7 §7.48 applies that reasoning to service decisions. A willingness to accept an offer can be predictable while its exploitation remains objectionable.",
+        "source": "(Russell, 1912), [On Induction](https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_6); M7 §7.1.1 and M9 §9.67.6. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
       },
       {
         "kind": "bullets",
@@ -6657,7 +6657,7 @@
           "Which feature becomes available too late?",
           "Does the score support a forecast, an intervention, or both?"
         ],
-        "notes": "A deployment decision needs an explicit chain from information to prediction to action. Each link has its own empirical requirements.",
+        "notes": "A deployment decision needs an explicit chain from information to prediction to action. Each link has its own empirical requirements. A request for more detail should identify the unresolved premise and an observation with different implications under the competing accounts. The protection threshold must also consider who bears the cost of waiting.",
         "source": "M7, Section 7.9, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md"
       }
     ],
@@ -6668,10 +6668,11 @@
       "[Inference Efficiency and Customer-Service Outcomes](../03_Data_and_Code/Inference_Efficiency/README.md)",
       "[Training Mixtures and Conditional Service Outcomes](../03_Data_and_Code/Training_Data_Mixtures/README.md)",
       "[Representation Quality and Customer Decisions](../03_Data_and_Code/Representation_Evaluation/README.md)",
-      "[Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)"
+      "[Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)",
+      "[Induction, Nuance, and Consumer Protection](../01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md#repetition-induction-and-a-reason-to-investigate)"
     ],
     "practice": "Construct demand intervals and complaint-label sets, then evaluate omitted auxiliary bias separately from sampling variance.",
-    "application": "Use twenty minutes for anomaly diagnosis and ten minutes for forecast and grader comparisons. Trace graph-label use within the validation block and preserve every evaluation denominator.",
+    "application": "Use twenty minutes for anomaly diagnosis and ten minutes for forecast and grader comparisons. Trace graph-label use within the validation block and preserve every evaluation denominator. Distinguish numerical convergence, a supported prediction, and reasons for acting under uncertainty.",
     "activity": {
       "title": "A Forecast Threshold and the People It Misses",
       "start_minute": 75,
@@ -8248,7 +8249,7 @@
           "Does the corporate loss translate into a specific human burden?",
           "What observation or argument would make you revise the conclusion?"
         ],
-        "notes": "Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.",
+        "notes": "Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined. Ask whether another variable would distinguish the competing mechanisms or only describe the same history more closely. Name the evidence that would change the inference and the cost of waiting for it.",
         "source": "[Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32.",
         "activity_phase": 4,
         "activity_minutes": 6
@@ -8306,15 +8307,14 @@
         "figure_height": 0.68
       },
       {
-        "kind": "bullets",
-        "title": "Respect for Persons Requires Honest Uncertainty",
-        "bullets": [
-          "An interested party owes reasons for imposing costs on others.",
-          "An insensitive test cannot certify safety through nonrejection.",
-          "Preserve opportunities to challenge evidence and obtain review."
-        ],
-        "notes": "A rule advertising safety whenever a test fails to reject rewards insensitive measurement. Kantian respect concerns the household’s ability to assess the offered reasons; Confucian trustworthiness requires descriptions that match evidence and correction when they fail. Self-interest motivates scrutiny without establishing deliberate deception.",
-        "source": "M9 §§9.25–9.26. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+        "kind": "figure",
+        "title": "A Familiar Pattern Can Conceal Danger",
+        "figure": "../06_Lecture_Notes/figures/M09_induction_and_mechanism.tex",
+        "figure_height": 0.66,
+        "caption": "More detail earns its place when it helps distinguish the processes.",
+        "description": "One repeated feeding history branches to continued care and preparation for slaughter. The branches imply different future treatment. A separate box identifies evidence about purpose, arrangements, and other birds as potentially distinguishing the accounts. This is a conceptual comparison with no estimated probabilities.",
+        "notes": "The example concerns induction: an observed regularity does not by itself establish future safety. A richer model can fit that regularity while leaving the generating process unresolved. Useful refinement supplies evidence with different implications under the competing accounts. The nuance trap arises when additions merely accommodate observations without disciplining the explanation (Healy, 2017). In the pricing construction, distinct taste and restriction components preserve the same likelihood; in the electricity case, future obligations require institutional records. These are related limits of inference, with different formal structures. A rule advertising safety whenever a test fails to reject rewards insensitive measurement. Kantian respect concerns the household’s ability to assess the offered reasons; Confucian trustworthiness requires descriptions that match evidence and correction when they fail. Self-interest motivates scrutiny without establishing deliberate deception. A proportionate inquiry can be justified before a liability claim is established.",
+        "source": "(Russell, 1912), [On Induction](https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_6); (Healy, 2017, pp. 120–123), [article](https://doi.org/10.1177/0735275117709046); M9 §9.67.6. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
       },
       {
         "kind": "bullets",
@@ -8470,10 +8470,11 @@
       "[Public Communication and Publication](../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md)",
       "[Confidentiality, Research Independence, and Public Claims](../01_Resources/45_Data_Truth_and_Norms/05_Restricted_Research/README.md)",
       "[Philosophical Arguments and Stakeholder Reasons](../07_Labs/Philosophical_Arguments/README.md)",
-      "[Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)"
+      "[Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)",
+      "[Induction, Nuance, and Consumer Protection](../01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md#repetition-induction-and-a-reason-to-investigate)"
     ],
     "practice": "Defend a recommendation using factual and normative premises, an affected person's strongest objection, and a feasible alternative. Extended numerical and philosophical cases are optional practice.",
-    "application": "Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy.",
+    "application": "Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy. Distinguish numerical convergence, a supported prediction, and reasons for acting under uncertainty.",
     "activity": {
       "title": "A Scanlonian Assessment of an Article",
       "start_minute": 75,

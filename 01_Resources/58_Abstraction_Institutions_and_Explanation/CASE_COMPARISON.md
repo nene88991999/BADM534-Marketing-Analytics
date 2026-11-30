@@ -60,6 +60,12 @@ For electricity, the premise might be that the selected price measure represents
 
 Careful description contributes evidence before every causal parameter is settled (Besbris and Khan, 2017). In the [utility-call case](../../06_Lecture_Notes/cases/Utility_Calls_and_Household_Costs.md), statements are coded by their evidentiary role and linked to their original context. Cost-recovery language can justify tracing a mechanism; realized household pass-through requires corroboration. This discipline also preserves evidence of offsets or protections that weakens the proposed mechanism.
 
+## Repetition, Induction, and a Reason to Investigate
+
+A repeated feeding history can fit continued care and preparation for slaughter. Recording its details more precisely leaves the distinction unresolved unless the additional information bears on the generating process (Russell, 1912, chapter VI). The problem concerns the justification for extending an observed regularity. It does not establish that every inquiry fails to converge.
+
+The connection to the nuance trap concerns additions that leave the disputed premise untouched (Healy, 2017). In the pricing construction, taste and restriction accounts preserve the observed likelihood; in the electricity case, institutional rules connect historical prices to future obligations. These are different inferential problems. Each requires evidence appropriate to its missing relationship. [M9 §9.67.6](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9676-repetition-induction-and-the-nuance-trap) develops the argument with an editable diagram and the reasons for proportionate inquiry before uncertainty is settled.
+
 ## A Scanlonian Comparison
 
 Consider a principle under which a technically elaborate model is sufficient to dismiss a complaint whenever its preferred estimate fails to cross a conventional threshold. A resident facing an essential-service charge or a consumer facing restricted alternatives can object that this principle makes protection depend on evidence they do not control. The analyst must also consider the personal burdens that an erroneous investigation or intervention would impose. Reasonable rejection concerns these reasons and the available alternatives; technical skill alone cannot settle the principle (Scanlon, 1998).

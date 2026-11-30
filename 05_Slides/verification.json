@@ -1,13 +1,13 @@
 {
-  "verified_on": "2026-11-29",
+  "verified_on": "2026-11-30",
   "artifacts": {
     "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": {
-      "pages": 801,
-      "sha256": "95b7c3c37e1b57085530951a4e38b5cbaebbf4d24a1a160609653fc7fa90bd8b"
+      "pages": 825,
+      "sha256": "724da63ea6ce3d0cfb3ff18b7849b9e093c1d9499bbd5d4513207d76211a2e68"
     },
     "06_Lecture_Notes/Marketing_Dialectics.pdf": {
-      "pages": 251,
-      "sha256": "f94c48b65c19e8487b9af131fe92d3f55b8fa0db8f6183aa48393ec43d7c8755"
+      "pages": 268,
+      "sha256": "3d5a3725314cffb0dfb360e5a3ea8fc71fba4c1ad2f76157c5ac1c394afb38a4"
     },
     "02_Syllabus/Marketing_Analytics_Syllabus.pdf": {
       "pages": 2,
@@ -15,7 +15,7 @@
     },
     "05_Slides/Marketing_Analytics_Lectures.pdf": {
       "pages": 675,
-      "sha256": "c42d29d351637413141d878c053a6096d34290097efd4734072e8028affa2728"
+      "sha256": "ad2cb1c85fb8092b2a33aa96f94d5c20f78d20bc4edca127856831dab801bf95"
     },
     "05_Slides/S01_Marketing_Decisions_and_AI_Coding.pdf": {
       "pages": 45,
@@ -35,7 +35,7 @@
     },
     "05_Slides/S05_Conjoint_and_Product_Design.pdf": {
       "pages": 45,
-      "sha256": "e5e487c3337f538669425f8aa8057df0781297ac43e454a58906170e4a0036fb"
+      "sha256": "70c5a44b28b97633d477c0d37c20dd31b5a563305d906d954cfa40365e7cfd40"
     },
     "05_Slides/S06_Segmentation_and_Customer_Lifetime_Value.pdf": {
       "pages": 45,
@@ -59,11 +59,11 @@
     },
     "05_Slides/S11_Prediction_Validation_and_Marketing_Actions.pdf": {
       "pages": 45,
-      "sha256": "1a1390fcb537c281c983a5d62b139ec934d272a255a7331fb61d5d6ba0fc5425"
+      "sha256": "43b564526adf2db9ac62b96f97acc00e84c34b8afea5a929b4d263e380379571"
     },
     "05_Slides/S12_Recommendation_Systems_and_Customer_Goals.pdf": {
       "pages": 45,
-      "sha256": "c0e744825e4da633a1e6ae3a5f1da58da05ebcb67698a660211c94e0b0ae3261"
+      "sha256": "93acc2e6ab3d00a2674c43f397a09e715c7ae7a88ed3c9d466c19aae4fafa42e"
     },
     "05_Slides/S13_Adaptive_Recommendations_and_Marketing_Budgets.pdf": {
       "pages": 45,
@@ -71,7 +71,7 @@
     },
     "05_Slides/S14_Generative_AI_Consumer_Choice_and_Regulation.pdf": {
       "pages": 45,
-      "sha256": "232bc25b5c694a9e74e4bb035c2a5ec65855aa162cb3ed5dcc10513fca2c12b2"
+      "sha256": "f6f60c5f5c0c5e5ee10b6881599d75202ce8d0254be1c95bc2b88eeb415c2f32"
     },
     "05_Slides/S15_Integrated_Decisions_and_Final_Presentations.pdf": {
       "pages": 45,
@@ -92,6 +92,14 @@
     "05_Slides/C02_Grubhub.pdf": {
       "pages": 45,
       "sha256": "ca6cf8899a85647066aa30e3e8bc4ee3043bd6b4b785da9d1f5b8904910c6f37"
+    },
+    "05_Slides/C03_Utility_Calls_and_Household_Costs.pdf": {
+      "pages": 45,
+      "sha256": "498268988ef87813635bb431f9eef4d63c851d2f4f9f7c057303c18536311a52"
+    },
+    "06_Lecture_Notes/Utility_Calls_and_Household_Costs_Case.pdf": {
+      "pages": 17,
+      "sha256": "2c6d904898edbf951f1447826a9d6eed5cbcdd17972256d56d01e74936447679"
     }
   },
   "session_decks": 15,
@@ -118,25 +126,58 @@
     ],
     "minutes_per_session": 170,
     "midpoint_activities": 15,
-    "distinct_artworks": 35,
+    "distinct_artworks": 37,
     "scheduled_session_artworks": 30,
-    "case_artworks": 5,
-    "distinct_tikz_sources": 158,
-    "local_links_checked": 889,
-    "new_artworks": 22,
-    "retained_artworks": 13,
-    "changed_artwork_pages_visually_reviewed": 35,
-    "presenter_artwork_pages_visually_reviewed": [
-      2,
-      27
-    ],
-    "presenter_session_reviewed": 14,
-    "all_18_pdfs_built": true,
+    "case_artworks": 7,
+    "distinct_tikz_sources": 164,
+    "local_links_checked": 960,
+    "changed_markdown_local_links_checked": 20,
+    "new_section_pdf_destinations_verified": true,
+    "note_pages": {
+      "complete": 825,
+      "dialectics": 268
+    },
     "combined_deck_text_matches_sessions": true,
-    "all_non_art_slide_content_and_timing_match_previous_release": true,
-    "artwork_titles_and_captions_present_in_pdf_and_companion": true,
-    "manifest_hashes_verified": true,
-    "visual_findings": "Complete images, readable titles and captions, consistent parchment layout, and no overlap or clipping on the 35 changed pages. One die detail was corrected and the affected page rebuilt and inspected."
+    "python_source_blocks": 158,
+    "visual_review": {
+      "notes_pdf_pages": {
+        "Marketing_Analytics_Lecture_Notes": [
+          2,
+          402,
+          701,
+          702,
+          703,
+          809,
+          812,
+          816
+        ],
+        "Marketing_Dialectics": [
+          2,
+          144,
+          145,
+          146,
+          252,
+          255,
+          259
+        ]
+      },
+      "session_pdf_pages": {
+        "S11": [
+          44
+        ],
+        "S14": [
+          31
+        ]
+      },
+      "figure_preview": "M09_induction_and_mechanism.png",
+      "finding": "The revised diagram and text are readable without overlap or clipping on reviewed pages."
+    },
+    "scope": "Conceptual exposition, activities, figure, glossary, and navigation; no numerical examples changed.",
+    "build_tools": {
+      "pandoc": "2.12",
+      "tex": "Tectonic",
+      "pdf_render": "Poppler"
+    }
   },
   "execution_scope": "Replaced 17 generic illustrations in the scheduled decks and created five distinct case illustrations. Added editable conceptual captions to all 35 artwork slides. Rebuilt the 15 session decks, two case decks, and combined 675-slide volume. Inspected all changed artwork pages and two Session 14 presenter pages. Numerical analyses and non-art slide content were unchanged; no empirical code was rerun.",
   "reorganization_and_terminology_checks": {
@@ -325,7 +366,7 @@
     },
     "execution_scope": "Three original synthetic examples cover observational discount responses, randomized store-level partial pooling, and imposed revenue/profit/complaint objectives. Seven independent tests and saved-output reconciliation passed. Conditional interval coverage was evaluated across 200 samples; the intervals omit nuisance uncertainty and smoothing bias. All new figures and slides were visually reviewed. After shortening two cross-references, the final module endings and four contents pages were rechecked. Historical checks in other fields concern earlier revisions."
   },
-  "latest_revision": "2026-11-29-content-aligned-watercolors",
+  "latest_revision": "2026-11-30-induction-nuance-and-protection",
   "retail_accessibility_checks_2026_11_18": {
     "verified_on": "2026-11-18",
     "artifacts": {
@@ -3135,6 +3176,81 @@
         "pages": 675,
         "sha256": "c42d29d351637413141d878c053a6096d34290097efd4734072e8028affa2728"
       }
+    }
+  },
+  "induction_nuance_2026_11_30": {
+    "sessions": 15,
+    "slides": 675,
+    "slides_per_session": [
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45
+    ],
+    "minutes_per_session": 170,
+    "midpoint_activities": 15,
+    "distinct_artworks": 37,
+    "scheduled_session_artworks": 30,
+    "case_artworks": 7,
+    "distinct_tikz_sources": 164,
+    "local_links_checked": 960,
+    "changed_markdown_local_links_checked": 20,
+    "new_section_pdf_destinations_verified": true,
+    "note_pages": {
+      "complete": 825,
+      "dialectics": 268
+    },
+    "combined_deck_text_matches_sessions": true,
+    "python_source_blocks": 158,
+    "visual_review": {
+      "notes_pdf_pages": {
+        "Marketing_Analytics_Lecture_Notes": [
+          2,
+          402,
+          701,
+          702,
+          703,
+          809,
+          812,
+          816
+        ],
+        "Marketing_Dialectics": [
+          2,
+          144,
+          145,
+          146,
+          252,
+          255,
+          259
+        ]
+      },
+      "session_pdf_pages": {
+        "S11": [
+          44
+        ],
+        "S14": [
+          31
+        ]
+      },
+      "figure_preview": "M09_induction_and_mechanism.png",
+      "finding": "The revised diagram and text are readable without overlap or clipping on reviewed pages."
+    },
+    "scope": "Conceptual exposition, activities, figure, glossary, and navigation; no numerical examples changed.",
+    "build_tools": {
+      "pandoc": "2.12",
+      "tex": "Tectonic",
+      "pdf_render": "Poppler"
     }
   }
 }

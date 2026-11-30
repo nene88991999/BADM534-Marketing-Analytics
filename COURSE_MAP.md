@@ -126,3 +126,5 @@ The [standalone qualitative case](06_Lecture_Notes/cases/Utility_Calls_and_House
 ## Abstraction and the Interpretation of Harm
 
 [The reading route](01_Resources/58_Abstraction_Institutions_and_Explanation/README.md) connects measurement in M2, heterogeneity in M4, institutional text evidence in M5, power in M6, and reasonable justification in M9. The [comparison](01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md) distinguishes additional controls, flexible distributions, pooling, and integration. A [25-minute discussion](01_Resources/58_Abstraction_Institutions_and_Explanation/DISCUSSION.md) can accompany the utility-call or pricing example.
+
+The [induction comparison](06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9676-repetition-induction-and-the-nuance-trap) connects M7 §7.1.1 to Marketing Dialectics. Sessions 11 and 14 distinguish computational convergence, predictive support, and the justification of action under uncertainty.

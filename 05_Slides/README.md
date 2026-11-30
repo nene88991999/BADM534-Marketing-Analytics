@@ -59,3 +59,7 @@ Sessions 5, 11, 12, and 14 connect customer commitments, component interventions
 [C03: Utility Calls, Infrastructure Costs, and Household Bills](C03_Utility_Calls_and_Household_Costs.pdf) contains 45 slides for an alternative 170-minute sequence. Eight editable TikZ figures and two original ink-and-color paintings connect retrieval, cost allocation, institutional timing, and household reasons. The [companion](C03_Utility_Calls_and_Household_Costs.md) preserves substantive notes and sources. The [activity](../07_Labs/Qualitative_Evidence/CASE_STUDY.md) occupies slides 22–26 and minutes 75–100. It adds no calendar meeting.
 
 Build from `source/utility_case.json` using `build_utility_case.py --tectonic PATH`. The [detailed notes](../06_Lecture_Notes/Utility_Calls_and_Household_Costs_Case.pdf) contain complete case Python and boxed source excerpts.
+
+## Induction and Explanatory Scope
+
+Sessions 11 and 14 connect numerical convergence, repeated observations, and the justification for a future safety claim. The shared conceptual diagram traces one feeding history to two possible processes. The existing midpoint worksheets ask which additional observation would distinguish competing explanations and who bears the cost of waiting.

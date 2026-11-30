@@ -1420,7 +1420,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-11-30-heterogeneity-and-explanatory-discrimination",
+  "revision": "2026-11-30-induction-nuance-and-protection",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2304,8 +2304,8 @@ Generated from course.json and the source files identified below. This file cont
     "case_comparison": "01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md",
     "discussion": "01_Resources/58_Abstraction_Institutions_and_Explanation/DISCUSSION.md",
     "retrieval": "01_Resources/58_Abstraction_Institutions_and_Explanation/RETRIEVAL.md",
-    "source_records": 30,
-    "new_local_artifacts": 16,
+    "source_records": 31,
+    "new_local_artifacts": 17,
     "existing_local_artifacts": 9,
     "records_without_local_full_text": 5,
     "modules": [
@@ -2313,11 +2313,22 @@ Generated from course.json and the source files identified below. This file cont
       "M4",
       "M5",
       "M6",
+      "M7",
       "M9"
     ],
     "scope": "Disciplined abstraction, measurement validity, institutional inquiry, and explicit heterogeneity operations. Connects existing electricity and pricing evidence; no new empirical results. Source originals remain in the local reading library.",
     "focus_passage": "Healy (2017), pp. 122\u2013123: added detail and explanatory scope",
-    "heterogeneity_connection": "Mixture-of-normals choice specification and the existing constructed observational-equivalence example; distinguishes fit, explanation, and conditional pooling."
+    "heterogeneity_connection": "Mixture-of-normals choice specification and the existing constructed observational-equivalence example; distinguishes fit, explanation, and conditional pooling.",
+    "sections": [
+      "M7 \u00a77.1.1",
+      "M9 \u00a79.67.6"
+    ],
+    "sessions": [
+      11,
+      14
+    ],
+    "induction_source": "https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_6",
+    "figure": "06_Lecture_Notes/figures/M09_induction_and_mechanism.tex"
   }
 }
 ```
@@ -2708,6 +2719,8 @@ The [standalone qualitative case](06_Lecture_Notes/cases/Utility_Calls_and_House
 ## Abstraction and the Interpretation of Harm
 
 [The reading route](01_Resources/58_Abstraction_Institutions_and_Explanation/README.md) connects measurement in M2, heterogeneity in M4, institutional text evidence in M5, power in M6, and reasonable justification in M9. The [comparison](01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md) distinguishes additional controls, flexible distributions, pooling, and integration. A [25-minute discussion](01_Resources/58_Abstraction_Institutions_and_Explanation/DISCUSSION.md) can accompany the utility-call or pricing example.
+
+The [induction comparison](06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9676-repetition-induction-and-the-nuance-trap) connects M7 §7.1.1 to Marketing Dialectics. Sessions 11 and 14 distinguish computational convergence, predictive support, and the justification of action under uncertainty.
 
 ---
 
@@ -3161,6 +3174,10 @@ M4 §4.23.4 introduces customer commitments; M7 §§7.36.3–7.36.5 develops com
 
 The case is included before the glossary in both note volumes. Three boxed call excerpts, eight editable TikZ figures, complete case Python, and a midpoint investigation connect qualitative institutional context to the interpretation of household-cost claims. The corpus contains six selected documents and ten source-checked annotations, with no estimated data-center causal share.
 
+## Induction and Explanatory Scope
+
+M9 §9.67.6 connects the chicken example to the nuance trap, heterogeneity, and household-cost interpretation. M7 §7.1.1 distinguishes numerical convergence from support for a future prediction. An editable TikZ diagram and glossary entries separate repeated observations, competing mechanisms, and the reasons for action.
+
 ---
 
 ## Source: 06_Lecture_Notes/Preface.md
@@ -3417,6 +3434,8 @@ The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the l
 
 **Expected Loss.** The probability-weighted consequence of errors or actions under a specified loss function. Choosing the loss function assigns importance to outcomes and affected parties, so optimization requires a defended objective. [M7 §7.7](modules/M07_Prediction_and_Machine_Learning.md#77-thresholds-should-reflect-the-decision); [M6 §6.44](modules/M06_Causal_Inference_and_Experiments.md#644-type-i-and-type-ii-errors-under-unequal-costs).
 
+**Explanatory Discrimination.** The ability of evidence and assumptions to distinguish competing accounts of an observed pattern. Improved fit can leave that distinction unresolved when different mechanisms imply the same observed distribution. [M9 §9.67.6](modules/M09_Marketing_Dialectics.md#9676-repetition-induction-and-the-nuance-trap).
+
 **Expression of Concern.** A formal journal notice identifying unresolved concerns about a published article. It differs from a retraction and does not establish that every result, author, or associated study is fraudulent. [M9 §9.84](modules/M09_Marketing_Dialectics.md#984-misleading-research-replication-and-correction).
 
 **External Validity.** The credibility of extending a finding to a different population, setting, policy, or period. A well-identified effect in one study requires additional reasoning to support its use under changed conditions. [M6 §6.21](modules/M06_Causal_Inference_and_Experiments.md#621-experimental-evidence-and-ai-assisted-decisions); [M8 §8.18](modules/M08_Current_Topics_and_Integrated_Decisions.md#818-model-updates-and-the-decision-to-revisit-an-analysis).
@@ -3472,6 +3491,8 @@ The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the l
 ## I
 
 **Identification.** Whether a target is uniquely determined by the information and assumptions available. Observationally equivalent explanations can leave a target unidentified even with unlimited data from the same observation process. [M9 §9.40.3](modules/M09_Marketing_Dialectics.md#9403-compatibility-identification-and-valuation); [M6 §6.38](modules/M06_Causal_Inference_and_Experiments.md#638-equal-historical-fit-and-different-price-effects); [M6 §6.52](modules/M06_Causal_Inference_and_Experiments.md#652-identification-detection-and-the-cost-of-waiting).
+
+**Induction.** Inference from observed cases to unobserved cases or a broader regularity. Repetition can support an expectation while leaving its extension dependent on assumptions about the generating process (Russell, 1912). [M9 §9.67.6](modules/M09_Marketing_Dialectics.md#9676-repetition-induction-and-the-nuance-trap).
 
 **Inductive Risk.** The risk of error when evidence supports an inference without determining its truth with certainty. The consequences of accepting or rejecting a claim can matter for evidential standards and decisions about action. [M9 §9.52](modules/M09_Marketing_Dialectics.md#952-truth-warrant-and-the-different-force-of-norms); [M9 §9.58](modules/M09_Marketing_Dialectics.md#958-a-reasonable-principle-for-acting-under-uncertainty); [M9 §9.86.5](modules/M09_Marketing_Dialectics.md#9865-the-right-to-an-inquiry).
 
@@ -3586,6 +3607,8 @@ The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the l
 **Noumenon.** An object considered apart from the conditions of sensible intuition. In its negative Kantian use, it marks a limit on theoretical cognition; it is not simply an unmeasured variable awaiting a better dataset (Kant, 1781/1787). [M9 §9.41](modules/M09_Marketing_Dialectics.md#941-phenomena-noumena-and-the-ends-of-analysis).
 
 **Null Hypothesis.** The parameter restriction or class of states against which a statistical procedure evaluates evidence. A zero-effect null and a null containing harmful effects pose different inferential questions. [M6 §6.47](modules/M06_Causal_Inference_and_Experiments.md#647-choosing-the-null-for-a-claim-about-harm).
+
+**Numerical Convergence.** The stabilization of an iterative computation according to a specified criterion. It does not establish that the model’s interpretation, future applicability, or recommended action is justified. [M9 §9.67.6](modules/M09_Marketing_Dialectics.md#9676-repetition-induction-and-the-nuance-trap).
 
 ## O
 
@@ -3940,6 +3963,10 @@ Sessions 5, 11, 12, and 14 connect customer commitments, component interventions
 [C03: Utility Calls, Infrastructure Costs, and Household Bills](C03_Utility_Calls_and_Household_Costs.pdf) contains 45 slides for an alternative 170-minute sequence. Eight editable TikZ figures and two original ink-and-color paintings connect retrieval, cost allocation, institutional timing, and household reasons. The [companion](C03_Utility_Calls_and_Household_Costs.md) preserves substantive notes and sources. The [activity](../07_Labs/Qualitative_Evidence/CASE_STUDY.md) occupies slides 22–26 and minutes 75–100. It adds no calendar meeting.
 
 Build from `source/utility_case.json` using `build_utility_case.py --tectonic PATH`. The [detailed notes](../06_Lecture_Notes/Utility_Calls_and_Household_Costs_Case.pdf) contain complete case Python and boxed source excerpts.
+
+## Induction and Explanatory Scope
+
+Sessions 11 and 14 connect numerical convergence, repeated observations, and the justification for a future safety claim. The shared conceptual diagram traces one feeding history to two possible processes. The existing midpoint worksheets ask which additional observation would distinguish competing explanations and who bears the cost of waiting.
 
 ---
 
@@ -5111,6 +5138,10 @@ Session 5 connects representations to product decisions; Session 11 checks compo
 ## Utility Calls and Household Costs
 
 [C03](C03_Utility_Calls_and_Household_Costs.md) is a 170-minute alternative sequence for M5, M6, and M9, with 45 slides and a 25-minute investigation at minutes 75–100. It deepens the utility evidence in Sessions 7 and 14 without changing the 15-meeting calendar. Students trace claims through recovery, allocation, approval, and household payment, then defend a proportionate inquiry.
+
+## Induction and Reasons for Protection
+
+Session 11 distinguishes numerical convergence from support for future prediction. Session 14 connects the chicken example to the nuance trap, heterogeneous demand, and institutional cost recovery. Both midpoint worksheets include a question about evidence that distinguishes competing processes, within their existing 25-minute allocation. The 45-slide, 170-minute sequences are preserved.
 
 ---
 
@@ -8937,6 +8968,26 @@ The consequential question is whether an institutional reward for precision disp
 \noindent A metric can change the goal pursued when its simplified expression comes to dominate richer practical reasoning. Value capture concerns this displacement of deliberation and the resulting loss of control over how one's values are articulated (Nguyen, 2024). An engagement score can begin as information about a service and become the institution's definition of whether the service benefits its users. Optimizing that score more accurately can deepen the displacement.
 
 The consequences of error also bear on evidentiary judgment (Douglas, 2000). A narrow interval is one reason to trust a conditional calculation; it supplies no complete reason for imposing the consequences of that calculation on other people. A contractualist assessment compares principles through the reasons affected persons have to reject them (Scanlon, 1998, chapter 5). If the analyst treats accuracy as overriding those reasons, a statistical virtue has become an unargued moral priority. The institution owes an explanation of that priority to those who bear its costs.
+
+### 9.67.6 Repetition, Induction, and the Nuance Trap
+
+\noindent A decision about protection can arise before past observations settle what will happen next. A chicken fed each day expects another feeding, yet the same person eventually kills it. The example separates an expectation produced by repetition from the reasons supporting an inference beyond observed experience (Russell, 1912, chapter VI). A long history of favorable treatment supplies evidence about that history. Extending it to future safety requires assumptions about the process that generated it.
+
+Consider two possible accounts of the feeding period. One attributes feeding to continued care. The other attributes it to preparation for slaughter. Both can accommodate the same observed sequence before their implications diverge. Recording the hour, weather, and quantity of food more precisely may improve a forecast within that sequence while leaving the difference between the accounts unresolved. The missing relationship concerns the purpose and conditions of feeding. Records about arrangements for the animals or outcomes for other birds could bear on that relationship.
+
+The problem of induction does not imply that inquiry must fail to converge or that additional evidence is useless. Numerical convergence describes the behavior of a computation under its specified model. A supported prediction also requires a defensible connection between the observed setting and the target situation. A justified protective action requires reasons for accepting the consequences of error. Success in one of these tasks supplies no automatic answer to the others. The chapter explicitly allows that a more refined understanding would help the chicken and that additional evidence can change a probability judgment (Russell, 1912, chapter VI).
+
+![One feeding history is compatible with continued care and preparation for slaughter, which imply different future treatment. Further measurements of the same history can leave those accounts unresolved. Evidence about purpose, arrangements, or the treatment of other birds may distinguish them. This is a conceptual comparison, with no estimated probabilities.](../figures/M09_induction_and_mechanism.png)
+
+The nuance trap appears when a demand for more detail has no clear relationship to a disputed premise. A framework can expand to accommodate additional observations while its explanatory claims become harder to challenge (Healy, 2017, pp. 120–123). A useful addition specifies what it changes and which observation would weaken an account. A reference to another latent category or contextual factor leaves the argument incomplete until that relationship is established. An analysis can become increasingly precise about a recurring pattern while remaining poorly informed about the process that makes the pattern dangerous.
+
+The pricing example in §4.31 poses a related identification problem. Its imposed taste and restriction components can offset one another while preserving the observed response distribution. The ambiguity occurs with both one- and two-component mixtures. The documented mixture-of-normals choice model supplies a concrete example of distributional flexibility (Rossi, 2025), while the course construction identifies a separate interpretive limitation. The chicken example concerns extending experience to an unobserved situation; the pricing construction concerns competing mechanisms with the same observed-data distribution. Both require an account of why the available evidence supports the broader conclusion. Neither establishes that all flexible models conceal harm.
+
+In the electricity case, a favorable historical estimate can leave exposure under new investment commitments, recovery rules, or demand conditions unresolved. A cost-allocation order that specifies a charge, customer class, and recovery period can address that uncertainty more directly than another descriptive subdivision of the historical sample. The [utility-call case](../cases/Utility_Calls_and_Household_Costs.md) distinguishes forecasts, requests, approvals, and payments. Later records inform a mechanism and the reach of reassurance; their timing limits their use against an earlier-period estimate.
+
+The moral question concerns who bears the cost while the uncertainty remains. A principle requiring complete explanatory closure before any inquiry can leave residents or consumers exposed throughout that delay. Affected people can reasonably demand that the institution justify the timing and scope of its response, taking account of the burdens of both action and inaction (Scanlon, 1998, chapter 5). A targeted request for records and a finding of liability have different consequences and require different support. The absence of certainty leaves a decision to justify; it does not authorize indefinite reassurance or establish wrongdoing.
+
+The [primary chapter and related reading guide](../../01_Resources/58_Abstraction_Institutions_and_Explanation/READINGS.md#d05-on-induction) support the distinction between repeated observations, explanatory discrimination, and a reasonable decision under uncertainty.
 
 ## 9.68 Worked Assessments of the Missing Object
 
@@ -20876,6 +20927,10 @@ Which threshold would you choose, and whose errors would that choice prioritize?
 - What happens when error prevalence changes?
 - Which review alternative reduces both burdens?
 
+## Repetition and the Missing Premise
+
+A repeated favorable outcome can be compatible with different generating processes. Identify two accounts consistent with the supplied evidence. Propose one additional observation that would distinguish them, then explain whether waiting for it is reasonable for the person exposed to harm. Additional detail should change a disputed premise; numerical convergence alone leaves the premise unresolved. [Induction and the nuance trap](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9676-repetition-induction-and-the-nuance-trap) supplies the conceptual comparison. Use this question within the existing challenge-and-comparison period.
+
 ## Interpretation
 
 Predictive metrics answer different questions. A model’s ranking, probability calibration, and deployment threshold each influence the queue. A moral argument about the missed customer cannot be replaced by the aggregate accuracy statistic.
@@ -21044,6 +21099,10 @@ Which proposed principle could an affected person reasonably reject?
 - Whose voice or evidence is missing?
 - Does the corporate loss translate into a specific human burden?
 - What observation or argument would make you revise the conclusion?
+
+## Repetition and the Missing Premise
+
+A repeated favorable outcome can be compatible with different generating processes. Identify two accounts consistent with the supplied evidence. Propose one additional observation that would distinguish them, then explain whether waiting for it is reasonable for the person exposed to harm. Additional detail should change a disputed premise; numerical convergence alone leaves the premise unresolved. [Induction and the nuance trap](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9676-repetition-induction-and-the-nuance-trap) supplies the conceptual comparison. Use this question within the existing challenge-and-comparison period.
 
 ## Interpretation
 
@@ -25347,6 +25406,10 @@ Four operations require separate treatment: adding controls, fitting a more flex
 
 Two further checks sharpen the argument. Partial identification can leave posterior conclusions dependent on prior assumptions even when reduced-form quantities are accurately estimated (Moon and Schorfheide, 2012). Conversely, inference that allows departures from exact exclusion restrictions demonstrates that methodological rigor can accommodate uncertainty about identification (Conley et al., 2012). These readings support scrutiny of a particular inferential move, including its strongest defensible reply.
 
+## Induction and the Cost of Waiting
+
+[The chicken example](CASE_COMPARISON.md#repetition-induction-and-a-reason-to-investigate) separates a repeated favorable pattern from the justification for extending it (Russell, 1912). M9 §9.67.6, M7 §7.1.1, and Sessions 11 and 14 connect it to the nuance trap, heterogeneity, and institutional evidence. A new observation is useful when it distinguishes the processes relevant to the decision. The absence of certainty leaves the timing and burden of inquiry to be justified.
+
 ## Reasons for Investigation
 
 A household’s reason to avoid an unaffordable essential-service charge remains relevant when a model gives the burden little weight or estimates it imprecisely. A principle that postpones every inquiry until a conventional statistical threshold is met distributes the cost of uncertainty to people who may have little control over the evidence. Its justification requires considering their objections alongside the burdens of investigation, erroneous accusation, or an unnecessary remedy. Reasonable justification differs from agreement obtained under unequal bargaining power (Scanlon, 1998, pp. 192–193).
@@ -25464,6 +25527,14 @@ Kieran Healy (2017). *Author’s blog, June 27, 2017*. [Source](https://kieranhe
 The post identifies the symposium’s companion essays and explains the journal word-use comparison. Relative growth and starting levels can convey different descriptive patterns. The accompanying counts are not a ranking of disciplines’ explanatory quality.
 
 **Reading scope:** Complete author web post; archive saved. **Access:** New local copy.
+
+### D05: On Induction
+
+Bertrand Russell (1912). *The Problems of Philosophy*, chapter VI. [Primary text](https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_6).
+
+Repeated observations can produce an expectation without settling the grounds for extending it to an unobserved case. The chicken example makes this distinction concrete. The chapter also recognizes that a more refined understanding and additional evidence can change the inference. M9 §9.67.6 connects the argument to explanatory discrimination and decisions about protection.
+
+**Reading scope:** Complete chapter, including its concluding treatment of the inductive principle. **Access:** New local HTML snapshot.
 
 ## Constructs, Indicators, and Prediction
 
@@ -25685,6 +25756,12 @@ For electricity, the premise might be that the selected price measure represents
 
 Careful description contributes evidence before every causal parameter is settled (Besbris and Khan, 2017). In the [utility-call case](../../06_Lecture_Notes/cases/Utility_Calls_and_Household_Costs.md), statements are coded by their evidentiary role and linked to their original context. Cost-recovery language can justify tracing a mechanism; realized household pass-through requires corroboration. This discipline also preserves evidence of offsets or protections that weakens the proposed mechanism.
 
+## Repetition, Induction, and a Reason to Investigate
+
+A repeated feeding history can fit continued care and preparation for slaughter. Recording its details more precisely leaves the distinction unresolved unless the additional information bears on the generating process (Russell, 1912, chapter VI). The problem concerns the justification for extending an observed regularity. It does not establish that every inquiry fails to converge.
+
+The connection to the nuance trap concerns additions that leave the disputed premise untouched (Healy, 2017). In the pricing construction, taste and restriction accounts preserve the observed likelihood; in the electricity case, institutional rules connect historical prices to future obligations. These are different inferential problems. Each requires evidence appropriate to its missing relationship. [M9 §9.67.6](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9676-repetition-induction-and-the-nuance-trap) develops the argument with an editable diagram and the reasons for proportionate inquiry before uncertainty is settled.
+
 ## A Scanlonian Comparison
 
 Consider a principle under which a technically elaborate model is sufficient to dismiss a complaint whenever its preferred estimate fails to cross a conventional threshold. A resident facing an essential-service charge or a consumer facing restricted alternatives can object that this principle makes protection depend on evidence they do not control. The analyst must also consider the personal burdens that an erroneous investigation or intervention would impose. Reasonable rejection concerns these reasons and the available alternatives; technical skill alone cannot settle the principle (Scanlon, 1998).
@@ -25717,6 +25794,8 @@ Exchange your proposal with another group. Identify a possible observation that 
 
 For the pricing example, use the [explanatory-discrimination comparison](CASE_COMPARISON.md#flexible-description-and-explanatory-discrimination): identify two mechanisms compatible with the same fitted response distribution, then specify a record with different implications under those mechanisms. Explain why adding another mixture component would leave the constructed ambiguity unresolved. Separately, explain why a broader heterogeneity distribution can reduce shrinkage. For the electricity example, explain why a valid current cost allocation and a future exposure concern can coexist. The stronger argument preserves the distinction that changes its conclusion.
 
+Use the [induction comparison](CASE_COMPARISON.md#repetition-induction-and-a-reason-to-investigate) to distinguish numerical convergence, support for an unobserved outcome, and reasons for a protective action. Identify whether the proposed refinement changes the available evidence or only describes the same observations more closely.
+
 ## Justify the Action: 6 Minutes
 
 Give a short recommendation containing the action, its strongest evidentiary reason, a serious objection from an affected person, and a condition for revision. Compare the burdens of requesting information with the burdens of declaring wrongdoing or dismissing the complaint. Explain why the recommendation is reasonable from the position of the person most exposed to a mistaken decision.
@@ -25745,12 +25824,12 @@ The collection starts from the requested Sociological Theory article, its three 
 
 | Access Category | Records | Contents |
 | --- | ---: | --- |
-| Newly downloaded | 16 | 14 PDFs, one pinned repository ZIP, one author web-page snapshot |
+| Newly downloaded | 17 | 14 PDFs, one pinned repository ZIP, two web-page snapshots |
 | Existing course copies linked | 9 | Seven PDFs, one author DOCX manuscript, one package-documentation file |
 | No local full-text copy | 5 | One web-readable PDF with a failed local download; four records assessed from abstracts or metadata |
-| Total | 30 | These records overlap with other course catalogs and should not be added to their counts as unique readings |
+| Total | 31 | These records overlap with other course catalogs and should not be added to their counts as unique readings |
 
-The 25 available local artifacts include 21 PDFs. New originals are grouped under `readings/01_Abstraction/`, `02_Measurement/`, `03_Institutional_Inquiry/`, and `04_Uncertainty_and_Reasons/`. The heterogeneity records use existing course copies or identify access gaps. The [catalog](catalog.json) gives relative paths, source URLs, versions, byte sizes, SHA-256 hashes, and inspection scope. Existing copies remain in their original folders to preserve provenance.
+The 26 available local artifacts include 21 PDFs. New originals are grouped under `readings/01_Abstraction/`, `02_Measurement/`, `03_Institutional_Inquiry/`, and `04_Uncertainty_and_Reasons/`. The heterogeneity records use existing course copies or identify access gaps. The [catalog](catalog.json) gives relative paths, source URLs, versions, byte sizes, SHA-256 hashes, and inspection scope. Existing copies remain in their original folders to preserve provenance.
 
 ## Access Gaps
 
@@ -25779,6 +25858,10 @@ The saved versions differ from publication versions in several cases. The invers
 Original downloads remain in the instructor’s Dropbox library. This folder’s `.gitignore` excludes `readings/` and `.cache/`. Public course files contain original summaries, bibliographic metadata, source links, and teaching activities. Existing source copies retain their prior rights and publication treatment. An accessible author or university URL does not itself authorize redistributing the full work.
 
 The public synthesis distinguishes a source’s methodological claim from its application to the course cases. Abstract-only entries provide reading leads and limited context. They do not supply unsupported detailed claims about a method or its authors.
+
+## Induction Reading
+
+The complete 1912 chapter was read in its public transcription. The local HTML snapshot records that source version. The course application distinguishes the philosophical problem of induction, observational equivalence in the constructed pricing example, and institutional scope in the electricity example.
 
 ---
 

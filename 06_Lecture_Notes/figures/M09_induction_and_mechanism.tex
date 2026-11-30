@@ -1,0 +1,16 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[align=center,font=\small\bfseries] at (1.2,4.1) {Observed History};
+\node[align=center,font=\small\bfseries] at (5.5,4.1) {Possible Process};
+\node[align=center,font=\small\bfseries] at (10.0,4.1) {Future Implication};
+\node[box,text width=2.4cm,minimum height=1.2cm] (history) at (1.2,2.2) {Repeated\\feeding};
+\node[box,text width=2.6cm,minimum height=1.0cm] (care) at (5.5,3.2) {Continued\\care};
+\node[orangebox,text width=2.6cm,minimum height=1.0cm] (slaughter) at (5.5,1.2) {Preparation\\for slaughter};
+\node[box,text width=2.5cm,minimum height=1.0cm] (futurecare) at (10.0,3.2) {Feeding\\continues};
+\node[orangebox,text width=2.5cm,minimum height=1.0cm] (futureharm) at (10.0,1.2) {Harm ends the\\observed pattern};
+\draw[edge] (history.east) -- (3.1,2.2) |- (care.west);
+\draw[accent] (3.1,2.2) |- (slaughter.west);
+\draw[edge] (care.east) -- (futurecare.west);
+\draw[accent] (slaughter.east) -- (futureharm.west);
+\node[orangebox,text width=10.9cm,minimum height=.85cm] at (5.5,-.35) {Evidence about purpose, arrangements, or other birds\\can distinguish the accounts.};
+\node[align=center,text width=11.5cm,font=\footnotesize] at (5.5,-1.45) {Conceptual comparison with no estimated probabilities.};
+\end{tikzpicture}

@@ -8,7 +8,7 @@ Session 11. M7. 170 minutes.
 
 ## Learning Objectives
 
-- Match validation to deployment and prevent temporal, customer, and label leakage.
+- Match validation to deployment, prevent leakage, and distinguish numerical convergence from support for a future prediction.
 - Compare ranking, calibration, prediction coverage, and decision costs.
 - Assess representations, source mixtures, and efficiency through the outcomes they support.
 - Explain how a decision threshold allocates errors and burdens.
@@ -22,6 +22,7 @@ Session 11. M7. 170 minutes.
 - [Training Mixtures and Conditional Service Outcomes](../03_Data_and_Code/Training_Data_Mixtures/README.md)
 - [Representation Quality and Customer Decisions](../03_Data_and_Code/Representation_Evaluation/README.md)
 - [Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)
+- [Induction, Nuance, and Consumer Protection](../01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md#repetition-induction-and-a-reason-to-investigate)
 
 [Midpoint activity: A Forecast Threshold and the People It Misses](activities/S11.md)
 
@@ -314,7 +315,7 @@ Source: [Midpoint activity](activities/S11.md). [M7 lecture notes](../06_Lecture
 - What happens when error prevalence changes?
 - Which review alternative reduces both burdens?
 
-Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined. Ask whether another variable would distinguish the competing mechanisms or only describe the same history more closely. Name the evidence that would change the inference and the cost of waiting for it.
 
 Source: [Midpoint activity](activities/S11.md). [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
 
@@ -540,15 +541,15 @@ A constant answer rule can preserve every response across copies and deleted his
 
 Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).
 
-## Slide 44: A Prediction Threshold Allocates Customer Burdens
+## Slide 44: Convergence Within a Model
 
-- Ranking accuracy leaves the action threshold open.
-- Compare unnecessary review with unresolved customer harm.
-- Check calibration, missing complaints, group errors, and reasonable objections.
+- A stable computation answers a question within its model.
+- Repeated success can leave a future change unexplained.
+- Seek evidence that distinguishes the competing processes.
 
-An accurate model may still send too few serious complaints to human review if the threshold reflects staffing expense alone. Costs borne by customers belong in the decision. Recorded labels can omit people unable to file a complaint, so calibration on those labels has limited scope. M6 §6.44 changes error costs while holding information fixed; M7 §7.48 applies that reasoning to service decisions. A willingness to accept an offer can be predictable while its exploitation remains objectionable.
+A feeding history can fit continued care and preparation for slaughter before the outcomes diverge. More detailed records of feeding do not by themselves justify a safety claim. Relevant information about purpose or arrangements can change the inference. Numerical convergence, predictive support, and a justified action have distinct requirements. An accurate model may still send too few serious complaints to human review if the threshold reflects staffing expense alone. Costs borne by customers belong in the decision. Recorded labels can omit people unable to file a complaint, so calibration on those labels has limited scope. M6 §6.44 changes error costs while holding information fixed; M7 §7.48 applies that reasoning to service decisions. A willingness to accept an offer can be predictable while its exploitation remains objectionable.
 
-Source: ../03_Data_and_Code/Evidence_Standards/README.md
+Source: (Russell, 1912), [On Induction](https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_6); M7 §7.1.1 and M9 §9.67.6. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
 ## Slide 45: Prediction Discussion
 
@@ -556,6 +557,6 @@ Source: ../03_Data_and_Code/Evidence_Standards/README.md
 - Which feature becomes available too late?
 - Does the score support a forecast, an intervention, or both?
 
-A deployment decision needs an explicit chain from information to prediction to action. Each link has its own empirical requirements.
+A deployment decision needs an explicit chain from information to prediction to action. Each link has its own empirical requirements. A request for more detail should identify the unresolved premise and an observation with different implications under the competing accounts. The protection threshold must also consider who bears the cost of waiting.
 
 Source: M7, Section 7.9, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md

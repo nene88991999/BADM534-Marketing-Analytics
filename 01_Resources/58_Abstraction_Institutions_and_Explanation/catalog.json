@@ -838,5 +838,30 @@
       "M6",
       "M9"
     ]
+  },
+  {
+    "id": "D05",
+    "category": "01_Abstraction",
+    "authors": "Bertrand Russell",
+    "year": 1912,
+    "title": "On Induction",
+    "venue": "The Problems of Philosophy, chapter VI",
+    "url": "https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_6",
+    "download_url": "https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_6",
+    "retrieved_url": "https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_6",
+    "version": "Wikisource transcription of the 1912 chapter; stable revision 4987971",
+    "local_path": "readings/01_Abstraction/Russell_ProblemsOfPhilosophy1912_Chapter6.html",
+    "access": "downloaded",
+    "bytes": 88806,
+    "sha256": "3a9e25bd8a829f0d20a35d73cf75e8ab52639ad786b2f641054bb7f97fad5993",
+    "checked_on": "2026-11-30",
+    "rights": "1912 text is public domain in the United States; website licensing and attribution are retained. The HTML snapshot remains excluded from Git.",
+    "inspection": "Complete chapter, especially the chicken example and concluding discussion of the inductive principle.",
+    "teaching_use": "Distinguish expectations produced by repetition from justification for extending them. Additional evidence can change the inference. Numerical convergence and protection decisions are separate questions. The connection to a nuance trap is a course application, not an assertion that the chapter rejects all refinement or proves inevitable nonconvergence.",
+    "modules": [
+      "M4",
+      "M7",
+      "M9"
+    ]
   }
 ]

@@ -232,6 +232,8 @@
 
 **Expected Loss.** The probability-weighted consequence of errors or actions under a specified loss function. Choosing the loss function assigns importance to outcomes and affected parties, so optimization requires a defended objective. [M7 §7.7](modules/M07_Prediction_and_Machine_Learning.md#77-thresholds-should-reflect-the-decision); [M6 §6.44](modules/M06_Causal_Inference_and_Experiments.md#644-type-i-and-type-ii-errors-under-unequal-costs).
 
+**Explanatory Discrimination.** The ability of evidence and assumptions to distinguish competing accounts of an observed pattern. Improved fit can leave that distinction unresolved when different mechanisms imply the same observed distribution. [M9 §9.67.6](modules/M09_Marketing_Dialectics.md#9676-repetition-induction-and-the-nuance-trap).
+
 **Expression of Concern.** A formal journal notice identifying unresolved concerns about a published article. It differs from a retraction and does not establish that every result, author, or associated study is fraudulent. [M9 §9.84](modules/M09_Marketing_Dialectics.md#984-misleading-research-replication-and-correction).
 
 **External Validity.** The credibility of extending a finding to a different population, setting, policy, or period. A well-identified effect in one study requires additional reasoning to support its use under changed conditions. [M6 §6.21](modules/M06_Causal_Inference_and_Experiments.md#621-experimental-evidence-and-ai-assisted-decisions); [M8 §8.18](modules/M08_Current_Topics_and_Integrated_Decisions.md#818-model-updates-and-the-decision-to-revisit-an-analysis).
@@ -287,6 +289,8 @@
 ## I
 
 **Identification.** Whether a target is uniquely determined by the information and assumptions available. Observationally equivalent explanations can leave a target unidentified even with unlimited data from the same observation process. [M9 §9.40.3](modules/M09_Marketing_Dialectics.md#9403-compatibility-identification-and-valuation); [M6 §6.38](modules/M06_Causal_Inference_and_Experiments.md#638-equal-historical-fit-and-different-price-effects); [M6 §6.52](modules/M06_Causal_Inference_and_Experiments.md#652-identification-detection-and-the-cost-of-waiting).
+
+**Induction.** Inference from observed cases to unobserved cases or a broader regularity. Repetition can support an expectation while leaving its extension dependent on assumptions about the generating process (Russell, 1912). [M9 §9.67.6](modules/M09_Marketing_Dialectics.md#9676-repetition-induction-and-the-nuance-trap).
 
 **Inductive Risk.** The risk of error when evidence supports an inference without determining its truth with certainty. The consequences of accepting or rejecting a claim can matter for evidential standards and decisions about action. [M9 §9.52](modules/M09_Marketing_Dialectics.md#952-truth-warrant-and-the-different-force-of-norms); [M9 §9.58](modules/M09_Marketing_Dialectics.md#958-a-reasonable-principle-for-acting-under-uncertainty); [M9 §9.86.5](modules/M09_Marketing_Dialectics.md#9865-the-right-to-an-inquiry).
 
@@ -401,6 +405,8 @@
 **Noumenon.** An object considered apart from the conditions of sensible intuition. In its negative Kantian use, it marks a limit on theoretical cognition; it is not simply an unmeasured variable awaiting a better dataset (Kant, 1781/1787). [M9 §9.41](modules/M09_Marketing_Dialectics.md#941-phenomena-noumena-and-the-ends-of-analysis).
 
 **Null Hypothesis.** The parameter restriction or class of states against which a statistical procedure evaluates evidence. A zero-effect null and a null containing harmful effects pose different inferential questions. [M6 §6.47](modules/M06_Causal_Inference_and_Experiments.md#647-choosing-the-null-for-a-claim-about-harm).
+
+**Numerical Convergence.** The stabilization of an iterative computation according to a specified criterion. It does not establish that the model’s interpretation, future applicability, or recommended action is justified. [M9 §9.67.6](modules/M09_Marketing_Dialectics.md#9676-repetition-induction-and-the-nuance-trap).
 
 ## O
 

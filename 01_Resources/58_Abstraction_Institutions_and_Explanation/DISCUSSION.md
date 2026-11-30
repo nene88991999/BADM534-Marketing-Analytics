@@ -20,6 +20,8 @@ Exchange your proposal with another group. Identify a possible observation that 
 
 For the pricing example, use the [explanatory-discrimination comparison](CASE_COMPARISON.md#flexible-description-and-explanatory-discrimination): identify two mechanisms compatible with the same fitted response distribution, then specify a record with different implications under those mechanisms. Explain why adding another mixture component would leave the constructed ambiguity unresolved. Separately, explain why a broader heterogeneity distribution can reduce shrinkage. For the electricity example, explain why a valid current cost allocation and a future exposure concern can coexist. The stronger argument preserves the distinction that changes its conclusion.
 
+Use the [induction comparison](CASE_COMPARISON.md#repetition-induction-and-a-reason-to-investigate) to distinguish numerical convergence, support for an unobserved outcome, and reasons for a protective action. Identify whether the proposed refinement changes the available evidence or only describes the same observations more closely.
+
 ## Justify the Action: 6 Minutes
 
 Give a short recommendation containing the action, its strongest evidentiary reason, a serious objection from an affected person, and a condition for revision. Compare the burdens of requesting information with the burdens of declaring wrongdoing or dismissing the complaint. Explain why the recommendation is reasonable from the position of the person most exposed to a mistaken decision.

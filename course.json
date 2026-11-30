@@ -1411,7 +1411,7 @@
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-11-30-heterogeneity-and-explanatory-discrimination",
+  "revision": "2026-11-30-induction-nuance-and-protection",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2295,8 +2295,8 @@
     "case_comparison": "01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md",
     "discussion": "01_Resources/58_Abstraction_Institutions_and_Explanation/DISCUSSION.md",
     "retrieval": "01_Resources/58_Abstraction_Institutions_and_Explanation/RETRIEVAL.md",
-    "source_records": 30,
-    "new_local_artifacts": 16,
+    "source_records": 31,
+    "new_local_artifacts": 17,
     "existing_local_artifacts": 9,
     "records_without_local_full_text": 5,
     "modules": [
@@ -2304,10 +2304,21 @@
       "M4",
       "M5",
       "M6",
+      "M7",
       "M9"
     ],
     "scope": "Disciplined abstraction, measurement validity, institutional inquiry, and explicit heterogeneity operations. Connects existing electricity and pricing evidence; no new empirical results. Source originals remain in the local reading library.",
     "focus_passage": "Healy (2017), pp. 122–123: added detail and explanatory scope",
-    "heterogeneity_connection": "Mixture-of-normals choice specification and the existing constructed observational-equivalence example; distinguishes fit, explanation, and conditional pooling."
+    "heterogeneity_connection": "Mixture-of-normals choice specification and the existing constructed observational-equivalence example; distinguishes fit, explanation, and conditional pooling.",
+    "sections": [
+      "M7 §7.1.1",
+      "M9 §9.67.6"
+    ],
+    "sessions": [
+      11,
+      14
+    ],
+    "induction_source": "https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_6",
+    "figure": "06_Lecture_Notes/figures/M09_induction_and_mechanism.tex"
   }
 }

@@ -22,6 +22,7 @@ Session 14. M8, M9. 170 minutes.
 - [Confidentiality, Research Independence, and Public Claims](../01_Resources/45_Data_Truth_and_Norms/05_Restricted_Research/README.md)
 - [Philosophical Arguments and Stakeholder Reasons](../07_Labs/Philosophical_Arguments/README.md)
 - [Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)
+- [Induction, Nuance, and Consumer Protection](../01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md#repetition-induction-and-a-reason-to-investigate)
 
 [Midpoint activity: A Scanlonian Assessment of an Article](activities/S14.md)
 
@@ -306,7 +307,7 @@ Source: [Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lec
 - Does the corporate loss translate into a specific human burden?
 - What observation or argument would make you revise the conclusion?
 
-Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined. Ask whether another variable would distinguish the competing mechanisms or only describe the same history more closely. Name the evidence that would change the inference and the cost of waiting for it.
 
 Source: [Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32.
 
@@ -366,15 +367,17 @@ A statement that a test failed to detect an effect differs from a bound excludin
 
 Source: Marketing Analytics Lecture Notes, corresponding module.
 
-## Slide 31: Respect for Persons Requires Honest Uncertainty
+## Slide 31: A Familiar Pattern Can Conceal Danger
 
-- An interested party owes reasons for imposing costs on others.
-- An insensitive test cannot certify safety through nonrejection.
-- Preserve opportunities to challenge evidence and obtain review.
+More detail earns its place when it helps distinguish the processes.
 
-A rule advertising safety whenever a test fails to reject rewards insensitive measurement. Kantian respect concerns the household’s ability to assess the offered reasons; Confucian trustworthiness requires descriptions that match evidence and correction when they fail. Self-interest motivates scrutiny without establishing deliberate deception.
+**Figure description:** One repeated feeding history branches to continued care and preparation for slaughter. The branches imply different future treatment. A separate box identifies evidence about purpose, arrangements, and other birds as potentially distinguishing the accounts. This is a conceptual comparison with no estimated probabilities.
 
-Source: M9 §§9.25–9.26. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+[Editable TikZ](../06_Lecture_Notes/figures/M09_induction_and_mechanism.tex)
+
+The example concerns induction: an observed regularity does not by itself establish future safety. A richer model can fit that regularity while leaving the generating process unresolved. Useful refinement supplies evidence with different implications under the competing accounts. The nuance trap arises when additions merely accommodate observations without disciplining the explanation (Healy, 2017). In the pricing construction, distinct taste and restriction components preserve the same likelihood; in the electricity case, future obligations require institutional records. These are related limits of inference, with different formal structures. A rule advertising safety whenever a test fails to reject rewards insensitive measurement. Kantian respect concerns the household’s ability to assess the offered reasons; Confucian trustworthiness requires descriptions that match evidence and correction when they fail. Self-interest motivates scrutiny without establishing deliberate deception. A proportionate inquiry can be justified before a liability claim is established.
+
+Source: (Russell, 1912), [On Induction](https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_6); (Healy, 2017, pp. 120–123), [article](https://doi.org/10.1177/0735275117709046); M9 §9.67.6. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
 ## Slide 32: Mechanism Evidence and Public Reassurance
 

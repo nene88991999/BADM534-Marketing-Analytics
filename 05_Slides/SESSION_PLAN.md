@@ -157,3 +157,7 @@ Session 5 connects representations to product decisions; Session 11 checks compo
 ## Utility Calls and Household Costs
 
 [C03](C03_Utility_Calls_and_Household_Costs.md) is a 170-minute alternative sequence for M5, M6, and M9, with 45 slides and a 25-minute investigation at minutes 75–100. It deepens the utility evidence in Sessions 7 and 14 without changing the 15-meeting calendar. Students trace claims through recovery, allocation, approval, and household payment, then defend a proportionate inquiry.
+
+## Induction and Reasons for Protection
+
+Session 11 distinguishes numerical convergence from support for future prediction. Session 14 connects the chicken example to the nuance trap, heterogeneous demand, and institutional cost recovery. Both midpoint worksheets include a question about evidence that distinguishes competing processes, within their existing 25-minute allocation. The 45-slide, 170-minute sequences are preserved.

@@ -91,7 +91,7 @@ def main():
                 check_art_caption(slide, pdf.pages[n], f'{label}, slide {n + 1}')
         counts.append(count)
     core_art_count = len(arts)
-    for case_file in ('tobacco_case.json', 'grubhub_case.json'):
+    for case_file in ('tobacco_case.json', 'grubhub_case.json', 'utility_case.json'):
         case = json.loads((HERE / 'source' / case_file).read_text())
         pdf = PdfReader(local_file(HERE, case['stem'] + '.pdf'))
         require(len(pdf.pages) == len(case['slides']) + 1 == 45,

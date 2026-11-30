@@ -14,6 +14,10 @@ Match validation to deployment. Random row splits can place the same customer's 
 
 The split must reproduce which customers and periods are available when the decision is made.
 
+### 7.1.1 Repetition and the Scope of a Forecast
+
+\noindent A later-period holdout tests performance under the conditions present during that holdout. A stable feeding history, for example, can support accurate predictions until the farmer acts on a purpose that the feeding record leaves unresolved (Russell, 1912, chapter VI). Additional detail about the feeding schedule leaves that change unresolved unless it supplies evidence about the process. Numerical convergence of a fitted model and justification for future safety are different claims. [M9 §9.67.6](M09_Marketing_Dialectics.md#9676-repetition-induction-and-the-nuance-trap) connects this distinction to heterogeneity, institutional evidence, and the reasons for protection before uncertainty is settled.
+
 ## 7.2 Baselines, Loss Functions, and Regularization
 
 A baseline should be operationally meaningful. For sales forecasting, compare with the previous period, the same period last year, or a simple customer-history average when those quantities are available. For classification, compare with a constant probability and a transparent logistic regression. A complex model's incremental value is easier to assess when these comparisons are reported on the same test observations.
