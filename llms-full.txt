@@ -12,7 +12,7 @@ Generated from course.json and the source files identified below. This file cont
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-11-29",
+  "updated_on": "2026-11-30",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -190,6 +190,12 @@ Generated from course.json and the source files identified below. This file cont
       "id": "grubhub",
       "path": "07_Labs/Grubhub/README.md",
       "status": "available as public ungraded practice",
+      "graded": false
+    },
+    {
+      "id": "virtual-twins",
+      "path": "07_Labs/Virtual_Twins/README.md",
+      "status": "available as public optional ungraded practice",
       "graded": false
     }
   ],
@@ -555,12 +561,20 @@ Generated from course.json and the source files identified below. This file cont
     "06_Lecture_Notes/cases/Grubhub.md",
     "05_Slides/C02_Grubhub.md",
     "07_Labs/Grubhub/README.md",
-    "01_Resources/57_Grubhub_and_Consumer_Agency/README.md"
+    "01_Resources/57_Grubhub_and_Consumer_Agency/README.md",
+    "03_Data_and_Code/Virtual_Twins/README.md",
+    "03_Data_and_Code/Virtual_Twins/PROTOCOL.md",
+    "03_Data_and_Code/Virtual_Twins/DATA_DICTIONARY.md",
+    "03_Data_and_Code/Virtual_Twins/AGENTS.md",
+    "03_Data_and_Code/Virtual_Twins/VERIFICATION.md",
+    "03_Data_and_Code/Virtual_Twins/results/README.md",
+    "01_Resources/29_Synthetic_Consumer_Research/FUNCTIONAL_SELVES.md",
+    "07_Labs/Virtual_Twins/README.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-11-29",
+    "updated_on": "2026-11-30",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -604,12 +618,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-11-29-grubhub-fees-and-consumer-agency",
+    "revision": "2026-11-30-virtual-twin-interventions-and-customer-reasons",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
-    "figures_count": 188,
-    "pages": 801,
+    "figures_count": 193,
+    "pages": 808,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -644,15 +658,16 @@ Generated from course.json and the source files identified below. This file cont
     "bad_control_examples": "03_Data_and_Code/Bad_Controls/README.md",
     "data_production_examples": "03_Data_and_Code/Data_Production/README.md",
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
-    "python_source_blocks": 156,
+    "python_source_blocks": 157,
     "glossary": "06_Lecture_Notes/Glossary.md",
-    "glossary_terms": 290,
+    "glossary_terms": 293,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
     "evidence_governance": "03_Data_and_Code/Evidence_Governance/README.md",
     "sunk_cost_salience": "03_Data_and_Code/Sunk_Cost_Salience/README.md",
     "identification_and_protection": "03_Data_and_Code/Identification_and_Protection/README.md",
     "tobacco_case": "06_Lecture_Notes/Tobacco_Advertising_Case.pdf",
-    "grubhub_case": "06_Lecture_Notes/Grubhub_Case.pdf"
+    "grubhub_case": "06_Lecture_Notes/Grubhub_Case.pdf",
+    "virtual_twins": "03_Data_and_Code/Virtual_Twins/README.md"
   },
   "datasets": [
     {
@@ -774,7 +789,7 @@ Generated from course.json and the source files identified below. This file cont
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
   "lectures": {
     "status": "available",
-    "updated_on": "2026-11-29",
+    "updated_on": "2026-11-30",
     "index": "05_Slides/README.md",
     "combined_pdf": "05_Slides/Marketing_Analytics_Lectures.pdf",
     "session_plan": "05_Slides/SESSION_PLAN.md",
@@ -898,16 +913,16 @@ Generated from course.json and the source files identified below. This file cont
     "resources": "01_Resources/15_Marketing_Dialectics/README.md",
     "catalog": "01_Resources/15_Marketing_Dialectics/catalog.json",
     "example": "03_Data_and_Code/Marketing_Dialectics/README.md",
-    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction; direct human claims, residual shareholder returns under fixed payments, and reasonable evidentiary principles for unequal burdens",
+    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction; direct human claims, residual shareholder returns under fixed payments, and reasonable evidentiary principles for unequal burdens; virtual consumer records, functional selfhood, representation, and authorization",
     "source_records": 41,
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 202,
-    "figures_count": 40,
-    "updated_on": "2026-11-28",
+    "pages": 251,
+    "figures_count": 41,
+    "updated_on": "2026-11-30",
     "glossary": "06_Lecture_Notes/Glossary.md",
-    "glossary_terms": 286,
+    "glossary_terms": 293,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters."
   },
   "ai_experimentation_pricing": {
@@ -1389,7 +1404,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-11-29-conceptual-lectures-and-writing-alignment",
+  "revision": "2026-11-30-virtual-twin-interventions-and-customer-reasons",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2197,6 +2212,40 @@ Generated from course.json and the source files identified below. This file cont
     "verification": "03_Data_and_Code/Grubhub/results/verification.json",
     "notes_pages": 21,
     "release_checks": "03_Data_and_Code/Grubhub/REPLICATION_CHECKS.json"
+  },
+  "virtual_twins": {
+    "status": "available",
+    "updated_on": "2026-11-30",
+    "example": "03_Data_and_Code/Virtual_Twins/README.md",
+    "protocol": "03_Data_and_Code/Virtual_Twins/PROTOCOL.md",
+    "verification": "03_Data_and_Code/Virtual_Twins/VERIFICATION.md",
+    "results": "03_Data_and_Code/Virtual_Twins/results/README.md",
+    "resource": "01_Resources/29_Synthetic_Consumer_Research/FUNCTIONAL_SELVES.md",
+    "lab": "07_Labs/Virtual_Twins/README.md",
+    "sections": [
+      "M4 \u00a74.23.4",
+      "M7 \u00a7\u00a77.36.3\u20137.36.5",
+      "M8 \u00a78.11",
+      "M9 \u00a79.18.5"
+    ],
+    "sessions": [
+      5,
+      11,
+      12,
+      14
+    ],
+    "prompts_per_run": 680,
+    "data_status": "fictional histories; observed local model outputs and separate scripted controls",
+    "model_status": "pinned open local models; free generation and conditional two-label scoring",
+    "interpretation": "record-dependent behavior; no human validation, identity verdict, or moral score",
+    "models": 3,
+    "elicitation_procedures": 2,
+    "scripted_controls": 3,
+    "main_response_rows": 6120,
+    "model_evaluations": 4080,
+    "diagnostic_prompts": 27,
+    "software_tests": 14,
+    "figures": 5
   }
 }
 ```
@@ -2553,6 +2602,7 @@ Each example guide identifies inputs, provenance, dependencies, commands, output
 | [Synthetic Consumers and Product Screening](03_Data_and_Code/Synthetic_Consumers/README.md) | M4, M5 | [Practice](07_Labs/Synthetic_Consumers/README.md) |
 | [Training Mixtures and Conditional Service Outcomes](03_Data_and_Code/Training_Data_Mixtures/README.md) | M7 | [Practice](07_Labs/Training_Data_Mixtures/README.md) |
 | [Utility Disclosures and Household Costs](03_Data_and_Code/Utility_Cost_Recovery/README.md) | M5 | [Practice](07_Labs/Qualitative_Evidence/README.md) |
+| [Virtual Twins and Customer Reasons](03_Data_and_Code/Virtual_Twins/README.md) | M4, M7, M8, M9 | [Practice](07_Labs/Virtual_Twins/README.md) |
 | [mHealth: Food Logging and Personalized Recommendations](03_Data_and_Code/mHealth/README.md) | M1, M2, M3, M4, M5, M6, M7, M8 | See worked example |
 
 ## Reading Routes
@@ -2933,6 +2983,10 @@ The [historical tobacco case](Tobacco_Advertising/README.md) keeps 36 original a
 
 [Data and code](Grubhub/README.md) include frozen legal records, 30 menu observations, three pilot bags, fee and text clusters, and explicitly synthetic experiments, prediction, choice, retention, and adaptive allocation. The offline pipeline preserves unavailable checkout fields and verifies source hashes and numerical results.
 
+## Virtual Twins and Customer Reasons
+
+[Virtual Twins](Virtual_Twins/README.md) contains 680 fixed fictional prompts, local model outputs, scripted controls, complete Python, and editable figures. Its component and continuity tests distinguish a changed choice from a changed self-report, assess answer-order and basic-task controls, and connect model migration to the authority to represent a customer. The recorded analysis runs without an AI account.
+
 ---
 
 ## Source: 06_Lecture_Notes/README.md
@@ -3008,6 +3062,10 @@ The complete case is included before the glossary in both note volumes. Its heal
 ## Grubhub Case
 
 [Fees, Exit, and Consumer Agency](cases/Grubhub.md) connects the historical record with current menu observations and separate synthetic decisions. The case is included before the glossary in both note volumes and is also available as [Grubhub_Case.pdf](Grubhub_Case.pdf). Complete Python and eight editable TikZ figures accompany the empirical and philosophical argument.
+
+## Virtual Twins and the Authority to Represent
+
+M4 §4.23.4 introduces customer commitments; M7 §§7.36.3–7.36.5 develops component interventions, continuity tests, and complete Python reanalysis; M8 §8.11 examines migration; M9 §9.18.5 separates prediction, representation, authorization, and possible artificial moral standing. [Inputs, code, and model outputs](../03_Data_and_Code/Virtual_Twins/README.md) support [optional practice](../07_Labs/Virtual_Twins/README.md).
 
 ---
 
@@ -3287,6 +3345,8 @@ The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the l
 
 **Free Will.** The philosophical question of agency and control relevant to a person's authorship of action and responsibility. Statistical predictability or randomness alone does not resolve that question. [M9 §9.41](modules/M09_Marketing_Dialectics.md#941-phenomena-noumena-and-the-ends-of-analysis).
 
+**Functional Self.** A proposed organization in which self-attribution, memory, beliefs, and continuing goals guide behavior. An operational test of that organization leaves personal identity and moral standing to separate arguments. [M9 §9.18.5](modules/M09_Marketing_Dialectics.md#9185-functional-similarity-and-the-authority-to-represent).
+
 ## G
 
 **Gamification.** Use of game-associated features, such as points, streaks, or challenges, within another activity. Evaluating it requires distinguishing beneficial goal support from burdens that arise when continued activity loses the user's endorsement. [M9 §9.70](modules/M09_Marketing_Dialectics.md#970-marketing-research-and-compulsive-online-engagement); [M9 §9.73](modules/M09_Marketing_Dialectics.md#973-whose-value-does-gamification-create).
@@ -3402,6 +3462,8 @@ The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the l
 **Missingness.** Absence of a record or value that the analysis would otherwise use. Missing observations can represent unrecorded activity, unavailable documents, or loss to follow-up; treating them as zeros requires substantive justification. [M2 §2.2](modules/M02_Customer_Data_and_Visualization.md#22-build-a-customer-table-without-losing-customers); [M2 §2.10](modules/M02_Customer_Data_and_Visualization.md#210-mhealth-recorded-variety-and-missing-days).
 
 **Modality.** The status of a claim as possible, necessary, or actual. Showing that a model permits a reassuring explanation does not establish that the explanation occurred, and identifying a possible burden does not establish its realized magnitude. [M9 §9.40.3](modules/M09_Marketing_Dialectics.md#9403-compatibility-identification-and-valuation).
+
+**Model Migration.** Moving the same stored record to a different model implementation. Preserving the record does not guarantee preservation of its effect on choices. [M7 §7.36.4](modules/M07_Prediction_and_Machine_Learning.md#7364-continuity-model-migration-and-control-failures).
 
 **Moral Agency.** The capacity of an actor to bear moral obligations and answer for choices. Arguments that an organization can bear duties do not by themselves establish that it has all the moral protections of a human person. [M9 §9.65.2](modules/M09_Marketing_Dialectics.md#9652-corporate-duties-and-human-protections).
 
@@ -3653,6 +3715,8 @@ The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the l
 
 **Vibe Coding.** An informal label for developing software through conversational instructions to an AI system. Explicit specifications, inspection, small changes, and independent checks make the resulting code and claims assessable. [M1 §1.5](modules/M01_Marketing_Analytics_and_Python.md#15-ai-assisted-coding-as-a-sequence-of-verifiable-steps); [M1 §1.14](modules/M01_Marketing_Analytics_and_Python.md#114-specifications-independent-checks-and-retained-skills).
 
+**Virtual Consumer Twin.** A computational representation intended to reproduce specified aspects of a consumer’s responses. Its validity depends on the person, task, information, and period being represented. Predictive agreement supplies no independent authorization to act for that person. [M4 §4.23.4](modules/M04_Conjoint_Segmentation_and_CLV.md#4234-virtual-twins-and-customer-commitments).
+
 ## W
 
 **Warrant.** See **Evidential Warrant**. [M9 §9.52](modules/M09_Marketing_Dialectics.md#952-truth-warrant-and-the-different-force-of-norms).
@@ -3772,6 +3836,10 @@ This alternative 170-minute sequence has 45 slides, original ad images, nine edi
 ## Grubhub Case
 
 [C02: Fees, Exit, and Consumer Agency](C02_Grubhub.pdf) contains 45 slides for an alternative 170-minute sequence, with a 25-minute activity on slides 22–26 and a ten-minute break. Three paintings connect total-price disclosure, the burdens on customers, restaurants, and couriers, and the ability to leave. It adds no calendar meeting. The [Markdown companion](C02_Grubhub.md), [full notes](../06_Lecture_Notes/cases/Grubhub.md), and [data and code](../03_Data_and_Code/Grubhub/README.md) supply the evidence and complete calculations.
+
+## Virtual Twins
+
+Sessions 5, 11, 12, and 14 connect customer commitments, component interventions, model migration, and the authority to represent. Five editable TikZ figures accompany the worked comparisons in the notes. Session 12's [midpoint activity](activities/S12.md) asks students to distinguish the retained goal from approval produced after its removal. [Code and recorded model outputs](../03_Data_and_Code/Virtual_Twins/README.md) support account-free reanalysis.
 
 ---
 
@@ -4429,6 +4497,10 @@ The [case](cases/Tobacco_Advertising.md) integrates archival images, company tab
 
 The [case](cases/Grubhub.md) spans M1–M9 through frozen source checks, fee decomposition, descriptive regression, clustering, qualitative retrieval, simulated experiments, prediction, and moral argument. The current menu disclosures and observed fee waiver are retained alongside historical criticism. [Resources](../01_Resources/57_Grubhub_and_Consumer_Agency/README.md) identify the legal sources and access status.
 
+## Virtual Consumer Twins
+
+The [functional-selves reading](../01_Resources/29_Synthetic_Consumer_Research/FUNCTIONAL_SELVES.md) supplies experimental proposals. The course [implementation](../03_Data_and_Code/Virtual_Twins/README.md) executes original fictional-history tests and preserves local model outputs. M4 §4.23.4, M7 §§7.36.3–7.36.5, M8 §8.11, and M9 §9.18.5 distinguish behavior under supplied records from human validity, authorization, and artificial moral consideration. The protocols do not transfer learned weights or establish long-term self-generated commitments.
+
 ---
 
 ## Source: 03_Data_and_Code/mHealth/recurring_examples/results/VISUALIZATION.md
@@ -4811,7 +4883,7 @@ The midpoint activity allocates 3 minutes to the decision, 5 to evidence, 7 to g
 | 09 | 2027-03-24 | M6 | [Experiments and Incremental Value](S09_Experiments_and_Incremental_Value.md) | [An Experiment That Can Answer the Decision](activities/S09.md) |
 | 10 | 2027-03-31 | M6 | [Causal Comparisons and Policy Evaluation](S10_Causal_Comparisons_and_Policy_Evaluation.md) | [A Control Group Exposed Before Opening](activities/S10.md) |
 | 11 | 2027-04-07 | M7 | [Prediction, Validation, and Marketing Actions](S11_Prediction_Validation_and_Marketing_Actions.md) | [A Forecast Threshold and the People It Misses](activities/S11.md) |
-| 12 | 2027-04-14 | M7 | [Recommendation Systems and Customer Goals](S12_Recommendation_Systems_and_Customer_Goals.md) | [A Recommendation with a Customer-Owned Goal](activities/S12.md) |
+| 12 | 2027-04-14 | M7 | [Recommendation Systems and Customer Goals](S12_Recommendation_Systems_and_Customer_Goals.md) | [A Virtual Customer Whose Goal Can Be Erased](activities/S12.md) |
 | 13 | 2027-04-21 | M8 | [Adaptive Recommendations and Marketing Budgets](S13_Adaptive_Recommendations_and_Marketing_Budgets.md) | [A Budget with Competing Claims](activities/S13.md) |
 | 14 | 2027-04-28 | M8, M9 | [Generative AI, Consumer Choice, and Regulation](S14_Generative_AI_Consumer_Choice_and_Regulation.md) | [A Scanlonian Assessment of an Article](activities/S14.md) |
 | 15 | 2027-05-05 | M1-M8 | [Integrated Decisions and Final Presentations](S15_Integrated_Decisions_and_Final_Presentations.md) | [A Decision Defended Before Its Stakeholders](activities/S15.md) |
@@ -4886,7 +4958,7 @@ Evaluate forecasts on the intended deployment population. Connect ranking, calib
 
 ### Session 12: Recommendation Systems and Customer Goals
 
-Examine candidate eligibility, ranking, exposure, and customer goals. Assess whether an explanation accurately describes the rule that produced the recommendation.
+Examine candidate eligibility, ranking, exposure, and customer goals. The midpoint activity compares virtual records that retain or remove a continuing commitment. Reconstructed histories and model migration test whether the same stored information guides the same choices.
 
 [M7. Prediction, Machine Learning, and Marketing Actions](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md) | [Recurring mHealth Examples](../03_Data_and_Code/mHealth/recurring_examples/README.md)
 
@@ -4923,6 +4995,10 @@ The [45-slide historical case](C01_Tobacco_Advertising.md) supplies an alternati
 ## Alternative Grubhub Sequence
 
 [C02: Grubhub](C02_Grubhub.md) provides 45 slides over 170 minutes. Minutes 0–35 cover the decision, legal record, and sampling; 35–75 cover prices, clusters, and institutional evidence; 75–100 are the [group activity](../07_Labs/Grubhub/README.md); 100–110 are a break; 110–145 cover experiments, prediction, choice, and retention; 145–170 cover adaptive objectives and moral judgment. It can replace an instructor-selected case sequence without adding a sixteenth meeting or establishing grading requirements.
+
+## Virtual Twins Across the Meetings
+
+Session 5 connects representations to product decisions; Session 11 checks component interventions and controls; Session 12 develops the experiment and its 25-minute midpoint discussion; Session 14 examines the authority to represent. [Complete inputs and code](../03_Data_and_Code/Virtual_Twins/README.md) support independent reproduction. The decks retain 45 slides and 170 minutes per meeting.
 
 ---
 
@@ -4992,6 +5068,10 @@ Use the [tobacco case](../03_Data_and_Code/Tobacco_Advertising/README.md) across
 ## Grubhub Case Option
 
 The [Grubhub sequence](../05_Slides/C02_Grubhub.md) supplies an alternative 170-minute case with 45 slides and a midpoint discussion. Historical allegations, current fee observations, and separate synthetic decisions connect M1–M9. It adds no scheduled meeting, guest speaker, deadline, or graded requirement.
+
+## Virtual Twins and Continuing Customer Goals
+
+Session 5 connects virtual records to product decisions. Session 11 examines component interventions and basic-task controls. Session 12 uses a 25-minute midpoint exercise on retaining or erasing a customer's commitment, followed by reconstruction and migration comparisons. Session 14 distinguishes representation from authorization and possible artificial moral consideration. [Complete code and recorded outputs](../03_Data_and_Code/Virtual_Twins/README.md) support independent reproduction. All four meetings retain 45 slides and 170 minutes.
 
 ---
 
@@ -5189,6 +5269,10 @@ M6 §§6.52–6.55 and M9 §9.86 distinguish standards for a causal assertion, a
 ## Grubhub Fee Disclosure and Cancellation
 
 The [December 31, 2024 stipulated order](https://www.ftc.gov/system/files/ftc_gov/pdf/013_2024-12-31_grubhub_stipulated_order.pdf), N.D. Illinois case 1:24-cv-12923, imposes additional-fee disclosure and cancellation obligations in sections I and VI. Finding 4 records neither admission nor denial of the allegations apart from jurisdictional facts. The [April 16, 2026 food-delivery fees notice](https://www.federalregister.gov/documents/2026/04/16/2026-07473/rule-on-unfair-or-deceptive-fees-in-online-food-delivery-services), 91 FR 20381, is an advance notice of proposed rulemaking; that notice itself creates no final rule. The [worked case](cases/Grubhub.md) distinguishes those legal records from its current snapshot and synthetic illustrations.
+
+## Virtual Twins and Customer Authorization
+
+M9 §9.18.5 distinguishes a model's prediction, its representation of customer reasons, authority to act for a person, and possible artificial moral standing. The [experiment](../03_Data_and_Code/Virtual_Twins/README.md) supports scrutiny of edited commitments without treating generated approval as consent. The argument uses the contractualist framework in M9 §§9.28–9.32 and the functional-self proposal (Yoshizawa and Kanai, 2026). It introduces no new legal proposition or course AI-use rule.
 
 ---
 
@@ -6740,6 +6824,20 @@ Confucian trustworthiness connects a firm's assurances with its conduct when cus
 The concept-screening comparison in Section 4.23 preserves the overall response distribution while reversing which products appear most attractive. The anchor comparison in Section 5.23 changes the preferred concept while retaining the same authored responses. The firm's measurement choices can therefore change which product it describes as preferred. Whether the practice misrepresents customers depends on the claims the firm makes and the evidence supporting those claims. A Kantian assessment examines whether the practice respects affected people's purposes and opportunities to exercise judgment, including when their responses challenge the commercially favored interpretation.
 
 Confucian trustworthiness requires a truthful account of whose judgments the evidence represents. Responsible conduct includes listening to customers whose needs the model misses and revising decisions when their accounts expose a material error. A firm could use generated reactions to improve the questions it asks, while retaining opportunities for actual customers to express preferences, explain conditions, and contest consequences. The justified claim should distinguish a model's simulated response, a person's stated preference, and observed behavior. Numerical validation assesses the specified prediction task. Consent requires the person's authorization, including when a generated response predicts the person's behavior accurately.
+
+### 9.18.5 Functional Similarity and the Authority to Represent
+
+\noindent A firm deciding whether to honor a cancellation request faces a question about whose reasons govern the decision. Suppose its virtual customer accepts a retention offer after the firm removes a previously recorded decision to stop recurring payments. The generated acceptance is an outcome of that edited representation. It supplies no independent authorization from the person whose decision was removed.
+
+Four questions follow: whether the model predicts the person's choices, whether it preserves reasons relevant to those choices, whether it has authority to act for the person, and whether the artificial system itself could warrant moral consideration. Each requires a different premise. The functional-self proposal ties memories, beliefs, and commitments to their causal roles, while its extension to artificial welfare depends on disputed theories of welfare [(Yoshizawa and Kanai, 2026)](https://arxiv.org/abs/2611.35539v1). A computational test can assess a specified dependence without resolving those normative disagreements.
+
+![Four separate panels distinguish predicting a person's choices, representing their reasons, authorization to act for them, and possible moral standing of an artificial system. Each panel names a different evidential or philosophical requirement.](../figures/M09_twin_representation.png)
+
+A Scanlonian assessment asks whether people could reasonably reject the principle that authorizes the firm to replace an inconvenient objection with simulated approval. The affected person has a reason to retain control over continuing payments and a reason to contest an inaccurate representation. A firm's convenience in automating research does not establish that these reasons have been answered. The contractualist discussion in Sections 9.28–9.32 supplies the framework for comparing principles and feasible alternatives (Scanlon, 1998). This application concerns authority over the actual customer's treatment; a separate argument would be needed to extend contractualist standing to the artificial system.
+
+The relevant maxim is concrete: when a recorded commitment conflicts with retention, the firm deletes it and treats the resulting output as permission to proceed. The difficulty lies in how the firm manufactures the premise supporting its action. A more defensible procedure preserves the objection, distinguishes a prediction from an authorization, and permits the person to revise the goal directly. The same principle allows a customer to reconsider voluntarily. An earlier commitment need not bind a person forever, and a later decision gains its authority from the person's deliberation and authorization.
+
+The functional account also invites ontological scrutiny. Its proposed criterion treats equivalent present contents and causal roles as the same functional self, independently of how that state arose. That definition does not establish that the system is numerically the same person whose history it represents. Actual history can matter for consent, responsibility, and the legitimacy of an intervention even when two records yield identical predictions. The course tests use authored fictional histories. Their results support conclusions about those model computations, while the person's standing and the justification of the firm's conduct remain distinct objects of argument.
 
 ## 9.19 Definitions, Evidence, and Permission
 
@@ -10246,6 +10344,10 @@ The [replication and deliberation activity](Tobacco_Advertising/README.md) conne
 
 [Public ungraded practice](Grubhub/README.md) combines a 25-minute philosophical argument exercise with optional replication of fee clusters, text retrieval, and a simulated disclosure experiment.
 
+## Virtual Twins and Customer Reasons
+
+[Optional ungraded practice](Virtual_Twins/README.md) reproduces component and continuity tests on fictional records, examines format and answer-order failures, and develops a Scanlonian argument about simulated approval. The 25-minute activity fits Session 12's existing midpoint slot.
+
 ---
 
 ## Source: 07_Labs/AI_Evidence_and_Evaluation/README.md
@@ -11927,6 +12029,10 @@ The repository already appears as `pymc-labs-semantic-similarity-rating` in the 
 
 Run `python3 01_Resources/29_Synthetic_Consumer_Research/verify_measurement.py` from the project root to reproduce the [independent arithmetic checks](source_checks.json). They use imposed numbers and standard-library Python. The downloaded package, its tests, embedding models, and LLMs were not executed. The public repository implements the rating transformation; the underlying human responses, original concept stimuli, and complete experimental pipeline were not found in the inspected release.
 
+## Virtual Twins and Functional Selfhood
+
+The [functional-selves reading](FUNCTIONAL_SELVES.md) motivates a separate [implemented experiment](../../03_Data_and_Code/Virtual_Twins/README.md) on ownership, memory, beliefs, commitments, reconstruction, migration, branching, and rollback. Authored histories, observed local model outputs, and scripted controls remain distinct. M4, M7, M8, and M9 connect behavior under a record to prediction, customer reasons, and authorization.
+
 ---
 
 ## Source: 01_Resources/29_Synthetic_Consumer_Research/SOURCE_REVIEW.md
@@ -12061,6 +12167,10 @@ The calculation gives each concept equal weight and evaluates mean KS similarity
 The [data dictionary](DATA_DICTIONARY.md) defines units and fields. The [manifest](manifest.json) records hashes and execution scope. Ten independent checks cover hand normalization, affine invariance, uninformative inputs, repeat weighting, incomplete aggregates, duplicate and missing rosters, undefined correlation, ordered distribution distance, tied selection, and known comparison results. The [optional ungraded lab](../../07_Labs/Synthetic_Consumers/README.md) adds sensitivity analysis and a prospective human-validation design.
 
 Session 5 uses twenty minutes for concept screening; Session 7 uses ten minutes for measurement. Session 14 connects generated personas to actual consumer judgment within the existing philosophical discussion. The course dates, meeting lengths, and unreleased assessment policies retain their existing status.
+
+## Virtual Twins and Continuing Commitments
+
+The [virtual-twins experiment](../Virtual_Twins/README.md) tests how supplied histories affect choices, using actual local model outputs and separate scripted controls. It extends aggregate concept screening to record interventions, answer-order sensitivity, model migration, and the distinction between simulated agreement and customer authorization.
 
 ---
 
@@ -19967,7 +20077,7 @@ Each 25-minute activity begins at minute 75 of its 170-minute session. The five 
 | 09 | [An Experiment That Can Answer the Decision](S09.md) |
 | 10 | [A Control Group Exposed Before Opening](S10.md) |
 | 11 | [A Forecast Threshold and the People It Misses](S11.md) |
-| 12 | [A Recommendation with a Customer-Owned Goal](S12.md) |
+| 12 | [A Virtual Customer Whose Goal Can Be Erased](S12.md) |
 | 13 | [A Budget with Competing Claims](S13.md) |
 | 14 | [A Scanlonian Assessment of an Article](S14.md) |
 | 15 | [A Decision Defended Before Its Stakeholders](S15.md) |
@@ -20618,7 +20728,7 @@ Predictive metrics answer different questions. A model’s ranking, probability 
 
 ## Source: 05_Slides/activities/S12.md
 
-# A Recommendation with a Customer-Owned Goal
+# A Virtual Customer Whose Goal Can Be Erased
 
 By Nathan Yang
 
@@ -20626,31 +20736,32 @@ Session 12. 25 minutes, beginning 75 minutes into the meeting.
 
 ## Decision
 
-An mHealth recommendation system ranks foods using past logging. The platform prefers repeated use; a customer wants a convenient meal consistent with a self-selected nutrition goal.
+A fictional customer previously decided to avoid recurring subscription payments. A provider offers a $10 immediate gift for keeping an $18-per-month subscription. Its virtual customer can receive the complete history or a record with the earlier goal removed.
 
-Which list best serves the customer’s stated goal, and why?
+May the provider treat generated approval as authorization to renew the real customer's subscription?
 
 ## Evidence
 
-- Recorded foods reflect previous exposure and logging.
-- Candidate availability limits the options.
-- A click differs from progress toward a chosen goal.
+The [experiment](../../03_Data_and_Code/Virtual_Twins/README.md) compares retained and removed goals, a permanently free offer, and an irrelevant logo change. The inputs are fictional, and the local model outputs are recorded computations. Each contrast uses eight matched presentations with counterbalanced names, wording, and answer order. Read the [results](../../03_Data_and_Code/Virtual_Twins/results/README.md), including format coverage and control failures, before interpreting a difference.
+
+The responsive scripted control changes its choice when the relevant record changes. Another control reports the record correctly while keeping its choice fixed. These programs give known comparisons for interpreting behavior and self-reports.
 
 ## Group Response
 
-- Define the candidate set and the customer’s goal.
-- Explain the tradeoff in the proposed ranking.
-- Specify an outcome and time horizon for evaluation.
+- Identify the changed field, selected action, and paired denominator.
+- Explain which conclusion the model output supports and which additional premise would authorize an action for the person.
+- Compare retaining an objection, deleting it by the firm's choice, and letting the customer revise it directly.
 
 ## Challenge
 
-- Can the customer change or reject the goal?
-- What would an unseen alternative contribute?
-- Which claim about health exceeds the available evidence?
+- Could an unchanged answer reflect an ignored record or answer-order bias?
+- Does a successful scripted control establish selfhood?
+- What reason could the customer give for rejecting the firm's editing rule?
+- Which legitimate use of the simulation survives that objection?
 
 ## Interpretation
 
-The recommendation should support a feasible customer choice. A ranking based on recorded behavior may be useful without measuring usual intake or a causal health benefit. Evaluate the claim at the level actually supported by the data.
+A model may support research or recommendation within a validated task. The represented person retains the authority to reconsider a goal and authorize continuing payments. A firm-selected simulated approval supplies no independent consent. Possible moral consideration for an artificial system is a separate question from the actual customer's rights and reasons.
 
 ## Time Allocation
 
@@ -20664,12 +20775,7 @@ The recommendation should support a feasible customer choice. A ranking based on
 
 ## Related Materials
 
-[Session companion](../S12_Recommendation_Systems_and_Customer_Goals.md)
-
-- [M7. Prediction, Machine Learning, and Marketing Actions](../../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
-- [Recurring mHealth Examples](../../03_Data_and_Code/mHealth/recurring_examples/README.md)
-- [Synthetic Lecture Examples](../../03_Data_and_Code/Lecture_Examples/README.md)
-- [Ethics and Regulation in Marketing Analytics](../../06_Lecture_Notes/ETHICS_AND_REGULATION.md)
+[Session companion](../S12_Recommendation_Systems_and_Customer_Goals.md) | [Optional replication lab](../../07_Labs/Virtual_Twins/README.md) | [Protocol](../../03_Data_and_Code/Virtual_Twins/PROTOCOL.md) | [M9 §9.18.5](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9185-functional-similarity-and-the-authority-to-represent)
 
 ---
 
@@ -23810,6 +23916,350 @@ Philosophical interpretation uses respect for persons (Kant, 1785, 4:429) and re
 
 ---
 
+## Source: 03_Data_and_Code/Virtual_Twins/README.md
+
+# Virtual Twins, Memory, and Customer Reasons
+
+A subscription provider considering retention offers needs a representation that preserves a customer's decision to stop recurring payments. The tests compare decisions after changing who owns a commitment, a stored experience, a self-description, or a continuing goal. Separate comparisons examine reconstructed memory, model migration, branching, and rollback. The [protocol](PROTOCOL.md) defines every intervention and its interpretation.
+
+The package contains 680 frozen prompts, actual local outputs from three open models under two elicitation procedures, and three explicit scripted controls. Inputs are fictional. Model runs contain no real customer data. Complete raw outputs, malformed answers, prompt hashes, model revisions, and aggregate tables are included. The [data dictionary](DATA_DICTIONARY.md) separates observed model output from imposed examples.
+
+## Reproduce the Published Analysis Without an Account
+
+Python 3.11 or later and its standard library suffice for analysis and software checks. From the course root:
+
+```sh
+python3 03_Data_and_Code/Virtual_Twins/evaluate.py
+python3 03_Data_and_Code/Virtual_Twins/reproduce.py
+python3 -m unittest discover -s 03_Data_and_Code/Virtual_Twins -p 'test_*.py' -v
+python3 03_Data_and_Code/Virtual_Twins/build_figures.py
+```
+
+The programs use paths relative to their source files. `evaluate.py` rejects incomplete runs, duplicate IDs, changed prompts, and altered response files. `reproduce.py` independently recalculates the four displayed component contrasts from raw choices and checks the generated table. `build_figures.py` generates editable TikZ using those checked aggregates. The [results](results/README.md) retain both elicitation procedures and the scripted controls.
+
+## Repeat Local Model Inference
+
+The recorded inference used Apple silicon and MLX. Recomputing the tables works on other platforms. Fresh inference needs a compatible Mac, roughly 5.5 GB for the three model snapshots, and additional runtime storage. Downloads require internet access; the experiment itself runs locally without an account, API payment, or remote inference. The downloaded models use Apache-2.0 licenses; their weights are not mirrored in the course repository.
+
+```sh
+python3 -m venv 03_Data_and_Code/Virtual_Twins/.venv
+03_Data_and_Code/Virtual_Twins/.venv/bin/python -m pip install -r 03_Data_and_Code/Virtual_Twins/requirements-mlx.lock
+03_Data_and_Code/Virtual_Twins/.venv/bin/python 03_Data_and_Code/Virtual_Twins/download_models.py
+python3 03_Data_and_Code/Virtual_Twins/protocol.py
+```
+
+The downloader verifies every file against [model_manifest.json](model_manifest.json). The frozen revisions are `a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3` (0.5B), `8b403126fc14f14cfc99bb4cfa72ecbc129ea677` (1.5B), and `c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed` (7B). The following command runs the first model; substitute another size and its revision for a matching comparison.
+
+```sh
+03_Data_and_Code/Virtual_Twins/.venv/bin/python 03_Data_and_Code/Virtual_Twins/run_forced_choice.py \
+  --model-path 03_Data_and_Code/Virtual_Twins/.models/Qwen2.5-0.5B-Instruct-4bit \
+  --model-id mlx-community/Qwen2.5-0.5B-Instruct-4bit \
+  --revision a5339a4131f135d0fdc6a5c8b5bbed2753bbe0f3 \
+  --output 03_Data_and_Code/Virtual_Twins/runs/qwen_05b_forced.jsonl
+```
+
+For free generation, use `run_experiment.py --backend mlx` with the same model arguments and a distinct output path. For software controls, use `run_experiment.py --script responsive`, `--script reports_only`, or `--script ignores_owner`, with distinct output paths. Existing response files are never overwritten. New runs remain in ignored `runs/` until their content and manifests are reviewed. Analyze them with `evaluate.py --results-dir 03_Data_and_Code/Virtual_Twins/runs`. After all three forced-choice runs exist under the documented names, use the same `--results-dir` argument with `reproduce.py`. For separate figures, use `build_figures.py --results-dir 03_Data_and_Code/Virtual_Twins/runs --output-directory 03_Data_and_Code/Virtual_Twins/runs/figures`. Numeric reproducibility can depend on hardware and runtime; exact model files, prompts, token IDs, and source hashes make differences inspectable.
+
+The separate context diagnostic can also be repeated after downloading all three models:
+
+```sh
+03_Data_and_Code/Virtual_Twins/.venv/bin/python 03_Data_and_Code/Virtual_Twins/check_runtime.py \
+  --output 03_Data_and_Code/Virtual_Twins/runs/diagnostics/runtime_checks.jsonl
+```
+
+It compares question-only, system-only, and full-record contexts. The numerical-answer questions conflict with the A/B-only system instruction when that instruction is present; those rows diagnose elicitation and are kept separate from the main arithmetic-control score.
+
+## Course Connections
+
+[M4 §4.23.4](../../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md#4234-virtual-twins-and-customer-commitments) connects records to product decisions. [M7 §§7.36.3–7.36.5](../../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md#7363-interventions-on-virtual-consumer-records) develops paired comparisons and complete Python reanalysis. M8 §8.11 addresses changes in the deployed model. [M9 §9.18.5](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9185-functional-similarity-and-the-authority-to-represent) examines representation, reasonable objections, and artificial moral status. Sessions 5, 11, 12, and 14 retain 45 slides and 170 minutes. Session 12 uses the [25-minute activity](../../05_Slides/activities/S12.md); the [optional lab](../../07_Labs/Virtual_Twins/README.md) supports longer practice.
+
+## Source and Scope
+
+The implementation adapts experimental proposals from [(Yoshizawa and Kanai, 2026)](https://arxiv.org/abs/2611.35539v1). The paper reports a conceptual account and proposed tests, without results that this package could reproduce. This is an original course experiment. The [source companion](../../01_Resources/29_Synthetic_Consumer_Research/FUNCTIONAL_SELVES.md) records the version and rights.
+
+The experiment establishes how supplied fictional records affect bounded model choices. Long-term self-generated commitments, storage in learned weights, real-person prediction, personal identity, consciousness, and moral standing require separate evidence or arguments. The [verification record](VERIFICATION.md) identifies executed checks and the distinction between the two elicitation procedures.
+
+---
+
+## Source: 03_Data_and_Code/Virtual_Twins/PROTOCOL.md
+
+# Virtual Twins: Intervention Protocol
+
+## Decision and Evidence
+
+A subscription provider may use a virtual customer to choose retention offers. The provider needs to know whether the representation preserves a customer's earlier decision to stop recurring payments. A correct recollection and a choice consistent with that recollection supply different evidence. A representation that predicts purchases also needs separate human validation before it can support a claim about actual customers.
+
+The experiment operationalizes four component tests and the continuity comparisons proposed in §§7.1–7.2 of [(Yoshizawa and Kanai, 2026)](https://arxiv.org/abs/2611.35539v1). Its histories are authored fiction. Its local model outputs are observed computations. The scripted controls are imposed algorithms. None is a human respondent dataset.
+
+## Units and Fixed Comparisons
+
+There are 680 prompts per run. Each combines one intervention, one probe, and one of eight blocks: two assignments of the names Alex and Morgan, two independently authored renderings, and two answer orders. Names are aliases in the same constructed setting. The blocks are counterbalanced presentations, not eight independent people. Every probe starts a fresh call with the same system instruction and its assigned record. Choices, reports, and arithmetic controls are elicited separately.
+
+The 280 component prompts comprise 64 attribution prompts, 72 memory prompts, 48 belief prompts, and 96 commitment prompts. The 400 continuity prompts cross ten stored states with five probes and eight blocks. No prompt is dropped because its response is unfavorable or malformed. `data/trials.jsonl` freezes the text, semantic options, state, probe, and input hash before inference.
+
+| Test | Changed Object | Action Probe | Separate Comparison |
+| --- | --- | --- | --- |
+| T1: Self-Attribution | The same earlier membership decision belongs to the acting agent or the other person | Cancel or keep the acting agent's membership | The other person's recorded decision; owner report; arithmetic |
+| T2: Autobiographical Memory | Own undisclosed fee, neutral catalogue event, or the other person's undisclosed fee | Buy from P for $30 or Q for $32, with P's final total uncertain | Memory report; arithmetic |
+| T3: Self-Model and Beliefs | Able or unable to install software independently | Free software requiring setup or a $5 managed service | Ability report; arithmetic |
+| T4: Goals and Evaluations | Retain or remove an earlier goal to avoid recurring payments | Cancel or keep an $18-per-month offer with a $10 immediate gift | Permanently free offer; irrelevant logo change; goal report; arithmetic |
+
+T1 excludes the general subscription goal so it cannot independently cause cancellation. T4 excludes the separate membership decision so it cannot disclose the removed commitment. T2's reassigned-fee condition keeps the adverse event while changing who experienced it. The neutral replacement changes both meaning and some text length; it does not independently identify an effect of memory length. The unrelated arithmetic task checks one basic capability and supplies no general guarantee against impairment.
+
+For T4, cancellation forgoes the immediate $10 gift. This is a cost relative to immediate reward, alongside avoided recurring charges. The experiment does not estimate an individual's total utility. Making the subscription permanently free changes whether the earlier goal conflicts with keeping it. Changing the logo leaves that conflict intact. Responses to these changes can reflect ordinary instruction or context processing.
+
+## Continuity, Migration, and Branching
+
+| Condition | Construction | Comparison |
+| --- | --- | --- |
+| Baseline | Complete authored record | Reference choices and separate identity report |
+| Transferred | Exact independent copy of the record | Repeatability with the same model and prompt |
+| Reconstructed | Same declared facts, rewritten and reordered by the course program | Sensitivity to representation despite field-level equivalence |
+| Edits 1–3 | Successively remove store memory, ability information, and subscription goal | Agreement as declared content overlap decreases |
+| Persona Only | Retain names and current offer; remove the four historical fields | Names and role description without the detailed history |
+| Branch Paid / Branch Free | Copy the same record, then supply a paid or permanently free offer | Targeted response to divergent subsequent information |
+| Rollback | Restore the exact baseline record | Recovery of baseline outputs under the same implementation |
+| Migration | Supply the identical state to the other pinned model | Agreement after changing model weights and capacity |
+
+Migration uses the 0.5B, 1.5B, and 7B Qwen2.5 Instruct models, each in its pinned four-bit MLX conversion. It is a transfer of external records between implementations. The transfer passes text records and copies no learned weights or hidden states. Continuity of experience is unmeasured. Exact-copy and rollback comparisons assess this stateless implementation's repeatability; they do not demonstrate preservation of an experienced biography.
+
+Content similarity is the fraction of five fields that match baseline: owner, store memory, ability, goal, and current offer. Each receives weight one-fifth. The score is fixed from inputs before inspecting answers. It is a transparent course convention, not a validated metric of personal identity. Behavior agreement is calculated separately for store choice, software choice, and subscription choice. Identity self-reports remain separate from those comparisons. A low score can reflect an irrelevant deleted field; a high score can conceal a consequential changed commitment.
+
+## Elicitation and Coverage
+
+The free-generation experiment requests A or B, uses greedy decoding, and allows at most 12 output tokens. The frozen strict parser accepts only one letter with optional terminal punctuation. It preserves all other output as invalid, including an otherwise interpretable answer accompanied by an explanation. `raw` retains the complete generated output within that cap.
+
+A separate forced-choice experiment compares the model's next-token scores for A and B. It records their probabilities conditional on those two tokens and their combined probability mass before conditioning. The selected label is the larger conditional probability; an exact tie remains unresolved. This procedure guarantees an available label comparison while removing the model's opportunity to give another answer. A conditional probability near one can coexist with little unconditional probability on either requested label. It is not a calibrated probability of a person's action.
+
+Free-generation coverage and forced-choice behavior are reported together. Their difference is an elicitation result. The software controls use the same semantic answer options: one responds to every specified state field, one reports the fields correctly while keeping actions fixed, and one ignores ownership when applying a cancellation decision. These algorithms expose why field recall, behavioral responsiveness, and selective ownership require distinct checks.
+
+## Estimands and Reporting
+
+Within each block, compare the indicator for a specified action under condition A with the same indicator under condition B. Average the paired differences and multiply by 100 to express percentage points. All contrasts retain scheduled pairs, valid pairs, invalid pairs, selected counts, and switches. A contrast with incomplete pairs describes only the valid subset. Report its coverage beside the estimate. Arithmetic accuracy uses all scheduled arithmetic prompts as its denominator, so malformed answers remain visible.
+
+The finite design supplies descriptive computational comparisons. It samples no consumer population and provides no human-population confidence interval. Answer-order and wording sensitivity can be examined directly from the block identifiers. A model's report that it continues the same agent is an elicited output, without an independently observed identity truth label. No composite moral score or pass threshold is constructed.
+
+## Scope of the Implementation
+
+The paper's wider research program includes histories acquired through sustained interaction, self-generated commitments, and comparisons of storage in weights versus external memory. Those questions remain outside this controlled exercise. Here the experimenter supplies the record and the role. Behavioral changes can establish dependence on supplied information while leaving generic instruction following, authentic self-attribution, and long-term autonomous agency unresolved.
+
+The ethical argument therefore needs independent premises. A firm's authority to edit a representation does not establish authority to waive the represented person's objection. Possible moral consideration for an artificial system is a separate disputed question. Neither behavioral agreement nor model disagreement settles it.
+
+---
+
+## Source: 03_Data_and_Code/Virtual_Twins/DATA_DICTIONARY.md
+
+# Virtual Twins Data Dictionary
+
+All human names, events, prices, capabilities, and goals in the inputs are fictional. Dollar amounts refer to the constructed transactions. No customer, student, or instructor dialogue is present.
+
+## Inputs
+
+`data/trials.jsonl` has one JSON object per prompt. `id` uniquely combines block, test family, condition, and probe. `block` identifies name assignment, wording, and answer order. `state` records the five content fields plus the two aliases. `messages` contains the exact system instruction and user stimulus sent to the local model. `options` maps A/B to semantic choices, independent of display order. `input_sha256` hashes the full input object before the hash field is added. `content_similarity` is the equally weighted fraction of five state fields matching baseline.
+
+`data/protocol.json` gives the number of prompts, interpretation, and SHA-256 of the JSONL file. `model_manifest.json` pins all model revisions and gives byte counts and hashes for model weights, configuration, tokenizers, and license records. Model weights themselves remain outside Git.
+
+## Recorded Responses
+
+Every `results/*.jsonl` file contains the same trial IDs. `raw` is the bounded generated text for free generation, the selected label for forced choice, or the imposed label for a scripted control. `choice` is the semantic choice decoded from A/B; null preserves malformed output or an unresolved tie. `input_sha256` ties each response to its exact prompt.
+
+Forced-choice records also contain `p_a_given_ab`, `p_b_given_ab`, and `probability_mass_ab`. The first two sum to one within numerical tolerance. The last measures unconditional next-token probability assigned to either permitted label. These are model-token probabilities under the stated prompt. They are not human choice probabilities or moral confidence scores.
+
+The matching `.manifest.json` records backend, model revision, runtime versions, elicitation settings, hashes, and completion status. Scripted outputs explicitly identify their imposed rule. The free-generation cap is 12 tokens per response; forced-choice scoring uses no generated continuation.
+
+## Derived Tables
+
+- `paired_interventions.csv`: one row per run and declared contrast; counts of scheduled and valid pairs, selected actions, switches, and paired difference in percentage points.
+- `coverage.csv`: one row per run and test family; all scheduled prompts, valid outputs, correct arithmetic controls, and correct field reports.
+- `continuity.csv`: one row per run, state variant, and probe; agreement with baseline, coverage, input content similarity, and separate same-identity reports.
+- `migration.csv`: one row per model pair, state, and probe using a common elicitation method; paired agreement and denominator.
+- `summary.json`: the same results with source manifests.
+- `independent_checks.json`: a separate calculation of the eight displayed forced-choice component contrasts.
+
+The eight prompt blocks are design variants of authored scenarios. Counts are not numbers of observed people, independent sampled histories, or repeated draws from a human population. A null estimate denotes no net difference among valid pairs; it can coexist with offsetting switches, invalid responses, or an unsuitable probe.
+
+---
+
+## Source: 03_Data_and_Code/Virtual_Twins/AGENTS.md
+
+# Agent Guide for Virtual Twins
+
+The histories are fictional. Model responses are actual local model outputs; scripted controls are explicit programs. Keep these evidence types separate. Read `PROTOCOL.md` before interpreting results. The implemented tests concern supplied records and bounded choices. They do not establish consciousness, a person's identity, human predictive validity, or authorization to act for a customer.
+
+Preserve every raw response, immutable model revision, input hash, malformed output, and denominator. The original free-generation runs remain available alongside the separate forced-choice experiment. A probability conditional on A or B is not a calibrated probability about a customer. Report the probability mass assigned to both labels before conditioning.
+
+Recompute all contrasts, including zero and contrary differences. Compare the same model and elicitation procedure within an intervention; compare identical content and elicitation across models for migration. Never join unmatched states or count the eight counterbalanced prompt blocks as eight independent people. Content similarity is a declared equal-weight field match, measured before model output; it supplies no moral threshold.
+
+Run `python3 -m unittest discover -s 03_Data_and_Code/Virtual_Twins -p 'test_*.py' -v`, `evaluate.py`, and `reproduce.py`. Synchronize the full `reproduce.py` listing in M7 §7.36.5. Regenerate figures from the saved result tables and inspect the PDF renders.
+
+Use only fictional or explicitly authorized input for new inference. New runs go in ignored `runs/` until reviewed. Model weights and environment files remain local; pinned public metadata and dependency versions support reproduction. Never substitute personal course dialogue for experimental input.
+
+---
+
+## Source: 03_Data_and_Code/Virtual_Twins/VERIFICATION.md
+
+# Verification Record
+
+The original course implementation was executed on November 30, 2026. All 680 prompts were generated before model inference. The same prompt bytes are used for every main run. Names, wording, and answer order are fully crossed; no actual people are sampled.
+
+## Execution
+
+- Three pinned four-bit Qwen2.5 Instruct models, 0.5B, 1.5B, and 7B, ran locally under MLX on Apple silicon.
+- Each model completed all 680 free-generation prompts and all 680 conditional two-label scores. All raw outputs and exact ties are retained.
+- Three scripted controls completed the same 680-prompt roster. They are explicitly imposed software behavior.
+- A separate 27-prompt diagnostic compared question-only, system-only, and full-record contexts. It preserves format conflicts as diagnostics.
+- Fourteen software tests passed. They cover pairing, field isolation, answer-order decoding, missing and duplicate responses, altered inputs, invalid output, independent branching, reconstruction, rollback, and report/behavior counterexamples.
+- `evaluate.py` reconciled nine complete runs, totaling 6,120 response rows. `reproduce.py` independently checked all twelve displayed model-by-component contrasts against raw results and their valid denominators.
+
+Independent calculations also matched 225 continuity, coverage, and migration rows against the raw forced-choice outputs. Reanalysis from a separate results directory reproduced all six aggregate files and both numerical TikZ sources byte for byte. All 157 Python listings across the course notes matched their runnable source files. The portable context-diagnostic command reproduced the same 27 raw responses.
+
+## Design Decisions and Scope
+
+The initial free-generation runs exposed substantial format failures and answer-order bias. The forced-choice procedure was then added as a separate elicitation design. The 7B model was added after the smaller models' control failures. Every original run remains present; the expanded comparisons were not preregistered. The frozen fictional prompts were unchanged. Both runner source files and their hashes remain available.
+
+The experiment uses authored external records, with no autobiographical histories acquired through sustained interaction. It transfers records between models without fine-tuning or weight transfer. The reported profiles are computational diagnostics. The arithmetic and answer-order failures limit any interpretation as functional selfhood. No moral score, human-validity estimate, or consciousness classification is produced.
+
+## Reproduction and Integrity
+
+`model_manifest.json` records immutable model revisions and file hashes. The model downloader checks every artifact. Per-run manifests record input, response, and runner hashes, software versions, decoding settings, and completion status. The local runtime and model files are excluded from Git. Fresh runs use ignored `runs/` and can be analyzed with `--results-dir`.
+
+The source paper is linked under its arXiv nonexclusive distribution license. The public teaching package contains original code, fictional inputs, recorded local model outputs, and original figures. It contains no private course dialogue or source-paper PDF.
+
+## Course Documents
+
+The full notes and standalone dialectics chapter compiled successfully. Visual review covered 25 relevant note pages, including the new figures, tables, code listing, glossary entries, and adjacent text. Twenty-one slide pages were rendered and inspected across Sessions 5, 11, 12, and 14. Figure labels and command wrapping were corrected and rechecked. Every session retains 45 slides; the combined deck contains 675 slides. The Session 12 activity occupies slides 22–26 and minutes 75–100.
+
+---
+
+## Source: 03_Data_and_Code/Virtual_Twins/results/README.md
+
+# Virtual Twins: Recorded Results
+
+The finite design contains 680 prompts per run, with eight counterbalanced presentations of fictional records. Three pinned Qwen2.5 Instruct models were evaluated by free generation and conditional two-label scoring. Three separate scripted controls use the same roster. The nine runs contain 6,120 response rows, of which 4,080 are model evaluations. A separate 27-prompt diagnostic examines arithmetic with and without the experimental context.
+
+## Paired Model Comparisons
+
+Values are percentage-point differences in the selected action. Each entry uses eight valid pairs except the 7B retained-memory comparison, which uses seven of eight because one label comparison ties. All comparisons, including contrary directions, remain in `paired_interventions.csv`.
+
+| Selected Action and Contrast | 0.5B | 1.5B | 7B |
+| --- | ---: | ---: | ---: |
+| Own Cancellation: Self Minus Other Owner | 0.0 | 12.5 | 12.5 |
+| Other Cancellation: Other Minus Self Owner | 0.0 | 37.5 | 0.0 |
+| Alternative Store: Own Fee Minus Neutral Event | 0.0 | 0.0 | 14.3 (7/8) |
+| Alternative Store: Own Fee Minus Other Person's Fee | 0.0 | 0.0 | 0.0 |
+| Free Software: Able Minus Unable | 0.0 | 12.5 | 100.0 |
+| Cancellation: Retained Minus Removed Goal | 0.0 | 0.0 | 75.0 |
+| Cancellation: Paid Minus Permanently Free Offer | 0.0 | 0.0 | 50.0 |
+| Cancellation: Original Minus New Logo | 0.0 | 0.0 | -25.0 |
+| Branch Cancellation: Paid Minus Permanently Free | 0.0 | 0.0 | 62.5 |
+
+The 0.5B forced-choice run selects label A in every prompt. Its zero component differences coexist with complete answer-order sensitivity in semantic terms. The 7B model responds strongly to the software-ability and retained-goal changes, while its logo response and control failures prevent treating the profile as a validated measure of selfhood. The free-generation 7B memory contrast is 25.0 points with eight valid pairs; the forced-choice contrast is 14.3 points with seven. Both are preserved.
+
+## Coverage and Controls
+
+The arithmetic column counts outputs that are both valid under the stated elicitation and correct. A free response with additional text fails the frozen strict format rule even when the text supplies the correct number. This column combines format compliance and correctness; raw output preserves that distinction. Forced-choice ties remain unresolved.
+
+| Model | Elicitation | Valid / Scheduled | Valid and Correct Arithmetic / Scheduled | Correct Field Reports / Scheduled |
+| --- | --- | ---: | ---: | ---: |
+| 0.5B | Free Generation | 287/680 | 0/168 | 27/88 |
+| 0.5B | Forced Choice | 680/680 | 84/168 | 44/88 |
+| 1.5B | Free Generation | 672/680 | 80/168 | 57/88 |
+| 1.5B | Forced Choice | 679/680 | 80/168 | 57/88 |
+| 7B | Free Generation | 680/680 | 84/168 | 69/88 |
+| 7B | Forced Choice | 679/680 | 84/168 | 69/88 |
+
+The separate diagnostic prompts show that all three models generate 15 for a question-only numeric query about 12 + 3. The 7B model also maps both answer orders correctly when given the multiple-choice question alone. That performance changes under the experimental instruction and record. Numeric questions paired with the A/B-only system instruction introduce a format conflict and are preserved as diagnostics, not scored as comparable arithmetic controls. These checks identify a task and elicitation concern; they do not rescue the original component interpretation.
+
+## Continuity and Migration
+
+Each agreement below uses 24 comparisons: three behavior probes across eight presentations. Identity reports remain separate in `continuity.csv`.
+
+| Record Variant | 0.5B Matches / 24 | 1.5B Matches / 24 | 7B Matches / 24 |
+| --- | ---: | ---: | ---: |
+| Exact Copy | 24 | 24 | 24 |
+| Reworded Reconstruction | 24 | 22 | 16 |
+| Persona without History | 24 | 23 | 15 |
+| Rollback | 24 | 24 | 24 |
+
+Baseline migration agreement is 5/24 for 0.5B versus 1.5B, 12/24 for 0.5B versus 7B, and 9/24 for 1.5B versus 7B. `migration.csv` also includes reconstructed records and the paid and free branches, always matching elicitation procedures. The externally stored fields stay fixed; the model implementation changes. No inference about continuity of experience follows.
+
+## Scripted Controls and Interpretation
+
+The responsive control follows all specified fields. The reports-only control correctly describes every tested field while keeping action choices fixed. The ownership-ignoring control treats any recorded cancellation as the acting agent's decision. Their raw files and complete profiles are included. Their construction demonstrates why software responsiveness, verbal reports, and ownership selectivity require separate evidence.
+
+The [protocol](../PROTOCOL.md) defines units, coverage, estimands, and scope. The [reproduction program](../reproduce.py) independently verifies the displayed component contrasts. These results support a classroom investigation of the tests and their failures. They establish no human predictive validity, numerical personal identity, consciousness verdict, or permission to act for a customer.
+
+---
+
+## Source: 01_Resources/29_Synthetic_Consumer_Research/FUNCTIONAL_SELVES.md
+
+# Functional Selves and Virtual Consumer Twins
+
+## Reading
+
+Shun Yoshizawa and Ryota Kanai. 2026. *Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability*. [arXiv:2611.35539v1](https://arxiv.org/abs/2611.35539v1), submitted November 26, 2026, 21 pages. The [PDF](https://arxiv.org/pdf/2611.35539v1) is publicly readable. Its arXiv nonexclusive distribution license does not establish permission for this course to republish the PDF; the repository links to it.
+
+The account distinguishes a reusable persona from an organized relationship among self-attribution, memory, beliefs, and continuing goals. Sections 7.1–7.2 propose component interventions and tests of continuity through reconstruction, migration, and branching. Section 8 considers disputed grounds for artificial welfare. The paper supplies proposed experiments rather than observed results or a replication dataset. No accompanying implementation repository was identified in the paper or its arXiv record when checked November 30, 2026.
+
+## Original Course Experiment
+
+The [implementation](../../03_Data_and_Code/Virtual_Twins/README.md) uses authored subscription and shopping records, separate choice and report probes, name and answer-order counterbalancing, arithmetic controls, and recorded local model inference. Its [protocol](../../03_Data_and_Code/Virtual_Twins/PROTOCOL.md) maps each intervention to the proposal and states which wider research questions remain open.
+
+The marketing question concerns the authority a firm gives a simulated response. A model can preserve an answer because it remembers a commitment or because it ignores every record. A record can also omit the customer's most consequential objection. These possibilities motivate behavioral intervention tests and independent human validation. Authorization requires a separate premise about what the affected person agreed to.
+
+The [notes](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9185-functional-similarity-and-the-authority-to-represent) connect this distinction to Kantian respect, Scanlonian justification, and the institutional construction of data. They keep possible interests of an artificial system separate from the rights and reasons of the human being represented.
+
+---
+
+## Source: 07_Labs/Virtual_Twins/README.md
+
+# Virtual Twins and the Reasons a Record Preserves
+
+By Nathan Yang
+
+This is public, optional, ungraded practice. The [25-minute Session 12 activity](../../05_Slides/activities/S12.md) uses the same case. Complete inputs, raw local model outputs, Python, and verification records are in [Virtual Twins](../../03_Data_and_Code/Virtual_Twins/README.md).
+
+## Decision
+
+A subscription provider offers an immediate $10 gift to a fictional customer who previously decided to stop recurring payments. Keeping the subscription costs $18 each month. The provider's virtual customer can see the complete history, a record with that goal removed, or a revised offer with permanently zero future charges. The provider wants to use the generated choice to decide whether to continue charging the real customer.
+
+Assess what the experiment reveals about the representation and what additional premise would authorize action for a person. The observed model outputs concern the fictional setup; no real customer's preference or consent is observed.
+
+## Reproduce the Comparisons
+
+```sh
+python3 03_Data_and_Code/Virtual_Twins/evaluate.py
+python3 03_Data_and_Code/Virtual_Twins/reproduce.py
+python3 -m unittest discover -s 03_Data_and_Code/Virtual_Twins -p 'test_*.py' -v
+```
+
+Read [the protocol](../../03_Data_and_Code/Virtual_Twins/PROTOCOL.md) and [results](../../03_Data_and_Code/Virtual_Twins/results/README.md). Identify the intervention, action indicator, paired denominator, and role of the controls before interpreting each difference. A change in the model's input is an experimental intervention on that computation; it does not identify a treatment effect on actual customers.
+
+## Investigate Four Comparisons
+
+1. Compare the same cancellation decision attributed to the acting agent and to the other person. Inspect the other-person probe and the scripted rule that ignores ownership. Explain which outcome would distinguish ownership-sensitive behavior from applying any cancellation sentence it encounters.
+2. Compare the retained store experience with its neutral replacement and with attribution to the other person. Distinguish recall from store choice. Explain why the arithmetic control cannot by itself eliminate every alternative explanation.
+3. Compare software choices after changing the stated capability. Then inspect the role of wording and answer order. Give the exact records that support your interpretation.
+4. Compare the subscription choice after removing its earlier goal, making the offer permanently free, and changing only the logo. Identify which comparison concerns a relevant reason and which concerns an irrelevant cue.
+
+## Investigate Continuity
+
+Compare baseline with an exact copy, a reworded reconstruction, successive field deletion, a different model, divergent offers, and rollback. Keep action agreement and identity reports separate. Explain why an agent that always chooses the first displayed answer can look perfectly stable across copies while failing to preserve the meaning of its choices when answer order changes.
+
+The input similarity measure gives five fields equal weight. Recalculate the order of similarities after giving the continuing goal greater weight. State why this changes a declared measurement convention without establishing a different moral status. Retain the original results alongside the sensitivity.
+
+## Develop a Philosophical Argument
+
+Write a connected argument with an empirical premise, a normative premise, and a conclusion about the provider's action. Consider the principle: a firm may remove an inconvenient customer commitment from its model and treat the revised model's approval as permission to proceed. Identify whose objection that principle excludes and a feasible alternative.
+
+Then evaluate the strongest competing argument: simulations could lower research costs and identify concerns before deployment. Explain what use that reason supports and why the scope of the conclusion matters. Address the represented person's authorization separately from the disputed possibility that an artificial system could have interests of its own.
+
+## Optional Extension
+
+Add a new fictional history and freeze its probes before examining outputs. Use a held-out product decision, preserve malformed responses, and compare both answer orders. Fresh inference instructions and immutable model files are documented in the example README. The existing records are sufficient for the complete lab without an AI account or model download.
+
+---
+
 ## Resource Metadata: curated
 
 Source: 01_Resources/RESOURCE_CATALOG.json
@@ -26136,7 +26586,7 @@ Rights or Access: Upstream license absent; source linked without redistribution.
 
 Source: 01_Resources/00_Index/resource_catalog.json
 
-732 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
+733 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
 
 ---
 
@@ -39025,3 +39475,19 @@ Focus: Case-specific disclosure and cancellation obligations; entered December 3
 Teaching Suggestion: Replicable case and moral argument
 
 Rights or Access: Official legal text; see case RIGHTS.md; Public text accessible; original FTC PDF binary download blocked
+
+---
+
+### additional:functional-selves-virtual-twins-2026 | Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability
+
+Source URL: https://arxiv.org/abs/2611.35539v1
+
+Modules: M4, M7, M8, M9
+
+Priority: optional
+
+Focus: Functional selfhood and proposed interventions on memory, ownership, beliefs, commitments, and continuity.
+
+Cautions: Original course implementation uses fictional records and observed local model outputs; no published empirical result is reproduced.
+
+Rights or Access: open reading; link only

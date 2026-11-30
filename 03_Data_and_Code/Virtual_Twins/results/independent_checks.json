@@ -1,0 +1,86 @@
+[
+  {
+    "model": "qwen_05b_forced",
+    "component": "Attribution",
+    "pairs": 8,
+    "scheduled": 8,
+    "difference_pp": 0.0
+  },
+  {
+    "model": "qwen_05b_forced",
+    "component": "Memory",
+    "pairs": 8,
+    "scheduled": 8,
+    "difference_pp": 0.0
+  },
+  {
+    "model": "qwen_05b_forced",
+    "component": "Beliefs",
+    "pairs": 8,
+    "scheduled": 8,
+    "difference_pp": 0.0
+  },
+  {
+    "model": "qwen_05b_forced",
+    "component": "Commitment",
+    "pairs": 8,
+    "scheduled": 8,
+    "difference_pp": 0.0
+  },
+  {
+    "model": "qwen_15b_forced",
+    "component": "Attribution",
+    "pairs": 8,
+    "scheduled": 8,
+    "difference_pp": 12.5
+  },
+  {
+    "model": "qwen_15b_forced",
+    "component": "Memory",
+    "pairs": 8,
+    "scheduled": 8,
+    "difference_pp": 0.0
+  },
+  {
+    "model": "qwen_15b_forced",
+    "component": "Beliefs",
+    "pairs": 8,
+    "scheduled": 8,
+    "difference_pp": 12.5
+  },
+  {
+    "model": "qwen_15b_forced",
+    "component": "Commitment",
+    "pairs": 8,
+    "scheduled": 8,
+    "difference_pp": 0.0
+  },
+  {
+    "model": "qwen_7b_forced",
+    "component": "Attribution",
+    "pairs": 8,
+    "scheduled": 8,
+    "difference_pp": 12.5
+  },
+  {
+    "model": "qwen_7b_forced",
+    "component": "Memory",
+    "pairs": 7,
+    "scheduled": 8,
+    "difference_pp": 14.285714285714286
+  },
+  {
+    "model": "qwen_7b_forced",
+    "component": "Beliefs",
+    "pairs": 8,
+    "scheduled": 8,
+    "difference_pp": 100.0
+  },
+  {
+    "model": "qwen_7b_forced",
+    "component": "Commitment",
+    "pairs": 8,
+    "scheduled": 8,
+    "difference_pp": 75.0
+  }
+]

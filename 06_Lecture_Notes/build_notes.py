@@ -109,10 +109,10 @@ def main():
             '--from=markdown+tex_math_dollars','--to=latex','--top-level-division=chapter',
             '--no-highlight','--id-prefix='+module.stem.split('_')[0]+'-','--lua-filter='+str(ROOT/'figure_filter.lua')],cwd=ROOT,text=True))
     cases = [
-        ('Tobacco_Advertising', 'Tobacco Advertising and Consumer Agency', 'C01', 'C'),
-        ('Grubhub', 'Grubhub: Fees, Exit, and Consumer Agency', 'C02', 'G'),
+        ('Tobacco_Advertising', 'Tobacco Advertising and Consumer Agency', 'C01', 'C', 'November 29, 2026'),
+        ('Grubhub', 'Grubhub: Fees, Exit, and Consumer Agency', 'C02', 'G', 'November 29, 2026'),
     ]
-    for stem, title, prefix, figure_prefix in cases:
+    for stem, title, prefix, figure_prefix, case_date in cases:
         case = ROOT/'cases'/f'{stem}.md'
         names += re.findall(r'\.\./figures/(M\d+_[a-z_]+)\.png', case.read_text())
         case_source = build/f'{stem}.md'
@@ -140,7 +140,7 @@ def main():
 \noindent{\color{IlliniOrange}\rule{\textwidth}{2pt}}\par
 \vspace{.7cm}
 {\large By Nathan Yang\par}
-{\large November 29, 2026\par}
+{\large November 30, 2026\par}
 \end{titlepage}
 \pagenumbering{roman}
 \hypersetup{pageanchor=true}
@@ -188,7 +188,7 @@ def main():
 \noindent{\color{IlliniOrange}\rule{\textwidth}{2pt}}\par
 \vspace{.7cm}
 {\large By Nathan Yang\par}
-{\large November 29, 2026\par}
+{\large November 30, 2026\par}
 \end{titlepage}
 \pagenumbering{roman}
 \hypersetup{pageanchor=true}
@@ -206,8 +206,8 @@ def main():
         glossary_latex(args.pandoc, targets, standalone=True) + '\n\\end{document}\n')
     run([args.tectonic,'--keep-logs','--outdir',build,standalone])
     shutil.copy2(build/'Marketing_Dialectics.pdf',ROOT/'Marketing_Dialectics.pdf')
-    for (stem, title, prefix, figure_prefix), case_fragment in zip(cases, case_fragments):
-        case_intro = standalone_intro.replace('Marketing Dialectics', title).replace(
+    for (stem, title, prefix, figure_prefix, case_date), case_fragment in zip(cases, case_fragments):
+        case_intro = standalone_intro.replace('November 30, 2026', case_date).replace('Marketing Dialectics', title).replace(
             r'\setcounter{chapter}{8}', '')
         case_tex = ROOT/f'{stem}_Case.tex'
         content = case_intro + case_fragment + '\n\\end{document}\n'

@@ -18,8 +18,9 @@ Session 12. M7. 170 minutes.
 - [Recurring mHealth Examples](../03_Data_and_Code/mHealth/recurring_examples/README.md)
 - [Synthetic Lecture Examples](../03_Data_and_Code/Lecture_Examples/README.md)
 - [Ethics and Regulation in Marketing Analytics](../06_Lecture_Notes/ETHICS_AND_REGULATION.md)
+- [Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)
 
-[Midpoint activity: A Recommendation with a Customer-Owned Goal](activities/S12.md)
+[Midpoint activity: A Virtual Customer Whose Goal Can Be Erased](activities/S12.md)
 
 ## Meeting Rhythm
 
@@ -28,7 +29,7 @@ Session 12. M7. 170 minutes.
 | 0–20 | 1–7 | Decision and conceptual comparison |
 | 20–55 | 8–16 | Mechanism and evidence |
 | 55–75 | 17–21 | Interpretation and competing explanations |
-| 75–100 | 22–26 | A Recommendation with a Customer-Owned Goal |
+| 75–100 | 22–26 | A Virtual Customer Whose Goal Can Be Erased |
 | 100–110 | 27–27 | Break |
 | 110–140 | 28–36 | Application and substantive consequences |
 | 140–170 | 37–45 | Justification, challenge, and decision |
@@ -239,75 +240,77 @@ A recommendation can be discontinuous in a tuning weight. Sensitivity analysis s
 
 Source: M7, Section 7.12.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md
 
-## Slide 20: LLM Explanations
+## Slide 20: Does a Remembered Goal Affect the Choice?
 
-- Explain a recommendation using verified item attributes.
-- Check whether stated reasons are factually supported.
-- Evaluate explanation effects separately from ranking quality.
+Recorded forced-choice differences: eight matched pairs, except seven for 7B memory.
 
-An explanation can sound plausible while inventing a nutritional property or claiming a nonexistent personal preference. Factual support and behavioral effects require distinct evaluations.
+**Figure description:** Four component contrasts compare cancellation after changing ownership, store choice after changing memory, software choice after changing ability, and cancellation after removing a goal. Colors and marker shapes distinguish three pinned local models. The 7B memory comparison has seven valid pairs because one label score ties.
 
-Source: M7, Section 7.13, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md
+[Editable TikZ](../06_Lecture_Notes/figures/M07_twin_profile.tex)
 
-## Slide 21: Offline and Online Outcomes
+The selected action differs across the four tests, so the vertical axis reports each specified paired indicator difference in percentage points. A zero difference can reflect ignored information, offsetting changes, or a weak probe. Interpret the profile with the basic-task and answer-order checks. No composite score or moral threshold follows.
 
-- A hit in a historical basket measures predictive overlap.
-- A recommendation changes exposure and may change behavior.
-- A randomized policy comparison measures the intervention outcome.
+Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).
 
-An unrecorded category can reflect absent exposure, unavailable products, or dislike. Offline metrics evaluate the resulting recorded outcomes under their measurement conditions. The effect of displaying a new list requires a causal comparison.
+## Slide 21: The Record, the Choice, and the Person
 
-Source: M7, Section 7.15, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md
+- An earlier goal avoids recurring payments.
+- The current offer adds a gift of 10 dollars and a monthly charge of 18 dollars.
+- A generated acceptance leaves the customer’s authorization unresolved.
 
-## Slide 22: A Recommendation with a Customer-Owned Goal
+The scenario and dollar amounts are fictional. Cancellation forgoes the immediate gift and avoids future charges. Compare retention of the goal, its removal, a permanently free offer, and an irrelevant logo change. This creates the evidence comparison for the midpoint activity.
 
-- An mHealth recommendation system ranks foods using past logging. The platform prefers repeated use; a customer wants a convenient meal consistent with a self-selected nutrition goal.
-- Which list best serves the customer’s stated goal, and why?
-- Discuss in a small group and give one reason for your initial judgment.
+Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).
 
-An mHealth recommendation system ranks foods using past logging. The platform prefers repeated use; a customer wants a convenient meal consistent with a self-selected nutrition goal.
+## Slide 22: A Virtual Customer Whose Goal Can Be Erased
 
-Source: [Midpoint activity](activities/S12.md). [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+- A fictional customer has chosen to avoid recurring payments.
+- The firm can retain that goal or remove it from its virtual customer.
+- May generated approval authorize a monthly renewal costing 18 dollars?
+
+State an initial judgment and identify the person who would bear the charge.
+
+Source: [Midpoint activity](activities/S12.md). (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).
 
 ## Slide 23: Evidence for the Comparison
 
-- Recorded foods reflect previous exposure and logging.
-- Candidate availability limits the options.
-- A click differs from progress toward a chosen goal.
+- Compare retained and removed goals with the same offer.
+- Inspect format coverage, answer order, and arithmetic controls.
+- Compare the permanently free offer with the irrelevant logo change.
 
-Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+Use the published outputs and protocol. Distinguish an observed model computation, an authored scenario, and a claim about a person.
 
-Source: [Midpoint activity](activities/S12.md). [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+Source: [Midpoint activity](activities/S12.md). (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).
 
 ## Slide 24: A Defensible Group Response
 
-- Define the candidate set and the customer’s goal.
-- Explain the tradeoff in the proposed ranking.
-- Specify an outcome and time horizon for evaluation.
+- Identify the changed field, action, and paired denominator.
+- Explain what the model result supports.
+- State the additional premise needed for authorization.
 
-Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+Develop a connected empirical and normative argument. A commercially useful forecast can leave the permissible action unresolved.
 
-Source: [Midpoint activity](activities/S12.md). [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+Source: [Midpoint activity](activities/S12.md). (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).
 
 ## Slide 25: The Strongest Challenge
 
-- Can the customer change or reject the goal?
-- What would an unseen alternative contribute?
-- Which claim about health exceeds the available evidence?
+- Could unchanged choices reflect an ignored record?
+- Does a scripted control pass the same behavioral test?
+- Could the person reasonably reject the editing rule?
 
-Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+The responsive software control uses explicit conditions; its success demonstrates why behavioral scores alone cannot establish selfhood. Consider a legitimate customer revision as an alternative to deletion by the firm.
 
-Source: [Midpoint activity](activities/S12.md). [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+Source: [Midpoint activity](activities/S12.md). (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).
 
 ## Slide 26: Reasons for the Revised Decision
 
-- Make the objective and its owner explicit.
-- Evaluate the delivered options and later outcomes.
-- Preserve an effective way to decline or revise personalization.
+- Preserve the customer’s objection in the record.
+- Let the customer revise the goal and authorize any charge.
+- Use model outputs within the task they actually support.
 
-The recommendation should support a feasible customer choice. A ranking based on recorded behavior may be useful without measuring usual intake or a causal health benefit. Evaluate the claim at the level actually supported by the data.
+A customer may reconsider an earlier goal. The authority of that change comes from the person’s deliberation and authorization, not a firm-selected simulation. Discuss which evidence would change the group’s assessment.
 
-Source: [Midpoint activity](activities/S12.md). [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+Source: [Midpoint activity](activities/S12.md). (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).
 
 ## Slide 27: Respect the Customer’s Goal
 
@@ -353,15 +356,17 @@ A nominal control that does not affect the recommendation can leave the customer
 
 Source: ETHICS_AND_REGULATION.md, M7.
 
-## Slide 31: A Goal with a Clear Owner
+## Slide 31: A Copied Record Can Behave Differently
 
-- Identify who selected the goal.
-- Give the customer a meaningful way to revise it.
-- Explain which options the goal excludes.
+Copying bytes, reconstructing meaning, and changing models are separate comparisons.
 
-A nutrition goal, convenience preference, and commercial margin can produce different lists. The system should explain the relevant tradeoff and the authority behind the weighting rule.
+**Figure description:** A saved record branches into exact copying, paraphrased reconstruction, model migration, and different subsequent offers. Action agreement and identity reports remain separate outputs.
 
-Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+[Editable TikZ](../06_Lecture_Notes/figures/M07_twin_continuity.tex)
+
+The experiment transfers external records, with no transfer of learned weights or experience. Restoring the original record checks repeatability in the same stateless implementation. Reworded records and another model can change behavior even when declared fields match.
+
+Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).
 
 ## Slide 32: An Immediate Click and a Later Outcome
 
@@ -443,15 +448,17 @@ Permission concerns the use of information, not only its predictive contribution
 
 Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
 
-## Slide 40: Synthetic Feedback and Actual Customer Reasons
+## Slide 40: Four Questions About a Virtual Customer
 
-- Model-generated preferences can support a screening exercise.
-- Validate the relevant decision with people.
-- Preserve disagreements that change the recommendation.
+Prediction, representation, authorization, and artificial moral standing need separate support.
 
-Synthetic consumers can reproduce patterns without experiencing the burdens at issue. They cannot supply a person’s authorization or replace a reasonable objection from someone affected.
+**Figure description:** A two-by-two diagram assigns a distinct evidential or philosophical requirement to each question. It does not arrange the questions as stages on a single scale.
 
-Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+[Editable TikZ](../06_Lecture_Notes/figures/M09_twin_representation.tex)
+
+The experiment evaluates computations on supplied records. Real-person prediction needs human outcomes. Consent needs the affected person’s authorization. Whether an artificial system itself has morally relevant interests remains a disputed philosophical question.
+
+Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).
 
 ## Slide 41: A Food Recommendation and a Health Claim
 

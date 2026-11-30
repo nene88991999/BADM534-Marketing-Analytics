@@ -1,0 +1,16 @@
+\begin{tikzpicture}
+\node[orangebox,text width=3.1cm,minimum height=1cm] (saved) at (0,0) {Saved Record\\History and Commitments};
+\node[box,text width=3.7cm,minimum height=1cm] (copy) at (5,2) {Copy / Rollback\\Same Record and Model};
+\node[box,text width=3.7cm,minimum height=1cm] (rewrite) at (5,0) {Reconstruct\\Same Fields, New Wording};
+\node[box,text width=3.7cm,minimum height=1cm] (migrate) at (5,-2) {Migrate\\Same Fields, Different Model};
+\node[box,text width=3.5cm,minimum height=1cm] (branch) at (10,2) {Branch\\Paid or Permanently Free Offer};
+\node[orangebox,text width=3.5cm,minimum height=1cm] (compare) at (10,-1) {Compare Choices\\Keep Identity Reports Separate};
+\draw[edge] (saved) -- (copy);
+\draw[edge] (saved) -- (rewrite);
+\draw[edge] (saved) -- (migrate);
+\draw[edge] (copy) -- (branch);
+\draw[edge] (rewrite) -- (compare);
+\draw[edge] (migrate) -- (compare);
+\draw[accent] (branch) -- (compare);
+\node[anchor=north,align=center,text width=13cm] at (5,-3.4) {An Unchanged Answer Can Reflect a Preserved Commitment or an Ignored Record.\\Intervention and Control Results Distinguish These Explanations.};
+\end{tikzpicture}

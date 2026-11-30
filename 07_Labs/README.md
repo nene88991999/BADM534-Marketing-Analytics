@@ -44,3 +44,7 @@ The [replication and deliberation activity](Tobacco_Advertising/README.md) conne
 ## Grubhub: Fees and Consumer Agency
 
 [Public ungraded practice](Grubhub/README.md) combines a 25-minute philosophical argument exercise with optional replication of fee clusters, text retrieval, and a simulated disclosure experiment.
+
+## Virtual Twins and Customer Reasons
+
+[Optional ungraded practice](Virtual_Twins/README.md) reproduces component and continuity tests on fictional records, examines format and answer-order failures, and develops a Scanlonian argument about simulated approval. The 25-minute activity fits Session 12's existing midpoint slot.

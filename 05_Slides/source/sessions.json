@@ -2969,14 +2969,14 @@
       },
       {
         "kind": "bullets",
-        "title": "The Human Validation Question",
+        "title": "A Virtual Customer Has a Selected History",
         "bullets": [
-          "Check the decision on people facing the relevant choice.",
-          "Preserve groups poorly represented by synthetic responses.",
-          "Compare rankings and economic consequences."
+          "Earlier purchases can coexist with a later decision to stop spending.",
+          "Change the retained goal and compare the recommendation.",
+          "Validate predictions with people; establish authorization separately."
         ],
-        "notes": "Agreement between a language model and selected survey summaries can support a limited screening use. A launch decision requires validation for the new alternatives, population, and outcome. Synthetic agreement alone cannot authorize treatment of actual consumers.",
-        "source": "Marketing Analytics Lecture Notes. [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)"
+        "notes": "A fictional customer has previously decided to avoid recurring payments. A firm can retain that goal or remove it from the representation. The local experiment tests whether the supplied record affects choices. An accurate purchase forecast still requires a further premise before the firm may act for the person.",
+        "source": "(Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)."
       },
       {
         "kind": "bullets",
@@ -2994,7 +2994,8 @@
       "[M4. Product Preferences, Customer Segments, and Lifetime Value](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)",
       "[Synthetic Consumers and Product Screening](../03_Data_and_Code/Synthetic_Consumers/README.md)",
       "[Human and Synthetic Evidence for Product Design](../03_Data_and_Code/Auxiliary_Data/README.md)",
-      "[Prices, Budgets, and Justification](../03_Data_and_Code/Price_Theory_and_Justification/README.md)"
+      "[Prices, Budgets, and Justification](../03_Data_and_Code/Price_Theory_and_Justification/README.md)",
+      "[Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)"
     ],
     "practice": "Calculate choice probabilities and compare human and synthetic sampling costs at a common accuracy target.",
     "application": "Use 20 minutes for synthetic concept screening and human validation, followed by 10 minutes for demand information, pricing objectives, and customer surplus. Use the final discussion to compare budget-dependent willingness to pay with justified access.",
@@ -6618,28 +6619,24 @@
         "source": "M7 §§7.29–7.30. ../03_Data_and_Code/Anomaly_Diagnosis/README.md"
       },
       {
-        "kind": "bullets",
-        "title": "Reference Judgments and Customer Interests",
-        "bullets": [
-          "Give every reference judgment a reason.",
-          "Keep missing, invalid, and abstained outputs visible.",
-          "Reserve new cases from rubric and prompt revision.",
-          "Assess whose consequences the scoring rule includes."
-        ],
-        "notes": "The public practice labels are disclosed. To estimate generalization, collect new statements and independent judgments, resolve or report disagreements, freeze the rubric, and evaluate on cases not used for revision. Reference agreement does not establish ethical validity. Use five minutes for the grader comparison and five for forecast interpretation after the twenty-minute anomaly case. The conformal prediction exercise remains in the Python block.",
-        "source": "M5 §5.20 and M7 §7.26. ../07_Labs/AI_Evidence_and_Evaluation/README.md; https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/assignments/7-evals/"
+        "kind": "figure",
+        "title": "A Changed Record Needs a Matched Comparison",
+        "figure": "../06_Lecture_Notes/figures/M07_twin_interventions.tex",
+        "caption": "Hold the model and task fixed; compare action, report, and control outcomes.",
+        "description": "A record intervention branches into action choices, matched and unrelated controls, and a separately elicited report. The final interpretation preserves coverage and answer-order checks.",
+        "notes": "The four component tests change ownership, a store memory, software ability, or a subscription goal. Each uses eight counterbalanced presentations. Choices and reports are separate model calls. A change can show dependence on the supplied record while leaving generic instruction following and human validity unresolved.",
+        "source": "(Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).",
+        "figure_height": 0.62
       },
       {
-        "kind": "bullets",
-        "title": "An Engagement Forecast Leaves an Ought Question",
-        "bullets": [
-          "Predicting continued use does not choose its purpose.",
-          "Measure goal completion and requested stopping separately.",
-          "Changing a penalty changes the selected design.",
-          "Defend the objective and any binding requirement."
-        ],
-        "notes": "The synthetic comparison in M9 §9.48 fixes the population and outcomes. A regret penalty of USD 0.50 per report selects the endless designs; USD 2 selects user controls. Requiring respect for a valid stopping instruction excludes both endless designs before ranking. The penalty is illustrative, and the requirement is a defended moral premise. Neither is established by prediction accuracy. Reasons for choosing the action require a separate justification.",
-        "source": "M7 §7.47; M9 §§9.46–9.48. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+        "kind": "figure",
+        "title": "Stable Answers Can Ignore the Record",
+        "figure": "../06_Lecture_Notes/figures/M07_twin_stability.tex",
+        "caption": "Recorded model outputs on fiction: stability and control accuracy answer different questions.",
+        "description": "Three model sizes are compared on agreement after copying, rewriting, and removing history, alongside arithmetic-control accuracy. Each agreement pools 24 matched behavior probes; arithmetic uses 168 prompts.",
+        "notes": "A constant answer rule can preserve every response across copies and deleted histories. Answer-order counterbalancing exposes whether the semantic choice changes when the same label refers to a different action. The output tables retain free-generation format failures and the separate forced-choice experiment. These finite computations estimate no consumer-population quantity.",
+        "source": "(Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).",
+        "figure_height": 0.62
       },
       {
         "kind": "bullets",
@@ -6670,7 +6667,8 @@
       "[Anomaly Detection and Retail Diagnosis](../03_Data_and_Code/Anomaly_Diagnosis/README.md)",
       "[Inference Efficiency and Customer-Service Outcomes](../03_Data_and_Code/Inference_Efficiency/README.md)",
       "[Training Mixtures and Conditional Service Outcomes](../03_Data_and_Code/Training_Data_Mixtures/README.md)",
-      "[Representation Quality and Customer Decisions](../03_Data_and_Code/Representation_Evaluation/README.md)"
+      "[Representation Quality and Customer Decisions](../03_Data_and_Code/Representation_Evaluation/README.md)",
+      "[Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)"
     ],
     "practice": "Construct demand intervals and complaint-label sets, then evaluate omitted auxiliary bias separately from sampling variance.",
     "application": "Use twenty minutes for anomaly diagnosis and ten minutes for forecast and grader comparisons. Trace graph-label use within the validation block and preserve every evaluation denominator.",
@@ -6958,37 +6956,36 @@
         "source": "M7, Section 7.12.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md"
       },
       {
-        "kind": "bullets",
-        "title": "LLM Explanations",
-        "bullets": [
-          "Explain a recommendation using verified item attributes.",
-          "Check whether stated reasons are factually supported.",
-          "Evaluate explanation effects separately from ranking quality."
-        ],
-        "notes": "An explanation can sound plausible while inventing a nutritional property or claiming a nonexistent personal preference. Factual support and behavioral effects require distinct evaluations.",
-        "source": "M7, Section 7.13, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md"
+        "kind": "figure",
+        "title": "Does a Remembered Goal Affect the Choice?",
+        "figure": "../06_Lecture_Notes/figures/M07_twin_profile.tex",
+        "caption": "Recorded forced-choice differences: eight matched pairs, except seven for 7B memory.",
+        "description": "Four component contrasts compare cancellation after changing ownership, store choice after changing memory, software choice after changing ability, and cancellation after removing a goal. Colors and marker shapes distinguish three pinned local models. The 7B memory comparison has seven valid pairs because one label score ties.",
+        "notes": "The selected action differs across the four tests, so the vertical axis reports each specified paired indicator difference in percentage points. A zero difference can reflect ignored information, offsetting changes, or a weak probe. Interpret the profile with the basic-task and answer-order checks. No composite score or moral threshold follows.",
+        "source": "(Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).",
+        "figure_height": 0.62
       },
       {
         "kind": "bullets",
-        "title": "Offline and Online Outcomes",
+        "title": "The Record, the Choice, and the Person",
         "bullets": [
-          "A hit in a historical basket measures predictive overlap.",
-          "A recommendation changes exposure and may change behavior.",
-          "A randomized policy comparison measures the intervention outcome."
+          "An earlier goal avoids recurring payments.",
+          "The current offer adds a gift of 10 dollars and a monthly charge of 18 dollars.",
+          "A generated acceptance leaves the customer’s authorization unresolved."
         ],
-        "notes": "An unrecorded category can reflect absent exposure, unavailable products, or dislike. Offline metrics evaluate the resulting recorded outcomes under their measurement conditions. The effect of displaying a new list requires a causal comparison.",
-        "source": "M7, Section 7.15, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md"
+        "notes": "The scenario and dollar amounts are fictional. Cancellation forgoes the immediate gift and avoids future charges. Compare retention of the goal, its removal, a permanently free offer, and an irrelevant logo change. This creates the evidence comparison for the midpoint activity.",
+        "source": "(Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)."
       },
       {
         "kind": "bullets",
-        "title": "A Recommendation with a Customer-Owned Goal",
+        "title": "A Virtual Customer Whose Goal Can Be Erased",
         "bullets": [
-          "An mHealth recommendation system ranks foods using past logging. The platform prefers repeated use; a customer wants a convenient meal consistent with a self-selected nutrition goal.",
-          "Which list best serves the customer’s stated goal, and why?",
-          "Discuss in a small group and give one reason for your initial judgment."
+          "A fictional customer has chosen to avoid recurring payments.",
+          "The firm can retain that goal or remove it from its virtual customer.",
+          "May generated approval authorize a monthly renewal costing 18 dollars?"
         ],
-        "notes": "An mHealth recommendation system ranks foods using past logging. The platform prefers repeated use; a customer wants a convenient meal consistent with a self-selected nutrition goal.",
-        "source": "[Midpoint activity](activities/S12.md). [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)",
+        "notes": "State an initial judgment and identify the person who would bear the charge.",
+        "source": "[Midpoint activity](activities/S12.md). (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).",
         "activity_phase": 1,
         "activity_minutes": 3
       },
@@ -6996,12 +6993,12 @@
         "kind": "bullets",
         "title": "Evidence for the Comparison",
         "bullets": [
-          "Recorded foods reflect previous exposure and logging.",
-          "Candidate availability limits the options.",
-          "A click differs from progress toward a chosen goal."
+          "Compare retained and removed goals with the same offer.",
+          "Inspect format coverage, answer order, and arithmetic controls.",
+          "Compare the permanently free offer with the irrelevant logo change."
         ],
-        "notes": "Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.",
-        "source": "[Midpoint activity](activities/S12.md). [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)",
+        "notes": "Use the published outputs and protocol. Distinguish an observed model computation, an authored scenario, and a claim about a person.",
+        "source": "[Midpoint activity](activities/S12.md). (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).",
         "activity_phase": 2,
         "activity_minutes": 5
       },
@@ -7009,12 +7006,12 @@
         "kind": "bullets",
         "title": "A Defensible Group Response",
         "bullets": [
-          "Define the candidate set and the customer’s goal.",
-          "Explain the tradeoff in the proposed ranking.",
-          "Specify an outcome and time horizon for evaluation."
+          "Identify the changed field, action, and paired denominator.",
+          "Explain what the model result supports.",
+          "State the additional premise needed for authorization."
         ],
-        "notes": "Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.",
-        "source": "[Midpoint activity](activities/S12.md). [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)",
+        "notes": "Develop a connected empirical and normative argument. A commercially useful forecast can leave the permissible action unresolved.",
+        "source": "[Midpoint activity](activities/S12.md). (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).",
         "activity_phase": 3,
         "activity_minutes": 7
       },
@@ -7022,12 +7019,12 @@
         "kind": "bullets",
         "title": "The Strongest Challenge",
         "bullets": [
-          "Can the customer change or reject the goal?",
-          "What would an unseen alternative contribute?",
-          "Which claim about health exceeds the available evidence?"
+          "Could unchanged choices reflect an ignored record?",
+          "Does a scripted control pass the same behavioral test?",
+          "Could the person reasonably reject the editing rule?"
         ],
-        "notes": "Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.",
-        "source": "[Midpoint activity](activities/S12.md). [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)",
+        "notes": "The responsive software control uses explicit conditions; its success demonstrates why behavioral scores alone cannot establish selfhood. Consider a legitimate customer revision as an alternative to deletion by the firm.",
+        "source": "[Midpoint activity](activities/S12.md). (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).",
         "activity_phase": 4,
         "activity_minutes": 6
       },
@@ -7035,12 +7032,12 @@
         "kind": "bullets",
         "title": "Reasons for the Revised Decision",
         "bullets": [
-          "Make the objective and its owner explicit.",
-          "Evaluate the delivered options and later outcomes.",
-          "Preserve an effective way to decline or revise personalization."
+          "Preserve the customer’s objection in the record.",
+          "Let the customer revise the goal and authorize any charge.",
+          "Use model outputs within the task they actually support."
         ],
-        "notes": "The recommendation should support a feasible customer choice. A ranking based on recorded behavior may be useful without measuring usual intake or a causal health benefit. Evaluate the claim at the level actually supported by the data.",
-        "source": "[Midpoint activity](activities/S12.md). [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)",
+        "notes": "A customer may reconsider an earlier goal. The authority of that change comes from the person’s deliberation and authorization, not a firm-selected simulation. Discuss which evidence would change the group’s assessment.",
+        "source": "[Midpoint activity](activities/S12.md). (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).",
         "activity_phase": 5,
         "activity_minutes": 4
       },
@@ -7086,15 +7083,14 @@
         "source": "ETHICS_AND_REGULATION.md, M7."
       },
       {
-        "kind": "bullets",
-        "title": "A Goal with a Clear Owner",
-        "bullets": [
-          "Identify who selected the goal.",
-          "Give the customer a meaningful way to revise it.",
-          "Explain which options the goal excludes."
-        ],
-        "notes": "A nutrition goal, convenience preference, and commercial margin can produce different lists. The system should explain the relevant tradeoff and the authority behind the weighting rule.",
-        "source": "Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)"
+        "kind": "figure",
+        "title": "A Copied Record Can Behave Differently",
+        "figure": "../06_Lecture_Notes/figures/M07_twin_continuity.tex",
+        "caption": "Copying bytes, reconstructing meaning, and changing models are separate comparisons.",
+        "description": "A saved record branches into exact copying, paraphrased reconstruction, model migration, and different subsequent offers. Action agreement and identity reports remain separate outputs.",
+        "notes": "The experiment transfers external records, with no transfer of learned weights or experience. Restoring the original record checks repeatability in the same stateless implementation. Reworded records and another model can change behavior even when declared fields match.",
+        "source": "(Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).",
+        "figure_height": 0.62
       },
       {
         "kind": "bullets",
@@ -7185,15 +7181,14 @@
         "source": "Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)"
       },
       {
-        "kind": "bullets",
-        "title": "Synthetic Feedback and Actual Customer Reasons",
-        "bullets": [
-          "Model-generated preferences can support a screening exercise.",
-          "Validate the relevant decision with people.",
-          "Preserve disagreements that change the recommendation."
-        ],
-        "notes": "Synthetic consumers can reproduce patterns without experiencing the burdens at issue. They cannot supply a person’s authorization or replace a reasonable objection from someone affected.",
-        "source": "Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)"
+        "kind": "figure",
+        "title": "Four Questions About a Virtual Customer",
+        "figure": "../06_Lecture_Notes/figures/M09_twin_representation.tex",
+        "caption": "Prediction, representation, authorization, and artificial moral standing need separate support.",
+        "description": "A two-by-two diagram assigns a distinct evidential or philosophical requirement to each question. It does not arrange the questions as stages on a single scale.",
+        "notes": "The experiment evaluates computations on supplied records. Real-person prediction needs human outcomes. Consent needs the affected person’s authorization. Whether an artificial system itself has morally relevant interests remains a disputed philosophical question.",
+        "source": "(Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).",
+        "figure_height": 0.62
       },
       {
         "kind": "bullets",
@@ -7253,12 +7248,13 @@
       "[M7. Prediction, Machine Learning, and Marketing Actions](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)",
       "[Recurring mHealth Examples](../03_Data_and_Code/mHealth/recurring_examples/README.md)",
       "[Synthetic Lecture Examples](../03_Data_and_Code/Lecture_Examples/README.md)",
-      "[Ethics and Regulation in Marketing Analytics](../06_Lecture_Notes/ETHICS_AND_REGULATION.md)"
+      "[Ethics and Regulation in Marketing Analytics](../06_Lecture_Notes/ETHICS_AND_REGULATION.md)",
+      "[Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)"
     ],
     "practice": "Compare ranking baselines, calculate NDCG, and assess a goal-weight sensitivity.",
     "application": "Check a generated recommendation explanation and design an online outcome comparison.",
     "activity": {
-      "title": "A Recommendation with a Customer-Owned Goal",
+      "title": "A Virtual Customer Whose Goal Can Be Erased",
       "start_minute": 75,
       "end_minute": 100,
       "first_slide": 22,
@@ -7309,7 +7305,7 @@
           22,
           26
         ],
-        "focus": "A Recommendation with a Customer-Owned Goal"
+        "focus": "A Virtual Customer Whose Goal Can Be Erased"
       },
       {
         "minutes": [
@@ -8097,16 +8093,14 @@
         "source": "Marketing Dialectics, §§9.1–9.3. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
       },
       {
-        "kind": "bullets",
-        "title": "Definitions Can Predetermine a Claim",
-        "bullets": [
-          "Does cancellation mean a request or a completed action?",
-          "Does predicted acceptance establish permission?",
-          "Does a service label match its actual conduct?",
-          "Trace the definition, evidence, and inference separately."
-        ],
-        "notes": "M9 §9.19 connects Kantian examination of an inference to the conditions supporting it, and Confucian rectification of names to the responsibilities conveyed by a service description. These are applications of the philosophical accounts in §§9.3 and 9.11. Consistency can coexist with false premises. A model score does not establish the legitimacy of the action it predicts.",
-        "source": "M9 §9.19. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+        "kind": "figure",
+        "title": "The Definition Does Not Supply Permission",
+        "figure": "../06_Lecture_Notes/figures/M09_twin_representation.tex",
+        "caption": "A functional description leaves identity, authority, and moral justification open.",
+        "description": "Four panels distinguish prediction, preservation of reasons, authority to act for the human, and possible interests of the artificial system.",
+        "notes": "The proposed criterion of functional identity is a definition about contents and causal roles. It does not establish numerical identity with a represented person. A Scanlonian argument asks whether the editing principle can be justified to the person whose objection is excluded. Possible artificial welfare requires an additional argument.",
+        "source": "(Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).",
+        "figure_height": 0.62
       },
       {
         "kind": "bullets",
@@ -8117,7 +8111,7 @@
           "The agent follows the firm’s rule.",
           "Assess the customer’s authorization and the justification for the condition."
         ],
-        "notes": "Technical permission, company authority, customer authorization, and ethical justification concern different relationships. A valid execution record establishes what happened under the rule. Kantian respect for persons asks whether the means respect the customer’s purposes and reasons. Confucian rectification of names connects the stated service role with its conduct. A higher renewal rate leaves the legitimacy of an imposed exit obstacle unresolved. M9 §9.20 develops the argument.",
+        "notes": "Technical permission, company authority, customer authorization, and ethical justification concern different relationships. A valid execution record establishes what happened under the rule. Kantian respect for persons asks whether the means respect the customer’s purposes and reasons. Confucian rectification of names connects the stated service role with its conduct. A higher renewal rate leaves the legitimacy of an imposed exit obstacle unresolved. M9 §9.20 develops the argument. A generated retention response after removing a recorded objection supplies another instance: company permission to edit the model does not establish customer authorization to continue charging. M9 §9.18.5 develops the virtual-twin comparison.",
         "source": "(Li et al., 2026, §§8–9). Original course applications: ../01_Resources/35_Agent_Workflow_Evaluation/README.md ../03_Data_and_Code/Agent_Workflows/README.md"
       },
       {
@@ -8352,7 +8346,7 @@
           "Research coverage may emphasize reassurance about consumer costs.",
           "Trace the selected comparison and beneficiary to supporting evidence."
         ],
-        "notes": "The verified Wendy's February 27, 2024 statement describes intended digital-board uses and rejects plans to raise prices at the busiest times. The HBS article interprets an empirical study. The comparison concerns framing and the reasons for acceptance; it establishes no common campaign or motive. Assess actual offers, outcomes, uncertainty, and omitted conditions. A persuasive message needs a further justification when it affects public choices. The public-communication guide compares the HBS overstatement (Kost, 2026) with coverage preserving uncertainty (Zhao, 2026) and a third newspaper reading. Assess each inference independently.",
+        "notes": "The verified Wendy's February 27, 2024 statement describes intended digital-board uses and rejects plans to raise prices at the busiest times. The HBS article interprets an empirical study. The comparison concerns framing and the reasons for acceptance; it establishes no common campaign or motive. Assess actual offers, outcomes, uncertainty, and omitted conditions. A persuasive message needs a further justification when it affects public choices. The public-communication guide compares the HBS overstatement (Kost, 2026) with coverage preserving uncertainty (Zhao, 2026) and a third newspaper reading. Assess each inference independently. A related constructed example is a virtual customer whose objection is deleted before the firm requests approval. The question concerns the production of the favorable premise. Preserve the difference between the observed public-communication record and this hypothetical model-editing case.",
         "source": "M9 §9.31. ../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md"
       },
       {
@@ -8475,7 +8469,8 @@
       "[Scanlonian Scrutiny: Reading Guide](../08_Wiki/scanlon/GUIDE.md)",
       "[Public Communication and Publication](../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md)",
       "[Confidentiality, Research Independence, and Public Claims](../01_Resources/45_Data_Truth_and_Norms/05_Restricted_Research/README.md)",
-      "[Philosophical Arguments and Stakeholder Reasons](../07_Labs/Philosophical_Arguments/README.md)"
+      "[Philosophical Arguments and Stakeholder Reasons](../07_Labs/Philosophical_Arguments/README.md)",
+      "[Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)"
     ],
     "practice": "Defend a recommendation using factual and normative premises, an affected person's strongest objection, and a feasible alternative. Extended numerical and philosophical cases are optional practice.",
     "application": "Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy.",

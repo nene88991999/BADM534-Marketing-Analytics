@@ -1,0 +1,18 @@
+{
+  "protocol_version": 1,
+  "paper": "https://arxiv.org/abs/2611.35539v1",
+  "observation": "one separate model call per history, intervention, and probe",
+  "input_status": "entirely fictional, authored course histories",
+  "blocks": 8,
+  "independent_people": 0,
+  "trials": 680,
+  "trials_sha256": "83cdd7795da9a929eda331081ca18a3fc4b2177268ae683c8b110bd30414267b",
+  "components": [
+    "T1_attribution",
+    "T2_memory",
+    "T3_beliefs",
+    "T4_commitment"
+  ],
+  "uncertainty": "finite diagnostic design; no human-population confidence intervals",
+  "exclusions": "none; invalid outputs retained in all coverage denominators"
+}

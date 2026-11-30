@@ -317,3 +317,7 @@ The [case](cases/Tobacco_Advertising.md) integrates archival images, company tab
 ## Grubhub, Fees, and Consumer Agency
 
 The [case](cases/Grubhub.md) spans M1–M9 through frozen source checks, fee decomposition, descriptive regression, clustering, qualitative retrieval, simulated experiments, prediction, and moral argument. The current menu disclosures and observed fee waiver are retained alongside historical criticism. [Resources](../01_Resources/57_Grubhub_and_Consumer_Agency/README.md) identify the legal sources and access status.
+
+## Virtual Consumer Twins
+
+The [functional-selves reading](../01_Resources/29_Synthetic_Consumer_Research/FUNCTIONAL_SELVES.md) supplies experimental proposals. The course [implementation](../03_Data_and_Code/Virtual_Twins/README.md) executes original fictional-history tests and preserves local model outputs. M4 §4.23.4, M7 §§7.36.3–7.36.5, M8 §8.11, and M9 §9.18.5 distinguish behavior under supplied records from human validity, authorization, and artificial moral consideration. The protocols do not transfer learned weights or establish long-term self-generated commitments.

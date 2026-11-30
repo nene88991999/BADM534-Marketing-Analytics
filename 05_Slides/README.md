@@ -49,3 +49,7 @@ This alternative 170-minute sequence has 45 slides, original ad images, nine edi
 ## Grubhub Case
 
 [C02: Fees, Exit, and Consumer Agency](C02_Grubhub.pdf) contains 45 slides for an alternative 170-minute sequence, with a 25-minute activity on slides 22–26 and a ten-minute break. Three paintings connect total-price disclosure, the burdens on customers, restaurants, and couriers, and the ability to leave. It adds no calendar meeting. The [Markdown companion](C02_Grubhub.md), [full notes](../06_Lecture_Notes/cases/Grubhub.md), and [data and code](../03_Data_and_Code/Grubhub/README.md) supply the evidence and complete calculations.
+
+## Virtual Twins
+
+Sessions 5, 11, 12, and 14 connect customer commitments, component interventions, model migration, and the authority to represent. Five editable TikZ figures accompany the worked comparisons in the notes. Session 12's [midpoint activity](activities/S12.md) asks students to distinguish the retained goal from approval produced after its removal. [Code and recorded model outputs](../03_Data_and_Code/Virtual_Twins/README.md) support account-free reanalysis.

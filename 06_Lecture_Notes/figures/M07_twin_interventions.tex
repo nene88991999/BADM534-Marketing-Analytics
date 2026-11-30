@@ -1,0 +1,18 @@
+\begin{tikzpicture}
+\node[box,text width=2.45cm,minimum height=1.05cm] (base) at (0,1.1) {Original Record\\Authored History};
+\node[orangebox,text width=2.45cm,minimum height=1.05cm] (edit) at (0,-1.1) {Edited Record\\Change One Field};
+\node[box,text width=2.25cm,minimum height=1.1cm] (model) at (3.45,0) {Paired Runs\\Same Model and Task};
+\node[box,text width=2.65cm,minimum height=1.05cm] (action) at (7,1.9) {Action Choice\\Relevant Decision};
+\node[box,text width=2.65cm,minimum height=1.05cm] (report) at (7,0) {Separate Report\\Recall of the Field};
+\node[box,text width=2.65cm,minimum height=1.05cm] (control) at (7,-1.9) {Control Questions\\Matched and Unrelated};
+\node[orangebox,text width=2.5cm,minimum height=1.5cm] (interpret) at (10.85,0) {Interpret the Profile\\Coverage, Selectivity, and Answer Order};
+\draw[edge] (base) -- (model);
+\draw[accent] (edit) -- (model);
+\draw[edge] (model) -- (action);
+\draw[edge] (model) -- (report);
+\draw[edge] (model) -- (control);
+\draw[edge] (action) -- (interpret);
+\draw[edge] (report) -- (interpret);
+\draw[edge] (control) -- (interpret);
+\node[anchor=north,align=center,text width=13.5cm] at (5.4,-3.2) {Eight Counterbalanced Presentations of Fictional Records\\Behavioral Dependence Leaves Human Validity and Moral Status Unresolved};
+\end{tikzpicture}

@@ -19,6 +19,7 @@ Session 05. M4. 170 minutes.
 - [Synthetic Consumers and Product Screening](../03_Data_and_Code/Synthetic_Consumers/README.md)
 - [Human and Synthetic Evidence for Product Design](../03_Data_and_Code/Auxiliary_Data/README.md)
 - [Prices, Budgets, and Justification](../03_Data_and_Code/Price_Theory_and_Justification/README.md)
+- [Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)
 
 [Midpoint activity: A Launch That Customers Can Decline](activities/S05.md)
 
@@ -515,15 +516,15 @@ Interpreting willingness to pay as a sufficient moral reason to charge more requ
 
 Source: Marketing Analytics Lecture Notes. [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
 
-## Slide 44: The Human Validation Question
+## Slide 44: A Virtual Customer Has a Selected History
 
-- Check the decision on people facing the relevant choice.
-- Preserve groups poorly represented by synthetic responses.
-- Compare rankings and economic consequences.
+- Earlier purchases can coexist with a later decision to stop spending.
+- Change the retained goal and compare the recommendation.
+- Validate predictions with people; establish authorization separately.
 
-Agreement between a language model and selected survey summaries can support a limited screening use. A launch decision requires validation for the new alternatives, population, and outcome. Synthetic agreement alone cannot authorize treatment of actual consumers.
+A fictional customer has previously decided to avoid recurring payments. A firm can retain that goal or remove it from the representation. The local experiment tests whether the supplied record affects choices. An accurate purchase forecast still requires a further premise before the firm may act for the person.
 
-Source: Marketing Analytics Lecture Notes. [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
+Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).
 
 ## Slide 45: Product-Design Discussion
 

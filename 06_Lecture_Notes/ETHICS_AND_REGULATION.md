@@ -190,3 +190,7 @@ M6 §§6.52–6.55 and M9 §9.86 distinguish standards for a causal assertion, a
 ## Grubhub Fee Disclosure and Cancellation
 
 The [December 31, 2024 stipulated order](https://www.ftc.gov/system/files/ftc_gov/pdf/013_2024-12-31_grubhub_stipulated_order.pdf), N.D. Illinois case 1:24-cv-12923, imposes additional-fee disclosure and cancellation obligations in sections I and VI. Finding 4 records neither admission nor denial of the allegations apart from jurisdictional facts. The [April 16, 2026 food-delivery fees notice](https://www.federalregister.gov/documents/2026/04/16/2026-07473/rule-on-unfair-or-deceptive-fees-in-online-food-delivery-services), 91 FR 20381, is an advance notice of proposed rulemaking; that notice itself creates no final rule. The [worked case](cases/Grubhub.md) distinguishes those legal records from its current snapshot and synthetic illustrations.
+
+## Virtual Twins and Customer Authorization
+
+M9 §9.18.5 distinguishes a model's prediction, its representation of customer reasons, authority to act for a person, and possible artificial moral standing. The [experiment](../03_Data_and_Code/Virtual_Twins/README.md) supports scrutiny of edited commitments without treating generated approval as consent. The argument uses the contractualist framework in M9 §§9.28–9.32 and the functional-self proposal (Yoshizawa and Kanai, 2026). It introduces no new legal proposition or course AI-use rule.

@@ -21,6 +21,7 @@ Session 14. M8, M9. 170 minutes.
 - [Public Communication and Publication](../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md)
 - [Confidentiality, Research Independence, and Public Claims](../01_Resources/45_Data_Truth_and_Norms/05_Restricted_Research/README.md)
 - [Philosophical Arguments and Stakeholder Reasons](../07_Labs/Philosophical_Arguments/README.md)
+- [Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)
 
 [Midpoint activity: A Scanlonian Assessment of an Article](activities/S14.md)
 
@@ -138,16 +139,17 @@ Transcendental dialectic concerns metaphysical cognition (Kant, 1781/1787). Thes
 
 Source: Marketing Dialectics, §§9.1–9.3. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 11: Definitions Can Predetermine a Claim
+## Slide 11: The Definition Does Not Supply Permission
 
-- Does cancellation mean a request or a completed action?
-- Does predicted acceptance establish permission?
-- Does a service label match its actual conduct?
-- Trace the definition, evidence, and inference separately.
+A functional description leaves identity, authority, and moral justification open.
 
-M9 §9.19 connects Kantian examination of an inference to the conditions supporting it, and Confucian rectification of names to the responsibilities conveyed by a service description. These are applications of the philosophical accounts in §§9.3 and 9.11. Consistency can coexist with false premises. A model score does not establish the legitimacy of the action it predicts.
+**Figure description:** Four panels distinguish prediction, preservation of reasons, authority to act for the human, and possible interests of the artificial system.
 
-Source: M9 §9.19. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+[Editable TikZ](../06_Lecture_Notes/figures/M09_twin_representation.tex)
+
+The proposed criterion of functional identity is a definition about contents and causal roles. It does not establish numerical identity with a represented person. A Scanlonian argument asks whether the editing principle can be justified to the person whose objection is excluded. Possible artificial welfare requires an additional argument.
+
+Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).
 
 ## Slide 12: Authority and the Customer’s Requested Outcome
 
@@ -156,7 +158,7 @@ Source: M9 §9.19. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 - The agent follows the firm’s rule.
 - Assess the customer’s authorization and the justification for the condition.
 
-Technical permission, company authority, customer authorization, and ethical justification concern different relationships. A valid execution record establishes what happened under the rule. Kantian respect for persons asks whether the means respect the customer’s purposes and reasons. Confucian rectification of names connects the stated service role with its conduct. A higher renewal rate leaves the legitimacy of an imposed exit obstacle unresolved. M9 §9.20 develops the argument.
+Technical permission, company authority, customer authorization, and ethical justification concern different relationships. A valid execution record establishes what happened under the rule. Kantian respect for persons asks whether the means respect the customer’s purposes and reasons. Confucian rectification of names connects the stated service role with its conduct. A higher renewal rate leaves the legitimacy of an imposed exit obstacle unresolved. M9 §9.20 develops the argument. A generated retention response after removing a recorded objection supplies another instance: company permission to edit the model does not establish customer authorization to continue charging. M9 §9.18.5 develops the virtual-twin comparison.
 
 Source: (Li et al., 2026, §§8–9). Original course applications: ../01_Resources/35_Agent_Workflow_Evaluation/README.md ../03_Data_and_Code/Agent_Workflows/README.md
 
@@ -400,7 +402,7 @@ Source: M9 §§9.28–9.30. ../01_Resources/41_Statistical_Claims_and_Decisions/
 - Research coverage may emphasize reassurance about consumer costs.
 - Trace the selected comparison and beneficiary to supporting evidence.
 
-The verified Wendy's February 27, 2024 statement describes intended digital-board uses and rejects plans to raise prices at the busiest times. The HBS article interprets an empirical study. The comparison concerns framing and the reasons for acceptance; it establishes no common campaign or motive. Assess actual offers, outcomes, uncertainty, and omitted conditions. A persuasive message needs a further justification when it affects public choices. The public-communication guide compares the HBS overstatement (Kost, 2026) with coverage preserving uncertainty (Zhao, 2026) and a third newspaper reading. Assess each inference independently.
+The verified Wendy's February 27, 2024 statement describes intended digital-board uses and rejects plans to raise prices at the busiest times. The HBS article interprets an empirical study. The comparison concerns framing and the reasons for acceptance; it establishes no common campaign or motive. Assess actual offers, outcomes, uncertainty, and omitted conditions. A persuasive message needs a further justification when it affects public choices. The public-communication guide compares the HBS overstatement (Kost, 2026) with coverage preserving uncertainty (Zhao, 2026) and a third newspaper reading. Assess each inference independently. A related constructed example is a virtual customer whose objection is deleted before the firm requests approval. The question concerns the production of the favorable premise. Preserve the difference between the observed public-communication record and this hypothetical model-editing case.
 
 Source: M9 §9.31. ../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md
 

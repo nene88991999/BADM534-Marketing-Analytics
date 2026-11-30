@@ -69,3 +69,7 @@ The complete case is included before the glossary in both note volumes. Its heal
 ## Grubhub Case
 
 [Fees, Exit, and Consumer Agency](cases/Grubhub.md) connects the historical record with current menu observations and separate synthetic decisions. The case is included before the glossary in both note volumes and is also available as [Grubhub_Case.pdf](Grubhub_Case.pdf). Complete Python and eight editable TikZ figures accompany the empirical and philosophical argument.
+
+## Virtual Twins and the Authority to Represent
+
+M4 §4.23.4 introduces customer commitments; M7 §§7.36.3–7.36.5 develops component interventions, continuity tests, and complete Python reanalysis; M8 §8.11 examines migration; M9 §9.18.5 separates prediction, representation, authorization, and possible artificial moral standing. [Inputs, code, and model outputs](../03_Data_and_Code/Virtual_Twins/README.md) support [optional practice](../07_Labs/Virtual_Twins/README.md).

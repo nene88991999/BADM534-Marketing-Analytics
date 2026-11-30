@@ -254,6 +254,8 @@
 
 **Free Will.** The philosophical question of agency and control relevant to a person's authorship of action and responsibility. Statistical predictability or randomness alone does not resolve that question. [M9 §9.41](modules/M09_Marketing_Dialectics.md#941-phenomena-noumena-and-the-ends-of-analysis).
 
+**Functional Self.** A proposed organization in which self-attribution, memory, beliefs, and continuing goals guide behavior. An operational test of that organization leaves personal identity and moral standing to separate arguments. [M9 §9.18.5](modules/M09_Marketing_Dialectics.md#9185-functional-similarity-and-the-authority-to-represent).
+
 ## G
 
 **Gamification.** Use of game-associated features, such as points, streaks, or challenges, within another activity. Evaluating it requires distinguishing beneficial goal support from burdens that arise when continued activity loses the user's endorsement. [M9 §9.70](modules/M09_Marketing_Dialectics.md#970-marketing-research-and-compulsive-online-engagement); [M9 §9.73](modules/M09_Marketing_Dialectics.md#973-whose-value-does-gamification-create).
@@ -369,6 +371,8 @@
 **Missingness.** Absence of a record or value that the analysis would otherwise use. Missing observations can represent unrecorded activity, unavailable documents, or loss to follow-up; treating them as zeros requires substantive justification. [M2 §2.2](modules/M02_Customer_Data_and_Visualization.md#22-build-a-customer-table-without-losing-customers); [M2 §2.10](modules/M02_Customer_Data_and_Visualization.md#210-mhealth-recorded-variety-and-missing-days).
 
 **Modality.** The status of a claim as possible, necessary, or actual. Showing that a model permits a reassuring explanation does not establish that the explanation occurred, and identifying a possible burden does not establish its realized magnitude. [M9 §9.40.3](modules/M09_Marketing_Dialectics.md#9403-compatibility-identification-and-valuation).
+
+**Model Migration.** Moving the same stored record to a different model implementation. Preserving the record does not guarantee preservation of its effect on choices. [M7 §7.36.4](modules/M07_Prediction_and_Machine_Learning.md#7364-continuity-model-migration-and-control-failures).
 
 **Moral Agency.** The capacity of an actor to bear moral obligations and answer for choices. Arguments that an organization can bear duties do not by themselves establish that it has all the moral protections of a human person. [M9 §9.65.2](modules/M09_Marketing_Dialectics.md#9652-corporate-duties-and-human-protections).
 
@@ -619,6 +623,8 @@
 **Variance.** The expected squared deviation of a quantity from its mean. Outcome variance describes dispersion among outcomes, while sampling variance describes variation in an estimator across repeated samples or assignments. [M3 §3.6](modules/M03_Regression.md#36-uncertainty-dependence-and-practical-importance); [M6 §6.5](modules/M06_Causal_Inference_and_Experiments.md#65-power-precision-and-the-minimum-useful-effect).
 
 **Vibe Coding.** An informal label for developing software through conversational instructions to an AI system. Explicit specifications, inspection, small changes, and independent checks make the resulting code and claims assessable. [M1 §1.5](modules/M01_Marketing_Analytics_and_Python.md#15-ai-assisted-coding-as-a-sequence-of-verifiable-steps); [M1 §1.14](modules/M01_Marketing_Analytics_and_Python.md#114-specifications-independent-checks-and-retained-skills).
+
+**Virtual Consumer Twin.** A computational representation intended to reproduce specified aspects of a consumer’s responses. Its validity depends on the person, task, information, and period being represented. Predictive agreement supplies no independent authorization to act for that person. [M4 §4.23.4](modules/M04_Conjoint_Segmentation_and_CLV.md#4234-virtual-twins-and-customer-commitments).
 
 ## W
 

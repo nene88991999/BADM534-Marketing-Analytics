@@ -15,7 +15,7 @@ Each 25-minute activity begins at minute 75 of its 170-minute session. The five 
 | 09 | [An Experiment That Can Answer the Decision](S09.md) |
 | 10 | [A Control Group Exposed Before Opening](S10.md) |
 | 11 | [A Forecast Threshold and the People It Misses](S11.md) |
-| 12 | [A Recommendation with a Customer-Owned Goal](S12.md) |
+| 12 | [A Virtual Customer Whose Goal Can Be Erased](S12.md) |
 | 13 | [A Budget with Competing Claims](S13.md) |
 | 14 | [A Scanlonian Assessment of an Article](S14.md) |
 | 15 | [A Decision Defended Before Its Stakeholders](S15.md) |

@@ -34,3 +34,7 @@ The calculation gives each concept equal weight and evaluates mean KS similarity
 The [data dictionary](DATA_DICTIONARY.md) defines units and fields. The [manifest](manifest.json) records hashes and execution scope. Ten independent checks cover hand normalization, affine invariance, uninformative inputs, repeat weighting, incomplete aggregates, duplicate and missing rosters, undefined correlation, ordered distribution distance, tied selection, and known comparison results. The [optional ungraded lab](../../07_Labs/Synthetic_Consumers/README.md) adds sensitivity analysis and a prospective human-validation design.
 
 Session 5 uses twenty minutes for concept screening; Session 7 uses ten minutes for measurement. Session 14 connects generated personas to actual consumer judgment within the existing philosophical discussion. The course dates, meeting lengths, and unreleased assessment policies retain their existing status.
+
+## Virtual Twins and Continuing Commitments
+
+The [virtual-twins experiment](../Virtual_Twins/README.md) tests how supplied histories affect choices, using actual local model outputs and separate scripted controls. It extends aggregate concept screening to record interventions, answer-order sensitivity, model migration, and the distinction between simulated agreement and customer authorization.

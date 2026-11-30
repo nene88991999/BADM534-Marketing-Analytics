@@ -1221,6 +1221,14 @@ if __name__ == "__main__":
     main()
 ```
 
+### 4.23.4 Virtual Twins and Customer Commitments
+
+\noindent A subscription provider may ask a virtual customer whether to accept a retention offer. The customer's purchase history can coexist with a later decision to stop recurring payments. A representation built from purchases alone can omit the decision that should govern the present interaction. The managerial question is whether the model preserves information relevant to the customer's current purpose.
+
+The [virtual-twins experiment](../../03_Data_and_Code/Virtual_Twins/README.md) supplies fictional histories and changes one record component at a time. The same earlier cancellation decision is attributed to the acting agent or another person. Separate comparisons change a store experience, a software capability, and a continuing subscription goal. These interventions adapt proposed tests of functional selfhood [(Yoshizawa and Kanai, 2026)](https://arxiv.org/abs/2611.35539v1), while the course experiment concerns behavior under supplied records. The distinctions matter even when a manager makes no claim about artificial selfhood.
+
+A useful representation should preserve relevant customer differences without turning every change in wording into a different preference. Section 7.36.3 evaluates these questions using observed local model outputs. A response that survives all record changes can reflect ignored information. A response that follows a supplied commitment can reflect competent context processing. Human prediction and the authority to act for a customer require their own evidence. Section 9.18.5 connects those distinctions to the reasons owed to the person affected.
+
 ## 4.24 Human and Synthetic Evidence for Product Design
 
 \noindent A body-wash manager must decide whether to include a premium feature and how to price the product. Human survey responses cost more than generated responses. The research budget should reflect which attribute comparisons each source can support at the required accuracy. A synthetic respondent can preserve the feature comparison while reversing the response to price.

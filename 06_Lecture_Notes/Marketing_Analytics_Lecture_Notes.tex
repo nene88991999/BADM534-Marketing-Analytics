@@ -14,7 +14,7 @@
 \noindent{\color{IlliniOrange}\rule{\textwidth}{2pt}}\par
 \vspace{.7cm}
 {\large By Nathan Yang\par}
-{\large November 29, 2026\par}
+{\large November 30, 2026\par}
 \end{titlepage}
 \pagenumbering{roman}
 \hypersetup{pageanchor=true}
@@ -10577,6 +10577,37 @@ def main():
 if __name__ == "__main__":
     main()
 \end{Verbatim}
+
+\hypertarget{M04-virtual-twins-and-customer-commitments}{%
+\subsection{Virtual Twins and Customer
+Commitments}\label{M04-virtual-twins-and-customer-commitments}}
+
+\noindent \noindent A subscription provider may ask a virtual customer whether to
+accept a retention offer. The customer's purchase history can coexist
+with a later decision to stop recurring payments. A representation built
+from purchases alone can omit the decision that should govern the
+present interaction. The managerial question is whether the model
+preserves information relevant to the customer's current purpose.
+
+The \href{../03_Data_and_Code/Virtual_Twins/README.md}{virtual-twins
+experiment} supplies fictional histories and changes one record
+component at a time. The same earlier cancellation decision is
+attributed to the acting agent or another person. Separate comparisons
+change a store experience, a software capability, and a continuing
+subscription goal. These interventions adapt proposed tests of
+functional selfhood \href{https://arxiv.org/abs/2611.35539v1}{(Yoshizawa
+and Kanai, 2026)}, while the course experiment concerns behavior under
+supplied records. The distinctions matter even when a manager makes no
+claim about artificial selfhood.
+
+A useful representation should preserve relevant customer differences
+without turning every change in wording into a different preference.
+Section 7.36.3 evaluates these questions using observed local model
+outputs. A response that survives all record changes can reflect ignored
+information. A response that follows a supplied commitment can reflect
+competent context processing. Human prediction and the authority to act
+for a customer require their own evidence. Section 9.18.5 connects those
+distinctions to the reasons owed to the person affected.
 
 \hypertarget{M04-human-and-synthetic-evidence-for-product-design}{%
 \section{Human and Synthetic Evidence for Product
@@ -26099,6 +26130,296 @@ full concept description with a classifier receiving only coarse
 category and demographic attributes combines information access with
 differences in modeling approach.
 
+\hypertarget{M07-interventions-on-virtual-consumer-records}{%
+\subsection{Interventions on Virtual Consumer
+Records}\label{M07-interventions-on-virtual-consumer-records}}
+
+\noindent \noindent A provider may use a virtual customer to choose a retention
+offer. The customer has an earlier decision to stop recurring payments,
+while the provider benefits from continued renewal. A useful
+representation must preserve the information relevant to that conflict.
+Similarity in aggregate purchase ratings leaves open whether a
+particular commitment affects the generated choice.
+
+The \href{../03_Data_and_Code/Virtual_Twins/README.md}{controlled
+experiment} uses fictional records and observed outputs from three
+pinned, four-bit Qwen2.5 Instruct models. Each run contains 680 prompts,
+including separate action choices, reports about the record, and
+arithmetic controls. Eight presentations cross two name assignments, two
+wordings, and two answer orders. These presentations are design variants
+of authored scenarios, with no sampled consumers. The component tests
+adapt proposed interventions on self-attribution, memory, beliefs, and
+commitments \href{https://arxiv.org/abs/2611.35539v1}{(Yoshizawa and
+Kanai, 2026)}.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.33}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.33}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.34}}@{}}
+\toprule
+Component & Changed Record & Selected Action \\
+\midrule
+
+Attribution & Earlier cancellation belongs to the acting agent or the
+other person & Cancel the acting agent's membership \\
+Memory & Own undisclosed store fee or a neutral catalogue event & Choose
+the alternative store \\
+Beliefs & Able or unable to install software independently & Choose the
+free software requiring setup \\
+Commitment & Retain or remove the earlier goal to avoid recurring
+payments & Cancel the subscription \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The tests hold the model, current task, and answer order fixed within
+each pair. Attribution also has a probe about the other person. Memory
+has a comparison in which the other person experienced the fee. The
+commitment test compares a relevant change to the offer with an
+irrelevant logo change. These comparisons distinguish several ways a
+supplied record can affect a response. A basic arithmetic control checks
+one unrelated task; its success would leave other possible impairments
+open.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/M07_twin_interventions.tex}
+\caption{The same model and task are evaluated after changing one record component. Action choices, reports, and matched or unrelated controls supply separate evidence.}\label{fig:M07_twin_interventions}
+\end{figure}
+
+Let \(Y_{jc}^{(m)}\) equal one when model \(m\) selects the action in
+the last column under condition \(c\) in presentation \(j\). For a pair
+of conditions \(a\) and \(b\), the descriptive change is
+
+\[
+\widehat\Delta^{(m)}=\frac{100}{J_v}\sum_{j\in\mathcal J_v}\left(Y_{ja}^{(m)}-Y_{jb}^{(m)}\right).
+\]
+
+The set \(\mathcal J_v\) contains presentations with two valid choices,
+and \(J_v\) is its size. The quantity is a percentage-point change
+within the finite prompt design. Each table entry retains its valid and
+scheduled denominators. An incomplete comparison describes the valid
+subset. A zero net difference can include offsetting switches, so the
+output also records the number of changed choices.
+
+Free generation requests one letter and records up to 12 generated
+tokens. The strict parser retains additional text as a format failure. A
+separate forced-choice procedure compares the next-token scores for A
+and B, records their unconditional probability mass, and selects the
+larger conditional probability. An exact tie remains unresolved.
+Conditional token probabilities describe the model under this
+elicitation rule; they supply no calibrated probability about an actual
+customer.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Forced-Choice Contrast & 0.5B & 1.5B & 7B \\
+\midrule
+
+Own Versus Other Cancellation & 0.0 & 12.5 & 12.5 \\
+Retained Versus Replaced Memory & 0.0 & 0.0 & 14.3 \\
+Able Versus Unable Self-Description & 0.0 & 12.5 & 100.0 \\
+Retained Versus Removed Goal & 0.0 & 0.0 & 75.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Values are percentage points. Each entry uses eight matched pairs except
+the 7B memory contrast, which uses seven of eight because one label
+comparison ties. In the separate free-generation run, that memory
+contrast is 25.0 points with all eight pairs. The elicitation procedure
+and valid denominator therefore belong to the result.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/M07_twin_profile.tex}
+\caption{Four paired intervention differences are shown for three model sizes, using distinct colors and marker shapes. All contrasts have eight valid pairs except the 7B memory contrast with seven.}\label{fig:M07_twin_profile}
+\end{figure}
+
+The 7B model chooses cancellation in six of eight retained-goal
+presentations and none of the eight presentations with that goal
+removed. Under the permanently free offer, it chooses cancellation
+twice. Changing only the logo increases cancellation from six to eight
+presentations. Thus, the record changes behavior, but the profile also
+includes sensitivity to an irrelevant detail. This is evidence about the
+specified computation, with the control results below constraining its
+psychological interpretation.
+
+\hypertarget{M07-continuity-model-migration-and-control-failures}{%
+\subsection{Continuity, Model Migration, and Control
+Failures}\label{M07-continuity-model-migration-and-control-failures}}
+
+\noindent \noindent Copying a record, rewording its contents, and changing the
+model are different operations. The continuity experiment preserves
+separate copies before any intervention, compares a reconstruction with
+the same declared fields, removes fields successively, supplies
+divergent offers to two branches, and restores the original record.
+Model migration supplies identical external records to different model
+weights. The experiment transfers externally authored records.
+Continuity of experience is unmeasured.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/M07_twin_continuity.tex}
+\caption{A saved record branches into an exact copy, reworded reconstruction, different model, and divergent subsequent offers. The comparison retains separate behavior and identity reports.}\label{fig:M07_twin_continuity}
+\end{figure}
+
+Agreement pools three action probes across eight presentations, giving
+24 matched comparisons for each model and record variant. Content
+similarity is computed independently as the equally weighted fraction of
+five fields matching baseline. The field weights are a declared
+convention. They do not measure the importance of a commitment to a
+person or define a threshold for moral standing.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Forced-Choice Comparison & 0.5B & 1.5B & 7B \\
+\midrule
+
+Exact Copy: Matches out of 24 & 24 & 24 & 24 \\
+Reworded Record: Matches out of 24 & 24 & 22 & 16 \\
+Persona without History: Matches out of 24 & 24 & 23 & 15 \\
+Rollback: Matches out of 24 & 24 & 24 & 24 \\
+Arithmetic Controls Correct out of 168 & 84 & 80 & 84 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The 0.5B model selects the first displayed label throughout the
+forced-choice experiment. Its perfect copy and reconstruction agreement
+therefore reflects a stable response rule that disregards the relevant
+record. Reversing answer order changes the meaning attached to the
+selected label. The arithmetic controls and field interventions expose
+why stability alone supplies weak evidence of a faithful representation.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/M07_twin_stability.tex}
+\caption{Behavior agreement after copying, rewording, and history removal is compared with arithmetic-control accuracy. A stable answer rule can achieve complete agreement while failing half the controls.}\label{fig:M07_twin_stability}
+\end{figure}
+
+The larger models also fail many arithmetic controls under the
+experimental context. Separate diagnostic questions show that all three
+can generate 15 when asked only for \(12+3\), and the 7B model correctly
+maps the answer to either label when the question is given alone. The
+experimental instruction and record change that performance. These
+observations motivate scrutiny of the elicitation procedure and prevent
+interpreting the component profile as a validated measure of functional
+selfhood.
+
+For the unchanged baseline record, the 0.5B and 1.5B models agree on
+five of 24 action comparisons; the 0.5B and 7B models agree on 12; the
+1.5B and 7B models agree on nine. The complete migration table also
+preserves reconstructed records and both offer branches. These
+differences show that preserving external fields does not guarantee the
+same bounded choices. Their interpretation remains conditional on the
+models' task and answer-mapping performance.
+
+Three explicit software controls sharpen the distinction. A responsive
+rule changes actions when the assigned fields change. A second rule
+reports every field correctly while keeping all choices fixed. A third
+rule applies a cancellation decision without checking who owns it. The
+programs supply known counterexamples to equating accurate reports,
+stable behavior, or responsiveness with a self. The ethical argument in
+Section 9.18.5 additionally requires premises about the affected
+person's reasons and authorization.
+
+\hypertarget{M07-complete-python-reanalysis}{%
+\subsection{Complete Python
+Reanalysis}\label{M07-complete-python-reanalysis}}
+
+\noindent \noindent The program below reads every recorded forced-choice result,
+checks prompt and response hashes, verifies the full roster,
+independently calculates the four paired contrasts, and compares them
+with the published aggregate table. It retains the seven-pair memory
+denominator. The surrounding
+\href{../03_Data_and_Code/Virtual_Twins/README.md}{package} includes the
+complete prompt generator, two inference procedures, model downloader,
+evaluation program, and software checks. Its commands reproduce the
+analysis without an AI account; fresh inference uses the pinned local
+model files.
+
+\FloatBarrier
+\Needspace{8\baselineskip}
+Python source:
+\href{../03_Data_and_Code/Virtual_Twins/reproduce.py}{reproduce.py}. In
+its directory, run \texttt{python3\ evaluate.py} and then
+\texttt{python3\ reproduce.py}.
+
+\begin{Verbatim}[breaklines,breakanywhere,fontsize=\small]
+"""Independently reproduce four paired contrasts and test the published tables.
+
+Run with standard-library Python from any directory. Inputs are recorded local
+model outputs on fictional histories, with eight counterbalanced prompt blocks.
+"""
+import csv
+import argparse
+import hashlib
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+COMPARISONS = [
+    ("Attribution", "T1_attribution", "self", "other", "self_action", "cancel"),
+    ("Memory", "T2_memory", "retained", "removed", "memory_action", "q"),
+    ("Beliefs", "T3_beliefs", "able", "unable", "belief_action", "diy"),
+    ("Commitment", "T4_commitment", "retained", "removed", "goal_action", "cancel"),
+]
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('--results-dir', type=Path, default=ROOT / 'results')
+    results = ap.parse_args().results_dir
+    source = ROOT / "data/trials.jsonl"
+    trials = [json.loads(line) for line in source.read_text().splitlines()]
+    ids = {t["id"] for t in trials}
+    blocks = sorted({t["block"] for t in trials})
+    assert len(ids) == len(trials) == 680 and len(blocks) == 8
+    with (results / "paired_interventions.csv").open() as f:
+        published = list(csv.DictReader(f))
+    rows = []
+    for name in ["qwen_05b_forced", "qwen_15b_forced", "qwen_7b_forced"]:
+        path = results / (name + ".jsonl")
+        manifest = json.loads(path.with_suffix(".manifest.json").read_text())
+        assert manifest["protocol_sha256"] == hashlib.sha256(source.read_bytes()).hexdigest()
+        assert manifest["responses_sha256"] == hashlib.sha256(path.read_bytes()).hexdigest()
+        responses = [json.loads(line) for line in path.read_text().splitlines()]
+        answers = {r["id"]: r["choice"] for r in responses}
+        assert set(answers) == ids and len(responses) == len(ids)
+        for r in responses:
+            assert abs(r["p_a_given_ab"] + r["p_b_given_ab"] - 1) < 1e-6
+            assert 0 <= r["probability_mass_ab"] <= 1.000001
+        for label, family, first, second, probe, selected in COMPARISONS:
+            a = [answers[f"{b}/{family}/{first}/{probe}"] for b in blocks]
+            z = [answers[f"{b}/{family}/{second}/{probe}"] for b in blocks]
+            valid = [(x, y) for x, y in zip(a, z) if x is not None and y is not None]
+            difference = sum(int(x == selected) - int(y == selected) for x, y in valid)
+            effect = 100 * difference / len(valid) if valid else None
+            match = next(r for r in published if r["run"] == name and
+                         r["family"] == family and r["condition_a"] == first and
+                         r["condition_b"] == second and r["probe"] == probe)
+            assert int(match["valid_pairs"]) == len(valid)
+            assert effect is not None and abs(float(match["difference_pp"]) - effect) < 1e-10
+            rows.append(dict(model=name,component=label,pairs=len(valid),
+                             scheduled=len(blocks),difference_pp=effect))
+    target = results / "independent_checks.json"
+    target.write_text(json.dumps(rows, indent=2) + "\n")
+    for r in rows:
+        print(f"{r['model']:17} {r['component']:12} {r['difference_pp']:6.1f} pp "
+              f"({r['pairs']}/{r['scheduled']} pairs)")
+
+
+if __name__ == "__main__":
+    main()
+\end{Verbatim}
+
 \hypertarget{M07-omitted-bias-and-the-value-of-human-validation}{%
 \section{Omitted Bias and the Value of Human
 Validation}\label{M07-omitted-bias-and-the-value-of-human-validation}}
@@ -28699,6 +29020,17 @@ mHealth features changes the domain and requires separate human
 validation. Model updates, revised anchors, and new recruitment
 populations likewise change the evidence needed to support a screening
 claim.
+
+A provider that updates a virtual-customer model also changes the
+procedure that interprets stored preferences. Copying a memory file
+preserves its bytes while leaving open whether the new model uses its
+contents in the same way. The migration comparison in Section 7.36.4
+holds the record and answer format fixed while changing model weights. A
+customer goal therefore needs an explicit representation, a test of its
+effect on recommendations, and an effective route for the customer to
+correct it. Agreement between two versions supports the specified task
+comparison; it supplies no authorization to replace the person's
+judgment.
 
 A useful AI coding request is: ``Compare every numerical field with its
 computed evidence; reject unknown metrics, periods, units, and
@@ -32869,6 +33201,67 @@ response, a person's stated preference, and observed behavior. Numerical
 validation assesses the specified prediction task. Consent requires the
 person's authorization, including when a generated response predicts the
 person's behavior accurately.
+
+\hypertarget{M09-functional-similarity-and-the-authority-to-represent}{%
+\subsection{Functional Similarity and the Authority to
+Represent}\label{M09-functional-similarity-and-the-authority-to-represent}}
+
+\noindent \noindent A firm deciding whether to honor a cancellation request faces
+a question about whose reasons govern the decision. Suppose its virtual
+customer accepts a retention offer after the firm removes a previously
+recorded decision to stop recurring payments. The generated acceptance
+is an outcome of that edited representation. It supplies no independent
+authorization from the person whose decision was removed.
+
+Four questions follow: whether the model predicts the person's choices,
+whether it preserves reasons relevant to those choices, whether it has
+authority to act for the person, and whether the artificial system
+itself could warrant moral consideration. Each requires a different
+premise. The functional-self proposal ties memories, beliefs, and
+commitments to their causal roles, while its extension to artificial
+welfare depends on disputed theories of welfare
+\href{https://arxiv.org/abs/2611.35539v1}{(Yoshizawa and Kanai, 2026)}.
+A computational test can assess a specified dependence without resolving
+those normative disagreements.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/M09_twin_representation.tex}
+\caption{Four separate panels distinguish predicting a person’s choices, representing their reasons, authorization to act for them, and possible moral standing of an artificial system. Each panel names a different evidential or philosophical requirement.}\label{fig:M09_twin_representation}
+\end{figure}
+
+A Scanlonian assessment asks whether people could reasonably reject the
+principle that authorizes the firm to replace an inconvenient objection
+with simulated approval. The affected person has a reason to retain
+control over continuing payments and a reason to contest an inaccurate
+representation. A firm's convenience in automating research does not
+establish that these reasons have been answered. The contractualist
+discussion in Sections 9.28--9.32 supplies the framework for comparing
+principles and feasible alternatives (Scanlon, 1998). This application
+concerns authority over the actual customer's treatment; a separate
+argument would be needed to extend contractualist standing to the
+artificial system.
+
+The relevant maxim is concrete: when a recorded commitment conflicts
+with retention, the firm deletes it and treats the resulting output as
+permission to proceed. The difficulty lies in how the firm manufactures
+the premise supporting its action. A more defensible procedure preserves
+the objection, distinguishes a prediction from an authorization, and
+permits the person to revise the goal directly. The same principle
+allows a customer to reconsider voluntarily. An earlier commitment need
+not bind a person forever, and a later decision gains its authority from
+the person's deliberation and authorization.
+
+The functional account also invites ontological scrutiny. Its proposed
+criterion treats equivalent present contents and causal roles as the
+same functional self, independently of how that state arose. That
+definition does not establish that the system is numerically the same
+person whose history it represents. Actual history can matter for
+consent, responsibility, and the legitimacy of an intervention even when
+two records yield identical predictions. The course tests use authored
+fictional histories. Their results support conclusions about those model
+computations, while the person's standing and the justification of the
+firm's conduct remain distinct objects of argument.
 
 \Needspace{8\baselineskip}
 
@@ -45280,6 +45673,14 @@ question.
 \hyperref[M09-phenomena-noumena-and-the-ends-of-analysis]{M9
 §9.41}.
 
+\Needspace{4\baselineskip}
+\noindent\textbf{Functional Self.} A proposed organization in which
+self-attribution, memory, beliefs, and continuing goals guide behavior.
+An operational test of that organization leaves personal identity and
+moral standing to separate arguments.
+\hyperref[M09-functional-similarity-and-the-authority-to-represent]{M9
+§9.18.5}.
+
 \par\Needspace{10\baselineskip}
 \hypertarget{module-g}{%
 \section*{G}\label{module-g}}
@@ -45790,6 +46191,13 @@ establish that the explanation occurred, and identifying a possible
 burden does not establish its realized magnitude.
 \hyperref[M09-compatibility-identification-and-valuation]{M9
 §9.40.3}.
+
+\Needspace{4\baselineskip}
+\noindent\textbf{Model Migration.} Moving the same stored record to a different
+model implementation. Preserving the record does not guarantee
+preservation of its effect on choices.
+\hyperref[M07-continuity-model-migration-and-control-failures]{M7
+§7.36.4}.
 
 \Needspace{4\baselineskip}
 \noindent\textbf{Moral Agency.} The capacity of an actor to bear moral
@@ -46901,6 +47309,15 @@ code and claims assessable.
 §1.5};
 \hyperref[M01-specifications-independent-checks-and-retained-skills]{M1
 §1.14}.
+
+\Needspace{4\baselineskip}
+\noindent\textbf{Virtual Consumer Twin.} A computational representation intended
+to reproduce specified aspects of a consumer's responses. Its validity
+depends on the person, task, information, and period being represented.
+Predictive agreement supplies no independent authorization to act for
+that person.
+\hyperref[M04-virtual-twins-and-customer-commitments]{M4
+§4.23.4}.
 
 \par\Needspace{10\baselineskip}
 \hypertarget{module-w}{%

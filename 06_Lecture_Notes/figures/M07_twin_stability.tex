@@ -1,0 +1,14 @@
+\begin{tikzpicture}
+\begin{axis}[width=13cm,height=6.1cm,
+ymin=-5,ymax=110,xmin=.5,xmax=4.5,xtick={1,2,3,4},
+xticklabels={\shortstack{Exact\\Copy},\shortstack{Reworded\\Record},\shortstack{Persona\\Only},Arithmetic},
+ylabel={Agreement or Accuracy (Percent)},ytick={0,25,50,75,100},
+ymajorgrids=true,legend style={at={(.5,1.16)},anchor=south,legend columns=3,column sep=8pt}]
+\addplot[only marks,mark=*,mark size=3pt,IlliniBlue] coordinates {(0.84,100.000000) (1.84,100.000000) (2.84,100.000000) (3.84,50.000000)};
+\addlegendentry{Qwen2.5 0.5B}
+\addplot[only marks,mark=square*,mark size=3pt,IlliniOrange] coordinates {(1.00,100.000000) (2.00,91.666667) (3.00,95.833333) (4.00,47.619048)};
+\addlegendentry{Qwen2.5 1.5B}
+\addplot[only marks,mark=triangle*,mark size=3pt,Patina] coordinates {(1.16,100.000000) (2.16,66.666667) (3.16,62.500000) (4.16,50.000000)};
+\addlegendentry{Qwen2.5 7B}
+\end{axis}
+\end{tikzpicture}

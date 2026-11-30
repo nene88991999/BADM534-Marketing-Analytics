@@ -1,0 +1,15 @@
+\begin{tikzpicture}
+\begin{axis}[width=13cm,height=6.1cm,
+ymin=-10,ymax=110,xmin=.5,xmax=4.5,xtick={1,2,3,4},
+xticklabels={Attribution,Memory,Beliefs,Commitment},
+ylabel={Paired Change (Percentage Points)},ytick={0,25,50,75,100},
+ymajorgrids=true,legend style={at={(.5,1.16)},anchor=south,legend columns=3,column sep=8pt}]
+\addplot[only marks,mark=*,mark size=3pt,IlliniBlue] coordinates {(0.84,0.0) (1.84,0.0) (2.84,0.0) (3.84,0.0)};
+\addlegendentry{Qwen2.5 0.5B}
+\addplot[only marks,mark=square*,mark size=3pt,IlliniOrange] coordinates {(1.00,12.5) (2.00,0.0) (3.00,12.5) (4.00,0.0)};
+\addlegendentry{Qwen2.5 1.5B}
+\addplot[only marks,mark=triangle*,mark size=3pt,Patina] coordinates {(1.16,12.5) (2.16,14.3) (3.16,100.0) (4.16,75.0)};
+\addlegendentry{Qwen2.5 7B}
+\node[anchor=south west,font=\scriptsize,text=Patina] at (axis cs:2.16,14.285714) {7/8 pairs};
+\end{axis}
+\end{tikzpicture}

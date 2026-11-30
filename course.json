@@ -3,7 +3,7 @@
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-11-29",
+  "updated_on": "2026-11-30",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -181,6 +181,12 @@
       "id": "grubhub",
       "path": "07_Labs/Grubhub/README.md",
       "status": "available as public ungraded practice",
+      "graded": false
+    },
+    {
+      "id": "virtual-twins",
+      "path": "07_Labs/Virtual_Twins/README.md",
+      "status": "available as public optional ungraded practice",
       "graded": false
     }
   ],
@@ -546,12 +552,20 @@
     "06_Lecture_Notes/cases/Grubhub.md",
     "05_Slides/C02_Grubhub.md",
     "07_Labs/Grubhub/README.md",
-    "01_Resources/57_Grubhub_and_Consumer_Agency/README.md"
+    "01_Resources/57_Grubhub_and_Consumer_Agency/README.md",
+    "03_Data_and_Code/Virtual_Twins/README.md",
+    "03_Data_and_Code/Virtual_Twins/PROTOCOL.md",
+    "03_Data_and_Code/Virtual_Twins/DATA_DICTIONARY.md",
+    "03_Data_and_Code/Virtual_Twins/AGENTS.md",
+    "03_Data_and_Code/Virtual_Twins/VERIFICATION.md",
+    "03_Data_and_Code/Virtual_Twins/results/README.md",
+    "01_Resources/29_Synthetic_Consumer_Research/FUNCTIONAL_SELVES.md",
+    "07_Labs/Virtual_Twins/README.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-11-29",
+    "updated_on": "2026-11-30",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -595,12 +609,12 @@
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-11-29-grubhub-fees-and-consumer-agency",
+    "revision": "2026-11-30-virtual-twin-interventions-and-customer-reasons",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
-    "figures_count": 188,
-    "pages": 801,
+    "figures_count": 193,
+    "pages": 808,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -635,15 +649,16 @@
     "bad_control_examples": "03_Data_and_Code/Bad_Controls/README.md",
     "data_production_examples": "03_Data_and_Code/Data_Production/README.md",
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
-    "python_source_blocks": 156,
+    "python_source_blocks": 157,
     "glossary": "06_Lecture_Notes/Glossary.md",
-    "glossary_terms": 290,
+    "glossary_terms": 293,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
     "evidence_governance": "03_Data_and_Code/Evidence_Governance/README.md",
     "sunk_cost_salience": "03_Data_and_Code/Sunk_Cost_Salience/README.md",
     "identification_and_protection": "03_Data_and_Code/Identification_and_Protection/README.md",
     "tobacco_case": "06_Lecture_Notes/Tobacco_Advertising_Case.pdf",
-    "grubhub_case": "06_Lecture_Notes/Grubhub_Case.pdf"
+    "grubhub_case": "06_Lecture_Notes/Grubhub_Case.pdf",
+    "virtual_twins": "03_Data_and_Code/Virtual_Twins/README.md"
   },
   "datasets": [
     {
@@ -765,7 +780,7 @@
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
   "lectures": {
     "status": "available",
-    "updated_on": "2026-11-29",
+    "updated_on": "2026-11-30",
     "index": "05_Slides/README.md",
     "combined_pdf": "05_Slides/Marketing_Analytics_Lectures.pdf",
     "session_plan": "05_Slides/SESSION_PLAN.md",
@@ -889,16 +904,16 @@
     "resources": "01_Resources/15_Marketing_Dialectics/README.md",
     "catalog": "01_Resources/15_Marketing_Dialectics/catalog.json",
     "example": "03_Data_and_Code/Marketing_Dialectics/README.md",
-    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction; direct human claims, residual shareholder returns under fixed payments, and reasonable evidentiary principles for unequal burdens",
+    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction; direct human claims, residual shareholder returns under fixed payments, and reasonable evidentiary principles for unequal burdens; virtual consumer records, functional selfhood, representation, and authorization",
     "source_records": 41,
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 202,
-    "figures_count": 40,
-    "updated_on": "2026-11-28",
+    "pages": 251,
+    "figures_count": 41,
+    "updated_on": "2026-11-30",
     "glossary": "06_Lecture_Notes/Glossary.md",
-    "glossary_terms": 286,
+    "glossary_terms": 293,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters."
   },
   "ai_experimentation_pricing": {
@@ -1380,7 +1395,7 @@
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-11-29-conceptual-lectures-and-writing-alignment",
+  "revision": "2026-11-30-virtual-twin-interventions-and-customer-reasons",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2188,5 +2203,39 @@
     "verification": "03_Data_and_Code/Grubhub/results/verification.json",
     "notes_pages": 21,
     "release_checks": "03_Data_and_Code/Grubhub/REPLICATION_CHECKS.json"
+  },
+  "virtual_twins": {
+    "status": "available",
+    "updated_on": "2026-11-30",
+    "example": "03_Data_and_Code/Virtual_Twins/README.md",
+    "protocol": "03_Data_and_Code/Virtual_Twins/PROTOCOL.md",
+    "verification": "03_Data_and_Code/Virtual_Twins/VERIFICATION.md",
+    "results": "03_Data_and_Code/Virtual_Twins/results/README.md",
+    "resource": "01_Resources/29_Synthetic_Consumer_Research/FUNCTIONAL_SELVES.md",
+    "lab": "07_Labs/Virtual_Twins/README.md",
+    "sections": [
+      "M4 §4.23.4",
+      "M7 §§7.36.3–7.36.5",
+      "M8 §8.11",
+      "M9 §9.18.5"
+    ],
+    "sessions": [
+      5,
+      11,
+      12,
+      14
+    ],
+    "prompts_per_run": 680,
+    "data_status": "fictional histories; observed local model outputs and separate scripted controls",
+    "model_status": "pinned open local models; free generation and conditional two-label scoring",
+    "interpretation": "record-dependent behavior; no human validation, identity verdict, or moral score",
+    "models": 3,
+    "elicitation_procedures": 2,
+    "scripted_controls": 3,
+    "main_response_rows": 6120,
+    "model_evaluations": 4080,
+    "diagnostic_prompts": 27,
+    "software_tests": 14,
+    "figures": 5
   }
 }

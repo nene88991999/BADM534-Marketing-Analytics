@@ -50,3 +50,7 @@ The [source review](SOURCE_REVIEW.md) records the mathematical interpretation, i
 The repository already appears as `pymc-labs-semantic-similarity-rating` in the additional module catalog. This review confirms its relationship to the paper through Appendix C.2 and adds a pinned source assessment. These overlapping records refer to the same repository.
 
 Run `python3 01_Resources/29_Synthetic_Consumer_Research/verify_measurement.py` from the project root to reproduce the [independent arithmetic checks](source_checks.json). They use imposed numbers and standard-library Python. The downloaded package, its tests, embedding models, and LLMs were not executed. The public repository implements the rating transformation; the underlying human responses, original concept stimuli, and complete experimental pipeline were not found in the inspected release.
+
+## Virtual Twins and Functional Selfhood
+
+The [functional-selves reading](FUNCTIONAL_SELVES.md) motivates a separate [implemented experiment](../../03_Data_and_Code/Virtual_Twins/README.md) on ownership, memory, beliefs, commitments, reconstruction, migration, branching, and rollback. Authored histories, observed local model outputs, and scripted controls remain distinct. M4, M7, M8, and M9 connect behavior under a record to prediction, customer reasons, and authorization.

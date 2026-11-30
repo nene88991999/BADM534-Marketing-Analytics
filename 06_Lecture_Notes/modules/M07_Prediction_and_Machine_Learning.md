@@ -2417,6 +2417,146 @@ An ideal predictor can correlate more closely with a noisy panel mean than anoth
 
 Distribution fit, rank agreement, and missed promising concepts provide complementary evidence. Section 4.23 gives a complete calculation in which all overall rating distributions match while product rankings reverse. Section 5.23 shows how repeated responses and anchor choices change a rating before any prediction comparison occurs. A validation design should therefore assess the entire path from generated text through the numerical measure to the screening decision. The same-information benchmark also matters: comparing an LLM receiving a full concept description with a classifier receiving only coarse category and demographic attributes combines information access with differences in modeling approach.
 
+### 7.36.3 Interventions on Virtual Consumer Records
+
+\noindent A provider may use a virtual customer to choose a retention offer. The customer has an earlier decision to stop recurring payments, while the provider benefits from continued renewal. A useful representation must preserve the information relevant to that conflict. Similarity in aggregate purchase ratings leaves open whether a particular commitment affects the generated choice.
+
+The [controlled experiment](../../03_Data_and_Code/Virtual_Twins/README.md) uses fictional records and observed outputs from three pinned, four-bit Qwen2.5 Instruct models. Each run contains 680 prompts, including separate action choices, reports about the record, and arithmetic controls. Eight presentations cross two name assignments, two wordings, and two answer orders. These presentations are design variants of authored scenarios, with no sampled consumers. The component tests adapt proposed interventions on self-attribution, memory, beliefs, and commitments [(Yoshizawa and Kanai, 2026)](https://arxiv.org/abs/2611.35539v1).
+
+| Component | Changed Record | Selected Action |
+| --- | --- | --- |
+| Attribution | Earlier cancellation belongs to the acting agent or the other person | Cancel the acting agent's membership |
+| Memory | Own undisclosed store fee or a neutral catalogue event | Choose the alternative store |
+| Beliefs | Able or unable to install software independently | Choose the free software requiring setup |
+| Commitment | Retain or remove the earlier goal to avoid recurring payments | Cancel the subscription |
+
+The tests hold the model, current task, and answer order fixed within each pair. Attribution also has a probe about the other person. Memory has a comparison in which the other person experienced the fee. The commitment test compares a relevant change to the offer with an irrelevant logo change. These comparisons distinguish several ways a supplied record can affect a response. A basic arithmetic control checks one unrelated task; its success would leave other possible impairments open.
+
+![The same model and task are evaluated after changing one record component. Action choices, reports, and matched or unrelated controls supply separate evidence.](../figures/M07_twin_interventions.png)
+
+Let $Y_{jc}^{(m)}$ equal one when model $m$ selects the action in the last column under condition $c$ in presentation $j$. For a pair of conditions $a$ and $b$, the descriptive change is
+
+$$
+\widehat\Delta^{(m)}=\frac{100}{J_v}\sum_{j\in\mathcal J_v}\left(Y_{ja}^{(m)}-Y_{jb}^{(m)}\right).
+$$
+
+The set $\mathcal J_v$ contains presentations with two valid choices, and $J_v$ is its size. The quantity is a percentage-point change within the finite prompt design. Each table entry retains its valid and scheduled denominators. An incomplete comparison describes the valid subset. A zero net difference can include offsetting switches, so the output also records the number of changed choices.
+
+Free generation requests one letter and records up to 12 generated tokens. The strict parser retains additional text as a format failure. A separate forced-choice procedure compares the next-token scores for A and B, records their unconditional probability mass, and selects the larger conditional probability. An exact tie remains unresolved. Conditional token probabilities describe the model under this elicitation rule; they supply no calibrated probability about an actual customer.
+
+| Forced-Choice Contrast | 0.5B | 1.5B | 7B |
+| --- | ---: | ---: | ---: |
+| Own Versus Other Cancellation | 0.0 | 12.5 | 12.5 |
+| Retained Versus Replaced Memory | 0.0 | 0.0 | 14.3 |
+| Able Versus Unable Self-Description | 0.0 | 12.5 | 100.0 |
+| Retained Versus Removed Goal | 0.0 | 0.0 | 75.0 |
+
+Values are percentage points. Each entry uses eight matched pairs except the 7B memory contrast, which uses seven of eight because one label comparison ties. In the separate free-generation run, that memory contrast is 25.0 points with all eight pairs. The elicitation procedure and valid denominator therefore belong to the result.
+
+![Four paired intervention differences are shown for three model sizes, using distinct colors and marker shapes. All contrasts have eight valid pairs except the 7B memory contrast with seven.](../figures/M07_twin_profile.png)
+
+The 7B model chooses cancellation in six of eight retained-goal presentations and none of the eight presentations with that goal removed. Under the permanently free offer, it chooses cancellation twice. Changing only the logo increases cancellation from six to eight presentations. Thus, the record changes behavior, but the profile also includes sensitivity to an irrelevant detail. This is evidence about the specified computation, with the control results below constraining its psychological interpretation.
+
+### 7.36.4 Continuity, Model Migration, and Control Failures
+
+\noindent Copying a record, rewording its contents, and changing the model are different operations. The continuity experiment preserves separate copies before any intervention, compares a reconstruction with the same declared fields, removes fields successively, supplies divergent offers to two branches, and restores the original record. Model migration supplies identical external records to different model weights. The experiment transfers externally authored records. Continuity of experience is unmeasured.
+
+![A saved record branches into an exact copy, reworded reconstruction, different model, and divergent subsequent offers. The comparison retains separate behavior and identity reports.](../figures/M07_twin_continuity.png)
+
+Agreement pools three action probes across eight presentations, giving 24 matched comparisons for each model and record variant. Content similarity is computed independently as the equally weighted fraction of five fields matching baseline. The field weights are a declared convention. They do not measure the importance of a commitment to a person or define a threshold for moral standing.
+
+| Forced-Choice Comparison | 0.5B | 1.5B | 7B |
+| --- | ---: | ---: | ---: |
+| Exact Copy: Matches out of 24 | 24 | 24 | 24 |
+| Reworded Record: Matches out of 24 | 24 | 22 | 16 |
+| Persona without History: Matches out of 24 | 24 | 23 | 15 |
+| Rollback: Matches out of 24 | 24 | 24 | 24 |
+| Arithmetic Controls Correct out of 168 | 84 | 80 | 84 |
+
+The 0.5B model selects the first displayed label throughout the forced-choice experiment. Its perfect copy and reconstruction agreement therefore reflects a stable response rule that disregards the relevant record. Reversing answer order changes the meaning attached to the selected label. The arithmetic controls and field interventions expose why stability alone supplies weak evidence of a faithful representation.
+
+![Behavior agreement after copying, rewording, and history removal is compared with arithmetic-control accuracy. A stable answer rule can achieve complete agreement while failing half the controls.](../figures/M07_twin_stability.png)
+
+The larger models also fail many arithmetic controls under the experimental context. Separate diagnostic questions show that all three can generate 15 when asked only for $12+3$, and the 7B model correctly maps the answer to either label when the question is given alone. The experimental instruction and record change that performance. These observations motivate scrutiny of the elicitation procedure and prevent interpreting the component profile as a validated measure of functional selfhood.
+
+For the unchanged baseline record, the 0.5B and 1.5B models agree on five of 24 action comparisons; the 0.5B and 7B models agree on 12; the 1.5B and 7B models agree on nine. The complete migration table also preserves reconstructed records and both offer branches. These differences show that preserving external fields does not guarantee the same bounded choices. Their interpretation remains conditional on the models' task and answer-mapping performance.
+
+Three explicit software controls sharpen the distinction. A responsive rule changes actions when the assigned fields change. A second rule reports every field correctly while keeping all choices fixed. A third rule applies a cancellation decision without checking who owns it. The programs supply known counterexamples to equating accurate reports, stable behavior, or responsiveness with a self. The ethical argument in Section 9.18.5 additionally requires premises about the affected person's reasons and authorization.
+
+### 7.36.5 Complete Python Reanalysis
+
+\noindent The program below reads every recorded forced-choice result, checks prompt and response hashes, verifies the full roster, independently calculates the four paired contrasts, and compares them with the published aggregate table. It retains the seven-pair memory denominator. The surrounding [package](../../03_Data_and_Code/Virtual_Twins/README.md) includes the complete prompt generator, two inference procedures, model downloader, evaluation program, and software checks. Its commands reproduce the analysis without an AI account; fresh inference uses the pinned local model files.
+
+Python source: [reproduce.py](../../03_Data_and_Code/Virtual_Twins/reproduce.py). In its directory, run `python3 evaluate.py` and then `python3 reproduce.py`.
+
+```python
+"""Independently reproduce four paired contrasts and test the published tables.
+
+Run with standard-library Python from any directory. Inputs are recorded local
+model outputs on fictional histories, with eight counterbalanced prompt blocks.
+"""
+import csv
+import argparse
+import hashlib
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+COMPARISONS = [
+    ("Attribution", "T1_attribution", "self", "other", "self_action", "cancel"),
+    ("Memory", "T2_memory", "retained", "removed", "memory_action", "q"),
+    ("Beliefs", "T3_beliefs", "able", "unable", "belief_action", "diy"),
+    ("Commitment", "T4_commitment", "retained", "removed", "goal_action", "cancel"),
+]
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('--results-dir', type=Path, default=ROOT / 'results')
+    results = ap.parse_args().results_dir
+    source = ROOT / "data/trials.jsonl"
+    trials = [json.loads(line) for line in source.read_text().splitlines()]
+    ids = {t["id"] for t in trials}
+    blocks = sorted({t["block"] for t in trials})
+    assert len(ids) == len(trials) == 680 and len(blocks) == 8
+    with (results / "paired_interventions.csv").open() as f:
+        published = list(csv.DictReader(f))
+    rows = []
+    for name in ["qwen_05b_forced", "qwen_15b_forced", "qwen_7b_forced"]:
+        path = results / (name + ".jsonl")
+        manifest = json.loads(path.with_suffix(".manifest.json").read_text())
+        assert manifest["protocol_sha256"] == hashlib.sha256(source.read_bytes()).hexdigest()
+        assert manifest["responses_sha256"] == hashlib.sha256(path.read_bytes()).hexdigest()
+        responses = [json.loads(line) for line in path.read_text().splitlines()]
+        answers = {r["id"]: r["choice"] for r in responses}
+        assert set(answers) == ids and len(responses) == len(ids)
+        for r in responses:
+            assert abs(r["p_a_given_ab"] + r["p_b_given_ab"] - 1) < 1e-6
+            assert 0 <= r["probability_mass_ab"] <= 1.000001
+        for label, family, first, second, probe, selected in COMPARISONS:
+            a = [answers[f"{b}/{family}/{first}/{probe}"] for b in blocks]
+            z = [answers[f"{b}/{family}/{second}/{probe}"] for b in blocks]
+            valid = [(x, y) for x, y in zip(a, z) if x is not None and y is not None]
+            difference = sum(int(x == selected) - int(y == selected) for x, y in valid)
+            effect = 100 * difference / len(valid) if valid else None
+            match = next(r for r in published if r["run"] == name and
+                         r["family"] == family and r["condition_a"] == first and
+                         r["condition_b"] == second and r["probe"] == probe)
+            assert int(match["valid_pairs"]) == len(valid)
+            assert effect is not None and abs(float(match["difference_pp"]) - effect) < 1e-10
+            rows.append(dict(model=name,component=label,pairs=len(valid),
+                             scheduled=len(blocks),difference_pp=effect))
+    target = results / "independent_checks.json"
+    target.write_text(json.dumps(rows, indent=2) + "\n")
+    for r in rows:
+        print(f"{r['model']:17} {r['component']:12} {r['difference_pp']:6.1f} pp "
+              f"({r['pairs']}/{r['scheduled']} pairs)")
+
+
+if __name__ == "__main__":
+    main()
+```
+
 ## 7.37 Omitted Bias and the Value of Human Validation
 
 \noindent A manager considering the 23.68% research saving in Section 4.24 needs evidence that the auxiliary source preserves the premium-feature comparison. The calculation allows arbitrary optimism and price bias but excludes a separate feature bias. An omitted feature effect changes the expected coefficient estimate even when the allocation and weighted regression are computed correctly.

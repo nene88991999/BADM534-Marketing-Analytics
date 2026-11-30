@@ -221,3 +221,7 @@ The [historical tobacco case](Tobacco_Advertising/README.md) keeps 36 original a
 ## Grubhub: Fees, Exit, and Consumer Agency
 
 [Data and code](Grubhub/README.md) include frozen legal records, 30 menu observations, three pilot bags, fee and text clusters, and explicitly synthetic experiments, prediction, choice, retention, and adaptive allocation. The offline pipeline preserves unavailable checkout fields and verifies source hashes and numerical results.
+
+## Virtual Twins and Customer Reasons
+
+[Virtual Twins](Virtual_Twins/README.md) contains 680 fixed fictional prompts, local model outputs, scripted controls, complete Python, and editable figures. Its component and continuity tests distinguish a changed choice from a changed self-report, assess answer-order and basic-task controls, and connect model migration to the authority to represent a customer. The recorded analysis runs without an AI account.

@@ -62,3 +62,7 @@ Use the [tobacco case](../03_Data_and_Code/Tobacco_Advertising/README.md) across
 ## Grubhub Case Option
 
 The [Grubhub sequence](../05_Slides/C02_Grubhub.md) supplies an alternative 170-minute case with 45 slides and a midpoint discussion. Historical allegations, current fee observations, and separate synthetic decisions connect M1–M9. It adds no scheduled meeting, guest speaker, deadline, or graded requirement.
+
+## Virtual Twins and Continuing Customer Goals
+
+Session 5 connects virtual records to product decisions. Session 11 examines component interventions and basic-task controls. Session 12 uses a 25-minute midpoint exercise on retaining or erasing a customer's commitment, followed by reconstruction and migration comparisons. Session 14 distinguishes representation from authorization and possible artificial moral consideration. [Complete code and recorded outputs](../03_Data_and_Code/Virtual_Twins/README.md) support independent reproduction. All four meetings retain 45 slides and 170 minutes.

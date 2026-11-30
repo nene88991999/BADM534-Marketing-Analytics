@@ -37,7 +37,7 @@ The midpoint activity allocates 3 minutes to the decision, 5 to evidence, 7 to g
 | 09 | 2027-03-24 | M6 | [Experiments and Incremental Value](S09_Experiments_and_Incremental_Value.md) | [An Experiment That Can Answer the Decision](activities/S09.md) |
 | 10 | 2027-03-31 | M6 | [Causal Comparisons and Policy Evaluation](S10_Causal_Comparisons_and_Policy_Evaluation.md) | [A Control Group Exposed Before Opening](activities/S10.md) |
 | 11 | 2027-04-07 | M7 | [Prediction, Validation, and Marketing Actions](S11_Prediction_Validation_and_Marketing_Actions.md) | [A Forecast Threshold and the People It Misses](activities/S11.md) |
-| 12 | 2027-04-14 | M7 | [Recommendation Systems and Customer Goals](S12_Recommendation_Systems_and_Customer_Goals.md) | [A Recommendation with a Customer-Owned Goal](activities/S12.md) |
+| 12 | 2027-04-14 | M7 | [Recommendation Systems and Customer Goals](S12_Recommendation_Systems_and_Customer_Goals.md) | [A Virtual Customer Whose Goal Can Be Erased](activities/S12.md) |
 | 13 | 2027-04-21 | M8 | [Adaptive Recommendations and Marketing Budgets](S13_Adaptive_Recommendations_and_Marketing_Budgets.md) | [A Budget with Competing Claims](activities/S13.md) |
 | 14 | 2027-04-28 | M8, M9 | [Generative AI, Consumer Choice, and Regulation](S14_Generative_AI_Consumer_Choice_and_Regulation.md) | [A Scanlonian Assessment of an Article](activities/S14.md) |
 | 15 | 2027-05-05 | M1-M8 | [Integrated Decisions and Final Presentations](S15_Integrated_Decisions_and_Final_Presentations.md) | [A Decision Defended Before Its Stakeholders](activities/S15.md) |
@@ -112,7 +112,7 @@ Evaluate forecasts on the intended deployment population. Connect ranking, calib
 
 ### Session 12: Recommendation Systems and Customer Goals
 
-Examine candidate eligibility, ranking, exposure, and customer goals. Assess whether an explanation accurately describes the rule that produced the recommendation.
+Examine candidate eligibility, ranking, exposure, and customer goals. The midpoint activity compares virtual records that retain or remove a continuing commitment. Reconstructed histories and model migration test whether the same stored information guides the same choices.
 
 [M7. Prediction, Machine Learning, and Marketing Actions](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md) | [Recurring mHealth Examples](../03_Data_and_Code/mHealth/recurring_examples/README.md)
 
@@ -149,3 +149,7 @@ The [45-slide historical case](C01_Tobacco_Advertising.md) supplies an alternati
 ## Alternative Grubhub Sequence
 
 [C02: Grubhub](C02_Grubhub.md) provides 45 slides over 170 minutes. Minutes 0–35 cover the decision, legal record, and sampling; 35–75 cover prices, clusters, and institutional evidence; 75–100 are the [group activity](../07_Labs/Grubhub/README.md); 100–110 are a break; 110–145 cover experiments, prediction, choice, and retention; 145–170 cover adaptive objectives and moral judgment. It can replace an instructor-selected case sequence without adding a sixteenth meeting or establishing grading requirements.
+
+## Virtual Twins Across the Meetings
+
+Session 5 connects representations to product decisions; Session 11 checks component interventions and controls; Session 12 develops the experiment and its 25-minute midpoint discussion; Session 14 examines the authority to represent. [Complete inputs and code](../03_Data_and_Code/Virtual_Twins/README.md) support independent reproduction. The decks retain 45 slides and 170 minutes per meeting.

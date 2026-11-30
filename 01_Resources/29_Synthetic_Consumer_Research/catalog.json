@@ -1,7 +1,7 @@
 {
   "namespace": "synthetic-consumer-research",
-  "reviewed_on": "2026-11-22",
-  "status": "Integrated in M4, M5, M7, M8, and M9 notes; Sessions 5, 7, and 14; optional ungraded practice.",
+  "reviewed_on": "2026-11-30",
+  "status": "Integrated in M4, M5, M7, M8, and M9 notes; Sessions 5, 7, 11, 12, and 14; optional ungraded practice.",
   "records": [
     {
       "id": "SC01",
@@ -136,6 +136,29 @@
           "git_blob_sha": "1c77504a2946621634af2df2b2383e49e424bdfa"
         }
       ]
+    },
+    {
+      "id": "SC03",
+      "title": "Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability",
+      "authors": [
+        "Shun Yoshizawa",
+        "Ryota Kanai"
+      ],
+      "year": 2026,
+      "version": "v1",
+      "version_date": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.35539v1",
+      "rights": "arXiv nonexclusive distribution license; link only in public course repository",
+      "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "modules": [
+        "M4",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "companion": "FUNCTIONAL_SELVES.md",
+      "implementation": "../../03_Data_and_Code/Virtual_Twins/README.md",
+      "evidence": "conceptual framework and proposed experiments; course results are original fictional-history computations"
     }
   ]
 }

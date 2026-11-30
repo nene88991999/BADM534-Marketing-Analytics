@@ -21,6 +21,7 @@ Session 11. M7. 170 minutes.
 - [Inference Efficiency and Customer-Service Outcomes](../03_Data_and_Code/Inference_Efficiency/README.md)
 - [Training Mixtures and Conditional Service Outcomes](../03_Data_and_Code/Training_Data_Mixtures/README.md)
 - [Representation Quality and Customer Decisions](../03_Data_and_Code/Representation_Evaluation/README.md)
+- [Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)
 
 [Midpoint activity: A Forecast Threshold and the People It Misses](activities/S11.md)
 
@@ -515,27 +516,29 @@ The delayed prediction intersects fifteen true minutes and spans a twenty-five-m
 
 Source: M7 §§7.29–7.30. ../03_Data_and_Code/Anomaly_Diagnosis/README.md
 
-## Slide 42: Reference Judgments and Customer Interests
+## Slide 42: A Changed Record Needs a Matched Comparison
 
-- Give every reference judgment a reason.
-- Keep missing, invalid, and abstained outputs visible.
-- Reserve new cases from rubric and prompt revision.
-- Assess whose consequences the scoring rule includes.
+Hold the model and task fixed; compare action, report, and control outcomes.
 
-The public practice labels are disclosed. To estimate generalization, collect new statements and independent judgments, resolve or report disagreements, freeze the rubric, and evaluate on cases not used for revision. Reference agreement does not establish ethical validity. Use five minutes for the grader comparison and five for forecast interpretation after the twenty-minute anomaly case. The conformal prediction exercise remains in the Python block.
+**Figure description:** A record intervention branches into action choices, matched and unrelated controls, and a separately elicited report. The final interpretation preserves coverage and answer-order checks.
 
-Source: M5 §5.20 and M7 §7.26. ../07_Labs/AI_Evidence_and_Evaluation/README.md; https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/assignments/7-evals/
+[Editable TikZ](../06_Lecture_Notes/figures/M07_twin_interventions.tex)
 
-## Slide 43: An Engagement Forecast Leaves an Ought Question
+The four component tests change ownership, a store memory, software ability, or a subscription goal. Each uses eight counterbalanced presentations. Choices and reports are separate model calls. A change can show dependence on the supplied record while leaving generic instruction following and human validity unresolved.
 
-- Predicting continued use does not choose its purpose.
-- Measure goal completion and requested stopping separately.
-- Changing a penalty changes the selected design.
-- Defend the objective and any binding requirement.
+Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).
 
-The synthetic comparison in M9 §9.48 fixes the population and outcomes. A regret penalty of USD 0.50 per report selects the endless designs; USD 2 selects user controls. Requiring respect for a valid stopping instruction excludes both endless designs before ranking. The penalty is illustrative, and the requirement is a defended moral premise. Neither is established by prediction accuracy. Reasons for choosing the action require a separate justification.
+## Slide 43: Stable Answers Can Ignore the Record
 
-Source: M7 §7.47; M9 §§9.46–9.48. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+Recorded model outputs on fiction: stability and control accuracy answer different questions.
+
+**Figure description:** Three model sizes are compared on agreement after copying, rewriting, and removing history, alongside arithmetic-control accuracy. Each agreement pools 24 matched behavior probes; arithmetic uses 168 prompts.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M07_twin_stability.tex)
+
+A constant answer rule can preserve every response across copies and deleted histories. Answer-order counterbalancing exposes whether the semantic choice changes when the same label refers to a different action. The output tables retain free-generation format failures and the separate forced-choice experiment. These finite computations estimate no consumer-population quantity.
+
+Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).
 
 ## Slide 44: A Prediction Threshold Allocates Customer Burdens
 

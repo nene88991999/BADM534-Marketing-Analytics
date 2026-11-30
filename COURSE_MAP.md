@@ -96,6 +96,7 @@ Each example guide identifies inputs, provenance, dependencies, commands, output
 | [Synthetic Consumers and Product Screening](03_Data_and_Code/Synthetic_Consumers/README.md) | M4, M5 | [Practice](07_Labs/Synthetic_Consumers/README.md) |
 | [Training Mixtures and Conditional Service Outcomes](03_Data_and_Code/Training_Data_Mixtures/README.md) | M7 | [Practice](07_Labs/Training_Data_Mixtures/README.md) |
 | [Utility Disclosures and Household Costs](03_Data_and_Code/Utility_Cost_Recovery/README.md) | M5 | [Practice](07_Labs/Qualitative_Evidence/README.md) |
+| [Virtual Twins and Customer Reasons](03_Data_and_Code/Virtual_Twins/README.md) | M4, M7, M8, M9 | [Practice](07_Labs/Virtual_Twins/README.md) |
 | [mHealth: Food Logging and Personalized Recommendations](03_Data_and_Code/mHealth/README.md) | M1, M2, M3, M4, M5, M6, M7, M8 | See worked example |
 
 ## Reading Routes

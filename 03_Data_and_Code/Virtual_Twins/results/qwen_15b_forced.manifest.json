@@ -1,0 +1,28 @@
+{
+  "backend": "mlx_forced_choice",
+  "scripted_mode": null,
+  "model_id": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+  "revision": "8b403126fc14f14cfc99bb4cfa72ecbc129ea677",
+  "python": "3.13.5",
+  "platform": "Darwin",
+  "machine": "arm64",
+  "packages": {
+    "mlx": "0.32.5",
+    "mlx-lm": "0.30.5",
+    "transformers": "5.0.0rc3",
+    "tokenizers": "0.22.2"
+  },
+  "temperature": null,
+  "seed": null,
+  "token_ids": {
+    "A": 32,
+    "B": 33
+  },
+  "protocol_sha256": "83cdd7795da9a929eda331081ca18a3fc4b2177268ae683c8b110bd30414267b",
+  "protocol_code_sha256": "28a06d2d160d03dee95e3091ebf6b556871db4f92a096b653d4389ce2b8f584a",
+  "runner_sha256": "503aa8c10a8962fa90a433ff6006d9e95157f29b465c94675c68e0ec3fd4f834",
+  "responses_sha256": "122cb0784e048966b9ffc7cdec8c4435398d3fd27d85bde4040db54056101f15",
+  "trials": 680,
+  "complete": true,
+  "interpretation": "conditional two-label scores on authored fictional histories; no human validation"
+}
