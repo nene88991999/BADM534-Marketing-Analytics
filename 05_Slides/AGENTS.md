@@ -35,3 +35,7 @@ Update README, `SESSION_PLAN.md`, `session_plan.json`, and `course.json` togethe
 Keep historical reference templates in Dropbox only. They do not establish course dates, requirements, or content.
 
 Use “assessment” for data-quality and evidence checks, and “evaluation” for model, policy, and customer-outcome comparisons. Use “assess” and “evaluate” as the corresponding verbs. Apply this terminology consistently in headings, prose, code examples, and output names; preserve original third-party titles and quotations.
+
+## Grubhub Alternative Sequence
+
+Edit `source/grubhub_case.json` and run `build_grubhub_case.py` for the 45-slide, 170-minute Grubhub case. Preserve the midpoint activity on slides 22–26, historical procedural status, current observations favorable to the platform, and explicit synthetic labels.

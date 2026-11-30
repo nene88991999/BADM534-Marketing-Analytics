@@ -1342,3 +1342,7 @@ The HBS overstatement concerns a related transition from no detected effect to r
 ## 8.35 Media Allocation and Protective Objectives
 
 A media allocation model selects recipients through its objective and constraints. In a [synthetic protective-outreach example](../cases/Tobacco_Advertising.md#choice-retention-and-the-objective-being-optimized), a requirement to reach underserved audiences changes the allocation even though another allocation has a higher expected comprehension total. The access requirement needs a substantive justification; an optimizer cannot choose the relevant duties on its own.
+
+## 8.36 Adaptive Interfaces and Customer Understanding
+
+The [Grubhub case](../cases/Grubhub.md) compares a synthetic adaptive policy that maximizes conversion with one that constrains eligibility by comprehension. The assumed response probabilities and constraint are explicit. The allocation changes because the governing objective changes; an actual deployment would require independent measurement of understanding and its uncertainty.

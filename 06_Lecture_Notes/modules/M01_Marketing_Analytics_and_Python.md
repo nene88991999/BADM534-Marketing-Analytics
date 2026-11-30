@@ -1206,3 +1206,7 @@ Consider a communication about household electricity costs. A utility-price coef
 ## 1.26 Reproducing Historical Advertising Evidence
 
 A historical advertisement, a transcribed company table, and a mortality rate require different checks. Preserve the image and its catalog record, retain the table’s observation unit, and compare an extracted value with the printed source before fitting a model. The [tobacco case](../cases/Tobacco_Advertising.md#complete-python-pipeline) implements an offline pipeline with frozen source hashes, explicit transcriptions, and independent numerical checks.
+
+## 1.27 Reproducing a Fee Comparison
+
+The [Grubhub case](../cases/Grubhub.md) starts with frozen public observations and exact currency arithmetic. A USD 10.49 additional item reduces charged fees by USD 8.70 in the pilot, leaving USD 1.79 additional spending before tax and tip. Reproduce the sum, check the source hashes, and preserve the missing final checkout fields.

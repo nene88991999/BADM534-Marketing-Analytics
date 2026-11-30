@@ -25,3 +25,7 @@ Each 25-minute activity begins at minute 75 of its 170-minute session. The five 
 ## Historical Tobacco Case
 
 [Independence, Exposure, and Justification](../../07_Labs/Tobacco_Advertising/README.md) is the 25-minute midpoint exercise for the alternative tobacco case deck. Students distinguish visible content from inference, specify a counterfactual, and defend a principle through the strongest personal objections.
+
+## Grubhub Alternative Session
+
+[Fees, Exit, and a Reasonable Objection](../../07_Labs/Grubhub/README.md) occupies minutes 75–100 and slides 22–26 of C02. Students compare the historical fee example, current fee waiver, personal objections, and feasible alternatives. A ten-minute break follows.

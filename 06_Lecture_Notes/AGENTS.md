@@ -34,3 +34,7 @@ Whenever an example uses data, include detailed runnable Python directly in the 
 The mHealth cohort and shared functions are in `../03_Data_and_Code/mHealth/recurring_examples`. Keep data-cleaning flags separate from analysis exclusions. Nutrition screens require a stated instrument, population, and information set; missing physiological inputs must remain missing. Label imposed screening bounds, simulations, and financial inputs explicitly. Preserve the distinction between observed logging, recorded diet, usual intake, prediction, and causal health effects.
 
 Use “assessment” for data-quality and evidence checks, and “evaluation” for model, policy, and customer-outcome comparisons. Use “assess” and “evaluate” as the corresponding verbs. Apply this terminology consistently in headings, prose, code examples, and output names; preserve original third-party titles and quotations.
+
+## Grubhub Case Sources
+
+Edit `cases/Grubhub.md` for the Grubhub case. It is included in both note volumes and built separately as `Grubhub_Case.pdf`. Run `../03_Data_and_Code/Grubhub/src/sync_notes.py` after changing code or generated figures. Preserve historical allegations, court obligations, current observations, and synthetic outcomes as distinct evidence.

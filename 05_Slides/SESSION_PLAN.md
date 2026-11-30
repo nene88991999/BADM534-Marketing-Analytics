@@ -145,3 +145,7 @@ Worksheets are public class activities. They establish no grading weights, submi
 ## Tobacco Advertising Case Sequence
 
 The [45-slide historical case](C01_Tobacco_Advertising.md) supplies an alternative 170-minute sequence that can replace or contribute to the existing methods and Marketing Dialectics sessions. It adds no calendar meeting. Minutes 0–35 cover the decision and images; 35–75 cover measurement and design; 75–100 contain the group activity; 100–110 are a break; 110–145 cover mortality and interpretation; 145–170 connect synthetic decisions to moral judgment.
+
+## Alternative Grubhub Sequence
+
+[C02: Grubhub](C02_Grubhub.md) provides 45 slides over 170 minutes. Minutes 0–35 cover the decision, legal record, and sampling; 35–75 cover prices, clusters, and institutional evidence; 75–100 are the [group activity](../07_Labs/Grubhub/README.md); 100–110 are a break; 110–145 cover experiments, prediction, choice, and retention; 145–170 cover adaptive objectives and moral judgment. It can replace an instructor-selected case sequence without adding a sixteenth meeting or establishing grading requirements.

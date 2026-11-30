@@ -65,3 +65,7 @@ Provide the relevant module, example README, and [agent guide](../AGENTS.md). Re
 [Detailed Markdown](cases/Tobacco_Advertising.md) | [Standalone PDF](Tobacco_Advertising_Case.pdf) | [Data and Python](../03_Data_and_Code/Tobacco_Advertising/README.md) | [Slides](../05_Slides/C01_Tobacco_Advertising.md)
 
 The complete case is included before the glossary in both note volumes. Its health outcome is lung-cancer mortality. Historical ads, commercial measurement, and explicit normative premises support the argument; campaign-attributable deaths remain unestimated. M1–M9 contain corresponding links, with the ethical argument in §9.87.
+
+## Grubhub Case
+
+[Fees, Exit, and Consumer Agency](cases/Grubhub.md) connects the historical record with current menu observations and separate synthetic decisions. The case is included before the glossary in both note volumes and is also available as [Grubhub_Case.pdf](Grubhub_Case.pdf). Complete Python and eight editable TikZ figures accompany the empirical and philosophical argument.

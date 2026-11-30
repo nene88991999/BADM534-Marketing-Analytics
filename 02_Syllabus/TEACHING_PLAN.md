@@ -58,3 +58,7 @@ Update [session sources](../05_Slides/source/sessions.json), notes, and planning
 ## Historical Tobacco Advertising Case
 
 Use the [tobacco case](../03_Data_and_Code/Tobacco_Advertising/README.md) across data assessment, regression, segmentation, text, causal design, prediction, and Marketing Dialectics. Its [45-slide sequence](../05_Slides/C01_Tobacco_Advertising.md) fits one existing 170-minute meeting, with a 25-minute activity at minute 75. It is an alternative sequence, not an additional meeting or released graded assignment. Lung-cancer mortality is the central health outcome.
+
+## Grubhub Case Option
+
+The [Grubhub sequence](../05_Slides/C02_Grubhub.md) supplies an alternative 170-minute case with 45 slides and a midpoint discussion. Historical allegations, current fee observations, and separate synthetic decisions connect M1–M9. It adds no scheduled meeting, guest speaker, deadline, or graded requirement.

@@ -55,3 +55,7 @@ The [course map](COURSE_MAP.md#recurring-decisions) connects mHealth, household 
 ## Historical Tobacco Advertising Case
 
 [Tobacco Advertising and Consumer Agency](03_Data_and_Code/Tobacco_Advertising/README.md) combines 36 archived ad images, company tables, lung-cancer mortality, complete Python, detailed notes, and a 45-slide class sequence. The case connects the main methods across M1–M9 to Kantian and Scanlonian scrutiny.
+
+## Grubhub: Fees and Consumer Agency
+
+The [Grubhub case](03_Data_and_Code/Grubhub/README.md) combines historical enforcement records, 30 current menu observations, three pilot bags, and separate synthetic experiments. [Detailed notes](06_Lecture_Notes/cases/Grubhub.md), a [45-slide alternative session](05_Slides/C02_Grubhub.pdf), and [public practice](07_Labs/Grubhub/README.md) connect analytics with informed choice and reasonable objections.

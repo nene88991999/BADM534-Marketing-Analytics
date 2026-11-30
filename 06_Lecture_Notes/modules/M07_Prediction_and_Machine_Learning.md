@@ -3434,3 +3434,7 @@ The eight authored records expose specific failures; their counts estimate no AI
 ## 7.50 Predicting Commercial Response and Assessing Harm
 
 A held-out prediction of brand share can improve while the moral justification of the campaign remains unchanged. The [tobacco case](../cases/Tobacco_Advertising.md#prediction-experiments-and-protective-decisions) holds out trading-area code groups, compares ridge regression with a training-mean baseline, and calculates illustrative conformal intervals. The target is brand share; future-market coverage and consumer welfare require additional arguments.
+
+## 7.51 Predicting a Completed Purchase
+
+The [Grubhub case](../cases/Grubhub.md) trains a logistic completion model on synthetic participants and evaluates it on a held-out sample. The improved Brier score measures predictive performance for completion. A separate outcome and a defended objective are needed before increased completion can support a claim about informed choice or consumer benefit.

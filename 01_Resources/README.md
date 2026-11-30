@@ -208,3 +208,7 @@ The [11-source collection](51_Modern_Power_and_Harm_Bounds/README.md) covers 201
 ## Tobacco Advertising and Consumer Agency
 
 [Historical readings and case evidence](56_Tobacco_Advertising_and_Consumer_Agency/README.md) connect archived ads, company records, and national lung-cancer mortality to the main methods and philosophical arguments across the course.
+
+## Grubhub and Consumer Agency
+
+[Folder 57](57_Grubhub_and_Consumer_Agency/README.md) connects the complaint, entered order, current observations, and philosophical readings to a complete case with reproducible code.

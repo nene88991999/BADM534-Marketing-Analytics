@@ -217,3 +217,7 @@ The [synthetic valuation examples](Price_Theory_and_Justification/README.md) cal
 ## Tobacco Advertising and Lung-Cancer Mortality
 
 The [historical tobacco case](Tobacco_Advertising/README.md) keeps 36 original ad images beside their source records and annotations. It reproduces a 50-area company regression, analyzes 20 magazine profiles, traces national lung-cancer mortality, and supplies separate synthetic decision exercises. The complete pipeline runs offline with source hashes and independent checks.
+
+## Grubhub: Fees, Exit, and Consumer Agency
+
+[Data and code](Grubhub/README.md) include frozen legal records, 30 menu observations, three pilot bags, fee and text clusters, and explicitly synthetic experiments, prediction, choice, retention, and adaptive allocation. The offline pipeline preserves unavailable checkout fields and verifies source hashes and numerical results.

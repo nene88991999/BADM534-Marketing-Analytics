@@ -185,6 +185,12 @@ Generated from course.json and the source files identified below. This file cont
       "path": "07_Labs/Evidence_Governance/README.md",
       "status": "available as public optional ungraded practice",
       "graded": false
+    },
+    {
+      "id": "grubhub",
+      "path": "07_Labs/Grubhub/README.md",
+      "status": "available as public ungraded practice",
+      "graded": false
     }
   ],
   "module_map": "COURSE_MAP.md",
@@ -538,7 +544,18 @@ Generated from course.json and the source files identified below. This file cont
     "06_Lecture_Notes/cases/Tobacco_Advertising.md",
     "05_Slides/C01_Tobacco_Advertising.md",
     "07_Labs/Tobacco_Advertising/README.md",
-    "01_Resources/56_Tobacco_Advertising_and_Consumer_Agency/README.md"
+    "01_Resources/56_Tobacco_Advertising_and_Consumer_Agency/README.md",
+    "03_Data_and_Code/Grubhub/README.md",
+    "03_Data_and_Code/Grubhub/AGENTS.md",
+    "03_Data_and_Code/Grubhub/DATA_DICTIONARY.md",
+    "03_Data_and_Code/Grubhub/METHOD_MAP.md",
+    "03_Data_and_Code/Grubhub/PROVENANCE.md",
+    "03_Data_and_Code/Grubhub/EXPERIMENT_PROTOCOL.md",
+    "03_Data_and_Code/Grubhub/results/README.md",
+    "06_Lecture_Notes/cases/Grubhub.md",
+    "05_Slides/C02_Grubhub.md",
+    "07_Labs/Grubhub/README.md",
+    "01_Resources/57_Grubhub_and_Consumer_Agency/README.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -587,12 +604,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-11-29-tobacco-advertising-and-lung-cancer-mortality",
+    "revision": "2026-11-29-grubhub-fees-and-consumer-agency",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
-    "figures_count": 180,
-    "pages": 781,
+    "figures_count": 188,
+    "pages": 801,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -627,14 +644,15 @@ Generated from course.json and the source files identified below. This file cont
     "bad_control_examples": "03_Data_and_Code/Bad_Controls/README.md",
     "data_production_examples": "03_Data_and_Code/Data_Production/README.md",
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
-    "python_source_blocks": 149,
+    "python_source_blocks": 156,
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 290,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
     "evidence_governance": "03_Data_and_Code/Evidence_Governance/README.md",
     "sunk_cost_salience": "03_Data_and_Code/Sunk_Cost_Salience/README.md",
     "identification_and_protection": "03_Data_and_Code/Identification_and_Protection/README.md",
-    "tobacco_case": "06_Lecture_Notes/Tobacco_Advertising_Case.pdf"
+    "tobacco_case": "06_Lecture_Notes/Tobacco_Advertising_Case.pdf",
+    "grubhub_case": "06_Lecture_Notes/Grubhub_Case.pdf"
   },
   "datasets": [
     {
@@ -734,6 +752,23 @@ Generated from course.json and the source files identified below. This file cont
         "M8",
         "M9"
       ]
+    },
+    {
+      "id": "grubhub-fees",
+      "index": "03_Data_and_Code/Grubhub/README.md",
+      "manifest": "03_Data_and_Code/Grubhub/source_manifest.json",
+      "data_type": "Frozen legal text, one public menu snapshot, three pilot bags, and separate synthetic exercises",
+      "modules": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ]
     }
   ],
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
@@ -764,6 +799,13 @@ Generated from course.json and the source files identified below. This file cont
       {
         "id": "C01",
         "pdf": "05_Slides/C01_Tobacco_Advertising.pdf",
+        "slides": 45,
+        "minutes": 170,
+        "scheduled_meeting": false
+      },
+      {
+        "id": "C02",
+        "pdf": "05_Slides/C02_Grubhub.pdf",
         "slides": 45,
         "minutes": 170,
         "scheduled_meeting": false
@@ -2117,6 +2159,40 @@ Generated from course.json and the source files identified below. This file cont
     "verification": "03_Data_and_Code/Tobacco_Advertising/results/verification.json",
     "notes_pages": 30,
     "release_checks": "03_Data_and_Code/Tobacco_Advertising/REPLICATION_CHECKS.json"
+  },
+  "grubhub": {
+    "status": "available",
+    "index": "03_Data_and_Code/Grubhub/README.md",
+    "source_manifest": "03_Data_and_Code/Grubhub/source_manifest.json",
+    "notes": "06_Lecture_Notes/cases/Grubhub.md",
+    "notes_pdf": "06_Lecture_Notes/Grubhub_Case.pdf",
+    "slides": "05_Slides/C02_Grubhub.pdf",
+    "slide_companion": "05_Slides/C02_Grubhub.md",
+    "activity": "07_Labs/Grubhub/README.md",
+    "resources": "01_Resources/57_Grubhub_and_Consumer_Agency/README.md",
+    "modules": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5",
+      "M6",
+      "M7",
+      "M8",
+      "M9"
+    ],
+    "menus_sampled": 30,
+    "menus_with_fees": 29,
+    "pilot_bags": 3,
+    "collection_local_date": "2026-11-29",
+    "observed_final_checkout_totals": 0,
+    "actual_customer_microdata": false,
+    "case_slides": 45,
+    "case_minutes": 170,
+    "calendar_change": false,
+    "verification": "03_Data_and_Code/Grubhub/results/verification.json",
+    "notes_pages": 21,
+    "release_checks": "03_Data_and_Code/Grubhub/REPLICATION_CHECKS.json"
   }
 }
 ```
@@ -2182,6 +2258,10 @@ The [course map](COURSE_MAP.md#recurring-decisions) connects mHealth, household 
 ## Historical Tobacco Advertising Case
 
 [Tobacco Advertising and Consumer Agency](03_Data_and_Code/Tobacco_Advertising/README.md) combines 36 archived ad images, company tables, lung-cancer mortality, complete Python, detailed notes, and a 45-slide class sequence. The case connects the main methods across M1–M9 to Kantian and Scanlonian scrutiny.
+
+## Grubhub: Fees and Consumer Agency
+
+The [Grubhub case](03_Data_and_Code/Grubhub/README.md) combines historical enforcement records, 30 current menu observations, three pilot bags, and separate synthetic experiments. [Detailed notes](06_Lecture_Notes/cases/Grubhub.md), a [45-slide alternative session](05_Slides/C02_Grubhub.pdf), and [public practice](07_Labs/Grubhub/README.md) connect analytics with informed choice and reasonable objections.
 
 ---
 
@@ -2486,6 +2566,10 @@ The [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketing-A
 ## Historical Tobacco Advertising
 
 The [complete case](03_Data_and_Code/Tobacco_Advertising/README.md) carries archival evidence through M1–M9. Its [method map](03_Data_and_Code/Tobacco_Advertising/METHOD_MAP.md) distinguishes observed commercial calculations, lung-cancer mortality, synthetic exercises, and normative premises. [Notes](06_Lecture_Notes/cases/Tobacco_Advertising.md), a [45-slide alternative class sequence](05_Slides/C01_Tobacco_Advertising.md), and a [midpoint activity](07_Labs/Tobacco_Advertising/README.md) are available.
+
+## Grubhub: Fees, Exit, and Consumer Agency
+
+The [worked case](03_Data_and_Code/Grubhub/README.md) spans M1–M9 through observed prices, source interpretation, descriptive regression, clusters, text retrieval, and separate synthetic choice, retention, experiment, prediction, and adaptive-policy calculations. The [method map](03_Data_and_Code/Grubhub/METHOD_MAP.md) states the supported question for each module. [Notes](06_Lecture_Notes/cases/Grubhub.md) and a [45-slide alternative session](05_Slides/C02_Grubhub.md) connect the calculations to informed choice and reasonable rejection.
 
 ---
 
@@ -2841,6 +2925,10 @@ The [synthetic valuation examples](Price_Theory_and_Justification/README.md) cal
 
 The [historical tobacco case](Tobacco_Advertising/README.md) keeps 36 original ad images beside their source records and annotations. It reproduces a 50-area company regression, analyzes 20 magazine profiles, traces national lung-cancer mortality, and supplies separate synthetic decision exercises. The complete pipeline runs offline with source hashes and independent checks.
 
+## Grubhub: Fees, Exit, and Consumer Agency
+
+[Data and code](Grubhub/README.md) include frozen legal records, 30 menu observations, three pilot bags, fee and text clusters, and explicitly synthetic experiments, prediction, choice, retention, and adaptive allocation. The offline pipeline preserves unavailable checkout fields and verifies source hashes and numerical results.
+
 ---
 
 ## Source: 06_Lecture_Notes/README.md
@@ -2912,6 +3000,10 @@ Provide the relevant module, example README, and [agent guide](../AGENTS.md). Re
 [Detailed Markdown](cases/Tobacco_Advertising.md) | [Standalone PDF](Tobacco_Advertising_Case.pdf) | [Data and Python](../03_Data_and_Code/Tobacco_Advertising/README.md) | [Slides](../05_Slides/C01_Tobacco_Advertising.md)
 
 The complete case is included before the glossary in both note volumes. Its health outcome is lung-cancer mortality. Historical ads, commercial measurement, and explicit normative premises support the argument; campaign-attributable deaths remain unestimated. M1–M9 contain corresponding links, with the ethical argument in §9.87.
+
+## Grubhub Case
+
+[Fees, Exit, and Consumer Agency](cases/Grubhub.md) connects the historical record with current menu observations and separate synthetic decisions. The case is included before the glossary in both note volumes and is also available as [Grubhub_Case.pdf](Grubhub_Case.pdf). Complete Python and eight editable TikZ figures accompany the empirical and philosophical argument.
 
 ---
 
@@ -3673,6 +3765,10 @@ Edit [session sources](source/sessions.json), [the common theme](theme.tex), and
 
 This alternative 170-minute sequence has 45 slides, original ad images, nine editable TikZ diagrams, two existing Chinese ink-and-color illustrations, and a midpoint activity on slides 22–26. It is separate from the 15 scheduled meeting decks and the 675-slide combined file. [Detailed notes](../06_Lecture_Notes/Tobacco_Advertising_Case.pdf) and [complete Python](../03_Data_and_Code/Tobacco_Advertising/README.md) supply the calculations.
 
+## Grubhub Case
+
+[C02: Fees, Exit, and Consumer Agency](C02_Grubhub.pdf) contains 45 slides for an alternative 170-minute sequence, with a 25-minute activity on slides 22–26 and a ten-minute break. It adds no calendar meeting. The [Markdown companion](C02_Grubhub.md), [full notes](../06_Lecture_Notes/cases/Grubhub.md), and [data and code](../03_Data_and_Code/Grubhub/README.md) supply the evidence and complete calculations.
+
 ---
 
 ## Source: 05_Slides/AGENTS.md
@@ -3714,6 +3810,10 @@ Update README, `SESSION_PLAN.md`, `session_plan.json`, and `course.json` togethe
 Keep historical reference templates in Dropbox only. They do not establish course dates, requirements, or content.
 
 Use “assessment” for data-quality and evidence checks, and “evaluation” for model, policy, and customer-outcome comparisons. Use “assess” and “evaluate” as the corresponding verbs. Apply this terminology consistently in headings, prose, code examples, and output names; preserve original third-party titles and quotations.
+
+## Grubhub Alternative Sequence
+
+Edit `source/grubhub_case.json` and run `build_grubhub_case.py` for the 45-slide, 170-minute Grubhub case. Preserve the midpoint activity on slides 22–26, historical procedural status, current observations favorable to the platform, and explicit synthetic labels.
 
 ---
 
@@ -4319,6 +4419,10 @@ See the [resource guide](../01_Resources/53_Evidence_Governance/README.md), [pro
 
 The [case](cases/Tobacco_Advertising.md) integrates archival images, company tables, national lung-cancer mortality, and synthetic decision exercises across M1–M9. [Source provenance and table locators](../03_Data_and_Code/Tobacco_Advertising/PROVENANCE.md) distinguish extracted data, manual transcriptions, annotations, and imposed values. The source report’s acknowledgment of endogenous allocation and the post-peak mortality decline remain in the interpretation.
 
+## Grubhub, Fees, and Consumer Agency
+
+The [case](cases/Grubhub.md) spans M1–M9 through frozen source checks, fee decomposition, descriptive regression, clustering, qualitative retrieval, simulated experiments, prediction, and moral argument. The current menu disclosures and observed fee waiver are retained alongside historical criticism. [Resources](../01_Resources/57_Grubhub_and_Consumer_Agency/README.md) identify the legal sources and access status.
+
 ---
 
 ## Source: 03_Data_and_Code/mHealth/recurring_examples/results/VISUALIZATION.md
@@ -4810,6 +4914,10 @@ Worksheets are public class activities. They establish no grading weights, submi
 
 The [45-slide historical case](C01_Tobacco_Advertising.md) supplies an alternative 170-minute sequence that can replace or contribute to the existing methods and Marketing Dialectics sessions. It adds no calendar meeting. Minutes 0–35 cover the decision and images; 35–75 cover measurement and design; 75–100 contain the group activity; 100–110 are a break; 110–145 cover mortality and interpretation; 145–170 connect synthetic decisions to moral judgment.
 
+## Alternative Grubhub Sequence
+
+[C02: Grubhub](C02_Grubhub.md) provides 45 slides over 170 minutes. Minutes 0–35 cover the decision, legal record, and sampling; 35–75 cover prices, clusters, and institutional evidence; 75–100 are the [group activity](../07_Labs/Grubhub/README.md); 100–110 are a break; 110–145 cover experiments, prediction, choice, and retention; 145–170 cover adaptive objectives and moral judgment. It can replace an instructor-selected case sequence without adding a sixteenth meeting or establishing grading requirements.
+
 ---
 
 ## Source: 02_Syllabus/TEACHING_PLAN.md
@@ -4874,6 +4982,10 @@ Update [session sources](../05_Slides/source/sessions.json), notes, and planning
 ## Historical Tobacco Advertising Case
 
 Use the [tobacco case](../03_Data_and_Code/Tobacco_Advertising/README.md) across data assessment, regression, segmentation, text, causal design, prediction, and Marketing Dialectics. Its [45-slide sequence](../05_Slides/C01_Tobacco_Advertising.md) fits one existing 170-minute meeting, with a 25-minute activity at minute 75. It is an alternative sequence, not an additional meeting or released graded assignment. Lung-cancer mortality is the central health outcome.
+
+## Grubhub Case Option
+
+The [Grubhub sequence](../05_Slides/C02_Grubhub.md) supplies an alternative 170-minute case with 45 slides and a midpoint discussion. Historical allegations, current fee observations, and separate synthetic decisions connect M1–M9. It adds no scheduled meeting, guest speaker, deadline, or graded requirement.
 
 ---
 
@@ -5067,6 +5179,10 @@ M4 §4.15 and M9 §§9.7.1–9.7.3 distinguish current membership benefits from 
 ## Identification and the Burden of Uncertainty
 
 M6 §§6.52–6.55 and M9 §9.86 distinguish standards for a causal assertion, a protective decision, and opening an investigation. The Mixtape crosswalk attributes methodological teachings to their edition and treats the additional rules for institutional action as separate premises. Original synthetic comparisons identify a conditional precision cost, sparse-control power loss, and a necessary case in which flexible comparisons recover harm concealed by pooling. The household exercise uses the source and negative-case procedures in M5 §5.27; it makes no new finding about the historical panel or legal authority to compel records. [Sources](../01_Resources/55_Identification_and_Consumer_Protection/README.md) | [Code](../03_Data_and_Code/Identification_and_Protection/README.md)
+
+## Grubhub Fee Disclosure and Cancellation
+
+The [December 31, 2024 stipulated order](https://www.ftc.gov/system/files/ftc_gov/pdf/013_2024-12-31_grubhub_stipulated_order.pdf), N.D. Illinois case 1:24-cv-12923, imposes additional-fee disclosure and cancellation obligations in sections I and VI. Finding 4 records neither admission nor denial of the allegations apart from jurisdictional facts. The [April 16, 2026 food-delivery fees notice](https://www.federalregister.gov/documents/2026/04/16/2026-07473/rule-on-unfair-or-deceptive-fees-in-online-food-delivery-services), 91 FR 20381, is an advance notice of proposed rulemaking; that notice itself creates no final rule. The [worked case](cases/Grubhub.md) distinguishes those legal records from its current snapshot and synthetic illustrations.
 
 ---
 
@@ -9400,6 +9516,10 @@ A seller can attach an addictive product to a justified demand for equality. The
 
 The evidence supports scrutiny of the persuasive means and the seriousness of the associated health burden. A campaign-specific death count requires a further causal design and is left unestimated. The Kantian assessment examines the maxim and respect for self-direction; the Scanlonian assessment compares the strongest personal objections with feasible alternatives (Kant, 1785, 4:429; Scanlon, 1998, ch. 5). Accurate prediction of brand choice supplies no sufficient answer to either question.
 
+## 9.88 Fee Disclosure, Exit, and Reasonable Objections
+
+The [Grubhub case](../cases/Grubhub.md) connects historical allegations, an entered court order, current observations, and separate synthetic decisions. A Scanlonian argument asks whether a consumer can reasonably reject avoidable burdens on comparison and exit, given transparent cost recovery as a feasible alternative. The current early disclosures and observed fee waiver remain part of the assessment. Conversion gains alone leave the justification to the affected person unresolved.
+
 ---
 
 ## Source: 01_Resources/16_AI_Experimentation_and_Pricing/README.md
@@ -10115,6 +10235,10 @@ Downloaded notebooks in `01_Resources` are references. Saved outputs alone do no
 ## Tobacco Advertising and Consumer Agency
 
 The [replication and deliberation activity](Tobacco_Advertising/README.md) connects image coding, commercial regression, lung-cancer mortality, synthetic experiments, and philosophical argument. The midpoint activity occupies 25 minutes; the remaining replication exercises support independent practice.
+
+## Grubhub: Fees and Consumer Agency
+
+[Public ungraded practice](Grubhub/README.md) combines a 25-minute philosophical argument exercise with optional replication of fee clusters, text retrieval, and a simulated disclosure experiment.
 
 ---
 
@@ -19848,6 +19972,10 @@ Each 25-minute activity begins at minute 75 of its 170-minute session. The five 
 
 [Independence, Exposure, and Justification](../../07_Labs/Tobacco_Advertising/README.md) is the 25-minute midpoint exercise for the alternative tobacco case deck. Students distinguish visible content from inference, specify a counterfactual, and defend a principle through the strongest personal objections.
 
+## Grubhub Alternative Session
+
+[Fees, Exit, and a Reasonable Objection](../../07_Labs/Grubhub/README.md) occupies minutes 75–100 and slides 22–26 of C02. Students compare the historical fee example, current fee waiver, personal objections, and feasible alternatives. A ten-minute break follows.
+
 ---
 
 ## Source: 05_Slides/activities/S01.md
@@ -22386,6 +22514,1276 @@ The corpus supports critical interpretation and replication of documented commer
 
 ---
 
+## Source: 03_Data_and_Code/Grubhub/README.md
+
+# Grubhub: Fees, Exit, and Consumer Agency
+
+A platform chooses when to disclose mandatory charges and how easily a subscriber can leave. The commercial outcome is conversion or retained revenue. The customer outcomes include informed comparison, time spent searching, and successful cancellation.
+
+Read the [case notes](../../06_Lecture_Notes/cases/Grubhub.md), use the [45-slide deck](../../05_Slides/C02_Grubhub.pdf), and complete the [midpoint activity](../../07_Labs/Grubhub/README.md).
+
+## Evidence and Scope
+
+| Evidence | Unit and Coverage | Interpretation |
+| --- | --- | --- |
+| FTC and Illinois complaint | Selected historical records filed December 17, 2024 | Allegations and examples; the settlement contains no admission of the allegations. |
+| Entered court order | December 31, 2024, N.D. Illinois | Case-specific disclosure and cancellation obligations. |
+| Public menu snapshot | First 30 listings at one Chicago public address on November 29, 2026, local time | 29 fee schedules and one closed restaurant; a platform-ranked convenience sample. |
+| Public bag observations | Three quantities of one item at a separate pilot restaurant | Actual displayed food subtotals and fees; final checkout required an account. |
+| Synthetic decisions | A randomized trial, prediction, choice, retention, and adaptive allocation | Explicitly specified illustrations; no customer microdata or Grubhub treatment effects. |
+
+The observed menus displayed delivery charges and service percentages before basket creation. The pilot confirmed zero charged delivery and service fees above the displayed USD 50 threshold. These observations are retained alongside the historical criticism. Taxes, tips, final checkout totals, customer behavior, and individual harm remain unobserved.
+
+## Reproduce
+
+From this directory, create an environment and run:
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python src/run.py
+```
+
+All analyses run offline after dependency installation. The frozen inputs in `data/` are checked against [source_manifest.json](source_manifest.json). The [results](results/README.md) contain complete aggregate tables, the synthetic records, eight editable TikZ figures, and verification output. Use `python src/run.py --output /tmp/grubhub-reproduction` for a separate run. Python 3.13 and the pinned package versions were used for the course run.
+
+The [data dictionary](DATA_DICTIONARY.md), [collection protocol](COLLECTION_PROTOCOL.md), [evidence codebook](CODEBOOK.md), [experiment protocol](EXPERIMENT_PROTOCOL.md), [method map](METHOD_MAP.md), and [provenance](PROVENANCE.md) define the observations and extensions. [Rights](RIGHTS.md) differ between government sources, numerical observations, and third-party interfaces.
+
+## Verification
+
+The pipeline verifies source hashes, distinct restaurant IDs, availability denominators, historical and current monetary sums, missing checkout fields, paragraph anchors, all-participant experimental estimates, choice shares, and retention boundaries. The live collection is a dated snapshot. Rerunning the Python reproduces the frozen calculations; a new browser collection would produce a new sample.
+
+---
+
+## Source: 03_Data_and_Code/Grubhub/AGENTS.md
+
+# Agent Guide for the Grubhub Case
+
+Read README.md, DATA_DICTIONARY.md, and PROVENANCE.md before analysis. Retain the distinction between historical allegations, court requirements, current observations, and synthetic results. The settlement contains no admission of the allegations. Do not turn a court order into a finding that every pleaded fact was proved.
+
+Preserve all 30 sampled menus, including the closed restaurant. Never replace missing checkout fields with zero. Do not call the three pilot bags a 90-basket panel or a customer sample. Retain early current fee disclosures and the observed fee waiver when discussing historical criticism.
+
+Run `python src/run.py` to reproduce the frozen calculation. Update hashes only after reviewing an intentional source change. Use `python src/sync_notes.py` to refresh complete code and TikZ in the notes. Keep simulated records labeled and separate. Generated conversion or retention effects are not findings about Grubhub.
+
+Do not create accounts, accept terms, submit orders, collect personal information, or operate a live experiment merely to extend this example. Follow the collection and experiment protocols and applicable authorization.
+
+---
+
+## Source: 03_Data_and_Code/Grubhub/DATA_DICTIONARY.md
+
+# Data Dictionary
+
+All money is USD. Rates labeled `percent` use 0–100 units. UTC timestamps correspond to November 29, 2026 in America/Chicago.
+
+## Menu Snapshot
+
+`data/observed/menu_snapshot.json` contains collection context and 30 `records`. The key is `restaurant_id`; `rank` is the observed listing order. Each record stores its source URL, observation time, name, displayed rating, displayed rating-count string, delivery fee, service percentage, service cap, fee-waiver threshold, and availability status. Rating counts such as `1.1k` remain rounded strings. They are not exact customer counts or sampling weights.
+
+`status=closed` has null fee fields. Null means unobserved. `status=fees_displayed` means the menu header displayed the fee schedule; it does not certify every checkout condition or legal compliance. `fee_quote` preserves the short displayed schedule. All observations used the same public library delivery address, logged-out nonmember state, and immediate delivery setting.
+
+## Bag Snapshot
+
+`data/observed/bag_snapshot.json` records quantities 1, 4, and 5 of Vegetable Egg Roll at Silver Spoon Thai Restaurant. This pilot restaurant is outside the 30-menu sample. Unit price is USD 10.49. `subtotal`, `delivery_fee`, and `service_fee` are displayed amounts. `displayed_waived_*` stores crossed-out comparison amounts separately from charged fees. `tax`, `tip`, and `checkout_total` are null because final checkout was not reached. The code calculates `computed_pretax_pretip_amount` from food plus charged fees, without calling it a checkout total.
+
+## Historical and Text Records
+
+`data/transcribed/palenque_example.json` records the complaint's Figure 5 amounts and paragraph 47 comparison. The screenshot capture date is unknown; the filing date is known. `evidence_units.json` identifies 14 purposefully selected complaint paragraphs and their original teaching codes. The raw JSON extracts retain source URLs, page numbers, and extracted text. OCR may be imperfect and images are omitted.
+
+## Generated Outputs
+
+`results/data/menus.csv` preserves every sampled menu. `service_rates.csv` states its denominator. `menu_clusters.csv` assigns a descriptive three-cluster grouping to 29 available menus using standardized delivery fee and service percentage. `cluster_sensitivity.csv` compares two, three, and four clusters.
+
+`evidence_paragraphs.csv` contains extracted source text and teaching codes. Cluster labels and retrieval scores describe this selected corpus. They do not estimate the prevalence of a practice among customers or companies.
+
+Every file in `results/synthetic/` is generated from specified assumptions. Experimental participants are independent simulated units. `delayed=1` assigns late fee disclosure; `completed` and `understood_total` are binary outcomes recorded for every assigned participant. Effects are percentage points. Choice probabilities, lifetime values, and adaptive allocations are conditional model outputs. No synthetic record represents an actual person.
+
+---
+
+## Source: 03_Data_and_Code/Grubhub/METHOD_MAP.md
+
+# Methods and Supported Questions
+
+| Module | Worked Calculation | Interpretation |
+| --- | --- | --- |
+| M1 | JSON loading, exact currency, hashes, and independent checks | A reproducible result begins with defined observations. |
+| M2 | Availability denominator, fee distribution, bag decomposition | A missing fee differs from a zero fee. |
+| M3 | Delivery-fee regression on the posted service percentage | An association among selected menus; changing a fee is a separate intervention. |
+| M4 | Standardized fee clusters; synthetic choice and retention | Product profiles and retained charges require welfare interpretation. |
+| M5 | Paragraph retrieval, TF–IDF, clusters, and human coding | Text patterns organize a selected enforcement record. |
+| M6 | Synthetic stratified experiment, intervals, and prospective power | Compare all assigned participants; distinguish nonrejection from negligible harm. |
+| M7 | Training-only preprocessing and held-out logistic prediction | Conversion accuracy leaves the desirability of conversion unresolved. |
+| M8 | Synthetic adaptive allocation with a comprehension constraint | The objective and eligibility rule change who receives each interface. |
+| M9 | Maxims, individual objections, feasible alternatives, and evidence revision | A firm must justify the practice to the people bearing its burdens. |
+
+The snapshot contains no actual customer panel, random assignment, advertising-spend history, or matched direct-menu panel. Customer lifetime value, conjoint preferences, causal effects, and adaptive policy outcomes therefore use explicit synthetic assumptions. A marketing mix model would require a different dataset and is not estimated from this snapshot.
+
+---
+
+## Source: 03_Data_and_Code/Grubhub/PROVENANCE.md
+
+# Provenance
+
+## Public Legal Records
+
+- (FTC and Illinois, 2024), [Complaint, filed December 17](https://www.ftc.gov/system/files/ftc_gov/pdf/2024-12-17-GrubhubComplaint.pdf), case 1:24-cv-12923, N.D. Illinois. The frozen JSON text extraction contains all 66 pages; source images are omitted. Figure 5 amounts were checked against extracted labels and paragraph 47.
+- (U.S. District Court, 2024), [Entered Stipulated Order, December 31](https://www.ftc.gov/system/files/ftc_gov/pdf/013_2024-12-31_grubhub_stipulated_order.pdf), document 13. The frozen text extraction covers 23 pages. Finding 4 records neither admission nor denial of the allegations, apart from jurisdictional facts. Sections I and VI establish the disclosure and cancellation provisions used in the case.
+- [Stipulated order supplied by the Illinois Attorney General](https://illinoisattorneygeneral.gov/News-Room/Current-News/Grubhub-Order.pdf?language_id=1), downloaded as `Proposed_Stipulated_Order_2024.pdf`. This release copy precedes entry and is kept distinct from the entered order.
+
+The original FTC PDF downloads were blocked by the source server. Publicly retrievable PDF text was preserved with line and page references instead. The offline calculations use those frozen extracts and the explicit numerical transcription. Source metadata records the access limitation; no local file is mislabeled as an original FTC PDF.
+
+## Current Observations
+
+Public browser observations were collected November 29, 2026, Chicago time, and timestamped November 30 UTC. Each menu record carries its original URL. The [collection protocol](COLLECTION_PROTOCOL.md) defines the public reference address, logged-out state, sampling frame, pilot quantities, and missing checkout fields. Raw observations are separate from generated CSV tables.
+
+## Policy Context
+
+(FTC, 2026), [Rule on Unfair or Deceptive Fees in Online Food Delivery Services](https://www.federalregister.gov/documents/2026/04/16/2026-07473/rule-on-unfair-or-deceptive-fees-in-online-food-delivery-services), 91 FR 20381, April 16, RIN 3084-AB88, is an advance notice of proposed rulemaking and request for comment. The notice itself creates no final rule. The case-specific 2024 court order supplies the legal requirements discussed here.
+
+## Original Analysis
+
+Numerical transformations, single-coder annotations, synthetic data, diagrams, and teaching prose were prepared for Marketing Analytics. Simulated outcomes are saved under `results/synthetic/`. The code does not estimate Grubhub customer preferences, individual harm, or an effect of the settlement.
+
+---
+
+## Source: 03_Data_and_Code/Grubhub/EXPERIMENT_PROTOCOL.md
+
+# Disclosure Timing and Informed Choice
+
+The decision is whether an interface should disclose mandatory charges before a customer invests time constructing an order. A controlled study can vary disclosure timing while holding the restaurant, food, final price, options, and availability constant.
+
+Randomize participants to early or delayed disclosure within prespecified urgency strata. Record the assignment before any interface interaction. Measure purchase completion, understanding of the full mandatory cost, time spent, attempted exit, and decision satisfaction for every assigned participant. A person declining to buy still supplies an informative outcome. Avoid conditioning the main comparison on completed orders.
+
+Choose meaningful effect thresholds before observing results. The supplied planning calculation targets a five-percentage-point binary-outcome difference with 80% power at a two-sided 5% level, using a conservative baseline of 0.5. It requires 1,570 participants per arm under the normal approximation, before any allowance for attrition or multiple primary outcomes. Prespecify a primary outcome or an appropriate multiplicity adjustment when running a real study.
+
+The supplied 1,600-person simulation is smaller than that planning target and illustrates estimation and interpretation. It is not a conducted experiment. Its completion and comprehension probabilities are specified in `src/simulations.py`. Preserve both reported outcomes, their uncertainty, and the full generated data.
+
+For an actual class or research study, use an independent prototype, voluntary participation, a fixed compensation arrangement that does not depend on purchase, and appropriate institutional review. Do not manipulate live customers or charge participants. The protocol must specify consent, debriefing, missing outcomes, stopping rules, and data protection before recruitment.
+
+---
+
+## Source: 03_Data_and_Code/Grubhub/results/README.md
+
+# Results
+
+`observed_summary.json` and `bag_decomposition.csv` contain the historical fee reconciliation and current bag comparison. Food plus charged fees equals USD 14.97, 50.66, and 52.45 for one, four, and five pilot items, before tax and tip. Moving from four to five items increases food spending by USD 10.49 and reduces fees by USD 8.70, leaving USD 1.79 additional pretax spending.
+
+`service_rates.csv`, `cluster_summary.csv`, and `cluster_sensitivity.csv` describe 29 available fee schedules within the 30-menu convenience sample. `evidence_paragraphs.csv`, `text_cluster_terms.csv`, and `text_retrieval.csv` support close reading of the selected complaint paragraphs.
+
+Every table under `synthetic/` uses generated data or specified model parameters. The simulated experiment estimates a 2.90-percentage-point completion difference, with a 95% interval from −1.86 to 7.66, and a −15.31-point understanding difference, with an interval from −19.48 to −11.15. These are teaching outcomes, not Grubhub treatment effects. Both outcomes and the full synthetic records are retained.
+
+The eight files in `figures/` are editable TikZ. `verification.json` records executed numerical checks. Source hashes and the command in the main README allow an independent offline run.
+
+---
+
+## Source: 06_Lecture_Notes/cases/Grubhub.md
+
+# Grubhub: Fees, Exit, and Consumer Agency
+
+A delivery platform can increase completed orders by changing when customers learn the full price. It can also increase subscription revenue by making cancellation difficult. The managerial question is whether either gain reflects a service that customers value or a choice they would revise under clearer information and easier exit. A conversion model records a completed transaction. A moral assessment asks what reasons justify the process that produced it.
+
+The Grubhub record connects those questions to a concrete interface. A complaint filed in December 2024 alleged that mandatory charges were disclosed late and that subscription cancellation required repeated steps. A stipulated order entered later that month imposed disclosure and cancellation requirements. The defendants neither admitted nor denied the allegations, apart from jurisdictional facts. The historical record therefore supplies allegations, selected supporting materials, and an enforceable order with distinct evidentiary roles [(FTC and Illinois, 2024, paragraphs 47–56 and 78–86; U.S. District Court, 2024, finding 4 and sections I and VI)](https://www.ftc.gov/system/files/ftc_gov/pdf/013_2024-12-31_grubhub_stipulated_order.pdf).
+
+![Historical allegations, court requirements, and current observations answer different questions. A temporal sequence does not identify the effect of the order.](../figures/M09_grubhub_evidence.png)
+
+## The Price a Customer Compares
+
+The complaint reproduces one checkout example with a USD 7.00 food subtotal, a USD 2.49 delivery fee, USD 5.00 in other fees, USD 1.29 tax, and a USD 0.79 tip. The total is USD 16.57. Mandatory delivery-related fees sum to USD 7.49, approximately three times the advertised USD 2.49 delivery fee. The additional USD 5.00 measures a difference between the advertised fee and the full mandatory fee in this example. A welfare-loss calculation would additionally require a relevant alternative, the value of delivery, and the customer's response to complete information [(FTC and Illinois, 2024, Figure 5 and paragraph 47)](https://www.ftc.gov/system/files/ftc_gov/pdf/2024-12-17-GrubhubComplaint.pdf).
+
+![One complaint example decomposes the advertised fee, additional fees, and full payment. Amounts are USD. The payment total does not measure welfare loss.](../figures/M09_grubhub_fees.png)
+
+The timing of information matters because a customer invests effort before reaching the payment decision. Searching for a restaurant, choosing dishes, and coordinating an order can make restarting costly. The complaint describes a reported test that split the delivery charge into delivery and service components while keeping total fees unchanged. It quotes an internal claim of increased conversion, without releasing the underlying assignments, sample, effect estimate, or uncertainty. That claim motivates an experiment on presentation; it supplies no independently reproducible causal magnitude [(FTC and Illinois, 2024, paragraphs 50–56)](https://www.ftc.gov/system/files/ftc_gov/pdf/2024-12-17-GrubhubComplaint.pdf).
+
+An analyst should specify the information available at each decision. A fee seen before restaurant selection can support comparison. The same fee revealed after an order has been assembled arrives after the customer has incurred search costs. A final opportunity to decline the purchase does not erase those costs or establish that the earlier presentation respected informed choice.
+
+## Current Menus and the Observation Unit
+
+The current sample contains the first 30 restaurant listings displayed for delivery to a public library address in Chicago on November 29, 2026, local time. The browser was logged out and used the immediate-delivery setting. Twenty-nine menus displayed fees; one restaurant was closed and remains in the data with missing fees. Platform ranking, one address, and one collection time define a convenience sample. All sample summaries refer to those menus.
+
+Among the 29 available menus, the median displayed delivery fee is USD 1.49, with a range from USD 0.99 to USD 4.00. Twenty-five display a 16% service rate, three display 10%, and one displays 12.5%. Delivery fees and service percentages were visible before constructing a basket. Each available menu also displayed a USD 50 fee-waiver threshold. These observations support an assessment of the current sampled interface and qualify any attempt to carry the historical allegation forward unchanged.
+
+A missing fee for a closed restaurant has a different meaning from a displayed zero fee. Replacing missing values with zero would mechanically lower the sample average. Dropping the closed restaurant without recording it would hide an availability condition. The pipeline retains the 30-menu frame and states the 29-menu denominator for fee summaries.
+
+## A Threshold and an Additional Purchase
+
+Three public bag observations at a separate pilot restaurant use quantities one, four, and five of the same USD 10.49 item. Their food subtotals are USD 10.49, 41.96, and 52.45. Charged delivery and service fees sum to USD 4.48, 8.70, and zero. Final checkout required an account, so taxes, tips, and final checkout totals remain unobserved. The sums below are food plus charged fees before tax and tip.
+
+| Quantity | Food Subtotal | Charged Fees | Food Plus Fees |
+| --- | ---: | ---: | ---: |
+| 1 | 10.49 | 4.48 | 14.97 |
+| 4 | 41.96 | 8.70 | 50.66 |
+| 5 | 52.45 | 0.00 | 52.45 |
+
+The additional pretax expenditure from moving from four to five items is
+
+$$
+\Delta P=\Delta B-\Delta F=10.49-8.70=1.79,
+$$
+
+where $B$ is the food subtotal and $\Delta F$ is the reduction in charged fees, both in USD. The fifth item adds USD 10.49 of food while the waiver saves USD 8.70 in fees. A customer who values the extra food above USD 1.79, after accounting for any additional tax and other consequences, may benefit from the larger basket. A customer who buys unwanted food merely to reach the threshold may have a different experience. The bag records establish the budget comparison; customer valuation and behavior require further evidence.
+
+![Three actual pilot bags, before tax and tip. Moving from four to five items raises the food subtotal by USD 10.49 and the food-plus-fees amount by USD 1.79.](../figures/M09_grubhub_bags.png)
+
+The smallest bag also demonstrates why posted percentages should be checked against displayed amounts. Sixteen percent of USD 10.49 is approximately USD 1.68, while the bag displayed a USD 2.49 service charge. The exact minimum-charge rule was not established. Above the threshold, the interface displayed a crossed-out USD 8.39 service charge despite a menu header describing a USD 8 cap. Charged service fees were zero in that observation. Preserve the header, crossed-out amount, and charged amount as separate fields; a cleaning rule that forces them to agree would erase useful information.
+
+## Regression and Segmentation
+
+A descriptive regression relates the delivery fee to the service percentage across the 29 available menus. Its slope is approximately −0.186 USD per percentage point. Restaurants with higher displayed service percentages tend to display lower delivery charges in this selected sample. Changing a service rate is a different intervention: restaurant contracts, delivery conditions, and selection may determine both components. The coefficient does not estimate how a restaurant's total price would respond to a policy change.
+
+Clustering groups the same menus using standardized delivery fees and service percentages. Standardization gives each dimension equal variance in the distance calculation. The cap is omitted because it is exactly proportional to the service percentage in this snapshot; including both would count the same variation twice. Three clusters contain 3, 15, and 11 menus. The code also reports two- and four-cluster alternatives so that the grouping can be assessed against a reasonable change in resolution.
+
+![Three clusters of 29 available menu fee schedules. Repeated fee profiles overlap. Clusters summarize displayed charges and do not identify customer types or harm.](../figures/M09_grubhub_clusters.png)
+
+A price cluster can guide comparison or further collection. It supplies no evidence that a particular customer paid the displayed amount, misunderstood it, or experienced harm. The commercially convenient act of naming a cluster should not turn an observed fee profile into a psychological diagnosis.
+
+## Text as Institutional Evidence
+
+Fourteen complaint paragraphs were selected for their discussion of fee disclosure, membership representation, and exit friction. TF–IDF retrieval identifies passages related to fees or cancellation, and k-means groups their language. Explicit teaching annotations provide a comparison. The unit is a paragraph selected by the instructor from a document assembled by plaintiffs. Corpus frequencies describe that selection process; they do not measure the prevalence of misleading transactions.
+
+Close reading supplies the institutional mechanism that a word count can miss. A repeated cancellation button may represent an offer, a confirmation, or an unresolved exit request. The complaint describes three cancellation-button clicks within a six-click flow and contrasts this with one- or two-click enrollment. A present-day conclusion would require observing the present-day process. The current public collection contains no subscribed account and therefore does not measure current cancellation friction [(FTC and Illinois, 2024, paragraphs 79–85)](https://www.ftc.gov/system/files/ftc_gov/pdf/2024-12-17-GrubhubComplaint.pdf).
+
+The source is itself an institutional artifact. Plaintiffs select incidents and passages to support pleaded claims; a platform selects fields to support transactions; an analyst selects outcomes to evaluate a design. Trace those choices before treating a table as a complete account of the consumer's experience. An independent coder, a contrary passage, or a consumer interview can reveal a consequential omission that an internally consistent classification leaves untouched.
+
+## A Randomized Comparison of Disclosure
+
+An independent interface experiment can hold the restaurant, order, and final price fixed while randomizing early or delayed disclosure. The estimand is the average effect of assignment on an outcome measured for every assigned participant. Completion and understanding answer different questions. Conditioning on completed purchases changes the population after treatment and can introduce selection through budgets, urgency, or willingness to tolerate the interface.
+
+![Purchase completion is affected by disclosure timing and prior needs. Restricting attention to purchasers can create selection even under randomized assignment.](../figures/M09_grubhub_selection.png)
+
+The synthetic example generates 1,600 participants, records budget and urgency before assignment, and balances disclosure timing within urgency strata. Completion probabilities increase with urgency, budget, and delayed disclosure. Understanding probabilities decrease with urgency and delayed disclosure. These probabilities are specified teaching assumptions. Each participant supplies both outcomes, including those who decline to purchase.
+
+The estimated delayed-minus-early completion effect is 2.90 percentage points, with a 95% interval from −1.86 to 7.66. The understanding effect is −15.31 points, with an interval from −19.48 to −11.15. The completion comparison is imprecise and cannot establish an economically negligible effect. The understanding comparison reveals a different consequence under the simulation's assumptions. Both outcomes belong in the evaluation.
+
+![Synthetic experiment with 1,600 participants. Points are stratified differences in means; bars are 95% normal intervals. Completion and understanding have different interpretations.](../figures/M09_grubhub_experiment.png)
+
+Prospective planning asks how many observations are needed to distinguish a meaningful effect from sampling variation. Using a conservative binary-outcome variance, a two-sided 5% test and 80% power for a five-percentage-point difference require approximately 1,570 participants per arm before attrition. The supplied simulation is smaller. A sample size chosen for convenience should not be converted into a claim that an unresolved difference is harmless.
+
+## Prediction, Choice, and Retained Revenue
+
+A logistic model predicts synthetic completion using budget, urgency, and assigned interface. Preprocessing is fitted on 1,120 training participants and evaluated on 480 held-out participants. The Brier score is 0.227, compared with 0.237 for a constant prediction based on the training completion rate. Improved prediction can help anticipate transactions while leaving the purpose of increasing them unresolved. Understanding, successful exit, and unwanted spending are different outcomes.
+
+A conjoint-style illustration specifies utility for total price, delivery time, early disclosure, and easy exit. The coefficients are supplied preferences, and the resulting choice shares are conditional calculations. In a real conjoint design, ask whether respondents understand the fee structure, whether the outside option is credible, and whether the task makes future cancellation burdens visible. A well-fitted choice model inherits the alternatives and attributes the researcher decided to present.
+
+Retention presents a further problem. Suppose a synthetic subscriber requests exit with probability 0.15 each month, a fraction of requests fail, and half of previously trapped subscribers leave in the following month. Monthly margin is USD 4, unwanted subscription charges are USD 9.99, and the discount rate is 1% per month over twelve months. Increasing the initial failure probability from zero to 20% raises expected firm margin from USD 18.57 to 19.82 per initial subscriber. It also creates USD 3.14 in discounted unwanted charges. The difference follows from the specified transition process; it is not an estimate of Grubhub's retention or harm.
+
+![Synthetic retention model per initial subscriber over twelve months. Higher failure of requested exit raises firm margin and unwanted charges under the stated transition process.](../figures/M09_grubhub_retention.png)
+
+The economic question concerns the source of retained revenue. Continued payment can arise from valued service, a deliberate change of mind, forgetfulness, or an unsuccessful request to stop. A database that records only active subscriptions combines those states. Predictive accuracy within that database cannot supply the missing distinction.
+
+## Adaptive Allocation and the Objective
+
+The adaptive illustration considers two synthetic interfaces with completion probabilities 0.50 and 0.57 and understanding probabilities 0.85 and 0.65. A conversion policy explores randomly 10% of the time and otherwise favors the interface with the higher estimated completion rate. In the fixed-seed run, 941 of 1,000 assignments receive delayed disclosure. Expected completion is 56.59%, and expected understanding is 66.18% under the supplied probabilities.
+
+A second policy restricts eligibility to interfaces whose supplied understanding probability reaches 0.80. It assigns everyone to early disclosure, with expected completion 50% and understanding 85%. The threshold is an illustrative policy choice, and the understanding probabilities are assumed known. An actual policy would need separately measured comprehension and uncertainty before claiming that a threshold protects consumers. The comparison makes the governing objective explicit: optimization can magnify the consequences of an inadequately defended goal.
+
+## Maxims, Objections, and Feasible Alternatives
+
+Consider a maxim permitting a firm to defer a mandatory charge until after customers have invested effort whenever doing so increases conversion. The factual premise concerns information timing and its consequences. The normative premise concerns the authority customers should have to compare alternatives and act on their reasons. Treating their predictable reluctance to restart as an opportunity to extract agreement can conflict with respect for persons as ends, particularly when the practice depends on their incomplete understanding [(Kant, 1785, 4:429)](https://www.earlymoderntexts.com/assets/pdfs/kant1785.pdf).
+
+A Scanlonian assessment compares the strongest individual objections to alternative principles. A person with little money or time can object to a rule that makes an avoidable informational burden a condition of shopping. A subscriber can object to an unresolved request to stop paying. A delivery worker, restaurant owner, or other person dependent on the service may object to a rule that prevents recovery of necessary costs. Those considerations favor examining an available alternative: disclose mandatory fees early, explain their purpose, and provide an accessible exit. The firm's conversion gain alone does not answer the consumer's objection [(Scanlon, 1998, chapter 5)](https://www.hup.harvard.edu/books/9780674004238).
+
+![A moral argument connects an empirical premise, a normative premise, an individual objection, and a feasible alternative. The judgment remains responsive to evidence about the practice.](../figures/M09_grubhub_reasons.png)
+
+The current menu observations matter to this argument. Early disclosure directly addresses part of the informational objection. A genuine fee waiver can benefit a customer who already intends to purchase a qualifying basket. Neither observation establishes every customer's understanding, but both change the empirical premise. Critical analysis earns its conclusion by responding to relevant evidence, including evidence favorable to the firm.
+
+The resulting judgment uses “ought” with an explicit reason: a platform ought to disclose mandatory costs at a stage that supports comparison and honor a customer's request to leave, because avoidable search and exit burdens require a justification to the people who bear them. Fee levels, the cost of service, and the particular interface remain subjects for evidence. Moral scrutiny can motivate proportionate investigation before a national harm total is estimated.
+
+## Legal Requirements and a Classroom Decision
+
+The December 31, 2024 order requires disclosure of additional mandatory fees on pages referencing the specific cost of delivery from a restaurant, subject to stated exclusions for government charges and optional tips. It also requires disclosure when selected items are displayed and a cancellation mechanism at least as easy to find and use as enrollment. Those are obligations imposed in this case. A separate April 16, 2026 advance notice solicited comments on food-delivery fees; that notice itself created no final rule [(U.S. District Court, 2024, sections I and VI; FTC, 2026)](https://www.federalregister.gov/documents/2026/04/16/2026-07473/rule-on-unfair-or-deceptive-fees-in-online-food-delivery-services).
+
+Compare three proposed actions: retain the current design while collecting better evidence, require clearer information and easier exit, or restrict a pricing practice more broadly. Identify the personal burden each action addresses, the evidence supporting its premise, and the evidence that could change the judgment. Distinguish the legal requirement from the independently defended moral reason. The [class activity](../../07_Labs/Grubhub/README.md) supplies the historical amount, current bag comparison, and competing stakeholder arguments.
+
+## Replicable Python
+
+Run `python src/run.py` from [the case directory](../../03_Data_and_Code/Grubhub/README.md) after installing the pinned requirements. The programs load the frozen sources, retain unavailable fields, reproduce the observed calculations, generate explicitly synthetic examples, and independently check the reported results. Complete programs follow.
+
+<!-- PYTHON_PIPELINE_START -->
+
+### Paths and Currency
+
+Python source: [common.py](../../03_Data_and_Code/Grubhub/src/common.py)
+
+```python
+"""Paths, exact currency, and portable output for the Grubhub case."""
+import json
+from decimal import Decimal, ROUND_HALF_UP
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parents[1]
+DATA = HERE / 'data'
+
+
+def money(value):
+    return Decimal(str(value)).quantize(Decimal('0.01'), rounding=ROUND_HALF_UP)
+
+
+def read_json(path):
+    return json.loads(path.read_text())
+
+
+def write_json(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(value, indent=2, allow_nan=False) + '\n')
+
+
+def write_csv(frame, path):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    frame.to_csv(path, index=False, float_format='%.8f', lineterminator='\n')
+```
+
+### Observed Fees and Bags
+
+Python source: [observed.py](../../03_Data_and_Code/Grubhub/src/observed.py)
+
+```python
+"""Describe a frozen convenience sample and reconcile three observed bags."""
+import numpy as np
+import pandas as pd
+from sklearn.cluster import KMeans
+from sklearn.metrics import silhouette_score
+from sklearn.preprocessing import StandardScaler
+from common import DATA, money, read_json, write_csv, write_json
+
+
+def main(out):
+    menus = pd.DataFrame(read_json(DATA/'observed/menu_snapshot.json')['records'])
+    menus['local_date'] = pd.to_datetime(menus.observed_at, utc=True).dt.tz_convert(
+        'America/Chicago').dt.date.astype(str)
+    assert menus.restaurant_id.is_unique
+    assert len(menus) == 30
+    assert menus.loc[menus.status.eq('closed'), 'delivery_fee'].isna().all()
+    available = menus.loc[menus.status.eq('fees_displayed')].copy()
+    summary = dict(sampled_menus=len(menus), displayed_fees=len(available),
+        closed_menus=int(menus.status.eq('closed').sum()),
+        delivery_min=float(available.delivery_fee.min()),
+        delivery_median=float(available.delivery_fee.median()),
+        delivery_max=float(available.delivery_fee.max()))
+    write_csv(menus, out/'data/menus.csv')
+    counts = available.groupby('service_rate_percent').size().reset_index(name='menus')
+    counts['denominator'] = len(available)
+    write_csv(counts, out/'service_rates.csv')
+
+    # Descriptive OLS: fee differences across selected menus, without causal SEs.
+    x = np.column_stack([np.ones(len(available)), available.service_rate_percent])
+    beta = np.linalg.lstsq(x, available.delivery_fee, rcond=None)[0]
+    summary['ols_delivery_on_service_rate'] = dict(intercept=float(beta[0]),
+        usd_per_percentage_point=float(beta[1]), n=len(available),
+        interpretation='Descriptive association within the selected menus')
+
+    # Standardize two distinct dimensions. The cap is collinear with the rate.
+    z = StandardScaler().fit_transform(available[['delivery_fee', 'service_rate_percent']])
+    evaluations = []
+    for k in (2, 3, 4):
+        fitted = KMeans(n_clusters=k, n_init=20, random_state=534).fit(z)
+        evaluations.append(dict(k=k, silhouette=silhouette_score(z, fitted.labels_)))
+    write_csv(pd.DataFrame(evaluations), out/'cluster_sensitivity.csv')
+    labels = KMeans(n_clusters=3, n_init=20, random_state=534).fit_predict(z)
+    available['cluster_raw'] = labels
+    centers = available.groupby('cluster_raw')[['service_rate_percent', 'delivery_fee']].mean()
+    mapping = {label: i+1 for i, label in enumerate(centers.sort_values(
+        ['service_rate_percent', 'delivery_fee']).index)}
+    available['cluster'] = available.cluster_raw.map(mapping)
+    write_csv(available.drop(columns='cluster_raw'), out/'menu_clusters.csv')
+    write_csv(available.groupby('cluster').agg(menus=('name', 'size'),
+        delivery_mean=('delivery_fee', 'mean'), service_rate_mean=('service_rate_percent', 'mean'))
+        .reset_index(), out/'cluster_summary.csv')
+
+    bags = pd.DataFrame(read_json(DATA/'observed/bag_snapshot.json')['records'])
+    totals = []
+    for r in bags.itertuples():
+        assert money(r.subtotal) == money(10.49)*r.quantity
+        totals.append(float(money(r.subtotal)+money(r.delivery_fee)+money(r.service_fee)))
+    bags['computed_pretax_pretip_amount'] = totals
+    bags['mandatory_fees'] = bags.delivery_fee + bags.service_fee
+    write_csv(bags, out/'bag_decomposition.csv')
+    low, high = bags.loc[bags.quantity.eq(4)].iloc[0], bags.loc[bags.quantity.eq(5)].iloc[0]
+    summary['threshold_comparison'] = dict(additional_food_usd=float(money(high.subtotal-low.subtotal)),
+        fee_reduction_usd=float(money(low.mandatory_fees-high.mandatory_fees)),
+        additional_pretax_pretip_usd=float(money(high.computed_pretax_pretip_amount-
+            low.computed_pretax_pretip_amount)))
+    historical = read_json(DATA/'transcribed/palenque_example.json')
+    components = historical['amounts_usd']
+    total = sum(money(v) for v in components.values())
+    assert total == money('16.57')
+    summary['historical_example'] = dict(total=float(total),
+        mandatory_fees=float(money(components['delivery_fee'])+money(components['other_fees'])),
+        extra_fee_usd=components['other_fees'], status=historical['evidence_status'])
+    write_json(out/'observed_summary.json', summary)
+```
+
+### Text Retrieval and Codes
+
+Python source: [evidence.py](../../03_Data_and_Code/Grubhub/src/evidence.py)
+
+```python
+"""Retrieve selected complaint paragraphs and compare text clusters with teaching codes."""
+import re
+import numpy as np
+import pandas as pd
+from sklearn.cluster import KMeans
+from sklearn.feature_extraction.text import TfidfVectorizer
+from common import DATA, read_json, write_csv
+
+
+def main(out):
+    lines = read_json(DATA/'raw/FTC_Illinois_Complaint_2024_extracted.json')['lines']
+    paragraphs, current = {}, None
+    for line in lines:
+        text = line['text'].strip()
+        if text.startswith('Case: 1:24-cv-12923'):
+            continue
+        if re.match(r'^(?:[A-Z]|[IVX]{1,4})\.\s+', text):
+            current = None
+            continue
+        match = re.match(r'^(\d{1,3})\.\s+(.+)', text)
+        if match:
+            current = int(match[1])
+            paragraphs[current] = dict(page=line['page'], lines=[text])
+        elif current is not None:
+            paragraphs[current]['lines'].append(text)
+    units = read_json(DATA/'transcribed/evidence_units.json')
+    rows = []
+    for item in units:
+        p = paragraphs[item['paragraph']]
+        text = ' '.join(p['lines'])
+        # Figure OCR is excluded after its caption; retain the preceding paragraph.
+        text = re.split(r'Figure \d+\.', text)[0].strip()
+        assert len(text) > 40
+        rows.append(dict(**item, page=p['page'], text=text))
+    frame = pd.DataFrame(rows)
+    vectorizer = TfidfVectorizer(stop_words='english', ngram_range=(1, 2), min_df=1)
+    matrix = vectorizer.fit_transform(frame.text)
+    model = KMeans(n_clusters=3, random_state=534, n_init=20).fit(matrix)
+    frame['text_cluster'] = model.labels_ + 1
+    write_csv(frame, out/'evidence_paragraphs.csv')
+    words = vectorizer.get_feature_names_out()
+    terms = [dict(cluster=i+1, terms='; '.join(words[np.argsort(center)[-8:][::-1]]))
+        for i, center in enumerate(model.cluster_centers_)]
+    write_csv(pd.DataFrame(terms), out/'text_cluster_terms.csv')
+    write_csv(pd.crosstab(frame.theme, frame.text_cluster).reset_index(), out/'text_cluster_codes.csv')
+    # Search is a candidate-retrieval step; the cited paragraphs require close reading.
+    query = vectorizer.transform(['fee disclosure service delivery price', 'cancel membership retention'])
+    scores = matrix @ query.T
+    for i, label in enumerate(['fee_query', 'exit_query']):
+        frame[label] = scores.toarray()[:, i]
+    write_csv(frame[['paragraph', 'page', 'theme', 'fee_query', 'exit_query']], out/'text_retrieval.csv')
+```
+
+### Synthetic Experiments and Decisions
+
+Python source: [simulations.py](../../03_Data_and_Code/Grubhub/src/simulations.py)
+
+```python
+"""Synthetic experiments, prediction, choice, CLV, and adaptive allocation.
+
+Every row generated here is simulated. No parameter estimates Grubhub behavior.
+"""
+import numpy as np
+import pandas as pd
+from scipy.special import expit
+from scipy.stats import norm
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import brier_score_loss, roc_auc_score
+from sklearn.model_selection import train_test_split
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+from common import write_csv, write_json
+
+
+def main(out):
+    rng = np.random.default_rng(534)
+    n = 1600
+    urgency = rng.integers(0, 2, n)
+    budget = rng.uniform(15, 50, n)
+    delayed = np.zeros(n, dtype=int)
+    # Equal allocation within urgency strata, up to one participant when odd.
+    for group in (0, 1):
+        indices = np.flatnonzero(urgency == group)
+        rng.shuffle(indices)
+        delayed[indices[:len(indices)//2]] = 1
+    p_complete = expit(-0.2 + .7*urgency + .3*delayed + .025*(budget-30))
+    p_understand = expit(1.8 - .9*delayed - .5*urgency)
+    complete = rng.binomial(1, p_complete)
+    understand = rng.binomial(1, p_understand)
+    frame = pd.DataFrame(dict(participant=np.arange(n), urgency=urgency,
+        budget_usd=budget, delayed=delayed, completed=complete, understood_total=understand))
+    frame['synthetic'] = True
+    write_csv(frame, out/'synthetic/experiment.csv')
+    estimates = []
+    for outcome in ['completed', 'understood_total']:
+        strata = []
+        for group in (0, 1):
+            block = frame.loc[frame.urgency.eq(group)]
+            a = block.loc[block.delayed.eq(1), outcome]
+            b = block.loc[block.delayed.eq(0), outcome]
+            weight = len(block)/n
+            strata.append((weight*(a.mean()-b.mean()),
+                           weight**2*(a.var(ddof=1)/len(a)+b.var(ddof=1)/len(b))))
+        effect = sum(s[0] for s in strata)
+        se = np.sqrt(sum(s[1] for s in strata))
+        estimates.append(dict(outcome=outcome, effect_pp=100*effect, se_pp=100*se,
+            lower_pp=100*(effect-1.96*se), upper_pp=100*(effect+1.96*se),
+            n_assigned=n, synthetic=True))
+    write_csv(pd.DataFrame(estimates), out/'synthetic/experiment_effects.csv')
+    # Prospective normal-approximation planning, not power inferred from a p-value.
+    n_arm = int(np.ceil(2*.5*.5*(norm.ppf(.975)+norm.ppf(.8))**2/.05**2))
+    write_json(out/'synthetic/power_plan.json', dict(effect_pp=5, alpha=.05,
+        target_power=.8, conservative_baseline=.5, participants_per_arm=n_arm,
+        total=2*n_arm, attrition_allowance=0, approximation='Two independent binary proportions'))
+
+    train, test = train_test_split(frame, test_size=.3, random_state=534,
+        stratify=frame.delayed)
+    features = ['urgency', 'budget_usd', 'delayed']
+    model = make_pipeline(StandardScaler(), LogisticRegression(max_iter=1000))
+    model.fit(train[features], train.completed)
+    predicted = model.predict_proba(test[features])[:, 1]
+    baseline = np.full(len(test), train.completed.mean())
+    write_json(out/'synthetic/prediction.json', dict(train_n=len(train), test_n=len(test),
+        auc=float(roc_auc_score(test.completed, predicted)),
+        brier=float(brier_score_loss(test.completed, predicted)),
+        baseline_brier=float(brier_score_loss(test.completed, baseline)),
+        features=features, synthetic=True))
+
+    # A conjoint-style utility illustration; coefficients are specified, not estimated.
+    profiles = pd.DataFrame([
+        dict(profile='Transparent standard', total_usd=25, minutes=40, early=1, easy_exit=1),
+        dict(profile='Transparent fast', total_usd=29, minutes=25, early=1, easy_exit=1),
+        dict(profile='Late disclosure', total_usd=25, minutes=40, early=0, easy_exit=0)])
+    profiles['utility'] = -.15*profiles.total_usd-.03*profiles.minutes+.8*profiles.early+.6*profiles.easy_exit
+    shares = np.exp(profiles.utility-profiles.utility.max())
+    profiles['hypothetical_choice_share'] = shares/shares.sum()
+    write_csv(profiles, out/'synthetic/choice_profiles.csv')
+
+    # Separate intentional continuation from failed exit in a finite monthly horizon.
+    rows = []
+    for monthly_failed_exit in (0, .05, .10, .20):
+        willing, trapped, margin_pv, unwanted_pv = 1., 0., 0., 0.
+        for month in range(1, 13):
+            request_exit = willing*.15
+            willing *= .85
+            trapped = trapped*.5 + request_exit*monthly_failed_exit
+            discount = 1.01**month
+            margin_pv += 4*(willing+trapped)/discount
+            unwanted_pv += 9.99*trapped/discount
+        rows.append(dict(failed_exit_probability=monthly_failed_exit,
+            firm_margin_pv_usd=margin_pv, unwanted_charges_pv_usd=unwanted_pv,
+            horizon_months=12, synthetic=True))
+    write_csv(pd.DataFrame(rows), out/'synthetic/retention.csv')
+
+    # Adaptive policies allocate a synthetic cohort using known scenario means.
+    # Policy evaluation uses a fresh stream, separate from estimation above.
+    allocation = []
+    true_completion = np.array([.50, .57])
+    true_understanding = np.array([.85, .65])
+    for policy in ('conversion_only', 'comprehension_constraint'):
+        successes, trials = np.ones(2), np.full(2, 2.)
+        counts, informed = np.zeros(2, dtype=int), 0
+        policy_rng = np.random.default_rng(834)
+        for t in range(1000):
+            eligible = np.array([0, 1]) if policy == 'conversion_only' else np.array([0])
+            # The constraint uses imposed known comprehension means >= .80.
+            if policy_rng.random() < .1:
+                arm = policy_rng.choice(eligible)
+            else:
+                arm = eligible[np.argmax((successes/trials)[eligible])]
+            purchase = policy_rng.binomial(1, true_completion[arm])
+            informed += policy_rng.binomial(1, true_understanding[arm])
+            successes[arm] += purchase; trials[arm] += 1; counts[arm] += 1
+        allocation.append(dict(policy=policy, delayed_assignments=int(counts[1]),
+            participants=1000, understood_total=informed,
+            expected_completion=float(counts@true_completion/1000),
+            expected_understanding=float(counts@true_understanding/1000), synthetic=True))
+    write_csv(pd.DataFrame(allocation), out/'synthetic/adaptive_allocation.csv')
+```
+
+### Editable Figures
+
+Python source: [figures.py](../../03_Data_and_Code/Grubhub/src/figures.py)
+
+```python
+"""Write editable Illinois-color TikZ from checked aggregates and conceptual diagrams."""
+import pandas as pd
+from common import read_json
+
+
+def main(out):
+    target = out/'figures'
+    target.mkdir(parents=True, exist_ok=True)
+
+    def save(name, text):
+        (target/('M09_grubhub_'+name+'.tex')).write_text(text.strip()+'\n')
+
+    save('evidence', r'''
+\begin{tikzpicture}
+\node[box,text width=3.1cm] (a) at (0,0) {\textbf{2024 Complaint}\\Historical allegations\\and selected records};
+\node[box,text width=3.1cm] (b) at (4.5,0) {\textbf{2024 Court Order}\\Disclosure and\\cancellation obligations};
+\node[box,text width=3.1cm] (c) at (9,0) {\textbf{2026 Snapshot}\\Current menu and\\bag observations};
+\node[orangebox,text width=3.1cm] (d) at (0,-2.7) {What conduct\\was alleged?};
+\node[orangebox,text width=3.1cm] (e) at (4.5,-2.7) {What conduct\\was required?};
+\node[orangebox,text width=3.1cm] (f) at (9,-2.7) {What was visible\\at one place and time?};
+\draw[edge] (a)--(d);\draw[edge] (b)--(e);\draw[edge] (c)--(f);
+\node[align=center,text width=12cm] at (4.5,-4.5) {A temporal sequence alone does not identify the effect of the order.\\Synthetic experiments answer questions under specified assumptions.};
+\end{tikzpicture}''')
+    save('fees', r'''
+\begin{tikzpicture}
+\node[box,text width=3cm] (a) at (0,0) {\textbf{Advertised Fee}\\USD 2.49};
+\node[orangebox,text width=3cm] (b) at (4.4,0) {\textbf{Additional Fees}\\USD 5.00};
+\node[box,text width=3cm] (c) at (8.8,0) {\textbf{Mandatory Fees}\\USD 7.49};
+\node at (2.2,0) {$+$};\node at (6.6,0) {$=$};
+\node[box,text width=11.6cm] at (4.4,-2.2) {Food 7.00 + mandatory fees 7.49 + tax 1.29 + tip 0.79 = USD 16.57};
+\node[text width=11.6cm,align=center] at (4.4,-3.9) {One historical example in the complaint, Figure 5 and paragraph 47.\\The full payment is not a measure of welfare loss.};
+\end{tikzpicture}''')
+    bag = pd.read_csv(out/'bag_decomposition.csv')
+    coords = ' '.join(f'({r.quantity},{r.computed_pretax_pretip_amount:.2f})' for r in bag.itertuples())
+    food = ' '.join(f'({r.quantity},{r.subtotal:.2f})' for r in bag.itertuples())
+    save('bags', r'''
+\begin{tikzpicture}\begin{axis}[width=12cm,height=7cm,xlabel={Quantity of Vegetable Egg Roll},
+ylabel={USD, before tax and tip},xmin=.5,xmax=5.5,ymin=0,ymax=62,xtick={1,4,5},legend pos=north west]
+\addplot[only marks,mark=*,mark size=3pt,IlliniBlue] coordinates {'''+coords+r'''};
+\addlegendentry{Food + charged fees}
+\addplot[only marks,mark=square*,mark size=2.5pt,IlliniOrange] coordinates {'''+food+r'''};
+\addlegendentry{Food subtotal}
+\node[align=center,font=\footnotesize] at (axis cs:3.9,31) {Four to five units:\\USD 1.79 extra\\before tax and tip};
+\end{axis}\end{tikzpicture}''')
+    clusters = pd.read_csv(out/'menu_clusters.csv')
+    plots = []
+    for k, color, marker in [(1,'IlliniOrange','triangle*'),(2,'IlliniBlue','*'),(3,'Patina','square*')]:
+        z = clusters[clusters.cluster.eq(k)]
+        points = ' '.join(f'({r.service_rate_percent},{r.delivery_fee})' for r in z.itertuples())
+        plots.append(r'\addplot[only marks,mark='+marker+',mark size=3pt,'+color+r'] coordinates {'+points+r'};\addlegendentry{Cluster '+str(k)+'}')
+    save('clusters', r'''
+\begin{tikzpicture}\begin{axis}[width=12cm,height=7cm,xlabel={Posted service fee (\%)},ylabel={Posted delivery fee (USD)},
+xmin=9,xmax=17,ymin=0,ymax=4.6,xtick={10,12.5,16},legend pos=north west]
+'''+ '\n'.join(plots)+r'''
+\node[font=\footnotesize,align=center] at (axis cs:13,3.8) {29 menus; overlapping points\\represent identical fee profiles};
+\end{axis}\end{tikzpicture}''')
+    save('selection', r'''
+\begin{tikzpicture}
+\node[box,text width=3.1cm] (a) at (0,0) {Randomized\\disclosure timing};
+\node[orangebox,text width=3.1cm] (c) at (4.5,0) {Completed\\purchase};
+\node[box,text width=3.1cm] (u) at (9,0) {Prior budget\\and urgency};
+\node[box,text width=3.1cm] (y) at (4.5,-2.8) {Understanding\\of total cost};
+\draw[edge] (a)--(c);\draw[edge] (u)--(c);
+\draw[edge] (a)--(y);\draw[edge] (u)--(y);
+\node[text width=12cm,align=center] at (4.5,-4.7) {Conditioning on completion can associate assignment with prior needs.\\Assess every assigned participant, including people who decline to buy.};
+\end{tikzpicture}''')
+    effects = pd.read_csv(out/'synthetic/experiment_effects.csv')
+    points = ' '.join(f'({i+1},{r.effect_pp:.4f}) +- (0,{1.96*r.se_pp:.4f})'
+        for i,r in enumerate(effects.itertuples()))
+    save('experiment', r'''
+\begin{tikzpicture}\begin{axis}[width=12cm,height=7cm,ylabel={Delayed minus early disclosure (pp)},
+xmin=.5,xmax=2.5,xtick={1,2},xticklabels={Completion,Cost understanding},ymin=-30,ymax=20]
+\addplot[IlliniBlue,dashed] coordinates {(.5,0)(2.5,0)};
+\addplot[only marks,mark=*,mark size=3pt,IlliniOrange,error bars/.cd,y dir=both,y explicit] coordinates {'''+points+r'''};
+\node[font=\footnotesize,align=center] at (axis cs:1.5,15) {Synthetic experiment: 1,600 participants\\95\% normal intervals; all assigned participants};
+\end{axis}\end{tikzpicture}''')
+    clv = pd.read_csv(out/'synthetic/retention.csv')
+    lines = []
+    for column, color, marker, name in [('firm_margin_pv_usd','IlliniBlue','*','Firm margin'),
+        ('unwanted_charges_pv_usd','IlliniOrange','square*','Unwanted charges')]:
+        coords = ' '.join(f'({100*r.failed_exit_probability},{getattr(r,column):.4f})' for r in clv.itertuples())
+        lines.append(r'\addplot['+color+',mark='+marker+r'] coordinates {'+coords+r'};\addlegendentry{'+name+'}')
+    save('retention', r'''
+\begin{tikzpicture}\begin{axis}[width=12cm,height=7cm,xlabel={Initial exit failure among cancellation requests (\%)},
+ylabel={12-month present value (USD)},xmin=0,xmax=20,ymin=0,ymax=25,legend pos=north west]
+'''+ '\n'.join(lines)+r'''
+\node[font=\footnotesize,align=center] at (axis cs:11,12) {Synthetic cohort per initial subscriber\\1\% monthly discount rate};
+\end{axis}\end{tikzpicture}''')
+    save('reasons', r'''
+\begin{tikzpicture}
+\node[box,text width=5cm] (a) at (0,0) {\textbf{Empirical Premise}\\A mandatory cost is disclosed after the customer has invested in searching.};
+\node[box,text width=5cm] (b) at (6.4,0) {\textbf{Normative Premise}\\Customers have reasons to compare costs and to leave without avoidable obstruction.};
+\node[orangebox,text width=5cm] (c) at (0,-2.8) {\textbf{Individual Objection}\\Lost time or unwanted payment burdens a person with limited resources.};
+\node[box,text width=5cm] (d) at (6.4,-2.8) {\textbf{Feasible Reply}\\Explain delivery costs; disclose mandatory fees early; preserve easy exit.};
+\node[orangebox,text width=11.4cm] (e) at (3.2,-5.4) {\textbf{Conditional Judgment}\\A conversion gain alone does not justify a principle of obstructing informed choice.};
+\draw[edge] (a)--(c);\draw[edge] (b)--(d);\draw[accent] (c)--(e);\draw[edge] (d)--(e);
+\end{tikzpicture}''')
+```
+
+### Independent Checks
+
+Python source: [verify.py](../../03_Data_and_Code/Grubhub/src/verify.py)
+
+```python
+"""Independent source, denominator, monetary, and simulation checks."""
+import hashlib
+import json
+from pathlib import Path
+import numpy as np
+import pandas as pd
+from common import HERE, DATA, money, read_json, write_json
+
+
+def main(out):
+    checks = []
+    manifest = read_json(HERE/'source_manifest.json')
+    for entry in manifest['files']:
+        path = HERE/entry['path']
+        assert hashlib.sha256(path.read_bytes()).hexdigest() == entry['sha256'], path
+    checks.append('All frozen inputs match SHA-256 manifest')
+    menu = read_json(DATA/'observed/menu_snapshot.json')['records']
+    assert len(menu) == 30 and len({r['restaurant_id'] for r in menu}) == 30
+    assert sum(r['status']=='fees_displayed' for r in menu) == 29
+    assert sum(r['status']=='closed' for r in menu) == 1
+    counts = pd.read_csv(out/'service_rates.csv')
+    assert counts.menus.sum() == 29 and counts.denominator.eq(29).all()
+    checks.append('30 sampled menus, 29 observed fee schedules, one closed menu retained')
+    bag = pd.read_csv(out/'bag_decomposition.csv')
+    assert np.allclose(bag.computed_pretax_pretip_amount, [14.97, 50.66, 52.45])
+    assert bag[['tax','tip','checkout_total']].isna().all().all()
+    assert money('52.45')-money('50.66') == money('1.79')
+    assert money('7')+money('2.49')+money('5')+money('1.29')+money('.79') == money('16.57')
+    checks.append('Historical and current monetary sums reconcile; unknown checkout fields remain missing')
+    units = pd.read_csv(out/'evidence_paragraphs.csv')
+    assert len(units)==14 and units.paragraph.is_unique
+    assert '7.49' in units.loc[units.paragraph.eq(47),'text'].iloc[0]
+    assert 'six-click' in units.loc[units.paragraph.eq(85),'text'].iloc[0]
+    checks.append('Selected historical paragraphs retain numerical and process anchors')
+    trial = pd.read_csv(out/'synthetic/experiment.csv')
+    effects = pd.read_csv(out/'synthetic/experiment_effects.csv')
+    for r in effects.itertuples():
+        independent = 0.
+        for _, block in trial.groupby('urgency'):
+            a = block.loc[block.delayed.eq(1),r.outcome]
+            b = block.loc[block.delayed.eq(0),r.outcome]
+            independent += len(block)/len(trial)*(a.sum()/len(a)-b.sum()/len(b))
+        assert abs(100*independent-r.effect_pp) < 1e-6
+    assert trial.participant.is_unique and trial.synthetic.all()
+    assert effects.n_assigned.eq(1600).all()
+    choice = pd.read_csv(out/'synthetic/choice_profiles.csv')
+    assert abs(choice.hypothetical_choice_share.sum()-1) < 1e-7
+    clv = pd.read_csv(out/'synthetic/retention.csv')
+    assert clv.unwanted_charges_pv_usd.iloc[0] == 0
+    assert clv.firm_margin_pv_usd.is_monotonic_increasing
+    checks.append('All-participant synthetic effects, choice probabilities, and retention boundary checked')
+    assert len(list((out/'figures').glob('*.tex'))) == 8
+    checks.append('Eight editable TikZ figures generated from tables or explicit conceptual relationships')
+    write_json(out/'verification.json', dict(status='passed', checks=checks,
+        scope='Offline numerical reproduction; current menus are a single convenience snapshot.'))
+
+
+if __name__ == '__main__':
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--output', type=Path, default=HERE/'results')
+    main(parser.parse_args().output.resolve())
+```
+
+### Complete Run
+
+Python source: [run.py](../../03_Data_and_Code/Grubhub/src/run.py)
+
+```python
+"""Run the offline case, keeping frozen inputs separate from generated results."""
+import argparse
+from pathlib import Path
+from common import HERE
+import observed
+import evidence
+import simulations
+import figures
+import verify
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output', type=Path, default=HERE/'results')
+    args = parser.parse_args()
+    out = args.output.resolve()
+    out.mkdir(parents=True, exist_ok=True)
+    observed.main(out)
+    evidence.main(out)
+    simulations.main(out)
+    figures.main(out)
+    verify.main(out)
+    print('Completed the observed, historical, and synthetic analyses:', out)
+
+
+if __name__ == '__main__':
+    main()
+```
+
+<!-- PYTHON_PIPELINE_END -->
+
+---
+
+## Source: 05_Slides/C02_Grubhub.md
+
+# Grubhub: Fees, Exit, and Consumer Agency
+
+By Nathan Yang
+
+Grubhub case. M1–M9. 170 minutes. Alternative class sequence; no additional scheduled meeting.
+
+[PDF](C02_Grubhub.pdf) | [LaTeX](C02_Grubhub.tex) | [Session Plan](SESSION_PLAN.md)
+
+## Learning Objectives
+
+- Reproduce observed price comparisons while preserving missing information.
+- Distinguish historical evidence, causal questions, prediction, and synthetic decisions.
+- Defend a policy through explicit premises, personal objections, and feasible alternatives.
+
+## Related Materials
+
+- [Detailed notes](../06_Lecture_Notes/cases/Grubhub.md)
+- [Notes PDF](../06_Lecture_Notes/Grubhub_Case.pdf)
+- [Data and complete Python](../03_Data_and_Code/Grubhub/README.md)
+
+[Midpoint activity: Fees, Exit, and a Reasonable Objection](../07_Labs/Grubhub/README.md)
+
+## Meeting Rhythm
+
+| Elapsed Minutes | Slides | Focus |
+| --- | --- | --- |
+| 0–35 | 1–10 | Decision, legal record, and current sampling |
+| 35–75 | 11–21 | Prices, clusters, text, and institutional evidence |
+| 75–100 | 22–26 | Group activity and cross-examination |
+| 100–110 | 26–26 | Break |
+| 110–145 | 27–35 | Experiments, prediction, choice, and retention |
+| 145–170 | 36–45 | Adaptive objectives, moral judgment, and policy |
+
+## Slide 1: Grubhub: Fees, Exit, and Consumer Agency
+
+Marketing Analytics. By Nathan Yang.
+
+## Slide 2: The Cost of a Choice
+
+![Chinese ink-and-color market scene with layered stalls and open space.](assets/crowded_market.png)
+
+Chinese ink-and-color market scene with layered stalls and open space.
+
+A customer compares offers under limited time and information. The image is a conceptual analogy. Prices, information timing, and the ability to leave determine the practical choice.
+
+## Slide 3: The Platform’s Decision
+
+- When should mandatory charges appear?
+- How easily should a subscriber leave?
+- What counts as a successful transaction?
+
+A conversion measure records whether an order is completed. The justification for increasing conversion depends on the information and opportunities available to the person completing it.
+
+## Slide 4: Three Records, Three Questions
+
+Historical allegations, legal requirements, and a current snapshot.
+
+**Figure description:** Three columns distinguish the complaint, entered order, and current observations.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_grubhub_evidence.tex)
+
+The complaint is a selected adversarial record. The entered order imposes obligations without admission of the allegations. The current sample supplies observed interface facts at one address and time.
+
+## Slide 5: The Historical Record
+
+- Complaint filed December 17, 2024.
+- Order entered December 31, 2024.
+- Allegations resolved without admission.
+
+The defendants neither admitted nor denied the allegations apart from jurisdictional facts. The case can scrutinize the described mechanism while preserving that procedural status. Sources: (FTC and Illinois, 2024; U.S. District Court, 2024, finding 4).
+
+## Slide 6: What Was Advertised?
+
+One example reproduced in the complaint.
+
+**Figure description:** The diagram adds USD 2.49 advertised delivery and USD 5.00 additional fees to reach USD 7.49 mandatory fees.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_grubhub_fees.tex)
+
+Figure 5 and paragraph 47 support the amounts. The screenshot capture date is unknown. Its appearance in a complaint supplies no representative frequency of affected transactions. Source: (FTC and Illinois, 2024).
+
+## Slide 7: A Payment and a Burden
+
+- Full payment includes food, service, tax, and tip.
+- An unexpected charge can alter a decision.
+- Welfare requires a relevant alternative.
+
+The USD 16.57 total is not a harm estimate. A customer may value food and delivery. Ask whether complete information would change the order, restaurant choice, or decision to purchase, and whether the delayed information wastes time.
+
+## Slide 8: Search Effort Changes the Decision
+
+- Choose a restaurant.
+- Construct an order.
+- Discover a mandatory charge.
+
+A customer who reaches a late fee has already spent effort. Restarting can be costly even when the final payment button can be declined. The complaint reports a fee presentation test with unchanged total fees, but does not release the microdata or effect uncertainty. Source: (FTC and Illinois, 2024, paragraphs 50–56).
+
+## Slide 9: Current Evidence Changes the Premise
+
+- Delivery charges appeared on available menus.
+- Service percentages appeared beside them.
+- A displayed threshold offered a fee waiver.
+
+These are November 29, 2026 observations at the public Chicago reference address. They qualify an assertion that the historical disclosure allegation describes the current sampled menus. They do not establish every checkout condition.
+
+## Slide 10: The Current Sampling Frame
+
+| Record | Count |
+| --- | --- |
+| Selected menus | 30 |
+| Fees displayed | 29 |
+| Closed restaurant | 1 |
+| Separate pilot bags | 3 |
+
+One address, one collection date, logged-out nonmember.
+
+The first 30 All Stores listings define a platform-ranked convenience sample. The three bags come from a separate restaurant. They are neither repeated waves nor 90 checkout observations.
+
+## Slide 11: Missing is Different from Zero
+
+- Retain the closed restaurant.
+- State the 29-menu fee denominator.
+- Leave final checkout fields unavailable.
+
+Final checkout required an account in the pilot. Taxes, tips, and final checkout totals remain missing. Filling these values with zero would fabricate an observation; dropping the closure silently would obscure the sampling process.
+
+## Slide 12: Three Observed Bags
+
+| Quantity | Food | Fees | Food + Fees |
+| --- | --- | --- | --- |
+| 1 | 10.49 | 4.48 | 14.97 |
+| 4 | 41.96 | 8.70 | 50.66 |
+| 5 | 52.45 | 0.00 | 52.45 |
+
+USD before tax and tip; one item, one pilot restaurant.
+
+The item costs USD 10.49. Charged fees at five units were zero. Crossed-out comparison amounts are stored separately and are not added to the charged total.
+
+## Slide 13: Crossing the Threshold
+
+An extra item adds USD 1.79 before tax and tip.
+
+**Figure description:** Separate point series show food subtotals and food plus charged fees at one, four, and five units.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_grubhub_bags.tex)
+
+Four to five items adds USD 10.49 in food and reduces fees by USD 8.70. A customer who already values the extra food may benefit. The observation contains no actual customer choice or valuation.
+
+## Slide 14: The Incremental Decision
+
+Calculate the extra payment before tax and tip.
+
+$$
+\Delta P=\Delta B-\Delta F=10.49-8.70=1.79
+$$
+
+Additional food spending less the fee reduction, in USD.
+
+B is food subtotal and F is the reduction in charged fees. The comparison excludes tax and tip. The consumer should compare the incremental cost with the value of the additional food and its other consequences.
+
+## Slide 15: Check the Posted Rule
+
+- One small bag displayed a USD 2.49 service fee.
+- Sixteen percent of its subtotal is about USD 1.68.
+- Preserve the observation and investigate the rule.
+
+The minimum-fee rule was not established. Above the waiver threshold, the crossed-out service amount also differed from the menu cap, while the charged amount was zero. A cleaning rule should not force distinct interface fields to agree.
+
+## Slide 16: A Descriptive Regression
+
+- Outcome: posted delivery fee in USD.
+- Regressor: posted service percentage.
+- Slope: −0.186 USD per percentage point.
+
+The regression uses 29 available selected menus. It summarizes fee packaging within that sample. Restaurant contracts and delivery conditions may determine both variables, so changing a rate is a separate causal question.
+
+## Slide 17: Group the Fee Profiles
+
+Three clusters; 29 available menus.
+
+**Figure description:** The scatterplot groups standardized delivery fees and service percentages. Identical profiles overlap.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_grubhub_clusters.tex)
+
+The clusters contain 3, 15, and 11 menus. These are fee profiles, not customer segments or classifications of harm. The cap is excluded because it is proportional to the percentage in this snapshot.
+
+## Slide 18: A Cluster Needs a Purpose
+
+- Standardize comparable analytical dimensions.
+- Inspect two, three, and four clusters.
+- Ask whether the grouping informs collection or choice.
+
+The source program reports silhouette values for each cluster count. Small selected samples and repeated fee profiles can produce clean-looking partitions with little behavioral meaning. The interpretation should remain at the menu level.
+
+## Slide 19: Retrieve, Then Read
+
+- Fourteen selected complaint paragraphs.
+- Compare fee and cancellation queries.
+- Assess clusters against explicit teaching codes.
+
+TF–IDF helps locate candidate passages. The selected paragraphs have single-coder teaching labels. Read the full paragraph and its page context before using it as evidence. Corpus frequencies do not measure transaction prevalence.
+
+## Slide 20: Who Produced the Record?
+
+- The platform records transactions.
+- Plaintiffs select allegations and examples.
+- The analyst defines outcomes and exclusions.
+
+Data are shaped by institutional purposes. An internally consistent table can omit attempted cancellation, confusion, or lost search time. Identify which experience the recording process makes visible and what additional evidence would address a consequential gap.
+
+## Slide 21: Whose Reasons Count?
+
+![Chinese ink-and-color pavilion with distinct voices represented by figures in open space.](assets/voices_pavilion.png)
+
+Chinese ink-and-color pavilion with distinct voices represented by figures in open space.
+
+A budget-constrained customer, a restaurant owner, and a delivery worker may raise different objections. The illustration introduces the activity’s comparison of personal burdens and feasible alternatives.
+
+## Slide 22: Activity: Recommend a Policy
+
+- Compare early disclosure, delayed disclosure, and a fee waiver.
+- Name the strongest individual burden.
+- Reach a conclusion using “ought.”
+
+Minutes 75–80: read the public worksheet and make an individual judgment. Use the historical fee example and current bag observations. The exercise is ungraded. Worksheet: [Fees, Exit, and a Reasonable Objection](../07_Labs/Grubhub/README.md).
+
+## Slide 23: Separate the Premises
+
+- What was observed?
+- What is alleged or assumed?
+- Which principle supports the proposed action?
+
+Minutes 80–85: compare individual premises in the group. An observed fee supports a payment calculation. A mechanism involving confusion requires additional evidence. A normative premise explains why a particular burden matters.
+
+## Slide 24: Compare Feasible Alternatives
+
+- Recover delivery costs transparently.
+- Keep the option to decline an offer.
+- Honor a request to stop recurring charges.
+
+Minutes 85–90: compare the consumer’s objection with the personal interests of workers and restaurant owners. Ask whether early disclosure and easy exit address the conflict while preserving a valuable service.
+
+## Slide 25: Cross-Examine the Argument
+
+- Which fact would change the judgment?
+- Does conversion establish benefit?
+- Does a positive fee establish harm?
+
+Minutes 90–95: exchange arguments with another group. Require a concrete answer about information, behavior, and the relevant alternative. Include the current evidence favorable to the platform.
+
+## Slide 26: State the Reasoned Decision
+
+- Empirical premise and strongest objection.
+- Strongest reply and feasible policy.
+- Revised conclusion; then a ten-minute break.
+
+Minutes 95–100: report the revised recommendation. Break from minute 100 to 110. No additional activity or grading requirement is implied.
+
+## Slide 27: An Experiment on Disclosure
+
+- Hold the final price and available food fixed.
+- Randomize when mandatory charges appear.
+- Measure every assigned participant.
+
+An independent prototype can compare information timing without manipulating real platform customers. Prespecify informed-choice and commercial outcomes. Any actual human-participant study requires an appropriate protocol and institutional review.
+
+## Slide 28: Selecting Purchasers Changes the Comparison
+
+Completion is a post-assignment outcome.
+
+**Figure description:** Randomized disclosure and prior needs both affect completion; both can also affect understanding.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_grubhub_selection.tex)
+
+Conditioning on completed orders can associate random assignment with budget or urgency. The main intention-to-treat comparison includes participants who decline to buy.
+
+## Slide 29: The Synthetic Trial
+
+- 1,600 generated participants.
+- Balanced assignment within urgency strata.
+- Completion and understanding for everyone.
+
+Budget and urgency are generated before treatment. The response probabilities are specified teaching assumptions. No generated participant or treatment effect is a Grubhub customer observation.
+
+## Slide 30: Two Outcomes, Different Implications
+
+Synthetic effects with 95% normal intervals.
+
+**Figure description:** The completion interval crosses zero, while the understanding interval is negative.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_grubhub_experiment.tex)
+
+Completion changes by 2.90 percentage points, with interval −1.86 to 7.66. Understanding changes by −15.31 points, with interval −19.48 to −11.15. Preserve both outcomes; neither is an estimate of the company’s treatment effect.
+
+## Slide 31: Plan for a Meaningful Difference
+
+- Specify five percentage points before collecting data.
+- Use a conservative binary-outcome variance.
+- About 1,570 participants per arm for 80% power.
+
+This normal approximation uses a two-sided 5% test and baseline 0.5. It excludes attrition and multiplicity allowances. The 1,600-person simulation is smaller than this planning target. An imprecise result cannot establish negligible harm.
+
+## Slide 32: Prediction Leaves the Goal Open
+
+- Fit preprocessing on training participants.
+- Evaluate completion on held-out participants.
+- Ask whether the predicted action serves the customer.
+
+The synthetic model uses 1,120 training and 480 test records. Brier scores are 0.227 for the logistic model and 0.237 for a training-rate baseline. This improvement addresses prediction; customer understanding remains a separate outcome.
+
+## Slide 33: Which Product Attributes Count?
+
+- Total price and delivery time.
+- Early information and easy exit.
+- A credible outside option.
+
+The conjoint-style illustration supplies coefficients and calculates conditional choice shares. A real study must make future exit burdens intelligible and distinguish stated choice from informed consent. No consumer preferences are estimated in this dataset.
+
+## Slide 34: When Retention Includes Failed Exit
+
+Synthetic twelve-month values per initial subscriber.
+
+**Figure description:** Firm margin and unwanted charges both increase with the assumed probability of failed cancellation.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_grubhub_retention.tex)
+
+At zero exit failure, firm margin is USD 18.57. At 20% initial failure it is USD 19.82, with USD 3.14 unwanted charges. Transition probabilities, prices, margins, and discounting are explicit model inputs.
+
+## Slide 35: An Active Subscription Has Several Meanings
+
+- The customer values continued service.
+- The customer changed their mind about leaving.
+- A request to stop was unsuccessful.
+
+A single active-status field can combine these states. Predicting it precisely does not identify which state generated revenue. Record attempts and completed requests when assessing exit, subject to privacy and access constraints.
+
+## Slide 36: Adaptive Allocation Follows Its Objective
+
+| Synthetic Policy | Delayed Share | Expected Understanding |
+| --- | --- | --- |
+| Conversion only | 94.1% | 66.18% |
+| Comprehension constraint | 0% | 85.00% |
+
+1,000 assignments; specified response probabilities.
+
+The conversion policy explores 10% of the time. The constrained policy admits only interfaces with assumed understanding at least 0.80. Those probabilities are known in the illustration; a real constraint would require separate measurement and uncertainty.
+
+## Slide 37: A Goal Worth Pursuing
+
+![Chinese ink-and-color courtyard with figures pausing in deliberation.](assets/deliberation_courtyard.png)
+
+Chinese ink-and-color courtyard with figures pausing in deliberation.
+
+An objective directs an adaptive policy before any optimization occurs. Ask whether the objective can be justified to the person whose choice the policy changes.
+
+## Slide 38: State the Maxim
+
+- Defer a mandatory cost after search effort.
+- Use reluctance to restart to increase conversion.
+- Ask whether the practice respects the customer’s reasons.
+
+A Kantian assessment concerns the principle governing the action and respect for persons as ends. The empirical premise about delayed information and its consequences must be established for the practice under consideration. Source: (Kant, 1785, 4:429).
+
+## Slide 39: Build the Scanlonian Argument
+
+Premises, personal objections, and feasible alternatives.
+
+**Figure description:** The diagram connects empirical and normative premises to objections, replies, and a conditional judgment.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_grubhub_reasons.tex)
+
+A conversion gain alone does not answer the objection of a customer facing avoidable costs of comparison or exit. Compare the strongest individual complaints under alternative principles. Source: (Scanlon, 1998, chapter 5).
+
+## Slide 40: Take the Strongest Reply Seriously
+
+- Delivery requires resources.
+- Workers and restaurants can have substantial interests.
+- Transparent charges may support a valuable service.
+
+Trace the firm’s claimed loss to actual burdens on people. Then assess whether early disclosure or easier exit addresses the consumer’s objection while allowing cost recovery. Profit and a personal moral complaint are not interchangeable quantities.
+
+## Slide 41: Evidence Can Revise a Critique
+
+- Current menus disclose service percentages.
+- The pilot fee waiver is real.
+- Customer understanding still requires evidence.
+
+The case retains observations favorable to the platform. A critic should revise the empirical premise when a practice changes. This requirement strengthens the argument by making its conclusion responsive to evidence.
+
+## Slide 42: The Entered Order
+
+- Additional mandatory-fee disclosure.
+- Fee disclosure when selected items are displayed.
+- Cancellation at least as easy to find and use as enrollment.
+
+These requirements arise from the December 31, 2024 order, sections I and VI, in FTC v. Grubhub. Government charges and optional tips receive specified treatment. This sampled interface review is not a comprehensive legal-compliance determination.
+
+## Slide 43: A Broader Policy Inquiry
+
+- Food-delivery fee notice issued April 16, 2026.
+- The agency requested evidence and comments.
+- The notice itself created no final rule.
+
+The advance notice is 91 FR 20381, RIN 3084-AB88. Keep it separate from the case-specific entered order and from general cancellation-rule litigation. Source: (FTC, 2026).
+
+## Slide 44: Reproduce the Evidence
+
+- Frozen observations and source hashes.
+- Complete Python and independent arithmetic checks.
+- Separate historical, observed, and synthetic outputs.
+
+Run the code from the Grubhub case directory. A new live collection is a new sample. The existing release does not contain a repeated 90-basket panel, final checkout totals, or customer microdata. Links: [Data and code](../03_Data_and_Code/Grubhub/README.md); [Complete notes](../06_Lecture_Notes/cases/Grubhub.md).
+
+## Slide 45: A Justified Recommendation
+
+- Disclose costs when they inform comparison.
+- Honor a decision to leave.
+- State what evidence could change the policy.
+
+The recommendation connects a concrete practice to personal reasons and a feasible alternative. Analytics can reveal mechanisms, quantify comparisons, and assess uncertainty. The analyst remains responsible for defending the purpose of the intervention.
+
+---
+
+## Source: 07_Labs/Grubhub/README.md
+
+# Fees, Exit, and a Reasonable Objection
+
+At minute 75 of the 170-minute case session, form groups and evaluate a platform's proposed disclosure and cancellation policy. This is public ungraded practice. The [case notes](../../06_Lecture_Notes/cases/Grubhub.md) and [runnable data](../../03_Data_and_Code/Grubhub/README.md) supply the evidence.
+
+## Evidence
+
+The 2024 complaint's selected checkout example shows USD 2.49 advertised delivery, USD 5.00 additional fees, USD 7.00 food, USD 1.29 tax, and USD 0.79 tip. The entered settlement does not admit the allegations. It imposes disclosure and cancellation requirements.
+
+The 2026 snapshot shows fees before basket creation. At the pilot restaurant, four items cost USD 50.66 including charged fees before tax and tip; five cost USD 52.45 with charged fees waived. The extra item costs USD 1.79 on that comparison. No actual customer's preference or purchase is observed.
+
+## Individual Judgment: Five Minutes
+
+Write one empirical premise, one normative premise, and a conclusion using “ought.” Distinguish an observed price, an allegation, and an assumed behavioral mechanism. Identify the person bearing the strongest burden.
+
+## Group Comparison: Ten Minutes
+
+One member represents a customer with a tight budget, one a restaurant or worker dependent on delivery, and one an analyst responsible for the firm's conversion objective. Compare early fee disclosure, delayed disclosure, and the fee waiver. Explain which burdens survive the feasible alternatives. Calculate the historical total and the incremental current payment independently.
+
+## Cross-Examination: Five Minutes
+
+Exchange arguments with another group. Identify one fact that would change its judgment. Ask whether a conversion gain establishes customer benefit, whether a positive fee establishes harm, and whether current disclosure changes the historical criticism. A defensible answer can favor further investigation while specifying a proportionate safeguard.
+
+## Revision: Five Minutes
+
+Submit a short verbal recommendation containing the empirical premise, the strongest objection, the strongest reply, and a feasible policy. Preserve consequential uncertainty beside the claim. A ten-minute break follows this activity.
+
+## Coding Extension
+
+Reproduce the pipeline. Compare two, three, and four fee clusters. Inspect two retrieved paragraphs and justify a coding disagreement. In the synthetic trial, compare all assigned participants and then explain why selecting only purchasers changes the estimand. Change a simulation parameter openly, regenerate every affected result, and state how the moral argument depends on the assumed mechanism.
+
+---
+
+## Source: 01_Resources/57_Grubhub_and_Consumer_Agency/README.md
+
+# Grubhub, Fee Disclosure, and Consumer Agency
+
+The [case](../../03_Data_and_Code/Grubhub/README.md) connects fee presentation, search costs, cancellation, and the interpretation of conversion. The [notes](../../06_Lecture_Notes/cases/Grubhub.md) contain the complete Python; the [45-slide deck](../../05_Slides/C02_Grubhub.pdf) supports an alternative 170-minute session.
+
+| Source | Relevant Evidence | Status |
+| --- | --- | --- |
+| (FTC and Illinois, 2024), [Complaint](https://www.ftc.gov/system/files/ftc_gov/pdf/2024-12-17-GrubhubComplaint.pdf) | Figure 5 and paragraphs 47–56, 78–86 | Allegations and selected records; frozen full text with page references. |
+| (U.S. District Court, 2024), [Entered Order](https://www.ftc.gov/system/files/ftc_gov/pdf/013_2024-12-31_grubhub_stipulated_order.pdf) | Finding 4; sections I and VI | Entered December 31; no admission of allegations; frozen full text. |
+| (Illinois Attorney General, 2024), [Release Copy of the Stipulated Order](https://illinoisattorneygeneral.gov/News-Room/Current-News/Grubhub-Order.pdf?language_id=1) | Signed stipulation preceding entry | Local PDF, kept distinct from the entered order. |
+| (FTC, 2026), [Food Delivery Fees Notice](https://www.federalregister.gov/documents/2026/04/16/2026-07473/rule-on-unfair-or-deceptive-fees-in-online-food-delivery-services) | 91 FR 20381, April 16; RIN 3084-AB88 | Advance notice of proposed rulemaking; this notice creates no final rule. |
+
+The current observation files contain 30 menu records and three pilot bags, with URLs and timestamps. They preserve early fee disclosure and the observed fee waiver. Synthetic experiments and retention models are stored separately. See [provenance and access](../../03_Data_and_Code/Grubhub/PROVENANCE.md) and [source rights](../../03_Data_and_Code/Grubhub/RIGHTS.md).
+
+Philosophical interpretation uses respect for persons (Kant, 1785, 4:429) and reasonable rejection of principles (Scanlon, 1998, chapter 5). The existing [stakeholder reading guide](../15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md) supports the comparison of individual burdens and feasible alternatives.
+
+---
+
 ## Resource Metadata: curated
 
 Source: 01_Resources/RESOURCE_CATALOG.json
@@ -24712,7 +26110,7 @@ Rights or Access: Upstream license absent; source linked without redistribution.
 
 Source: 01_Resources/00_Index/resource_catalog.json
 
-730 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
+732 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
 
 ---
 
@@ -37569,3 +38967,35 @@ Focus: Thirty-six systematically selected images with source records and separat
 Teaching Suggestion: Historical worked case with complete notes, images, and offline Python.
 
 Rights or Access: See 03_Data_and_Code/Tobacco_Advertising/RIGHTS.md; third-party rights retained.; publicly accessible
+
+---
+
+### additional:grubhub-complaint-2024 | Complaint in FTC and Illinois v. Grubhub
+
+Source URL: https://www.ftc.gov/system/files/ftc_gov/pdf/2024-12-17-GrubhubComplaint.pdf
+
+Modules: M1, M2, M3, M4, M5, M6, M7, M8, M9
+
+Priority: supplementary
+
+Focus: Historical allegations about fees, enrollment, and cancellation; no admission in settlement.
+
+Teaching Suggestion: Replicable case and moral argument
+
+Rights or Access: Official legal text; see case RIGHTS.md; Public text accessible; original FTC PDF binary download blocked
+
+---
+
+### additional:grubhub-order-2024 | Entered Stipulated Order
+
+Source URL: https://www.ftc.gov/system/files/ftc_gov/pdf/013_2024-12-31_grubhub_stipulated_order.pdf
+
+Modules: M1, M2, M3, M4, M5, M6, M7, M8, M9
+
+Priority: supplementary
+
+Focus: Case-specific disclosure and cancellation obligations; entered December 31, 2024.
+
+Teaching Suggestion: Replicable case and moral argument
+
+Rights or Access: Official legal text; see case RIGHTS.md; Public text accessible; original FTC PDF binary download blocked

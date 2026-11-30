@@ -2128,3 +2128,7 @@ A defense of allocating access by willingness to pay must therefore explain the 
 ## 4.33 Retention Value and the Ability to Leave
 
 Continued purchase can reflect satisfaction, dependence, or restricted alternatives. A retention calculation values that continuation for the firm without identifying its source. The [historical tobacco case](../cases/Tobacco_Advertising.md#choice-retention-and-the-objective-being-optimized) pairs observed magazine-profile segmentation with synthetic cessation-support choices and retention values. The moral assessment asks whether the means used to increase continuation respect a person’s authority to reconsider.
+
+## 4.34 Fee Profiles and Retained Charges
+
+The [Grubhub case](../cases/Grubhub.md) clusters observed fee schedules and separately constructs synthetic choice and lifetime-value comparisons. An active subscription can reflect valued service or failed exit. The retention calculation keeps willing continuation and unsuccessful cancellation distinct, exposing the extra premise needed to interpret retained revenue as customer benefit.

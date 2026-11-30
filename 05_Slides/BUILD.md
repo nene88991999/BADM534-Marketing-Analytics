@@ -49,3 +49,7 @@ The [verification record](verification.json) identifies the current revision, ar
 ## Historical Tobacco Case
 
 Edit `source/tobacco_case.json`, then run `python build_tobacco_case.py --tectonic /path/to/tectonic`. The builder uses the common theme and frame renderer. Images remain in `../03_Data_and_Code/Tobacco_Advertising/data/ads/`. After analysis changes, run the case pipeline and `src/sync_notes.py` to refresh the exact Python blocks and generated TikZ before rebuilding PDFs. Render and inspect all 45 case slides and changed notes pages.
+
+## Grubhub Case
+
+Run `python build_grubhub_case.py --tectonic /path/to/tectonic` after synchronizing the case figures. The maintained source is `source/grubhub_case.json`; the builder creates the PDF, TeX, and complete Markdown companion and verifies 45 pages.

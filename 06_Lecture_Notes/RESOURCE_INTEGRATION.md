@@ -313,3 +313,7 @@ See the [resource guide](../01_Resources/53_Evidence_Governance/README.md), [pro
 ## Historical Cigarette Advertising
 
 The [case](cases/Tobacco_Advertising.md) integrates archival images, company tables, national lung-cancer mortality, and synthetic decision exercises across M1–M9. [Source provenance and table locators](../03_Data_and_Code/Tobacco_Advertising/PROVENANCE.md) distinguish extracted data, manual transcriptions, annotations, and imposed values. The source report’s acknowledgment of endogenous allocation and the post-peak mortality decline remain in the interpretation.
+
+## Grubhub, Fees, and Consumer Agency
+
+The [case](cases/Grubhub.md) spans M1–M9 through frozen source checks, fee decomposition, descriptive regression, clustering, qualitative retrieval, simulated experiments, prediction, and moral argument. The current menu disclosures and observed fee waiver are retained alongside historical criticism. [Resources](../01_Resources/57_Grubhub_and_Consumer_Agency/README.md) identify the legal sources and access status.

@@ -1,0 +1,564 @@
+{
+  "number": 0,
+  "module": "M1–M9",
+  "title": "Grubhub: Fees, Exit, and Consumer Agency",
+  "stem": "C02_Grubhub",
+  "objectives": [
+    "Reproduce observed price comparisons while preserving missing information.",
+    "Distinguish historical evidence, causal questions, prediction, and synthetic decisions.",
+    "Defend a policy through explicit premises, personal objections, and feasible alternatives."
+  ],
+  "links": [
+    "[Detailed notes](../06_Lecture_Notes/cases/Grubhub.md)",
+    "[Notes PDF](../06_Lecture_Notes/Grubhub_Case.pdf)",
+    "[Data and complete Python](../03_Data_and_Code/Grubhub/README.md)"
+  ],
+  "activity": {
+    "title": "Fees, Exit, and a Reasonable Objection",
+    "worksheet": "../07_Labs/Grubhub/README.md"
+  },
+  "timing": [
+    {
+      "minutes": [
+        0,
+        35
+      ],
+      "slides": [
+        1,
+        10
+      ],
+      "focus": "Decision, legal record, and current sampling"
+    },
+    {
+      "minutes": [
+        35,
+        75
+      ],
+      "slides": [
+        11,
+        21
+      ],
+      "focus": "Prices, clusters, text, and institutional evidence"
+    },
+    {
+      "minutes": [
+        75,
+        100
+      ],
+      "slides": [
+        22,
+        26
+      ],
+      "focus": "Group activity and cross-examination"
+    },
+    {
+      "minutes": [
+        100,
+        110
+      ],
+      "slides": [
+        26,
+        26
+      ],
+      "focus": "Break"
+    },
+    {
+      "minutes": [
+        110,
+        145
+      ],
+      "slides": [
+        27,
+        35
+      ],
+      "focus": "Experiments, prediction, choice, and retention"
+    },
+    {
+      "minutes": [
+        145,
+        170
+      ],
+      "slides": [
+        36,
+        45
+      ],
+      "focus": "Adaptive objectives, moral judgment, and policy"
+    }
+  ],
+  "slides": [
+    {
+      "kind": "art",
+      "title": "The Cost of a Choice",
+      "image": "crowded_market",
+      "description": "Chinese ink-and-color market scene with layered stalls and open space.",
+      "notes": "A customer compares offers under limited time and information. The image is a conceptual analogy. Prices, information timing, and the ability to leave determine the practical choice."
+    },
+    {
+      "kind": "bullets",
+      "title": "The Platform’s Decision",
+      "bullets": [
+        "When should mandatory charges appear?",
+        "How easily should a subscriber leave?",
+        "What counts as a successful transaction?"
+      ],
+      "notes": "A conversion measure records whether an order is completed. The justification for increasing conversion depends on the information and opportunities available to the person completing it."
+    },
+    {
+      "kind": "figure",
+      "title": "Three Records, Three Questions",
+      "figure": "../06_Lecture_Notes/figures/M09_grubhub_evidence.tex",
+      "caption": "Historical allegations, legal requirements, and a current snapshot.",
+      "description": "Three columns distinguish the complaint, entered order, and current observations.",
+      "notes": "The complaint is a selected adversarial record. The entered order imposes obligations without admission of the allegations. The current sample supplies observed interface facts at one address and time.",
+      "figure_height": 0.68
+    },
+    {
+      "kind": "bullets",
+      "title": "The Historical Record",
+      "bullets": [
+        "Complaint filed December 17, 2024.",
+        "Order entered December 31, 2024.",
+        "Allegations resolved without admission."
+      ],
+      "notes": "The defendants neither admitted nor denied the allegations apart from jurisdictional facts. The case can scrutinize the described mechanism while preserving that procedural status. Sources: (FTC and Illinois, 2024; U.S. District Court, 2024, finding 4)."
+    },
+    {
+      "kind": "figure",
+      "title": "What Was Advertised?",
+      "figure": "../06_Lecture_Notes/figures/M09_grubhub_fees.tex",
+      "caption": "One example reproduced in the complaint.",
+      "description": "The diagram adds USD 2.49 advertised delivery and USD 5.00 additional fees to reach USD 7.49 mandatory fees.",
+      "notes": "Figure 5 and paragraph 47 support the amounts. The screenshot capture date is unknown. Its appearance in a complaint supplies no representative frequency of affected transactions. Source: (FTC and Illinois, 2024).",
+      "figure_height": 0.68
+    },
+    {
+      "kind": "bullets",
+      "title": "A Payment and a Burden",
+      "bullets": [
+        "Full payment includes food, service, tax, and tip.",
+        "An unexpected charge can alter a decision.",
+        "Welfare requires a relevant alternative."
+      ],
+      "notes": "The USD 16.57 total is not a harm estimate. A customer may value food and delivery. Ask whether complete information would change the order, restaurant choice, or decision to purchase, and whether the delayed information wastes time."
+    },
+    {
+      "kind": "bullets",
+      "title": "Search Effort Changes the Decision",
+      "bullets": [
+        "Choose a restaurant.",
+        "Construct an order.",
+        "Discover a mandatory charge."
+      ],
+      "notes": "A customer who reaches a late fee has already spent effort. Restarting can be costly even when the final payment button can be declined. The complaint reports a fee presentation test with unchanged total fees, but does not release the microdata or effect uncertainty. Source: (FTC and Illinois, 2024, paragraphs 50–56)."
+    },
+    {
+      "kind": "bullets",
+      "title": "Current Evidence Changes the Premise",
+      "bullets": [
+        "Delivery charges appeared on available menus.",
+        "Service percentages appeared beside them.",
+        "A displayed threshold offered a fee waiver."
+      ],
+      "notes": "These are November 29, 2026 observations at the public Chicago reference address. They qualify an assertion that the historical disclosure allegation describes the current sampled menus. They do not establish every checkout condition."
+    },
+    {
+      "kind": "table",
+      "title": "The Current Sampling Frame",
+      "headers": [
+        "Record",
+        "Count"
+      ],
+      "rows": [
+        [
+          "Selected menus",
+          "30"
+        ],
+        [
+          "Fees displayed",
+          "29"
+        ],
+        [
+          "Closed restaurant",
+          "1"
+        ],
+        [
+          "Separate pilot bags",
+          "3"
+        ]
+      ],
+      "caption": "One address, one collection date, logged-out nonmember.",
+      "notes": "The first 30 All Stores listings define a platform-ranked convenience sample. The three bags come from a separate restaurant. They are neither repeated waves nor 90 checkout observations."
+    },
+    {
+      "kind": "bullets",
+      "title": "Missing is Different from Zero",
+      "bullets": [
+        "Retain the closed restaurant.",
+        "State the 29-menu fee denominator.",
+        "Leave final checkout fields unavailable."
+      ],
+      "notes": "Final checkout required an account in the pilot. Taxes, tips, and final checkout totals remain missing. Filling these values with zero would fabricate an observation; dropping the closure silently would obscure the sampling process."
+    },
+    {
+      "kind": "table",
+      "title": "Three Observed Bags",
+      "headers": [
+        "Quantity",
+        "Food",
+        "Fees",
+        "Food + Fees"
+      ],
+      "rows": [
+        [
+          "1",
+          "10.49",
+          "4.48",
+          "14.97"
+        ],
+        [
+          "4",
+          "41.96",
+          "8.70",
+          "50.66"
+        ],
+        [
+          "5",
+          "52.45",
+          "0.00",
+          "52.45"
+        ]
+      ],
+      "caption": "USD before tax and tip; one item, one pilot restaurant.",
+      "notes": "The item costs USD 10.49. Charged fees at five units were zero. Crossed-out comparison amounts are stored separately and are not added to the charged total."
+    },
+    {
+      "kind": "figure",
+      "title": "Crossing the Threshold",
+      "figure": "../06_Lecture_Notes/figures/M09_grubhub_bags.tex",
+      "caption": "An extra item adds USD 1.79 before tax and tip.",
+      "description": "Separate point series show food subtotals and food plus charged fees at one, four, and five units.",
+      "notes": "Four to five items adds USD 10.49 in food and reduces fees by USD 8.70. A customer who already values the extra food may benefit. The observation contains no actual customer choice or valuation.",
+      "figure_height": 0.68
+    },
+    {
+      "kind": "equation",
+      "title": "The Incremental Decision",
+      "equation": "\\Delta P=\\Delta B-\\Delta F=10.49-8.70=1.79",
+      "intro": "Calculate the extra payment before tax and tip.",
+      "interpretation": "Additional food spending less the fee reduction, in USD.",
+      "notes": "B is food subtotal and F is the reduction in charged fees. The comparison excludes tax and tip. The consumer should compare the incremental cost with the value of the additional food and its other consequences."
+    },
+    {
+      "kind": "bullets",
+      "title": "Check the Posted Rule",
+      "bullets": [
+        "One small bag displayed a USD 2.49 service fee.",
+        "Sixteen percent of its subtotal is about USD 1.68.",
+        "Preserve the observation and investigate the rule."
+      ],
+      "notes": "The minimum-fee rule was not established. Above the waiver threshold, the crossed-out service amount also differed from the menu cap, while the charged amount was zero. A cleaning rule should not force distinct interface fields to agree."
+    },
+    {
+      "kind": "bullets",
+      "title": "A Descriptive Regression",
+      "bullets": [
+        "Outcome: posted delivery fee in USD.",
+        "Regressor: posted service percentage.",
+        "Slope: −0.186 USD per percentage point."
+      ],
+      "notes": "The regression uses 29 available selected menus. It summarizes fee packaging within that sample. Restaurant contracts and delivery conditions may determine both variables, so changing a rate is a separate causal question."
+    },
+    {
+      "kind": "figure",
+      "title": "Group the Fee Profiles",
+      "figure": "../06_Lecture_Notes/figures/M09_grubhub_clusters.tex",
+      "caption": "Three clusters; 29 available menus.",
+      "description": "The scatterplot groups standardized delivery fees and service percentages. Identical profiles overlap.",
+      "notes": "The clusters contain 3, 15, and 11 menus. These are fee profiles, not customer segments or classifications of harm. The cap is excluded because it is proportional to the percentage in this snapshot.",
+      "figure_height": 0.68
+    },
+    {
+      "kind": "bullets",
+      "title": "A Cluster Needs a Purpose",
+      "bullets": [
+        "Standardize comparable analytical dimensions.",
+        "Inspect two, three, and four clusters.",
+        "Ask whether the grouping informs collection or choice."
+      ],
+      "notes": "The source program reports silhouette values for each cluster count. Small selected samples and repeated fee profiles can produce clean-looking partitions with little behavioral meaning. The interpretation should remain at the menu level."
+    },
+    {
+      "kind": "bullets",
+      "title": "Retrieve, Then Read",
+      "bullets": [
+        "Fourteen selected complaint paragraphs.",
+        "Compare fee and cancellation queries.",
+        "Assess clusters against explicit teaching codes."
+      ],
+      "notes": "TF–IDF helps locate candidate passages. The selected paragraphs have single-coder teaching labels. Read the full paragraph and its page context before using it as evidence. Corpus frequencies do not measure transaction prevalence."
+    },
+    {
+      "kind": "bullets",
+      "title": "Who Produced the Record?",
+      "bullets": [
+        "The platform records transactions.",
+        "Plaintiffs select allegations and examples.",
+        "The analyst defines outcomes and exclusions."
+      ],
+      "notes": "Data are shaped by institutional purposes. An internally consistent table can omit attempted cancellation, confusion, or lost search time. Identify which experience the recording process makes visible and what additional evidence would address a consequential gap."
+    },
+    {
+      "kind": "art",
+      "title": "Whose Reasons Count?",
+      "image": "voices_pavilion",
+      "description": "Chinese ink-and-color pavilion with distinct voices represented by figures in open space.",
+      "notes": "A budget-constrained customer, a restaurant owner, and a delivery worker may raise different objections. The illustration introduces the activity’s comparison of personal burdens and feasible alternatives."
+    },
+    {
+      "kind": "bullets",
+      "title": "Activity: Recommend a Policy",
+      "bullets": [
+        "Compare early disclosure, delayed disclosure, and a fee waiver.",
+        "Name the strongest individual burden.",
+        "Reach a conclusion using “ought.”"
+      ],
+      "notes": "Minutes 75–80: read the public worksheet and make an individual judgment. Use the historical fee example and current bag observations. The exercise is ungraded. Worksheet: [Fees, Exit, and a Reasonable Objection](../07_Labs/Grubhub/README.md)."
+    },
+    {
+      "kind": "bullets",
+      "title": "Separate the Premises",
+      "bullets": [
+        "What was observed?",
+        "What is alleged or assumed?",
+        "Which principle supports the proposed action?"
+      ],
+      "notes": "Minutes 80–85: compare individual premises in the group. An observed fee supports a payment calculation. A mechanism involving confusion requires additional evidence. A normative premise explains why a particular burden matters."
+    },
+    {
+      "kind": "bullets",
+      "title": "Compare Feasible Alternatives",
+      "bullets": [
+        "Recover delivery costs transparently.",
+        "Keep the option to decline an offer.",
+        "Honor a request to stop recurring charges."
+      ],
+      "notes": "Minutes 85–90: compare the consumer’s objection with the personal interests of workers and restaurant owners. Ask whether early disclosure and easy exit address the conflict while preserving a valuable service."
+    },
+    {
+      "kind": "bullets",
+      "title": "Cross-Examine the Argument",
+      "bullets": [
+        "Which fact would change the judgment?",
+        "Does conversion establish benefit?",
+        "Does a positive fee establish harm?"
+      ],
+      "notes": "Minutes 90–95: exchange arguments with another group. Require a concrete answer about information, behavior, and the relevant alternative. Include the current evidence favorable to the platform."
+    },
+    {
+      "kind": "bullets",
+      "title": "State the Reasoned Decision",
+      "bullets": [
+        "Empirical premise and strongest objection.",
+        "Strongest reply and feasible policy.",
+        "Revised conclusion; then a ten-minute break."
+      ],
+      "notes": "Minutes 95–100: report the revised recommendation. Break from minute 100 to 110. No additional activity or grading requirement is implied."
+    },
+    {
+      "kind": "bullets",
+      "title": "An Experiment on Disclosure",
+      "bullets": [
+        "Hold the final price and available food fixed.",
+        "Randomize when mandatory charges appear.",
+        "Measure every assigned participant."
+      ],
+      "notes": "An independent prototype can compare information timing without manipulating real platform customers. Prespecify informed-choice and commercial outcomes. Any actual human-participant study requires an appropriate protocol and institutional review."
+    },
+    {
+      "kind": "figure",
+      "title": "Selecting Purchasers Changes the Comparison",
+      "figure": "../06_Lecture_Notes/figures/M09_grubhub_selection.tex",
+      "caption": "Completion is a post-assignment outcome.",
+      "description": "Randomized disclosure and prior needs both affect completion; both can also affect understanding.",
+      "notes": "Conditioning on completed orders can associate random assignment with budget or urgency. The main intention-to-treat comparison includes participants who decline to buy.",
+      "figure_height": 0.68
+    },
+    {
+      "kind": "bullets",
+      "title": "The Synthetic Trial",
+      "bullets": [
+        "1,600 generated participants.",
+        "Balanced assignment within urgency strata.",
+        "Completion and understanding for everyone."
+      ],
+      "notes": "Budget and urgency are generated before treatment. The response probabilities are specified teaching assumptions. No generated participant or treatment effect is a Grubhub customer observation."
+    },
+    {
+      "kind": "figure",
+      "title": "Two Outcomes, Different Implications",
+      "figure": "../06_Lecture_Notes/figures/M09_grubhub_experiment.tex",
+      "caption": "Synthetic effects with 95% normal intervals.",
+      "description": "The completion interval crosses zero, while the understanding interval is negative.",
+      "notes": "Completion changes by 2.90 percentage points, with interval −1.86 to 7.66. Understanding changes by −15.31 points, with interval −19.48 to −11.15. Preserve both outcomes; neither is an estimate of the company’s treatment effect.",
+      "figure_height": 0.68
+    },
+    {
+      "kind": "bullets",
+      "title": "Plan for a Meaningful Difference",
+      "bullets": [
+        "Specify five percentage points before collecting data.",
+        "Use a conservative binary-outcome variance.",
+        "About 1,570 participants per arm for 80% power."
+      ],
+      "notes": "This normal approximation uses a two-sided 5% test and baseline 0.5. It excludes attrition and multiplicity allowances. The 1,600-person simulation is smaller than this planning target. An imprecise result cannot establish negligible harm."
+    },
+    {
+      "kind": "bullets",
+      "title": "Prediction Leaves the Goal Open",
+      "bullets": [
+        "Fit preprocessing on training participants.",
+        "Evaluate completion on held-out participants.",
+        "Ask whether the predicted action serves the customer."
+      ],
+      "notes": "The synthetic model uses 1,120 training and 480 test records. Brier scores are 0.227 for the logistic model and 0.237 for a training-rate baseline. This improvement addresses prediction; customer understanding remains a separate outcome."
+    },
+    {
+      "kind": "bullets",
+      "title": "Which Product Attributes Count?",
+      "bullets": [
+        "Total price and delivery time.",
+        "Early information and easy exit.",
+        "A credible outside option."
+      ],
+      "notes": "The conjoint-style illustration supplies coefficients and calculates conditional choice shares. A real study must make future exit burdens intelligible and distinguish stated choice from informed consent. No consumer preferences are estimated in this dataset."
+    },
+    {
+      "kind": "figure",
+      "title": "When Retention Includes Failed Exit",
+      "figure": "../06_Lecture_Notes/figures/M09_grubhub_retention.tex",
+      "caption": "Synthetic twelve-month values per initial subscriber.",
+      "description": "Firm margin and unwanted charges both increase with the assumed probability of failed cancellation.",
+      "notes": "At zero exit failure, firm margin is USD 18.57. At 20% initial failure it is USD 19.82, with USD 3.14 unwanted charges. Transition probabilities, prices, margins, and discounting are explicit model inputs.",
+      "figure_height": 0.68
+    },
+    {
+      "kind": "bullets",
+      "title": "An Active Subscription Has Several Meanings",
+      "bullets": [
+        "The customer values continued service.",
+        "The customer changed their mind about leaving.",
+        "A request to stop was unsuccessful."
+      ],
+      "notes": "A single active-status field can combine these states. Predicting it precisely does not identify which state generated revenue. Record attempts and completed requests when assessing exit, subject to privacy and access constraints."
+    },
+    {
+      "kind": "table",
+      "title": "Adaptive Allocation Follows Its Objective",
+      "headers": [
+        "Synthetic Policy",
+        "Delayed Share",
+        "Expected Understanding"
+      ],
+      "rows": [
+        [
+          "Conversion only",
+          "94.1%",
+          "66.18%"
+        ],
+        [
+          "Comprehension constraint",
+          "0%",
+          "85.00%"
+        ]
+      ],
+      "caption": "1,000 assignments; specified response probabilities.",
+      "notes": "The conversion policy explores 10% of the time. The constrained policy admits only interfaces with assumed understanding at least 0.80. Those probabilities are known in the illustration; a real constraint would require separate measurement and uncertainty."
+    },
+    {
+      "kind": "art",
+      "title": "A Goal Worth Pursuing",
+      "image": "deliberation_courtyard",
+      "description": "Chinese ink-and-color courtyard with figures pausing in deliberation.",
+      "notes": "An objective directs an adaptive policy before any optimization occurs. Ask whether the objective can be justified to the person whose choice the policy changes."
+    },
+    {
+      "kind": "bullets",
+      "title": "State the Maxim",
+      "bullets": [
+        "Defer a mandatory cost after search effort.",
+        "Use reluctance to restart to increase conversion.",
+        "Ask whether the practice respects the customer’s reasons."
+      ],
+      "notes": "A Kantian assessment concerns the principle governing the action and respect for persons as ends. The empirical premise about delayed information and its consequences must be established for the practice under consideration. Source: (Kant, 1785, 4:429)."
+    },
+    {
+      "kind": "figure",
+      "title": "Build the Scanlonian Argument",
+      "figure": "../06_Lecture_Notes/figures/M09_grubhub_reasons.tex",
+      "caption": "Premises, personal objections, and feasible alternatives.",
+      "description": "The diagram connects empirical and normative premises to objections, replies, and a conditional judgment.",
+      "notes": "A conversion gain alone does not answer the objection of a customer facing avoidable costs of comparison or exit. Compare the strongest individual complaints under alternative principles. Source: (Scanlon, 1998, chapter 5).",
+      "figure_height": 0.68
+    },
+    {
+      "kind": "bullets",
+      "title": "Take the Strongest Reply Seriously",
+      "bullets": [
+        "Delivery requires resources.",
+        "Workers and restaurants can have substantial interests.",
+        "Transparent charges may support a valuable service."
+      ],
+      "notes": "Trace the firm’s claimed loss to actual burdens on people. Then assess whether early disclosure or easier exit addresses the consumer’s objection while allowing cost recovery. Profit and a personal moral complaint are not interchangeable quantities."
+    },
+    {
+      "kind": "bullets",
+      "title": "Evidence Can Revise a Critique",
+      "bullets": [
+        "Current menus disclose service percentages.",
+        "The pilot fee waiver is real.",
+        "Customer understanding still requires evidence."
+      ],
+      "notes": "The case retains observations favorable to the platform. A critic should revise the empirical premise when a practice changes. This requirement strengthens the argument by making its conclusion responsive to evidence."
+    },
+    {
+      "kind": "bullets",
+      "title": "The Entered Order",
+      "bullets": [
+        "Additional mandatory-fee disclosure.",
+        "Fee disclosure when selected items are displayed.",
+        "Cancellation at least as easy to find and use as enrollment."
+      ],
+      "notes": "These requirements arise from the December 31, 2024 order, sections I and VI, in FTC v. Grubhub. Government charges and optional tips receive specified treatment. This sampled interface review is not a comprehensive legal-compliance determination."
+    },
+    {
+      "kind": "bullets",
+      "title": "A Broader Policy Inquiry",
+      "bullets": [
+        "Food-delivery fee notice issued April 16, 2026.",
+        "The agency requested evidence and comments.",
+        "The notice itself created no final rule."
+      ],
+      "notes": "The advance notice is 91 FR 20381, RIN 3084-AB88. Keep it separate from the case-specific entered order and from general cancellation-rule litigation. Source: (FTC, 2026)."
+    },
+    {
+      "kind": "bullets",
+      "title": "Reproduce the Evidence",
+      "bullets": [
+        "Frozen observations and source hashes.",
+        "Complete Python and independent arithmetic checks.",
+        "Separate historical, observed, and synthetic outputs."
+      ],
+      "notes": "Run the code from the Grubhub case directory. A new live collection is a new sample. The existing release does not contain a repeated 90-basket panel, final checkout totals, or customer microdata. Links: [Data and code](../03_Data_and_Code/Grubhub/README.md); [Complete notes](../06_Lecture_Notes/cases/Grubhub.md)."
+    },
+    {
+      "kind": "bullets",
+      "title": "A Justified Recommendation",
+      "bullets": [
+        "Disclose costs when they inform comparison.",
+        "Honor a decision to leave.",
+        "State what evidence could change the policy."
+      ],
+      "notes": "The recommendation connects a concrete practice to personal reasons and a feasible alternative. Analytics can reveal mechanisms, quantify comparisons, and assess uncertainty. The analyst remains responsible for defending the purpose of the intervention."
+    }
+  ]
+}

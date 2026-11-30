@@ -867,3 +867,7 @@ Decision-focused econometrics evaluates actions through losses in relevant state
 ## 3.23 Advertising Allocation and Prior Demand
 
 Across 50 historical trading areas, a 100-point increase in relative media intensity is associated with 0.801 additional percentage points of cigarette-brand share. The company report acknowledges that brand share helped determine media allocation. The [replication](../cases/Tobacco_Advertising.md#reproducing-the-companys-regression) reproduces the printed coefficient and evaluates its sensitivity while keeping the causal assignment problem explicit (Princiotta, 1981).
+
+## 3.24 Fee Packaging and a Descriptive Slope
+
+The [Grubhub case](../cases/Grubhub.md) relates posted delivery charges to service percentages across 29 selected menus. The negative slope summarizes fee packaging in that sample. Restaurant conditions can determine both components, so the slope does not identify the effect of changing a service rate. The complete calculation accompanies the institutional explanation.

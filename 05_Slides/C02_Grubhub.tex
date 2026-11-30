@@ -1,0 +1,526 @@
+\input{theme.tex}
+\title{Marketing Analytics}
+\subtitle{Grubhub: Fees, Exit, and Consumer Agency}
+\author{By Nathan Yang}
+\date{}
+\begin{document}
+\begin{frame}\titlepage\end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/crowded_market.png}};
+\end{tikzpicture}
+\note{A customer compares offers under limited time and information. The image is a conceptual analogy. Prices, information timing, and the ability to leave determine the practical choice.}
+\end{frame}
+\begin{frame}{The Platform’s Decision}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item When should mandatory charges appear?
+\item How easily should a subscriber leave?
+\item What counts as a successful transaction?
+\end{slidebullets}
+\vfill
+\note{A conversion measure records whether an order is completed. The justification for increasing conversion depends on the information and opportunities available to the person completing it.}
+\end{frame}
+\begin{frame}{Three Records, Three Questions}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{../06_Lecture_Notes/figures/M09_grubhub_evidence.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Historical allegations, legal requirements, and a current snapshot.\par}
+\note{The complaint is a selected adversarial record. The entered order imposes obligations without admission of the allegations. The current sample supplies observed interface facts at one address and time.}
+\end{frame}
+\begin{frame}{The Historical Record}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Complaint filed December 17, 2024.
+\item Order entered December 31, 2024.
+\item Allegations resolved without admission.
+\end{slidebullets}
+\vfill
+\note{The defendants neither admitted nor denied the allegations apart from jurisdictional facts. The case can scrutinize the described mechanism while preserving that procedural status. Sources: (FTC and Illinois, 2024; U.S. District Court, 2024, finding 4).}
+\end{frame}
+\begin{frame}{What Was Advertised?}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{../06_Lecture_Notes/figures/M09_grubhub_fees.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small One example reproduced in the complaint.\par}
+\note{Figure 5 and paragraph 47 support the amounts. The screenshot capture date is unknown. Its appearance in a complaint supplies no representative frequency of affected transactions. Source: (FTC and Illinois, 2024).}
+\end{frame}
+\begin{frame}{A Payment and a Burden}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Full payment includes food, service, tax, and tip.
+\item An unexpected charge can alter a decision.
+\item Welfare requires a relevant alternative.
+\end{slidebullets}
+\vfill
+\note{The USD 16.57 total is not a harm estimate. A customer may value food and delivery. Ask whether complete information would change the order, restaurant choice, or decision to purchase, and whether the delayed information wastes time.}
+\end{frame}
+\begin{frame}{Search Effort Changes the Decision}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Choose a restaurant.
+\item Construct an order.
+\item Discover a mandatory charge.
+\end{slidebullets}
+\vfill
+\note{A customer who reaches a late fee has already spent effort. Restarting can be costly even when the final payment button can be declined. The complaint reports a fee presentation test with unchanged total fees, but does not release the microdata or effect uncertainty. Source: (FTC and Illinois, 2024, paragraphs 50–56).}
+\end{frame}
+\begin{frame}{Current Evidence Changes the Premise}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Delivery charges appeared on available menus.
+\item Service percentages appeared beside them.
+\item A displayed threshold offered a fee waiver.
+\end{slidebullets}
+\vfill
+\note{These are November 29, 2026 observations at the public Chicago reference address. They qualify an assertion that the historical disclosure allegation describes the current sampled menus. They do not establish every checkout condition.}
+\end{frame}
+\begin{frame}{The Current Sampling Frame}
+\usebeamercolor[fg]{normal text}
+\vfill
+\centering
+{\small\begin{tabular}{lr}
+\toprule
+Record & Count \\
+\midrule
+Selected menus & 30 \\
+Fees displayed & 29 \\
+Closed restaurant & 1 \\
+Separate pilot bags & 3 \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+One address, one collection date, logged-out nonmember.
+\vfill
+\note{The first 30 All Stores listings define a platform-ranked convenience sample. The three bags come from a separate restaurant. They are neither repeated waves nor 90 checkout observations.}
+\end{frame}
+\begin{frame}{Missing is Different from Zero}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Retain the closed restaurant.
+\item State the 29-menu fee denominator.
+\item Leave final checkout fields unavailable.
+\end{slidebullets}
+\vfill
+\note{Final checkout required an account in the pilot. Taxes, tips, and final checkout totals remain missing. Filling these values with zero would fabricate an observation; dropping the closure silently would obscure the sampling process.}
+\end{frame}
+\begin{frame}{Three Observed Bags}
+\usebeamercolor[fg]{normal text}
+\vfill
+\centering
+{\small\begin{tabular}{lrrr}
+\toprule
+Quantity & Food & Fees & Food + Fees \\
+\midrule
+1 & 10.49 & 4.48 & 14.97 \\
+4 & 41.96 & 8.70 & 50.66 \\
+5 & 52.45 & 0.00 & 52.45 \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+USD before tax and tip; one item, one pilot restaurant.
+\vfill
+\note{The item costs USD 10.49. Charged fees at five units were zero. Crossed-out comparison amounts are stored separately and are not added to the charged total.}
+\end{frame}
+\begin{frame}{Crossing the Threshold}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{../06_Lecture_Notes/figures/M09_grubhub_bags.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small An extra item adds USD 1.79 before tax and tip.\par}
+\note{Four to five items adds USD 10.49 in food and reduces fees by USD 8.70. A customer who already values the extra food may benefit. The observation contains no actual customer choice or valuation.}
+\end{frame}
+\begin{frame}{The Incremental Decision}
+\usebeamercolor[fg]{normal text}
+\noindent Calculate the extra payment before tax and tip.
+\medskip
+\[
+\Delta P=\Delta B-\Delta F=10.49-8.70=1.79
+\]
+\medskip
+\noindent Additional food spending less the fee reduction, in USD.
+\note{B is food subtotal and F is the reduction in charged fees. The comparison excludes tax and tip. The consumer should compare the incremental cost with the value of the additional food and its other consequences.}
+\end{frame}
+\begin{frame}{Check the Posted Rule}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item One small bag displayed a USD 2.49 service fee.
+\item Sixteen percent of its subtotal is about USD 1.68.
+\item Preserve the observation and investigate the rule.
+\end{slidebullets}
+\vfill
+\note{The minimum-fee rule was not established. Above the waiver threshold, the crossed-out service amount also differed from the menu cap, while the charged amount was zero. A cleaning rule should not force distinct interface fields to agree.}
+\end{frame}
+\begin{frame}{A Descriptive Regression}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Outcome: posted delivery fee in USD.
+\item Regressor: posted service percentage.
+\item Slope: −0.186 USD per percentage point.
+\end{slidebullets}
+\vfill
+\note{The regression uses 29 available selected menus. It summarizes fee packaging within that sample. Restaurant contracts and delivery conditions may determine both variables, so changing a rate is a separate causal question.}
+\end{frame}
+\begin{frame}{Group the Fee Profiles}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{../06_Lecture_Notes/figures/M09_grubhub_clusters.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Three clusters; 29 available menus.\par}
+\note{The clusters contain 3, 15, and 11 menus. These are fee profiles, not customer segments or classifications of harm. The cap is excluded because it is proportional to the percentage in this snapshot.}
+\end{frame}
+\begin{frame}{A Cluster Needs a Purpose}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Standardize comparable analytical dimensions.
+\item Inspect two, three, and four clusters.
+\item Ask whether the grouping informs collection or choice.
+\end{slidebullets}
+\vfill
+\note{The source program reports silhouette values for each cluster count. Small selected samples and repeated fee profiles can produce clean-looking partitions with little behavioral meaning. The interpretation should remain at the menu level.}
+\end{frame}
+\begin{frame}{Retrieve, Then Read}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Fourteen selected complaint paragraphs.
+\item Compare fee and cancellation queries.
+\item Assess clusters against explicit teaching codes.
+\end{slidebullets}
+\vfill
+\note{TF–IDF helps locate candidate passages. The selected paragraphs have single-coder teaching labels. Read the full paragraph and its page context before using it as evidence. Corpus frequencies do not measure transaction prevalence.}
+\end{frame}
+\begin{frame}{Who Produced the Record?}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item The platform records transactions.
+\item Plaintiffs select allegations and examples.
+\item The analyst defines outcomes and exclusions.
+\end{slidebullets}
+\vfill
+\note{Data are shaped by institutional purposes. An internally consistent table can omit attempted cancellation, confusion, or lost search time. Identify which experience the recording process makes visible and what additional evidence would address a consequential gap.}
+\end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/voices_pavilion.png}};
+\end{tikzpicture}
+\note{A budget-constrained customer, a restaurant owner, and a delivery worker may raise different objections. The illustration introduces the activity’s comparison of personal burdens and feasible alternatives.}
+\end{frame}
+\begin{frame}{Activity: Recommend a Policy}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Compare early disclosure, delayed disclosure, and a fee waiver.
+\item Name the strongest individual burden.
+\item Reach a conclusion using “ought.”
+\end{slidebullets}
+\vfill
+\note{Minutes 75–80: read the public worksheet and make an individual judgment. Use the historical fee example and current bag observations. The exercise is ungraded. Worksheet: [Fees, Exit, and a Reasonable Objection](../07\_Labs/Grubhub/README.md).}
+\end{frame}
+\begin{frame}{Separate the Premises}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item What was observed?
+\item What is alleged or assumed?
+\item Which principle supports the proposed action?
+\end{slidebullets}
+\vfill
+\note{Minutes 80–85: compare individual premises in the group. An observed fee supports a payment calculation. A mechanism involving confusion requires additional evidence. A normative premise explains why a particular burden matters.}
+\end{frame}
+\begin{frame}{Compare Feasible Alternatives}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Recover delivery costs transparently.
+\item Keep the option to decline an offer.
+\item Honor a request to stop recurring charges.
+\end{slidebullets}
+\vfill
+\note{Minutes 85–90: compare the consumer’s objection with the personal interests of workers and restaurant owners. Ask whether early disclosure and easy exit address the conflict while preserving a valuable service.}
+\end{frame}
+\begin{frame}{Cross-Examine the Argument}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Which fact would change the judgment?
+\item Does conversion establish benefit?
+\item Does a positive fee establish harm?
+\end{slidebullets}
+\vfill
+\note{Minutes 90–95: exchange arguments with another group. Require a concrete answer about information, behavior, and the relevant alternative. Include the current evidence favorable to the platform.}
+\end{frame}
+\begin{frame}{State the Reasoned Decision}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Empirical premise and strongest objection.
+\item Strongest reply and feasible policy.
+\item Revised conclusion; then a ten-minute break.
+\end{slidebullets}
+\vfill
+\note{Minutes 95–100: report the revised recommendation. Break from minute 100 to 110. No additional activity or grading requirement is implied.}
+\end{frame}
+\begin{frame}{An Experiment on Disclosure}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Hold the final price and available food fixed.
+\item Randomize when mandatory charges appear.
+\item Measure every assigned participant.
+\end{slidebullets}
+\vfill
+\note{An independent prototype can compare information timing without manipulating real platform customers. Prespecify informed-choice and commercial outcomes. Any actual human-participant study requires an appropriate protocol and institutional review.}
+\end{frame}
+\begin{frame}{Selecting Purchasers Changes the Comparison}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{../06_Lecture_Notes/figures/M09_grubhub_selection.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Completion is a post-assignment outcome.\par}
+\note{Conditioning on completed orders can associate random assignment with budget or urgency. The main intention-to-treat comparison includes participants who decline to buy.}
+\end{frame}
+\begin{frame}{The Synthetic Trial}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item 1,600 generated participants.
+\item Balanced assignment within urgency strata.
+\item Completion and understanding for everyone.
+\end{slidebullets}
+\vfill
+\note{Budget and urgency are generated before treatment. The response probabilities are specified teaching assumptions. No generated participant or treatment effect is a Grubhub customer observation.}
+\end{frame}
+\begin{frame}{Two Outcomes, Different Implications}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{../06_Lecture_Notes/figures/M09_grubhub_experiment.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Synthetic effects with 95\% normal intervals.\par}
+\note{Completion changes by 2.90 percentage points, with interval −1.86 to 7.66. Understanding changes by −15.31 points, with interval −19.48 to −11.15. Preserve both outcomes; neither is an estimate of the company’s treatment effect.}
+\end{frame}
+\begin{frame}{Plan for a Meaningful Difference}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Specify five percentage points before collecting data.
+\item Use a conservative binary-outcome variance.
+\item About 1,570 participants per arm for 80\% power.
+\end{slidebullets}
+\vfill
+\note{This normal approximation uses a two-sided 5\% test and baseline 0.5. It excludes attrition and multiplicity allowances. The 1,600-person simulation is smaller than this planning target. An imprecise result cannot establish negligible harm.}
+\end{frame}
+\begin{frame}{Prediction Leaves the Goal Open}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Fit preprocessing on training participants.
+\item Evaluate completion on held-out participants.
+\item Ask whether the predicted action serves the customer.
+\end{slidebullets}
+\vfill
+\note{The synthetic model uses 1,120 training and 480 test records. Brier scores are 0.227 for the logistic model and 0.237 for a training-rate baseline. This improvement addresses prediction; customer understanding remains a separate outcome.}
+\end{frame}
+\begin{frame}{Which Product Attributes Count?}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Total price and delivery time.
+\item Early information and easy exit.
+\item A credible outside option.
+\end{slidebullets}
+\vfill
+\note{The conjoint-style illustration supplies coefficients and calculates conditional choice shares. A real study must make future exit burdens intelligible and distinguish stated choice from informed consent. No consumer preferences are estimated in this dataset.}
+\end{frame}
+\begin{frame}{When Retention Includes Failed Exit}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{../06_Lecture_Notes/figures/M09_grubhub_retention.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Synthetic twelve-month values per initial subscriber.\par}
+\note{At zero exit failure, firm margin is USD 18.57. At 20\% initial failure it is USD 19.82, with USD 3.14 unwanted charges. Transition probabilities, prices, margins, and discounting are explicit model inputs.}
+\end{frame}
+\begin{frame}{An Active Subscription Has Several Meanings}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item The customer values continued service.
+\item The customer changed their mind about leaving.
+\item A request to stop was unsuccessful.
+\end{slidebullets}
+\vfill
+\note{A single active-status field can combine these states. Predicting it precisely does not identify which state generated revenue. Record attempts and completed requests when assessing exit, subject to privacy and access constraints.}
+\end{frame}
+\begin{frame}{Adaptive Allocation Follows Its Objective}
+\usebeamercolor[fg]{normal text}
+\vfill
+\centering
+{\small\begin{tabular}{lrr}
+\toprule
+Synthetic Policy & Delayed Share & Expected Understanding \\
+\midrule
+Conversion only & 94.1\% & 66.18\% \\
+Comprehension constraint & 0\% & 85.00\% \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+1,000 assignments; specified response probabilities.
+\vfill
+\note{The conversion policy explores 10\% of the time. The constrained policy admits only interfaces with assumed understanding at least 0.80. Those probabilities are known in the illustration; a real constraint would require separate measurement and uncertainty.}
+\end{frame}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+\node[inner sep=0pt] at (current page.center) {\includegraphics[width=\paperwidth,height=\paperheight,keepaspectratio]{assets/deliberation_courtyard.png}};
+\end{tikzpicture}
+\note{An objective directs an adaptive policy before any optimization occurs. Ask whether the objective can be justified to the person whose choice the policy changes.}
+\end{frame}
+\begin{frame}{State the Maxim}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Defer a mandatory cost after search effort.
+\item Use reluctance to restart to increase conversion.
+\item Ask whether the practice respects the customer’s reasons.
+\end{slidebullets}
+\vfill
+\note{A Kantian assessment concerns the principle governing the action and respect for persons as ends. The empirical premise about delayed information and its consequences must be established for the practice under consideration. Source: (Kant, 1785, 4:429).}
+\end{frame}
+\begin{frame}{Build the Scanlonian Argument}
+\usebeamercolor[fg]{normal text}
+\centering
+\begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.68\textheight}
+\input{../06_Lecture_Notes/figures/M09_grubhub_reasons.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Premises, personal objections, and feasible alternatives.\par}
+\note{A conversion gain alone does not answer the objection of a customer facing avoidable costs of comparison or exit. Compare the strongest individual complaints under alternative principles. Source: (Scanlon, 1998, chapter 5).}
+\end{frame}
+\begin{frame}{Take the Strongest Reply Seriously}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Delivery requires resources.
+\item Workers and restaurants can have substantial interests.
+\item Transparent charges may support a valuable service.
+\end{slidebullets}
+\vfill
+\note{Trace the firm’s claimed loss to actual burdens on people. Then assess whether early disclosure or easier exit addresses the consumer’s objection while allowing cost recovery. Profit and a personal moral complaint are not interchangeable quantities.}
+\end{frame}
+\begin{frame}{Evidence Can Revise a Critique}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Current menus disclose service percentages.
+\item The pilot fee waiver is real.
+\item Customer understanding still requires evidence.
+\end{slidebullets}
+\vfill
+\note{The case retains observations favorable to the platform. A critic should revise the empirical premise when a practice changes. This requirement strengthens the argument by making its conclusion responsive to evidence.}
+\end{frame}
+\begin{frame}{The Entered Order}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Additional mandatory-fee disclosure.
+\item Fee disclosure when selected items are displayed.
+\item Cancellation at least as easy to find and use as enrollment.
+\end{slidebullets}
+\vfill
+\note{These requirements arise from the December 31, 2024 order, sections I and VI, in FTC v. Grubhub. Government charges and optional tips receive specified treatment. This sampled interface review is not a comprehensive legal-compliance determination.}
+\end{frame}
+\begin{frame}{A Broader Policy Inquiry}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Food-delivery fee notice issued April 16, 2026.
+\item The agency requested evidence and comments.
+\item The notice itself created no final rule.
+\end{slidebullets}
+\vfill
+\note{The advance notice is 91 FR 20381, RIN 3084-AB88. Keep it separate from the case-specific entered order and from general cancellation-rule litigation. Source: (FTC, 2026).}
+\end{frame}
+\begin{frame}{Reproduce the Evidence}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Frozen observations and source hashes.
+\item Complete Python and independent arithmetic checks.
+\item Separate historical, observed, and synthetic outputs.
+\end{slidebullets}
+\vfill
+\note{Run the code from the Grubhub case directory. A new live collection is a new sample. The existing release does not contain a repeated 90-basket panel, final checkout totals, or customer microdata. Links: [Data and code](../03\_Data\_and\_Code/Grubhub/README.md); [Complete notes](../06\_Lecture\_Notes/cases/Grubhub.md).}
+\end{frame}
+\begin{frame}{A Justified Recommendation}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Disclose costs when they inform comparison.
+\item Honor a decision to leave.
+\item State what evidence could change the policy.
+\end{slidebullets}
+\vfill
+\note{The recommendation connects a concrete practice to personal reasons and a feasible alternative. Analytics can reveal mechanisms, quantify comparisons, and assess uncertainty. The analyst remains responsible for defending the purpose of the intervention.}
+\end{frame}
+\end{document}

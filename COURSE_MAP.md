@@ -113,3 +113,7 @@ The [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketing-A
 ## Historical Tobacco Advertising
 
 The [complete case](03_Data_and_Code/Tobacco_Advertising/README.md) carries archival evidence through M1–M9. Its [method map](03_Data_and_Code/Tobacco_Advertising/METHOD_MAP.md) distinguishes observed commercial calculations, lung-cancer mortality, synthetic exercises, and normative premises. [Notes](06_Lecture_Notes/cases/Tobacco_Advertising.md), a [45-slide alternative class sequence](05_Slides/C01_Tobacco_Advertising.md), and a [midpoint activity](07_Labs/Tobacco_Advertising/README.md) are available.
+
+## Grubhub: Fees, Exit, and Consumer Agency
+
+The [worked case](03_Data_and_Code/Grubhub/README.md) spans M1–M9 through observed prices, source interpretation, descriptive regression, clusters, text retrieval, and separate synthetic choice, retention, experiment, prediction, and adaptive-policy calculations. The [method map](03_Data_and_Code/Grubhub/METHOD_MAP.md) states the supported question for each module. [Notes](06_Lecture_Notes/cases/Grubhub.md) and a [45-slide alternative session](05_Slides/C02_Grubhub.md) connect the calculations to informed choice and reasonable rejection.

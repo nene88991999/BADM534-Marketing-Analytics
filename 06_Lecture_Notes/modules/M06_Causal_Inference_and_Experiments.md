@@ -3352,3 +3352,7 @@ In the electricity case, operating dates may fail to capture preparatory exposur
 ## 6.56 Campaign Exposure and Delayed Mortality
 
 A national campaign date does not by itself identify a control population. Female and male lung-cancer mortality have different historical trajectories, and brand sales can change through switching. A [campaign-effect design](../cases/Tobacco_Advertising.md#an-empirical-design-that-matches-the-claim) therefore needs exposure, a suitable comparison, and a horizon that accommodates accumulated risk. Synthetic comprehension experiments and difference-in-differences calculations distinguish weak detection from an unsupported counterfactual.
+
+## 6.57 Disclosure Timing and the Assigned Population
+
+The [Grubhub case](../cases/Grubhub.md) randomizes disclosure timing in a clearly labeled simulation while holding the economic offer fixed. Completion and understanding are measured for all assigned participants. Selecting purchasers can introduce bias through post-assignment behavior. The example retains both effects and their intervals, together with a prospective sample-size calculation for a meaningful difference.

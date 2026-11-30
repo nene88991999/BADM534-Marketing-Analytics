@@ -21192,6 +21192,70 @@
    "rights": "See 03_Data_and_Code/Tobacco_Advertising/RIGHTS.md; third-party rights retained.",
    "verified_via": "downloaded files and source-table inspection",
    "reviewed_on": "2026-11-29"
+  },
+  {
+   "id": "grubhub-complaint-2024",
+   "folder": "57_Grubhub_and_Consumer_Agency",
+   "category": "CONSUMER_AGENCY_CASE",
+   "section": "Fees, Exit, and Consumer Agency",
+   "priority": "supplementary",
+   "title": "Complaint in FTC and Illinois v. Grubhub",
+   "authors": "Federal Trade Commission and People of Illinois",
+   "year": 2024,
+   "type": "legal_record",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2024-12-17-GrubhubComplaint.pdf",
+   "access": "Public text accessible; original FTC PDF binary download blocked",
+   "modules": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "M9"
+   ],
+   "summary": "Historical allegations about fees, enrollment, and cancellation; no admission in settlement.",
+   "wiki_use": "Replicable case and moral argument",
+   "local_files": [
+    "03_Data_and_Code/Grubhub/data/raw/FTC_Illinois_Complaint_2024_extracted.json"
+   ],
+   "rights": "Official legal text; see case RIGHTS.md",
+   "verified_via": "Public PDF text and page inspection",
+   "reviewed_on": "2026-11-29"
+  },
+  {
+   "id": "grubhub-order-2024",
+   "folder": "57_Grubhub_and_Consumer_Agency",
+   "category": "CONSUMER_AGENCY_CASE",
+   "section": "Fees, Exit, and Consumer Agency",
+   "priority": "supplementary",
+   "title": "Entered Stipulated Order",
+   "authors": "U.S. District Court, Northern District of Illinois",
+   "year": 2024,
+   "type": "legal_record",
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/013_2024-12-31_grubhub_stipulated_order.pdf",
+   "access": "Public text accessible; original FTC PDF binary download blocked",
+   "modules": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "M9"
+   ],
+   "summary": "Case-specific disclosure and cancellation obligations; entered December 31, 2024.",
+   "wiki_use": "Replicable case and moral argument",
+   "local_files": [
+    "03_Data_and_Code/Grubhub/data/raw/District_Court_Order_2024_extracted.json"
+   ],
+   "rights": "Official legal text; see case RIGHTS.md",
+   "verified_via": "Public PDF text and page inspection",
+   "reviewed_on": "2026-11-29"
   }
  ]
 }

@@ -1,0 +1,7 @@
+\begin{tikzpicture}\begin{axis}[width=12cm,height=7cm,xlabel={Posted service fee (\%)},ylabel={Posted delivery fee (USD)},
+xmin=9,xmax=17,ymin=0,ymax=4.6,xtick={10,12.5,16},legend pos=north west]
+\addplot[only marks,mark=triangle*,mark size=3pt,IlliniOrange] coordinates {(10.0,1.99) (10.0,4.0) (10.0,3.0)};\addlegendentry{Cluster 1}
+\addplot[only marks,mark=*,mark size=3pt,IlliniBlue] coordinates {(16.0,0.99) (16.0,1.49) (16.0,0.99) (16.0,0.99) (16.0,0.99) (16.0,1.49) (16.0,1.49) (12.5,0.99) (16.0,1.49) (16.0,0.99) (16.0,1.49) (16.0,0.99) (16.0,1.49) (16.0,1.49) (16.0,1.49)};\addlegendentry{Cluster 2}
+\addplot[only marks,mark=square*,mark size=3pt,Patina] coordinates {(16.0,1.99) (16.0,1.99) (16.0,3.49) (16.0,1.99) (16.0,1.99) (16.0,1.99) (16.0,1.99) (16.0,1.99) (16.0,1.99) (16.0,1.99) (16.0,1.99)};\addlegendentry{Cluster 3}
+\node[font=\footnotesize,align=center] at (axis cs:13,3.8) {29 menus; overlapping points\\represent identical fee profiles};
+\end{axis}\end{tikzpicture}

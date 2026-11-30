@@ -45,3 +45,7 @@ Edit [session sources](source/sessions.json), [the common theme](theme.tex), and
 [Tobacco Advertising and Consumer Agency: PDF](C01_Tobacco_Advertising.pdf) | [Complete Companion](C01_Tobacco_Advertising.md) | [Editable LaTeX](C01_Tobacco_Advertising.tex)
 
 This alternative 170-minute sequence has 45 slides, original ad images, nine editable TikZ diagrams, two existing Chinese ink-and-color illustrations, and a midpoint activity on slides 22–26. It is separate from the 15 scheduled meeting decks and the 675-slide combined file. [Detailed notes](../06_Lecture_Notes/Tobacco_Advertising_Case.pdf) and [complete Python](../03_Data_and_Code/Tobacco_Advertising/README.md) supply the calculations.
+
+## Grubhub Case
+
+[C02: Fees, Exit, and Consumer Agency](C02_Grubhub.pdf) contains 45 slides for an alternative 170-minute sequence, with a 25-minute activity on slides 22–26 and a ten-minute break. It adds no calendar meeting. The [Markdown companion](C02_Grubhub.md), [full notes](../06_Lecture_Notes/cases/Grubhub.md), and [data and code](../03_Data_and_Code/Grubhub/README.md) supply the evidence and complete calculations.

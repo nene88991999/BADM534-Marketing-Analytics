@@ -1,0 +1,6 @@
+\begin{tikzpicture}\begin{axis}[width=12cm,height=7cm,ylabel={Delayed minus early disclosure (pp)},
+xmin=.5,xmax=2.5,xtick={1,2},xticklabels={Completion,Cost understanding},ymin=-30,ymax=20]
+\addplot[IlliniBlue,dashed] coordinates {(.5,0)(2.5,0)};
+\addplot[only marks,mark=*,mark size=3pt,IlliniOrange,error bars/.cd,y dir=both,y explicit] coordinates {(1,2.8984) +- (0,4.7611) (2,-15.3127) +- (0,4.1670)};
+\node[font=\footnotesize,align=center] at (axis cs:1.5,15) {Synthetic experiment: 1,600 participants\\95\% normal intervals; all assigned participants};
+\end{axis}\end{tikzpicture}

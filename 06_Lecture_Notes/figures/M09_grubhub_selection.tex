@@ -1,0 +1,9 @@
+\begin{tikzpicture}
+\node[box,text width=3.1cm] (a) at (0,0) {Randomized\\disclosure timing};
+\node[orangebox,text width=3.1cm] (c) at (4.5,0) {Completed\\purchase};
+\node[box,text width=3.1cm] (u) at (9,0) {Prior budget\\and urgency};
+\node[box,text width=3.1cm] (y) at (4.5,-2.8) {Understanding\\of total cost};
+\draw[edge] (a)--(c);\draw[edge] (u)--(c);
+\draw[edge] (a)--(y);\draw[edge] (u)--(y);
+\node[text width=12cm,align=center] at (4.5,-4.7) {Conditioning on completion can associate assignment with prior needs.\\Assess every assigned participant, including people who decline to buy.};
+\end{tikzpicture}

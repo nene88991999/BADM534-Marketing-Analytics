@@ -2078,3 +2078,7 @@ The later disclosures in §5.27 document discussed recovery mechanisms. Their ti
 ## 5.31 Advertising Language and Visual Context
 
 An emancipation slogan can dominate a text cluster while the image supplies the historical contrast that makes the appeal intelligible. In the [tobacco corpus](../cases/Tobacco_Advertising.md#audience-segmentation-and-text-analysis), removing a repeated slogan changes the three-cluster partition substantially. Image descriptions, coding rationales, and source records remain beside the numerical output, so an interpretation can be challenged at the observation that supports it.
+
+## 5.32 Retrieving an Enforcement Record
+
+The [Grubhub case](../cases/Grubhub.md) uses TF–IDF to retrieve 14 selected complaint paragraphs and compares text clusters with explicit teaching codes. The document is an institutional record assembled to support allegations. Read the passage, preserve its procedural status, and distinguish the frequency of a theme in this selected corpus from the prevalence of a practice among transactions.

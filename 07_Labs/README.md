@@ -40,3 +40,7 @@ Downloaded notebooks in `01_Resources` are references. Saved outputs alone do no
 ## Tobacco Advertising and Consumer Agency
 
 The [replication and deliberation activity](Tobacco_Advertising/README.md) connects image coding, commercial regression, lung-cancer mortality, synthetic experiments, and philosophical argument. The midpoint activity occupies 25 minutes; the remaining replication exercises support independent practice.
+
+## Grubhub: Fees and Consumer Agency
+
+[Public ungraded practice](Grubhub/README.md) combines a 25-minute philosophical argument exercise with optional replication of fee clusters, text retrieval, and a simulated disclosure experiment.

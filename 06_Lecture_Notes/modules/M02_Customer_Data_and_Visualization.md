@@ -2669,3 +2669,7 @@ Corrections must reach users of dependent claims. Retain the earlier source and 
 ## 2.37 Advertising Records and Mortality Denominators
 
 A planned advertising page, a brand’s share of cigarette sales, and a lung-cancer death rate measure different objects. The [tobacco case](../cases/Tobacco_Advertising.md#the-observations-and-their-denominators) preserves those denominators and an unresolved 16-page gap between listed placements and a printed subtotal. Its mortality comparison uses national age-adjusted rates per 100,000, with the observed female increase and subsequent decline on the same scale.
+
+## 2.38 Availability and Fee Disclosure
+
+The [Grubhub case](../cases/Grubhub.md) retains all 30 sampled menus, including one closed restaurant with unobserved fees. Fee summaries use the 29 available menus. The current snapshot records service percentages before basket creation and a genuine fee waiver in the pilot. Those observations qualify any claim that the historical disclosure allegations describe the present sampled interface.

@@ -1,0 +1,13 @@
+{
+  "train_n": 1120,
+  "test_n": 480,
+  "auc": 0.6129786020496404,
+  "brier": 0.2271070416782793,
+  "baseline_brier": 0.2373046875,
+  "features": [
+    "urgency",
+    "budget_usd",
+    "delayed"
+  ],
+  "synthetic": true
+}

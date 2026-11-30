@@ -1,0 +1,6 @@
+\begin{tikzpicture}\begin{axis}[width=12cm,height=7cm,xlabel={Initial exit failure among cancellation requests (\%)},
+ylabel={12-month present value (USD)},xmin=0,xmax=20,ymin=0,ymax=25,legend pos=north west]
+\addplot[IlliniBlue,mark=*] coordinates {(0.0,18.5676) (5.0,18.8814) (10.0,19.1953) (20.0,19.8230)};\addlegendentry{Firm margin}
+\addplot[IlliniOrange,mark=square*] coordinates {(0.0,0.0000) (5.0,0.7839) (10.0,1.5677) (20.0,3.1355)};\addlegendentry{Unwanted charges}
+\node[font=\footnotesize,align=center] at (axis cs:11,12) {Synthetic cohort per initial subscriber\\1\% monthly discount rate};
+\end{axis}\end{tikzpicture}

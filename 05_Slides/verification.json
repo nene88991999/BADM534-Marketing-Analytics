@@ -2,12 +2,12 @@
   "verified_on": "2026-11-29",
   "artifacts": {
     "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": {
-      "pages": 781,
-      "sha256": "3a898a780094d04aba6d0e023045514101f7e5e716503dedb40ec265e4f9659c"
+      "pages": 801,
+      "sha256": "95b7c3c37e1b57085530951a4e38b5cbaebbf4d24a1a160609653fc7fa90bd8b"
     },
     "06_Lecture_Notes/Marketing_Dialectics.pdf": {
-      "pages": 232,
-      "sha256": "16d837af989b43f451b367ec1d2ccb5c68f88ecc72f38272036513db91be9b13"
+      "pages": 251,
+      "sha256": "f94c48b65c19e8487b9af131fe92d3f55b8fa0db8f6183aa48393ec43d7c8755"
     },
     "02_Syllabus/Marketing_Analytics_Syllabus.pdf": {
       "pages": 2,
@@ -84,6 +84,14 @@
     "05_Slides/C01_Tobacco_Advertising.pdf": {
       "pages": 45,
       "sha256": "5b7213bcd73c8164fc9293520ab3c89234726f06d252bee647eb3fc7b82b6434"
+    },
+    "06_Lecture_Notes/Grubhub_Case.pdf": {
+      "pages": 21,
+      "sha256": "9b768e7ee84a59ff23d7e5101c738d25175feac8a9a9a88fb8d5cde21f6de4b9"
+    },
+    "05_Slides/C02_Grubhub.pdf": {
+      "pages": 45,
+      "sha256": "4454200543a3241cbb82ca1feee5501ba5f1a7d031d91cdd7b445fcadf8d1124"
     }
   },
   "session_decks": 15,
@@ -2893,5 +2901,75 @@
     "scheduled_meetings_unchanged": true,
     "staged_export_pipeline_passed": true,
     "staged_export_byte_identical_outputs": 47
+  },
+  "grubhub_case_release_2026_11_29": {
+    "verified_on": "2026-11-29",
+    "python": "3.13.5",
+    "dependencies": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1"
+    },
+    "frozen_inputs": 7,
+    "identical_separate_run_outputs": 27,
+    "local_markdown_links_checked": 1185,
+    "case_notes_pages": 21,
+    "case_slides": 45,
+    "minutes": 170,
+    "activity_minutes": [
+      75,
+      100
+    ],
+    "break_minutes": [
+      100,
+      110
+    ],
+    "course_python_blocks_matching_source": 156,
+    "editable_case_figures": 8,
+    "visual_review": {
+      "all_case_note_pages": true,
+      "all_case_slides": true,
+      "integrated_note_pages": 44,
+      "final_changed_code_pages": true,
+      "final_changed_slide_pages": true
+    },
+    "annotation_status": "AI-assisted single-coder teaching labels; no independent second coder",
+    "observed_scope": "30 menu observations and three separate pilot bags; one address and local date",
+    "unavailable": "No final checkout totals, customer microdata, or longitudinal basket panel",
+    "causal_status": "No estimated Grubhub treatment effects; behavioral examples are synthetic",
+    "checks": [
+      "Frozen-input hashes verified",
+      "Historical and current monetary sums independently reconciled",
+      "Missing checkout fields retained",
+      "Selected paragraph anchors checked",
+      "Synthetic all-participant effects independently recalculated",
+      "Separate output-directory run matches 27 files",
+      "Figure coordinates compared with numerical output",
+      "Pinned dependencies checked",
+      "Local links and case timing checked",
+      "Private folders and dialogue excluded from publication",
+      "Staged repository export retains all seven input hashes and reproduces all 27 outputs"
+    ],
+    "artifacts": {
+      "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": {
+        "pages": 801,
+        "sha256": "95b7c3c37e1b57085530951a4e38b5cbaebbf4d24a1a160609653fc7fa90bd8b"
+      },
+      "06_Lecture_Notes/Marketing_Dialectics.pdf": {
+        "pages": 251,
+        "sha256": "f94c48b65c19e8487b9af131fe92d3f55b8fa0db8f6183aa48393ec43d7c8755"
+      },
+      "06_Lecture_Notes/Grubhub_Case.pdf": {
+        "pages": 21,
+        "sha256": "9b768e7ee84a59ff23d7e5101c738d25175feac8a9a9a88fb8d5cde21f6de4b9"
+      },
+      "05_Slides/C02_Grubhub.pdf": {
+        "pages": 45,
+        "sha256": "4454200543a3241cbb82ca1feee5501ba5f1a7d031d91cdd7b445fcadf8d1124"
+      }
+    },
+    "staged_export_verified": true,
+    "staged_export_matching_outputs": 27
   }
 }
