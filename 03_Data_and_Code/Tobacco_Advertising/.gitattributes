@@ -1,0 +1,2 @@
+# Preserve frozen input bytes so source-manifest hashes survive every checkout.
+data/** -text -whitespace

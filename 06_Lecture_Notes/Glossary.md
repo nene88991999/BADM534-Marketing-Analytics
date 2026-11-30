@@ -12,6 +12,8 @@
 
 **Adstock.** A transformation summarizing current and past advertising exposure under an assumed persistence rule. Its decay parameter controls carryover, and its causal interpretation requires a design addressing the determinants of spending. [M8 §8.3](modules/M08_Current_Topics_and_Integrated_Decisions.md#83-marketing-mix-models-combine-carryover-and-saturation).
 
+**Age-Adjusted Mortality.** A weighted average of age-specific death rates using a fixed standard population. It supports comparisons under that age standard and is not an observed death count. [M2 §2.37](modules/M02_Customer_Data_and_Visualization.md#237-advertising-records-and-mortality-denominators).
+
 **Agency.** A person's capacity to form, revise, and act on purposes. Recorded purchases or continued engagement supply evidence about behavior; assessing agency also requires attention to understanding, alternatives, and authority to refuse. [M9 §9.7](modules/M09_Marketing_Dialectics.md#97-personalization-learning-and-the-ability-to-revise-a-goal); [M9 §9.44](modules/M09_Marketing_Dialectics.md#944-personalization-and-the-learners-authority).
 
 **AI-Assisted Coding.** Developing or revising code with a language model or coding agent. A defensible workflow specifies the task, inspects inputs, implements small steps, and checks the resulting calculations and interpretations independently. [M1 §1.5](modules/M01_Marketing_Analytics_and_Python.md#15-ai-assisted-coding-as-a-sequence-of-verifiable-steps); [M1 §1.14](modules/M01_Marketing_Analytics_and_Python.md#114-specifications-independent-checks-and-retained-skills).
@@ -25,6 +27,8 @@
 **Antinomy.** A conflict in which reason appears to support opposing conclusions about an unconditioned object beyond possible experience. In Kantian dialectic, this concerns reason's claims to knowledge; an ordinary empirical disagreement is not automatically an antinomy (Kant, 1781/1787). [M9 §9.2](modules/M09_Marketing_Dialectics.md#92-transcendental-dialectic-and-the-limits-of-reason).
 
 **Append-Only Record.** A record whose existing content is preserved while later information is added separately. A correction can supersede an earlier decision without erasing it; actual enforcement depends on the permissions covering every writer. [M2 §2.36](modules/M02_Customer_Data_and_Visualization.md#236-preserved-records-and-the-authority-to-revise).
+
+**Archival Selection.** The process through which records survive, are collected, and become visible in an archive. An archive count needs an exposure denominator before it can describe how often an audience encountered a message. [M2 §2.37](modules/M02_Customer_Data_and_Visualization.md#237-advertising-records-and-mortality-denominators).
 
 **Area Under the ROC Curve (ROC AUC).** The probability that a randomly selected positive receives a higher score than a randomly selected negative, plus half the probability of a tie. It summarizes ranking across the two classes without specifying an action threshold. [M7 §7.6](modules/M07_Prediction_and_Machine_Learning.md#76-ranking-and-calibration-answer-different-questions).
 
@@ -69,6 +73,8 @@
 ## C
 
 **Calibration.** Agreement between stated probabilities and observed event frequencies over a defined evaluation population. Calibration concerns probability quality; it does not by itself establish good ranking, equitable treatment, or a justified decision threshold. [M7 §7.6](modules/M07_Prediction_and_Machine_Learning.md#76-ranking-and-calibration-answer-different-questions).
+
+**Campaign-Attributable Mortality.** Deaths caused by a specified campaign relative to a defined alternative exposure regime, population, and horizon. Estimation requires an exposure contrast and counterfactual health outcomes beyond a national mortality curve. [M6 §6.56](modules/M06_Causal_Inference_and_Experiments.md#656-campaign-exposure-and-delayed-mortality).
 
 **Candidate Set.** The alternatives eligible for ranking or recommendation at a particular decision. Evaluation depends on how this set is formed, which options are excluded, and what information was available when selection occurred. [M7 §7.10](modules/M07_Prediction_and_Machine_Learning.md#710-recommendation-models-and-the-candidate-set).
 
@@ -353,6 +359,8 @@
 **Measurement.** The process of representing a defined attribute through observations and rules. Accuracy in recording a variable leaves a further question about whether that variable represents the substantive object named in a claim. [M2 §2.28](modules/M02_Customer_Data_and_Visualization.md#228-electricity-prices-household-bills-and-the-unit-of-harm); [M9 §9.60](modules/M09_Marketing_Dialectics.md#960-the-ontology-of-a-dataset).
 
 **Measurement Error.** A discrepancy between a recorded measure and the quantity it is intended to represent. Its consequences depend on how the error relates to treatment, outcomes, covariates, and selection. [M2 §2.16](modules/M02_Customer_Data_and_Visualization.md#216-mcdonalds-measuring-ice-cream-availability); [M9 §9.68](modules/M09_Marketing_Dialectics.md#968-worked-assessments-of-the-missing-object).
+
+**Media Index.** Relative advertising allocation per person, calculated as 100 times an area’s spending share divided by its population share. A value of 100 is the national per-person benchmark in the historical tobacco table. [M3 §3.23](modules/M03_Regression.md#323-advertising-allocation-and-prior-demand).
 
 **Mediator.** A variable on a causal pathway from treatment to outcome. Adjusting for it can remove part of the total effect and requires additional assumptions if the target is a direct effect. [M3 §3.20](modules/M03_Regression.md#320-a-control-variable-needs-a-causal-role); [M6 §6.40](modules/M06_Causal_Inference_and_Experiments.md#640-treatment-affected-covariates-in-a-panel).
 

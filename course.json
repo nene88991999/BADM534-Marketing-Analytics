@@ -518,7 +518,18 @@
     "05_Slides/activities/S12.md",
     "05_Slides/activities/S13.md",
     "05_Slides/activities/S14.md",
-    "05_Slides/activities/S15.md"
+    "05_Slides/activities/S15.md",
+    "03_Data_and_Code/Tobacco_Advertising/README.md",
+    "03_Data_and_Code/Tobacco_Advertising/PROVENANCE.md",
+    "03_Data_and_Code/Tobacco_Advertising/DATA_DICTIONARY.md",
+    "03_Data_and_Code/Tobacco_Advertising/CODEBOOK.md",
+    "03_Data_and_Code/Tobacco_Advertising/METHOD_MAP.md",
+    "03_Data_and_Code/Tobacco_Advertising/AGENTS.md",
+    "03_Data_and_Code/Tobacco_Advertising/RIGHTS.md",
+    "06_Lecture_Notes/cases/Tobacco_Advertising.md",
+    "05_Slides/C01_Tobacco_Advertising.md",
+    "07_Labs/Tobacco_Advertising/README.md",
+    "01_Resources/56_Tobacco_Advertising_and_Consumer_Agency/README.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -567,12 +578,12 @@
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-11-29-conceptual-lectures-and-writing-alignment",
+    "revision": "2026-11-29-tobacco-advertising-and-lung-cancer-mortality",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
-    "figures_count": 171,
-    "pages": 750,
+    "figures_count": 180,
+    "pages": 781,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -607,13 +618,14 @@
     "bad_control_examples": "03_Data_and_Code/Bad_Controls/README.md",
     "data_production_examples": "03_Data_and_Code/Data_Production/README.md",
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
-    "python_source_blocks": 139,
+    "python_source_blocks": 149,
     "glossary": "06_Lecture_Notes/Glossary.md",
-    "glossary_terms": 286,
+    "glossary_terms": 290,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
     "evidence_governance": "03_Data_and_Code/Evidence_Governance/README.md",
     "sunk_cost_salience": "03_Data_and_Code/Sunk_Cost_Salience/README.md",
-    "identification_and_protection": "03_Data_and_Code/Identification_and_Protection/README.md"
+    "identification_and_protection": "03_Data_and_Code/Identification_and_Protection/README.md",
+    "tobacco_case": "06_Lecture_Notes/Tobacco_Advertising_Case.pdf"
   },
   "datasets": [
     {
@@ -696,6 +708,23 @@
         "M8",
         "M9"
       ]
+    },
+    {
+      "id": "historical-tobacco-advertising",
+      "index": "03_Data_and_Code/Tobacco_Advertising/README.md",
+      "manifest": "03_Data_and_Code/Tobacco_Advertising/source_manifest.json",
+      "data_type": "Frozen original ad images and source records, company-table transcriptions, government mortality data, separate synthetic exercises",
+      "modules": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8",
+        "M9"
+      ]
     }
   ],
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
@@ -721,7 +750,16 @@
     "activity_index": "05_Slides/activities/README.md",
     "artwork_count": 30,
     "new_conceptual_figures": 31,
-    "conceptual_figure_index": "05_Slides/figures/README.md"
+    "conceptual_figure_index": "05_Slides/figures/README.md",
+    "additional_case_decks": [
+      {
+        "id": "C01",
+        "pdf": "05_Slides/C01_Tobacco_Advertising.pdf",
+        "slides": 45,
+        "minutes": 170,
+        "scheduled_meeting": false
+      }
+    ]
   },
   "term": "Spring 2027",
   "instructor_email": "ncyang@illinois.edu",
@@ -2037,5 +2075,38 @@
     "new_tikz_figures": 2,
     "new_slides": 8,
     "scope": "Exact synthetic group-time and TWFE comparisons, source-attributed teaching crosswalk, and philosophical justification for inquiry; no empirical re-estimation or established net societal effect of a textbook."
+  },
+  "tobacco_advertising": {
+    "status": "available",
+    "index": "03_Data_and_Code/Tobacco_Advertising/README.md",
+    "source_manifest": "03_Data_and_Code/Tobacco_Advertising/source_manifest.json",
+    "notes": "06_Lecture_Notes/cases/Tobacco_Advertising.md",
+    "notes_pdf": "06_Lecture_Notes/Tobacco_Advertising_Case.pdf",
+    "slides": "05_Slides/C01_Tobacco_Advertising.pdf",
+    "slide_companion": "05_Slides/C01_Tobacco_Advertising.md",
+    "activity": "07_Labs/Tobacco_Advertising/README.md",
+    "resources": "01_Resources/56_Tobacco_Advertising_and_Consumer_Agency/README.md",
+    "modules": [
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5",
+      "M6",
+      "M7",
+      "M8",
+      "M9"
+    ],
+    "ads": 36,
+    "trading_areas": 50,
+    "magazine_profiles": 20,
+    "health_outcome": "National age-adjusted lung and bronchus cancer mortality, 1980–2017",
+    "campaign_attributable_deaths": null,
+    "case_slides": 45,
+    "case_minutes": 170,
+    "calendar_change": false,
+    "verification": "03_Data_and_Code/Tobacco_Advertising/results/verification.json",
+    "notes_pages": 30,
+    "release_checks": "03_Data_and_Code/Tobacco_Advertising/REPLICATION_CHECKS.json"
   }
 }

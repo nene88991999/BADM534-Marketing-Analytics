@@ -59,3 +59,9 @@ After changes, run the relevant analyses and `python scripts/check_lecture_code.
 ## Working with an LLM
 
 Provide the relevant module, example README, and [agent guide](../AGENTS.md). Require exact source paths, units, assumptions, and independent numerical checks. The notes support learning; assignment briefs supply assessment-specific permissions and requirements. Regenerate the public context with `python3 scripts/build_llm_context.py` after reviewing changes.
+
+## Tobacco Advertising and Consumer Agency
+
+[Detailed Markdown](cases/Tobacco_Advertising.md) | [Standalone PDF](Tobacco_Advertising_Case.pdf) | [Data and Python](../03_Data_and_Code/Tobacco_Advertising/README.md) | [Slides](../05_Slides/C01_Tobacco_Advertising.md)
+
+The complete case is included before the glossary in both note volumes. Its health outcome is lung-cancer mortality. Historical ads, commercial measurement, and explicit normative premises support the argument; campaign-attributable deaths remain unestimated. M1–M9 contain corresponding links, with the ethical argument in §9.87.

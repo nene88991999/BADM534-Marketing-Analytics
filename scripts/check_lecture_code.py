@@ -6,7 +6,8 @@ root = Path(__file__).resolve().parent.parent
 pattern = re.compile(r"Python source: \[[^\]]+\]\(([^)]+)\).*?\n```python\n(.*?)\n```", re.S)
 checked = 0
 markers = 0
-for module in sorted((root / "06_Lecture_Notes/modules").glob("M*.md")):
+sources = list((root / "06_Lecture_Notes/modules").glob("M*.md")) + list((root / "06_Lecture_Notes/cases").glob("*.md"))
+for module in sorted(sources):
     markers += module.read_text().count("Python source:")
     for relative, code in pattern.findall(module.read_text()):
         source = (module.parent / relative).resolve()

@@ -1,0 +1,5 @@
+group,post,untreated_rate,treatment_effect,synthetic,correct_rate
+comparison,0,0.4,0,True,0.4
+comparison,1,0.42,0,True,0.42
+treated,0,0.5,0,True,0.5
+treated,1,0.55,0.04,True,0.59

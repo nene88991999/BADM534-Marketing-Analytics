@@ -7,6 +7,7 @@ Read the root `AGENTS.md` and `course.json` first. These lecture notes are by Na
 Apply the course [writing guide](../WRITING_STYLE.md). State illustrative values directly after identifying the synthetic setup, connect results to their managerial implications, and remove repeated scope reminders. Preserve complete code and conditions needed for a valid interpretation.
 
 - Edit `modules/M*.md` as the primary prose source. Keep module IDs and numbered section references stable when practical.
+- Edit `cases/Tobacco_Advertising.md` for the historical case. It is included before the glossary in both note volumes and also built as `Tobacco_Advertising_Case.pdf`. Run the case’s `src/sync_notes.py` after changing its Python or generated figures.
 - Edit `Preface.md` for the unnumbered opening of the complete notes. Keep its philosophical argument in the author's voice and exclude collaboration history.
 - Edit `Glossary.md` for the shared, alphabetized glossary at the end of both note volumes. Keep definitions consistent with the linked sections and retain section links. The build places a linked table of contents immediately after each title page and preserves the M1–M9 numbering.
 - Edit `figures/M*.tex` for figures and `figures/style.tex` for shared styling. Keep the PNG filename synchronized with the Markdown image link.

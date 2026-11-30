@@ -1,0 +1,26 @@
+{
+  "campaign_attributable_deaths": null,
+  "mortality": [
+    {
+      "change_1980_to_peak_pct": 72.39950269374225,
+      "change_peak_to_2017_pct": -26.346153846153854,
+      "peak_rate": 41.6,
+      "peak_year_in_1980_2017": 2002,
+      "rate_1980": 24.13,
+      "rate_2017": 30.64,
+      "sex": "Female"
+    },
+    {
+      "change_1980_to_peak_pct": 6.905914295832849,
+      "change_peak_to_2017_pct": -50.872349823321564,
+      "peak_rate": 90.56,
+      "peak_year_in_1980_2017": 1990,
+      "rate_1980": 84.71,
+      "rate_2017": 44.49,
+      "sex": "Male"
+    }
+  ],
+  "outcome": "Lung and bronchus cancer mortality; all causes of this cancer, not a smoking-attributable count.",
+  "reason": "No identified campaign exposure contrast or counterfactual mortality path.",
+  "standard_population": "2000 U.S., 19 age groups"
+}

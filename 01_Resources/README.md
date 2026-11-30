@@ -204,3 +204,7 @@ The [11-source collection](51_Modern_Power_and_Harm_Bounds/README.md) covers 201
 ## Evidence, Claims, and Decisions
 
 [Evidence Governance](53_Evidence_Governance/README.md) reviews a pinned repository protocol and its validator. The original course example distinguishes preserved records, supported claims, and justified decisions, using eight constructed claims about a reported electricity-price estimate. The curated catalog entry is EG01. Upstream source is linked without redistribution.
+
+## Tobacco Advertising and Consumer Agency
+
+[Historical readings and case evidence](56_Tobacco_Advertising_and_Consumer_Agency/README.md) connect archived ads, company records, and national lung-cancer mortality to the main methods and philosophical arguments across the course.

@@ -55,6 +55,8 @@ def frame_tex(s):
             align='l'+'r'*(len(s['headers'])-1)
             body+='\\vfill\n\\centering\n{\\small\\begin{tabular}{'+align+'}\n\\toprule\n'+' & '.join(esc(x) for x in s['headers'])+r' \\'+'\n\\midrule\n'
             body+='\n'.join(' & '.join(esc(x) for x in row)+r' \\' for row in s['rows'])+'\n\\bottomrule\n\\end{tabular}}\n\\par\\medskip\n'+esc(s['caption'])+'\n\\vfill\n'
+        elif kind=='image':
+            body+='\\centering\n\\includegraphics[width=.94\\textwidth,height=.68\\textheight,keepaspectratio]{'+s['image_path']+'}\\par\\medskip\n{\\small '+esc(s['caption'])+'\\par}\n'
         else: raise ValueError(kind)
     note = esc(s.get('notes',''))
     if s.get('source'):
@@ -80,6 +82,7 @@ def companion(session):
         elif k=='equation': lines += [s['intro'],'','$$',s['equation'],'$$','',s['interpretation']]
         elif k=='figure': lines += [s['caption'],'','**Figure description:** '+s['description'],'',f"[Editable TikZ]({s['figure']})"]
         elif k=='art': lines += [f"![{s['description']}](assets/{s['image']}.png)",'',s['description']]
+        elif k=='image': lines += [f"![{s['description']}]({s['image_path']})",'',s['caption']]
         elif k=='code': lines += [s['intro'],'','```python',s['code'].rstrip(),'```','',s['check']]
         elif k=='table':
             lines += ['| '+' | '.join(s['headers'])+' |','| '+' | '.join(['---']*len(s['headers']))+' |']

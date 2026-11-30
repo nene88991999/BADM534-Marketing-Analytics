@@ -21,3 +21,7 @@ Each 25-minute activity begins at minute 75 of its 170-minute session. The five 
 | 15 | [A Decision Defended Before Its Stakeholders](S15.md) |
 
 [Session Plan](../SESSION_PLAN.md) | [Complete Notes](../../06_Lecture_Notes/README.md)
+
+## Historical Tobacco Case
+
+[Independence, Exposure, and Justification](../../07_Labs/Tobacco_Advertising/README.md) is the 25-minute midpoint exercise for the alternative tobacco case deck. Students distinguish visible content from inference, specify a counterfactual, and defend a principle through the strongest personal objections.

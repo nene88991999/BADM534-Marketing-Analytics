@@ -26,6 +26,8 @@ Use title case. Omit draft labels, preparation remarks, cover footers, and narra
 
 Edit `source/sessions.json` as the primary slide content. The builder generates same-stem `.tex` and `.md` companions and compiles each PDF. Edit `theme.tex` for shared layout, `figures/` for slide-specific conceptual diagrams, and `../06_Lecture_Notes/figures/` for shared analytical figures. The Markdown companions must include projected text, equations, tables, code, substantive notes, and figure descriptions.
 
+Edit `source/tobacco_case.json` for the alternative 45-slide historical case and use `build_tobacco_case.py`. Its 170-minute sequence does not add a scheduled meeting.
+
 Keep runnable examples in `../03_Data_and_Code`, with inputs, outputs, and commands. Short projected snippets supplement the full programs. Run affected code, check figures against aggregate tables, compile all affected decks, and inspect every changed page. Check presenter mode when modifying notes layout. Keep build files and preview images in ignored directories.
 
 Update README, `SESSION_PLAN.md`, `session_plan.json`, and `course.json` together when changing coverage. Regenerate `llms-full.txt` from the reviewed publication snapshot. Preserve concurrent resource-library edits and instructor-only folders.

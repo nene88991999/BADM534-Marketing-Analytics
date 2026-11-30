@@ -45,3 +45,7 @@ The checker compares the 15 meeting plans with their session sources, verifies 4
 Render PDFs with Poppler, inspect every page, and review compilation warnings before publication. Check code and equation readability, chart labels, table widths, and text near the orange rules. Check presenter mode separately. Page counts must agree with the content source, and every local link in a companion must resolve. Compilation verifies TeX execution; it does not establish the validity of an empirical interpretation.
 
 The [verification record](verification.json) identifies the current revision, artifact hashes, compilation, visual review, source comparisons, and execution scope. Earlier revisions remain in dated fields.
+
+## Historical Tobacco Case
+
+Edit `source/tobacco_case.json`, then run `python build_tobacco_case.py --tectonic /path/to/tectonic`. The builder uses the common theme and frame renderer. Images remain in `../03_Data_and_Code/Tobacco_Advertising/data/ads/`. After analysis changes, run the case pipeline and `src/sync_notes.py` to refresh the exact Python blocks and generated TikZ before rebuilding PDFs. Render and inspect all 45 case slides and changed notes pages.

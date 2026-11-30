@@ -108,6 +108,14 @@ def main():
         fragments.append(subprocess.check_output([args.pandoc,str(module),
             '--from=markdown+tex_math_dollars','--to=latex','--top-level-division=chapter',
             '--no-highlight','--id-prefix='+module.stem.split('_')[0]+'-','--lua-filter='+str(ROOT/'figure_filter.lua')],cwd=ROOT,text=True))
+    case = ROOT/'cases/Tobacco_Advertising.md'
+    names += re.findall(r'\.\./figures/(M\d+_[a-z_]+)\.png', case.read_text())
+    case_source = build/'Tobacco_Advertising.md'
+    case_source.write_text(re.sub(r'(?m)^(#{1,3} .+)$', r'\1 {.unnumbered}', case.read_text()))
+    fragments.append(subprocess.check_output([args.pandoc, str(case_source),
+        '--from=markdown+tex_math_dollars', '--to=latex', '--top-level-division=chapter',
+        '--no-highlight', '--id-prefix=C01-', '--lua-filter='+str(ROOT/'figure_filter.lua')],
+        cwd=ROOT, text=True))
     for name in names:
         if not (ROOT/'figures'/f'{name}.tex').is_file():
             raise FileNotFoundError(name)
@@ -151,7 +159,9 @@ def main():
         .replace(r'\begin{verbatim}', '\\begin{Verbatim}[breaklines,breakanywhere,fontsize=\\small]')
         .replace(r'\end{verbatim}', '\\end{Verbatim}')
         for fragment in fragments]
-    master.write_text(intro+'\n'.join(fragments)+glossary_latex(args.pandoc, targets)+'\n\\end{document}\n')
+    case_fragment = ('\\clearpage\n\\begingroup\n\\setcounter{figure}{0}\n'
+        '\\renewcommand{\\thefigure}{C.\\arabic{figure}}\n' + fragments.pop() + '\n\\endgroup\n')
+    master.write_text(intro+'\n'.join(fragments)+case_fragment+glossary_latex(args.pandoc, targets)+'\n\\end{document}\n')
     run([args.tectonic,'--keep-logs','--outdir',build,master])
     shutil.copy2(build/'Marketing_Analytics_Lecture_Notes.pdf',ROOT/'Marketing_Analytics_Lecture_Notes.pdf')
     chapter = fragments[-1].replace(r'\label{M09-marketing-dialectics}}',
@@ -184,10 +194,16 @@ def main():
 \pagenumbering{arabic}
 \setcounter{chapter}{8}
 '''
-    standalone.write_text(standalone_intro + chapter +
+    standalone.write_text(standalone_intro + chapter + case_fragment +
         glossary_latex(args.pandoc, targets, standalone=True) + '\n\\end{document}\n')
     run([args.tectonic,'--keep-logs','--outdir',build,standalone])
     shutil.copy2(build/'Marketing_Dialectics.pdf',ROOT/'Marketing_Dialectics.pdf')
+    case_intro = standalone_intro.replace('Marketing Dialectics', 'Tobacco Advertising and Consumer Agency').replace(
+        r'\setcounter{chapter}{8}', '')
+    case_tex = ROOT/'Tobacco_Advertising_Case.tex'
+    case_tex.write_text(case_intro + case_fragment + '\n\\end{document}\n')
+    run([args.tectonic, '--keep-logs', '--outdir', build, case_tex])
+    shutil.copy2(build/'Tobacco_Advertising_Case.pdf', ROOT/'Tobacco_Advertising_Case.pdf')
     if args.figures:
         render_names = args.figure_name or names
         missing = set(render_names) - set(names)

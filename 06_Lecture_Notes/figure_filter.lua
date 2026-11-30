@@ -7,10 +7,15 @@ function Para(el)
       local caption = pandoc.utils.stringify(img.caption):gsub('%%','\\%%'):gsub('&','\\&'):gsub('_','\\_')
       return pandoc.RawBlock('latex', '\\begin{figure}[htbp]\n\\centering\n\\input{figures/'..name..'.tex}\n\\caption{'..caption..'}\\label{fig:'..name..'}\n\\end{figure}')
     end
+    if img.src:match('Tobacco_Advertising/data/ads/') then
+      local path = img.src:gsub('^%.%./%.%./', '../')
+      local caption = pandoc.utils.stringify(img.caption):gsub('%%','\\%%'):gsub('&','\\&'):gsub('_','\\_')
+      return pandoc.RawBlock('latex', '\\begin{figure}[H]\n\\centering\n\\includegraphics[width=.85\\linewidth,height=.50\\textheight,keepaspectratio]{'..path..'}\n\\caption{'..caption..'}\n\\end{figure}')
+    end
   end
 end
 function Header(el)
-  local prefix = PANDOC_STATE.input_files[1]:match("(M%d+)_") or "module"
+  local prefix = PANDOC_STATE.input_files[1]:match("(M%d+)_") or (PANDOC_STATE.input_files[1]:match('Tobacco_Advertising') and 'C01') or "module"
   el.identifier = prefix .. "-" .. el.identifier
   -- LaTeX supplies chapter and section numbers; retain explicit IDs in Markdown.
   if el.content[1] and el.content[1].t == 'Str' then
@@ -30,6 +35,8 @@ function Link(el)
   -- Module sources are one directory deeper than the assembled PDF.
   if el.target:match('^%.%./%.%./') then
     el.target = el.target:gsub('^%.%./%.%./','../')
+  elseif el.target:match('^%.%./cases/') then
+    el.target = el.target:gsub('^%.%./cases/', 'cases/')
   end
   return el
 end

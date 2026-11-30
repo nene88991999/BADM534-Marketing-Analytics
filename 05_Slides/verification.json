@@ -2,12 +2,12 @@
   "verified_on": "2026-11-29",
   "artifacts": {
     "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": {
-      "pages": 750,
-      "sha256": "5225ef7b51c59d9c26419d8cd1be3aeaad5e38bfaa381e9cc93845e8e2ba7745"
+      "pages": 781,
+      "sha256": "3a898a780094d04aba6d0e023045514101f7e5e716503dedb40ec265e4f9659c"
     },
     "06_Lecture_Notes/Marketing_Dialectics.pdf": {
-      "pages": 202,
-      "sha256": "fd1b3ae4ca88b87f9b04aaab4114e9d00d9390db9563bfbd1cde4e7096fcece2"
+      "pages": 232,
+      "sha256": "16d837af989b43f451b367ec1d2ccb5c68f88ecc72f38272036513db91be9b13"
     },
     "02_Syllabus/Marketing_Analytics_Syllabus.pdf": {
       "pages": 2,
@@ -76,12 +76,20 @@
     "05_Slides/S15_Integrated_Decisions_and_Final_Presentations.pdf": {
       "pages": 45,
       "sha256": "149e7bce73f49544e52dde582dde09779bc2cef026b057e50b6ba003e308e621"
+    },
+    "06_Lecture_Notes/Tobacco_Advertising_Case.pdf": {
+      "pages": 30,
+      "sha256": "f439c17ee928698d06214dd705df2f5342d3234c1fe67da0ad1dba3fa6a284f1"
+    },
+    "05_Slides/C01_Tobacco_Advertising.pdf": {
+      "pages": 45,
+      "sha256": "5b7213bcd73c8164fc9293520ab3c89234726f06d252bee647eb3fc7b82b6434"
     }
   },
   "session_decks": 15,
   "scheduled_minutes_per_meeting": 170,
   "checks": {
-    "matching_full_python_blocks": 139,
+    "matching_full_python_blocks": 149,
     "all_15_session_pdfs_compiled": true,
     "presenter_decks_compiled": [
       14
@@ -106,7 +114,7 @@
     "private_folders_and_new_source_originals_excluded": true,
     "all_changed_files_below_100_mib": true
   },
-  "execution_scope": "Revised writing, conceptual slide sequences, original diagrams and artwork, midpoint activities, navigation, and build documentation. Compiled all 15 student decks, the Session 14 presenter version, both note volumes, and the syllabus. Checked all 139 complete note-code listings against their source and Python syntax; existing numerical analyses were unchanged and were not rerun. Compared the combined deck with every session using extracted text. Reviewed all student slides, 70 changed or neighboring note pages, both syllabus pages, and eight presenter pages. No downloaded programs or model APIs were executed for empirical analysis.",
+  "execution_scope": "Revised writing, conceptual slide sequences, original diagrams and artwork, midpoint activities, navigation, and build documentation. Compiled all 15 student decks, the Session 14 presenter version, both note volumes, and the syllabus. Checked all 139 complete note-code listings against their source and Python syntax; existing numerical analyses were unchanged and were not rerun. Compared the combined deck with every session using extracted text. Reviewed all student slides, 70 changed or neighboring note pages, both syllabus pages, and eight presenter pages. No downloaded programs or model APIs were executed for empirical analysis. The subsequent tobacco case update adds a 45-slide alternative sequence, nine TikZ figures, 36 documented historical advertisements, and a fully executed offline Python pipeline. Its 30-page case notes are integrated into both note volumes. All case pages and student slides, 12 integrated module/glossary pages, and a presenter page were visually reviewed. The 47 numerical and TikZ outputs matched a separate run exactly; all 149 course Python listings match their sources.",
   "reorganization_and_terminology_checks": {
     "slide_folder": "05_Slides",
     "student_slide_pages_visually_rechecked": 12,
@@ -2859,5 +2867,31 @@
     "compile_warnings": "The notes retain underfull-box warnings and a pre-existing UTF-8 warning inside lineno.sty. No overfull boxes, missing characters, or TeX errors were reported.",
     "artwork_manifest": "05_Slides/assets/manifest.json",
     "session_checker": "05_Slides/check_sessions.py"
+  },
+  "tobacco_advertising_checks_2026_11_29": {
+    "case_slides": 45,
+    "case_notes_pages": 30,
+    "minutes": 170,
+    "midpoint_activity_minutes": [
+      75,
+      100
+    ],
+    "all_case_student_slides_visually_reviewed": true,
+    "all_case_note_pages_visually_reviewed": true,
+    "integrated_module_and_glossary_pages_reviewed": 12,
+    "presenter_deck_compiled": true,
+    "presenter_page_reviewed": 27,
+    "new_editable_tikz_figures": 9,
+    "original_ads_visually_reviewed": 36,
+    "offline_analysis_and_independent_checks_passed": true,
+    "byte_identical_outputs_in_separate_run": 47,
+    "frozen_input_hashes_verified": 129,
+    "case_python_blocks_match_source": 10,
+    "course_python_blocks_match_source": 149,
+    "health_outcome": "Lung and bronchus cancer mortality; no campaign-attributable death estimate",
+    "release_report": "03_Data_and_Code/Tobacco_Advertising/REPLICATION_CHECKS.json",
+    "scheduled_meetings_unchanged": true,
+    "staged_export_pipeline_passed": true,
+    "staged_export_byte_identical_outputs": 47
   }
 }

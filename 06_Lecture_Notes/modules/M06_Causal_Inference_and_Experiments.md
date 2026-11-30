@@ -3347,3 +3347,8 @@ A rule that demands insignificant pre-trends and then treats an insignificant tr
 \noindent An office can decline to assert an identified causal effect and still have reasons to preserve records, investigate pass-through, or provide an accessible charge-dispute process. More intrusive actions impose different burdens and need their own justification. A statistical convention governing false rejection does not settle that comparison. Section 6.44 evaluates error costs; M9 §9.86 develops the reasons affected people can demand.
 
 In the electricity case, operating dates may fail to capture preparatory exposure, observed average revenue per MWh differs from a household's bill, and few defensible comparisons can leave material increases unresolved (§§6.34, 6.41–6.43). These conditions constrain a causal claim. They also make reassurance especially demanding. Applying a more sophisticated DiD estimator would leave measurement, treatment timing, and the costs of delayed protection as substantive questions. The claim that households face little harm requires affirmative support for the relevant household burden.
+
+
+## 6.56 Campaign Exposure and Delayed Mortality
+
+A national campaign date does not by itself identify a control population. Female and male lung-cancer mortality have different historical trajectories, and brand sales can change through switching. A [campaign-effect design](../cases/Tobacco_Advertising.md#an-empirical-design-that-matches-the-claim) therefore needs exposure, a suitable comparison, and a horizon that accommodates accumulated risk. Synthetic comprehension experiments and difference-in-differences calculations distinguish weak detection from an unsupported counterfactual.

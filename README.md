@@ -51,3 +51,7 @@ Third-party files retain their original licenses and restrictions. See their adj
 The [course map](COURSE_MAP.md#recurring-decisions) connects mHealth, household electricity costs, pricing, subscription fees, and AI-generated evidence across methods and Marketing Dialectics. It also provides a [complete example index](COURSE_MAP.md#worked-examples-and-practice) with module references and practice links.
 
 [Marketing Dialectics](06_Lecture_Notes/Marketing_Dialectics.pdf) develops Kantian, Confucian, and Scanlonian arguments about those decisions. The [subscription-fee case](03_Data_and_Code/Sunk_Cost_Salience/README.md) examines the recommendation to make a prepaid fee salient, with complete Python and an explicit distinction between published evidence and a synthetic illustration.
+
+## Historical Tobacco Advertising Case
+
+[Tobacco Advertising and Consumer Agency](03_Data_and_Code/Tobacco_Advertising/README.md) combines 36 archived ad images, company tables, lung-cancer mortality, complete Python, detailed notes, and a 45-slide class sequence. The case connects the main methods across M1–M9 to Kantian and Scanlonian scrutiny.

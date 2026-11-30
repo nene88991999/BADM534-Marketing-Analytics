@@ -1,0 +1,12 @@
+\begin{tikzpicture}
+    \node[box,text width=2.8cm] (u) at (4.2,2.0) {Prior demand, norms,\\prices, and policy};
+    \node[box,text width=2.5cm] (a) at (0,0) {Advertising\\allocation};
+    \node[box,text width=2.5cm] (b) at (4.2,0) {Exposure and\\identity appeal};
+    \node[box,text width=2.5cm] (c) at (8.4,0) {Initiation and\\continued use};
+    \node[orangebox,text width=2.9cm] (d) at (8.4,-2.4) {Lung-cancer mortality\\after accumulated risk};
+    \node[box,text width=2.9cm] (m) at (0,-2.4) {Brand market share\\switching + use};
+    \draw[edge] (a)--(b);\draw[edge] (b)--(c);\draw[accent] (c)--(d);
+    \draw[edge] (u)--(a);\draw[edge] (u)--(c);
+    \draw[edge] (a)--(m);\draw[edge] (c.south west)--(m.north east);
+    \draw[edge,dashed] (m.west) to[bend left=35] node[left,text width=2cm,align=center] {next-period\\allocation} (a.west);
+    \end{tikzpicture}

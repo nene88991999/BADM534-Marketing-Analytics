@@ -39,3 +39,9 @@ The [course map](../COURSE_MAP.md#worked-examples-and-practice) links recurring 
 The decks follow the 16:9 parchment Beamer template and Illinois palette. Thirty-one new conceptual TikZ figures supplement the analytical figures shared with the lecture notes. Thirty distinct Chinese ink-and-color illustrations provide two scenes per meeting. [Art direction](ART_DIRECTION.md) records the brushwork conventions; [provenance and prompts](assets/PROVENANCE.md) identify the generated artwork. Artistic scenes are conceptual analogies. Quantitative comparisons remain in editable analytical figures.
 
 Edit [session sources](source/sessions.json), [the common theme](theme.tex), and the relevant figure source. Follow [the build commands](BUILD.md) to regenerate LaTeX, Markdown, and PDF together. [AGENTS.md](AGENTS.md) records the editing and verification conventions.
+
+## Historical Case Deck
+
+[Tobacco Advertising and Consumer Agency: PDF](C01_Tobacco_Advertising.pdf) | [Complete Companion](C01_Tobacco_Advertising.md) | [Editable LaTeX](C01_Tobacco_Advertising.tex)
+
+This alternative 170-minute sequence has 45 slides, original ad images, nine editable TikZ diagrams, two existing Chinese ink-and-color illustrations, and a midpoint activity on slides 22–26. It is separate from the 15 scheduled meeting decks and the 675-slide combined file. [Detailed notes](../06_Lecture_Notes/Tobacco_Advertising_Case.pdf) and [complete Python](../03_Data_and_Code/Tobacco_Advertising/README.md) supply the calculations.

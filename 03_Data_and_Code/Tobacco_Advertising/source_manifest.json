@@ -1,0 +1,1037 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "path": "data/ad_annotations.csv",
+      "url": null,
+      "sha256": "539b1ee671135e8c9817df62fe16d90a997705dec097f771edcf52a99ba861cf",
+      "bytes": 4654,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img0516/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/mass-marketing-begins/massmark_20.jpg",
+      "sha256": "b13815ef458b5990f3f6858b12bce1943454b2bdf67d979fecf7413c99374518",
+      "bytes": 314511,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img0516/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img0516/",
+      "sha256": "e594c44a5d0d2761dc662ed65a26760d7a519a9086135a45db5a8f299fdfc0a7",
+      "bytes": 51202,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img0516/source.json",
+      "url": null,
+      "sha256": "a0fdf5a46867ac806227310a43f85804b3737589d54fa0ccbde11835789ddcc7",
+      "bytes": 1788,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img0519/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/mass-marketing-begins/mass_marketing_4.jpg",
+      "sha256": "e022691390a896a80a83a2c549577dade5a6f857082fb3465f57798987635966",
+      "bytes": 211580,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img0519/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img0519/",
+      "sha256": "b13fccf62cc3658b97c205ada412f227acf263ebeb048a8a92cf348e2b82fc12",
+      "bytes": 51138,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img0519/source.json",
+      "url": null,
+      "sha256": "d896db8774be18ff06b07899ff0eb71977fdfc2bdb1de47858be709641f2df9e",
+      "bytes": 1771,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img0523/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/mass-marketing-begins/mass_marketing_8.jpg",
+      "sha256": "058630e68c7219330dc9ba0c9f847bfb2e1c2b6a0855f248d1978f435406bef8",
+      "bytes": 418784,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img0523/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img0523/",
+      "sha256": "44da0db0040806c64b694949f69f1ea4002c186679553d1b94147399d055c7d5",
+      "bytes": 51090,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img0523/source.json",
+      "url": null,
+      "sha256": "24850daf87b8c74491e17ea882301d1c3bc7477b7306c24d0b9f817a44ccfca0",
+      "bytes": 1718,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img0527/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/mass-marketing-begins/mass_marketing_12.jpg",
+      "sha256": "099cc53fe4f0702bec4f5c62a9fb4c72c8b6904cc297017541fa4d1bccc27b5a",
+      "bytes": 623202,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img0527/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img0527/",
+      "sha256": "718ef177a06ee851f9316707fc4b193cacdc1b5bbbefbbc12705701de2c29a36",
+      "bytes": 51444,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img0527/source.json",
+      "url": null,
+      "sha256": "a56db655c1cd650c80e7000849a8e42c7e0e34df7bd9d8b77208ae5477d5eacd",
+      "bytes": 2001,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img0530/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/mass-marketing-begins/mass_marketing_15.jpg",
+      "sha256": "5fcdc5511580166b970c4fe9f8dc590ec5da8e3f56633b55b680f07a7f3a0e09",
+      "bytes": 560150,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img0530/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img0530/",
+      "sha256": "5b4503205d8650084efb40a6dfc09ed32805b73643e527907f1b39daa9137d1b",
+      "bytes": 51149,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img0530/source.json",
+      "url": null,
+      "sha256": "d3d0875f6d316b7c4518ec787b7ca17631d882ebec95bc726deb3fb3b7ca15c9",
+      "bytes": 1681,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img0541/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/lets-smoke-girls/lets_smoke_girls_1.jpg",
+      "sha256": "aba6e83e4a8741146c85eeaa393b6c9234d5225d743c26365cd07e4242c4d819",
+      "bytes": 1447480,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img0541/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img0541/",
+      "sha256": "df15f2770b19578b25b989bd33a2213ee6ed5a41c68bf994f84b804499fdf348",
+      "bytes": 50587,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img0541/source.json",
+      "url": null,
+      "sha256": "24897272c5d20bdd1dcad30fbe0cb7f34018103f75ed5796dc3d8dde1201c8bc",
+      "bytes": 1173,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img0554/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/lets-smoke-girls/lets_smoke_girls_14.jpg",
+      "sha256": "bf4fe3df17b70638cea5987fec94394e0797a220059dcb616f44faf20c2e1ca9",
+      "bytes": 655751,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img0554/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img0554/",
+      "sha256": "b0c458d8d6c6fe33b31764ee270aca914b92c15aecebeba733f2f2048acd82f4",
+      "bytes": 50586,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img0554/source.json",
+      "url": null,
+      "sha256": "bc0163bbcb8aead8df31e248b37c6c40e5dba338491aeeee8e973e174b1fa6d5",
+      "bytes": 1139,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img0569/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/lets-smoke-girls/lets_smoke_girls_29.jpg",
+      "sha256": "7970152ef3c18bd99a68bf3a5df4e9cbdd73399707aaba7dd68ee65c55ef5e43",
+      "bytes": 311013,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img0569/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img0569/",
+      "sha256": "ae2ab4ae6cf13560870bf5a61106c0dc5159199962404fea658491a595c0a460",
+      "bytes": 51156,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img0569/source.json",
+      "url": null,
+      "sha256": "70ff311a0a0c9bebb5dc5ff4e4a92c0cc4abcc0007235e9ae950b6b88f4bfc2f",
+      "bytes": 1776,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img0906/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/womens-cigarettes/youve-come-along-way-baby/baby_162.jpg",
+      "sha256": "f9c4973efcabe6503a744cad083b792a96035efb4043683d948dbbdbfa7d33e3",
+      "bytes": 974874,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img0906/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img0906/",
+      "sha256": "4a121707040bd39b84693d4dda79b7bd9011516d99872579580c8c828a37ed53",
+      "bytes": 50093,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img0906/source.json",
+      "url": null,
+      "sha256": "a48ec23ca0d74f841b806a39107b040e214c8585ba8bed49712fe045da02246d",
+      "bytes": 802,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img0907/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/womens-cigarettes/youve-come-along-way-baby/baby_227.jpg",
+      "sha256": "888e847d1468b4e96d01aabf6e98ad0957d8891e7e865d54284cfa42056a4c77",
+      "bytes": 963253,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img0907/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img0907/",
+      "sha256": "224158935c92ba010d9f392c5324024ac4a48e63f01e7a072171f8d6b66e080d",
+      "bytes": 50525,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img0907/source.json",
+      "url": null,
+      "sha256": "7814ab117c1628b9669b91c0661eee0fa8451c5ac7d3a6aa39f575c82845c6b1",
+      "bytes": 1121,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img10470/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/womens-cigarettes/youve-come-along-way-baby/baby_291.jpg",
+      "sha256": "ae2cf39296a3138b9a54e2622db235f5d6c5d0afc80aaadfb12877f2d111cff7",
+      "bytes": 956825,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img10470/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img10470/",
+      "sha256": "c03f25e19d6e1573aedb139d265c8d2e45adda1fa22e2bce9888565ecae14d2d",
+      "bytes": 50087,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img10470/source.json",
+      "url": null,
+      "sha256": "90f950c1e95c2699a4ddd688d5a166fc2964a4cc885141d9055599ed21237aa6",
+      "bytes": 802,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img10494/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/womens-cigarettes/youve-come-along-way-baby/baby_66.jpg",
+      "sha256": "c60f25c4c506497825f0864575f9ce661aa6b66c891a65dde38c37b1f2cbdaf1",
+      "bytes": 1257651,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img10494/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img10494/",
+      "sha256": "25c50268eaed859a76e0beb4ff0b396705a8f5f5e11dc1ac6e9aca6bc31b5521",
+      "bytes": 49866,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img10494/source.json",
+      "url": null,
+      "sha256": "75dd8caaa2296b413c35cbc96073ca021793c7d5c922b8292c967779c300c8d6",
+      "bytes": 742,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img10500/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/womens-cigarettes/youve-come-along-way-baby/baby_356.jpg",
+      "sha256": "3af61ef1ae26b9ad7aadb6e1a849ae97d4729a51be7d4e2d0e799b3eb68c0b06",
+      "bytes": 990627,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img10500/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img10500/",
+      "sha256": "2e9504f5e6f532a21bfca469619ff8e0acfdf21011941b1eeeec6e63d2af4d78",
+      "bytes": 49869,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img10500/source.json",
+      "url": null,
+      "sha256": "5fce12ca3401a48c89c0904572394b18d4648e22cff86ff95d29737351ffbba6",
+      "bytes": 745,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img10522/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/womens-cigarettes/youve-come-along-way-baby/baby_98.jpg",
+      "sha256": "4655a49cf12ccce9a73f42ead504ec06cfe72d8d338b802e381f30c4b390e505",
+      "bytes": 1123888,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img10522/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img10522/",
+      "sha256": "0cc79843066552e122d3fc4873639b64944ae60695f89e22fc28f6b630b97daa",
+      "bytes": 49866,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img10522/source.json",
+      "url": null,
+      "sha256": "583effffda420e05297031b6942615bef193f41cbe239c29fd681bb6bbb7b354",
+      "bytes": 742,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img13994/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/mass-marketing-begins/massmark_42.jpg",
+      "sha256": "cce06fcfe8f25ca36ba8065559c70e594b000741120d1ae4653ae92ee1f5779c",
+      "bytes": 125435,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img13994/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img13994/",
+      "sha256": "20c9fca924d84ade462599e4a5b9a52d77a3f61cc1e25443f877bb34074fb1b8",
+      "bytes": 49684,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img13994/source.json",
+      "url": null,
+      "sha256": "d096290cf5855ae3578fb6907a850a1ebe214e0cd81760ee159eb0cac256a6f9",
+      "bytes": 699,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img19671/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/lets-smoke-girls/lets_smoke_girls_72.jpg",
+      "sha256": "cc42370d7fb2e322081f653f4202ffa0621eb3bd57c219de9719193af35863ca",
+      "bytes": 810365,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img19671/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img19671/",
+      "sha256": "76b0817854bccde5cd5df1fb9949ef3bd1e44695107d2587944ce0f927162b65",
+      "bytes": 49608,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img19671/source.json",
+      "url": null,
+      "sha256": "a879e000bfc0c6c82404744ff9250089e0ee5cb19658509d503f768c6573a381",
+      "bytes": 664,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img41579/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/mass-marketing-begins/massmark_46.jpg",
+      "sha256": "e7ab1577830e7821b3d2588eaee619220633c9818811d75502b9b9e130388eff",
+      "bytes": 198320,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img41579/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img41579/",
+      "sha256": "ea0c22ea7f0336e8ebc46bd7aaf60319b0ceaed285981a1ed663024aa6bc13de",
+      "bytes": 49701,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img41579/source.json",
+      "url": null,
+      "sha256": "264431d2d257f48a18cd1b386581866c83e3170da608861c474d70cdaeac9e39",
+      "bytes": 716,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img41585/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/mass-marketing-begins/massmark_51.jpg",
+      "sha256": "19db936bf2fdb22149ee36f988ca2554d70a49418c5e581807dd789682d4ac96",
+      "bytes": 297800,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img41585/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img41585/",
+      "sha256": "61e38c111921f12aecf3d7847b14ed839f5159690ffb84c5687ce0de48315c50",
+      "bytes": 49701,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img41585/source.json",
+      "url": null,
+      "sha256": "da5a92dea09118daaa4adcfd3bd157b9875ec0fa3c02b99516969e0e7b1c5ed7",
+      "bytes": 716,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img44859/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/lets-smoke-girls/lets_smoke_girls_162.jpg",
+      "sha256": "9ce31b9121563343e6f09f69940c63d9c03588adde9ece5c06cdcb5110616378",
+      "bytes": 453170,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img44859/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img44859/",
+      "sha256": "12408c2e22b5dea3867e4c4d42d64dbc454cd2aa9441bbcaa390f0fa6b0314b8",
+      "bytes": 49611,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img44859/source.json",
+      "url": null,
+      "sha256": "bf4cca2b10fecfd96a981b8a54423590642929fe5f97570e890b25835d0a151c",
+      "bytes": 666,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img45268/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/womens-cigarettes/youve-come-along-way-baby/baby_324.jpg",
+      "sha256": "43c85d886b3283b64c9a00d85866c28887d34431c3cce6f05b8ff0cccb6cc6b2",
+      "bytes": 1108363,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img45268/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img45268/",
+      "sha256": "2d68906763ae87b85e2a12ad6ce2bc4c009e234e0b485f7796bfbb64043fabbc",
+      "bytes": 49869,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img45268/source.json",
+      "url": null,
+      "sha256": "49f3b246992dfed07e2280f20c6095e16c527c4acf0a101415fa31dca3e8fc11",
+      "bytes": 745,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img45304/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/womens-cigarettes/youve-come-along-way-baby/baby_33.jpg",
+      "sha256": "a423bbfc23cd0511e72da64c6667b351569330bce2cffbdca207518ecb836fab",
+      "bytes": 1204936,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img45304/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img45304/",
+      "sha256": "e5c5b0a82d8a50024acc3c9f60e72bb0fcd1df3ddf430c17755adec319fafaa7",
+      "bytes": 49866,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img45304/source.json",
+      "url": null,
+      "sha256": "acd16f2186c26835553295935e218dca04e40c1b956376c71071dda041c5dc54",
+      "bytes": 742,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img45336/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/womens-cigarettes/youve-come-along-way-baby/baby_130.jpg",
+      "sha256": "18c964be11d2a9dcce1e745c231820883ac2a2c2d8a4a01d092550837eee3241",
+      "bytes": 1081916,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img45336/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img45336/",
+      "sha256": "6bac7951302567f116ca9d8382ad5eb8e0e8d03b0dce403bda920478f66d9401",
+      "bytes": 49869,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img45336/source.json",
+      "url": null,
+      "sha256": "906a383647379838f676ab846617fb42c0ee3ab2c336e8129e913022d7c44bea",
+      "bytes": 745,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img45364/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/womens-cigarettes/youve-come-along-way-baby/baby_195.jpg",
+      "sha256": "83a6f342e3ed7d92970ee4c7759d590b8c4eb5373d80671fd5ae1eea0c988979",
+      "bytes": 1045329,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img45364/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img45364/",
+      "sha256": "f2cc2082fc70535fba3a6cbf43bc025128d2e393f5474e12f2a5753f817d3efe",
+      "bytes": 49869,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img45364/source.json",
+      "url": null,
+      "sha256": "e2308a2ea1da96ec0f87f833fd0e5b02f0baf86395e1bfbc5b07c2a1d032c09e",
+      "bytes": 745,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img45405/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/womens-cigarettes/youve-come-along-way-baby/baby_259.jpg",
+      "sha256": "5a40d5905cdb69de71c999d7ed35c6dbd93da8fc7cac8093095fd3f610f11260",
+      "bytes": 1009275,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img45405/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img45405/",
+      "sha256": "6c10c0695f5e1272ca82c04598ba0efcc2ac0f44e05736d64769506072e072b0",
+      "bytes": 49869,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img45405/source.json",
+      "url": null,
+      "sha256": "f0dcbaec1b1f19bef2539f83065e3fa30c0035c40a772784a8755dcd71dde3a2",
+      "bytes": 745,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img45413/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/womens-cigarettes/youve-come-along-way-baby/baby_1.jpg",
+      "sha256": "8e30879cffe5c515a1184cd69cffa8982d9add42b44c7cb6f63479651f86bcdb",
+      "bytes": 1069301,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img45413/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img45413/",
+      "sha256": "76eea20c99255a3f34884460fba7652db4add3c187900504c6c95defea6118c0",
+      "bytes": 49863,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img45413/source.json",
+      "url": null,
+      "sha256": "ecdb2c4140b863b95ab0ca8b4af18922280c2804f91294cb11f5ef9c4767026b",
+      "bytes": 739,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img7548/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/mass-marketing-begins/massmark_23.jpg",
+      "sha256": "3904283c7b0393a350473e9b01a6ab5d3c0559f4c2d115aee16bb785c2488dc5",
+      "bytes": 503142,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img7548/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img7548/",
+      "sha256": "4ec0e2097cdabf310bfc6c70a4fa027dec9cd56e8a57755dabf6a76f16362fe4",
+      "bytes": 50482,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img7548/source.json",
+      "url": null,
+      "sha256": "3a32bec14cd03bba27c699966a86f6560997c269b2e542b5eef6acf20e3ac17f",
+      "bytes": 1139,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img7554/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/mass-marketing-begins/massmark_29.jpg",
+      "sha256": "d1b0298de6d4e69ccf5eec4814092c2c8308eecafd50af65122ede117024082d",
+      "bytes": 395308,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img7554/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img7554/",
+      "sha256": "0d549b109d451f3a68276813512698fd6665505989a8790795724835b554f058",
+      "bytes": 50093,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img7554/source.json",
+      "url": null,
+      "sha256": "2fd3f07614fccfb7b3abe996781ff2c2a7d08519c46668890961165d72fb553a",
+      "bytes": 831,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img7556/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/mass-marketing-begins/massmark_32.jpg",
+      "sha256": "5c82921313b19b3c90279f4acf4cf6f1a53310cf0b7b55cff2434ffe497cfe82",
+      "bytes": 469537,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img7556/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img7556/",
+      "sha256": "55e12a9defb7823e19af27e5ce177eee1d1fb12ffecc059cde2a9bcd2906fd88",
+      "bytes": 49901,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img7556/source.json",
+      "url": null,
+      "sha256": "6a8af6ea77159727b9ade8d7d5b02e4e359ff88e5128752c21870a6b1e8c05b2",
+      "bytes": 760,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img7573/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/lets-smoke-girls/lets_smoke_49.jpg",
+      "sha256": "e3775ef03ddadd9debb5ac01b78b12adf18010523a152b96b1cb0f0024c9f0f1",
+      "bytes": 611048,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img7573/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img7573/",
+      "sha256": "bb72433c51e469e6e677ee3dcdee11134b8797d30135460c29874ab00811227e",
+      "bytes": 49766,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img7573/source.json",
+      "url": null,
+      "sha256": "ff7c9b6f5cae40363c408c012bcc4097e587e889f218c45c46c0b2b24defa082",
+      "bytes": 691,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img7588/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/lets-smoke-girls/lets_smoke_64.jpg",
+      "sha256": "81f4c3ab85360f322002931361ec6013d18fcd115ea27a03aa07eabea401a098",
+      "bytes": 269927,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img7588/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img7588/",
+      "sha256": "8e371bba7bdf7fd16f34939e0889c813913184c401c207ae9cc2b18291225024",
+      "bytes": 49774,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img7588/source.json",
+      "url": null,
+      "sha256": "89b50157f2c281cbda9b6515df474d248cd689bfe838329e1caea59ff00b0647",
+      "bytes": 699,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img7603/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/lets-smoke-girls/lets_smoke_78.jpg",
+      "sha256": "4ec9cce7cbf90d988d8a54594f32f8c6ce4f1ac345958afd7d12d60a61219a79",
+      "bytes": 254923,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img7603/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img7603/",
+      "sha256": "df9d01c1a6716ab6b8668b237d10b9cbdb122aed334dcf0dc187f022be18a204",
+      "bytes": 49778,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img7603/source.json",
+      "url": null,
+      "sha256": "4bdf08ae228aa8595b52e1820768f46c436490ffdc6ee909e83ff5d9daf2baf9",
+      "bytes": 703,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img7628/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/lets-smoke-girls/lets_smoke_102.jpg",
+      "sha256": "abe38d576c25fb3a1afee1e55950fc89cbf26258bca5d2f8e063cb0c3adc5a68",
+      "bytes": 490595,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img7628/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img7628/",
+      "sha256": "c250b41699a4affec0e5b35935fc8b211b37c5528b9fea18163309b56a126fc7",
+      "bytes": 49585,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img7628/source.json",
+      "url": null,
+      "sha256": "c7d285a927f9a4444f0b0f6253f4d75cf58b7dff0451264370143d9e346d0280",
+      "bytes": 650,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img9045/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/lets-smoke-girls/lets_smoke_girls_44.jpg",
+      "sha256": "1d1baeaef6d7fb7710173e3c2f21c07ddd3a3f82e0fe0cb207fb1abe755707b2",
+      "bytes": 847317,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img9045/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img9045/",
+      "sha256": "a1ec2d53411f16816ec83c07a34a48a645bb3ae31d485e51fcb66798a01b3286",
+      "bytes": 49719,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img9045/source.json",
+      "url": null,
+      "sha256": "a99e58e16ef97596ad21e962739e14fda4a51cc8089a6ed78f77815a129b1fc2",
+      "bytes": 709,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img9058/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/lets-smoke-girls/lets_smoke_girls_58.jpg",
+      "sha256": "b8ef20f0d1177241b6e27d9eaeeb879db87b01a827083a38eaa2f46ddf070627",
+      "bytes": 553118,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img9058/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img9058/",
+      "sha256": "9f1066db9248424f55c0254e602b46289eac4fb00a8ae5becee5a62282530ef1",
+      "bytes": 49794,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img9058/source.json",
+      "url": null,
+      "sha256": "b5576693db8c02a20f83d45625563c22b838f47628179293a04848812fc763e7",
+      "bytes": 714,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img9739/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/mass-marketing-begins/massmark_35.jpg",
+      "sha256": "881f813951db0c39de7fc0235970f2f72c642e73795ed931733f602d741eff14",
+      "bytes": 507510,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img9739/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img9739/",
+      "sha256": "abea9e6883fa830a9f20ac39a9afa8f14dd894209a090c987edaee39306bae5e",
+      "bytes": 49565,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img9739/source.json",
+      "url": null,
+      "sha256": "9c8dde9c9e2cda6ad62aa1cc0f5b8491fb651d73bf6571c404d7acc3c283ae61",
+      "bytes": 668,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/ads/img9745/ad.jpg",
+      "url": "https://tobacco-img.stanford.edu/wp-content/uploads/cigarettes/targeting-women/lets-smoke-girls/lets_smoke_110.jpg",
+      "sha256": "474ab8f6dc3cfc34510836f52b5ce7e0bbc53d459cc09458c131006a6be220d5",
+      "bytes": 764476,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img9745/record.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img9745/",
+      "sha256": "4aa8182a0106c0bb9ee9b3e77f256af16e7dc0f345b1767adba970a8b4b6bcb8",
+      "bytes": 49701,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/ads/img9745/source.json",
+      "url": null,
+      "sha256": "1d6390905a1ebc232931b577a93fe2e1e087f4e766075fe3e0dd81c209804861",
+      "bytes": 695,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/provenance.json",
+      "url": null,
+      "sha256": "842c162de09e4947b646f8cfdcd7698133d2a9c0b29f2311c7d6e2fdd114dbf7",
+      "bytes": 746,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/raw/bernays_archival_record.html",
+      "url": "https://blogs.loc.gov/preservation/2022/11/housing-bernays-scrapbooks/",
+      "sha256": "e2a39a8b4bd29df0d5d16f52347a6ad55259c6d8bc80797aa51833e39a3a4153",
+      "bytes": 70989,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/raw/nci_media_conclusions_2008.pdf",
+      "url": "https://cancercontrol.cancer.gov/sites/default/files/2020-06/m19_1.pdf",
+      "sha256": "96214fa28e5437751cff37426833fd8a887602910054757aa193a8d54aa51e97",
+      "bytes": 204187,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/raw/nci_media_themes_2008.pdf",
+      "url": "https://cancercontrol.cancer.gov/sites/default/files/2020-06/m19_5.pdf",
+      "sha256": "020a58fce15934338d29e2e9a1b1258f6f311228d2c780b3c6b98888121466b7",
+      "bytes": 938978,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/raw/seer_lung_1975_2017.pdf",
+      "url": "https://seer.cancer.gov/csr/1975_2017/results_merged/sect_15_lung_bronchus.pdf",
+      "sha256": "1c36f281f3efa976d33bd10447d021d720e25b1e0d4662d783749aaceb6f0328",
+      "bytes": 608218,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/raw/smoking_prevalence_1965_2019.pdf",
+      "url": "https://www.cdc.gov/nchs/data/hus/2020-2021/smoksex.pdf",
+      "sha256": "cb069734060083c1bc567eadaefcea60f619e861a459123c7abb4686d1619f55",
+      "bytes": 339698,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/raw/stanford_about.html",
+      "url": "https://tobacco.stanford.edu/about/",
+      "sha256": "43b34627e4f1b74d4fc658ace78652faa778b678c180a3d29e99885896dc5315",
+      "bytes": 71433,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/raw/stanford_img0516.html",
+      "url": "https://tobacco.stanford.edu/cigarette/img0516/",
+      "sha256": "a15d35cfc49d646c36d527b45e8fd17bc0a6ae19e28844deb52e782809983e7f",
+      "bytes": 51202,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/raw/stanford_lets_smoke.html",
+      "url": "https://tobacco.stanford.edu/cigarettes/targeting-women/lets-smoke-girls/",
+      "sha256": "9a472ff22f42a9136167655ec9b1456b59362ab27e07e324a2f0adb7e59cbf73",
+      "bytes": 174536,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/raw/stanford_mass_marketing.html",
+      "url": "https://tobacco.stanford.edu/cigarettes/targeting-women/mass-marketing-begins/",
+      "sha256": "0177d456e7cdcead13475b8e02614ce420ca26bcb65ff6fe32994ae3eda8c5f2",
+      "bytes": 88937,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/raw/stanford_virginia_slims.html",
+      "url": "https://tobacco.stanford.edu/cigarettes/womens-cigarettes/youve-come-along-way-baby/",
+      "sha256": "73ff2772e9d7af94b8ad7731ebe2d523a858b2a239d793a204c2f87803dc417a",
+      "bytes": 326676,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/raw/virginia_slims_catalog.json",
+      "url": null,
+      "sha256": "de5d7a58056484e45c146a21bb9a367efc2029140bbf7a14a2669370f8668b89",
+      "bytes": 741,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/raw/virginia_slims_market_analysis.html",
+      "url": "https://www.industrydocuments.ucsf.edu/docs/qlhk0130",
+      "sha256": "ead181bd62b239d6dc25b0f33184b13072ad3ffc98c82ff555dce80db34b9861",
+      "bytes": 5811,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/raw/virginia_slims_market_analysis.ocr",
+      "url": "https://www.industrydocuments.ucsf.edu/api/v1/files/qlhk0130/qlhk0130.ocr",
+      "sha256": "2710c330521af864e17faeb002bf8f31750d673ae75f4528169e174b2ba25399",
+      "bytes": 69785,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/raw/virginia_slims_market_analysis.pdf",
+      "url": "https://www.industrydocuments.ucsf.edu/api/v1/files/qlhk0130/qlhk0130.pdf",
+      "sha256": "1336fa814ab337fca2954974cbb98a266be5c39075c471b0d07347aaa31dc555",
+      "bytes": 2348426,
+      "retrieval_date": "2026-11-29",
+      "kind": "cached_source"
+    },
+    {
+      "path": "data/selection_frame.json",
+      "url": null,
+      "sha256": "b1ef19b6626db810e5a4b29b04b558bc36647ab7c1eba252cf3ff44bc687e26e",
+      "bytes": 11995,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/transcribed/magazine_plan.csv",
+      "url": null,
+      "sha256": "2d0325e18e8c1e78f8e4208cac371394f7f83a68c8d1e6613025a8baafc33008",
+      "bytes": 832,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/transcribed/magazine_profiles.csv",
+      "url": null,
+      "sha256": "914ab94b02616ce7d5e7bc83e9d5d1741c2ab8877a6aeac96acc69f76621365c",
+      "bytes": 1235,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/transcribed/plan_totals.json",
+      "url": null,
+      "sha256": "23b678f2d390ebe832b63639bb46aa97f612fba388adb7d3c2d5422a97115b1a",
+      "bytes": 186,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    },
+    {
+      "path": "data/transcribed/trading_areas.csv",
+      "url": null,
+      "sha256": "67adf64f7ebfd138cdd23800d109681e9e76c6cff80d94f6c77ebba240f62c07",
+      "bytes": 3082,
+      "retrieval_date": null,
+      "kind": "course_transcription_or_metadata"
+    }
+  ]
+}

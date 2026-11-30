@@ -2073,3 +2073,8 @@ Separate records let readers agree on transcription while disputing a code or in
 The later disclosures in §5.27 document discussed recovery mechanisms. Their timing and selection do not identify effects in the earlier 2020–2025 panel. Use them to motivate inquiry into institutional pathways, with each claim tied to its actual period.
 
 **Worked interpretation.** Select a preserved passage, write the narrowest supported claim, and identify the additional premise required to assert a household bill increase. Give that premise its own source field or mark it unresolved. An internally approved summary with the unresolved premise still leaves the stronger inference unsupported. M9 §9.85.5 gives a runnable comparison of source checks and claim support.
+
+
+## 5.31 Advertising Language and Visual Context
+
+An emancipation slogan can dominate a text cluster while the image supplies the historical contrast that makes the appeal intelligible. In the [tobacco corpus](../cases/Tobacco_Advertising.md#audience-segmentation-and-text-analysis), removing a repeated slogan changes the three-cluster partition substantially. Image descriptions, coding rationales, and source records remain beside the numerical output, so an interpretation can be challenged at the observation that supports it.

@@ -54,3 +54,7 @@ Sessions 5 and 14 connect willingness to pay, rational addiction, compensation, 
 Ethics recurs within the methods. The [integration guide](../06_Lecture_Notes/ETHICS_AND_REGULATION.md) connects representation, claims, pricing, experimentation, and regulation. Session 14 develops factual and normative premises, individual burdens, feasible alternatives, and reasons for rejection. Its midpoint activity applies the [local Scanlonian scrutiny app](../08_Wiki/scanlon/README.md) to an article; the later discussion connects the assessment to public claims, confidential evidence, and responsibility for correction.
 
 Update [session sources](../05_Slides/source/sessions.json), notes, and planning documents together when coverage changes. Legal propositions require primary sources, jurisdiction, coverage, status, and effective dates. Reading recommendations and optional labs establish no grading or AI-use rule.
+
+## Historical Tobacco Advertising Case
+
+Use the [tobacco case](../03_Data_and_Code/Tobacco_Advertising/README.md) across data assessment, regression, segmentation, text, causal design, prediction, and Marketing Dialectics. Its [45-slide sequence](../05_Slides/C01_Tobacco_Advertising.md) fits one existing 170-minute meeting, with a 25-minute activity at minute 75. It is an alternative sequence, not an additional meeting or released graded assignment. Lung-cancer mortality is the central health outcome.

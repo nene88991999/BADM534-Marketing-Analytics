@@ -109,3 +109,7 @@ For sunk-cost salience, begin with the [subscription case and publication review
 ## Interactive Article Scrutiny
 
 The [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) connects M9 §§9.30–9.31, 9.69, and 9.86 to a student's chosen article. Its [reading guide](08_Wiki/scanlon/GUIDE.md) develops the evidence, personal positions, principles, strongest reply, and revision condition. Students can work entirely locally and export their assessment; an optional prompt supports a second reading with their own LLM.
+
+## Historical Tobacco Advertising
+
+The [complete case](03_Data_and_Code/Tobacco_Advertising/README.md) carries archival evidence through M1–M9. Its [method map](03_Data_and_Code/Tobacco_Advertising/METHOD_MAP.md) distinguishes observed commercial calculations, lung-cancer mortality, synthetic exercises, and normative premises. [Notes](06_Lecture_Notes/cases/Tobacco_Advertising.md), a [45-slide alternative class sequence](05_Slides/C01_Tobacco_Advertising.md), and a [midpoint activity](07_Labs/Tobacco_Advertising/README.md) are available.

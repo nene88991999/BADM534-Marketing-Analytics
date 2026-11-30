@@ -21064,6 +21064,134 @@
    ],
    "verified_via": "fetch",
    "notes": "The fetched page describes neither its guardrails nor whether courses outside CS50 can use it. A CS50 team paper at SIGCSE 2024 describes the design, but I did not verify its URL."
+  },
+  {
+   "id": "princiotta-virginia-slims-1981",
+   "folder": "56_Tobacco_Advertising_and_Consumer_Agency",
+   "category": "HISTORICAL_CASE",
+   "section": "Advertising, Mortality, and Agency",
+   "priority": "supplementary",
+   "title": "Virginia Slims Market Analysis",
+   "authors": "Princiotta, J.",
+   "year": 1981,
+   "type": "archive_or_report",
+   "url": "https://www.industrydocuments.ucsf.edu/docs/qlhk0130",
+   "access": "publicly accessible",
+   "modules": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "M9"
+   ],
+   "summary": "Tables 11, 14, and 16; replication of advertising association and its acknowledged endogeneity.",
+   "wiki_use": "Historical worked case with complete notes, images, and offline Python.",
+   "local_files": [
+    "03_Data_and_Code/Tobacco_Advertising/data/raw/virginia_slims_market_analysis.pdf"
+   ],
+   "rights": "See 03_Data_and_Code/Tobacco_Advertising/RIGHTS.md; third-party rights retained.",
+   "verified_via": "downloaded files and source-table inspection",
+   "reviewed_on": "2026-11-29"
+  },
+  {
+   "id": "nci-lung-mortality-2020",
+   "folder": "56_Tobacco_Advertising_and_Consumer_Agency",
+   "category": "HISTORICAL_CASE",
+   "section": "Advertising, Mortality, and Agency",
+   "priority": "supplementary",
+   "title": "SEER Cancer Statistics Review, 1975–2017: Lung and Bronchus",
+   "authors": "National Cancer Institute",
+   "year": 2020,
+   "type": "archive_or_report",
+   "url": "https://seer.cancer.gov/csr/1975_2017/results_merged/sect_15_lung_bronchus.pdf",
+   "access": "publicly accessible",
+   "modules": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "M9"
+   ],
+   "summary": "Table 15.9 national mortality; age-adjusted rates per 100,000, with no campaign attribution.",
+   "wiki_use": "Historical worked case with complete notes, images, and offline Python.",
+   "local_files": [
+    "03_Data_and_Code/Tobacco_Advertising/data/raw/seer_lung_1975_2017.pdf"
+   ],
+   "rights": "See 03_Data_and_Code/Tobacco_Advertising/RIGHTS.md; third-party rights retained.",
+   "verified_via": "downloaded files and source-table inspection",
+   "reviewed_on": "2026-11-29"
+  },
+  {
+   "id": "nci-tobacco-media-2008",
+   "folder": "56_Tobacco_Advertising_and_Consumer_Agency",
+   "category": "HISTORICAL_CASE",
+   "section": "Advertising, Mortality, and Agency",
+   "priority": "supplementary",
+   "title": "The Role of the Media in Promoting and Reducing Tobacco Use",
+   "authors": "National Cancer Institute",
+   "year": 2008,
+   "type": "archive_or_report",
+   "url": "https://cancercontrol.cancer.gov/brp/tcrb/monographs/monograph-19",
+   "access": "publicly accessible",
+   "modules": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "M9"
+   ],
+   "summary": "Evidence synthesis and advertising themes; combine source interpretation with appropriate causal evidence.",
+   "wiki_use": "Historical worked case with complete notes, images, and offline Python.",
+   "local_files": [
+    "03_Data_and_Code/Tobacco_Advertising/data/raw/nci_media_conclusions_2008.pdf"
+   ],
+   "rights": "See 03_Data_and_Code/Tobacco_Advertising/RIGHTS.md; third-party rights retained.",
+   "verified_via": "downloaded files and source-table inspection",
+   "reviewed_on": "2026-11-29"
+  },
+  {
+   "id": "srita-selected-women-ads",
+   "folder": "56_Tobacco_Advertising_and_Consumer_Agency",
+   "category": "HISTORICAL_CASE",
+   "section": "Advertising, Mortality, and Agency",
+   "priority": "supplementary",
+   "title": "Historical Advertising to Women: Selected SRITA Corpus",
+   "authors": "Stanford Research into the Impact of Tobacco Advertising",
+   "year": null,
+   "type": "archive_or_report",
+   "url": "https://tobacco.stanford.edu/",
+   "access": "publicly accessible",
+   "modules": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "M9"
+   ],
+   "summary": "Thirty-six systematically selected images with source records and separate critical annotations.",
+   "wiki_use": "Historical worked case with complete notes, images, and offline Python.",
+   "local_files": [
+    "03_Data_and_Code/Tobacco_Advertising/data/selection_frame.json"
+   ],
+   "rights": "See 03_Data_and_Code/Tobacco_Advertising/RIGHTS.md; third-party rights retained.",
+   "verified_via": "downloaded files and source-table inspection",
+   "reviewed_on": "2026-11-29"
   }
  ]
 }

@@ -36,3 +36,7 @@ The [in-class worksheets](../05_Slides/activities/README.md) provide shorter dis
 | [Combining Sources and Evaluating Customer Service](Training_Data_Mixtures/README.md) | Compare source mixtures and conditional service outcomes. |
 
 Downloaded notebooks in `01_Resources` are references. Saved outputs alone do not establish a course-tested run. Optional live-model protocols identify their execution status and require the applicable permission to use AI.
+
+## Tobacco Advertising and Consumer Agency
+
+The [replication and deliberation activity](Tobacco_Advertising/README.md) connects image coding, commercial regression, lung-cancer mortality, synthetic experiments, and philosophical argument. The midpoint activity occupies 25 minutes; the remaining replication exercises support independent practice.

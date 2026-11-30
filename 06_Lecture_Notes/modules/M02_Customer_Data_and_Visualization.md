@@ -2664,3 +2664,8 @@ Give sources, transformations, claims, and decisions separate identifiers (§1.2
 The program in §9.85.5 prevents overwriting an accepted fictional decision through exclusive file creation. A second decision withdraws the reassurance, links it through `supersedes`, and states the correction. Both remain available. Deployment also requires permissions that prevent bypassing the function.
 
 Corrections must reach users of dependent claims. Retain the earlier source and reasoning so that they can identify affected recommendations. A valid record of approval establishes that approval occurred, while the approved assertion remains answerable to evidence (Thomasson, 2003; §9.60).
+
+
+## 2.37 Advertising Records and Mortality Denominators
+
+A planned advertising page, a brand’s share of cigarette sales, and a lung-cancer death rate measure different objects. The [tobacco case](../cases/Tobacco_Advertising.md#the-observations-and-their-denominators) preserves those denominators and an unresolved 16-page gap between listed placements and a printed subtotal. Its mortality comparison uses national age-adjusted rates per 100,000, with the observed female increase and subsequent decline on the same scale.

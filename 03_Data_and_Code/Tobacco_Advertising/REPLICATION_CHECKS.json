@@ -1,0 +1,36 @@
+{
+  "verified_on": "2026-11-29",
+  "local_markdown_links": 1593,
+  "note_pages": 30,
+  "case_slides": 45,
+  "minutes": 170,
+  "activity_minutes": [
+    75,
+    100
+  ],
+  "frozen_input_files": 129,
+  "identical_clean_run_outputs": 47,
+  "python": "3.13.5",
+  "dependencies": {
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.0",
+    "pypdf": "6.10.0",
+    "Pillow": "11.1.0"
+  },
+  "checks": [
+    "Offline pipeline and independent numerical verification passed",
+    "Gallery selection reproduced from frozen HTML",
+    "All 129 staged source files retain their original hashes; the staged export passes the full pipeline and matches 47 numerical/TikZ outputs",
+    "47 CSV, JSON, and TikZ outputs match a separate output-directory run",
+    "Pinned dependency versions match execution environment",
+    "Mortality TikZ coordinates match output table",
+    "Local Markdown targets exist",
+    "45 slides and 170-minute plan agree",
+    "All 30 case note pages and 45 slides visually reviewed; final changed pages, 12 integrated note pages, and presenter page reviewed"
+  ],
+  "annotation_status": "AI-assisted visual interpretation; no independent second coder",
+  "causal_status": "No identified campaign-attributable mortality estimate"
+}

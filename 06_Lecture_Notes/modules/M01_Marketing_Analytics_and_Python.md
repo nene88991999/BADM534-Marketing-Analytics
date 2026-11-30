@@ -1201,3 +1201,8 @@ Preserve evidence, interpretations, and decisions separately. Interpretations po
 Consider a communication about household electricity costs. A utility-price coefficient, a sentence asserting no household harm, and a manager's approval of that sentence can all be stored correctly. Their presence leaves two substantive questions: whether the estimate supports the sentence and whether the institution ought to publish it. M9 §9.85 reconstructs the reported estimate and compares eight authored claims. The complete Python program in §9.85.5 verifies references and numbers while exposing a claim that passes those checks with misleading prose.
 
 **AI-assisted practice.** Ask an assistant to return the proposed sentence, its exact supporting passage or table, the calculation, the outcome and population, and a condition that would require revision. Independently inspect each consequential link. Preserve a correction as a new decision so that later users can identify which earlier recommendation depended on the rejected interpretation.
+
+
+## 1.26 Reproducing Historical Advertising Evidence
+
+A historical advertisement, a transcribed company table, and a mortality rate require different checks. Preserve the image and its catalog record, retain the table’s observation unit, and compare an extracted value with the printed source before fitting a model. The [tobacco case](../cases/Tobacco_Advertising.md#complete-python-pipeline) implements an offline pipeline with frozen source hashes, explicit transcriptions, and independent numerical checks.

@@ -141,3 +141,7 @@ mHealth connects observation, nutrition-informed assessment, customer goals, and
 ## Requirements and Interpretation
 
 Worksheets are public class activities. They establish no grading weights, submission deadlines, attendance rule, or permission for assessed AI use. Released assignment briefs supply those requirements. Maintain the difference between observed findings and synthetic comparisons, preserve consequential qualifications, and verify legal propositions against their jurisdiction, coverage, and current status.
+
+## Tobacco Advertising Case Sequence
+
+The [45-slide historical case](C01_Tobacco_Advertising.md) supplies an alternative 170-minute sequence that can replace or contribute to the existing methods and Marketing Dialectics sessions. It adds no calendar meeting. Minutes 0–35 cover the decision and images; 35–75 cover measurement and design; 75–100 contain the group activity; 100–110 are a break; 110–145 cover mortality and interpretation; 145–170 connect synthetic decisions to moral judgment.

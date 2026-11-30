@@ -1,0 +1,11 @@
+\begin{tikzpicture}
+    \node[box,text width=3cm] (a) at (0,0) {Campaign contact\\at age 20};
+    \node[box,text width=3cm] (b) at (4.5,0) {Accumulated exposure\\and changes in use};
+    \node[orangebox,text width=3cm] (c) at (9,0) {Later disease\\and death};
+    \draw[edge] (a)--(b);\draw[accent] (b)--(c);
+    \draw[edge] (-1.5,-1.7)--(10.7,-1.7);
+    \node[below,align=center] at (0,-1.7) {Calendar year $t$};
+    \node[below,align=center] at (9,-1.7) {Calendar year $t+L$};
+    \node[box,text width=11.5cm] at (4.5,-3.4) {A death-year rate combines many ages and exposure histories.\\A 20-year-old in 1968 and a 20-year-old in 1981 belong to different birth cohorts.};
+    \node[text width=11.5cm,align=center] at (4.5,-5) {Conceptual timing. No common latency $L$ or campaign effect is estimated here.};
+    \end{tikzpicture}

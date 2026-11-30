@@ -213,3 +213,7 @@ The [synthetic valuation examples](Price_Theory_and_Justification/README.md) cal
 ## Identification, Detection, and Consumer Protection
 
 [Staggered-adoption comparisons](Identification_and_Protection/README.md) calculate exact estimator weights, sampling variances, and detection probabilities under a stated synthetic design. The constant-effect case demonstrates a precision cost; the delayed-harm case shows how pooling can conceal the target. Comparison-group scarcity and weak pre-trend diagnostics connect the calculations to [investigation and protection](../07_Labs/Evidence_Standards/README.md#identification-and-the-cost-of-waiting).
+
+## Tobacco Advertising and Lung-Cancer Mortality
+
+The [historical tobacco case](Tobacco_Advertising/README.md) keeps 36 original ad images beside their source records and annotations. It reproduces a 50-area company regression, analyzes 20 magazine profiles, traces national lung-cancer mortality, and supplies separate synthetic decision exercises. The complete pipeline runs offline with source hashes and independent checks.

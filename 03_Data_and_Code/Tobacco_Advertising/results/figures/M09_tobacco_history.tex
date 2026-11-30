@@ -1,0 +1,12 @@
+\begin{tikzpicture}
+    \draw[accent] (-.6,0)--(12.2,0);
+    \foreach \x/\year in {0/1920,3.6/1929,7.2/1968,10.8/1981} {
+     \fill[IlliniOrange] (\x,0) circle (3pt);
+     \node[above=5pt,font=\bfseries] at (\x,0) {\year};
+    }
+    \node[box,text width=2.3cm,anchor=north] at (0,-.7) {Nineteenth Amendment\\ratified};
+    \node[box,text width=2.3cm,anchor=north] at (3.6,-.7) {Emancipation\\publicity};
+    \node[box,text width=2.3cm,anchor=north] at (7.2,-.7) {Virginia Slims\\brand launched};
+    \node[box,text width=2.3cm,anchor=north] at (10.8,-.7) {Audience profiles\\and allocation\\analysis};
+    \node[text width=12cm,align=center] at (5.4,-3.3) {Dates are ordered events; spacing is not proportional to elapsed time.};
+    \end{tikzpicture}

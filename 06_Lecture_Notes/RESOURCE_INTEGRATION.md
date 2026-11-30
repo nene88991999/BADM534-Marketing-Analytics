@@ -309,3 +309,7 @@ Sessions 2 and 14 include these cases within their existing measurement and ethi
 M1 §1.25, M2 §2.36, M5 §5.30, M7 §7.49, and M9 §9.85 connect source preservation to claim support, checking coverage, authority, and reasonable objection. An original eight-case example reconstructs a reported electricity-price result and demonstrates an unsupported sentence that passes correct metadata checks. The complete Python, six tests, two editable TikZ figures, and optional exercise accompany selected discussion in Sessions 1, 2, 7, 11, and 14.
 
 See the [resource guide](../01_Resources/53_Evidence_Governance/README.md), [program and results](../03_Data_and_Code/Evidence_Governance/README.md), and [optional practice](../07_Labs/Evidence_Governance/README.md). The diagnostic cases are authored examples, with no model calls or execution of upstream code.
+
+## Historical Cigarette Advertising
+
+The [case](cases/Tobacco_Advertising.md) integrates archival images, company tables, national lung-cancer mortality, and synthetic decision exercises across M1–M9. [Source provenance and table locators](../03_Data_and_Code/Tobacco_Advertising/PROVENANCE.md) distinguish extracted data, manual transcriptions, annotations, and imposed values. The source report’s acknowledgment of endogenous allocation and the post-peak mortality decline remain in the interpretation.

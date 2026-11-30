@@ -862,3 +862,8 @@ A regulator considering an inquiry needs evidence of harm and a reason to act. U
 Under a null of no specified harm, a Type I error flags harm incorrectly; a Type II error misses a specified harmful alternative. Significance controls the first probability under the testing assumptions. Error severity, duration, and distribution require separate judgments. A higher threshold can prevent mistaken intervention while leaving harmful cases unaddressed.
 
 Decision-focused econometrics evaluates actions through losses in relevant states ([Manski, 2021](https://doi.org/10.3982/ECTA17985)). In §6.44, changing error costs changes the preferred threshold with the signals fixed. Justifying the rule requires explaining whose errors it seeks to avoid.
+
+
+## 3.23 Advertising Allocation and Prior Demand
+
+Across 50 historical trading areas, a 100-point increase in relative media intensity is associated with 0.801 additional percentage points of cigarette-brand share. The company report acknowledges that brand share helped determine media allocation. The [replication](../cases/Tobacco_Advertising.md#reproducing-the-companys-regression) reproduces the printed coefficient and evaluates its sensitivity while keeping the causal assignment problem explicit (Princiotta, 1981).

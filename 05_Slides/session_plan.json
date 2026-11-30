@@ -1591,5 +1591,23 @@
     }
   ],
   "slides_per_meeting": 45,
-  "total_slides": 675
+  "total_slides": 675,
+  "alternative_case_sequences": [
+    {
+      "id": "C01",
+      "title": "Tobacco Advertising and Consumer Agency",
+      "minutes": 170,
+      "slides": 45,
+      "activity_minutes": [
+        75,
+        100
+      ],
+      "break_minutes": [
+        100,
+        110
+      ],
+      "source": "source/tobacco_case.json",
+      "calendar_meeting": false
+    }
+  ]
 }

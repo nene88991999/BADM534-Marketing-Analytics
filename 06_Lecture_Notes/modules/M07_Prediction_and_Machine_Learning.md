@@ -3429,3 +3429,8 @@ The additional checks reject an incorrect number and two explicit household-assu
 The eight authored records expose specific failures; their counts estimate no AI system's error frequency. Any further human or model review needs explicit criteria and evaluation against disagreements. Approval alone guarantees no sound interpretation.
 
 [Evidence, Claims, and Decisions](../../03_Data_and_Code/Evidence_Governance/README.md) contains the program and six independent checks; §9.85.5 prints the full code. The records and reference judgments remain fixed across rules, including the stronger checker's semantic failure.
+
+
+## 7.50 Predicting Commercial Response and Assessing Harm
+
+A held-out prediction of brand share can improve while the moral justification of the campaign remains unchanged. The [tobacco case](../cases/Tobacco_Advertising.md#prediction-experiments-and-protective-decisions) holds out trading-area code groups, compares ridge regression with a training-mean baseline, and calculates illustrative conformal intervals. The target is brand share; future-market coverage and consumer welfare require additional arguments.

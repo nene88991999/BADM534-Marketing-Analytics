@@ -1,0 +1,7 @@
+\begin{tikzpicture}
+    \begin{axis}[width=12.5cm,height=7cm,xlabel={Media index (national benchmark = 100)},ylabel={Brand share (\%)},xmin=40,xmax=210,ymin=0,ymax=4,legend pos=north west]
+    \addplot[only marks,mark=*,mark size=1.8pt,IlliniBlue] coordinates {(89,1.84) (196,2.73) (121,3.11) (100,2.64) (81,1.97) (166,2.45) (123,2.95) (95,1.87) (107,1.81) (67,1.41) (93,2.16) (136,2.89) (69,2.11) (138,2.74) (88,3.24) (133,2.31) (70,1.31) (102,1.91) (86,1.94) (82,2.17) (115,1.91) (128,3.18) (97,1.92) (91,1.91) (77,2.38) (113,2.32) (107,1.98) (105,2.54) (131,2.43) (75,2.35) (76,2.02) (84,2.86) (77,2.57) (70,1.39) (88,1.75) (70,1.32) (54,1.85) (84,1.44) (64,1.76) (169,2.44) (85,2.65) (79,2.56) (81,2.67) (69,3.23) (74,1.4) (69,1.23) (65,2.09) (65,1.51) (86,2.07) (109,1.21)};
+    \addlegendentry{50 trading areas}
+    \addplot[IlliniOrange,very thick,domain=54:196] {1.4012780176+0.00800918923*x};
+    \addlegendentry{Descriptive linear fit}
+    \end{axis}\end{tikzpicture}

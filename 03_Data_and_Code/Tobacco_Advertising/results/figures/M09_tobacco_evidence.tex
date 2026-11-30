@@ -1,0 +1,10 @@
+\begin{tikzpicture}
+    \node[box,text width=3.2cm] (a) at (0,0) {Advertisement\\\textbf{What appeal?}\\Image and text};
+    \node[box,text width=3.2cm] (b) at (4.6,0) {Company records\\\textbf{What objective?}\\Allocation and sales};
+    \node[orangebox,text width=3.2cm] (c) at (9.2,0) {Mortality records\\\textbf{Who bears harm?}\\Deaths per 100,000};
+    \draw[edge] (a) -- (b);
+    \draw[edge] (b) -- (c);
+    \node[box,text width=11.8cm] (d) at (4.6,-2.6) {Campaign attribution requires a separate link:\\exposure variation, counterfactual outcomes, and an appropriate horizon.};
+    \draw[edge,dashed] (a.south) -- (d.north west);
+    \draw[edge,dashed] (c.south) -- (d.north east);
+    \end{tikzpicture}
