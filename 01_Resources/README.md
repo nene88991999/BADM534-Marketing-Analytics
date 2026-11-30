@@ -212,7 +212,3 @@ The [11-source collection](51_Modern_Power_and_Harm_Bounds/README.md) covers 201
 ## Grubhub and Consumer Agency
 
 [Folder 57](57_Grubhub_and_Consumer_Agency/README.md) connects the complaint, entered order, current observations, and philosophical readings to a complete case with reproducible code.
-
-## Data Centers and Household Spending
-
-The [case source guide](58_Data_Centers_and_Household_Spending/README.md) links public spending documentation, utility and supplier records, synthetic-control design, specification analysis, and contractualist reasoning. [Frozen inputs and complete code](../03_Data_and_Code/Data_Centers_and_Household_Spending/README.md) preserve attribution, checksums, and the distinction between observed spending changes and causal household burdens.

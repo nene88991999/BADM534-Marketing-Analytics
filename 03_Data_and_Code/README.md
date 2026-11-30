@@ -225,7 +225,3 @@ The [historical tobacco case](Tobacco_Advertising/README.md) keeps 36 original a
 ## Virtual Twins and Customer Reasons
 
 [Virtual Twins](Virtual_Twins/README.md) contains 680 fixed fictional prompts, local model outputs, scripted controls, complete Python, and editable figures. Its component and continuity tests distinguish a changed choice from a changed self-report, assess answer-order and basic-task controls, and connect model migration to the authority to represent a customer. The recorded analysis runs without an AI account.
-
-## Data Centers and Household Budgets
-
-[Public inputs and complete Python](Data_Centers_and_Household_Spending/README.md) reproduce 108 spending comparisons, donor sensitivity, held-out prediction, conditional time-series intervals, and the same specification search across comparison areas. The case uses actual public aggregates and distinguishes a fragile negative signal from causal household harm. Its [protocol](Data_Centers_and_Household_Spending/PROTOCOL.md) and [source manifest](Data_Centers_and_Household_Spending/source_manifest.json) preserve the design and data vintage.

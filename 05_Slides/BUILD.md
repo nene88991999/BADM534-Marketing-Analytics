@@ -53,7 +53,3 @@ Edit `source/tobacco_case.json`, then run `python build_tobacco_case.py --tecton
 ## Grubhub Case
 
 Run `python build_grubhub_case.py --tectonic /path/to/tectonic` after synchronizing the case figures. The maintained source is `source/grubhub_case.json`; the builder creates the PDF, TeX, and complete Markdown companion and verifies 45 pages.
-
-## Household-Budget Case
-
-Edit `source/household_case.json` and run `python build_household_case.py --tectonic /path/to/tectonic` from this folder. The builder creates the 45-slide PDF, LaTeX source, and complete Markdown companion. Run the analysis and `sync_notes.py` in `../03_Data_and_Code/Data_Centers_and_Household_Spending/` before rebuilding analytical figures. Preserve the full specification record and the activity on slides 22–26.

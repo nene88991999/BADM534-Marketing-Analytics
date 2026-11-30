@@ -153,7 +153,3 @@ The [45-slide historical case](C01_Tobacco_Advertising.md) supplies an alternati
 ## Virtual Twins Across the Meetings
 
 Session 5 connects representations to product decisions; Session 11 checks component interventions and controls; Session 12 develops the experiment and its 25-minute midpoint discussion; Session 14 examines the authority to represent. [Complete inputs and code](../03_Data_and_Code/Virtual_Twins/README.md) support independent reproduction. The decks retain 45 slides and 170 minutes per meeting.
-
-## Alternative Household-Budget Sequence
-
-[C03: Data Centers and Household Budgets](C03_Data_Centers_and_Household_Budgets.md) provides 45 slides over 170 minutes. Minutes 0–35 develop the household decision, measurement, and project timing; 35–75 cover comparison design and specification selection; 75–100 are the [group activity](../07_Labs/Data_Centers_and_Household_Budgets/README.md); 100–110 are a break; 110–145 examine sensitivity, institutional evidence, and the earlier price claim; 145–170 connect ontology, reasonable objections, and accountable investigation. It can replace an instructor-selected case sequence without adding a meeting or establishing grading requirements.

@@ -1,6 +1,6 @@
 # Artwork Provenance
 
-Thirty-seven original digital illustrations accompany the lectures: thirty in the fifteen scheduled sessions, two in the tobacco case, three in the Grubhub case, and two in the household-budget case. Twenty-two images were generated with the built-in image-generation tool on November 29, 2026 for specific conceptual relationships; thirteen earlier images remain in use. Each image has a projected title and conceptual caption, a text description, and an interpretation in its Markdown companion.
+Thirty-five original digital illustrations accompany the lectures: thirty in the fifteen scheduled sessions, two in the tobacco case, and three in the Grubhub case. Twenty-two images were generated with the built-in image-generation tool on November 29, 2026 for specific conceptual relationships; thirteen earlier images remain in use. Each image has a projected title and conceptual caption, a text description, and an interpretation in its Markdown companion.
 
 The visual conventions emphasize calligraphic variation, dry-brush breaks, restrained washes, open paper, and Illinois navy and orange. Subjects include objects, interiors, landscapes, and abstract patterns. The [art direction](../ART_DIRECTION.md) records the museum sources and technique. No museum artwork was copied into these assets. These conceptual paintings supply no numerical evidence, historical reconstruction, or documentation of an observed company practice.
 
@@ -43,5 +43,3 @@ The visual conventions emphasize calligraphic variation, dry-brush breaks, restr
 | [checkout_exit.png](checkout_exit.png) | [C02 / 37](../C02_Grubhub.md) | A policy should preserve a reasonable way to leave. |
 
 [The prompt record](prompts.json) preserves the exact generation instructions and earlier prompt history. [The active asset manifest](manifest.json) records file hashes, dimensions, deck locations, captions, and image descriptions. Earlier assets superseded by the revision are retained locally outside the public release.
-
-Two case-specific images were generated with the built-in image-generation tool on November 30, 2026. [The household-case prompt record](household_case_prompts.json) preserves their exact instructions. [Household electricity and purchases](household_electricity_budget.png), on C03 slide 2, connects an essential obligation to available choices. [The selected spending fragment](selected_spending_fragment.png), on C03 slide 27, depicts the interpretive risk of isolating an adverse comparison from the full record. Both are conceptual paintings; neither documents an actual household, facility, or empirical result.

@@ -38,7 +38,3 @@ Use “assessment” for data-quality and evidence checks, and “evaluation” 
 ## Grubhub Case Sources
 
 Edit `cases/Grubhub.md` for the Grubhub case. It is included in both note volumes and built separately as `Grubhub_Case.pdf`. Run `../03_Data_and_Code/Grubhub/src/sync_notes.py` after changing code or generated figures. Preserve historical allegations, court obligations, current observations, and synthetic outcomes as distinct evidence.
-
-## Household-Budget Case Sources
-
-Edit `cases/Data_Centers_and_Household_Budgets.md` for C03, included in both volumes and built as `Data_Centers_and_Household_Budgets_Case.pdf`. Run `../03_Data_and_Code/Data_Centers_and_Household_Spending/sync_notes.py` after changing code or generated figures. Preserve the complete specification set, contrary evidence, source vintage, operator distinction, and unresolved causal attribution. The ontological criticism concerns the substitution of a convenient outcome for household burden, rather than an established causal refutation of the earlier utility-price estimate.
