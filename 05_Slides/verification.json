@@ -1,13 +1,13 @@
 {
-  "verified_on": "2026-11-30",
+  "verified_on": "2026-12-01",
   "artifacts": {
     "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": {
-      "pages": 826,
-      "sha256": "9bc1f4800b4573207d8d1c0cb83b1c0137e840b4c76ff15f1b964805378329ad"
+      "pages": 829,
+      "sha256": "ffdc7b84c870fea9818227a554b15f6a5e91d1b1a0cada0189563b4745e3cd76"
     },
     "06_Lecture_Notes/Marketing_Dialectics.pdf": {
-      "pages": 269,
-      "sha256": "fd9434416213e074f1c562c503ca1eabb681708573df93ebf1bf586a5a4cc70b"
+      "pages": 271,
+      "sha256": "5914aaaf1ed1dc22f4aa343c531f0ec7ca75ec643197e67665f260a8ea46fb7b"
     },
     "02_Syllabus/Marketing_Analytics_Syllabus.pdf": {
       "pages": 2,
@@ -15,7 +15,7 @@
     },
     "05_Slides/Marketing_Analytics_Lectures.pdf": {
       "pages": 675,
-      "sha256": "beaa28c8b0380f707c429eeae53755c61e72f086200283f4e55b69c7ae82d67e"
+      "sha256": "bad2c72459238138af5513154280c18b2e99dd0b288f9c8d5ebf28687e882347"
     },
     "05_Slides/S01_Marketing_Decisions_and_AI_Coding.pdf": {
       "pages": 45,
@@ -71,7 +71,7 @@
     },
     "05_Slides/S14_Generative_AI_Consumer_Choice_and_Regulation.pdf": {
       "pages": 45,
-      "sha256": "f63cfa34a4f21641c3e377cf0c437fa1e04f4ece585160c40c9fbe19014b797f"
+      "sha256": "c7ada444425c8d319f74526492e735b91732e1a77e39c6463b70d38f310aec05"
     },
     "05_Slides/S15_Integrated_Decisions_and_Final_Presentations.pdf": {
       "pages": 45,
@@ -362,7 +362,7 @@
     },
     "execution_scope": "Three original synthetic examples cover observational discount responses, randomized store-level partial pooling, and imposed revenue/profit/complaint objectives. Seven independent tests and saved-output reconciliation passed. Conditional interval coverage was evaluated across 200 samples; the intervals omit nuisance uncertainty and smoothing bias. All new figures and slides were visually reviewed. After shortening two cross-references, the final module endings and four contents pages were rechecked. Historical checks in other fields concern earlier revisions."
   },
-  "latest_revision": "2026-11-30-nike-induction-and-channel-scope",
+  "latest_revision": "2026-12-01-conceptual-engineering-and-cost-of-rigor",
   "retail_accessibility_checks_2026_11_18": {
     "verified_on": "2026-11-18",
     "artifacts": {
@@ -3319,5 +3319,94 @@
       "figure_preview": "M07_nike_channel_scope.png",
       "finding": "Reviewed text and diagram are readable with no overlap or clipping. Presenter notes were revised without changing their layout."
     }
+  },
+  "conceptual_engineering_cost_of_rigor_2026_12_01": {
+    "sessions": 15,
+    "slides": 675,
+    "slides_per_session": [
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45
+    ],
+    "minutes_per_session": 170,
+    "midpoint_activities": 15,
+    "distinct_artworks": 37,
+    "scheduled_session_artworks": 30,
+    "case_artworks": 7,
+    "distinct_tikz_sources": 164,
+    "local_links_checked": 970,
+    "changed_markdown_local_links_checked": 32,
+    "catalog_records": 39,
+    "catalog_access_counts": {
+      "abstract_and_metadata_only": 1,
+      "access_gap": 4,
+      "downloaded": 25,
+      "existing_local_copy": 9
+    },
+    "numeric_output_values_checked": 1547,
+    "maximum_numeric_difference": 1.1102230246251565e-16,
+    "source_originals_excluded": true,
+    "private_folders_tracked": false,
+    "python_source_blocks": 158,
+    "note_pages": {
+      "complete": 829,
+      "dialectics": 271
+    },
+    "numerical_examples_changed": false,
+    "replicated_outputs": 10,
+    "changed_slides": [
+      16,
+      17
+    ],
+    "visual_review": {
+      "notes_pdf_pages": {
+        "Marketing_Analytics_Lecture_Notes": [
+          228,
+          381,
+          671,
+          672,
+          673,
+          674,
+          675,
+          737,
+          810
+        ],
+        "Marketing_Dialectics": [
+          114,
+          115,
+          116,
+          179,
+          252
+        ]
+      },
+      "session_pdf_pages": {
+        "S14": [
+          16,
+          17
+        ]
+      },
+      "figure_preview": "M09_cost_of_rigor.png",
+      "finding": "No overlap or clipping on the reviewed pages; readable figure, table, captions, and adjacent section breaks."
+    },
+    "scope": "Concept definition and exercise, methodological cross-references, two conceptual slides, one TikZ figure, glossary, source metadata, and public navigation. Original reading files are excluded from publication.",
+    "build_tools": {
+      "pandoc": "2.12",
+      "tex": "Tectonic",
+      "pdf_render": "Poppler"
+    },
+    "combined_s14_text_matches_session": true,
+    "new_section_pdf_destinations_verified": true
   }
 }

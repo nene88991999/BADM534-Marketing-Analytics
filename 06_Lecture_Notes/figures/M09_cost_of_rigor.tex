@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[box,text width=2.3cm,minimum height=1.6cm] (evidence) at (1.1,0) {\textbf{Available Records}\\Credible concern;\\causal magnitude\\unresolved};
+\node[box,text width=3.6cm,minimum height=1.5cm] (strict) at (5.4,1.7) {\textbf{Require a Causal Threshold}\\Every response waits\\for the specified evidence.};
+\node[box,text width=3.6cm,minimum height=1.5cm] (alternative) at (5.4,-1.7) {\textbf{A Feasible Interim Response}\\Obtain records;\\limit exposure;\\continue inquiry.};
+\node[orangebox,text width=3.1cm,minimum height=1.5cm] (delay) at (10.5,1.7) {\textbf{Burdens of Waiting}\\Continued exposure, delay,\\or exclusion};
+\node[orangebox,text width=3.1cm,minimum height=1.5cm] (action) at (10.5,-1.7) {\textbf{Burdens of Acting}\\Mistaken restrictions,\\resources, or lost service};
+\draw[edge] (evidence.east) -- ++(0.4,0) |- (strict.west);
+\draw[edge] (evidence.east) -- ++(0.4,0) |- (alternative.west);
+\draw[edge] (strict) -- (delay);
+\draw[edge] (alternative) -- (action);
+\node[orangebox,text width=11.7cm,minimum height=1cm] (compare) at (6,-4.4) {\textbf{Who Bears the Difference, and Can the Rule Be Justified to Them?}\\Compare the same decision horizon and information. Preserve accurate causal claims.};
+\draw[accent] (delay.east) -- ++(0.5,0) |- (compare.east);
+\draw[accent] (action.south) -- (compare.north -| action.south);
+\end{tikzpicture}

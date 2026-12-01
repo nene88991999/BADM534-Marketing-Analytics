@@ -130,3 +130,5 @@ The [standalone qualitative case](06_Lecture_Notes/cases/Utility_Calls_and_House
 The [induction comparison](06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9676-repetition-induction-and-the-nuance-trap) connects M7 §7.1.1 to Marketing Dialectics. Sessions 11 and 14 distinguish computational convergence, predictive support, and the justification of action under uncertainty.
 
 [Nike and predictive scope](01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md) connects M4 customer value, M7 validation, and M9 induction. The case distinguishes a forecast within an existing marketplace from evidence supporting a change to that marketplace.
+
+[Conceptual engineering and the cost of rigor](01_Resources/58_Abstraction_Institutions_and_Explanation/CONCEPTUAL_ENGINEERING.md) connects M4 hierarchical updating, M6 detection and identification, and M9 reasonable rejection. The [worksheet](07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md) asks students to develop a concept and test its application against a counterexample.

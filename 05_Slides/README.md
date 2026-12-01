@@ -65,3 +65,7 @@ Build from `source/utility_case.json` using `build_utility_case.py --tectonic PA
 Sessions 11 and 14 connect numerical convergence, repeated observations, and the justification for a future safety claim. The shared conceptual diagram traces one feeding history to two possible processes. The existing midpoint worksheets ask which additional observation would distinguish competing explanations and who bears the cost of waiting.
 
 Sessions 11 and 14 apply the induction comparison to Nike’s channel strategy, with an editable diagram and source-linked presenter notes. The midpoint challenge can use the same example within its existing time allocation.
+
+## Conceptual Engineering
+
+Session 14 uses slides 16–17 to develop the cost of rigor through concept creation and a comparison of institutional rules. The midpoint worksheet offers this as an alternative focus within the existing 25 minutes. All 15 meetings retain 45 slides and 170 minutes.

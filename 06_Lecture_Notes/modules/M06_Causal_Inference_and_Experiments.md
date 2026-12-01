@@ -2760,6 +2760,8 @@ Partial pooling moves estimates toward a common mean. Their standard deviations 
 
 The pooling operation is the scalar conditional update in the hierarchical regression documented with the released retail example [(Rossi, 2025, `bayesm` 3.1-7)](https://github.com/cran/bayesm/blob/453ae30857cf09a0c537f4deab64ed193493c8c9/man/rhierLinearModel.Rd). Section 4.31.4 derives the matrix update and its scalar specialization. The consumer-harm calculation holds that step's hyperparameters fixed, making the mechanism transparent while preserving the distinction from full posterior sampling.
 
+The proposed cost of rigor (§9.56.3) asks who bears the consequences when this posterior rule controls protection. The comparison includes missed harm, false flags, and the burdens of feasible responses, with the population and decision horizon held fixed.
+
 ### 6.46.1 A Known Harmed Group
 
 \noindent The unit is a customer group. Set one outcome unit equal to $\$10$ in monthly burden per person. Suppose 90% of groups have true burden $\theta=0$ and 10% have $\theta=2$, or $\$20$ per person-month. Group sizes are equal. The two-point population is synthetic, making both aggregate accuracy and detection among harmed groups observable to the analyst.

@@ -7998,7 +7998,8 @@
       "Connect an empirical claim to its factual and normative premises.",
       "Apply Kantian and Scanlonian reasoning to individual burdens and feasible alternatives.",
       "Assess public reassurance, confidential evidence, and responsibility for correction.",
-      "Distinguish moral justification from the elements and scope of a legal claim."
+      "Distinguish moral justification from the elements and scope of a legal claim.",
+      "Construct and challenge the cost of rigor as a concept for evaluating evidentiary burdens."
     ],
     "slides": [
       {
@@ -8143,24 +8144,25 @@
         "source": "M9 §9.45. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
       },
       {
-        "kind": "figure",
-        "title": "An Ought Conclusion Needs Connected Premises",
-        "figure": "figures/S14_reasons.tex",
-        "caption": "Reasons must connect the evidence to the principle and the action.",
-        "description": "A practice and its alternative determine personal burdens and the candidate principle. Their assessment through reasonable rejection supports a conditional ought conclusion.",
-        "notes": "Contractualist assessment considers reasons individuals have to reject principles (Scanlon, 1998). Explain whose complaint is serious, what the alternative requires, and how the strongest reply changes the judgment. A favorable aggregate metric alone does not complete that argument.",
-        "source": "Marketing Analytics Lecture Notes, corresponding module.",
-        "figure_height": 0.68
+        "kind": "bullets",
+        "title": "Create a Concept That Changes the Question",
+        "bullets": [
+          "Identify a relationship the existing vocabulary obscures.",
+          "Define the concept with an example and a counterexample.",
+          "Show what evidence, inference, or decision it changes."
+        ],
+        "notes": "Conceptual engineering includes understanding inherited terms and evaluating their revision or replacement (Thomasson, 2021; n.d., lecture 2). Students may propose a concept before a convenient numerical measure exists. They must explain its purpose, boundaries, relation to established concepts, and the evidence needed for its application. The cost of rigor is a proposed example: it makes visible the burdens created when an evidentiary requirement controls a response. Its usefulness and moral justification require separate arguments. A proposed term supplies no factual finding by itself.",
+        "source": "M9 §§9.56.2–9.56.4. [Conceptual-engineering readings](../01_Resources/58_Abstraction_Institutions_and_Explanation/CONCEPTUAL_ENGINEERING.md)."
       },
       {
         "kind": "figure",
-        "title": "From Premises to an Ought Conclusion",
-        "figure": "../06_Lecture_Notes/figures/M09_argument_premises.tex",
-        "figure_height": 0.7,
-        "caption": "Facts and a defended principle jointly support a conditional recommendation.",
-        "description": "Factual and normative premises enter an application question, followed by an ought conclusion. The strongest objection can send the argument back to either premise.",
-        "notes": "The hypothetical customer has made a verified cancellation request, and a secure prompt exit is feasible. The proposed principle respects valid withdrawal while requiring justification of remaining burdens. Assess fraud, service continuity, and implementation cost. A factual premise needs evidence; a normative premise needs reasons. An objection can change either.",
-        "source": "M9 §§9.30–9.32; selected readings on reasons and stakeholder obligations. ../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md"
+        "title": "Who Bears the Cost of Rigor?",
+        "figure": "../06_Lecture_Notes/figures/M09_cost_of_rigor.tex",
+        "figure_height": 0.68,
+        "caption": "Specify the requirement, response, affected people, and feasible alternative.",
+        "description": "The same available records feed two institutional rules. One withholds every response pending a causal threshold; the other permits an inquiry or safeguard while attribution remains open. Compare continued exposure with the burdens of acting over the same horizon. This conceptual comparison supplies no estimated effect.",
+        "notes": "The proposed cost of rigor concerns the burdens created when satisfying an evidentiary requirement delays, restricts, or prevents a response. In the synthetic hierarchical example, pooling toward a low mean improves average error while reducing minority detection under the fixed posterior rule (M4 §4.31.4; M6 §6.46; Rossi, 2025). The causal example separately varies comparison information and checks the estimand (M6 §§6.52–6.54). Neither method has a universal effect on detection. Compare false flags, missed harms, and actual personal burdens. A Scanlonian conclusion needs supported factual premises, a defended principle, and an answer to the strongest individual objection. M9 §§9.30–9.32 retain the complete premise diagrams.",
+        "source": "M9 §9.56.3. [Concept-development worksheet](../07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md)."
       },
       {
         "kind": "figure",
@@ -8236,7 +8238,7 @@
           "Develop the strongest individual complaint against it.",
           "Evaluate the strongest reply and write a conditional ought conclusion."
         ],
-        "notes": "Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.",
+        "notes": "Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence. For the cost-of-rigor option, define the evidentiary requirement, the response it controls, the affected person, and a feasible alternative. State what the concept adds to inductive risk or error-cost analysis.",
         "source": "[Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32.",
         "activity_phase": 3,
         "activity_minutes": 7
@@ -8249,7 +8251,7 @@
           "Does the corporate loss translate into a specific human burden?",
           "What observation or argument would make you revise the conclusion?"
         ],
-        "notes": "Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined. Ask whether another variable would distinguish the competing mechanisms or only describe the same history more closely. Name the evidence that would change the inference and the cost of waiting for it. Nike’s direct-channel comparison supplies an optional example of a decision that changes those conditions; identify the evidence needed to distinguish additional demand from channel substitution.",
+        "notes": "Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined. Ask whether another variable would distinguish the competing mechanisms or only describe the same history more closely. Name the evidence that would change the inference and the cost of waiting for it. Nike’s direct-channel comparison supplies an optional example of a decision that changes those conditions; identify the evidence needed to distinguish additional demand from channel substitution. Give a counterexample in which the requirement prevents a serious mistake without imposing the claimed additional burden. Check whether the definition prejudges every method as harmful.",
         "source": "[Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32.",
         "activity_phase": 4,
         "activity_minutes": 6
@@ -8262,7 +8264,7 @@
           "Compare principles through reasons people can raise.",
           "Use the local scrutiny app to record the argument and its revision condition."
         ],
-        "notes": "Reasonable rejection considers personal reasons for rejecting principles, including the burdens of alternatives (Scanlon, 1998). The browser app organizes passages and questions; the student supplies the interpretation and judgment. Empirical precision alone does not settle the proposed principle.",
+        "notes": "Reasonable rejection considers personal reasons for rejecting principles, including the burdens of alternatives (Scanlon, 1998). The browser app organizes passages and questions; the student supplies the interpretation and judgment. Empirical precision alone does not settle the proposed principle. Revise the proposed concept if the counterexample defeats its application; a numerical loss comparison supplies only part of the moral argument.",
         "source": "[Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32.",
         "activity_phase": 5,
         "activity_minutes": 4
@@ -8472,10 +8474,11 @@
       "[Philosophical Arguments and Stakeholder Reasons](../07_Labs/Philosophical_Arguments/README.md)",
       "[Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)",
       "[Induction, Nuance, and Consumer Protection](../01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md#repetition-induction-and-a-reason-to-investigate)",
-      "[Nike, Zodiac, and Predictive Scope](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md)"
+      "[Nike, Zodiac, and Predictive Scope](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md)",
+      "[Conceptual Engineering and the Cost of Rigor](../07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md)"
     ],
     "practice": "Defend a recommendation using factual and normative premises, an affected person's strongest objection, and a feasible alternative. Extended numerical and philosophical cases are optional practice.",
-    "application": "Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy. Distinguish numerical convergence, a supported prediction, and reasons for acting under uncertainty. Use Nike’s channel reversal to examine whether a decision changes the conditions behind a forecast.",
+    "application": "Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy. Distinguish numerical convergence, a supported prediction, and reasons for acting under uncertainty. Use Nike’s channel reversal to examine whether a decision changes the conditions behind a forecast. Develop the cost of rigor through a definition, feasible comparison, and counterexample.",
     "activity": {
       "title": "A Scanlonian Assessment of an Article",
       "start_minute": 75,

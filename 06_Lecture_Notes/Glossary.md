@@ -104,7 +104,7 @@
 
 **Compatibility.** Consistency between a claim and the available evidence under stated assumptions. One compatible explanation does not establish that it is actual or that every other explanation has been excluded. [M9 §9.27.1](modules/M09_Marketing_Dialectics.md#9271-premises-consequences-and-counterexamples); [M9 §9.40.3](modules/M09_Marketing_Dialectics.md#9403-compatibility-identification-and-valuation).
 
-**Conceptual Engineering.** The deliberate assessment or revision of concepts for a purpose. Defining harm, admissible evidence, or success can redistribute which concerns receive attention before a statistical calculation begins. [M9 §9.56](modules/M09_Marketing_Dialectics.md#956-evidentiary-standards-as-conceptual-engineering).
+**Conceptual Engineering.** The deliberate assessment, revision, or creation of concepts for a purpose. Defining harm, admissible evidence, or success can redistribute which concerns receive attention before a statistical calculation begins. [M9 §9.56](modules/M09_Marketing_Dialectics.md#956-evidentiary-standards-as-conceptual-engineering).
 
 **Confidence Interval.** A set produced by a procedure with a specified long-run coverage rate under its assumptions. Its width and position describe uncertainty about the target; a wide interval around zero can leave economically important effects unresolved. [M3 §3.6](modules/M03_Regression.md#36-uncertainty-dependence-and-practical-importance); [M6 §6.47](modules/M06_Causal_Inference_and_Experiments.md#647-choosing-the-null-for-a-claim-about-harm).
 
@@ -141,6 +141,8 @@
 **Control Group.** Units used to represent the outcome that treated units would have experienced under the comparison condition. Absence of a recorded operating data center does not by itself establish absence of preparatory investment or other exposure. [M6 §6.8](modules/M06_Causal_Inference_and_Experiments.md#68-difference-in-differences-and-a-counterfactual-trend); [M6 §6.41](modules/M06_Causal_Inference_and_Experiments.md#641-phantom-projects-and-the-meaning-of-a-control).
 
 **Cosine Similarity.** The normalized inner product of two nonzero vectors. It compares their directions in a chosen representation, so its substantive meaning depends on how that representation encodes the objects of interest. [M5 §5.3](modules/M05_Text_Social_and_Network_Analysis.md#53-embeddings-and-semantic-similarity).
+
+**Cost of Rigor.** The burden imposed on affected people when satisfying a specified evidentiary requirement delays, restricts, or prevents a response, relative to a feasible alternative. Application requires a defined requirement, action, population, horizon, and comparison. This proposed concept directs attention to the distribution of evidentiary burdens; it establishes no universal cost of careful inference. [M9 §9.56.3](modules/M09_Marketing_Dialectics.md#9563-the-cost-of-rigor).
 
 **Counterexample.** A case in which an argument's premises hold while its proposed conclusion fails. It defeats the asserted entailment, although establishing which case describes the actual world remains an empirical question. [M9 §9.27.1](modules/M09_Marketing_Dialectics.md#9271-premises-consequences-and-counterexamples).
 

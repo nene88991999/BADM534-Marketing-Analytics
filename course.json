@@ -3,7 +3,7 @@
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-11-30",
+  "updated_on": "2026-12-01",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -570,12 +570,14 @@
     "01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md",
     "01_Resources/58_Abstraction_Institutions_and_Explanation/DISCUSSION.md",
     "01_Resources/58_Abstraction_Institutions_and_Explanation/RETRIEVAL.md",
-    "01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md"
+    "01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md",
+    "01_Resources/58_Abstraction_Institutions_and_Explanation/CONCEPTUAL_ENGINEERING.md",
+    "07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-11-30",
+    "updated_on": "2026-12-01",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -619,12 +621,12 @@
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-11-30-utility-calls-and-institutional-context",
+    "revision": "2026-12-01-conceptual-engineering-and-cost-of-rigor",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
-    "figures_count": 201,
-    "pages": 823,
+    "figures_count": 204,
+    "pages": 829,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -790,7 +792,7 @@
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
   "lectures": {
     "status": "available",
-    "updated_on": "2026-11-30",
+    "updated_on": "2026-12-01",
     "index": "05_Slides/README.md",
     "combined_pdf": "05_Slides/Marketing_Analytics_Lectures.pdf",
     "session_plan": "05_Slides/SESSION_PLAN.md",
@@ -926,9 +928,9 @@
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 266,
-    "figures_count": 41,
-    "updated_on": "2026-11-30",
+    "pages": 271,
+    "figures_count": 43,
+    "updated_on": "2026-12-01",
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 293,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters."
@@ -1412,7 +1414,7 @@
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-11-30-nike-induction-and-channel-scope",
+  "revision": "2026-12-01-conceptual-engineering-and-cost-of-rigor",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2289,15 +2291,15 @@
     "release_checks": "03_Data_and_Code/Utility_Cost_Recovery/REPLICATION_CHECKS.json"
   },
   "abstraction_and_institutional_explanation": {
-    "updated_on": "2026-11-30",
+    "updated_on": "2026-12-01",
     "guide": "01_Resources/58_Abstraction_Institutions_and_Explanation/README.md",
     "catalog": "01_Resources/58_Abstraction_Institutions_and_Explanation/catalog.json",
     "annotated_readings": "01_Resources/58_Abstraction_Institutions_and_Explanation/READINGS.md",
     "case_comparison": "01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md",
     "discussion": "01_Resources/58_Abstraction_Institutions_and_Explanation/DISCUSSION.md",
     "retrieval": "01_Resources/58_Abstraction_Institutions_and_Explanation/RETRIEVAL.md",
-    "source_records": 37,
-    "new_local_artifacts": 23,
+    "source_records": 39,
+    "new_local_artifacts": 25,
     "existing_local_artifacts": 9,
     "records_without_local_full_text": 5,
     "modules": [
@@ -2332,6 +2334,26 @@
       "N05",
       "N06"
     ],
-    "nike_scope": "Corporate strategic reversal and predictive scope; no identified causal effect of Zodiac or measured consumer harm."
+    "nike_scope": "Corporate strategic reversal and predictive scope; no identified causal effect of Zodiac or measured consumer harm.",
+    "conceptual_engineering": "01_Resources/58_Abstraction_Institutions_and_Explanation/CONCEPTUAL_ENGINEERING.md"
+  },
+  "conceptual_engineering": {
+    "updated_on": "2026-12-01",
+    "guide": "01_Resources/58_Abstraction_Institutions_and_Explanation/CONCEPTUAL_ENGINEERING.md",
+    "worksheet": "07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md",
+    "sections": [
+      "M9 §§9.56.2–9.56.4",
+      "M4 §4.31.4",
+      "M6 §6.46",
+      "M9 §9.86"
+    ],
+    "figure": "06_Lecture_Notes/figures/M09_cost_of_rigor.tex",
+    "session": 14,
+    "slides": [
+      16,
+      17
+    ],
+    "activity": "Alternative within the existing 25-minute midpoint period; no new assessment requirements.",
+    "scope": "Original proposed concept; existing synthetic mechanisms, no new empirical claims or numerical estimates."
   }
 }

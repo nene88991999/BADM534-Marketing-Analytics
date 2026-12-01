@@ -1,6 +1,6 @@
 # Source Retrieval and Verification
 
-**Checked:** November 30, 2026.
+**Checked:** December 1, 2026.
 
 ## Scope
 
@@ -8,12 +8,12 @@ The collection starts from the requested Sociological Theory article, its three 
 
 | Access Category | Records | Contents |
 | --- | ---: | --- |
-| Newly downloaded | 23 | 16 PDFs, one pinned repository ZIP, six web-page snapshots |
+| Newly downloaded | 25 | 17 PDFs, one pinned repository ZIP, seven web-page snapshots |
 | Existing course copies linked | 9 | Seven PDFs, one author DOCX manuscript, one package-documentation file |
 | No local full-text copy | 5 | One web-readable PDF with a failed local download; four records assessed from abstracts or metadata |
-| Total | 37 | These records overlap with other course catalogs and should not be added to their counts as unique readings |
+| Total | 39 | These records overlap with other course catalogs and should not be added to their counts as unique readings |
 
-The 32 available local artifacts include 23 PDFs. New originals are grouped under `readings/01_Abstraction/`, `02_Measurement/`, `03_Institutional_Inquiry/`, and `04_Uncertainty_and_Reasons/`. The heterogeneity records use existing course copies or identify access gaps. The [catalog](catalog.json) gives relative paths, source URLs, versions, byte sizes, SHA-256 hashes, and inspection scope. Existing copies remain in their original folders to preserve provenance.
+The 34 available local artifacts include 24 PDFs. New originals are grouped under `readings/01_Abstraction/`, `02_Measurement/`, `03_Institutional_Inquiry/`, and `04_Uncertainty_and_Reasons/`. The heterogeneity records use existing course copies or identify access gaps. The [catalog](catalog.json) gives relative paths, source URLs, versions, byte sizes, SHA-256 hashes, and inspection scope. Existing copies remain in their original folders to preserve provenance.
 
 ## Access Gaps
 
@@ -50,3 +50,7 @@ The complete 1912 chapter was read in its public transcription. The local HTML s
 ## Nike Disclosures
 
 Six primary sources were downloaded under `readings/05_Nike/`. The acquisition release and university interview establish the public capability description. The 2020 and 2024 calls supply contemporaneous strategy and later management diagnosis. The 2025 and 2026 annual reports supply subsequent operating outcomes and their stated context. Inspection covers the sections identified in N01–N06, with no claim to have independently validated Zodiac forecasts or identified their contribution to Nike’s results.
+
+## Conceptual-Engineering Sources
+
+E01 and E02 add an official lecture transcript and the author-posted 2021 article under `readings/06_Conceptual_Engineering/`. The transcript supplies the lecture content; the video itself was not independently watched. Inspection focuses on the passages recorded in the catalog. The new course proposal and applications are distinguished from the source arguments. Both originals remain excluded from Git.

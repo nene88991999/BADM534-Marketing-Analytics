@@ -173,3 +173,7 @@ Read M9 §§9.83.1–9.83.4. Suppose a limited protective response reduces the s
 ## Apply the Argument to an Article
 
 Use the [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) with a chosen article or a synthetic case. Locate the recommendation, reconstruct its factual and moral premises, and compare objections to its governing principle and a feasible alternative. Explain what ought to follow and what would change that judgment. The [complete guide](../../08_Wiki/scanlon/GUIDE.md) supplies the framework. Export the assessment for discussion. This remains optional, ungraded practice.
+
+## Conceptual Engineering
+
+[Constructing the Cost of Rigor](COST_OF_RIGOR.md) develops a concept through its purpose, application conditions, counterexamples, and moral assessment. It connects the hierarchical-pooling and causal-comparison examples to a 25-minute discussion of who bears evidentiary burdens.

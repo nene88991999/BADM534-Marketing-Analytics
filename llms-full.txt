@@ -12,7 +12,7 @@ Generated from course.json and the source files identified below. This file cont
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-11-30",
+  "updated_on": "2026-12-01",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -579,12 +579,14 @@ Generated from course.json and the source files identified below. This file cont
     "01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md",
     "01_Resources/58_Abstraction_Institutions_and_Explanation/DISCUSSION.md",
     "01_Resources/58_Abstraction_Institutions_and_Explanation/RETRIEVAL.md",
-    "01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md"
+    "01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md",
+    "01_Resources/58_Abstraction_Institutions_and_Explanation/CONCEPTUAL_ENGINEERING.md",
+    "07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-11-30",
+    "updated_on": "2026-12-01",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -628,12 +630,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-11-30-utility-calls-and-institutional-context",
+    "revision": "2026-12-01-conceptual-engineering-and-cost-of-rigor",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
-    "figures_count": 201,
-    "pages": 823,
+    "figures_count": 204,
+    "pages": 829,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -799,7 +801,7 @@ Generated from course.json and the source files identified below. This file cont
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
   "lectures": {
     "status": "available",
-    "updated_on": "2026-11-30",
+    "updated_on": "2026-12-01",
     "index": "05_Slides/README.md",
     "combined_pdf": "05_Slides/Marketing_Analytics_Lectures.pdf",
     "session_plan": "05_Slides/SESSION_PLAN.md",
@@ -935,9 +937,9 @@ Generated from course.json and the source files identified below. This file cont
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 266,
-    "figures_count": 41,
-    "updated_on": "2026-11-30",
+    "pages": 271,
+    "figures_count": 43,
+    "updated_on": "2026-12-01",
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 293,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters."
@@ -1421,7 +1423,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-11-30-nike-induction-and-channel-scope",
+  "revision": "2026-12-01-conceptual-engineering-and-cost-of-rigor",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2298,15 +2300,15 @@ Generated from course.json and the source files identified below. This file cont
     "release_checks": "03_Data_and_Code/Utility_Cost_Recovery/REPLICATION_CHECKS.json"
   },
   "abstraction_and_institutional_explanation": {
-    "updated_on": "2026-11-30",
+    "updated_on": "2026-12-01",
     "guide": "01_Resources/58_Abstraction_Institutions_and_Explanation/README.md",
     "catalog": "01_Resources/58_Abstraction_Institutions_and_Explanation/catalog.json",
     "annotated_readings": "01_Resources/58_Abstraction_Institutions_and_Explanation/READINGS.md",
     "case_comparison": "01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md",
     "discussion": "01_Resources/58_Abstraction_Institutions_and_Explanation/DISCUSSION.md",
     "retrieval": "01_Resources/58_Abstraction_Institutions_and_Explanation/RETRIEVAL.md",
-    "source_records": 37,
-    "new_local_artifacts": 23,
+    "source_records": 39,
+    "new_local_artifacts": 25,
     "existing_local_artifacts": 9,
     "records_without_local_full_text": 5,
     "modules": [
@@ -2341,7 +2343,27 @@ Generated from course.json and the source files identified below. This file cont
       "N05",
       "N06"
     ],
-    "nike_scope": "Corporate strategic reversal and predictive scope; no identified causal effect of Zodiac or measured consumer harm."
+    "nike_scope": "Corporate strategic reversal and predictive scope; no identified causal effect of Zodiac or measured consumer harm.",
+    "conceptual_engineering": "01_Resources/58_Abstraction_Institutions_and_Explanation/CONCEPTUAL_ENGINEERING.md"
+  },
+  "conceptual_engineering": {
+    "updated_on": "2026-12-01",
+    "guide": "01_Resources/58_Abstraction_Institutions_and_Explanation/CONCEPTUAL_ENGINEERING.md",
+    "worksheet": "07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md",
+    "sections": [
+      "M9 \u00a7\u00a79.56.2\u20139.56.4",
+      "M4 \u00a74.31.4",
+      "M6 \u00a76.46",
+      "M9 \u00a79.86"
+    ],
+    "figure": "06_Lecture_Notes/figures/M09_cost_of_rigor.tex",
+    "session": 14,
+    "slides": [
+      16,
+      17
+    ],
+    "activity": "Alternative within the existing 25-minute midpoint period; no new assessment requirements.",
+    "scope": "Original proposed concept; existing synthetic mechanisms, no new empirical claims or numerical estimates."
   }
 }
 ```
@@ -2736,6 +2758,8 @@ The [standalone qualitative case](06_Lecture_Notes/cases/Utility_Calls_and_House
 The [induction comparison](06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9676-repetition-induction-and-the-nuance-trap) connects M7 §7.1.1 to Marketing Dialectics. Sessions 11 and 14 distinguish computational convergence, predictive support, and the justification of action under uncertainty.
 
 [Nike and predictive scope](01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md) connects M4 customer value, M7 validation, and M9 induction. The case distinguishes a forecast within an existing marketplace from evidence supporting a change to that marketplace.
+
+[Conceptual engineering and the cost of rigor](01_Resources/58_Abstraction_Institutions_and_Explanation/CONCEPTUAL_ENGINEERING.md) connects M4 hierarchical updating, M6 detection and identification, and M9 reasonable rejection. The [worksheet](07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md) asks students to develop a concept and test its application against a counterexample.
 
 ---
 
@@ -3195,6 +3219,10 @@ M9 §9.67.6 connects the chicken example to the nuance trap, heterogeneity, and 
 
 M7 §7.1.2 and M9 §9.67.7 connect Nike’s channel reversal to the chicken analogy. The acquisition, management accounts, and reported outcomes have distinct evidentiary roles. An editable TikZ diagram identifies conditions a channel decision can change.
 
+## Conceptual Engineering and Evidentiary Burdens
+
+M9 §§9.56.2–9.56.4 develops concept creation through the proposed cost of rigor. It connects the hierarchical update in M4, synthetic detection comparisons in M6, and reasonable rejection. An editable TikZ diagram compares institutional rules; the [worksheet](../07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md) asks students to define, apply, and challenge the concept.
+
 ---
 
 ## Source: 06_Lecture_Notes/Preface.md
@@ -3323,7 +3351,7 @@ The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the l
 
 **Compatibility.** Consistency between a claim and the available evidence under stated assumptions. One compatible explanation does not establish that it is actual or that every other explanation has been excluded. [M9 §9.27.1](modules/M09_Marketing_Dialectics.md#9271-premises-consequences-and-counterexamples); [M9 §9.40.3](modules/M09_Marketing_Dialectics.md#9403-compatibility-identification-and-valuation).
 
-**Conceptual Engineering.** The deliberate assessment or revision of concepts for a purpose. Defining harm, admissible evidence, or success can redistribute which concerns receive attention before a statistical calculation begins. [M9 §9.56](modules/M09_Marketing_Dialectics.md#956-evidentiary-standards-as-conceptual-engineering).
+**Conceptual Engineering.** The deliberate assessment, revision, or creation of concepts for a purpose. Defining harm, admissible evidence, or success can redistribute which concerns receive attention before a statistical calculation begins. [M9 §9.56](modules/M09_Marketing_Dialectics.md#956-evidentiary-standards-as-conceptual-engineering).
 
 **Confidence Interval.** A set produced by a procedure with a specified long-run coverage rate under its assumptions. Its width and position describe uncertainty about the target; a wide interval around zero can leave economically important effects unresolved. [M3 §3.6](modules/M03_Regression.md#36-uncertainty-dependence-and-practical-importance); [M6 §6.47](modules/M06_Causal_Inference_and_Experiments.md#647-choosing-the-null-for-a-claim-about-harm).
 
@@ -3360,6 +3388,8 @@ The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the l
 **Control Group.** Units used to represent the outcome that treated units would have experienced under the comparison condition. Absence of a recorded operating data center does not by itself establish absence of preparatory investment or other exposure. [M6 §6.8](modules/M06_Causal_Inference_and_Experiments.md#68-difference-in-differences-and-a-counterfactual-trend); [M6 §6.41](modules/M06_Causal_Inference_and_Experiments.md#641-phantom-projects-and-the-meaning-of-a-control).
 
 **Cosine Similarity.** The normalized inner product of two nonzero vectors. It compares their directions in a chosen representation, so its substantive meaning depends on how that representation encodes the objects of interest. [M5 §5.3](modules/M05_Text_Social_and_Network_Analysis.md#53-embeddings-and-semantic-similarity).
+
+**Cost of Rigor.** The burden imposed on affected people when satisfying a specified evidentiary requirement delays, restricts, or prevents a response, relative to a feasible alternative. Application requires a defined requirement, action, population, horizon, and comparison. This proposed concept directs attention to the distribution of evidentiary burdens; it establishes no universal cost of careful inference. [M9 §9.56.3](modules/M09_Marketing_Dialectics.md#9563-the-cost-of-rigor).
 
 **Counterexample.** A case in which an argument's premises hold while its proposed conclusion fails. It defeats the asserted entailment, although establishing which case describes the actual world remains an empirical question. [M9 §9.27.1](modules/M09_Marketing_Dialectics.md#9271-premises-consequences-and-counterexamples).
 
@@ -3986,6 +4016,10 @@ Build from `source/utility_case.json` using `build_utility_case.py --tectonic PA
 Sessions 11 and 14 connect numerical convergence, repeated observations, and the justification for a future safety claim. The shared conceptual diagram traces one feeding history to two possible processes. The existing midpoint worksheets ask which additional observation would distinguish competing explanations and who bears the cost of waiting.
 
 Sessions 11 and 14 apply the induction comparison to Nike’s channel strategy, with an editable diagram and source-linked presenter notes. The midpoint challenge can use the same example within its existing time allocation.
+
+## Conceptual Engineering
+
+Session 14 uses slides 16–17 to develop the cost of rigor through concept creation and a comparison of institutional rules. The midpoint worksheet offers this as an alternative focus within the existing 25 minutes. All 15 meetings retain 45 slides and 170 minutes.
 
 ---
 
@@ -5163,6 +5197,10 @@ Session 5 connects representations to product decisions; Session 11 checks compo
 Session 11 distinguishes numerical convergence from support for future prediction. Session 14 connects the chicken example to the nuance trap, heterogeneous demand, and institutional cost recovery. Both midpoint worksheets include a question about evidence that distinguishes competing processes, within their existing 25-minute allocation. The 45-slide, 170-minute sequences are preserved.
 
 Sessions 11 and 14 use the Nike comparison within their existing application and challenge periods. Each retains 45 slides and 170 minutes; the midpoint activity remains at minutes 75–100.
+
+## Concept Development and the Cost of Rigor
+
+Session 14 introduces concept creation and the cost of rigor on slides 16–17. Students can use the linked concept-development worksheet within the existing midpoint activity, defining a requirement, response, affected person, alternative, and counterexample. The methodological comparisons remain in M4 and M6; the activity adds no meeting or assessment requirement.
 
 ---
 
@@ -8530,6 +8568,40 @@ The strongest criticism concerns this institutional asymmetry. It does not requi
 
 Inductive risk concerns the consequences of accepting or rejecting uncertain claims. Where error has substantial social consequences, values enter judgments about acceptable uncertainty, interpretation, and scrutiny ([Douglas, 2000](https://www.stephanieruphy.com/wp-content/uploads/2020/10/Douglas-2000.pdf)). A responsible response makes these judgments explicit and preserves accurate reporting of the evidence. Serious possible harm supplies a reason to investigate or protect; it supplies no missing observation and establishes no causal estimate by itself.
 
+### 9.56.2 Creating Concepts for a Consequential Decision
+
+\noindent A consumer-protection office must decide how to respond to a credible complaint while its causal magnitude remains uncertain. Its vocabulary already organizes the decision: rigor describes a research standard, evidence describes what receives consideration, and harm describes the interests that count. Students can assess those categories and propose a new concept when a consequential relationship remains difficult to articulate. Conceptual engineering includes understanding the functions of inherited concepts and evaluating their retention, revision, or replacement. Its standards depend on the purposes the concepts should serve [(Thomasson, n.d., lecture 2, 2:07–3:14, 24:28–34:36)](https://ergo.org/videos/amie-l-thomasson-philosophers-as-conceptual-engineers/transcript/).
+
+A proposal begins with a problem and a definition. Its author identifies the distinction the concept introduces, gives cases where it applies and cases where it does not, and examines its relation to established concepts. The proposal earns its place by changing a question, an inference, an evidence request, or a justified response. Conceptual creation can precede a convenient numerical measure. An assertion that the concept applies to an actual firm still requires support for its application conditions.
+
+The functions served by a term also require moral assessment. A category can work effectively for those who control a decision while excluding the concerns of others. Understanding words as cultural artifacts with functions and norms of use makes that distribution open to criticism [(Thomasson, 2021, pp. 13–16)](https://www.amiethomasson.org/_files/ugd/63fc8a_1eae054cdd034117aa53de0fc472d13d.pdf). A student's proposed concept should therefore identify whose concern becomes intelligible and who might reasonably object to its use. Several proposals may serve a defensible purpose; disagreement can lead to revision without requiring a single correct vocabulary.
+
+### 9.56.3 The Cost of Rigor
+
+\noindent Define the *cost of rigor* as the burden imposed on affected people when satisfying a specified evidentiary requirement delays, restricts, or prevents a response, relative to a feasible alternative. The comparison names a requirement, an action, a population, a horizon, and information available at the decision date. It can concern continued exposure, delayed relief, exclusion from consideration, or difficulty contesting a practice. This proposed concept extends the evaluation of a procedure to the people who bear the consequences of making it a condition for action.
+
+The word rigor often gathers several distinct properties under a favorable description. Unbiasedness, correct uncertainty, identification, predictive accuracy, and robustness have different meanings. None supplies a general ordering of more and less rigorous procedures. Specify which property the institution invokes and what additional requirement connects it to action. Inductive risk supplies a related established argument: the consequences of mistaken acceptance and rejection matter when deciding how to handle uncertainty [(Douglas, 2000, pp. 559–564)](https://www.stephanieruphy.com/wp-content/uploads/2020/10/Douglas-2000.pdf). Statistical decision theory evaluates procedures through the decisions they induce across relevant states [(Manski, 2021, pp. 2827–2832)](https://doi.org/10.3982/ECTA17985).
+
+| Application | Requirement and Mechanism | Consequence to Examine |
+| --- | --- | --- |
+| Hierarchical pooling | A fixed posterior threshold follows an update that draws a noisy group toward a low population mean. | A substantially harmed minority can receive less protection while population accuracy improves. |
+| Causal comparisons | A defined causal estimate requires credible comparison information; an institution conditions every response on rejection of zero. | Limited comparison support can leave exposed people waiting or outside the assessed population. |
+| Public reassurance | An institution interprets an inconclusive test as sufficient support for a claim of no harm. | An evidentiary demand on complaints coexists with a weak standard for reassurance. |
+
+The hierarchical example has a direct methodological basis in the conditional regression update (§4.31.4; Rossi, 2025). The synthetic comparison in §6.46 changes pooling while holding signals, population, and horizon fixed. It shows a minority detection loss under the specified posterior rule and separately reports fewer false flags. The causal comparison in §§6.52–6.54 separates changes in information from changes in the estimand. Its delayed-effect example also shows why a precise estimate of the wrong target can miss harm. These comparisons identify particular mechanisms; adjustment for heterogeneity and causal identification have no universal effect on detection.
+
+![The same available records feed two institutional rules. Requiring a causal threshold before any response can leave people exposed while evidence is obtained. A feasible inquiry or safeguard can reduce exposure while imposing its own burdens. Compare the resulting personal burdens over the same horizon and preserve accurate statements about causality under both rules.](../figures/M09_cost_of_rigor.png)
+
+Expected missed-harm loss measures one part of the comparison. Report the burdens of mistaken intervention, administrative resources, delay, and excluded groups alongside it. A counterexample tests the concept: if a requirement prevents a serious mistaken intervention without delaying any justified response, the claimed added consumer burden is absent. Defining the cost does not establish its presence or make its reduction the sole objective. Where effects remain unidentified, scenarios and bounds can describe the uncertainty instead of assigning an invented amount.
+
+A Scanlonian assessment asks what reasons each affected person has to reject the competing principles. Someone exposed to serious avoidable harm can object to a rule that withholds every proportionate response until a difficult research threshold is met. Someone threatened by a mistaken accusation, lost livelihood, or withdrawal of an essential service also has reasons that require an answer. The comparison concerns the seriousness of personal complaints and feasible alternatives; a total monetary loss does not settle reasonable rejection [(Scanlon, 1998, chapter 5)](https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf); [(Scanlon, 2025, pp. 1–2)](https://www.law.nyu.edu/sites/default/files/2025-09/T.%20M.%20Scanlon%2C%20Contractualism%20and%20Intuitionism.pdf). An institution ought to justify why its evidentiary demand is appropriate for the particular action, including the burdens imposed while it waits.
+
+### 9.56.4 Develop and Challenge the Concept
+
+\noindent Choose the pooling example, the causal-comparison example, or the electricity reassurance case. State the requirement and the response it controls. Define the cost of rigor in one sentence for that setting, then identify the person who bears it and the feasible alternative. Preserve the distinction between a synthetic mechanism, an observed result, and a proposed institutional rule.
+
+Give one case within the definition and one counterexample. Explain what the concept adds to inductive risk, opportunity cost, or error-cost analysis. Identify the evidence needed to establish its application and a finding that would defeat the claim. Finally, write an ought conclusion supported by a factual premise and a defended principle, answer the strongest individual objection, and revise the definition if it makes every methodological requirement objectionable. The [concept-development worksheet](../../07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md) supplies the comparison record and links to the complete existing Python examples.
+
 ## 9.57 Heterogeneity and the Interpretation of Consumer Harm
 
 A pricing model can represent a constrained customer as someone with a high willingness to pay. The prediction may be accurate while the interpretation suppresses a reason for restraint. If the model's preference distribution becomes the complete description of customer interests, dependence and limited alternatives can enter only through their contribution to profitable targeting. A person then appears as an opportunity for price discrimination before appearing as someone to whom a reason is owed.
@@ -9739,6 +9811,8 @@ if __name__ == "__main__":
 \noindent An institution can acknowledge a credible possibility of consumer harm while refusing every protective response until a conventionally significant causal estimate appears. When available data are weak, that rule allocates the cost of uncertainty to the people who remain exposed. Calling the rule rigorous supplies no justification for that allocation. A method's success at separating causes does not establish that delayed protection is reasonable.
 
 The strongest objection concerns the authority given to identification. A researcher may reasonably withhold a causal assertion because the comparison is inadequate. A regulator, manager, or platform must still decide how to treat affected people. Converting the first judgment into an automatic decision to continue the practice adds a moral premise: the cost of waiting is acceptable until the research threshold is crossed. That premise requires defense. Econometric decision theory evaluates actions through their consequences across feasible states; inductive-risk arguments likewise make the consequences of error relevant to scientific judgment (Manski, 2021, pp. 2827–2832; Douglas, 2000, pp. 559–563, 577–578).
+
+The cost of rigor (§9.56.3) names the burdens created by making a specified evidentiary requirement a condition for response. Its application distinguishes limited comparison information, the target being estimated, and the institution's choice to withhold action.
 
 ### 9.86.1 Causal Teaching and the Further Premise
 
@@ -16011,6 +16085,10 @@ Read M9 §§9.83.1–9.83.4. Suppose a limited protective response reduces the s
 
 Use the [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) with a chosen article or a synthetic case. Locate the recommendation, reconstruct its factual and moral premises, and compare objections to its governing principle and a feasible alternative. Explain what ought to follow and what would change that judgment. The [complete guide](../../08_Wiki/scanlon/GUIDE.md) supplies the framework. Export the assessment for discussion. This remains optional, ungraded practice.
 
+## Conceptual Engineering
+
+[Constructing the Cost of Rigor](COST_OF_RIGOR.md) develops a concept through its purpose, application conditions, counterexamples, and moral assessment. It connects the hierarchical-pooling and causal-comparison examples to a 25-minute discussion of who bears evidentiary burdens.
+
 ---
 
 ## Source: 01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md
@@ -21164,6 +21242,10 @@ Reasonable rejection considers personal reasons for rejecting principles, includ
 
 [Open Scanlonian Scrutiny](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/). The app runs locally and requires no account. Use its questions to develop and challenge your interpretation.
 
+## Concept Development as an Alternative
+
+Use [Constructing the Cost of Rigor](../../07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md) for a case in which an evidentiary requirement controls the response. Follow its five phases within the same 25 minutes. Define the concept, specify a feasible alternative, identify a personal burden, and give a counterexample. The strongest challenge should test both the factual application and the proposed definition. The exercise changes the focus of the discussion without adding an activity period.
+
 ---
 
 ## Source: 05_Slides/activities/S15.md
@@ -25457,6 +25539,10 @@ The synthesis applies these sources to the course cases. The philosophical readi
 
 [Nike, Zodiac, and the conditions behind a forecast](NIKE_AND_PREDICTIVE_SCOPE.md) connects the chicken analogy to a direct-channel strategy. Six primary sources distinguish the forecasting capability, management explanations, reported outcomes, and unresolved causal attribution.
 
+## Conceptual Engineering
+
+[Conceptual Engineering and the Cost of Rigor](CONCEPTUAL_ENGINEERING.md) connects a lecture and article on the functions of concepts to inductive risk, statistical decision theory, and reasonable rejection. Students develop a definition, compare feasible institutional rules, and test the concept against a counterexample.
+
 ---
 
 ## Source: 01_Resources/58_Abstraction_Institutions_and_Explanation/READINGS.md
@@ -25765,6 +25851,10 @@ Nike (2026). [Primary source](https://investors.nike.com/sec-filings/all-sec-fil
 
 **Reading scope:** Management discussion, printed p. 33: continued Direct decline alongside wholesale growth and nearly flat reported company revenue. **Access:** New local copy.
 
+## E. Conceptual Engineering
+
+E01, the undated lecture **Philosophers as Conceptual Engineers**, and E02, **Conceptual Engineering: When Do We Need It? How Can We Do It?** (Thomasson, 2021), support the [concept-development guide](CONCEPTUAL_ENGINEERING.md). Read E01 at 2:07–3:14 and 24:28–34:36, and E02 at printed pp. 2–5 and 13–16. The guide connects these sources to D02–D04 and distinguishes the proposed cost of rigor from established concepts of inductive risk and decision loss.
+
 ---
 
 ## Source: 01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md
@@ -25893,7 +25983,7 @@ The [reading guide](READINGS.md) connects these questions to abstraction, measur
 
 # Source Retrieval and Verification
 
-**Checked:** November 30, 2026.
+**Checked:** December 1, 2026.
 
 ## Scope
 
@@ -25901,12 +25991,12 @@ The collection starts from the requested Sociological Theory article, its three 
 
 | Access Category | Records | Contents |
 | --- | ---: | --- |
-| Newly downloaded | 23 | 16 PDFs, one pinned repository ZIP, six web-page snapshots |
+| Newly downloaded | 25 | 17 PDFs, one pinned repository ZIP, seven web-page snapshots |
 | Existing course copies linked | 9 | Seven PDFs, one author DOCX manuscript, one package-documentation file |
 | No local full-text copy | 5 | One web-readable PDF with a failed local download; four records assessed from abstracts or metadata |
-| Total | 37 | These records overlap with other course catalogs and should not be added to their counts as unique readings |
+| Total | 39 | These records overlap with other course catalogs and should not be added to their counts as unique readings |
 
-The 32 available local artifacts include 23 PDFs. New originals are grouped under `readings/01_Abstraction/`, `02_Measurement/`, `03_Institutional_Inquiry/`, and `04_Uncertainty_and_Reasons/`. The heterogeneity records use existing course copies or identify access gaps. The [catalog](catalog.json) gives relative paths, source URLs, versions, byte sizes, SHA-256 hashes, and inspection scope. Existing copies remain in their original folders to preserve provenance.
+The 34 available local artifacts include 24 PDFs. New originals are grouped under `readings/01_Abstraction/`, `02_Measurement/`, `03_Institutional_Inquiry/`, and `04_Uncertainty_and_Reasons/`. The heterogeneity records use existing course copies or identify access gaps. The [catalog](catalog.json) gives relative paths, source URLs, versions, byte sizes, SHA-256 hashes, and inspection scope. Existing copies remain in their original folders to preserve provenance.
 
 ## Access Gaps
 
@@ -25944,6 +26034,10 @@ The complete 1912 chapter was read in its public transcription. The local HTML s
 
 Six primary sources were downloaded under `readings/05_Nike/`. The acquisition release and university interview establish the public capability description. The 2020 and 2024 calls supply contemporaneous strategy and later management diagnosis. The 2025 and 2026 annual reports supply subsequent operating outcomes and their stated context. Inspection covers the sections identified in N01–N06, with no claim to have independently validated Zodiac forecasts or identified their contribution to Nike’s results.
 
+## Conceptual-Engineering Sources
+
+E01 and E02 add an official lecture transcript and the author-posted 2021 article under `readings/06_Conceptual_Engineering/`. The transcript supplies the lecture content; the video itself was not independently watched. Inspection focuses on the passages recorded in the catalog. The new course proposal and applications are distinguished from the source arguments. Both originals remain excluded from Git.
+
 ---
 
 ## Source: 01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md
@@ -25980,6 +26074,111 @@ The chicken's history leaves the reason for continued feeding unsettled. A purch
 ## Source Access
 
 Catalog entries N01–N06 identify six primary sources. The complete disclosures and interview are retained in the Dropbox reading library under `readings/05_Nike/`, excluded from Git. Published course files retain the synthesis, bibliographic metadata, and public links. No proprietary Zodiac data or code is available in this comparison.
+
+---
+
+## Source: 01_Resources/58_Abstraction_Institutions_and_Explanation/CONCEPTUAL_ENGINEERING.md
+
+# Conceptual Engineering and the Cost of Rigor
+
+An institution can require persuasive causal evidence before making a public attribution while still having reasons to investigate a credible complaint. The proposed cost of rigor identifies burdens that arise when an evidentiary requirement delays, restricts, or prevents a response relative to a feasible alternative. Its application requires evidence about the requirement, the decision, and the people affected.
+
+## Primary Readings
+
+| Catalog Record | Reading | Relevant Argument |
+| --- | --- | --- |
+| E01 | [Philosophers as Conceptual Engineers](https://ergo.org/videos/amie-l-thomasson-philosophers-as-conceptual-engineers/transcript/) (Thomasson, n.d., lecture 2) | At 2:07–3:14, distinguish understanding existing concepts from assessing or constructing them. At 24:28–34:36, consider purposes, interconnections, users, context, and several defensible solutions. |
+| E02 | [Conceptual Engineering: When Do We Need It? How Can We Do It?](https://www.amiethomasson.org/_files/ugd/63fc8a_1eae054cdd034117aa53de0fc472d13d.pdf) (Thomasson, 2021) | Pages 2–5 identify reasons for conceptual change. Pages 13–16 connect words, cultural artifacts, functions, and norms of use. Successful functioning need not benefit everyone. |
+| D02 | [Inductive Risk and Values in Science](https://www.stephanieruphy.com/wp-content/uploads/2020/10/Douglas-2000.pdf) (Douglas, 2000) | Consequences of error bear on judgments under uncertainty. A preferred consequence supplies no substitute for evidence. |
+| D03 | [Econometrics for Decision Making](https://doi.org/10.3982/ECTA17985) (Manski, 2021) | Assess statistical procedures through the decisions and outcomes they induce under uncertainty. |
+| D04 | [What We Owe to Each Other, Chapter 5 Excerpt](https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf) (Scanlon, 1998) | Compare principles through the reasons individuals have to reject them. |
+
+IDs refer to this folder's [catalog](catalog.json). E01 and E02 are retained locally in `readings/06_Conceptual_Engineering/`; source originals are excluded from Git. The publication year for E02 is the 2021 online version. E01 has no verified publication date. The lecture was assessed through its transcript.
+
+## Course Application
+
+The proposed concept has a specific purpose: make visible the distribution of burdens created by treating evidence as a condition for action. It complements inductive risk, opportunity cost, and statistical decision theory. Its definition can be challenged when it adds no useful distinction or prejudges every evidentiary requirement as harmful.
+
+The hierarchical example connects the conditional regression update (Rossi, 2025) to a separate synthetic protection rule. The causal example compares defined estimands and available information. These are distinct mechanisms. Neither supports a universal claim that accounting for heterogeneity or improving identification reduces detection. The electricity example concerns weak detection and unsupported reassurance, without assigning an invented consumer loss.
+
+## Teaching Materials
+
+- [M9 §§9.56.2–9.56.4](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9562-creating-concepts-for-a-consequential-decision): concept creation, definition, comparison, and reasonable rejection.
+- [Concept-development worksheet](../../07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md): 25-minute exercise with examples, counterexamples, replication links, and revision conditions.
+- [Session 14](../../05_Slides/S14_Generative_AI_Consumer_Choice_and_Regulation.md): conceptual engineering and an editable diagram comparing institutional rules.
+- [Pooling method crosswalk](../../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md): source methodology, synthetic assumptions, and the limits of the released-data reanalysis.
+- [Identification and consumer protection](../../03_Data_and_Code/Identification_and_Protection/README.md): complete synthetic comparisons and independent checks.
+
+Conceptual usefulness and moral justification remain separate questions. A term can expose a burden without determining which principle affected people ought to accept.
+
+---
+
+## Source: 07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md
+
+# Constructing the Cost of Rigor
+
+By Nathan Yang
+
+## Decision
+
+A consumer-protection office has credible grounds for concern and an unresolved causal magnitude. It must choose whether to seek records, introduce a reversible safeguard, or wait for stronger evidence. Assess the rule that governs this decision and develop a concept that makes its consequences for affected people clear.
+
+Use this exercise as an alternative within the 25-minute Session 14 midpoint activity. It is ungraded practice. Full methodological detail and Python remain in the linked notes and example folders.
+
+## Starting Definition
+
+The **cost of rigor** is the burden imposed on affected people when satisfying a specified evidentiary requirement delays, restricts, or prevents a response, relative to a feasible alternative. Revise this definition if your comparison reveals an ambiguity or an omitted distinction. Conceptual engineering allows a proposal to be evaluated through its purpose, application conditions, and consequences (Thomasson, 2021; n.d., lecture 2).
+
+## Choose a Comparison
+
+| Case | Evidence Supplied | Question for the Proposed Concept |
+| --- | --- | --- |
+| [Hierarchical pooling](../../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md) | A released-data reanalysis and a separate synthetic consumer-harm calculation; the [method crosswalk](../../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md) locates the conditional regression update. | Under the synthetic fixed posterior rule, whose accuracy improves and whose harm becomes harder to flag? |
+| [Causal comparisons](../../03_Data_and_Code/Identification_and_Protection/README.md) | Synthetic staggered adoption with explicit targets, weights, variances, and detection probabilities. | Does the proposed requirement change information, the estimand, or the action threshold? |
+| [Electricity reassurance](../../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md) | Reported estimates, inverse-power calculations, and the public claim under scrutiny. | What grounds justify investigation while the evidence remains insufficient for categorical reassurance? |
+
+An inquiry, a safeguard, an accusation, and a sanction need separate justifications. Specify one action. Compare alternatives available at the same decision date and over the same horizon. Keep the actual estimates separate from hypothetical institutional rules and synthetic harms.
+
+## Discussion Sequence
+
+| Minutes | Task | Written Result |
+| --- | --- | --- |
+| 0–3 | Select the requirement, action, and affected person. | A precise decision statement. |
+| 3–8 | Define the proposed concept and distinguish related concepts. | One definition, one application, and one counterexample. |
+| 8–15 | Compare feasible rules using the supplied evidence. | A burden comparison with its evidentiary status. |
+| 15–21 | Develop the strongest objection and test the factual premise. | A finding or argument that would change the conclusion. |
+| 21–25 | Revise the concept and defend an ought conclusion. | A connected argument and a review condition. |
+
+## Comparison Record
+
+- **Purpose:** Which neglected relationship should the concept make intelligible?
+- **Requirement:** Which statistical property or evidentiary threshold is invoked, and by whom?
+- **Action:** What response is delayed, restricted, or withheld?
+- **Alternative:** What could the decision maker feasibly do with the same available information?
+- **Personal burdens:** Who bears exposure, waiting, mistaken restriction, loss of service, or the cost of obtaining evidence?
+- **Support:** Which statements are observed, calculated under synthetic assumptions, or proposed as normative premises?
+- **Counterexample:** When would the requirement prevent a serious mistake without creating the claimed additional burden?
+- **Revision:** Which evidence or reason would defeat the allegation or change the definition?
+
+## Worked Interpretation
+
+In the pooling construction, a fixed credibility rule uses a conditional posterior to decide which groups receive protection. Stronger pooling toward a low mean can reduce average error while leaving a substantially harmed minority less likely to receive protection. The concept directs attention to the relationship between estimation and the institutional rule. Compare missed harms with false flags and the burdens of the proposed response. The numerical consumer losses belong to the synthetic construction; the retail reanalysis establishes no consumer injury or unlawful conduct.
+
+In the causal example, identify the target before comparing power. A restriction can sacrifice useful information when its additional flexibility is unnecessary under the specified population. A different effect pattern can make that flexibility essential to estimating the intended target. A proposal that labels every identifying restriction harmful fails this comparison. Preserve both cases when evaluating the concept.
+
+The electricity case supplies a different application. Weak detection leaves relevant harms unresolved, while public reassurance can give that uncertainty an unsupported meaning. Assess a feasible records request or review separately from a claim that an actual household loss has been causally established.
+
+## Reasons and Evidence
+
+Inductive risk concerns the consequences of uncertain inference. Opportunity cost concerns the value of a foregone alternative. Decision-theoretic loss evaluates outcomes under a specified criterion. The proposed cost of rigor focuses attention on how making an evidentiary requirement a condition for action distributes burdens among people. Its usefulness depends on whether that emphasis clarifies the decision beyond these established concepts.
+
+A Scanlonian conclusion answers the strongest individual objections to competing principles. A monetary sum can describe some consequences; reasonable rejection also concerns severity, dependence, authority, and feasible alternatives. State why the selected person ought to bear the burden, or why the rule ought to change. Disagreement with the instructor is compatible with a successful argument when the premises and comparisons withstand scrutiny.
+
+## Replication and Sources
+
+The [pooling README](../../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md) provides commands, environment requirements, source provenance, and checks. Complete matching Python appears in [M4 §4.31](../../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md#431-released-retail-data-integrated-heterogeneity-and-competing-explanations) and [M6 §6.46](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md#646-greater-precision-and-fewer-detected-harms). The [causal-comparison README](../../03_Data_and_Code/Identification_and_Protection/README.md) provides its standard-library commands and independent checks; complete Python appears in M6 §6.53. Use the maintained programs and their full outputs.
+
+[Conceptual-engineering readings](../../01_Resources/58_Abstraction_Institutions_and_Explanation/CONCEPTUAL_ENGINEERING.md) distinguish source arguments from their course applications. [M9 §§9.56.2–9.56.4](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9562-creating-concepts-for-a-consequential-decision) develops the definition and its philosophical assessment.
 
 ---
 

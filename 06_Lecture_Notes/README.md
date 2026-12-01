@@ -85,3 +85,7 @@ The case is included before the glossary in both note volumes. Three boxed call 
 M9 §9.67.6 connects the chicken example to the nuance trap, heterogeneity, and household-cost interpretation. M7 §7.1.1 distinguishes numerical convergence from support for a future prediction. An editable TikZ diagram and glossary entries separate repeated observations, competing mechanisms, and the reasons for action.
 
 M7 §7.1.2 and M9 §9.67.7 connect Nike’s channel reversal to the chicken analogy. The acquisition, management accounts, and reported outcomes have distinct evidentiary roles. An editable TikZ diagram identifies conditions a channel decision can change.
+
+## Conceptual Engineering and Evidentiary Burdens
+
+M9 §§9.56.2–9.56.4 develops concept creation through the proposed cost of rigor. It connects the hierarchical update in M4, synthetic detection comparisons in M6, and reasonable rejection. An editable TikZ diagram compares institutional rules; the [worksheet](../07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md) asks students to define, apply, and challenge the concept.

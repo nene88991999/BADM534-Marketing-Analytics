@@ -301,3 +301,7 @@ Nike (2025). [Primary source](https://investors.nike.com/sec-filings/all-sec-fil
 Nike (2026). [Primary source](https://investors.nike.com/sec-filings/all-sec-filings/content/0000320187-26-000088/nke-20260531.htm).
 
 **Reading scope:** Management discussion, printed p. 33: continued Direct decline alongside wholesale growth and nearly flat reported company revenue. **Access:** New local copy.
+
+## E. Conceptual Engineering
+
+E01, the undated lecture **Philosophers as Conceptual Engineers**, and E02, **Conceptual Engineering: When Do We Need It? How Can We Do It?** (Thomasson, 2021), support the [concept-development guide](CONCEPTUAL_ENGINEERING.md). Read E01 at 2:07–3:14 and 24:28–34:36, and E02 at printed pp. 2–5 and 13–16. The guide connects these sources to D02–D04 and distinguishes the proposed cost of rigor from established concepts of inductive risk and decision loss.

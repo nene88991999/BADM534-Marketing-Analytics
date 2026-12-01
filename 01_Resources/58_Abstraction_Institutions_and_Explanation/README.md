@@ -47,3 +47,7 @@ Begin with A01, B02, C01, D01, and R06 in the [reading guide](READINGS.md). Add 
 The synthesis applies these sources to the course cases. The philosophical readings do not establish new empirical findings about electricity utilities or pricing practices. The institutional records and reproducible calculations provide the evidence for those applications.
 
 [Nike, Zodiac, and the conditions behind a forecast](NIKE_AND_PREDICTIVE_SCOPE.md) connects the chicken analogy to a direct-channel strategy. Six primary sources distinguish the forecasting capability, management explanations, reported outcomes, and unresolved causal attribution.
+
+## Conceptual Engineering
+
+[Conceptual Engineering and the Cost of Rigor](CONCEPTUAL_ENGINEERING.md) connects a lecture and article on the functions of concepts to inductive risk, statistical decision theory, and reasonable rejection. Students develop a definition, compare feasible institutional rules, and test the concept against a counterexample.

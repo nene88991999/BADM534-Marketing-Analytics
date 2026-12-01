@@ -2128,6 +2128,8 @@ Data precision and prior precision jointly determine the update. The hierarchica
 
 The connection to missed harm is methodological. A group-specific effect can be pulled toward a low pooled mean strongly enough that a fixed posterior-credibility rule ceases to flag it. In §6.46, the same update increases missed-harm losses under explicit synthetic consumer burdens. The working model and protection rule determine that result. The full hierarchical sampler also updates means and variances; uncertainty in those quantities must be integrated before describing its full posterior. The [method crosswalk](../../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md) distinguishes the exact conditional identity, the original course assumptions, and the empirical reanalysis.
 
+The cost of rigor in §9.56.3 makes this institutional consequence an explicit object of evaluation. Its application compares a specified protection rule with a feasible alternative and identifies the people who bear the resulting burdens.
+
 ## 4.32 Monetary Valuation and the Terms of Choice
 
 \noindent A product team can use willingness to pay to forecast demand while leaving the allocation of access open to ethical assessment. A reservation payment depends on resources and available alternatives. In the synthetic comparison in M9 §9.77, two people have the same specified service increment and different budgets; exchanging their budgets reverses their reservation-payment ranking. This calculation isolates a resource effect without measuring either person's moral claim.
