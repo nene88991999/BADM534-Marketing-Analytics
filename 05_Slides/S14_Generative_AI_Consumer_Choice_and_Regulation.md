@@ -135,15 +135,19 @@ A small model can answer a narrow question well. Ontological laziness occurs whe
 
 Source: M9 §9.42. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 10: Marketing Dialectics: Examine the Premise
+## Slide 10: What Justifies Pooling Studies?
 
-- State the claim, its evidence, and the premise connecting them.
-- Examine the demand for a complete explanation.
-- A marketing analogy must preserve the scope of the original argument.
+AI acceptance: studies compare AI with humans across tasks and response measures.
 
-Transcendental dialectic concerns metaphysical cognition (Kant, 1781/1787). These marketing cases adapt the practice of examining premises; an ordinary empirical dispute is not a cosmological antinomy. The third antinomy does not imply that accurate purchase prediction proves lost agency. Critical examination may support, restrict, or reject a claim; no forced synthesis is required.
+Comparability, statistical variation, and the target decision require distinct premises.
 
-Source: Marketing Dialectics, §§9.1–9.3. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+**Figure description:** Three stages connect comparable claims, statistical synthesis, and the decision population. Each stage identifies a different argument required for a pooled estimate to inform a managerial choice.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_meta_analysis_comparability.tex)
+
+Transcendental dialectic concerns metaphysical cognition (Kant, 1781/1787). These marketing cases adapt the practice of examining premises; an ordinary empirical dispute is not a cosmological antinomy. The third antinomy does not imply that accurate purchase prediction proves lost agency. Critical examination may support, restrict, or reject a claim; no forced synthesis is required. The unity problem concerns relations and their terms; its application here is an analogy, not a statistical theorem (Betti, 2015, pp. 39–45, 50–51). The AI paper separates attitudinal and behavioral outcomes, uses a three-level model, and examines heterogeneity (Li, Lai, and Wang, 2026). It pools outcome types after failing to reject equal average effects. Nonrejection alone does not establish measurement equivalence. Ask students whether willingness to use an assistant before interaction and completed returns after interaction answer the same managerial question. Discuss separate summaries, explicit subgroups, or a defended model relating the outcomes. Source manuscripts and inspection scope are in the resource guide.
+
+Source: M9 §9.60.6. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md | Li, Lai, and Wang (2026), https://doi.org/10.1177/00222429251355266 | Deeks et al. (2026), Cochrane Handbook, ch. 10.
 
 ## Slide 11: The Definition Does Not Supply Permission
 
@@ -474,7 +478,7 @@ Creation, evidential warrant, and justification require different premises.
 
 [Editable TikZ](../06_Lecture_Notes/figures/M09_artifact_justification.tex)
 
-The artifactual application asks who designed the record and what practices govern it (Thomasson, 2003, 2014). The analogy with fictional characters concerns creation and dependence, leaving actual people distinct from their representation (Thomasson, 1999). Accurate charges leave the causal and moral questions open. Ask who can contest a category and which feasible alternative addresses the person’s burden (Scanlon, 1998).
+The artifactual application asks who designed the record and what practices govern it (Thomasson, 2003, 2014). The analogy with fictional characters concerns creation and dependence, leaving actual people distinct from their representation (Thomasson, 1999). Accurate charges leave the causal and moral questions open. Ask who can contest a category and which feasible alternative addresses the person’s burden (Scanlon, 1998). A document used as evidence can be mistaken. Its evidential role differs from the philosophical role of a truthmaker, and the truthmaker role differs from the role of unifying a complex (M9 §9.60.5).
 
 Source: M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 

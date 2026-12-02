@@ -584,7 +584,10 @@ Generated from course.json and the source files identified below. This file cont
     "07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md",
     "01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md",
     "01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_SEARCH.md",
-    "07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md"
+    "07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md",
+    "01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md",
+    "01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/META_ANALYSIS.md",
+    "01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/RETRIEVAL.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -633,12 +636,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-12-02-public-analytics-claims-and-nike",
+    "revision": "2026-12-02-relations-unity-and-meta-analysis",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
-    "figures_count": 205,
-    "pages": 832,
+    "figures_count": 206,
+    "pages": 835,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -675,7 +678,7 @@ Generated from course.json and the source files identified below. This file cont
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
     "python_source_blocks": 158,
     "glossary": "06_Lecture_Notes/Glossary.md",
-    "glossary_terms": 293,
+    "glossary_terms": 301,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
     "evidence_governance": "03_Data_and_Code/Evidence_Governance/README.md",
     "sunk_cost_salience": "03_Data_and_Code/Sunk_Cost_Salience/README.md",
@@ -852,8 +855,8 @@ Generated from course.json and the source files identified below. This file cont
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "2026-12-02-slide-context-cues",
-    "context_subtitles": 66
+    "revision": "2026-12-02-relations-unity-and-meta-analysis",
+    "context_subtitles": 67
   },
   "term": "Spring 2027",
   "instructor_email": "ncyang@illinois.edu",
@@ -937,16 +940,16 @@ Generated from course.json and the source files identified below. This file cont
     "resources": "01_Resources/15_Marketing_Dialectics/README.md",
     "catalog": "01_Resources/15_Marketing_Dialectics/catalog.json",
     "example": "03_Data_and_Code/Marketing_Dialectics/README.md",
-    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction; direct human claims, residual shareholder returns under fixed payments, and reasonable evidentiary principles for unequal burdens; virtual consumer records, functional selfhood, representation, and authorization",
+    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction; direct human claims, residual shareholder returns under fixed payments, and reasonable evidentiary principles for unequal burdens; virtual consumer records, functional selfhood, representation, and authorization; relational unity, truthmaking, construct comparability, and the target of meta-analysis",
     "source_records": 41,
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 273,
-    "figures_count": 44,
+    "pages": 276,
+    "figures_count": 45,
     "updated_on": "2026-12-02",
     "glossary": "06_Lecture_Notes/Glossary.md",
-    "glossary_terms": 293,
+    "glossary_terms": 301,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters."
   },
   "ai_experimentation_pricing": {
@@ -1428,7 +1431,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-12-02-public-analytics-claims-and-nike",
+  "revision": "2026-12-02-relations-unity-and-meta-analysis",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -1920,24 +1923,28 @@ Generated from course.json and the source files identified below. This file cont
       10,
       14
     ],
-    "philosophical_and_methodological_sources": 31,
+    "philosophical_and_methodological_sources": 40,
     "institutional_sources": 14,
-    "local_source_files": 20,
-    "local_pdf_copies": 18,
+    "local_source_files": 27,
+    "local_pdf_copies": 23,
     "local_word_manuscripts": 2,
     "original_programs": 2,
-    "original_figures": 6,
+    "original_figures": 7,
     "additional_slides": 11,
     "scope": "Original synthetic disclosure comparison and verified source assessment; no empirical utility effect or suppression finding.",
     "matching_python_blocks": 136,
     "rendered_pages_checked": 55,
-    "updated_on": "2026-11-27",
+    "updated_on": "2026-12-02",
     "artifact_example": "03_Data_and_Code/Data_Production/data_artifacts.py",
     "artifact_results": "03_Data_and_Code/Data_Production/artifact_results/README.md",
     "restricted_research": "01_Resources/45_Data_Truth_and_Norms/05_Restricted_Research/README.md",
     "verification_date": "2026-11-27",
     "corporate_standing": "01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/README.md",
-    "kilts_case": "01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/KILTS_CASE.md"
+    "kilts_case": "01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/KILTS_CASE.md",
+    "local_html_chapters": 2,
+    "relations_and_unity": "01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md",
+    "meta_analysis": "01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/META_ANALYSIS.md",
+    "source_checks_on": "2026-12-02"
   },
   "measurement_and_evidence_standards": {
     "released_on": "2026-11-27",
@@ -2790,6 +2797,10 @@ The [induction comparison](06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#
 
 [Public analytical promises](01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md) connect M7 §7.1.3 and M9 §§9.67.8–9.67.9 to Nike’s reversal. The [discussion](07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md) separates technical credibility, strategic evidence, and permissible action.
 
+## Relations and Research Synthesis
+
+[Relations and unity](01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md) connects entity linkage in M2 §2.33.3, recovery evidence in M6 §6.43, and argument assessment in M9 §§9.60.4–9.60.6. Session 14 applies these distinctions to [marketing meta-analysis](01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/META_ANALYSIS.md): comparability, statistical heterogeneity, and generalization to a managerial decision.
+
 ---
 
 ## Source: LLM_GUIDE.md
@@ -3169,6 +3180,8 @@ By Nathan Yang
 Both PDF volumes have linked contents and a glossary. Markdown modules provide searchable prose, figure descriptions, source links, and complete runnable Python. TikZ sources produce vector figures in the PDFs and matching PNG previews in Markdown. The [course map](../COURSE_MAP.md) connects examples, readings, and practice across modules; the [syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) establishes current coverage and logistics.
 
 The [45-slide session decks](../05_Slides/README.md) develop the conceptual comparisons for class. The notes retain the derivations, complete programs, and extended cases needed to reproduce and scrutinize those comparisons. [Midpoint worksheets](../05_Slides/activities/README.md) connect the class discussions to the relevant evidence.
+
+The [relations and unity guide](../01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md) supports M2 §2.33.3, M6 §6.43, and M9 §§9.60.4–9.60.6. The comparison of marketing meta-analyses examines the construct, dependence, heterogeneity, and decision target behind a pooled result.
 
 ## Modules and Syllabus Coverage
 
@@ -3652,6 +3665,8 @@ The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the l
 
 **Mediator.** A variable on a causal pathway from treatment to outcome. Adjusting for it can remove part of the total effect and requires additional assumptions if the target is a direct effect. [M3 §3.20](modules/M03_Regression.md#320-a-control-variable-needs-a-causal-role); [M6 §6.40](modules/M06_Causal_Inference_and_Experiments.md#640-treatment-affected-covariates-in-a-panel).
 
+**Mereological Sum.** An entity composed of specified parts. Under unrestricted composition, any nonempty plurality has a sum; the principle alone leaves the unity problem’s distinction between a sum and a relational complex unresolved. [M9 §9.60.4](modules/M09_Marketing_Dialectics.md#9604-relations-and-the-unity-problem).
+
 **Minimum Detectable Effect (MDE).** The effect magnitude associated with a chosen power under a specified design, significance level, and alternative. It is a design quantity, and it need not equal the smallest effect that matters economically. [M6 §6.5](modules/M06_Causal_Inference_and_Experiments.md#65-power-precision-and-the-minimum-useful-effect); [M6 §6.32](modules/M06_Causal_Inference_and_Experiments.md#632-statistical-detection-and-a-profitable-campaign).
 
 **Missingness.** Absence of a record or value that the analysis would otherwise use. Missing observations can represent unrecorded activity, unavailable documents, or loss to follow-up; treating them as zeros requires substantive justification. [M2 §2.2](modules/M02_Customer_Data_and_Visualization.md#22-build-a-customer-table-without-losing-customers); [M2 §2.10](modules/M02_Customer_Data_and_Visualization.md#210-mhealth-recorded-variety-and-missing-days).
@@ -3800,6 +3815,8 @@ The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the l
 
 **Regularization.** A restriction or penalty that limits model complexity or shrinks fitted parameters. It can improve out-of-sample performance while changing bias, variance, and the behavior of estimates for particular groups. [M7 §7.2](modules/M07_Prediction_and_Machine_Learning.md#72-baselines-loss-functions-and-regularization).
 
+**Relata.** The things related by a relation. A relata-specific proposal holds that, if the relation exists, it essentially relates its particular terms; the condition does not establish existence by naming those terms. [M9 §9.60.4](modules/M09_Marketing_Dialectics.md#9604-relations-and-the-unity-problem).
+
 **Remedial Responsibility.** A duty to help correct harm, repair an unreliable public claim, or change the process producing the problem. It can follow from capacity and institutional connection even when personal culpability remains unresolved. [M9 §9.65.7](modules/M09_Marketing_Dialectics.md#9657-responsibility-for-the-artifact-and-its-uses); [M9 §9.84.4](modules/M09_Marketing_Dialectics.md#9844-the-harm-and-the-duty-to-correct).
 
 **Remonstrance.** Reasoned, truthful challenge offered within a relationship of service or authority. Its organizational application requires an effective opportunity to raise objections and have them considered, including objections to a profitable practice. [M9 §9.11.3](modules/M09_Marketing_Dialectics.md#9113-remonstrance-reciprocity-and-learning).
@@ -3888,6 +3905,8 @@ The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the l
 
 **Truth.** Whether a claim holds about its subject under the relevant conditions. The creation of a dataset or institutional acceptance of an interpretation does not make every represented claim true. [M9 §9.52](modules/M09_Marketing_Dialectics.md#952-truth-warrant-and-the-different-force-of-norms); [M9 §9.60.3](modules/M09_Marketing_Dialectics.md#9603-created-objects-and-independent-truth-conditions).
 
+**Truthmaker.** An entity whose existence makes a truth true under the philosophical theory being defended. A record’s usefulness as evidence requires a separate argument and can coexist with error. [M9 §9.60.5](modules/M09_Marketing_Dialectics.md#9605-truthmaking-and-evidential-support).
+
 **Type I Error.** Rejecting a null hypothesis when it is true. Its practical meaning depends on how the null is defined and what action follows rejection. [M6 §6.44](modules/M06_Causal_Inference_and_Experiments.md#644-type-i-and-type-ii-errors-under-unequal-costs); [M6 §6.47](modules/M06_Causal_Inference_and_Experiments.md#647-choosing-the-null-for-a-claim-about-harm).
 
 **Type II Error.** Failing to reject a null hypothesis under a specified alternative where it is false. Its probability depends on that alternative, and its societal cost depends on the resulting action or inaction. [M6 §6.44](modules/M06_Causal_Inference_and_Experiments.md#644-type-i-and-type-ii-errors-under-unequal-costs); [M6 §6.47](modules/M06_Causal_Inference_and_Experiments.md#647-choosing-the-null-for-a-claim-about-harm).
@@ -3897,6 +3916,8 @@ The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the l
 **Undone Science.** Research that remains unperformed or underdeveloped despite potential relevance to affected people. The distribution of questions and data can reflect institutions and incentives; establishing a particular omission's cause requires evidence. [M9 §9.53](modules/M09_Marketing_Dialectics.md#953-undone-science-and-the-distribution-of-evidence).
 
 **Unit Test.** A check of a small program behavior against a defined expected result. Hand-checkable cases and deliberate counterexamples can expose errors that a plausible aggregate result would conceal. [M1 §1.5](modules/M01_Marketing_Analytics_and_Python.md#15-ai-assisted-coding-as-a-sequence-of-verifiable-steps); [M7 §7.46](modules/M07_Prediction_and_Machine_Learning.md#746-evaluate-a-checker-with-deliberately-incorrect-programs).
+
+**Unity Problem.** The metaphysical question of what makes a relation actually relate its terms, or a property qualify its bearer. Applying it to data or research synthesis is an analogy that requires separate evidential and statistical premises. [M9 §9.60.4](modules/M09_Marketing_Dialectics.md#9604-relations-and-the-unity-problem).
 
 **Universalization.** Evaluating whether a maxim can be conceived and willed as a universal law. It tests the principle's coherence and relation to rational agency, rather than replacing moral reasoning with a popularity survey (Kant, 1785). [M9 §9.65.8](modules/M09_Marketing_Dialectics.md#9658-maxims-of-data-production-and-disclosure).
 
@@ -4059,6 +4080,10 @@ Session 14 uses slides 16–17 to develop the cost of rigor through concept crea
 ## Public Promises about Analytics
 
 Session 14 connects public endorsements to Nike’s reassessment on slide 32 and separates the required empirical and moral comparisons on slide 34. The [public-claims exercise](../07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md) is an alternative within the existing 25-minute midpoint period.
+
+## Research Synthesis and Relational Claims
+
+Session 2 distinguishes a location match from ownership and responsibility. Session 14 connects the unity problem to the premises behind pooling research findings, using AI acceptance as a marketing example. [M9 §§9.60.4–9.60.6](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9604-relations-and-the-unity-problem) and the [reading guide](../01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md) provide the philosophical debate, statistical interpretation, and source scope.
 
 ---
 
@@ -4734,6 +4759,10 @@ The [functional-selves reading](../01_Resources/29_Synthetic_Consumer_Research/F
 
 The [18-source comparison](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md) supports M7 §7.1.3 and M9 §§9.67.8–9.67.9. It distinguishes public statements from independent validation, preserves the 2023 interview’s causal reservation, and connects the Nike chronology to induction and reasonable justification. The original source texts remain outside the public repository.
 
+## Relations, Unity, and Research Synthesis
+
+The [nine-source guide](../01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md) distinguishes ontological unity, truthmaking, representation, evidence, and causality. M2 §2.33.3 examines the relation represented by a join; M6 §6.43 separates linkage and recovery evidence from causal incidence; M9 §§9.60.4–9.60.6 develops the philosophical disagreement and a marketing meta-analysis application. Seven source files are retained locally. The 2019 brand-relationship article is summarized only from its publisher abstract; the 2026 AI-acceptance accepted manuscript supplies the detailed pooling example. An original editable diagram supports Session 14. No original-study data were reanalyzed.
+
 ---
 
 ## Source: 03_Data_and_Code/mHealth/recurring_examples/results/VISUALIZATION.md
@@ -5250,6 +5279,10 @@ Session 14 introduces concept creation and the cost of rigor on slides 16–17. 
 ## Public Claims and the Nike Comparison
 
 Session 14 uses slides 32 and 34 for public endorsement, strategic evidence, and moral justification. The [source-based exercise](../07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md) can occupy the existing activity on slides 22–26, minutes 75–100. The session remains 45 slides and 170 minutes.
+
+## Relations and Evidence Synthesis
+
+Session 2 examines which relationship a record linkage supports. Session 14 uses AI-acceptance meta-analysis to assess construct comparability, heterogeneous effects, and the target decision population. The related philosophical argument and its limits are developed in M9 §§9.60.4–9.60.6.
 
 ---
 
@@ -8776,6 +8809,40 @@ Institutional acceptance gives a record a role within a practice. It does not es
 \noindent A subscription system can define an account as active until cancellation completes. That rule constitutes an administrative status; it does not determine whether the customer wants to remain. Revising the schema leaves the earlier request unchanged. The distinction between artifact and referent developed above prevents institutional definitions from settling the person's reasons.
 
 An NDA can further determine access, permitted questions, and released claims. The resulting evidence reflects both recording and disclosure arrangements; its meaning depends on the inquiry it serves (Leonelli, 2015). Control over the file supplies no ownership of the people represented or the truth about their treatment. A restriction affecting their ability to challenge a consequential decision needs justification (§§9.63–9.65).
+
+### 9.60.4 Relations and the Unity Problem
+
+\noindent A project, utility, and household can appear in the same joined dataset while the allocation of a project cost remains unresolved. The service-area match represents one relationship. Establishing that the household was charged for that cost requires recovery decisions, applicable tariffs, and billing evidence. The interpretation of a joined row depends on which relation the analyst claims to have established.
+
+The philosophical unity problem concerns what makes a relation actually relate its terms. The existence of objects $a$ and $b$ and a relation $R$, considered separately, seems distinguishable from their forming the complex $aRb$. The expression $a+R+b$ denotes the mereological sum of those constituents. Unrestricted composition permits such a sum without itself explaining the proposed difference between a sum and a unified complex (Betti, 2015, pp. 39–45). Here, a relation and a relating relation concern the same relation considered in different roles.
+
+The master argument assumes that the difference needs an ontological ground, locates possible grounds in the constituents, additional constituents, something outside the complex, or the complex itself, and rejects those alternatives. It then challenges the initial distinction. The author explicitly treats this as an argument about plausibility (Betti, 2015, p. 51). The conclusion depends on the demand for an explanatory ground, the completeness of the alternatives, and the reasons for rejecting each one. Failure to find an explanation alone leaves the existence question open.
+
+One response proposes relata-specific relations: if such a relation exists, it essentially relates its particular terms (Wieland and Betti, 2008). The condition does not establish the relation’s existence merely by naming its terms. A defense of facts instead permits grounding and essential properties to explain many instances of unity, with some instances potentially primitive (O’Conaill, 2020, §§7–8). The disagreement concerns what the ontology must explain and which explanations it can supply. The [reading guide](../../01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md) gives the opposing arguments and inspected passages.
+
+The application to records is an analogy. A dataset already has structure, and an ontological ground is distinct from an empirical cause or a piece of supporting evidence. In a hypothetical comparison, the same project, utility, and household share a service-area key in two histories. In one, a specified cost receives residential recovery approval and the tariff is applied to the household. In the other, a developer contribution fully covers that cost and no residential allocation occurs. The key fits both histories. Institutional evidence distinguishes them; a causal comparison of net household bills requires further attention to offsets and alternative histories (§6.43).
+
+### 9.60.5 Truthmaking and Evidential Support
+
+\noindent A billing record can support a claim that a household was charged while containing an error. In philosophical accounts of truthmaking, a truthmaker has the stronger role of making a truth true through its existence. A document’s evidential usefulness and an entity’s proposed truthmaking role therefore require different arguments. The relation between language and the world also need not assign a distinct entity to every grammatical component of a sentence (Mulligan, Simons, and Smith, 1984, §§1–2).
+
+The roles of unifying a complex and making a proposition true must be considered separately. Rejecting additional compositional facts as unifiers leaves open whether other entities can serve as truthmakers (Betti, 2015, pp. 48–50). It also leaves ordinary claims about events and their evidence available for assessment. A household charge may be accurately recorded, causally attributable to a development under a supported comparison, and still open to a reasonable moral objection. Each conclusion needs its own premises.
+
+### 9.60.6 What Justifies Pooling Research Findings?
+
+\noindent A retailer considering an AI returns assistant needs evidence about its customers, the available human service, and the outcome it values. A collection of studies becomes informative for that choice through an argument connecting their treatments, measures, settings, and estimands. The unity problem motivates scrutiny of that connection. The statistical case for pooling rests on substantive comparability and the model used to represent variation.
+
+Standardizing effects permits comparisons across numerical scales. It does not establish that favorable attitudes, stated intentions, initial use, and completed service measure the same response. A random-effects model can summarize different, related effects within an explicitly defined family. Its mean and the variation across settings answer separate questions (Deeks et al., 2026, §§10.5, 10.10.4). The relevant family and target population need to be specified before interpreting the pooled estimate as guidance for a managerial decision.
+
+The marketing literature already uses conceptual distinctions to organize synthesis. The consumer–brand relationship meta-analysis distinguishes love, attachment, self-brand connection, identification, and trust, and reports differences associated with attitudinal and behavioral loyalty measures (Khamitov, Wang, and Thomson, 2019). Its average relationship needs to be read alongside that variation. A campaign recommendation further requires an argument connecting a feasible intervention to the measured relationship and desired customer behavior.
+
+The AI-acceptance meta-analysis separates attitudinal and behavioral outcomes and uses a three-level model to represent dependent estimates and heterogeneity. It also examines moderators and robustness (Li, Lai, and Wang, 2026, accepted manuscript pp. 26–34). Its decision to combine outcome types in subsequent analyses follows a comparison that fails to reject equal average effects. This result leaves measurement equivalence unresolved. Different constructs can have similar average effects, and their responses to particular moderators can differ. The conceptual definitions, separate outcome estimates, and sensitivity to outcome-specific models remain relevant to the pooling decision.
+
+![Comparability, statistical synthesis, and the decision population require distinct premises.](../figures/M09_meta_analysis_comparability.png)
+
+The comparison proceeds from the meaning of the studies’ claims, through the statistical treatment of dependence, variation, and selection, to the decision population. A precision-weighted literature average does not automatically represent the retailer’s mix of users and tasks. A study-level moderator association requires additional support for a causal interpretation, even when the primary treatment comparisons are randomized (Deeks et al., 2026, §10.11). High heterogeneity can motivate informative conditional results; low heterogeneity can coexist with common bias or differences in meaning.
+
+For a hypothetical returns-assistant decision, compare stated willingness to use the assistant before interaction with completed returns after interaction. Define the comparator, population, outcome, timing, and assignment in each study. Then defend separate summaries, a broader construct with explicit subgroups, or a model relating the distinct outcomes using additional evidence. The [meta-analysis guide](../../01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/META_ANALYSIS.md) provides source links and a more detailed assessment of the pooling rationale.
 
 ## 9.61 What the Artifact Makes Visible
 
@@ -18019,7 +18086,7 @@ Treatment elsewhere can change comparison outcomes and treated outcomes. The rel
 
 A household needs evidence about the burdens of a proposed development. A utility, developer, regulator, and researcher may each produce records for different purposes. The relevant question is how those records become evidence for the household's decision, and which further reasons justify an institution's recommendation.
 
-The collection contains 45 sources: 31 philosophical and methodological readings and fourteen institutional sources. Twenty source files are saved locally in categorized `readings/` subfolders: 18 PDFs and two author manuscripts in Word formats. Public guides and original teaching materials are synchronized with GitHub; the source originals remain in Dropbox. The [catalog](catalog.json) records URLs, versions, inspected passages, availability, and local-copy checksums. Access to an original does not establish a general right to redistribute it.
+The collection contains 54 sources: 40 philosophical and methodological readings and fourteen institutional sources. Twenty-seven source files are saved locally in categorized `readings/` subfolders: 23 PDFs, two author manuscripts in Word formats, and two HTML chapters. Public guides and original teaching materials are synchronized with GitHub; the source originals remain in Dropbox. The [catalog](catalog.json) records URLs, versions, inspected passages, availability, and local-copy checksums. Access to an original does not establish a general right to redistribute it.
 
 ## Reading Routes
 
@@ -18040,6 +18107,10 @@ Data have histories of creation, classification, retention, linkage, and access.
 An account of created, dependent artifacts (Thomasson, 1999) provides an analogy for provenance and identity. A dataset version, a copy of that version, and the persons it represents are distinct. Some recorded facts, including legally owed charges, partly depend on institutional rules. Other claims concern physical events or causal relationships. A rule's existence, a proposition's truth, the warrant for asserting it, and the permissibility of acting on it require distinct arguments.
 
 The electricity case supplies a consequential correction: household billing data have already been collected, and household expenditure microdata are public. The difficult object is an adequately linked and accessible body of evidence for project-level household cost incidence, including canceled proposals, cost recovery, offsets, and counterfactual outcomes. Political sensitivity can encourage restricted access and also disclosure or public investigation. Permanent unavailability and deliberate suppression require evidence beyond controversy itself.
+
+## Relations and Research Synthesis
+
+The [relations and unity guide](07_Relations_and_Unity/README.md) connects the distinction between constituents and relational complexes to evidential interpretation. The [meta-analysis application](07_Relations_and_Unity/META_ANALYSIS.md) examines comparability, heterogeneous effects, and the decision population through marketing research on brand relationships and AI acceptance.
 
 ## Teaching Materials
 
@@ -18369,6 +18440,10 @@ Assess how values can guide inquiry without replacing evidence. Pair with the in
 Compare correspondence, coherence, pragmatist, and deflationary approaches without equating truth with convenience, consensus, or institutional approval. These theories differ; none is established merely by possessing a dataset.
 
 **Access and scope:** Reference overview and correspondence discussion inspected; entry supplies routes to primary philosophical debates.
+
+## Truthmaking and Relational Unity
+
+The [relations and unity guide](../07_Relations_and_Unity/README.md) separates a truthmaker’s proposed ontological role from the evidential role of a record and compares competing accounts of relational unity.
 
 ---
 
@@ -26651,11 +26726,122 @@ For each packet, also read PUB16 or PUB17 as a challenge to a sweeping criticism
 
 ---
 
+## Source: 01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md
+
+# Relations, Unity, and Evidence Synthesis
+
+A manager combining customer records or research findings needs to defend the relationship that makes the combination informative. A shared identifier may support a location match. A common effect-size scale may support a statistical calculation. The interpretation depends on what the linked objects represent, how the relationship is established, and which decision the result informs.
+
+## The Philosophical Question
+
+The unity problem asks what makes a relation actually relate particular things. The existence of two objects and a relation, considered separately, seems insufficient to establish the corresponding relational complex. The distinction between a relation and a relating relation concerns the same relation in different roles. It does not introduce two species of relation (Betti, 2015, pp. 39–45, 50–51).
+
+The master argument on p. 51 challenges an ontological distinction between a complex and the sum of its constituents. It assumes that the distinction requires a ground, considers four locations for that ground, rejects them, and questions the initial distinction. The author expressly presents this as an argument about plausibility. Its assessment depends on the demand for a further ground, the completeness of the alternatives, and the reasons for rejecting each alternative. An unsuccessful explanation does not by itself establish that the relationship is absent.
+
+The related literature makes this disagreement concrete. A regress argument supports the need for an account of how relations unite their terms (Vallicella, 2002). A competing proposal treats some relations as essentially involving their particular relata: if such a relation exists, it relates those things (Wieland and Betti, 2008). A later defense of facts allows grounding and essential properties to explain many cases of unity while leaving some cases primitive (O’Conaill, 2020). Each position assigns different explanatory work to relations, facts, and their constituents.
+
+## Five Questions About a Record
+
+| Question | Example | Evidence or Argument Needed |
+| --- | --- | --- |
+| Constitution | What makes an entry an official tariff? | Issuing authority, effective rules, and institutional history |
+| Representation | What relationship does the joined row encode? | Schema, identifier definition, and linkage procedure |
+| Occurrence | Was this tariff applied to this account? | Applicable tariff and account-level billing evidence |
+| Causality | How did the project change the household’s bill? | A defined counterfactual comparison, recovery channels, and offsets |
+| Justification | Is imposing that burden reasonable? | Affected interests, objections, duties, and feasible alternatives |
+
+A database is already structured. The course analogy concerns the warrant for a represented relationship. It does not identify a database with a metaphysical heap. Ontological grounding, causal explanation, evidential support, and moral justification answer different questions.
+
+Truthmaking also has a specific philosophical meaning. A truthmaker is an entity whose existence makes a truth true under the theory being defended. A record used as evidence can be misleading; possessing it does not guarantee the truth of the supported claim. The roles of unifying a complex and making a proposition true need separate arguments (Mulligan, Simons, and Smith, 1984; Betti, 2015, pp. 48–50). Russell’s discussion of true and false belief supplies historical background (1912, ch. XII).
+
+## Marketing Applications
+
+In a hypothetical utility comparison, a project, utility, and household have the same service-area identifier in two histories. In one history, a specified project cost is approved for residential recovery and the applicable tariff is charged to the household. In the other, a developer contribution fully covers that cost and it receives no residential allocation. The common key is compatible with both histories. Establishing the payment relationship requires the relevant institutional evidence. Estimating the project’s net effect on bills further requires a counterfactual and other cost or revenue channels.
+
+For research synthesis, the corresponding question is what makes estimates sufficiently related for a stated purpose. Heterogeneous effects can be informative about a defined family of interventions. Pooling needs a defended construct, comparison, outcome, and target of inference. [Meta-analysis in marketing](META_ANALYSIS.md) develops this application using consumer–brand relationships and AI acceptance.
+
+## Reading Route and Access
+
+The local [catalog](../catalog.json), records U01–U09, provides versions, inspection scope, checksums, and access conditions. The [retrieval record](RETRIEVAL.md) distinguishes downloaded sources from linked works.
+
+1. Betti, Arianna. 2015. *Against Facts*. MIT Press, ch. 2, pp. 39–45 and 48–51. [Publisher](https://mitpress.mit.edu/9780262029216/against-facts/). These passages establish the question and master argument; they do not include the complete defense in ch. 3.
+2. Wieland, Jan Willem, and Arianna Betti. 2008. “Relata-Specific Relations: A Response to Vallicella.” *Dialectica* 62(4): 509–524. [University manuscript](https://research.vu.nl/ws/portalfiles/portal/2417549/wielandandbetti2008.pdf).
+3. Vallicella, William F. 2002. “Relations, Monism, and the Vindication of Bradley’s Regress.” *Dialectica* 56(1): 3–35. [Journal archive](https://www.philosophie.ch/vallicella-2002).
+4. O’Conaill, Donnchadh. 2020. “In Defence of Facts: Grounding, Essential Properties and the Unity Problem.” *Dialectica* 74(1): 97–126. [Journal article](https://www.philosophie.ch/oconaill-2020).
+5. Mulligan, Kevin, Peter Simons, and Barry Smith. 1984. “Truth-Makers.” *Philosophy and Phenomenological Research* 44(3): 287–321. [University copy](https://www.unige.ch/lettres/philo/application/files/5814/2643/9808/mulligan_truth-makers.pdf).
+6. Russell, Bertrand. 1912. *The Problems of Philosophy*, ch. XII, “Truth and Falsehood.” [Chapter](https://standardebooks.org/ebooks/bertrand-russell/the-problems-of-philosophy/text/chapter-12). This is separate from the 1913 *Theory of Knowledge* passage quoted in *Against Facts*.
+
+## Course Connections
+
+- [M2 §2.33.3](../../../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md#2333-the-relation-represented-by-a-join): entity matching and relational claims.
+- [M6 §6.43](../../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md#643-household-bills-access-and-causal-cost-incidence): cost recovery and causal incidence.
+- [M9 §§9.60.4–9.60.6](../../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9604-relations-and-the-unity-problem): unity, truthmaking, and research synthesis.
+
+Optional discussion: identify the particular relation asserted in a published claim, the evidence supporting it, and a possible history consistent with the existing records in which the asserted relation fails. Then specify the additional observation or argument that would distinguish the histories.
+
+---
+
+## Source: 01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/META_ANALYSIS.md
+
+# Meta-Analysis in Marketing
+
+A firm considering an AI service needs to know how its customers would respond to that service relative to the available human alternative. A synthesis of earlier studies can inform the decision when its treatments, response measures, and settings bear a defensible relationship to this comparison. The unity problem supplies an analogy for examining that relationship. The statistical argument for synthesis rests on measurement, study design, and generalization assumptions.
+
+## What Makes the Estimates Comparable?
+
+Four decisions precede interpretation of a pooled effect. First, specify the construct and distinguish its operational measures. Favorable evaluations, stated adoption intentions, initial use, and continued use can support different claims. Second, define each treatment and comparator, including the task, human service quality, and information provided to participants. Third, state the estimand, measurement scale, and follow-up period. Fourth, identify the population or distribution of settings to which the synthesis applies.
+
+A standardized mean difference removes the original measurement unit. It preserves dependence on the outcome’s variability and does not establish that different measures represent the same construct. A random-effects model can summarize different, related effects; it still needs an interpretable family of effects. Uncertainty about the mean and variation across settings are separate quantities. Prediction intervals can help describe the latter under their distributional assumptions (Deeks et al., 2026, §§10.5, 10.10.4).
+
+## Two Examples from Marketing
+
+The brand-relationship synthesis distinguishes love, attachment, self-brand connection, identification, and trust. It reports that estimated loyalty relationships vary across these constructs, brand characteristics, and the use of attitudinal or behavioral loyalty measures (Khamitov, Wang, and Thomson, 2019). This is a useful application of synthesis to organized variation. Its pooled elasticity needs to be interpreted alongside those distinctions. A manager choosing an attachment-building campaign still needs evidence connecting that intervention to the relevant relationship measure and to the desired behavior.
+
+The AI-acceptance synthesis compares AI with human alternatives and distinguishes attitudinal and behavioral outcomes. It uses a three-level model for dependence and heterogeneity, studies moderators, and reports robustness and publication-bias assessments. The estimated pooled standardized difference is negative, with substantial variation across the included studies (Li, Lai, and Wang, 2026, accepted manuscript pp. 26–34).
+
+One methodological choice deserves close examination. The AI paper reports no statistically significant difference between its average attitudinal and behavioral effects and uses this result to support combining them in subsequent analyses (accepted manuscript pp. 31–32). Nonrejection of equal averages does not establish measurement equivalence. Distinct outcomes can have similar averages and respond differently to moderators or interventions. The paper’s conceptual definitions and separate outcome estimates therefore remain important to the pooling decision. A stronger application would also assess decision-relevant differences against a substantively chosen equivalence margin and examine sensitivity to outcome-specific models where the evidence permits. This is a course assessment of the pooling rationale, without a reanalysis of the original data.
+
+## From a Literature Average to a Decision
+
+The target comparison may differ from the mix of studies in the literature. A retailer choosing a customer-service system needs evidence about its tasks, users, human alternative, and outcomes. Precision weighting does not by itself reproduce that distribution. A useful synthesis reports the settings represented, explains the proposed generalization, and identifies where relevant support is sparse.
+
+Meta-regression also needs a clear interpretation. Differences across studies in anthropomorphism, publication year, or task type can be associated with differences in estimated effects. A causal claim about changing one feature requires an argument addressing its co-variation with other study features. Even when primary treatment assignments are randomized, a comparison of study-level moderators need not be randomized (Deeks et al., 2026, §10.11). Publication selection and repeated estimates from common samples require separate assessments.
+
+## A Classroom Assessment
+
+Consider a hypothetical decision to replace human support with an AI assistant for product returns. Compare a study of stated willingness to use an assistant before any interaction with a study of completed returns after an interaction. For each, record the human comparator, customer population, outcome, timing, and assignment process. Explain whether the intended synthesis concerns general receptiveness, initial use, or completed service. Then defend one of three approaches: separate summaries, a broader construct with explicit subgroups, or a model linking the distinct outcomes through additional evidence.
+
+The exercise asks what the synthesis can support under a stated interpretation. High heterogeneity can reveal useful conditional patterns. Low heterogeneity can coexist with shared bias or conceptual differences. Neither statistic settles the meaning of the pooled quantity.
+
+## Sources and Inspection Scope
+
+- Khamitov, Mansur, Xin (Shane) Wang, and Matthew Thomson. 2019. “How Well Do Consumer-Brand Relationships Drive Customer Brand Loyalty? Generalizations from a Meta-Analysis of Brand Relationship Elasticities.” *Journal of Consumer Research* 46(3): 435–459. [Publisher](https://doi.org/10.1093/jcr/ucz006). Publisher abstract and bibliographic record inspected. The complete article was not retrieved; no claim is made here about its detailed identification or robustness procedures.
+- Li, Bingqing, Edward Yuhang Lai, and Xin (Shane) Wang. 2026. “From Tools to Agents: Meta-Analytic Insights into Human Acceptance of AI.” *Journal of Marketing* 90(3): 13–33. [Publisher](https://doi.org/10.1177/00222429251355266); [institutional accepted manuscript](https://ira.lib.polyu.edu.hk/handle/10397/113970). Definitions, inclusion criteria, coding, models, results, robustness, and limitations inspected in the 50-page manuscript. First published online June 21, 2025; the citation uses the 2026 issue year. The data and appendix analyses were not independently rerun.
+- Deeks, Jonathan J., Julian P. T. Higgins, Douglas G. Altman, Joanne E. McKenzie, Areti Angeliki Veroniki, and Mark Simmonds, eds. 2026. “Analysing Data and Undertaking Meta-Analyses.” *Cochrane Handbook for Systematic Reviews of Interventions*, version 6.5.1, ch. 10, updated November 2026. [Chapter](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10). Sections 10.1, 10.5–10.6, 10.10–10.11 inspected. These statistical principles transfer to marketing; the clinical examples do not supply evidence about consumer behavior.
+
+---
+
+## Source: 01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/RETRIEVAL.md
+
+# Retrieval and Inspection Record
+
+Sources were checked on December 2, 2026. Seven related works were saved in the ignored `../readings/07_Relations_and_Unity/` library: five PDFs and two HTML chapters. The book and the 2019 brand-relationship article remain linked sources. The book inspection covers pp. 39–45 and 48–51; the 2019 article inspection covers the publisher abstract and metadata. No claim is made to have read the missing pages or rerun either meta-analysis.
+
+The [catalog](../catalog.json), U01–U09, records original author order, publication year, source version, inspected scope, download URL, byte count, SHA-256 digest, and distribution conditions. The 2026 AI article is a 50-page accepted manuscript with an institutional cover notice. The 2008 article has repository wrapper pages. The 1984 truthmaking article is a later HTML print of the original work. Russell’s file contains Chapter XII only. The handbook snapshot is version 6.5.1, updated November 2026.
+
+Original source files remain in the instructor’s Dropbox library. Public outputs contain source links and original teaching material. Public accessibility is recorded separately from redistribution permission. The author-posted endpoints attempted for the 2019 article returned HTTP 403; its full-text access remains unresolved.
+
+## Verification
+
+PDF file signatures and readability were checked during retrieval; bibliographic metadata and the passages used in the teaching annotations were inspected. Catalog digests identify the saved versions. The integration uses conceptual comparisons and hypothetical institutional histories, with no new numerical dataset or empirical estimate. The published statistical findings are attributed to their sources. Build and layout checks for the teaching artifacts are recorded in the course verification metadata.
+
+---
+
 ## Resource Metadata: curated
 
 Source: 01_Resources/RESOURCE_CATALOG.json
 
-132 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
+133 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
 
 ---
 
@@ -28973,11 +29159,29 @@ Rights or Access: Upstream license absent; source linked without redistribution.
 
 ---
 
+### curated:RU01 | Relations, Unity, and Evidence Synthesis
+
+Source URL: https://mitpress.mit.edu/9780262029216/against-facts/
+
+Modules: M2, M6, M9
+
+Priority: Optional
+
+Focus: Relational claims, truthmaking, comparability, heterogeneity, and target decisions.
+
+Teaching Suggestion: Assess the relation represented by a join and the substantive premises behind pooling outcomes.
+
+Cautions: The metaphysical argument is an analogy for assessment; nonrejection is not measurement equivalence.
+
+Rights or Access: Downloaded originals remain local; public teaching material contains links and original annotations.
+
+---
+
 ## Resource Metadata: additional
 
 Source: 01_Resources/00_Index/resource_catalog.json
 
-733 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
+734 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
 
 ---
 
@@ -41882,3 +42086,19 @@ Focus: Functional selfhood and proposed interventions on memory, ownership, beli
 Cautions: Original course implementation uses fictional records and observed local model outputs; no published empirical result is reproduced.
 
 Rights or Access: open reading; link only
+
+---
+
+### additional:relations-unity-and-evidence-synthesis | Relations, Unity, and Evidence Synthesis
+
+Source URL: https://mitpress.mit.edu/9780262029216/against-facts/
+
+Modules: M2, M6, M9
+
+Priority: optional
+
+Focus: Ontological unity and truthmaking motivate distinct questions about representations, evidence, and research synthesis.
+
+Cautions: Overlaps curated catalog RU01; source originals excluded from Git.
+
+Rights or Access: Seven local readings; nine source records with inspection scope

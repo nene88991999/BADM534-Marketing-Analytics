@@ -2354,6 +2354,12 @@ A billing table can function as evidence for whether an invoice was issued, whil
 
 For AI-assisted coding, specify both the requested output and the meaning of the inputs. A prompt asking for a retention model should state whether retention means an active contract, a completed payment, repeated use, or an expressed wish to continue. Inspect the generated transformations against that definition. A model can reproduce the supplied label with high accuracy while the label remains poorly suited to the decision.
 
+### 2.33.3 The Relation Represented by a Join
+
+\noindent A common key supports a particular linkage under the key’s definition. Matching restaurant addresses may link observations of a location while leaving ownership and operating responsibility unresolved. Joining a project and a household through a utility service area establishes a geographic association; a charge allocated to that project needs recovery and billing evidence. Define the claimed relation alongside the matching rule, retain ambiguous links, and assess the evidence supporting the interpretation.
+
+The distinction connects representation to the unity problem discussed in §9.60.4. A database already contains structure. The practical question concerns which actual relationship its structure is warranted to represent. Accurate computation of a join preserves the matching rule while leaving the rule’s substantive interpretation open to assessment.
+
 ## 2.34 Worked Example: Retention and Pending Cancellation
 
 Suppose six synthetic accounts are subscribed at the start of January 2027. Four submit explicit cancellation requests during January. One request is completed before 00:00 UTC on February 1, while three remain pending at that cutoff. The other two accounts submit no request. No new subscription or other closure occurs. This constructed history holds events fixed and changes the fields made available for analysis.

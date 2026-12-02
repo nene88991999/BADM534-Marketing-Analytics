@@ -2,12 +2,12 @@
   "verified_on": "2026-12-02",
   "artifacts": {
     "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": {
-      "pages": 832,
-      "sha256": "dc2780e12b1de4d3e803babbf5a3ac1254b8dd009247ee5456dec5c89110006f"
+      "pages": 835,
+      "sha256": "d508ac36c4c1f75db7e24b8fbd5d88b0850d3cfcdc7ac0a2cd6ed4ca145e39fd"
     },
     "06_Lecture_Notes/Marketing_Dialectics.pdf": {
-      "pages": 273,
-      "sha256": "2c2700d247618d3bf8bdddb641f224c4d904b16a61118b4375fb468a57c8f8b2"
+      "pages": 276,
+      "sha256": "681d3c563cc23821a029547d7c3f87c2e5edda6c39917076f2adf21bae8a69a4"
     },
     "02_Syllabus/Marketing_Analytics_Syllabus.pdf": {
       "pages": 2,
@@ -15,7 +15,7 @@
     },
     "05_Slides/Marketing_Analytics_Lectures.pdf": {
       "pages": 675,
-      "sha256": "896e433ed31343ff803e239767ddb563bce4bb0eadfea854864fdc3709efcdc6"
+      "sha256": "59111eefa37a3203a1b732018e1e589cfd09a6bdcecc6ad6eceedac35aca995d"
     },
     "05_Slides/S01_Marketing_Decisions_and_AI_Coding.pdf": {
       "pages": 45,
@@ -23,7 +23,7 @@
     },
     "05_Slides/S02_Customer_Data_and_Measurement.pdf": {
       "pages": 45,
-      "sha256": "a21ba7f701f6bf2a0cd495be5cdc64fd8547fdc30f1e896bbf9fc16633f4a7e7"
+      "sha256": "89be2fa98c853f14e51bbf8b4f7cb8a3d1f87658ad374e03a559336a9b3282de"
     },
     "05_Slides/S03_Visualization_and_Data_Quality.pdf": {
       "pages": 45,
@@ -71,7 +71,7 @@
     },
     "05_Slides/S14_Generative_AI_Consumer_Choice_and_Regulation.pdf": {
       "pages": 45,
-      "sha256": "b500e3719d7f5accf00cbea8e740d38201ad6941373ce2f76463356367bdd8fa"
+      "sha256": "d27214df4ba0801ea830f54a584d88d5e49dc5a07fabe28ed8e10af897302e9b"
     },
     "05_Slides/S15_Integrated_Decisions_and_Final_Presentations.pdf": {
       "pages": 45,
@@ -129,9 +129,9 @@
     "distinct_artworks": 37,
     "scheduled_session_artworks": 30,
     "case_artworks": 7,
-    "distinct_tikz_sources": 165,
-    "local_links_checked": 977,
-    "context_subtitles": 66,
+    "distinct_tikz_sources": 166,
+    "local_links_checked": 980,
+    "context_subtitles": 67,
     "clarified_existing_bullets": 1,
     "changed_pages": 67,
     "combined_pages_text_matches_individual_decks": 675,
@@ -426,7 +426,7 @@
     },
     "execution_scope": "Three original synthetic examples cover observational discount responses, randomized store-level partial pooling, and imposed revenue/profit/complaint objectives. Seven independent tests and saved-output reconciliation passed. Conditional interval coverage was evaluated across 200 samples; the intervals omit nuisance uncertainty and smoothing bias. All new figures and slides were visually reviewed. After shortening two cross-references, the final module endings and four contents pages were rechecked. Historical checks in other fields concern earlier revisions."
   },
-  "latest_revision": "2026-12-02-slide-context-cues",
+  "latest_revision": "2026-12-02-relations-unity-and-meta-analysis",
   "retail_accessibility_checks_2026_11_18": {
     "verified_on": "2026-11-18",
     "artifacts": {
@@ -3664,5 +3664,65 @@
       },
       "finding": "All changed pages rendered and inspected. Context, captions, and figures remain legible without clipping or overlap."
     }
+  },
+  "relations_unity_meta_analysis_2026_12_02": {
+    "scope": "M2 entity linkage, M6 recovery evidence, M9 relational unity, truthmaking, and marketing meta-analysis; Sessions 2 and 14.",
+    "source_records_added": 9,
+    "source_files_downloaded": 7,
+    "downloaded_pdfs": 5,
+    "downloaded_html_chapters": 2,
+    "full_text_access_gaps": [
+      "Against Facts: inspected pp. 39–45 and 48–51 only.",
+      "Khamitov, Wang, and Thomson (2019): publisher abstract and metadata inspected; full article download unavailable."
+    ],
+    "source_originals_tracked": false,
+    "original_meta_analysis_data_reanalyzed": false,
+    "note_pdf_pages": 835,
+    "dialectics_pdf_pages": 276,
+    "glossary_entries": 301,
+    "lecture_figure_references": 206,
+    "dialectics_unique_figures": 45,
+    "checked_note_pages": [
+      124,
+      125,
+      126,
+      374,
+      375,
+      683,
+      684,
+      685,
+      686,
+      825,
+      829,
+      831,
+      834
+    ],
+    "checked_dialectics_pages": [
+      124,
+      125,
+      126,
+      127,
+      266,
+      272,
+      275
+    ],
+    "checked_slide_pages": {
+      "S02": [
+        14
+      ],
+      "S14": [
+        10
+      ]
+    },
+    "figure_preview_checked": "06_Lecture_Notes/figures/M09_meta_analysis_comparability.png",
+    "checks": [
+      "Final note and slide builds completed.",
+      "New and adjacent prose, glossary entries, and diagram rendered and visually inspected.",
+      "Seven local source checksums and guide links verified.",
+      "158 existing lecture Python blocks matched their sources and parsed successfully.",
+      "Session checks passed for 15 meetings, 675 slides, 170 minutes each, midpoint timing, and 980 local links.",
+      "No source originals or private records tracked."
+    ],
+    "scope_note": "Published findings are attributed. The added comparisons are conceptual and hypothetical, with no new empirical estimate."
   }
 }

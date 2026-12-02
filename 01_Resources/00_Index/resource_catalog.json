@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30",
+ "built": "2026-12-02",
  "folders": {
   "M1": "01_M1_Marketing_Analytics_and_Python",
   "M2": "02_M2_Customer_Data_and_Visualization",
@@ -21278,6 +21278,27 @@
    "summary": "Functional selfhood and proposed interventions on memory, ownership, beliefs, commitments, and continuity.",
    "local_companion": "01_Resources/29_Synthetic_Consumer_Research/FUNCTIONAL_SELVES.md",
    "notes": "Original course implementation uses fictional records and observed local model outputs; no published empirical result is reproduced."
+  },
+  {
+   "id": "relations-unity-and-evidence-synthesis",
+   "folder": "45_Data_Truth_and_Norms",
+   "category": "PHILOSOPHY_AND_METHOD",
+   "section": "Relations and unity",
+   "priority": "optional",
+   "title": "Relations, Unity, and Evidence Synthesis",
+   "authors": "Betti; Wieland; Vallicella; O’Conaill; Mulligan; Simons; Smith; Russell; Li; Lai; Wang; Khamitov; Thomson; Deeks and colleagues",
+   "year": 2026,
+   "type": "original guide with linked readings",
+   "url": "https://mitpress.mit.edu/9780262029216/against-facts/",
+   "access": "Seven local readings; nine source records with inspection scope",
+   "modules": [
+    "M2",
+    "M6",
+    "M9"
+   ],
+   "summary": "Ontological unity and truthmaking motivate distinct questions about representations, evidence, and research synthesis.",
+   "local_companion": "01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md",
+   "notes": "Overlaps curated catalog RU01; source originals excluded from Git."
   }
  ]
 }

@@ -2,7 +2,7 @@
 
 A household needs evidence about the burdens of a proposed development. A utility, developer, regulator, and researcher may each produce records for different purposes. The relevant question is how those records become evidence for the household's decision, and which further reasons justify an institution's recommendation.
 
-The collection contains 45 sources: 31 philosophical and methodological readings and fourteen institutional sources. Twenty source files are saved locally in categorized `readings/` subfolders: 18 PDFs and two author manuscripts in Word formats. Public guides and original teaching materials are synchronized with GitHub; the source originals remain in Dropbox. The [catalog](catalog.json) records URLs, versions, inspected passages, availability, and local-copy checksums. Access to an original does not establish a general right to redistribute it.
+The collection contains 54 sources: 40 philosophical and methodological readings and fourteen institutional sources. Twenty-seven source files are saved locally in categorized `readings/` subfolders: 23 PDFs, two author manuscripts in Word formats, and two HTML chapters. Public guides and original teaching materials are synchronized with GitHub; the source originals remain in Dropbox. The [catalog](catalog.json) records URLs, versions, inspected passages, availability, and local-copy checksums. Access to an original does not establish a general right to redistribute it.
 
 ## Reading Routes
 
@@ -23,6 +23,10 @@ Data have histories of creation, classification, retention, linkage, and access.
 An account of created, dependent artifacts (Thomasson, 1999) provides an analogy for provenance and identity. A dataset version, a copy of that version, and the persons it represents are distinct. Some recorded facts, including legally owed charges, partly depend on institutional rules. Other claims concern physical events or causal relationships. A rule's existence, a proposition's truth, the warrant for asserting it, and the permissibility of acting on it require distinct arguments.
 
 The electricity case supplies a consequential correction: household billing data have already been collected, and household expenditure microdata are public. The difficult object is an adequately linked and accessible body of evidence for project-level household cost incidence, including canceled proposals, cost recovery, offsets, and counterfactual outcomes. Political sensitivity can encourage restricted access and also disclosure or public investigation. Permanent unavailability and deliberate suppression require evidence beyond controversy itself.
+
+## Relations and Research Synthesis
+
+The [relations and unity guide](07_Relations_and_Unity/README.md) connects the distinction between constituents and relational complexes to evidential interpretation. The [meta-analysis application](07_Relations_and_Unity/META_ANALYSIS.md) examines comparability, heterogeneous effects, and the decision population through marketing research on brand relationships and AI acceptance.
 
 ## Teaching Materials
 

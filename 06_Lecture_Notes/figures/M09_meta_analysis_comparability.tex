@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.append style={font=\fontsize{10}{12}\selectfont}]
+\node[box,text width=3.4cm,minimum height=2.0cm] (meaning) at (1.8,0) {\textbf{Comparable Claims}\\Construct and measure\\AI versus human\\Outcome and timing};
+\node[box,text width=3.4cm,minimum height=2.0cm] (model) at (6.2,0) {\textbf{Statistical Synthesis}\\Dependent estimates\\Variation across settings\\Publication selection};
+\node[orangebox,text width=3.4cm,minimum height=2.0cm] (decision) at (10.6,0) {\textbf{Decision Population}\\Target users and tasks\\Available alternatives\\Customer outcomes};
+\draw[edge] (meaning) -- (model);
+\draw[accent] (model) -- (decision);
+\node[box,text width=3.4cm,minimum height=1.1cm] (q1) at (1.8,-3.3) {What do the estimates\\have in common?};
+\node[box,text width=3.4cm,minimum height=1.1cm] (q2) at (6.2,-3.3) {Which differences does\\the model represent?};
+\node[orangebox,text width=3.4cm,minimum height=1.1cm] (q3) at (10.6,-3.3) {Why does this summary\\inform this choice?};
+\draw[edge] (meaning) -- (q1);
+\draw[edge] (model) -- (q2);
+\draw[accent] (decision) -- (q3);
+\node[align=center,text width=12.6cm,font=\fontsize{9}{11}\selectfont] at (6.2,-4.9) {A common numerical scale needs a defended substantive comparison.\\Similar average effects leave measurement equivalence open.};
+\end{tikzpicture}

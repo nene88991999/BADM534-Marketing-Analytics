@@ -756,10 +756,11 @@
         "bullets": [
           "A restaurant address is a candidate key that requires checks.",
           "Standardizing spelling can repair formatting differences.",
-          "Overaggressive matching can merge separate locations."
+          "Overaggressive matching can merge separate locations.",
+          "A location match leaves ownership and responsibility to be established."
         ],
-        "notes": "Track duplicates before and after normalization. Location identity and status measurement are separate tasks. A unique normalized string does not alone prove a unique physical establishment.",
-        "source": "M2, Section 2.16.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md"
+        "notes": "Track duplicates before and after normalization. Location identity and status measurement are separate tasks. A unique normalized string does not alone prove a unique physical establishment. Define the relation claimed alongside the matching rule. An exact address match does not identify a legal owner or operator without additional evidence (M2 §2.33.3).",
+        "source": "M2 §§2.16.2 and 2.33.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md"
       },
       {
         "kind": "figure",
@@ -8131,15 +8132,14 @@
         "figure_height": 0.72
       },
       {
-        "kind": "bullets",
-        "title": "Marketing Dialectics: Examine the Premise",
-        "bullets": [
-          "State the claim, its evidence, and the premise connecting them.",
-          "Examine the demand for a complete explanation.",
-          "A marketing analogy must preserve the scope of the original argument."
-        ],
-        "notes": "Transcendental dialectic concerns metaphysical cognition (Kant, 1781/1787). These marketing cases adapt the practice of examining premises; an ordinary empirical dispute is not a cosmological antinomy. The third antinomy does not imply that accurate purchase prediction proves lost agency. Critical examination may support, restrict, or reject a claim; no forced synthesis is required.",
-        "source": "Marketing Dialectics, §§9.1–9.3. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+        "kind": "figure",
+        "title": "What Justifies Pooling Studies?",
+        "context": "AI acceptance: studies compare AI with humans across tasks and response measures.",
+        "figure": "../06_Lecture_Notes/figures/M09_meta_analysis_comparability.tex",
+        "caption": "Comparability, statistical variation, and the target decision require distinct premises.",
+        "description": "Three stages connect comparable claims, statistical synthesis, and the decision population. Each stage identifies a different argument required for a pooled estimate to inform a managerial choice.",
+        "notes": "Transcendental dialectic concerns metaphysical cognition (Kant, 1781/1787). These marketing cases adapt the practice of examining premises; an ordinary empirical dispute is not a cosmological antinomy. The third antinomy does not imply that accurate purchase prediction proves lost agency. Critical examination may support, restrict, or reject a claim; no forced synthesis is required. The unity problem concerns relations and their terms; its application here is an analogy, not a statistical theorem (Betti, 2015, pp. 39–45, 50–51). The AI paper separates attitudinal and behavioral outcomes, uses a three-level model, and examines heterogeneity (Li, Lai, and Wang, 2026). It pools outcome types after failing to reject equal average effects. Nonrejection alone does not establish measurement equivalence. Ask students whether willingness to use an assistant before interaction and completed returns after interaction answer the same managerial question. Discuss separate summaries, explicit subgroups, or a defended model relating the outcomes. Source manuscripts and inspection scope are in the resource guide.",
+        "source": "M9 §9.60.6. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md | Li, Lai, and Wang (2026), https://doi.org/10.1177/00222429251355266 | Deeks et al. (2026), Cochrane Handbook, ch. 10."
       },
       {
         "kind": "figure",
@@ -8446,7 +8446,7 @@
         "figure": "../06_Lecture_Notes/figures/M09_artifact_justification.tex",
         "caption": "Creation, evidential warrant, and justification require different premises.",
         "description": "Creation concerns purpose, schema, authority, and revision. Evidence concerns events, coverage, and comparison. Justification concerns people, objections, and alternatives. An objection can require changes to the evidence or the practice.",
-        "notes": "The artifactual application asks who designed the record and what practices govern it (Thomasson, 2003, 2014). The analogy with fictional characters concerns creation and dependence, leaving actual people distinct from their representation (Thomasson, 1999). Accurate charges leave the causal and moral questions open. Ask who can contest a category and which feasible alternative addresses the person’s burden (Scanlon, 1998).",
+        "notes": "The artifactual application asks who designed the record and what practices govern it (Thomasson, 2003, 2014). The analogy with fictional characters concerns creation and dependence, leaving actual people distinct from their representation (Thomasson, 1999). Accurate charges leave the causal and moral questions open. Ask who can contest a category and which feasible alternative addresses the person’s burden (Scanlon, 1998). A document used as evidence can be mistaken. Its evidential role differs from the philosophical role of a truthmaker, and the truthmaker role differs from the role of unifying a complex (M9 §9.60.5).",
         "source": "M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md",
         "context": "Household electricity records: institutions choose the categories and access rules used to evaluate costs."
       },

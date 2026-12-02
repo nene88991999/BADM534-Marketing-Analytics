@@ -329,3 +329,7 @@ The [functional-selves reading](../01_Resources/29_Synthetic_Consumer_Research/F
 ## Public Promises and Strategic Evidence
 
 The [18-source comparison](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md) supports M7 §7.1.3 and M9 §§9.67.8–9.67.9. It distinguishes public statements from independent validation, preserves the 2023 interview’s causal reservation, and connects the Nike chronology to induction and reasonable justification. The original source texts remain outside the public repository.
+
+## Relations, Unity, and Research Synthesis
+
+The [nine-source guide](../01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md) distinguishes ontological unity, truthmaking, representation, evidence, and causality. M2 §2.33.3 examines the relation represented by a join; M6 §6.43 separates linkage and recovery evidence from causal incidence; M9 §§9.60.4–9.60.6 develops the philosophical disagreement and a marketing meta-analysis application. Seven source files are retained locally. The 2019 brand-relationship article is summarized only from its publisher abstract; the 2026 AI-acceptance accepted manuscript supplies the detailed pooling example. An original editable diagram supports Session 14. No original-study data were reanalyzed.

@@ -372,6 +372,8 @@
 
 **Mediator.** A variable on a causal pathway from treatment to outcome. Adjusting for it can remove part of the total effect and requires additional assumptions if the target is a direct effect. [M3 §3.20](modules/M03_Regression.md#320-a-control-variable-needs-a-causal-role); [M6 §6.40](modules/M06_Causal_Inference_and_Experiments.md#640-treatment-affected-covariates-in-a-panel).
 
+**Mereological Sum.** An entity composed of specified parts. Under unrestricted composition, any nonempty plurality has a sum; the principle alone leaves the unity problem’s distinction between a sum and a relational complex unresolved. [M9 §9.60.4](modules/M09_Marketing_Dialectics.md#9604-relations-and-the-unity-problem).
+
 **Minimum Detectable Effect (MDE).** The effect magnitude associated with a chosen power under a specified design, significance level, and alternative. It is a design quantity, and it need not equal the smallest effect that matters economically. [M6 §6.5](modules/M06_Causal_Inference_and_Experiments.md#65-power-precision-and-the-minimum-useful-effect); [M6 §6.32](modules/M06_Causal_Inference_and_Experiments.md#632-statistical-detection-and-a-profitable-campaign).
 
 **Missingness.** Absence of a record or value that the analysis would otherwise use. Missing observations can represent unrecorded activity, unavailable documents, or loss to follow-up; treating them as zeros requires substantive justification. [M2 §2.2](modules/M02_Customer_Data_and_Visualization.md#22-build-a-customer-table-without-losing-customers); [M2 §2.10](modules/M02_Customer_Data_and_Visualization.md#210-mhealth-recorded-variety-and-missing-days).
@@ -520,6 +522,8 @@
 
 **Regularization.** A restriction or penalty that limits model complexity or shrinks fitted parameters. It can improve out-of-sample performance while changing bias, variance, and the behavior of estimates for particular groups. [M7 §7.2](modules/M07_Prediction_and_Machine_Learning.md#72-baselines-loss-functions-and-regularization).
 
+**Relata.** The things related by a relation. A relata-specific proposal holds that, if the relation exists, it essentially relates its particular terms; the condition does not establish existence by naming those terms. [M9 §9.60.4](modules/M09_Marketing_Dialectics.md#9604-relations-and-the-unity-problem).
+
 **Remedial Responsibility.** A duty to help correct harm, repair an unreliable public claim, or change the process producing the problem. It can follow from capacity and institutional connection even when personal culpability remains unresolved. [M9 §9.65.7](modules/M09_Marketing_Dialectics.md#9657-responsibility-for-the-artifact-and-its-uses); [M9 §9.84.4](modules/M09_Marketing_Dialectics.md#9844-the-harm-and-the-duty-to-correct).
 
 **Remonstrance.** Reasoned, truthful challenge offered within a relationship of service or authority. Its organizational application requires an effective opportunity to raise objections and have them considered, including objections to a profitable practice. [M9 §9.11.3](modules/M09_Marketing_Dialectics.md#9113-remonstrance-reciprocity-and-learning).
@@ -608,6 +612,8 @@
 
 **Truth.** Whether a claim holds about its subject under the relevant conditions. The creation of a dataset or institutional acceptance of an interpretation does not make every represented claim true. [M9 §9.52](modules/M09_Marketing_Dialectics.md#952-truth-warrant-and-the-different-force-of-norms); [M9 §9.60.3](modules/M09_Marketing_Dialectics.md#9603-created-objects-and-independent-truth-conditions).
 
+**Truthmaker.** An entity whose existence makes a truth true under the philosophical theory being defended. A record’s usefulness as evidence requires a separate argument and can coexist with error. [M9 §9.60.5](modules/M09_Marketing_Dialectics.md#9605-truthmaking-and-evidential-support).
+
 **Type I Error.** Rejecting a null hypothesis when it is true. Its practical meaning depends on how the null is defined and what action follows rejection. [M6 §6.44](modules/M06_Causal_Inference_and_Experiments.md#644-type-i-and-type-ii-errors-under-unequal-costs); [M6 §6.47](modules/M06_Causal_Inference_and_Experiments.md#647-choosing-the-null-for-a-claim-about-harm).
 
 **Type II Error.** Failing to reject a null hypothesis under a specified alternative where it is false. Its probability depends on that alternative, and its societal cost depends on the resulting action or inaction. [M6 §6.44](modules/M06_Causal_Inference_and_Experiments.md#644-type-i-and-type-ii-errors-under-unequal-costs); [M6 §6.47](modules/M06_Causal_Inference_and_Experiments.md#647-choosing-the-null-for-a-claim-about-harm).
@@ -617,6 +623,8 @@
 **Undone Science.** Research that remains unperformed or underdeveloped despite potential relevance to affected people. The distribution of questions and data can reflect institutions and incentives; establishing a particular omission's cause requires evidence. [M9 §9.53](modules/M09_Marketing_Dialectics.md#953-undone-science-and-the-distribution-of-evidence).
 
 **Unit Test.** A check of a small program behavior against a defined expected result. Hand-checkable cases and deliberate counterexamples can expose errors that a plausible aggregate result would conceal. [M1 §1.5](modules/M01_Marketing_Analytics_and_Python.md#15-ai-assisted-coding-as-a-sequence-of-verifiable-steps); [M7 §7.46](modules/M07_Prediction_and_Machine_Learning.md#746-evaluate-a-checker-with-deliberately-incorrect-programs).
+
+**Unity Problem.** The metaphysical question of what makes a relation actually relate its terms, or a property qualify its bearer. Applying it to data or research synthesis is an analogy that requires separate evidential and statistical premises. [M9 §9.60.4](modules/M09_Marketing_Dialectics.md#9604-relations-and-the-unity-problem).
 
 **Universalization.** Evaluating whether a maxim can be conceived and willed as a universal law. It tests the principle's coherence and relation to rational agency, rather than replacing moral reasoning with a popularity survey (Kant, 1785). [M9 §9.65.8](modules/M09_Marketing_Dialectics.md#9658-maxims-of-data-production-and-disclosure).
 

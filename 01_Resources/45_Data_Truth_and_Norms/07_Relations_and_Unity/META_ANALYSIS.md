@@ -1,0 +1,35 @@
+# Meta-Analysis in Marketing
+
+A firm considering an AI service needs to know how its customers would respond to that service relative to the available human alternative. A synthesis of earlier studies can inform the decision when its treatments, response measures, and settings bear a defensible relationship to this comparison. The unity problem supplies an analogy for examining that relationship. The statistical argument for synthesis rests on measurement, study design, and generalization assumptions.
+
+## What Makes the Estimates Comparable?
+
+Four decisions precede interpretation of a pooled effect. First, specify the construct and distinguish its operational measures. Favorable evaluations, stated adoption intentions, initial use, and continued use can support different claims. Second, define each treatment and comparator, including the task, human service quality, and information provided to participants. Third, state the estimand, measurement scale, and follow-up period. Fourth, identify the population or distribution of settings to which the synthesis applies.
+
+A standardized mean difference removes the original measurement unit. It preserves dependence on the outcome’s variability and does not establish that different measures represent the same construct. A random-effects model can summarize different, related effects; it still needs an interpretable family of effects. Uncertainty about the mean and variation across settings are separate quantities. Prediction intervals can help describe the latter under their distributional assumptions (Deeks et al., 2026, §§10.5, 10.10.4).
+
+## Two Examples from Marketing
+
+The brand-relationship synthesis distinguishes love, attachment, self-brand connection, identification, and trust. It reports that estimated loyalty relationships vary across these constructs, brand characteristics, and the use of attitudinal or behavioral loyalty measures (Khamitov, Wang, and Thomson, 2019). This is a useful application of synthesis to organized variation. Its pooled elasticity needs to be interpreted alongside those distinctions. A manager choosing an attachment-building campaign still needs evidence connecting that intervention to the relevant relationship measure and to the desired behavior.
+
+The AI-acceptance synthesis compares AI with human alternatives and distinguishes attitudinal and behavioral outcomes. It uses a three-level model for dependence and heterogeneity, studies moderators, and reports robustness and publication-bias assessments. The estimated pooled standardized difference is negative, with substantial variation across the included studies (Li, Lai, and Wang, 2026, accepted manuscript pp. 26–34).
+
+One methodological choice deserves close examination. The AI paper reports no statistically significant difference between its average attitudinal and behavioral effects and uses this result to support combining them in subsequent analyses (accepted manuscript pp. 31–32). Nonrejection of equal averages does not establish measurement equivalence. Distinct outcomes can have similar averages and respond differently to moderators or interventions. The paper’s conceptual definitions and separate outcome estimates therefore remain important to the pooling decision. A stronger application would also assess decision-relevant differences against a substantively chosen equivalence margin and examine sensitivity to outcome-specific models where the evidence permits. This is a course assessment of the pooling rationale, without a reanalysis of the original data.
+
+## From a Literature Average to a Decision
+
+The target comparison may differ from the mix of studies in the literature. A retailer choosing a customer-service system needs evidence about its tasks, users, human alternative, and outcomes. Precision weighting does not by itself reproduce that distribution. A useful synthesis reports the settings represented, explains the proposed generalization, and identifies where relevant support is sparse.
+
+Meta-regression also needs a clear interpretation. Differences across studies in anthropomorphism, publication year, or task type can be associated with differences in estimated effects. A causal claim about changing one feature requires an argument addressing its co-variation with other study features. Even when primary treatment assignments are randomized, a comparison of study-level moderators need not be randomized (Deeks et al., 2026, §10.11). Publication selection and repeated estimates from common samples require separate assessments.
+
+## A Classroom Assessment
+
+Consider a hypothetical decision to replace human support with an AI assistant for product returns. Compare a study of stated willingness to use an assistant before any interaction with a study of completed returns after an interaction. For each, record the human comparator, customer population, outcome, timing, and assignment process. Explain whether the intended synthesis concerns general receptiveness, initial use, or completed service. Then defend one of three approaches: separate summaries, a broader construct with explicit subgroups, or a model linking the distinct outcomes through additional evidence.
+
+The exercise asks what the synthesis can support under a stated interpretation. High heterogeneity can reveal useful conditional patterns. Low heterogeneity can coexist with shared bias or conceptual differences. Neither statistic settles the meaning of the pooled quantity.
+
+## Sources and Inspection Scope
+
+- Khamitov, Mansur, Xin (Shane) Wang, and Matthew Thomson. 2019. “How Well Do Consumer-Brand Relationships Drive Customer Brand Loyalty? Generalizations from a Meta-Analysis of Brand Relationship Elasticities.” *Journal of Consumer Research* 46(3): 435–459. [Publisher](https://doi.org/10.1093/jcr/ucz006). Publisher abstract and bibliographic record inspected. The complete article was not retrieved; no claim is made here about its detailed identification or robustness procedures.
+- Li, Bingqing, Edward Yuhang Lai, and Xin (Shane) Wang. 2026. “From Tools to Agents: Meta-Analytic Insights into Human Acceptance of AI.” *Journal of Marketing* 90(3): 13–33. [Publisher](https://doi.org/10.1177/00222429251355266); [institutional accepted manuscript](https://ira.lib.polyu.edu.hk/handle/10397/113970). Definitions, inclusion criteria, coding, models, results, robustness, and limitations inspected in the 50-page manuscript. First published online June 21, 2025; the citation uses the 2026 issue year. The data and appendix analyses were not independently rerun.
+- Deeks, Jonathan J., Julian P. T. Higgins, Douglas G. Altman, Joanne E. McKenzie, Areti Angeliki Veroniki, and Mark Simmonds, eds. 2026. “Analysing Data and Undertaking Meta-Analyses.” *Cochrane Handbook for Systematic Reviews of Interventions*, version 6.5.1, ch. 10, updated November 2026. [Chapter](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10). Sections 10.1, 10.5–10.6, 10.10–10.11 inspected. These statistical principles transfer to marketing; the clinical examples do not supply evidence about consumer behavior.

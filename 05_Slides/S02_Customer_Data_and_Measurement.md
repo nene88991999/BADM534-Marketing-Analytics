@@ -178,10 +178,11 @@ Source: M2, Section 2.16.1, Marketing Analytics Lecture Notes. ../06_Lecture_Not
 - A restaurant address is a candidate key that requires checks.
 - Standardizing spelling can repair formatting differences.
 - Overaggressive matching can merge separate locations.
+- A location match leaves ownership and responsibility to be established.
 
-Track duplicates before and after normalization. Location identity and status measurement are separate tasks. A unique normalized string does not alone prove a unique physical establishment.
+Track duplicates before and after normalization. Location identity and status measurement are separate tasks. A unique normalized string does not alone prove a unique physical establishment. Define the relation claimed alongside the matching rule. An exact address match does not identify a legal owner or operator without additional evidence (M2 §2.33.3).
 
-Source: M2, Section 2.16.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
+Source: M2 §§2.16.2 and 2.33.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
 ## Slide 15: Cancellation Evidence and the Review Queue
 

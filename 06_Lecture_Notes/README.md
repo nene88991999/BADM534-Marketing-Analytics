@@ -8,6 +8,8 @@ Both PDF volumes have linked contents and a glossary. Markdown modules provide s
 
 The [45-slide session decks](../05_Slides/README.md) develop the conceptual comparisons for class. The notes retain the derivations, complete programs, and extended cases needed to reproduce and scrutinize those comparisons. [Midpoint worksheets](../05_Slides/activities/README.md) connect the class discussions to the relevant evidence.
 
+The [relations and unity guide](../01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md) supports M2 §2.33.3, M6 §6.43, and M9 §§9.60.4–9.60.6. The comparison of marketing meta-analyses examines the construct, dependence, heterogeneity, and decision target behind a pooled result.
+
 ## Modules and Syllabus Coverage
 
 | Module | Notes and Core Coverage | Cases and Figures |

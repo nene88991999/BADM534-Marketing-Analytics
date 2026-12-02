@@ -75,3 +75,7 @@ Session 14 uses slides 16–17 to develop the cost of rigor through concept crea
 ## Public Promises about Analytics
 
 Session 14 connects public endorsements to Nike’s reassessment on slide 32 and separates the required empirical and moral comparisons on slide 34. The [public-claims exercise](../07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md) is an alternative within the existing 25-minute midpoint period.
+
+## Research Synthesis and Relational Claims
+
+Session 2 distinguishes a location match from ownership and responsibility. Session 14 connects the unity problem to the premises behind pooling research findings, using AI acceptance as a marketing example. [M9 §§9.60.4–9.60.6](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9604-relations-and-the-unity-problem) and the [reading guide](../01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md) provide the philosophical debate, statistical interpretation, and source scope.

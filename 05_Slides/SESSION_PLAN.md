@@ -171,3 +171,7 @@ Session 14 introduces concept creation and the cost of rigor on slides 16–17. 
 ## Public Claims and the Nike Comparison
 
 Session 14 uses slides 32 and 34 for public endorsement, strategic evidence, and moral justification. The [source-based exercise](../07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md) can occupy the existing activity on slides 22–26, minutes 75–100. The session remains 45 slides and 170 minutes.
+
+## Relations and Evidence Synthesis
+
+Session 2 examines which relationship a record linkage supports. Session 14 uses AI-acceptance meta-analysis to assess construct comparability, heterogeneous effects, and the target decision population. The related philosophical argument and its limits are developed in M9 §§9.60.4–9.60.6.

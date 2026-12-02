@@ -61,3 +61,7 @@ Assess how values can guide inquiry without replacing evidence. Pair with the in
 Compare correspondence, coherence, pragmatist, and deflationary approaches without equating truth with convenience, consensus, or institutional approval. These theories differ; none is established merely by possessing a dataset.
 
 **Access and scope:** Reference overview and correspondence discussion inspected; entry supplies routes to primary philosophical debates.
+
+## Truthmaking and Relational Unity
+
+The [relations and unity guide](../07_Relations_and_Unity/README.md) separates a truthmaker’s proposed ontological role from the evidential role of a record and compares competing accounts of relational unity.
