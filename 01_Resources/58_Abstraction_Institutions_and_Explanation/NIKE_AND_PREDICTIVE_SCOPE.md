@@ -30,3 +30,7 @@ The chicken's history leaves the reason for continued feeding unsettled. A purch
 ## Source Access
 
 Catalog entries N01–N06 identify six primary sources. The complete disclosures and interview are retained in the Dropbox reading library under `readings/05_Nike/`, excluded from Git. Published course files retain the synthesis, bibliographic metadata, and public links. No proprietary Zodiac data or code is available in this comparison.
+
+## Public Endorsement and Strategic Evidence
+
+[The public-claims comparison](PUBLIC_ANALYTICS_CLAIMS.md) adds contemporaneous endorsements, their qualifications, and the distinction between a commercial testimonial and independent validation. [The classroom exercise](../../07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md) asks what evidence a channel recommendation requires.

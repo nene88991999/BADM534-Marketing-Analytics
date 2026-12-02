@@ -38,3 +38,7 @@ These editable diagrams explain decisions, measurement, inference, and justifica
 Build the corresponding session with [build_slides.py](../build_slides.py). Numerical figures shared with the notes remain in [the lecture-note figure folder](../../06_Lecture_Notes/figures/).
 
 The [household-burden comparison](S04_household_burdens.tex), used in S04 and S14, gives the shared synthetic example a wide layout for projection. Both allocations collect USD 2,000 from 1,000 households using one MWh each; their distribution differs.
+
+## Public Analytical Authority
+
+[The shared comparison](../../06_Lecture_Notes/figures/M09_public_analytics_claims.tex), used on Session 14 slide 34, separates forecast performance, strategic benefit, and permissible action. Each stage has a distinct evidentiary or justificatory requirement.

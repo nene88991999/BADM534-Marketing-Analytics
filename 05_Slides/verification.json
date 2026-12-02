@@ -1,13 +1,13 @@
 {
-  "verified_on": "2026-12-01",
+  "verified_on": "2026-12-02",
   "artifacts": {
     "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": {
-      "pages": 829,
-      "sha256": "ffdc7b84c870fea9818227a554b15f6a5e91d1b1a0cada0189563b4745e3cd76"
+      "pages": 832,
+      "sha256": "dc2780e12b1de4d3e803babbf5a3ac1254b8dd009247ee5456dec5c89110006f"
     },
     "06_Lecture_Notes/Marketing_Dialectics.pdf": {
-      "pages": 271,
-      "sha256": "5914aaaf1ed1dc22f4aa343c531f0ec7ca75ec643197e67665f260a8ea46fb7b"
+      "pages": 273,
+      "sha256": "2c2700d247618d3bf8bdddb641f224c4d904b16a61118b4375fb468a57c8f8b2"
     },
     "02_Syllabus/Marketing_Analytics_Syllabus.pdf": {
       "pages": 2,
@@ -15,7 +15,7 @@
     },
     "05_Slides/Marketing_Analytics_Lectures.pdf": {
       "pages": 675,
-      "sha256": "bad2c72459238138af5513154280c18b2e99dd0b288f9c8d5ebf28687e882347"
+      "sha256": "71a2bc6bc51d678687a112da47ff788e0c7dc27e510ab5763ca854b59a4282d7"
     },
     "05_Slides/S01_Marketing_Decisions_and_AI_Coding.pdf": {
       "pages": 45,
@@ -71,7 +71,7 @@
     },
     "05_Slides/S14_Generative_AI_Consumer_Choice_and_Regulation.pdf": {
       "pages": 45,
-      "sha256": "c7ada444425c8d319f74526492e735b91732e1a77e39c6463b70d38f310aec05"
+      "sha256": "d1e9162cd9983917c90f3a5afab5c793db6709ae268af385fadbdae45755c076"
     },
     "05_Slides/S15_Integrated_Decisions_and_Final_Presentations.pdf": {
       "pages": 45,
@@ -130,18 +130,18 @@
     "scheduled_session_artworks": 30,
     "case_artworks": 7,
     "distinct_tikz_sources": 165,
-    "local_links_checked": 967,
-    "combined_deck_text_matches_sessions": true,
-    "new_section_pdf_destinations_verified": true,
-    "changed_markdown_local_links_checked": 21,
+    "local_links_checked": 977,
+    "changed_markdown_local_links_checked": 36,
     "python_source_blocks": 158,
-    "new_source_files": 6,
+    "new_source_files": 15,
     "source_hashes_verified": true,
+    "changed_session_combined_text_matches": true,
+    "new_section_pdf_destinations_present": true,
     "note_pages": {
-      "complete": 826,
-      "dialectics": 269
+      "complete": 832,
+      "dialectics": 273
     },
-    "scope": "Conceptual Nike comparison and public source interpretation. No new empirical estimates or downloaded code execution.",
+    "scope": "Public-claim interpretation, conceptual teaching material, and documentation. No numerical analysis changed.",
     "build_tools": {
       "pandoc": "2.12",
       "tex": "Tectonic",
@@ -150,32 +150,32 @@
     "visual_review": {
       "notes_pdf_pages": {
         "Marketing_Analytics_Lecture_Notes": [
-          170,
-          171,
           402,
           403,
           404,
-          703,
-          704
+          706,
+          707,
+          708,
+          709
         ],
         "Marketing_Dialectics": [
-          145,
-          146
+          147,
+          148,
+          149,
+          150
         ]
       },
       "session_pdf_pages": {
-        "S11": [
-          44
-        ],
         "S14": [
-          32
+          32,
+          34
         ]
       },
-      "figure_preview": "M07_nike_channel_scope.png",
-      "finding": "Reviewed text and diagram are readable with no overlap or clipping. Presenter notes were revised without changing their layout."
+      "figure_preview": "M09_public_analytics_claims.png",
+      "finding": "Changed text, adjacent page breaks, and analytical figure reviewed; no overlap or clipping. No presenter-layout changes."
     }
   },
-  "execution_scope": "Replaced 17 generic illustrations in the scheduled decks and created five distinct case illustrations. Added editable conceptual captions to all 35 artwork slides. Rebuilt the 15 session decks, two case decks, and combined 675-slide volume. Inspected all changed artwork pages and two Session 14 presenter pages. Numerical analyses and non-art slide content were unchanged; no empirical code was rerun.",
+  "execution_scope": "Updated M7 and M9, an 18-source public-claims guide, a 25-minute worksheet, and Session 14. Rebuilt both note volumes, Session 14, and the combined 675-slide deck. Checked source attribution and qualifications, 16 local source hashes, the 158 unchanged embedded Python blocks, links, and changed page rendering. No downloaded code or new empirical analysis was executed.",
   "reorganization_and_terminology_checks": {
     "slide_folder": "05_Slides",
     "student_slide_pages_visually_rechecked": 12,
@@ -362,7 +362,7 @@
     },
     "execution_scope": "Three original synthetic examples cover observational discount responses, randomized store-level partial pooling, and imposed revenue/profit/complaint objectives. Seven independent tests and saved-output reconciliation passed. Conditional interval coverage was evaluated across 200 samples; the intervals omit nuisance uncertainty and smoothing bias. All new figures and slides were visually reviewed. After shortening two cross-references, the final module endings and four contents pages were rechecked. Historical checks in other fields concern earlier revisions."
   },
-  "latest_revision": "2026-12-01-conceptual-engineering-and-cost-of-rigor",
+  "latest_revision": "2026-12-02-public-analytics-claims-and-nike",
   "retail_accessibility_checks_2026_11_18": {
     "verified_on": "2026-11-18",
     "artifacts": {
@@ -3408,5 +3408,62 @@
     },
     "combined_s14_text_matches_session": true,
     "new_section_pdf_destinations_verified": true
+  },
+  "public_analytics_claims_checks_2026_12_02": {
+    "sources": 18,
+    "new_local_originals": 15,
+    "existing_local_originals": 1,
+    "direct_retrieval_gaps": 2,
+    "source_originals_excluded": true,
+    "collection_scope": "Purposive, 2014–2026; no prevalence estimate.",
+    "attribution": "Faculty, outlet, investor, and company statements distinguished; qualifications and counterexamples retained.",
+    "notes_sections": [
+      "M7 §7.1.3",
+      "M9 §§9.67.8–9.67.9"
+    ],
+    "changed_session": 14,
+    "changed_projected_pages": [
+      32,
+      34
+    ],
+    "updated_activity_notes_pages": [
+      23,
+      25
+    ],
+    "new_figure": "06_Lecture_Notes/figures/M09_public_analytics_claims.tex",
+    "pages": {
+      "complete": 832,
+      "dialectics": 273,
+      "session_14": 45,
+      "combined": 675
+    },
+    "code_scope": "No numerical analysis changed. All 158 embedded Python source blocks checked against maintained code.",
+    "visual_review": {
+      "notes_pdf_pages": {
+        "Marketing_Analytics_Lecture_Notes": [
+          402,
+          403,
+          404,
+          706,
+          707,
+          708,
+          709
+        ],
+        "Marketing_Dialectics": [
+          147,
+          148,
+          149,
+          150
+        ]
+      },
+      "session_pdf_pages": {
+        "S14": [
+          32,
+          34
+        ]
+      },
+      "figure_preview": "M09_public_analytics_claims.png",
+      "finding": "Changed text, adjacent page breaks, and analytical figure reviewed; no overlap or clipping. No presenter-layout changes."
+    }
   }
 }

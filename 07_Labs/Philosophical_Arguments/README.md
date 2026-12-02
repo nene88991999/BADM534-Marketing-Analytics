@@ -177,3 +177,7 @@ Use the [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketi
 ## Conceptual Engineering
 
 [Constructing the Cost of Rigor](COST_OF_RIGOR.md) develops a concept through its purpose, application conditions, counterexamples, and moral assessment. It connects the hierarchical-pooling and causal-comparison examples to a 25-minute discussion of who bears evidentiary burdens.
+
+## Public Analytical Claims
+
+[Assess a Public Promise about Analytics](PUBLIC_ANALYTICS_CLAIMS.md) connects a public source, its missing premise, and an affected person’s reasons to a proposed channel decision. The 25-minute discussion preserves the source’s strongest qualification and a counterexample to the criticism.

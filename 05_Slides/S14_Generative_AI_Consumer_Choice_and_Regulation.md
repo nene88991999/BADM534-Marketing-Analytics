@@ -13,6 +13,7 @@ Session 14. M8, M9. 170 minutes.
 - Assess public reassurance, confidential evidence, and responsibility for correction.
 - Distinguish moral justification from the elements and scope of a legal claim.
 - Construct and challenge the cost of rigor as a concept for evaluating evidentiary burdens.
+- Assess public analytical promises by separating forecast performance, strategic evidence, and moral justification.
 
 ## Related Materials
 
@@ -26,6 +27,7 @@ Session 14. M8, M9. 170 minutes.
 - [Induction, Nuance, and Consumer Protection](../01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md#repetition-induction-and-a-reason-to-investigate)
 - [Nike, Zodiac, and Predictive Scope](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md)
 - [Conceptual Engineering and the Cost of Rigor](../07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md)
+- [Public Promises about Analytics](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md)
 
 [Midpoint activity: A Scanlonian Assessment of an Article](activities/S14.md)
 
@@ -288,7 +290,7 @@ Source: [Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lec
 - Identify the practice, affected people, and feasible alternative.
 - Distinguish uncertainty about an effect from permission to proceed.
 
-Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct. For the publicity option, use the source register to separate a headline, an academic answer, and an interested testimonial; preserve the source’s strongest qualification.
 
 Source: [Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32.
 
@@ -308,7 +310,7 @@ Source: [Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lec
 - Does the corporate loss translate into a specific human burden?
 - What observation or argument would make you revise the conclusion?
 
-Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined. Ask whether another variable would distinguish the competing mechanisms or only describe the same history more closely. Name the evidence that would change the inference and the cost of waiting for it. Nike’s direct-channel comparison supplies an optional example of a decision that changes those conditions; identify the evidence needed to distinguish additional demand from channel substitution. Give a counterexample in which the requirement prevents a serious mistake without imposing the claimed additional burden. Check whether the definition prejudges every method as harmful.
+Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined. Ask whether another variable would distinguish the competing mechanisms or only describe the same history more closely. Name the evidence that would change the inference and the cost of waiting for it. Nike’s direct-channel comparison supplies an optional example of a decision that changes those conditions; identify the evidence needed to distinguish additional demand from channel substitution. Give a counterexample in which the requirement prevents a serious mistake without imposing the claimed additional burden. Check whether the definition prejudges every method as harmful. A critique of the Nike endorsement must also explain why the later reversal alone leaves Zodiac’s causal contribution unidentified.
 
 Source: [Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32.
 
@@ -380,15 +382,15 @@ The example concerns induction: an observed regularity does not by itself establ
 
 Source: (Russell, 1912), [On Induction](https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_6); (Healy, 2017, pp. 120–123), [article](https://doi.org/10.1177/0735275117709046); M9 §9.67.6. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 32: Nike and the Chicken’s Missing Premise
+## Slide 32: Nike: From Endorsement to Reassessment
 
-- 2020: digital growth supported a more direct strategy.
-- 2024: management described demand capture and channel conflict.
-- Which conditions behind the purchase history would survive?
+- 2018: acquisition established commercial commitment.
+- 2023: a trade interview praised Nike and reserved causal attribution.
+- 2024: management reassessed demand creation and channel balance.
 
-Management interpreted digital growth as a lasting shift in 2020 and later described weaknesses in demand creation and the direct/wholesale relationship (Nike, 2020, pp. 3–6; Nike, 2024). These are management accounts. They do not establish that Zodiac forecasts caused the reversal. A numerical model can converge while the strategic premise remains unresolved. Ask which observation would distinguish incremental demand from channel substitution. Consumer access and service require their own evidence; corporate losses alone do not establish consumer harm.
+The 2023 trade interview praises the acquisition and Nike’s approach while explicitly declining to attribute company performance to Zodiac (Shaw, 2023). Preserve that qualification. Nike’s later account raises a question about the strategic endorsement; it supplies no identified effect of the forecasting technology. The chicken analogy concerns whether the process sustaining an observed pattern will persist. A channel decision may change that process. Ask which comparison distinguishes new demand from purchases redirected across channels and what evidence identifies the role of the model in the decision.
 
-Source: [Nike source record](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md); M9 §9.67.7.
+Source: [Public claims: PUB14](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md); [Nike records](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md); M9 §§9.67.7–9.67.9.
 
 ## Slide 33: When Ought a Research Claim Be Published?
 
@@ -400,15 +402,17 @@ A paper need not be released in a form that attaches unsupported reassurance to 
 
 Source: M9 §§9.28–9.30. ../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md
 
-## Slide 34: Favorable Framing and Justified Acceptance
+## Slide 34: Technical Credibility Leaves Further Questions
 
-- Pricing language may emphasize discounts, flexibility, or convenience.
-- Research coverage may emphasize reassurance about consumer costs.
-- Trace the selected comparison and beneficiary to supporting evidence.
+A forecast, a strategic return, and permission need different reasons.
 
-The verified Wendy's February 27, 2024 statement describes intended digital-board uses and rejects plans to raise prices at the busiest times. The HBS article interprets an empirical study. The comparison concerns framing and the reasons for acceptance; it establishes no common campaign or motive. Assess actual offers, outcomes, uncertainty, and omitted conditions. A persuasive message needs a further justification when it affects public choices. The public-communication guide compares the HBS overstatement (Kost, 2026) with coverage preserving uncertainty (Zhao, 2026) and a third newspaper reading. Assess each inference independently. A related constructed example is a virtual customer whose objection is deleted before the firm requests approval. The question concerns the production of the favorable premise. Preserve the difference between the observed public-communication record and this hypothetical model-editing case.
+**Figure description:** Three boxes distinguish forecast performance, strategic benefit, and permissible action. Each has its own required comparison. A separate box shows that adoption and prestige can increase confidence while leaving the comparisons unresolved. The arrows are inferences to justify, not estimated causal effects.
 
-Source: M9 §9.31. ../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md
+[Editable TikZ](../06_Lecture_Notes/figures/M09_public_analytics_claims.tex)
+
+Identify the exact bridge asserted in a public article. Independent forecast performance requires a specified evaluation; a proposed intervention needs evidence about changed behavior; moral justification addresses affected people’s reasons. A favorable example or university affiliation cannot supply all three. The source collection separates faculty statements from editorial language and company promotion, and retains explicit counterexamples to blanket criticism. Rigor has instrumental value when it helps answer the decision’s question. Treating sophistication as sufficient authority for an unexamined objective is the error under scrutiny. Connect this distinction to the cost of rigor by asking why favorable commercial claims and concerns about harm receive their respective evidentiary requirements.
+
+Source: [Public claims and source register](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md); M9 §§9.67.8–9.67.9; (Scanlon, 1998, chapter 5).
 
 ## Slide 35: Federal Cancellation Policy: Current Status
 

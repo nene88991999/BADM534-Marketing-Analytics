@@ -132,3 +132,5 @@ The [induction comparison](06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#
 [Nike and predictive scope](01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md) connects M4 customer value, M7 validation, and M9 induction. The case distinguishes a forecast within an existing marketplace from evidence supporting a change to that marketplace.
 
 [Conceptual engineering and the cost of rigor](01_Resources/58_Abstraction_Institutions_and_Explanation/CONCEPTUAL_ENGINEERING.md) connects M4 hierarchical updating, M6 detection and identification, and M9 reasonable rejection. The [worksheet](07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md) asks students to develop a concept and test its application against a counterexample.
+
+[Public analytical promises](01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md) connect M7 §7.1.3 and M9 §§9.67.8–9.67.9 to Nike’s reversal. The [discussion](07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md) separates technical credibility, strategic evidence, and permissible action.

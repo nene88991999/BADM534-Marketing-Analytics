@@ -325,3 +325,7 @@ The [functional-selves reading](../01_Resources/29_Synthetic_Consumer_Research/F
 ## Utility-Call Case and Institutional Context
 
 [Utility Calls, Infrastructure Costs, and Household Bills](cases/Utility_Calls_and_Household_Costs.md) extends M5 §5.27, M6 §6.36, and M9 §9.33 into an alternative case sequence. It reuses the verified six-document selection and adds an executed query comparison, normalized lexical counts, and institutional readings on allocation, regional exposure, and future costs. Public reassurance is evaluated against the scope of the evidence. The case and [activity](../07_Labs/Qualitative_Evidence/CASE_STUDY.md) are ungraded.
+
+## Public Promises and Strategic Evidence
+
+The [18-source comparison](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md) supports M7 §7.1.3 and M9 §§9.67.8–9.67.9. It distinguishes public statements from independent validation, preserves the 2023 interview’s causal reservation, and connects the Nike chronology to induction and reasonable justification. The original source texts remain outside the public repository.

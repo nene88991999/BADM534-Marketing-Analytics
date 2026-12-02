@@ -12,7 +12,7 @@ Generated from course.json and the source files identified below. This file cont
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-12-01",
+  "updated_on": "2026-12-02",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -581,12 +581,15 @@ Generated from course.json and the source files identified below. This file cont
     "01_Resources/58_Abstraction_Institutions_and_Explanation/RETRIEVAL.md",
     "01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md",
     "01_Resources/58_Abstraction_Institutions_and_Explanation/CONCEPTUAL_ENGINEERING.md",
-    "07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md"
+    "07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md",
+    "01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md",
+    "01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_SEARCH.md",
+    "07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-12-01",
+    "updated_on": "2026-12-02",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -630,12 +633,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-12-01-conceptual-engineering-and-cost-of-rigor",
+    "revision": "2026-12-02-public-analytics-claims-and-nike",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
-    "figures_count": 204,
-    "pages": 829,
+    "figures_count": 205,
+    "pages": 832,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -801,7 +804,7 @@ Generated from course.json and the source files identified below. This file cont
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
   "lectures": {
     "status": "available",
-    "updated_on": "2026-12-01",
+    "updated_on": "2026-12-02",
     "index": "05_Slides/README.md",
     "combined_pdf": "05_Slides/Marketing_Analytics_Lectures.pdf",
     "session_plan": "05_Slides/SESSION_PLAN.md",
@@ -937,9 +940,9 @@ Generated from course.json and the source files identified below. This file cont
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 271,
-    "figures_count": 43,
-    "updated_on": "2026-12-01",
+    "pages": 273,
+    "figures_count": 44,
+    "updated_on": "2026-12-02",
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 293,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters."
@@ -1423,7 +1426,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-12-01-conceptual-engineering-and-cost-of-rigor",
+  "revision": "2026-12-02-public-analytics-claims-and-nike",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2364,6 +2367,28 @@ Generated from course.json and the source files identified below. This file cont
     ],
     "activity": "Alternative within the existing 25-minute midpoint period; no new assessment requirements.",
     "scope": "Original proposed concept; existing synthetic mechanisms, no new empirical claims or numerical estimates."
+  },
+  "public_analytics_claims": {
+    "updated_on": "2026-12-02",
+    "guide": "01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md",
+    "register": "01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.json",
+    "search": "01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_SEARCH.md",
+    "worksheet": "07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md",
+    "source_records": 18,
+    "new_local_originals": 15,
+    "existing_local_originals": 1,
+    "direct_retrieval_gaps": 2,
+    "sections": [
+      "M7 \u00a77.1.3",
+      "M9 \u00a7\u00a79.67.8\u20139.67.9"
+    ],
+    "session": 14,
+    "slides": [
+      32,
+      34
+    ],
+    "figure": "06_Lecture_Notes/figures/M09_public_analytics_claims.tex",
+    "scope": "Purposive collection with qualifications and counterexamples; no prevalence estimate, identified Zodiac effect, or measured consumer injury from Nike\u2019s reversal."
   }
 }
 ```
@@ -2760,6 +2785,8 @@ The [induction comparison](06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#
 [Nike and predictive scope](01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md) connects M4 customer value, M7 validation, and M9 induction. The case distinguishes a forecast within an existing marketplace from evidence supporting a change to that marketplace.
 
 [Conceptual engineering and the cost of rigor](01_Resources/58_Abstraction_Institutions_and_Explanation/CONCEPTUAL_ENGINEERING.md) connects M4 hierarchical updating, M6 detection and identification, and M9 reasonable rejection. The [worksheet](07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md) asks students to develop a concept and test its application against a counterexample.
+
+[Public analytical promises](01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md) connect M7 §7.1.3 and M9 §§9.67.8–9.67.9 to Nike’s reversal. The [discussion](07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md) separates technical credibility, strategic evidence, and permissible action.
 
 ---
 
@@ -3222,6 +3249,10 @@ M7 §7.1.2 and M9 §9.67.7 connect Nike’s channel reversal to the chicken anal
 ## Conceptual Engineering and Evidentiary Burdens
 
 M9 §§9.56.2–9.56.4 develops concept creation through the proposed cost of rigor. It connects the hierarchical update in M4, synthetic detection comparisons in M6, and reasonable rejection. An editable TikZ diagram compares institutional rules; the [worksheet](../07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md) asks students to define, apply, and challenge the concept.
+
+## Public Analytics Claims
+
+M7 §7.1.3 and M9 §§9.67.8–9.67.9 connect public endorsements to Nike’s strategic reversal. The [source comparison](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md) retains attribution, qualifications, and counterexamples. A shared TikZ diagram separates forecast performance, strategic benefit, and permissible action.
 
 ---
 
@@ -4021,6 +4052,10 @@ Sessions 11 and 14 apply the induction comparison to Nike’s channel strategy, 
 
 Session 14 uses slides 16–17 to develop the cost of rigor through concept creation and a comparison of institutional rules. The midpoint worksheet offers this as an alternative focus within the existing 25 minutes. All 15 meetings retain 45 slides and 170 minutes.
 
+## Public Promises about Analytics
+
+Session 14 connects public endorsements to Nike’s reassessment on slide 32 and separates the required empirical and moral comparisons on slide 34. The [public-claims exercise](../07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md) is an alternative within the existing 25-minute midpoint period.
+
 ---
 
 ## Source: 05_Slides/AGENTS.md
@@ -4689,6 +4724,10 @@ The [functional-selves reading](../01_Resources/29_Synthetic_Consumer_Research/F
 
 [Utility Calls, Infrastructure Costs, and Household Bills](cases/Utility_Calls_and_Household_Costs.md) extends M5 §5.27, M6 §6.36, and M9 §9.33 into an alternative case sequence. It reuses the verified six-document selection and adds an executed query comparison, normalized lexical counts, and institutional readings on allocation, regional exposure, and future costs. Public reassurance is evaluated against the scope of the evidence. The case and [activity](../07_Labs/Qualitative_Evidence/CASE_STUDY.md) are ungraded.
 
+## Public Promises and Strategic Evidence
+
+The [18-source comparison](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md) supports M7 §7.1.3 and M9 §§9.67.8–9.67.9. It distinguishes public statements from independent validation, preserves the 2023 interview’s causal reservation, and connects the Nike chronology to induction and reasonable justification. The original source texts remain outside the public repository.
+
 ---
 
 ## Source: 03_Data_and_Code/mHealth/recurring_examples/results/VISUALIZATION.md
@@ -5201,6 +5240,10 @@ Sessions 11 and 14 use the Nike comparison within their existing application and
 ## Concept Development and the Cost of Rigor
 
 Session 14 introduces concept creation and the cost of rigor on slides 16–17. Students can use the linked concept-development worksheet within the existing midpoint activity, defining a requirement, response, affected person, alternative, and counterexample. The methodological comparisons remain in M4 and M6; the activity adds no meeting or assessment requirement.
+
+## Public Claims and the Nike Comparison
+
+Session 14 uses slides 32 and 34 for public endorsement, strategic evidence, and moral justification. The [source-based exercise](../07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md) can occupy the existing activity on slides 22–26, minutes 75–100. The session remains 45 slides and 170 minutes.
 
 ---
 
@@ -9089,6 +9132,26 @@ The [primary chapter and related reading guide](../../01_Resources/58_Abstractio
 The nuance trap arises if a request for more customer detail postpones examination of that relationship. A richer estimate of a person's purchasing propensity leaves open whether a retailer introduced the product, whether an offer displaced a wholesale sale, or whether a different channel better serves the person's needs. Additional detail earns explanatory weight through its bearing on those questions (Healy, 2017). The inference to future stability also needs an account of why the relevant conditions will persist (Russell, 1912). Nike's public strategic reversal makes the distinction concrete, while the internal contribution of Zodiac's forecasting remains unidentified by the cited disclosures.
 
 Commercial success supplies no complete justification for a channel policy. Affected people can ask whether the proposed arrangement preserves practical access, useful product advice, comparison, and meaningful choice. These are questions to investigate, rather than documented harms inferred from Nike's revenue decline. A Scanlonian assessment asks whether the principle governing the decision can be justified to those bearing its burdens, including consumers and workers, and considers feasible alternatives (Scanlon, 1998, chapter 5). Equating a customer's predicted financial value with the weight of that person's reasons would require a further moral premise. Accurate prediction cannot supply it.
+
+### 9.67.8 Public Promises and the Authority of Analytics
+
+\noindent A manager deciding whether to reorganize distribution can mistake the credibility of an expert for evidence about the proposed change. Publicity can encourage this substitution when it moves between analytical capability, commercial adoption, and strategic success without specifying the comparison supporting each claim. A university interview describes customer applications as validating models before discussing a sale to Nike [(The Wharton School, 2019)](https://statistics.wharton.upenn.edu/story/what-this-wharton-professor-wants-students-to-know-about-customer-centricity/). A company’s purchase establishes commercial commitment; the predictive and strategic claims require additional evidence.
+
+The promotion sometimes reaches further. An early product release promises large revenue and retention improvements [(Zodiac, 2016)](https://www.prweb.com/releases/zodiac_raises_3m_in_funding_led_by_first_round_capital_launches_customer_lifetime_value_clv_solution_based_on_wharton_school_professor_s_research/prweb13286296.htm). A university interview moves from describing predictive models to knowing the underlying process and choosing an allocation [(Knowledge at Wharton, 2016)](https://knowledge.wharton.upenn.edu/article/leveraging-customer-analytics-for-business-success/). A professional association’s release treats a subsequent share-price decline as model validation [(American Statistical Association, 2018)](https://www.amstat.org/asa/files/pdfs/pressreleases/JSM2018-McCarthy-StockPrice.pdf). These are different statements by different speakers. Their common weakness arises when a favorable observation is allowed to support a broader claim than the comparison warrants. An acquisition, a selected financial outcome, and a well-fitting model each leave important questions about performance and action unresolved.
+
+The Nike endorsement in a 2023 trade interview is particularly instructive. The acquisition and direct approach receive praise, while the speaker expressly declines to attribute Nike’s performance to Zodiac [(Shaw, 2023)](https://dmn.ca/customer-valuation-an-interview-with-peter-fader-professor-of-marketing-the-wharton-school-of-the-university-of-pennsylvania/). The later reversal challenges Nike’s use as a general strategic exemplar. The express causal reservation prevents recasting the interview as a claim that Zodiac caused the earlier success. Equally, the reversal supplies no identified effect of Zodiac on Nike’s decline. A defensible criticism targets the endorsement’s evidentiary reach and asks what comparison would support the recommended strategy.
+
+![Forecast performance, strategic benefit, and permissible action require different supporting reasons. Commercial adoption and public prestige can increase confidence without supplying the missing comparisons. Each horizontal arrow marks an inference to justify, not an established causal relationship.](../figures/M09_public_analytics_claims.png)
+
+The strongest response to promotional confidence also appears within marketing commentary. Managers are urged to question complex outputs using their knowledge of the business [(Kellogg Insight, 2018)](https://insight.kellogg.northwestern.edu/article/take-5-a-guide-to-getting-started-and-succeeding-with-data-analytics). A Wharton research summary rejects an automatic preference for the most granular data [(Wharton AI & Analytics Initiative, n.d.)](https://ai-analytics.wharton.upenn.edu/news/when-more-data-isnt-better-rethinking-granularity-in-marketing-analytics/). These positions make the criticism more precise: analytical sophistication becomes a false virtue when it is treated as sufficient authority for an unexamined strategic or moral conclusion. Rigor earns its value through the question it resolves and the decision it improves.
+
+### 9.67.9 A Principle for Public Analytical Claims
+
+\noindent Consider a principle permitting a firm to reorganize customer access whenever a prestigious model predicts greater financial value. A customer can reasonably object if the decision disregards a loss of useful service or practical alternatives merely because those burdens fall outside the model’s objective. The firm’s reasons for efficiency remain relevant, as do the burdens of alternatives. A defensible principle requires an account of those personal claims and of what the available evidence actually supports (Scanlon, 1998, chapter 5). Customer lifetime value measures a financial relationship; its precision does not establish the moral weight of the person represented.
+
+Public expertise creates a related responsibility. Readers often cannot inspect proprietary inputs or distinguish an independent evaluation from an interested testimonial. A communication principle that permits the stronger inference while withholding its unresolved premise exposes readers to avoidable error. A corrected statement identifies the result, the decision it informs, and the condition that could change the recommendation. Disclosing a commercial relationship makes an incentive visible; assessing the argument still requires examining its premises.
+
+The chicken analogy sharpens the empirical question. More observations of a stable pattern cannot by themselves establish that the process will remain stable. Nike’s channel choice adds the possibility that action changes the process. The cost of rigor asks a separate institutional question: who bears the burden when a specified evidentiary requirement governs the response? Together, the comparisons expose an asymmetric rule under which attractive forecasts authorize a large strategic commitment while credible concerns receive no inquiry until they meet a more demanding standard. That asymmetry requires reasons tied to the consequences of each decision (Douglas, 2000; Manski, 2021). It is a principle to assess in a particular case, rather than an established description of Nike’s internal decision process.
 
 ## 9.68 Worked Assessments of the Missing Object
 
@@ -16089,6 +16152,10 @@ Use the [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketi
 
 [Constructing the Cost of Rigor](COST_OF_RIGOR.md) develops a concept through its purpose, application conditions, counterexamples, and moral assessment. It connects the hierarchical-pooling and causal-comparison examples to a 25-minute discussion of who bears evidentiary burdens.
 
+## Public Analytical Claims
+
+[Assess a Public Promise about Analytics](PUBLIC_ANALYTICS_CLAIMS.md) connects a public source, its missing premise, and an affected person’s reasons to a proposed channel decision. The 25-minute discussion preserves the source’s strongest qualification and a counterexample to the criticism.
+
 ---
 
 ## Source: 01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md
@@ -21246,6 +21313,10 @@ Reasonable rejection considers personal reasons for rejecting principles, includ
 
 Use [Constructing the Cost of Rigor](../../07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md) for a case in which an evidentiary requirement controls the response. Follow its five phases within the same 25 minutes. Define the concept, specify a feasible alternative, identify a personal burden, and give a counterexample. The strongest challenge should test both the factual application and the proposed definition. The exercise changes the focus of the discussion without adding an activity period.
 
+## Public Analytics Claims as an Alternative
+
+Use [Assess a Public Promise about Analytics](../../07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md) within the same five phases and 25 minutes. Select a source packet, preserve the speaker’s qualification, identify the missing comparison, and defend a conditional recommendation.
+
 ---
 
 ## Source: 05_Slides/activities/S15.md
@@ -25543,6 +25614,10 @@ The synthesis applies these sources to the course cases. The philosophical readi
 
 [Conceptual Engineering and the Cost of Rigor](CONCEPTUAL_ENGINEERING.md) connects a lecture and article on the functions of concepts to inductive risk, statistical decision theory, and reasonable rejection. Students develop a definition, compare feasible institutional rules, and test the concept against a counterexample.
 
+## Public Claims about Analytics
+
+[Public Promises about Analytics and Nike’s Reversal](PUBLIC_ANALYTICS_CLAIMS.md) compares 18 public sources, with a separate [register](PUBLIC_ANALYTICS_CLAIMS.json) and [search record](PUBLIC_ANALYTICS_SEARCH.md). This purposive collection distinguishes faculty statements, university publicity, independent reporting, and commercial promotion. It retains qualifications and counterexamples; its counts do not measure the prevalence of overstatement. PUB12 duplicates core-catalog N02.
+
 ---
 
 ## Source: 01_Resources/58_Abstraction_Institutions_and_Explanation/READINGS.md
@@ -26075,6 +26150,10 @@ The chicken's history leaves the reason for continued feeding unsettled. A purch
 
 Catalog entries N01–N06 identify six primary sources. The complete disclosures and interview are retained in the Dropbox reading library under `readings/05_Nike/`, excluded from Git. Published course files retain the synthesis, bibliographic metadata, and public links. No proprietary Zodiac data or code is available in this comparison.
 
+## Public Endorsement and Strategic Evidence
+
+[The public-claims comparison](PUBLIC_ANALYTICS_CLAIMS.md) adds contemporaneous endorsements, their qualifications, and the distinction between a commercial testimonial and independent validation. [The classroom exercise](../../07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md) asks what evidence a channel recommendation requires.
+
 ---
 
 ## Source: 01_Resources/58_Abstraction_Institutions_and_Explanation/CONCEPTUAL_ENGINEERING.md
@@ -26179,6 +26258,390 @@ A Scanlonian conclusion answers the strongest individual objections to competing
 The [pooling README](../../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md) provides commands, environment requirements, source provenance, and checks. Complete matching Python appears in [M4 §4.31](../../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md#431-released-retail-data-integrated-heterogeneity-and-competing-explanations) and [M6 §6.46](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md#646-greater-precision-and-fewer-detected-harms). The [causal-comparison README](../../03_Data_and_Code/Identification_and_Protection/README.md) provides its standard-library commands and independent checks; complete Python appears in M6 §6.53. Use the maintained programs and their full outputs.
 
 [Conceptual-engineering readings](../../01_Resources/58_Abstraction_Institutions_and_Explanation/CONCEPTUAL_ENGINEERING.md) distinguish source arguments from their course applications. [M9 §§9.56.2–9.56.4](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9562-creating-concepts-for-a-consequential-decision) develops the definition and its philosophical assessment.
+
+---
+
+## Source: 01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md
+
+# Public Promises about Analytics and Nike’s Reversal
+
+A manager considering a major channel change needs evidence about demand under the proposed arrangement. A university affiliation, an acquisition, and a successful application can make an analytical service credible without answering that question. Public communication becomes misleading when the evidence supports a narrower claim than the action it invites.
+
+The [source register](PUBLIC_ANALYTICS_CLAIMS.json) records 18 selected public sources, their speakers, publication channels, relevant passages, qualifications, and commercial context. The [search record](PUBLIC_ANALYTICS_SEARCH.md) explains the scope and access gaps. These records form a purposive teaching collection; they estimate no prevalence of overstatement among professors or schools.
+
+## Four Questions Behind a Public Promise
+
+| Question | Evidence Needed | Inferential Error to Examine |
+| --- | --- | --- |
+| Does the forecast perform well? | Defined target, benchmark, horizon, eligible population, and independent evaluation | Substituting adoption, testimonials, or prestige for performance evidence |
+| Will the proposed action improve the outcome? | Evidence about the response to that action, including substitution and changed conditions | Treating prediction under existing conditions as an intervention result |
+| Who benefits and who bears the burden? | Outcomes for affected people, including people absent from the customer file | Equating financial customer value with human welfare |
+| Ought the practice be adopted? | Reasons that address objections and feasible alternatives | Treating technical competence as permission |
+
+## The Nike Comparison
+
+The [Nike source record](NIKE_AND_PREDICTIVE_SCOPE.md) documents the 2018 acquisition, the 2020 strategic interpretation of digital growth, and management’s later reassessment. The 2023 trade interview adds a contemporaneous endorsement of Nike’s approach and an express reservation about attributing performance to Zodiac (Shaw, 2023). Preserve both when evaluating the recommendation. The acquisition’s contribution to the subsequent reversal remains unidentified.
+
+Nike provides a demanding test of the inference used to recommend a strategy. The customer forecast and the channel decision concern different comparisons. Retail discovery, product appeal, brand investment, and competitor responses may change when distribution changes. A model can estimate the purchase history precisely while leaving these relationships unresolved. The chicken analogy asks why the process sustaining an observed regularity should persist; the strategic decision may itself disrupt that process (Russell, 1912).
+
+A corporate setback alone establishes neither inaccurate customer forecasts nor consumer harm. It does weaken the use of Nike as an uncomplicated testimonial for adopting a channel strategy. The appropriate demand is for the missing comparison, including an account of which actions the model actually informed. The same standard applies to a public claim that analytics caused the failure.
+
+## Reading the Public Record
+
+The classifications below identify the communication setting. A sponsored report can contain sound reasoning, and an independent newspaper can repeat promotional language. Disclosure identifies relevant incentives; it supplies no proof of deception. Claims by an interviewer, an investor, a university editor, and an academic speaker retain their separate attribution.
+
+### PUB01. Forbes Insights (2014)
+
+[Customers for Life: Technology Strategies for Attracting and Keeping Customers](https://i.forbesimg.com/forbesinsights/sitecore/Customers_For_Life_2014.pdf)
+
+**Setting:** Sponsored report and faculty interview. **Passage:** Printed p. 9, PDF p. 11, The Value of a Customer.
+
+> “It incorporates them all into one number.”
+
+Customer value estimates support optimization and withholding retention spending from customers with low expected returns. CLV is defined as a financial measure from the firm’s perspective.
+
+**Assessment:** A financial objective leaves service obligations and customers’ reasons for rejecting exclusion unresolved.
+
+**Context:** Report produced in association with Sitecore.
+
+### PUB02. Zodiac / PRWeb (2016-03-23)
+
+[Zodiac Raises $3M in Funding led by First Round Capital, Launches Customer Lifetime Value (CLV) Solution Based on Wharton School Professor’s Research](https://www.prweb.com/releases/zodiac_raises_3m_in_funding_led_by_first_round_capital_launches_customer_lifetime_value_clv_solution_based_on_wharton_school_professor_s_research/prweb13286296.htm)
+
+**Setting:** Company press release. **Passage:** Opening release paragraphs and CEO quotation.
+
+> “dramatically increase revenues and retention”
+
+Predictive CLV is promoted as accurate and capable of large revenue and retention improvements. The release describes capabilities and customer testimonials; it supplies no independent performance comparison.
+
+**Assessment:** The promotional promise exceeds the validation evidence displayed in the release. Attribute it to the company, not automatically to a professor.
+
+**Context:** Funding announcement with investor, executive, and customer endorsements.
+
+### PUB03. Knowledge at Wharton (2016-09-28)
+
+[Leveraging Customer Analytics for Business Success](https://knowledge.wharton.upenn.edu/article/leveraging-customer-analytics-for-business-success/)
+
+**Setting:** University interview with industry executives. **Passage:** First answer: descriptive, predictive, and prescriptive analytics.
+
+> “now that we know what’s really going on”
+
+Predictive analytics is described as recovering underlying propensities and supporting allocation decisions. The interview distinguishes three analytical tasks and discusses data quality.
+
+**Assessment:** Moving from predictive fit to knowledge of a generating process requires an explanatory argument.
+
+**Context:** Panel includes WNS executives Raj SivaKumar and Mike Nemeth.
+
+### PUB04. Chicago Booth Review (2017-01-03)
+
+[The Big Question: How Is Big Data Changing Marketing?](https://www.chicagobooth.edu/review/big-question-how-big-data-changing-marketing)
+
+**Setting:** University panel transcript. **Passage:** Answer to management by machines; preceding industry discussion.
+
+Faculty commentary anticipates wider algorithmic decisions; an industry panelist says more data improves models. Faculty remarks qualify current deployment. Industry participants also discuss bias and incomplete capabilities.
+
+**Assessment:** This is a mixed panel. The strongest more-data claim belongs to Mike Boush, not the professor.
+
+**Context:** Panel includes Google, IRI, and Discover executives.
+
+### PUB05. Knowledge at Wharton (2017-07-26)
+
+[Leveraging Smart Data for Business Success](https://knowledge.wharton.upenn.edu/article/leveraging-smart-data-business-success/)
+
+**Setting:** Sponsored university white paper. **Passage:** Opening discussion of health outcomes; Extracting Smart Data.
+
+> “we can prevent you from getting sick”
+
+A faculty quotation moves from prediction to preventing sickness and lowering costs. The same article warns against chance patterns, narrow data sources, and poor governance.
+
+**Assessment:** A prediction-based preventive intervention needs evidence of effective action and affected people’s outcomes.
+
+**Context:** Explicitly sponsored by analytics provider WNS Global Services.
+
+### PUB06. Knowledge at Wharton (2018-02-12)
+
+[Why Customer Retention Lies at the Heart of Corporate Valuation](https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/game-changing-method-valuing-companies/)
+
+**Setting:** University podcast transcript. **Passage:** Opening and Blue Apron exchange.
+
+Customer-based valuation is promoted using examples of financial weakness. Customer acquisition spending and retention receive substantive discussion.
+
+**Assessment:** Selected successful diagnoses leave overall forecast calibration and performance across unsuccessful cases unresolved.
+
+**Context:** Research funding by Wharton’s Baker Retailing Center is disclosed.
+
+### PUB07. The Philadelphia Inquirer (2018-03-26)
+
+[Nike sees a star in Zodiac, Wharton prof’s shopping predictor](https://www.inquirer.com/philly/blogs/inq-phillydeals/nike-buys-zodiac-wharton-profs-shopping-predictor-20180326.html)
+
+**Setting:** Newspaper column. **Passage:** Headline and acquisition account.
+
+The acquisition receives favorable coverage identifying a university-linked forecasting company. The body calls outputs estimates and reports that the purchase price was undisclosed.
+
+**Assessment:** Headline enthusiasm is the outlet’s wording; transaction reporting supplies no independent forecast evaluation.
+
+**Context:** Discloses an investor’s role as chair of the publisher’s board; cites Technical.ly.
+
+### PUB08. Technical.ly (2018-03-26)
+
+[Swoosh: First Round–backed data analytics firm gets bought by Nike](https://technical.ly/startups/zodiac-analytics-acquired-by-nike/)
+
+**Setting:** Technology news report. **Passage:** Acquisition account and investor comments.
+
+Coverage links university research, customer forecasts, Nike’s commitment, and investor enthusiasm. The acquisition is documented; customer-level forecast errors are not reported.
+
+**Assessment:** Technical.ly is cited by the Inquirer. The two articles do not supply two independent model validations.
+
+**Context:** Founder interview and investor endorsement; private deal value not reported.
+
+### PUB09. Knowledge at Wharton (2018-06-22)
+
+[How Will Targeted Ads Fare in an Era of Data Protection?](https://knowledge.wharton.upenn.edu/article/will-targeted-ads-fare-era-data-protection/)
+
+**Setting:** University news feature. **Passage:** Opening GDPR discussion and personality-prediction discussion.
+
+Faculty remarks connect data access, predictive targeting, and claimed societal benefits. The article also discusses privacy and limits on advertising effectiveness.
+
+**Assessment:** Accuracy, persuasion, and welfare require different evidence. Preserve each speaker’s claim and the article’s opposing views.
+
+**Context:** Historical policy commentary; no statement of current legal obligations.
+
+### PUB10. American Statistical Association (2018-07-12)
+
+[Statistics Sends Strong Signal to Market: Sales Stability Creates Long-Run Success, Not Just Sales](https://www.amstat.org/asa/files/pdfs/pressreleases/JSM2018-McCarthy-StockPrice.pdf)
+
+**Setting:** Professional association press release. **Passage:** p. 1 opening; p. 2 disclosure limitation.
+
+> “Their model had been validated in the real world.”
+
+A subsequent Wayfair share-price decline is presented as validating a valuation model. The release identifies incomplete voluntary customer disclosure.
+
+**Assessment:** A selected price movement cannot establish calibration across firms, dates, and competing valuation methods.
+
+**Context:** Commercialization through Theta Equity Partners is disclosed.
+
+### PUB11. Columbia Business School (2018-07-31)
+
+[Columbia Business School Researchers Argue Future of Big Data Lies in Its Ability to Assess Consumers’ Mindset in Real Time](https://business.columbia.edu/press-release/cbs-press-releases/columbia-business-school-researchers-argue-future-big-data-lies)
+
+**Setting:** University press release. **Passage:** Big Data as a Window into Consumer Psychology.
+
+Digital traces are linked to psychological prediction and possible improvements in consumer decisions. The release explicitly acknowledges privacy and ethical challenges; its long-term vision is prospective.
+
+**Assessment:** A useful psychological proxy does not by itself establish informed consent or customer benefit.
+
+**Context:** Institutional publicity for a discussion paper; one participant is outside marketing.
+
+### PUB12. The Wharton School (2019-06-18)
+
+[What this Wharton Professor Wants Students to Know About Customer Centricity](https://statistics.wharton.upenn.edu/story/what-this-wharton-professor-wants-students-to-know-about-customer-centricity/)
+
+**Setting:** University interview. **Passage:** As an entrepreneur, do you bring in your own experience to class?.
+
+> “It was a great validation of my models”
+
+Client applications are described as validating models, followed by the Nike sale. The validation statement concerns clients across industries, not a controlled Nike strategic comparison.
+
+**Assessment:** Implementation, commercial adoption, and independent predictive validation are distinct observations.
+
+**Context:** Interview explicitly discusses Zodiac and Theta ventures.
+
+### PUB13. RETHINK Retail (2019-07-22)
+
+[Wharton Professor & Co-founder of Theta Equity Partners, Peter Fader](https://rethink.industries/podcast/wharton-professor-cofounder-theta-equity-partners-peter-fader/)
+
+**Setting:** Trade podcast transcript. **Passage:** Transcript: founding Zodiac and discussion of Nike.
+
+> “in some cases it was truly transformative”
+
+Commercial customer valuation is described as actionable and sometimes transformative. The faculty speaker criticizes much academic work as impractical.
+
+**Assessment:** The host’s expansive introduction and the guest’s claims have different authorship; neither establishes Nike’s later strategic return.
+
+**Context:** Interview identifies founder and company roles.
+
+### PUB14. DM Magazine (2023-08-23)
+
+[Customer Valuation: An Interview with Peter Fader, Professor of Marketing, the Wharton School of the University of Pennsylvania](https://dmn.ca/customer-valuation-an-interview-with-peter-fader-professor-of-marketing-the-wharton-school-of-the-university-of-pennsylvania/)
+
+**Setting:** Trade-press interview. **Passage:** Exchange beginning with the question about Zodiac and Nike.
+
+> “what an incredible testimonial that was”
+
+Nike’s purchase and approach are praised as commercial endorsement. The interview explicitly declines to attribute Nike’s performance to Zodiac.
+
+**Assessment:** The strategic endorsement is open to scrutiny without turning its express causal reservation into a causal claim.
+
+**Context:** Interview discusses the speaker’s Zodiac and Theta ventures.
+
+### PUB15. Wharton Executive Education (2026-07)
+
+[Five Things About AI Every Marketer Needs to Know](https://executiveeducation.wharton.upenn.edu/thought-leadership/wharton-at-work/2026/07/five-things-about-ai/)
+
+**Setting:** Executive-education article. **Passage:** Efficiency Is the Easy Story; AI Rewards the People with Taste.
+
+> “you can drive revenue as high as you want”
+
+A faculty quotation depicts revenue expansion as unbounded relative to cost reduction. The article emphasizes good judgment and thoughtful organizational adoption.
+
+**Assessment:** Absence of an accounting ceiling supplies no evidence of feasible demand, positive net return, or permissible growth.
+
+**Context:** Links a program taught by the quoted faculty.
+
+### PUB16. Kellogg Insight (2018-04-03)
+
+[Take 5: A Guide to Getting Started and Succeeding with Data Analytics](https://insight.kellogg.northwestern.edu/article/take-5-a-guide-to-getting-started-and-succeeding-with-data-analytics)
+
+**Setting:** University explanatory feature. **Passage:** Leaders Need to Understand Analytics, Too.
+
+Managers are urged to question complex analytical outputs using business knowledge. The article supports analytical capability while warning against deference.
+
+**Assessment:** An explicit counterexample to a claim that marketing academics uniformly promote complexity without scrutiny.
+
+### PUB17. Wharton AI & Analytics Initiative (n.d.)
+
+[When More Data Isn’t Better: Rethinking Granularity in Marketing Analytics](https://ai-analytics.wharton.upenn.edu/news/when-more-data-isnt-better-rethinking-granularity-in-marketing-analytics/)
+
+**Setting:** University research summary. **Passage:** Most Granular Isn’t Always Best; Try It Yourself.
+
+The summary advises choosing granularity using performance beyond the fitting sample. It reports a particular juice-sales application and proposes a computational method.
+
+**Assessment:** An explicit counterexample to a universal equation of more detail with better analytics. Publication date unverified.
+
+### PUB18. Harvard Business Review (2021-08-24)
+
+[What We Still Need to Learn about AI in Marketing — and Beyond](https://hbr.org/podcast/2021/08/what-we-still-need-to-learn-about-ai-in-marketing-and-beyond)
+
+Business podcast. AI benefits depend on decision design. Counterpoint.
+
+## Public Authority and Reasons Owed to Customers
+
+A technically accurate financial calculation may still recommend an objectionable practice. A customer’s low predicted contribution leaves that person’s reasons for adequate service, intelligible terms, and meaningful choice intact. The decision must address those reasons and the burdens of feasible alternatives (Scanlon, 1998, chapter 5). Statistical performance bears on the reliability of a premise; it supplies no complete moral justification for the objective.
+
+The [25-minute exercise](../../07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md) asks students to reconstruct a public argument, identify its strongest defensible version, and specify the evidence required by its recommendation. M7 §7.1.3 and M9 §§9.67.8–9.67.9 connect the exercise to forecast validation, induction, and the cost of rigor.
+
+## Source Preservation
+
+Source originals, when retrieved successfully, remain in the Dropbox reading library and are excluded from GitHub. The public register retains URLs, locators, short excerpts, annotations, retrieval status, and hashes. PUB12 refers to the same source as N02 in `catalog.json`; the two catalog counts are not unique-source totals. Source text and third-party media are not reproduced in the public library.
+
+---
+
+## Source: 01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_SEARCH.md
+
+# Public Analytics Claims: Search and Retrieval
+
+Checked December 2, 2026.
+
+## Scope and Selection
+
+The search centered on English-language public discussion of customer analytics by marketing academics, university publicity, and coverage of Nike’s Zodiac acquisition. The retained collection spans 2014–2026. Search engines also returned older and unrelated items; the date range describes the selected sources. Direct source pages and published transcripts supplied the substantive reading. Videos and audio were not watched or transcribed.
+
+Sources were retained when they supplied an attributable prediction, validation claim, strategic recommendation, welfare argument, or explicit challenge to excessive analytical confidence. The selection includes institutional publicity, company releases, independent reporting, sponsored material, and counterexamples. It is a purposive collection with uneven institutional coverage. Search ranking, English-language scope, transcript availability, and the Nike starting point shape inclusion. No counts represent the prevalence of hype, misconduct, or a school’s position.
+
+The unit is a source record. A panel can contain several speakers. The source register records the academic participants without assigning every statement to them. Affiliation is recorded as presented in the source; it is not a claim about current appointments. Matz’s contribution is marked as management rather than marketing.
+
+## Search Queries
+
+- `site.knowledge.wharton.upenn.edu Nike Zodiac analytics Fader customer centric predictive`
+- `site.wharton.upenn.edu Nike Zodiac data analytics Fader acquisition predict customers`
+- `marketing professor Nike failure predictive analytics Zodiac direct consumer`
+- `site.knowledge.wharton.upenn.edu marketing analytics Bradlow predict "AI" customers`
+- `site.knowledge.wharton.upenn.edu "predictive analytics" marketing "Fader"`
+- `marketing professor "analytics" "Forbes" predicts customers`
+- `site.kellogg.northwestern.edu insight analytics marketing predict customers big data`
+- `"marketing professor" "predictive analytics" interview news -site:linkedin.com -site:instagram.com`
+- `"marketing professor" "big data" "Forbes"`
+- `site.gsb.columbia.edu insights "Oded Netzer" "data"`
+- `site.chicagobooth.edu review "analytics" "marketing" "Misra"`
+- `"Eric Bradlow" "CNBC" analytics`
+- `"Peter Fader" "Nike" "Fortune"`
+- `"marketing professor" "predict" "customers" "news" analytics`
+- `"marketing professor" "big data" "Financial Times"`
+- `site.reuters.com "marketing professor" "data"`
+- `site.nytimes.com "Peter Fader" customers`
+- `site.forbes.com "Eric Bradlow" analytics`
+- `site.insight.kellogg.northwestern.edu "predict" "analytics"`
+- `site.library.hbs.edu "analytics" "Ascarza"`
+- `site.technical.ly "Zodiac" "Nike"`
+- `site.rethink.industries "Fader" "Nike"`
+- `site.forbes.com "marketing professor" "predictive"`
+
+## Followed Links and Additional Reading
+
+The Inquirer’s citation led to Technical.ly; its historical route was inaccessible, while the current article route opened. The source register also includes the Forbes Insights report, the Zodiac launch release, a trade interview, the ASA release, and relevant faculty interviews discovered through searches and citation follow-up. Nike’s six existing primary records in `catalog.json` supply the acquisition and outcome chronology. Their role is separate from the publicity collection.
+
+## Access and Exclusions
+
+- Eighteen source texts were inspected through the web tool. Fifteen new originals were downloaded and checked for the relevant text; one existing local original was reused. Two direct downloads failed, although the web tool supplied their substantive text: PUB02 (PRWeb) and PUB11 (Columbia). Their register entries have no local path.
+- The Forbes Business Council article *Evolving Your Marketing Organization To Apply Data And Insights With Impact* (April 22, 2022) appeared in search, but its full page could not be inspected. It is excluded from the assessed collection. Its contributor’s association with a professor would require separate attribution.
+- A TIME search result about consumer data returned a page whose body concerned a different sponsored product. It is excluded because the retrieved content did not verify the search description.
+- Searches aimed at Reuters, The New York Times, CNBC, Fortune, and the Financial Times did not yield additional relevant full articles that were verified for this collection. This is an access and search limitation, not evidence that no relevant coverage exists.
+- Speaker-agency advertisements, general faculty profiles, unrelated course advertisements, unreviewed podcast descriptions, and litigation allegations were not used as proof of faculty overstatement.
+- PUB17 has no verified publication date; citations use n.d. A search engine’s relative date is insufficient for dating the article.
+
+## Attribution and Verification
+
+The [source register](PUBLIC_ANALYTICS_CLAIMS.json) retains a source URL, passage locator, date where verified, communication channel, speaker context, claim, qualification, and interpretive assessment. Short excerpts were checked against the original text. Local records include byte counts and SHA-256 hashes. PUB12 duplicates N02 in the core reading catalog and reuses that file. The public guide does not republish source originals.
+
+The assessment distinguishes a source’s actual claim from a broader inference a reader might draw. In particular, PUB14’s causal reservation accompanies its favorable Nike endorsement. Nike’s reversal does not establish that Zodiac caused the setback, that all its forecasts failed, or that consumers experienced a measured injury. Institutional or commercial affiliation identifies an incentive to examine; it does not establish dishonesty.
+
+---
+
+## Source: 07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md
+
+# Assess a Public Promise about Analytics
+
+By Nathan Yang
+
+A marketing director is considering a large change in distribution after reading an enthusiastic article about customer analytics. Recommend the next action and write a public statement that accurately supports it.
+
+## Evidence Packet
+
+Use the [public-claims guide](../../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md), its [source register](../../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.json), and the [Nike chronology](../../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md). Select one packet:
+
+- **Commercial validation:** PUB02, PUB12, and PUB14, alongside Nike’s acquisition and later management disclosures.
+- **Prediction and prescription:** PUB03 and PUB05, alongside the channel diagram in M7 §7.1.2.
+- **Financial value and human reasons:** PUB01 and PUB09, alongside M9 §9.67.9.
+
+For each packet, also read PUB16 or PUB17 as a challenge to a sweeping criticism of analytics. Follow the original links to check the relevant passages and their qualifications.
+
+## Work within 25 Minutes
+
+| Minutes | Task | Required Judgment |
+| --- | --- | --- |
+| 0–3 | Write the decision and initial recommendation | Distinguish a pilot, records request, full deployment, and public reassurance |
+| 3–8 | Reconstruct the public argument | Identify the speaker, date, premise, conclusion, and strongest qualification |
+| 8–15 | Develop the strongest objection | Name the missing empirical comparison and the affected person’s reason |
+| 15–21 | Defend and challenge both positions | Give evidence that would change the recommendation and a counterexample to your criticism |
+| 21–25 | Revise the recommendation | Write a supported public claim and a conditional ought conclusion |
+
+## Argument Record
+
+1. **Source:** Record the original URL, date, relevant paragraph or page, and speaker. Separate a headline from an interview answer.
+2. **Claim:** Specify whether it concerns predictive performance, the effect of an action, financial return, or permissible conduct.
+3. **Support:** Identify the actual comparison. An acquisition, testimonial, and selected success each establish a different observation.
+4. **Missing premise:** State exactly what else must hold for the recommendation to follow. Explain how the strategy might change the conditions behind the forecast.
+5. **Affected person:** Identify a possible burden involving access, service, information, or choice. Specify what evidence would establish that burden. A decline in corporate revenue alone supplies none of these measurements.
+6. **Strongest reply:** Preserve the source’s qualifications and identify a useful role for the analytical method.
+7. **Conclusion:** Specify the warranted action, the condition supporting it, and the observation that would prompt revision.
+
+## Worked Argument
+
+**Decision.** A brand is considering redirecting sales from retailers to its own channels.
+
+**Empirical premise.** Suppose a transaction model accurately predicts repeat purchases under the existing channel arrangement. This is an illustrative premise, not a verified finding about Zodiac’s internal performance.
+
+**Missing comparison.** The proposed change may alter product discovery, service, and substitution. The decision needs evidence about total purchases and customer experience under that change. Forecast accuracy under the previous arrangement leaves this comparison unresolved.
+
+**Moral premise.** A person’s predicted financial contribution supplies no sufficient reason to disregard a serious loss of access or service. The proposed rule must address that person’s complaint and the burdens of feasible alternatives (Scanlon, 1998, chapter 5).
+
+**Conditional conclusion.** A limited, reversible pilot with customer feedback may be justified while broad deployment remains premature. The appropriate scale depends on the stakes, available evidence, and reversibility. A claim that the technology caused Nike’s reversal would require its own causal evidence.
+
+**Counterexample.** A well-designed evaluation could establish that a particular change improves access and firm performance. The criticism would then need to address a remaining premise, rather than treating analytical success as inherently suspect.
+
+## Related Arguments
+
+[M7 §7.1.3](../../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md#713-public-endorsement-and-the-validation-question) addresses evaluation. [M9 §§9.67.8–9.67.9](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9678-public-promises-and-the-authority-of-analytics) addresses public authority and personal reasons. [Constructing the Cost of Rigor](COST_OF_RIGOR.md) examines how evidentiary rules allocate burdens.
 
 ---
 

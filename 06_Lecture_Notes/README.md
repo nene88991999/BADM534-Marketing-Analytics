@@ -89,3 +89,7 @@ M7 §7.1.2 and M9 §9.67.7 connect Nike’s channel reversal to the chicken anal
 ## Conceptual Engineering and Evidentiary Burdens
 
 M9 §§9.56.2–9.56.4 develops concept creation through the proposed cost of rigor. It connects the hierarchical update in M4, synthetic detection comparisons in M6, and reasonable rejection. An editable TikZ diagram compares institutional rules; the [worksheet](../07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md) asks students to define, apply, and challenge the concept.
+
+## Public Analytics Claims
+
+M7 §7.1.3 and M9 §§9.67.8–9.67.9 connect public endorsements to Nike’s strategic reversal. The [source comparison](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md) retains attribution, qualifications, and counterexamples. A shared TikZ diagram separates forecast performance, strategic benefit, and permissible action.

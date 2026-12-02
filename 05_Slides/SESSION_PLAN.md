@@ -167,3 +167,7 @@ Sessions 11 and 14 use the Nike comparison within their existing application and
 ## Concept Development and the Cost of Rigor
 
 Session 14 introduces concept creation and the cost of rigor on slides 16–17. Students can use the linked concept-development worksheet within the existing midpoint activity, defining a requirement, response, affected person, alternative, and counterexample. The methodological comparisons remain in M4 and M6; the activity adds no meeting or assessment requirement.
+
+## Public Claims and the Nike Comparison
+
+Session 14 uses slides 32 and 34 for public endorsement, strategic evidence, and moral justification. The [source-based exercise](../07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md) can occupy the existing activity on slides 22–26, minutes 75–100. The session remains 45 slides and 170 minutes.

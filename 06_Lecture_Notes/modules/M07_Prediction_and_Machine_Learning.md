@@ -34,6 +34,12 @@ A more detailed customer model helps the strategic decision when it supplies evi
 
 A disciplined review asks which purchases depend on the existing marketplace, which assumptions the proposed action changes, and what evidence would alter the recommendation. The comparison must include effects across the brand’s channels and the cost of maintaining demand. A forecast of purchases under the current arrangement supplies one input to that decision. Its strategic use depends on the additional relationships that the decision changes.
 
+### 7.1.3 Public Endorsement and the Validation Question
+
+\noindent A public endorsement of a forecasting service can concern several different achievements: fitting customer behavior, finding paying clients, selling the business, or improving a client’s decisions. Each achievement requires its own evidence. The [public-claims collection](../../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md) distinguishes these statements and preserves their speakers’ qualifications. An acquisition establishes a buyer’s commitment. Independent forecast evaluation additionally requires a target, benchmark, horizon, eligible population, and performance on information excluded from model development.
+
+Before using a prediction to recommend a channel change, ask which observations distinguish incremental demand from purchases redirected from existing channels. Define success before looking at the result, retain unsuccessful deployments, and examine whether the strategy changes the conditions represented by the training data. A sophisticated method leaves this comparison necessary. Public confidence that exceeds the available comparison creates a reason to investigate the recommendation and its consequences for customers. The philosophical assessment in M9 §§9.67.8–9.67.9 separates statistical performance, strategic evidence, and moral justification.
+
 ## 7.2 Baselines, Loss Functions, and Regularization
 
 A baseline should be operationally meaningful. For sales forecasting, compare with the previous period, the same period last year, or a simple customer-history average when those quantities are available. For classification, compare with a constant probability and a transparent logistic regression. A complex model's incremental value is easier to assess when these comparisons are reported on the same test observations.

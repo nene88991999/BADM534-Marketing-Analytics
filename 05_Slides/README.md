@@ -69,3 +69,7 @@ Sessions 11 and 14 apply the induction comparison to Nike’s channel strategy, 
 ## Conceptual Engineering
 
 Session 14 uses slides 16–17 to develop the cost of rigor through concept creation and a comparison of institutional rules. The midpoint worksheet offers this as an alternative focus within the existing 25 minutes. All 15 meetings retain 45 slides and 170 minutes.
+
+## Public Promises about Analytics
+
+Session 14 connects public endorsements to Nike’s reassessment on slide 32 and separates the required empirical and moral comparisons on slide 34. The [public-claims exercise](../07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md) is an alternative within the existing 25-minute midpoint period.

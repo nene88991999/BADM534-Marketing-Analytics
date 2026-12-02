@@ -51,3 +51,7 @@ The synthesis applies these sources to the course cases. The philosophical readi
 ## Conceptual Engineering
 
 [Conceptual Engineering and the Cost of Rigor](CONCEPTUAL_ENGINEERING.md) connects a lecture and article on the functions of concepts to inductive risk, statistical decision theory, and reasonable rejection. Students develop a definition, compare feasible institutional rules, and test the concept against a counterexample.
+
+## Public Claims about Analytics
+
+[Public Promises about Analytics and Nike’s Reversal](PUBLIC_ANALYTICS_CLAIMS.md) compares 18 public sources, with a separate [register](PUBLIC_ANALYTICS_CLAIMS.json) and [search record](PUBLIC_ANALYTICS_SEARCH.md). This purposive collection distinguishes faculty statements, university publicity, independent reporting, and commercial promotion. It retains qualifications and counterexamples; its counts do not measure the prevalence of overstatement. PUB12 duplicates core-catalog N02.

@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[box,text width=3.7cm,minimum height=3.2cm] (forecast) at (1.8,0) {\textbf{Forecast Performance}\\[6pt]Defined target\\Independent benchmark\\Population and horizon};
+\node[box,text width=3.7cm,minimum height=3.2cm] (strategy) at (6.4,0) {\textbf{Strategic Benefit}\\[6pt]Demand after the change\\Channel substitution\\Changed conditions};
+\node[box,text width=3.7cm,minimum height=3.2cm] (moral) at (11,0) {\textbf{Permissible Action}\\[6pt]Affected people’s reasons\\Personal burdens\\Feasible alternatives};
+\draw[edge] (forecast) -- (strategy);
+\draw[edge] (strategy) -- (moral);
+\node[orangebox,text width=12.1cm,minimum height=1.2cm] at (6.4,2.8) {\textbf{Commercial Adoption and Public Prestige}\\Can increase confidence while leaving each comparison unresolved.};
+\node[text width=12.4cm,align=center,font=\small] at (6.4,-2.7) {Each arrow requires a further argument.\\A favorable result at one stage leaves the next question open.};
+\end{tikzpicture}
