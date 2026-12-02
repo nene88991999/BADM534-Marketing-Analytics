@@ -361,6 +361,8 @@ Source: (Jasin et al., 2026). https://papers.ssrn.com/sol3/papers.cfm?abstract_i
 
 ## Slide 31: Controls Change the Income Comparison
 
+Windows-use indices: media and information (MCI); content creation and computation (CCI).
+
 The CCI income association changes sign after adjustment.
 
 **Figure description:** MCI income coefficients decline from 0.05521 to 0.00209 and 0.00132; CCI changes from 0.04856 to -0.01821 and -0.01750 after controls and state effects.
@@ -491,6 +493,8 @@ A useful challenge explains how the alternative changes the recommendation. Repe
 Source: Marketing Analytics Lecture Notes. [M3 lecture notes](../06_Lecture_Notes/modules/M03_Regression.md)
 
 ## Slide 43: The Same Average Can Conceal Unequal Burdens
+
+Household electricity: a common average price increase can conceal different allocations across residents.
 
 Synthetic monthly allocations. The same average leaves household burdens unresolved.
 

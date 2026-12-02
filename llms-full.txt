@@ -851,7 +851,9 @@ Generated from course.json and the source files identified below. This file cont
     "scheduled_session_artwork_count": 30,
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
-    "artwork_updated_on": "2026-11-30"
+    "artwork_updated_on": "2026-11-30",
+    "revision": "2026-12-02-slide-context-cues",
+    "context_subtitles": 66
   },
   "term": "Spring 2027",
   "instructor_email": "ncyang@illinois.edu",
@@ -4016,6 +4018,8 @@ Slides 22–26 support the midpoint activity at minutes 75–100. Students ident
 
 The [course map](../COURSE_MAP.md#worked-examples-and-practice) links recurring cases to their data, complete Python, and extended practice. Each Markdown companion preserves projected text, equations, tables, figure descriptions, substantive presenter notes, and source references.
 
+Brief subtitles identify the setting at selected case transitions. The induction example identifies the daily feeding and eventual killing of the chicken in *On Induction* (Russell, 1912, chapter VI). Recurring electricity, pricing, and virtual-customer examples retain their setting when they return in another meeting. These cues also appear in the Markdown companions.
+
 ## Figures, Artwork, and Editing
 
 The decks follow the 16:9 parchment Beamer template and Illinois palette. Thirty-one conceptual TikZ figures supplement the analytical figures shared with the lecture notes. Thirty-seven distinct Chinese ink-and-color illustrations provide two scenes per scheduled meeting and seven additional images for the tobacco, Grubhub, and utility-call cases. Each painting has a projected title and concise conceptual caption. Subjects include linked threads for paired observations, overlapping washes for common support, a missing keystone for an unresolved premise, and a folded receipt for price disclosure. [Art direction](ART_DIRECTION.md) records the brushwork and composition conventions; [provenance and prompts](assets/PROVENANCE.md) identify the generated artwork. Quantitative comparisons remain in editable analytical figures.
@@ -4073,6 +4077,8 @@ The released Spring 2027 plan has 15 meetings of 170 minutes. Each deck contains
 Use projected slides for concepts, mechanisms, comparisons, and interpretation. Link complete calculations and runnable Python in the notes and example folders. Every meeting needs a substantive midpoint discussion or activity. The current activities occupy slides 22–26 and minutes 75–100, followed by a ten-minute break. Preserve the 170-minute total and synchronize the source, worksheet, companion, and session plan when changing the sequence.
 
 Begin with the managerial decision, then the information, comparison, method, and consequence. Keep claims consistent across projected text, presenter notes, Markdown companions, code, and the full module notes. Define populations, denominators, units, horizons, and synthetic inputs. Keep consequential assumptions beside the result.
+
+At a change of case or setting, supply enough context to identify the actors, record, or historical episode. Use the optional `context` field for a brief subtitle when the title and projected content leave that setup unclear. Keep the analytical takeaway in the caption and the extended account in presenter notes. Include a short author–year locator for a philosophical or historical example when it helps identify the source. Preserve the same setup when a figure returns in another meeting.
 
 Integrate new ethics and regulation material wherever it affects the methods and cases, as well as in the dedicated consumer-choice session. Verify legal propositions against primary sources and record jurisdiction, scope, status, and effective date. Use `../06_Lecture_Notes/ETHICS_AND_REGULATION.md` for the checked source record. Incorporate the instructor's own ideas without citing, naming, linking, or uploading the underlying papers.
 

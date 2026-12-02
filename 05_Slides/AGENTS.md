@@ -12,6 +12,8 @@ Use projected slides for concepts, mechanisms, comparisons, and interpretation. 
 
 Begin with the managerial decision, then the information, comparison, method, and consequence. Keep claims consistent across projected text, presenter notes, Markdown companions, code, and the full module notes. Define populations, denominators, units, horizons, and synthetic inputs. Keep consequential assumptions beside the result.
 
+At a change of case or setting, supply enough context to identify the actors, record, or historical episode. Use the optional `context` field for a brief subtitle when the title and projected content leave that setup unclear. Keep the analytical takeaway in the caption and the extended account in presenter notes. Include a short author–year locator for a philosophical or historical example when it helps identify the source. Preserve the same setup when a figure returns in another meeting.
+
 Integrate new ethics and regulation material wherever it affects the methods and cases, as well as in the dedicated consumer-choice session. Verify legal propositions against primary sources and record jurisdiction, scope, status, and effective date. Use `../06_Lecture_Notes/ETHICS_AND_REGULATION.md` for the checked source record. Incorporate the instructor's own ideas without citing, naming, linking, or uploading the underlying papers.
 
 ## Format and Artwork

@@ -324,6 +324,8 @@ Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
 ## Slide 28: Access Changes the Evidence Sample
 
+Marketing journal review, 2023–2026: retrieval determines which papers receive a full-text agency assessment.
+
 November 5, 2026 snapshot. Counts refer to DOI records and retrieved versions.
 
 **Figure description:** The 886-record census becomes 824 eligible records, 103 retrieved versions, and 48 papers coded with potential agency concerns. Access and coding change the denominator.
@@ -351,6 +353,8 @@ Source: (Queen and Zou, 2026). https://zou-group.github.io/llm-claims-shelf-life
 
 ## Slide 30: Follow-up Changes the Denominator
 
+LLM research claims: track when findings cease to hold as evaluated models change (Queen and Zou, 2026).
+
 All fifty claims contribute follow-up; 28 remain right-censored.
 
 **Figure description:** Kaplan-Meier point estimates give 4.0%, 16.0%, and 38.9% expired at six, twelve, and twenty-four months. Published estimated dates are treated as fixed.
@@ -372,6 +376,8 @@ Pageviews measure attention to selected pages. They do not directly measure paid
 Source: M2, Section 2.17, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
 ## Slide 32: Title Changes and Apparent Declines
+
+Generative-AI products: Wikipedia pageviews can move between titles when a product is renamed.
 
 The supplied public pageview capture uses observed title histories.
 
@@ -404,6 +410,8 @@ A technically correct chart can still communicate a stronger claim than the evid
 Source: ETHICS_AND_REGULATION.md, M2-M3.
 
 ## Slide 35: Digital Usage Across Illinois
+
+Windows-use indices: media and information (MCI); content creation and computation (CCI).
 
 1,253 Illinois areas. Each index uses its own mean and standard deviation.
 
@@ -487,6 +495,8 @@ Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Note
 
 ## Slide 43: An Unchanged Price Can Accompany a Higher Bill
 
+Household electricity: price per MWh and the monthly bill measure different objects.
+
 Synthetic monthly comparison: 1,000 accounts, matched revenue, sales, and account-months.
 
 **Figure description:** Realized price times average usage equals the average bill. The unit price stays at USD 100 per MWh while usage rises from 1.0 to 1.1 MWh per account-month; the bill rises from USD 100 to USD 110.
@@ -498,6 +508,8 @@ Ask for a prediction before revealing the product. Changing price to 125 and usa
 Source: M2 §2.29. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md; ../08_Wiki/pilot/LESSON.md
 
 ## Slide 44: The Same Public File Can Support Opposite Worlds
+
+Household electricity: two synthetic populations release identical records for half their households.
 
 Synthetic: 400 households per world; monthly effects in USD.
 

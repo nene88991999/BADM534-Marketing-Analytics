@@ -34,6 +34,8 @@ Slides 22–26 support the midpoint activity at minutes 75–100. Students ident
 
 The [course map](../COURSE_MAP.md#worked-examples-and-practice) links recurring cases to their data, complete Python, and extended practice. Each Markdown companion preserves projected text, equations, tables, figure descriptions, substantive presenter notes, and source references.
 
+Brief subtitles identify the setting at selected case transitions. The induction example identifies the daily feeding and eventual killing of the chicken in *On Induction* (Russell, 1912, chapter VI). Recurring electricity, pricing, and virtual-customer examples retain their setting when they return in another meeting. These cues also appear in the Markdown companions.
+
 ## Figures, Artwork, and Editing
 
 The decks follow the 16:9 parchment Beamer template and Illinois palette. Thirty-one conceptual TikZ figures supplement the analytical figures shared with the lecture notes. Thirty-seven distinct Chinese ink-and-color illustrations provide two scenes per scheduled meeting and seven additional images for the tobacco, Grubhub, and utility-call cases. Each painting has a projected title and concise conceptual caption. Subjects include linked threads for paired observations, overlapping washes for common support, a missing keystone for an unresolved premise, and a folded receipt for price disclosure. [Art direction](ART_DIRECTION.md) records the brushwork and composition conventions; [provenance and prompts](assets/PROVENANCE.md) identify the generated artwork. Quantitative comparisons remain in editable analytical figures.

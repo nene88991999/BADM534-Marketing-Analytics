@@ -111,6 +111,8 @@ Source: M6, Section 6.16, Marketing Analytics Lecture Notes. ../06_Lecture_Notes
 
 ## Slide 8: Fewer Mentions Can Leave Incidence Unchanged
 
+Wendy’s digital-menu clarification, February 2024: compare pricing-language mentions in earnings calls.
+
 Observed calls around February 27, 2024; same comparison firms in both windows.
 
 **Figure description:** In 90-day windows excluding the event day, the same 27 comparison firms have 27 calls each side. Occurrences fall from five to two, while two positive calls each side imply 7.41%.
@@ -251,6 +253,8 @@ Each sample has 2,400 customers. RMSE equally weights the 29 doses from 6 to 34,
 Source: ../03_Data_and_Code/Dose_Response/README.md; ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
 ## Slide 20: Exposure Can Precede an Opening
+
+Data-center projects: utilities may commit to infrastructure before a facility begins operating.
 
 Opening status alone can misclassify exposure to infrastructure costs.
 
@@ -404,6 +408,8 @@ Source: ../01_Resources/44_Bad_Controls_and_Project_Exposure/README.md
 
 ## Slide 34: Opening Can Follow Economic Exposure
 
+Phantom data centers: a synthetic comparison includes completed, cancelled, and unexposed projects.
+
 The baseline and donor population change the comparison.
 
 **Figure description:** Four synthetic utility price histories yield comparisons of 10, 7, and 4 dollars per MWh under different baselines and donors.
@@ -468,6 +474,8 @@ Three cohorts have 25 markets each and four periods. Early adopts in period 1, L
 Source: M6 §§6.52–6.55. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
 ## Slide 40: Sparse Comparisons Leave More Harm Undetected
+
+Synthetic staggered adoption: reduce the number of never-treated markets while holding the harmful effect fixed.
 
 Synthetic USD 6 effect: power falls from 70.5% to 30.3% when credible comparison markets fall from 25 to 5.
 

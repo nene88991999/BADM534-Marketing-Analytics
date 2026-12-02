@@ -242,6 +242,8 @@ Source: M7, Section 7.12.1, Marketing Analytics Lecture Notes. ../06_Lecture_Not
 
 ## Slide 20: Does a Remembered Goal Affect the Choice?
 
+Virtual-customer tests: change fictional ownership, memory, ability, or goals while preserving the comparison task.
+
 Recorded forced-choice differences: eight matched pairs, except seven for 7B memory.
 
 **Figure description:** Four component contrasts compare cancellation after changing ownership, store choice after changing memory, software choice after changing ability, and cancellation after removing a goal. Colors and marker shapes distinguish three pinned local models. The 7B memory comparison has seven valid pairs because one label score ties.
@@ -357,6 +359,8 @@ A nominal control that does not affect the recommendation can leave the customer
 Source: ETHICS_AND_REGULATION.md, M7.
 
 ## Slide 31: A Copied Record Can Behave Differently
+
+Virtual-customer tests: transfer an external record, then compare behavior after copying, rewording, or changing models.
 
 Copying bytes, reconstructing meaning, and changing models are separate comparisons.
 
@@ -491,6 +495,8 @@ Questions, defaults, or retention prompts can precede a fixed target decision. T
 Source: M8, Section 8.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md
 
 ## Slide 44: Same Renewal, Different Customer Intent
+
+Subscription renewal: both synthetic populations renew at the same rate, but unwanted renewals differ.
 
 Synthetic populations: 1,000 customers each, one renewal month.
 

@@ -202,7 +202,8 @@
         ],
         "caption": "Published benchmark: 14,400 assigned runs per workflow; 40 tasks, six models.",
         "notes": "The method, sample, target quantities, and inference convention are supplied before coding. A loud failure means failed execution or incomplete requested output. A silent failure returns complete output with an incorrect scored value. Self-repair permits three revisions after execution or completeness feedback. The agent also receives an independent-check instruction, so the comparison changes several workflow components together. The authors collected these model results; the course program reconstructs aggregates from their release.",
-        "source": "(Galiani et al., 2026). ../01_Resources/40_Econometric_Coding_Workflows/README.md"
+        "source": "(Galiani et al., 2026). ../01_Resources/40_Econometric_Coding_Workflows/README.md",
+        "context": "AI-generated statistical code: compare completion and numerical correctness across published benchmark workflows."
       },
       {
         "kind": "figure",
@@ -370,7 +371,8 @@
         "caption": "Synthetic ratings stay fixed. Additional identical rows change representation.",
         "description": "The dashed blue equal-persona mean stays at 3.975. The orange equal-row mean rises from 3.975 to 4.158333 as p01 supplies one to five identical responses. Persona p01 has rating 4.25 and p02 has rating 3.70; p02 supplies one response throughout.",
         "notes": "A product manager must specify which unit receives equal weight. With two p01 responses and one p02 response, weighting rows equally gives 4.066667, while weighting personas equally gives 3.975. The synthetic ratings come from invented responses and fixed similarities, so repeating a row changes representation without changing either preference. Reproduce the comparison with reproduce_recommendation.py in the Reproducible Recommendations folder.",
-        "source": "M1, Section 1.15. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md"
+        "source": "M1, Section 1.15. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md",
+        "context": "Synthetic product ratings: two virtual personas contribute different numbers of otherwise unchanged responses."
       },
       {
         "kind": "bullets",
@@ -820,7 +822,8 @@
         "caption": "The same 112 positive calls, with two different populations.",
         "description": "The full observed-call rate is 112/2,325 = 4.82%. Restricting the denominator to 445 calls with any core or broad match produces 25.17%.",
         "notes": "Start with the call table and aggregate match occurrences before joining. The conditional rate among retrieved documents overstates the overall language frequency when presented without its selected denominator.",
-        "source": "M2, Section 2.19, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md"
+        "source": "M2, Section 2.19, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md",
+        "context": "Earnings-call text: count calls mentioning pricing language within the full corpus and the retrieved subset."
       },
       {
         "kind": "bullets",
@@ -936,7 +939,8 @@
         "caption": "Geographic application use and individual service outcomes have different observation units.",
         "description": "Consenting Windows devices contribute category minutes to private geographic indices. Direct evidence on customer tasks separately informs service design.",
         "notes": "A retailer deciding between digital and assisted service needs evidence about requested tasks, devices, and outcomes. The source observes consenting consumer Windows devices from October 2022 to March 2023. Browser categories mix many tasks. Public indices do not establish an individual customer’s skill, wishes, or authorization.",
-        "source": "(Pereira et al., 2026); original course calculations. ../01_Resources/38_Digital_Usage_and_Inclusion/README.md"
+        "source": "(Pereira et al., 2026); original course calculations. ../01_Resources/38_Digital_Usage_and_Inclusion/README.md",
+        "context": "Digital service design: geographic indices summarize application use on consenting Windows devices."
       },
       {
         "kind": "bullets",
@@ -956,7 +960,8 @@
         "caption": "Synthetic monthly comparison: 1,000 accounts, matched revenue, sales, and account-months.",
         "description": "Realized price times average usage equals the average bill. The unit price stays at USD 100 per MWh while usage rises from 1.0 to 1.1 MWh per account-month; the bill rises from USD 100 to USD 110.",
         "notes": "Ask for a prediction before revealing the product. Changing price to 125 and usage to 0.8 gives a bill of 100. The accounting identity concerns matched customer classes and periods. Causal attribution needs a counterfactual; household affordability also requires resources and needs.",
-        "source": "M2 §2.29. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md; ../08_Wiki/pilot/LESSON.md"
+        "source": "M2 §2.29. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md; ../08_Wiki/pilot/LESSON.md",
+        "context": "Household electricity: price per MWh and the monthly bill measure different objects."
       },
       {
         "kind": "bullets",
@@ -986,7 +991,8 @@
         "caption": "Synthetic: 400 households per world; monthly effects in USD.",
         "description": "A and B are identical in both releases: 200 households with effects of minus 10. The unreleased 200 have effects of plus 30 in H and minus 10 in L. Full-population means are plus 10 and minus 10.",
         "notes": "In both constructed worlds, all current bills are recorded internally and all other causes of bills are held fixed, so the prior bill equals the current no-project bill. This setup grants identification within each population and isolates which records are released. Weighting can adjust positive inclusion probabilities, but a stratum with zero probability of release contributes no observed outcomes to recover. M2 §2.31 supplies the complete program, positive-inclusion comparisons, and support bounds.",
-        "source": "M2 §§2.30–2.31. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md"
+        "source": "M2 §§2.30–2.31. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md",
+        "context": "Household electricity: two synthetic populations release identical records for half their households."
       },
       {
         "kind": "figure",
@@ -1057,7 +1063,8 @@
         "notes": "The common denominator and car restriction make the comparison explicit. Formatting is preserved and checked. Collection modes could affect rounding, so the pattern is examined with joint matches and provenance. It is not an automatic verdict about a person.",
         "source": "M2 §2.35; M9 §9.84. ../03_Data_and_Code/Research_Integrity/README.md",
         "figure_height": 0.76,
-        "fixed_figure_font": true
+        "fixed_figure_font": true,
+        "context": "Archived car-insurance data: inspect mileage records before accepting a claim about honest reporting."
       },
       {
         "kind": "bullets",
@@ -1533,7 +1540,8 @@
         "caption": "November 5, 2026 snapshot. Counts refer to DOI records and retrieved versions.",
         "description": "The 886-record census becomes 824 eligible records, 103 retrieved versions, and 48 papers coded with potential agency concerns. Access and coding change the denominator.",
         "notes": "The primary mechanism sample includes 47 potential-dual-use reviews and one reported choice concern. Abstract-only papers selected for teaching enter a separate sensitivity sample. Unreviewed papers retain missing codes. The complete coverage calculation appears in M2 Section 2.20.",
-        "source": "../01_Resources/13_Consumer_Agency_and_Recent_Research/README.md"
+        "source": "../01_Resources/13_Consumer_Agency_and_Recent_Research/README.md",
+        "context": "Marketing journal review, 2023–2026: retrieval determines which papers receive a full-text agency assessment."
       },
       {
         "kind": "table",
@@ -1571,7 +1579,8 @@
         "caption": "All fifty claims contribute follow-up; 28 remain right-censored.",
         "description": "Kaplan-Meier point estimates give 4.0%, 16.0%, and 38.9% expired at six, twelve, and twenty-four months. Published estimated dates are treated as fixed.",
         "notes": "The 15.75-month mean conditions on the 22 expired claims. It is not an expected lifetime for all findings. The displayed calculation retains the unexpired claims until the observation endpoint. Interval-based and model-count dates are treated as the authors' point estimates; their uncertainty is not propagated.",
-        "source": "(Queen and Zou, 2026), released fitted dates; original course calculation. ../01_Resources/14_LLM_Evidence_and_Revalidation/README.md"
+        "source": "(Queen and Zou, 2026), released fitted dates; original course calculation. ../01_Resources/14_LLM_Evidence_and_Revalidation/README.md",
+        "context": "LLM research claims: track when findings cease to hold as evaluated models change (Queen and Zou, 2026)."
       },
       {
         "kind": "bullets",
@@ -1591,7 +1600,8 @@
         "caption": "The supplied public pageview capture uses observed title histories.",
         "description": "A single-title view and an alias-aware view differ when the product identity moves across titles. The display retains the distinction between missing coverage and a measured zero.",
         "notes": "The GenAI measurement program validates date and title coverage before calculating a product series. Its saved tables are the values behind the plotted comparison.",
-        "source": "M2, Section 2.17.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md"
+        "source": "M2, Section 2.17.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md",
+        "context": "Generative-AI products: Wikipedia pageviews can move between titles when a product is renamed."
       },
       {
         "kind": "bullets",
@@ -1623,7 +1633,8 @@
         "description": "Two point maps use Census internal points, fixed axes, and identical intervals below -1, between -1 and 1, and above 1. Each index has its own Illinois mean and standard deviation.",
         "notes": "Each point is an area, without a population or device-count weight. Equal standardized thresholds compare relative positions within each index, rather than identical levels in original units. Point density can reflect the density of postal identifiers. A point is neither a boundary polygon nor a device location.",
         "source": "(Pereira et al., 2026); original course calculations. ../01_Resources/38_Digital_Usage_and_Inclusion/README.md",
-        "figure_height": 0.74
+        "figure_height": 0.74,
+        "context": "Windows-use indices: media and information (MCI); content creation and computation (CCI)."
       },
       {
         "kind": "bullets",
@@ -1709,7 +1720,8 @@
         "caption": "Synthetic monthly comparison: 1,000 accounts, matched revenue, sales, and account-months.",
         "description": "Realized price times average usage equals the average bill. The unit price stays at USD 100 per MWh while usage rises from 1.0 to 1.1 MWh per account-month; the bill rises from USD 100 to USD 110.",
         "notes": "Ask for a prediction before revealing the product. Changing price to 125 and usage to 0.8 gives a bill of 100. The accounting identity concerns matched customer classes and periods. Causal attribution needs a counterfactual; household affordability also requires resources and needs.",
-        "source": "M2 §2.29. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md; ../08_Wiki/pilot/LESSON.md"
+        "source": "M2 §2.29. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md; ../08_Wiki/pilot/LESSON.md",
+        "context": "Household electricity: price per MWh and the monthly bill measure different objects."
       },
       {
         "kind": "figure",
@@ -1718,7 +1730,8 @@
         "caption": "Synthetic: 400 households per world; monthly effects in USD.",
         "description": "A and B are identical in both releases: 200 households with effects of minus 10. The unreleased 200 have effects of plus 30 in H and minus 10 in L. Full-population means are plus 10 and minus 10.",
         "notes": "In both constructed worlds, all current bills are recorded internally and all other causes of bills are held fixed, so the prior bill equals the current no-project bill. This setup grants identification within each population and isolates which records are released. Weighting can adjust positive inclusion probabilities, but a stratum with zero probability of release contributes no observed outcomes to recover. M2 §2.31 supplies the complete program, positive-inclusion comparisons, and support bounds.",
-        "source": "M2 §§2.30–2.31. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md"
+        "source": "M2 §§2.30–2.31. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md",
+        "context": "Household electricity: two synthetic populations release identical records for half their households."
       },
       {
         "kind": "bullets",
@@ -2174,7 +2187,8 @@
         "description": "MCI income coefficients decline from 0.05521 to 0.00209 and 0.00132; CCI changes from 0.04856 to -0.01821 and -0.01750 after controls and state effects.",
         "notes": "The slope measures index units per USD 10,000 of area median household income in 2021 dollars. Education is the college-degree share among adults 25 or older, and broadband is a household share. Keeping the records fixed while adding these controls changes the association represented by income. A causal interpretation would require a design that identifies an income intervention.",
         "source": "(Pereira et al., 2026); original course calculations. ../01_Resources/38_Digital_Usage_and_Inclusion/README.md",
-        "figure_height": 0.72
+        "figure_height": 0.72,
+        "context": "Windows-use indices: media and information (MCI); content creation and computation (CCI)."
       },
       {
         "kind": "bullets",
@@ -2325,7 +2339,8 @@
         "caption": "Synthetic monthly allocations. The same average leaves household burdens unresolved.",
         "description": "Uniform and concentrated cost allocations yield the same aggregate price increase. Neither allocation reveals authority to assess or contest the rule.",
         "notes": "Both scenarios add USD 2,000 to bills for 1,000 households using one MWh each. Distributional evidence distinguishes the allocations. Agency evidence concerns access to reasons, review, correction, and remedy. The average price coefficient does not measure those relations. The complete calculation is in M6 §6.33.",
-        "source": "M9 §§9.25–9.26. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+        "source": "M9 §§9.25–9.26. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md",
+        "context": "Household electricity: a common average price increase can conceal different allocations across residents."
       },
       {
         "kind": "bullets",
@@ -2792,7 +2807,8 @@
         "caption": "Invented means. Auxiliary bias includes an overall shift and a price effect.",
         "description": "At low price, primary means rise from 3.1 to 3.9 and auxiliary means from 3.3 to 4.1 when the feature changes from standard to premium. With the feature standard, raising price reduces the primary mean from 3.1 to 2.1 and raises the auxiliary mean from 3.3 to 3.5. Both panels use the same rating scale; navy circles denote primary and orange squares auxiliary means.",
         "notes": "Feature and price are each coded -1 and +1. The imposed primary coefficients are (3, 0.4, -0.5), and auxiliary bias adds 0.8 + 0.6 times price. Both sources preserve the 0.8-point feature contrast, while their price contrasts have opposite signs. No human or model responses were collected. The Gaussian model treats the response as a continuous rating score.",
-        "source": "(Jasin et al., 2026). https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298"
+        "source": "(Jasin et al., 2026). https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298",
+        "context": "Product-rating research: compare a primary source with a cheaper auxiliary source in a synthetic example."
       },
       {
         "kind": "equation",
@@ -2900,7 +2916,8 @@
         "description": "Left: cumulative alternative-minus-baseline purchase changes of +5, −5, −5, and 0 percentage points across four rank cutoffs. Right: gains under value systems (100,2,1,0) and (100,99,98,0).",
         "notes": "Synthetic one-product purchases have baseline probabilities (.40,.30,.20,.10) and alternative probabilities (.45,.20,.20,.15). Values are dollars per purchased product. The best and worst values and strict ranking agree across scenarios. Other burdens and prices are common; incremental procedure cost is zero. Expected values change from 40.80 to 45.60 in the first scenario and from 89.30 to 84.40 in the second. Independent checks and complete Python are in M4 §4.29.",
         "source": "M4 §4.29. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md",
-        "fixed_figure_font": true
+        "fixed_figure_font": true,
+        "context": "Product choice: identical purchase probabilities and preference rankings can support different monetary valuations."
       },
       {
         "kind": "bullets",
@@ -3176,7 +3193,8 @@
         "caption": "48 retrieved potential-risk reviews. Four clusters selected from K=2 through K=8.",
         "description": "Social influence contains 19 papers, emotion and identity 15, disclosure/framing/defaults eight, and attention/search/control six. The horizontal scale runs from zero to the full sample of 48.",
         "notes": "The largest cluster contains 39.6% of the sample. Emotion/identity is the most common overlapping feature at 21 of 48, so feature and cluster rankings differ. Almost all papers in this analysis are coded for inferred dual use. Counts do not measure market prevalence or author intent.",
-        "source": "../03_Data_and_Code/Consumer_Agency_Literature/README.md"
+        "source": "../03_Data_and_Code/Consumer_Agency_Literature/README.md",
+        "context": "Marketing journal review, 2023–2026: cluster coded mechanisms that could threaten consumer agency."
       },
       {
         "kind": "bullets",
@@ -3513,7 +3531,8 @@
         ],
         "caption": "5,555 observations; 88 accounts. Lower BIC favors the simpler model.",
         "notes": "All released rows enter. Each account contributes one coefficient and working-model standard error to the second-stage likelihood. Two-stage empirical Bayes fixes the fitted hyperparameters and omits temporal dependence. The public package differs from the 77-account preprint, so this is a dataset reanalysis, not a published-table reproduction. The coefficients are conditional price-sales associations. Preserve the contrary BIC finding (Boatwright et al., 1999; bayesm, 2025).",
-        "source": "M4 §4.31. ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md"
+        "source": "M4 §4.31. ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md",
+        "context": "Retail cheese sales: reanalyze released weekly price, sales, and display records (Boatwright et al., 1999)."
       },
       {
         "kind": "figure",
@@ -3523,7 +3542,8 @@
         "description": "Two decompositions preserve the mean observed response and every likelihood contribution. Both have log likelihood −124.520; neither supplies a measured restriction.",
         "notes": "The account data establish the fitted distribution. The taste-versus-restriction shifts are constructed. They show non-identification under this observation equation. Contracts, alternatives, or new variation could distinguish the mechanisms. A hypothetical harmful and harmless state with the same data distribution also have the same flagging probability under any data-only rule. No misconduct is measured in these accounts.",
         "source": "M4 §4.31.2. ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md",
-        "figure_height": 0.69
+        "figure_height": 0.69,
+        "context": "Retail cheese sales: a constructed decomposition separates latent tastes from possible restrictions on choice."
       },
       {
         "kind": "equation",
@@ -3542,7 +3562,8 @@
         "description": "The population distribution and individual history both enter an individual response estimate, which informs a targeted action.",
         "notes": "Hierarchical demand methods borrow information through a population model (Rossi et al., 2005). Pooling can reduce sampling error while shrinking unusual individual responses. Consumer-harm detection depends on the relevant subgroup, loss, and decision threshold, so report those outcomes separately from average fit.",
         "source": "Marketing Analytics Lecture Notes, corresponding module.",
-        "figure_height": 0.68
+        "figure_height": 0.68,
+        "context": "Hierarchical demand estimation: individual price responses borrow information from a population model (Rossi et al., 2005)."
       },
       {
         "kind": "bullets",
@@ -3798,7 +3819,8 @@
         "caption": "Fixed authored response and imposed similarities. The mean rating changes from 4.25 to 3.70.",
         "description": "Paired bars show category weights 0, 5, 15, 30, and 50 percent for Set 1 and 0, 10, 30, 40, and 20 percent for Set 2. The probability assigned to categories 4 and 5 falls from 80 to 60 percent.",
         "notes": "The response is: I would consider it if the refill is convenient and the total price is acceptable. The two sets express increasing purchase intent with different wording. The similarities are deliberately imposed, so their difference does not estimate the effect of these words on an embedding model. Across the supplied three concepts and two personas, Set 1 favors refillable body wash while Set 2 favors fragrance-free. Averaging sets does not establish validity against consumers.",
-        "source": "M4 §4.23, M5 §5.23, and M7 §7.36. ../03_Data_and_Code/Synthetic_Consumers/README.md"
+        "source": "M4 §4.23, M5 §5.23, and M7 §7.36. ../03_Data_and_Code/Synthetic_Consumers/README.md",
+        "context": "Product screening: convert one authored purchase-intent response into ratings using two differently worded anchor sets."
       },
       {
         "kind": "bullets",
@@ -3911,7 +3933,8 @@
         "caption": "Observed calls; heuristic roles. Management includes prepared remarks and Q&A.",
         "description": "Management has 127 core occurrences in 16,685,338 words, versus analysts' 23 in 2,761,999 words. Rates are 0.076 and 0.083 per 10,000 words.",
         "notes": "Raw counts rank management higher, whereas exposure-adjusted intensity is slightly higher for analysts. This is a descriptive arithmetic comparison, with different formats and heuristic labels. Restricting both counts and words to detected-Q&A calls gives rates of 0.072 and 0.083.",
-        "source": "M5, Section 5.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md"
+        "source": "M5, Section 5.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md",
+        "context": "Pricing language in earnings calls: managers and analysts contribute different amounts of speech."
       },
       {
         "kind": "bullets",
@@ -4038,7 +4061,8 @@
         "caption": "Each transition requires evidence appropriate to its institutional stage.",
         "description": "Investment plans lead to recovery requests, then authorized charges and household bills. New-load revenue and protections can reduce the requested amount. Dashed arrows identify transitions requiring additional records.",
         "notes": "A smaller requested increase can coexist with a higher bill than today. Electricity supply procurement differs from construction recovery. Check the legal entity and customer class before connecting passages across documents. A statement at one stage does not establish all subsequent outcomes.",
-        "source": "M5 §5.27. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md"
+        "source": "M5 §5.27. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md",
+        "context": "Utility disclosures: trace data-center infrastructure spending through cost recovery to residential charges."
       },
       {
         "kind": "bullets",
@@ -4069,7 +4093,8 @@
         "caption": "Four fictional pricing questions; authored answers and reference annotations.",
         "description": "All four answers cite a source in every condition. Supported counts are four with curated sources, two after a misleading memo is added, and four after review. The contrast is stipulated.",
         "notes": "The synthetic records support different kinds of statements: S1 reports a price increase and a before-after unit change without a causal design, S2 contains an unanswered question about discounts, and S3 defines a selected panel-member denominator. S4 incorrectly converts these records into claims of causality and a discount announcement. The comparison shows why citations must support the particular inference being made. Because no model responses were collected, the counts describe these constructed claims and establish no effect of context on model performance.",
-        "source": "M5 §5.19. ../03_Data_and_Code/AI_Evidence_and_Evaluation/README.md"
+        "source": "M5 §5.19. ../03_Data_and_Code/AI_Evidence_and_Evaluation/README.md",
+        "context": "AI-assisted evidence review: four constructed pricing answers cite sources with different levels of support."
       },
       {
         "kind": "figure",
@@ -4144,7 +4169,8 @@
         "caption": "Fractional papers in the six largest of 19 communities. All 745 papers contribute one in total.",
         "description": "Bars show C01 154.15, C02 84.54, C03 74.65, C04 67.16, C05 57.80, and C06 48.52 fractional papers. Group membership is based on shared university affiliations, independently of agency coding.",
         "notes": "The median adjusted Rand agreement across twenty seeds is 0.522; switching from fractional to full edge counting gives 0.193. These are exploratory communities. The selected mechanism overlay has uneven review coverage and cannot establish institutional intent or rank universities by harm. The full program and all memberships appear in M5 Section 5.17 and the affiliation outputs.",
-        "source": "../03_Data_and_Code/Consumer_Agency_Literature/AFFILIATIONS.md"
+        "source": "../03_Data_and_Code/Consumer_Agency_Literature/AFFILIATIONS.md",
+        "context": "Marketing journal review, 2023–2026: connect papers through their authors’ university affiliations."
       },
       {
         "kind": "bullets",
@@ -4686,7 +4712,8 @@
         "description": "Left: cumulative alternative-minus-baseline purchase changes of +5, −5, −5, and 0 percentage points across four rank cutoffs. Right: gains under value systems (100,2,1,0) and (100,99,98,0).",
         "notes": "Synthetic one-product purchases have baseline probabilities (.40,.30,.20,.10) and alternative probabilities (.45,.20,.20,.15). Values are dollars per purchased product. The best and worst values and strict ranking agree across scenarios. Other burdens and prices are common; incremental procedure cost is zero. Expected values change from 40.80 to 45.60 in the first scenario and from 89.30 to 84.40 in the second. Independent checks and complete Python are in M4 §4.29.",
         "source": "M4 §4.29. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md",
-        "fixed_figure_font": true
+        "fixed_figure_font": true,
+        "context": "Product choice: identical purchase probabilities and preference rankings can support different monetary valuations."
       },
       {
         "kind": "figure",
@@ -4696,7 +4723,8 @@
         "description": "Two decompositions preserve the mean observed response and every likelihood contribution. Both have log likelihood −124.520; neither supplies a measured restriction.",
         "notes": "The account data establish the fitted distribution. The taste-versus-restriction shifts are constructed. They show non-identification under this observation equation. Contracts, alternatives, or new variation could distinguish the mechanisms. A hypothetical harmful and harmless state with the same data distribution also have the same flagging probability under any data-only rule. No misconduct is measured in these accounts.",
         "source": "M4 §4.31.2. ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md",
-        "figure_height": 0.69
+        "figure_height": 0.69,
+        "context": "Retail cheese sales: a constructed decomposition separates latent tastes from possible restrictions on choice."
       },
       {
         "kind": "figure",
@@ -4706,7 +4734,8 @@
         "caption": "Each transition requires evidence appropriate to its institutional stage.",
         "description": "Investment plans lead to recovery requests, then authorized charges and household bills. New-load revenue and protections can reduce the requested amount. Dashed arrows identify transitions requiring additional records.",
         "notes": "A smaller requested increase can coexist with a higher bill than today. Electricity supply procurement differs from construction recovery. Check the legal entity and customer class before connecting passages across documents. A statement at one stage does not establish all subsequent outcomes.",
-        "source": "M5 §5.27. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md"
+        "source": "M5 §5.27. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md",
+        "context": "Utility disclosures: trace data-center infrastructure spending through cost recovery to residential charges."
       },
       {
         "kind": "figure",
@@ -5034,7 +5063,8 @@
         "caption": "A true USD 2/MWh increase escapes detection in 52.8% of repetitions under the stated approximation.",
         "description": "The power curve reaches 15.7% at USD 1/MWh, 47.2% at USD 2/MWh, and 80% around USD 2.97/MWh.",
         "notes": "Table 2 column 4 gives slope 0.261 and clustered SE 0.158. The reference exposure is 100(456/6804)=6.70194 pp, a ratio of reported means. Its scaled estimate is USD 1.749 and SE USD 1.059 per MWh. The one-sided 95% upper bound is USD 3.49. Normal-approximation sensitivity holds reported precision fixed; it does not replicate the synthetic-control estimator or prove the true effect is positive. Inverse power gives the economic scale of the test's information limit (Andrews, 1989). Failure to detect these specified increases cannot substantiate a claim of negligible costs.",
-        "source": "M6 §§6.33–6.34. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md"
+        "source": "M6 §§6.33–6.34. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md",
+        "context": "Data-center electricity study: assess sensitivity using the reported Table 2 estimate and standard error."
       },
       {
         "kind": "bullets",
@@ -5065,7 +5095,8 @@
         "caption": "Detection depends on the direction and covariance of the departures.",
         "description": "In a synthetic joint Wald test, an 80% power boundary crosses the A axis at 1.55 and the B axis at 6.21 dollars/MWh. Independent estimator SEs are 0.50 and 2.00. The curve is a power boundary, not a confidence ellipse centered on an estimate.",
         "notes": "The joint test has two restrictions and size 5%. Every point on the boundary gives 80% power under the fixed Gaussian covariance. Departures inside it have less power. Both outcomes use dollars/MWh; changing units requires transforming the covariance and the interpretation of a direction. The covariance is illustrative and does not reconstruct the unavailable developer-contrast covariance.",
-        "source": "M6 §6.34. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md"
+        "source": "M6 §6.34. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md",
+        "context": "Electricity-price comparisons: a synthetic joint test evaluates two departures measured in dollars per MWh."
       },
       {
         "kind": "figure",
@@ -5189,7 +5220,8 @@
         "caption": "Operating capacity and project-related cost exposure have different timelines.",
         "description": "A possible sequence links a request, investment, cancellation, and allowed recovery. A synthetic completed-project increase of ten dollars per MWh minus a six-dollar weighted donor increase leaves a four-dollar gap.",
         "notes": "The paper anchors treatment to operating capacity and excludes donors with specified operating additions, leaving earlier commitments, cancellations, and cost recovery outside that screen. In the synthetic example, a cancelled-project donor has zero operating additions and an eight-dollar increase, receiving weight 0.75; an unexposed donor receives 0.25. With common baseline prices and no other changes, the comparison demonstrates a possible identification failure. Assessing actual bias also requires the timing of costs, which may precede the fitting window or follow the outcome window. M6 §6.35 provides institutional_exposure.py in full.",
-        "source": "M6 §6.35. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md"
+        "source": "M6 §6.35. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md",
+        "context": "Phantom data centers: a project may be cancelled after a utility has committed to infrastructure."
       },
       {
         "kind": "bullets",
@@ -5352,7 +5384,8 @@
         "description": "Left: group A buys with probability 80% at $10 and group B with probability 40% at $20. Both groups have weight one half. Right: the price-response model changes from 80% to 40%; the selection model remains at 60%.",
         "notes": "Both synthetic models reproduce the complete historical joint law of group, price, and purchase, with each group receiving only one price. One model makes response depend on price and the other on group, so they disagree when everyone is assigned USD 10 or USD 20. Population, product, disclosure, availability, and each response rule remain fixed in that intervention. More observations from the same historical support leave the unobserved group-price cells unresolved. The lines join only the two allowed prices.",
         "source": "M6 §6.38. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md",
-        "fixed_figure_font": true
+        "fixed_figure_font": true,
+        "context": "Synthetic price targeting: each customer group has historically encountered only one of two prices."
       },
       {
         "kind": "bullets",
@@ -5384,7 +5417,8 @@
         "caption": "Fixed Gaussian SE: USD 1.059/MWh; 5% tests; illustrative margin USD 2/MWh.",
         "description": "The horizontal axis is a possible residential reference estimate in USD/MWh. The two-sided zero-null test rejects outside plus or minus 2.075. The positive-margin test rejects when the estimate is below 0.258. The observed 1.749 estimate falls outside both rejection regions.",
         "notes": "Both regions use the same fixed reported uncertainty. The zero-null test detects values far enough from zero. Evidence excluding an increase of two dollars per MWh instead requires a sufficiently low estimate. The point estimate of 1.749 satisfies neither rejection condition. This distinguishes tests of different hypotheses without changing the data. The reference exposure is 100 times 456/6804, a ratio of reported means. M6 §§6.47–6.49.",
-        "source": "../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md"
+        "source": "../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md",
+        "context": "Data-center electricity study: compare detecting a price effect with excluding a specified harmful increase."
       },
       {
         "kind": "bullets",
@@ -5572,7 +5606,8 @@
         "caption": "Observed calls around February 27, 2024; same comparison firms in both windows.",
         "description": "In 90-day windows excluding the event day, the same 27 comparison firms have 27 calls each side. Occurrences fall from five to two, while two positive calls each side imply 7.41%.",
         "notes": "The event is Wendy's dated public clarification of digital-menu intentions. In all available comparison calls, incidence falls from 2/27 to 2/34 as coverage expands. The firm group name does not establish an untreated counterfactual.",
-        "source": "M6, Section 6.18, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md"
+        "source": "M6, Section 6.18, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md",
+        "context": "Wendy’s digital-menu clarification, February 2024: compare pricing-language mentions in earnings calls."
       },
       {
         "kind": "bullets",
@@ -5721,7 +5756,8 @@
         "description": "Utility investment precedes either opening or cancellation. Both branches can reach a cost-allocation decision.",
         "notes": "An opening-based design requires an account of earlier investment, anticipated demand, cancellation, and who bears sunk costs. This is a possible institutional pathway, not proof that every cancelled project raises residential bills. Contract, tariff, and billing evidence determine its relevance.",
         "source": "Marketing Analytics Lecture Notes, corresponding module.",
-        "figure_height": 0.68
+        "figure_height": 0.68,
+        "context": "Data-center projects: utilities may commit to infrastructure before a facility begins operating."
       },
       {
         "kind": "figure",
@@ -5876,7 +5912,8 @@
         "description": "Four synthetic utility price histories yield comparisons of 10, 7, and 4 dollars per MWh under different baselines and donors.",
         "notes": "Measuring from before commitments gives a completed-project increment of 10, from which equal canceled and unexposed donor weights subtract 3. Starting after commitments instead measures the additional operating increment of 4. The canceled-project costs are constant over this shorter interval and consequently contribute no change to that DiD. The effect of the window therefore depends on dated obligations and donor weights, which are needed for an assessment of the paper.",
         "source": "../03_Data_and_Code/Bad_Controls/README.md",
-        "figure_height": 0.73
+        "figure_height": 0.73,
+        "context": "Phantom data centers: a synthetic comparison includes completed, cancelled, and unexposed projects."
       },
       {
         "kind": "bullets",
@@ -5956,7 +5993,8 @@
         "caption": "Synthetic USD 6 effect: power falls from 70.5% to 30.3% when credible comparison markets fall from 25 to 5.",
         "description": "Two power curves hold the group-time estimator, five-cell target, treated-market counts, and noise distribution fixed. The curve with five Never markets lies below the curve with 25; a vertical reference marks a six-dollar fee increase.",
         "notes": "Each treated cohort retains 25 markets. Only the number of Never markets changes. At USD 6, the chance of nonrejection rises from 29.5% to 69.7%. Removing an invalid comparison can reveal inadequate information for detection. Reintroducing it requires defending its comparability; a narrower interval alone supplies no defense. Compare obtaining more evidence, a reversible safeguard, and continued exposure. These are known-variance synthetic calculations, not estimates from the electricity paper. The available comparison population and covariance structure are needed for power in a real design.",
-        "source": "(Baker et al., 2026, pp. 538–539). https://psantanna.com/files/DiD_JEL.pdf ; complete Python: ../03_Data_and_Code/Identification_and_Protection/README.md"
+        "source": "(Baker et al., 2026, pp. 538–539). https://psantanna.com/files/DiD_JEL.pdf ; complete Python: ../03_Data_and_Code/Identification_and_Protection/README.md",
+        "context": "Synthetic staggered adoption: reduce the number of never-treated markets while holding the harmful effect fixed."
       },
       {
         "kind": "table",
@@ -6478,7 +6516,8 @@
         "caption": "A preserves dominant variation while losing the signal required for review.",
         "description": "Four invented vectors have style coordinates of plus or minus 100 and review coordinates of plus or minus 1. A has 0.010% total FVU and 0 of 2 review recall; B has 0.040% FVU and 2 of 2 recall. Rescaling style to 1 reverses the FVU ranking without changing routing.",
         "notes": "The four equally weighted cases are synthetic; no model was trained. A keeps style and sets review to zero. B multiplies style by 0.98 and preserves review. The rule sends cases for review when the reconstructed second coordinate is positive. Accuracy over all four cases is 50% and 100%, while recall uses the two positive cases. Both comparisons use identical records.",
-        "source": "M7 §§7.39–7.40. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md"
+        "source": "M7 §§7.39–7.40. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md",
+        "context": "Synthetic customer records: compare preserving dominant stylistic variation with retaining a signal for review."
       },
       {
         "kind": "equation",
@@ -6496,7 +6535,8 @@
         "caption": "The selected dictionary determines the contribution removed.",
         "description": "Contributions (1,1) and (1,-1), or (1,2) and (1,-2), both sum to (2,0). Dashed arrows translate the second contribution. Removing the first leaves squared error 2 or 5. Positive coefficients multiply unit vectors; the coefficient penalties differ.",
         "notes": "Set the two slopes to one and two. The positive coefficient sums are two times square root of 2 and two times square root of 5, so equal reconstruction can coexist with different full sparse-autoencoder losses. Removing a contribution measures its role within the chosen dictionary; a psychological interpretation requires evidence connecting it to customer behavior.",
-        "source": "M7 §§7.39–7.40. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md"
+        "source": "M7 §§7.39–7.40. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md",
+        "context": "Model interpretation: two dictionaries reconstruct the same synthetic response using different features."
       },
       {
         "kind": "bullets",
@@ -6626,7 +6666,8 @@
         "description": "A record intervention branches into action choices, matched and unrelated controls, and a separately elicited report. The final interpretation preserves coverage and answer-order checks.",
         "notes": "The four component tests change ownership, a store memory, software ability, or a subscription goal. Each uses eight counterbalanced presentations. Choices and reports are separate model calls. A change can show dependence on the supplied record while leaving generic instruction following and human validity unresolved.",
         "source": "(Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).",
-        "figure_height": 0.62
+        "figure_height": 0.62,
+        "context": "Virtual-customer tests: edit a fictional record’s ownership, memory, ability, or goal and compare responses."
       },
       {
         "kind": "figure",
@@ -6636,7 +6677,8 @@
         "description": "Three model sizes are compared on agreement after copying, rewriting, and removing history, alongside arithmetic-control accuracy. Each agreement pools 24 matched behavior probes; arithmetic uses 168 prompts.",
         "notes": "A constant answer rule can preserve every response across copies and deleted histories. Answer-order counterbalancing exposes whether the semantic choice changes when the same label refers to a different action. The output tables retain free-generation format failures and the separate forced-choice experiment. These finite computations estimate no consumer-population quantity.",
         "source": "(Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).",
-        "figure_height": 0.62
+        "figure_height": 0.62,
+        "context": "Virtual-customer tests: copy or delete fictional histories, then check whether the model uses the changed record."
       },
       {
         "kind": "figure",
@@ -6646,7 +6688,8 @@
         "caption": "A channel decision can change the conditions behind a forecast.",
         "description": "Retail access, brand investment, and promotions contribute to recorded purchases. Records inform a customer forecast and a proposed channel shift. The shift can change reach, discovery, and incentives, affecting future purchases. Conceptual relationships to investigate, not estimated effects or a diagram of Zodiac software.",
         "notes": "Nike acquired Zodiac in 2018 as part of its direct strategy. The acquired business used transaction histories to estimate customer lifetime value (Nike, 2018; The Wharton School, 2019). A useful customer forecast leaves a further question about demand under a changed distribution arrangement. The chicken analogy concerns the inference from a recurring pattern to the conditions that sustain it. Nike adds the possibility that the decision itself changes those conditions. Numerical convergence does not settle that premise. A pilot should compare outcomes across channels, including purchases lost through changes in discovery or service. The public disclosures establish a strategic reversal without identifying the causal contribution of Zodiac.",
-        "source": "[Nike source record](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md); M7 §7.1.2 and M9 §9.67.7."
+        "source": "[Nike source record](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md); M7 §7.1.2 and M9 §9.67.7.",
+        "context": "Nike acquired Zodiac in 2018 to support its direct strategy; later disclosures reassessed channel balance."
       },
       {
         "kind": "bullets",
@@ -6964,7 +7007,8 @@
         "description": "Four component contrasts compare cancellation after changing ownership, store choice after changing memory, software choice after changing ability, and cancellation after removing a goal. Colors and marker shapes distinguish three pinned local models. The 7B memory comparison has seven valid pairs because one label score ties.",
         "notes": "The selected action differs across the four tests, so the vertical axis reports each specified paired indicator difference in percentage points. A zero difference can reflect ignored information, offsetting changes, or a weak probe. Interpret the profile with the basic-task and answer-order checks. No composite score or moral threshold follows.",
         "source": "(Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).",
-        "figure_height": 0.62
+        "figure_height": 0.62,
+        "context": "Virtual-customer tests: change fictional ownership, memory, ability, or goals while preserving the comparison task."
       },
       {
         "kind": "bullets",
@@ -7091,7 +7135,8 @@
         "description": "A saved record branches into exact copying, paraphrased reconstruction, model migration, and different subsequent offers. Action agreement and identity reports remain separate outputs.",
         "notes": "The experiment transfers external records, with no transfer of learned weights or experience. Restoring the original record checks repeatability in the same stateless implementation. Reworded records and another model can change behavior even when declared fields match.",
         "source": "(Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).",
-        "figure_height": 0.62
+        "figure_height": 0.62,
+        "context": "Virtual-customer tests: transfer an external record, then compare behavior after copying, rewording, or changing models."
       },
       {
         "kind": "bullets",
@@ -7231,7 +7276,8 @@
         "caption": "Synthetic populations: 1,000 customers each, one renewal month.",
         "description": "A and B each have 900 billed customers. A contains 880 wanted and 20 unwanted renewals; B contains 600 wanted and 300 unwanted renewals. Both have 100 not billed.",
         "notes": "Intent is stipulated before billing. All-customer unwanted shares are 2% and 30%; among billed customers they are approximately 2.22% and 33.33%. These populations do not estimate a treatment effect or monetary welfare. Run evaluate_retention.py; full source is in Section 9.5. Missing intent stays unknown.",
-        "source": "Marketing Dialectics, §9.5. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+        "source": "Marketing Dialectics, §9.5. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md",
+        "context": "Subscription renewal: both synthetic populations renew at the same rate, but unwanted renewals differ."
       },
       {
         "kind": "bullets",
@@ -7756,7 +7802,7 @@
         "kind": "bullets",
         "title": "Commercial Rewards Around Continued Viewing",
         "bullets": [
-          "A 2019 launch rewarded extended viewing with an ad benefit or offer.",
+          "Hulu’s 2019 launch rewarded extended viewing with an ad benefit or offer.",
           "The deployment record leaves academic adoption unresolved.",
           "Preserve the benefit while assessing authority to stop."
         ],
@@ -8103,7 +8149,8 @@
         "description": "Four panels distinguish prediction, preservation of reasons, authority to act for the human, and possible interests of the artificial system.",
         "notes": "The proposed criterion of functional identity is a definition about contents and causal roles. It does not establish numerical identity with a represented person. A Scanlonian argument asks whether the editing principle can be justified to the person whose objection is excluded. Possible artificial welfare requires an additional argument.",
         "source": "(Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).",
-        "figure_height": 0.62
+        "figure_height": 0.62,
+        "context": "Virtual customers: a model of a person’s choices raises separate questions about representation and permission."
       },
       {
         "kind": "bullets",
@@ -8142,7 +8189,8 @@
         "caption": "Specify the responsibility that a competing interest threatens.",
         "description": "Employer rewards and responsibilities both influence analytical judgment. A decision affects users, whose effective challenge can change its objective and interpretation.",
         "notes": "Commercial incentives can shape which outcomes are collected before they affect any coefficient. Valsan’s account locates a conflict in an interest that threatens judgment owed under a duty. The platform example also raises broader questions about power and consumer control. Scrutiny and safeguards can be appropriate before misconduct has been established.",
-        "source": "M9 §9.45. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+        "source": "M9 §9.45. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md",
+        "context": "Engagement design: a platform rewards continued use while an analyst owes users truthful evaluation and control."
       },
       {
         "kind": "bullets",
@@ -8163,7 +8211,8 @@
         "caption": "Specify the requirement, response, affected people, and feasible alternative.",
         "description": "The same available records feed two institutional rules. One withholds every response pending a causal threshold; the other permits an inquiry or safeguard while attribution remains open. Compare continued exposure with the burdens of acting over the same horizon. This conceptual comparison supplies no estimated effect.",
         "notes": "The proposed cost of rigor concerns the burdens created when satisfying an evidentiary requirement delays, restricts, or prevents a response. In the synthetic hierarchical example, pooling toward a low mean improves average error while reducing minority detection under the fixed posterior rule (M4 §4.31.4; M6 §6.46; Rossi, 2025). The causal example separately varies comparison information and checks the estimand (M6 §§6.52–6.54). Neither method has a universal effect on detection. Compare false flags, missed harms, and actual personal burdens. A Scanlonian conclusion needs supported factual premises, a defended principle, and an answer to the strongest individual objection. M9 §§9.30–9.32 retain the complete premise diagrams.",
-        "source": "M9 §9.56.3. [Concept-development worksheet](../07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md)."
+        "source": "M9 §9.56.3. [Concept-development worksheet](../07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md).",
+        "context": "Consumer protection: compare waiting for a specified causal threshold with investigating a credible concern now."
       },
       {
         "kind": "figure",
@@ -8173,7 +8222,8 @@
         "caption": "Compare affected positions and feasible alternatives; answer the strongest objection.",
         "description": "Two columns compare mandatory retention with prompt secure exit. Each considers customer reasons alongside security and service interests. A surviving objection leads to revision of the alternative.",
         "notes": "Reasonable rejection is a judgment about reasons under principles of general regulation (Scanlon, 1998). It is not a vote or an automatic veto. In this hypothetical case, optional offers preserve persuasion without imposing it as a condition of exit. The comparison assumes necessary protections can be supplied at reasonable cost. A surviving objection requires revising the alternative or the conclusion.",
-        "source": "M9 §§9.30–9.32; selected readings on reasons and stakeholder obligations. ../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md"
+        "source": "M9 §§9.30–9.32; selected readings on reasons and stakeholder obligations. ../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md",
+        "context": "Subscription cancellation: compare mandatory retention talks with optional offers after a valid exit request (Scanlon, 1998)."
       },
       {
         "kind": "bullets",
@@ -8288,7 +8338,8 @@
           "The categorical historical reassurance warrants correction."
         ],
         "notes": "The categorical subgroup claim is documented in M8 §8.31 (Kost, 2026). Table 4 reports 0.158 with utility-clustered SE 0.160 in USD/MWh per capacity-exposure point, using 627 utility-quarter observations from 41 treated utilities (Rana et al., 2026). Inverse power at a two-sided 5% test requires departures of 0.314 for 50% detection and 0.448 for 80% under the fixed Gaussian approximation (Andrews, 1989). The realized one-sided 95% upper bound is 0.421 in the same units. These are distinct quantities; neither establishes absence of a positive effect. The article's positive overall result and future-price qualification remain part of the record. The error is converting weak evidence into categorical reassurance, without first excluding a justified harm margin. M6 §6.34, M8 §8.31.1, and M9 §9.83.",
-        "source": "(Kost, 2026): https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple ; (Rana et al., 2026, Table 4); (Zhao, 2026): https://www.theenergymag.com/news/market-news/data-center-add-little-home-power-cost-study ; M8 §8.31.1 and M9 §9.26. ../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md"
+        "source": "(Kost, 2026): https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple ; (Rana et al., 2026, Table 4); (Zhao, 2026): https://www.theenergymag.com/news/market-news/data-center-add-little-home-power-cost-study ; M8 §8.31.1 and M9 §9.26. ../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md",
+        "context": "Data-center electricity study: HBS coverage describes no price increase for the four-developer subgroup (Kost, 2026)."
       },
       {
         "kind": "figure",
@@ -8297,7 +8348,8 @@
         "caption": "Synthetic monthly allocations. The same average leaves household burdens unresolved.",
         "description": "Uniform and concentrated cost allocations yield the same aggregate price increase. Neither allocation reveals authority to assess or contest the rule.",
         "notes": "Both scenarios add USD 2,000 to bills for 1,000 households using one MWh each. Distributional evidence distinguishes the allocations. Agency evidence concerns access to reasons, review, correction, and remedy. The average price coefficient does not measure those relations. The complete calculation is in M6 §6.33.",
-        "source": "M9 §§9.25–9.26. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+        "source": "M9 §§9.25–9.26. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md",
+        "context": "Household electricity: a common average price increase can conceal different allocations across residents."
       },
       {
         "kind": "figure",
@@ -8307,7 +8359,8 @@
         "description": "An uncertain estimate can be turned into categorical reassurance and amplified by institutional publicity. Correction targets the claim at the same public stage.",
         "notes": "A statement that a test failed to detect an effect differs from a bound excluding an economically meaningful harm. Public prominence raises the practical consequences of that inferential change. The electricity case compares the reported uncertainty with the HBS coverage’s reassurance, preserving the distinction between the empirical result and its public interpretation. In the electricity case, new 2026 disclosures raise questions about future costs and allocations beyond the 2020–2025 historical window. They do not overturn that coefficient by themselves. PSEG's February 2025 residential-bill statement concerns wholesale capacity and procurement, which is a separate channel from construction cost recovery. M6 §6.36 develops the causal comparison.",
         "source": "Marketing Analytics Lecture Notes, corresponding module.",
-        "figure_height": 0.68
+        "figure_height": 0.68,
+        "context": "Electricity-cost claims: institutional prestige can widen the reach of an inference drawn from weak detection."
       },
       {
         "kind": "figure",
@@ -8316,8 +8369,9 @@
         "figure_height": 0.66,
         "caption": "More detail earns its place when it helps distinguish the processes.",
         "description": "One repeated feeding history branches to continued care and preparation for slaughter. The branches imply different future treatment. A separate box identifies evidence about purpose, arrangements, and other birds as potentially distinguishing the accounts. This is a conceptual comparison with no estimated probabilities.",
-        "notes": "The example concerns induction: an observed regularity does not by itself establish future safety. A richer model can fit that regularity while leaving the generating process unresolved. Useful refinement supplies evidence with different implications under the competing accounts. The nuance trap arises when additions merely accommodate observations without disciplining the explanation (Healy, 2017). In the pricing construction, distinct taste and restriction components preserve the same likelihood; in the electricity case, future obligations require institutional records. These are related limits of inference, with different formal structures. A rule advertising safety whenever a test fails to reject rewards insensitive measurement. Kantian respect concerns the household’s ability to assess the offered reasons; Confucian trustworthiness requires descriptions that match evidence and correction when they fail. Self-interest motivates scrutiny without establishing deliberate deception. A proportionate inquiry can be justified before a liability claim is established.",
-        "source": "(Russell, 1912), [On Induction](https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_6); (Healy, 2017, pp. 120–123), [article](https://doi.org/10.1177/0735275117709046); M9 §9.67.6. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+        "notes": "Daily feeding leads a chicken to expect food from the person who eventually kills it (Russell, 1912, chapter VI, On Induction). The feeding history leaves continued care and preparation for slaughter consistent with observation. Evidence about purpose, arrangements, or other birds could distinguish these processes. A richer model can fit the same history while leaving that distinction unresolved. The nuance trap arises when additions merely accommodate observations without disciplining the explanation (Healy, 2017). In the pricing construction, distinct taste and restriction components preserve the same likelihood; in the electricity case, future obligations require institutional records. These are related limits of inference, with different formal structures. A rule advertising safety whenever a test fails to reject rewards insensitive measurement. Kantian respect concerns the household’s ability to assess the offered reasons; Confucian trustworthiness requires descriptions that match evidence and correction when they fail. Self-interest motivates scrutiny without establishing deliberate deception. A proportionate inquiry can be justified before a liability claim is established.",
+        "source": "(Russell, 1912), [On Induction](https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_6); (Healy, 2017, pp. 120–123), [article](https://doi.org/10.1177/0735275117709046); M9 §9.67.6. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md",
+        "context": "On Induction: daily feeding ends in slaughter for the chicken (Russell, 1912, ch. VI)."
       },
       {
         "kind": "bullets",
@@ -8328,7 +8382,8 @@
           "2024: management reassessed demand creation and channel balance."
         ],
         "notes": "The 2023 trade interview praises the acquisition and Nike’s approach while explicitly declining to attribute company performance to Zodiac (Shaw, 2023). Preserve that qualification. Nike’s later account raises a question about the strategic endorsement; it supplies no identified effect of the forecasting technology. The chicken analogy concerns whether the process sustaining an observed pattern will persist. A channel decision may change that process. Ask which comparison distinguishes new demand from purchases redirected across channels and what evidence identifies the role of the model in the decision.",
-        "source": "[Public claims: PUB14](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md); [Nike records](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md); M9 §§9.67.7–9.67.9."
+        "source": "[Public claims: PUB14](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md); [Nike records](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md); M9 §§9.67.7–9.67.9.",
+        "context": "Nike’s acquisition of Zodiac connected customer-lifetime-value forecasts to a wider direct-to-consumer strategy."
       },
       {
         "kind": "bullets",
@@ -8349,7 +8404,8 @@
         "caption": "A forecast, a strategic return, and permission need different reasons.",
         "description": "Three boxes distinguish forecast performance, strategic benefit, and permissible action. Each has its own required comparison. A separate box shows that adoption and prestige can increase confidence while leaving the comparisons unresolved. The arrows are inferences to justify, not estimated causal effects.",
         "notes": "Identify the exact bridge asserted in a public article. Independent forecast performance requires a specified evaluation; a proposed intervention needs evidence about changed behavior; moral justification addresses affected people’s reasons. A favorable example or university affiliation cannot supply all three. The source collection separates faculty statements from editorial language and company promotion, and retains explicit counterexamples to blanket criticism. Rigor has instrumental value when it helps answer the decision’s question. Treating sophistication as sufficient authority for an unexamined objective is the error under scrutiny. Connect this distinction to the cost of rigor by asking why favorable commercial claims and concerns about harm receive their respective evidentiary requirements.",
-        "source": "[Public claims and source register](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md); M9 §§9.67.8–9.67.9; (Scanlon, 1998, chapter 5)."
+        "source": "[Public claims and source register](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md); M9 §§9.67.8–9.67.9; (Scanlon, 1998, chapter 5).",
+        "context": "Public endorsements of analytics: distinguish forecast performance, strategic benefit, and permission to act."
       },
       {
         "kind": "bullets",
@@ -8391,7 +8447,8 @@
         "caption": "Creation, evidential warrant, and justification require different premises.",
         "description": "Creation concerns purpose, schema, authority, and revision. Evidence concerns events, coverage, and comparison. Justification concerns people, objections, and alternatives. An objection can require changes to the evidence or the practice.",
         "notes": "The artifactual application asks who designed the record and what practices govern it (Thomasson, 2003, 2014). The analogy with fictional characters concerns creation and dependence, leaving actual people distinct from their representation (Thomasson, 1999). Accurate charges leave the causal and moral questions open. Ask who can contest a category and which feasible alternative addresses the person’s burden (Scanlon, 1998).",
-        "source": "M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+        "source": "M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md",
+        "context": "Household electricity records: institutions choose the categories and access rules used to evaluate costs."
       },
       {
         "kind": "figure",
@@ -8400,7 +8457,8 @@
         "caption": "Identify actual terms: access, permitted analysis, and publication are separate gates.",
         "description": "Three gates affect the available records, questions, and outputs. Confidentiality review can protect identities; restrictions on questions or approval of conclusions can shape public evidence. An NDA label alone establishes neither a veto nor its absence.",
         "notes": "An NDA may concern confidentiality alone; a data-use or research agreement may add scope, linkage, review, or publication terms. Distinguish a fixed review for disclosure risks from discretionary sponsor approval. Selection at publication can change the visible literature even when the preselection estimator is unbiased. Unknown terms do not reveal hidden results. Contract provisions have been studied in clinical research (Mello et al., 2005); no marketing prevalence claim follows. M9 §9.65 distinguishes ICMJE guidance and AEA policy, with their applicable scope.",
-        "source": "M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+        "source": "M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md",
+        "context": "Company-provided research data: confidentiality and publication terms govern what outsiders can inspect."
       },
       {
         "kind": "bullets",
@@ -8451,7 +8509,8 @@
         "description": "Preserved artifacts lead to independent inspection and public challenge; replication supplies a separate test. Correction must reach journals, teaching, advice, and later users.",
         "notes": "Openness makes criticism possible without guaranteeing that it occurs promptly. Protect participants while preserving enough independent access to examine a consequential claim. Correcting an unreliable recommendation need not wait for a final allocation of blame.",
         "source": "M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md",
-        "figure_height": 0.76
+        "figure_height": 0.76,
+        "context": "Research integrity: revisit the archived car-insurance mileage records behind a retracted honesty study."
       },
       {
         "kind": "bullets",
@@ -8975,7 +9034,8 @@
         "caption": "Identify actual terms: access, permitted analysis, and publication are separate gates.",
         "description": "Three gates affect the available records, questions, and outputs. Confidentiality review can protect identities; restrictions on questions or approval of conclusions can shape public evidence. An NDA label alone establishes neither a veto nor its absence.",
         "notes": "An NDA may concern confidentiality alone; a data-use or research agreement may add scope, linkage, review, or publication terms. Distinguish a fixed review for disclosure risks from discretionary sponsor approval. Selection at publication can change the visible literature even when the preselection estimator is unbiased. Unknown terms do not reveal hidden results. Contract provisions have been studied in clinical research (Mello et al., 2005); no marketing prevalence claim follows. M9 §9.65 distinguishes ICMJE guidance and AEA policy, with their applicable scope.",
-        "source": "M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+        "source": "M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md",
+        "context": "Company-provided research data: confidentiality and publication terms govern what outsiders can inspect."
       },
       {
         "kind": "figure",
@@ -8985,7 +9045,8 @@
         "description": "Four synthetic utility price histories yield comparisons of 10, 7, and 4 dollars per MWh under different baselines and donors.",
         "notes": "Measuring from before commitments gives a completed-project increment of 10, from which equal canceled and unexposed donor weights subtract 3. Starting after commitments instead measures the additional operating increment of 4. The canceled-project costs are constant over this shorter interval and consequently contribute no change to that DiD. The effect of the window therefore depends on dated obligations and donor weights, which are needed for an assessment of the paper.",
         "source": "../03_Data_and_Code/Bad_Controls/README.md",
-        "figure_height": 0.73
+        "figure_height": 0.73,
+        "context": "Phantom data centers: a synthetic comparison includes completed, cancelled, and unexposed projects."
       },
       {
         "kind": "figure",
@@ -8994,7 +9055,8 @@
         "caption": "Fixed Gaussian SE: USD 1.059/MWh; 5% tests; illustrative margin USD 2/MWh.",
         "description": "The horizontal axis is a possible residential reference estimate in USD/MWh. The two-sided zero-null test rejects outside plus or minus 2.075. The positive-margin test rejects when the estimate is below 0.258. The observed 1.749 estimate falls outside both rejection regions.",
         "notes": "Both regions use the same fixed reported uncertainty. The zero-null test detects values far enough from zero. Evidence excluding an increase of two dollars per MWh instead requires a sufficiently low estimate. The point estimate of 1.749 satisfies neither rejection condition. This distinguishes tests of different hypotheses without changing the data. The reference exposure is 100 times 456/6804, a ratio of reported means. M6 §§6.47–6.49.",
-        "source": "../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md"
+        "source": "../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md",
+        "context": "Data-center electricity study: compare detecting a price effect with excluding a specified harmful increase."
       },
       {
         "kind": "figure",
@@ -9004,7 +9066,8 @@
         "description": "Two decompositions preserve the mean observed response and every likelihood contribution. Both have log likelihood −124.520; neither supplies a measured restriction.",
         "notes": "The account data establish the fitted distribution. The taste-versus-restriction shifts are constructed. They show non-identification under this observation equation. Contracts, alternatives, or new variation could distinguish the mechanisms. A hypothetical harmful and harmless state with the same data distribution also have the same flagging probability under any data-only rule. No misconduct is measured in these accounts.",
         "source": "M4 §4.31.2. ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md",
-        "figure_height": 0.69
+        "figure_height": 0.69,
+        "context": "Retail cheese sales: a constructed decomposition separates latent tastes from possible restrictions on choice."
       },
       {
         "kind": "figure",
@@ -9013,7 +9076,8 @@
         "caption": "Synthetic item scores. Relevance and goal scores stay fixed.",
         "description": "A ranks first at low goal weights, B in a middle range, and C at high weights. The maximizing item switches at crossings even though each score changes smoothly.",
         "notes": "A recommendation can be discontinuous in a tuning weight. Sensitivity analysis should report the ranking itself, not only smooth average scores.",
-        "source": "M7, Section 7.12.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md"
+        "source": "M7, Section 7.12.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md",
+        "context": "Product recommendations: a customer’s stated goal and predicted relevance receive different weights."
       },
       {
         "kind": "figure",
@@ -9022,7 +9086,8 @@
         "caption": "Synthetic known response curves. Total spending is fixed at 60 thousand dollars.",
         "description": "At the starting allocation, A has higher average return while B has higher marginal return. A transfer from A to B increases total contribution.",
         "notes": "The response curves are 100 times one minus exp(-sA/20) and 80 times one minus exp(-sB/40). The interior allocation equalizes marginal returns.",
-        "source": "M8, Section 8.4, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md"
+        "source": "M8, Section 8.4, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md",
+        "context": "Marketing budgets: allocate the next dollar across channels with different response curves."
       },
       {
         "kind": "figure",
@@ -9032,7 +9097,8 @@
         "caption": "Compare affected positions and feasible alternatives; answer the strongest objection.",
         "description": "Two columns compare mandatory retention with prompt secure exit. Each considers customer reasons alongside security and service interests. A surviving objection leads to revision of the alternative.",
         "notes": "Reasonable rejection is a judgment about reasons under principles of general regulation (Scanlon, 1998). It is not a vote or an automatic veto. In this hypothetical case, optional offers preserve persuasion without imposing it as a condition of exit. The comparison assumes necessary protections can be supplied at reasonable cost. A surviving objection requires revising the alternative or the conclusion.",
-        "source": "M9 §§9.30–9.32; selected readings on reasons and stakeholder obligations. ../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md"
+        "source": "M9 §§9.30–9.32; selected readings on reasons and stakeholder obligations. ../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md",
+        "context": "Subscription cancellation: compare mandatory retention talks with optional offers after a valid exit request (Scanlon, 1998)."
       },
       {
         "kind": "bullets",

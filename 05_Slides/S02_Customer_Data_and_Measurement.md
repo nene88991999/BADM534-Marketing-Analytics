@@ -222,6 +222,8 @@ Source: M2, Section 2.19, Marketing Analytics Lecture Notes. ../06_Lecture_Notes
 
 ## Slide 18: Selecting Matches Changes the Denominator
 
+Earnings-call text: count calls mentioning pricing language within the full corpus and the retrieved subset.
+
 The same 112 positive calls, with two different populations.
 
 **Figure description:** The full observed-call rate is 112/2,325 = 4.82%. Restricting the denominator to 445 calls with any core or broad match produces 25.17%.
@@ -326,6 +328,8 @@ Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
 ## Slide 28: Application Activity and Customer Needs
 
+Digital service design: geographic indices summarize application use on consenting Windows devices.
+
 Geographic application use and individual service outcomes have different observation units.
 
 **Figure description:** Consenting Windows devices contribute category minutes to private geographic indices. Direct evidence on customer tasks separately informs service design.
@@ -347,6 +351,8 @@ The complete Python in M2 §2.27 preserves the source’s rounded category weigh
 Source: (Pereira et al., 2026); original course calculations. ../01_Resources/38_Digital_Usage_and_Inclusion/README.md
 
 ## Slide 30: An Unchanged Price Can Accompany a Higher Bill
+
+Household electricity: price per MWh and the monthly bill measure different objects.
 
 Synthetic monthly comparison: 1,000 accounts, matched revenue, sales, and account-months.
 
@@ -381,6 +387,8 @@ A dataset is created through definitions, instruments, and institutional decisio
 Source: Marketing Analytics Lecture Notes, corresponding module.
 
 ## Slide 33: The Same Public File Can Support Opposite Worlds
+
+Household electricity: two synthetic populations release identical records for half their households.
 
 Synthetic: 400 households per world; monthly effects in USD.
 
@@ -439,6 +447,8 @@ The public insurance workbook is a challenged artifact from a retracted study. I
 Source: M2 §2.35; M9 §9.84. ../03_Data_and_Code/Research_Integrity/README.md
 
 ## Slide 38: Rounding and the History of a Record
+
+Archived car-insurance data: inspect mileage records before accepting a claim about honest reporting.
 
 Car 1 only; 6,744 archived policies per bar.
 

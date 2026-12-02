@@ -122,6 +122,8 @@ Source: ../03_Data_and_Code/Consumer_Agency_Literature/README.md
 
 ## Slide 9: Social Influence is the Largest Cluster
 
+Marketing journal review, 2023–2026: cluster coded mechanisms that could threaten consumer agency.
+
 48 retrieved potential-risk reviews. Four clusters selected from K=2 through K=8.
 
 **Figure description:** Social influence contains 19 papers, emotion and identity 15, disclosure/framing/defaults eight, and attention/search/control six. The horizontal scale runs from zero to the full sample of 48.
@@ -426,6 +428,8 @@ Source: (Pereira et al., 2026); original course calculations. ../01_Resources/38
 
 ## Slide 35: Released Accounts and Integrated Heterogeneity
 
+Retail cheese sales: reanalyze released weekly price, sales, and display records (Boatwright et al., 1999).
+
 | Mixing Distribution | Log Likelihood | BIC |
 | --- | --- | --- |
 | One normal | −128.629 | 266.213 |
@@ -438,6 +442,8 @@ All released rows enter. Each account contributes one coefficient and working-mo
 Source: M4 §4.31. ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md
 
 ## Slide 36: A Fitted Response Leaves Its Mechanism Open
+
+Retail cheese sales: a constructed decomposition separates latent tastes from possible restrictions on choice.
 
 An imposed restriction shift is offset by the latent taste distribution.
 
@@ -464,6 +470,8 @@ This is the normal coefficient update in the hierarchical regression documented 
 Source: M4 §4.31.4. ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md
 
 ## Slide 38: Pooling Connects Individual Estimates
+
+Hierarchical demand estimation: individual price responses borrow information from a population model (Rossi et al., 2005).
 
 Limited individual data give the population distribution greater influence.
 

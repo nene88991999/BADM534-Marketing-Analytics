@@ -332,6 +332,8 @@ Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
 ## Slide 28: Feature and Price Comparisons
 
+Product-rating research: compare a primary source with a cheaper auxiliary source in a synthetic example.
+
 Invented means. Auxiliary bias includes an overall shift and a price effect.
 
 **Figure description:** At low price, primary means rise from 3.1 to 3.9 and auxiliary means from 3.3 to 4.1 when the feature changes from standard to premium. With the feature standard, raising price reduces the primary mean from 3.1 to 2.1 and raises the auxiliary mean from 3.3 to 3.5. Both panels use the same rating scale; navy circles denote primary and orange squares auxiliary means.
@@ -440,6 +442,8 @@ Willingness to pay incorporates purchasing power and available alternatives. A d
 Source: Marketing Analytics Lecture Notes, corresponding module.
 
 ## Slide 37: The Same Ranking Leaves Welfare Unresolved
+
+Product choice: identical purchase probabilities and preference rankings can support different monetary valuations.
 
 Same purchases and ranking: USD 4.80 gain or USD 4.90 loss per customer.
 

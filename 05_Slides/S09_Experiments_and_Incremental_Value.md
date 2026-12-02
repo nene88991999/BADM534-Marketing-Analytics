@@ -184,6 +184,8 @@ Source: M6, Section 6.5, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/
 
 ## Slide 14: Price Increases the Test Could Miss
 
+Data-center electricity study: assess sensitivity using the reported Table 2 estimate and standard error.
+
 A true USD 2/MWh increase escapes detection in 52.8% of repetitions under the stated approximation.
 
 **Figure description:** The power curve reaches 15.7% at USD 1/MWh, 47.2% at USD 2/MWh, and 80% around USD 2.97/MWh.
@@ -215,6 +217,8 @@ Inverse-power functions identify departures from the null that attain a specifie
 Source: M6 §6.34. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
 ## Slide 17: A Joint Test Can Miss One Direction
+
+Electricity-price comparisons: a synthetic joint test evaluates two departures measured in dollars per MWh.
 
 Detection depends on the direction and covariance of the departures.
 
@@ -337,6 +341,8 @@ A quiet indicator can miss a consequential change. Detection depends on the indi
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
 ## Slide 28: A Cancelled Project Can Affect the Control Group
+
+Phantom data centers: a project may be cancelled after a utility has committed to infrastructure.
 
 Operating capacity and project-related cost exposure have different timelines.
 
@@ -487,6 +493,8 @@ Source: https://doi.org/10.1007/s10892-019-09282-6 ../06_Lecture_Notes/modules/M
 
 ## Slide 41: Equal Historical Fit, Different Price Effects
 
+Synthetic price targeting: each customer group has historically encountered only one of two prices.
+
 Identical observed cells; assigning a common price gives different effects.
 
 **Figure description:** Left: group A buys with probability 80% at $10 and group B with probability 40% at $20. Both groups have weight one half. Right: the price-response model changes from 80% to 40%; the selection model remains at 60%.
@@ -519,6 +527,8 @@ A household assurance concerns a burden that matters to the affected person. Und
 Source: ../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md
 
 ## Slide 44: Different Questions Have Different Rejection Regions
+
+Data-center electricity study: compare detecting a price effect with excluding a specified harmful increase.
 
 Fixed Gaussian SE: USD 1.059/MWh; 5% tests; illustrative margin USD 2/MWh.
 

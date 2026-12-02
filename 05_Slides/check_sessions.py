@@ -89,6 +89,11 @@ def main():
         for n, slide in enumerate(s['slides'], 1):
             if slide['kind'] == 'art':
                 check_art_caption(slide, pdf.pages[n], f'{label}, slide {n + 1}')
+            if slide.get('context'):
+                # PDF kerning can introduce spaces inside words such as "Table".
+                normalize = lambda text: ''.join(unicodedata.normalize('NFKC', text).split())
+                require(normalize(slide['context']) in normalize(pdf.pages[n].extract_text()),
+                        f'{label}, slide {n + 1}: context is absent from PDF')
         counts.append(count)
     core_art_count = len(arts)
     for case_file in ('tobacco_case.json', 'grubhub_case.json', 'utility_case.json'):

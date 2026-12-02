@@ -393,7 +393,7 @@ Source: ../01_Resources/49_Online_Engagement_and_Agency/README.md
 
 ## Slide 33: Commercial Rewards Around Continued Viewing
 
-- A 2019 launch rewarded extended viewing with an ad benefit or offer.
+- Hulu’s 2019 launch rewarded extended viewing with an ad benefit or offer.
 - The deployment record leaves academic adoption unresolved.
 - Preserve the benefit while assessing authority to stop.
 

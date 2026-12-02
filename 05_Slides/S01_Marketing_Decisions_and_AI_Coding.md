@@ -210,6 +210,8 @@ Source: M1 §1.18. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Pytho
 
 ## Slide 17: Execution, Revision, and Correct Calculations
 
+AI-generated statistical code: compare completion and numerical correctness across published benchmark workflows.
+
 | Workflow | Success | Loud / 100 | Silent / 100 |
 | --- | --- | --- | --- |
 | Chatbot | 83.69% | 11.76 | 4.54 |
@@ -373,6 +375,8 @@ A random seed reproduces a particular random computation under a given implement
 Source: M1, Section 1.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
 ## Slide 32: Repeated Responses Change the Weight
+
+Synthetic product ratings: two virtual personas contribute different numbers of otherwise unchanged responses.
 
 Synthetic ratings stay fixed. Additional identical rows change representation.
 

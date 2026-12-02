@@ -111,6 +111,8 @@ Source: (Maier et al., 2025, Table 1, Appendix A.3). https://arxiv.org/abs/2510.
 
 ## Slide 8: The Same Response Under Different Anchors
 
+Product screening: convert one authored purchase-intent response into ratings using two differently worded anchor sets.
+
 Fixed authored response and imposed similarities. The mean rating changes from 4.25 to 3.70.
 
 **Figure description:** Paired bars show category weights 0, 5, 15, 30, and 50 percent for Set 1 and 0, 10, 30, 40, and 20 percent for Set 2. The probability assigned to categories 4 and 5 falls from 80 to 60 percent.
@@ -235,6 +237,8 @@ Source: M5, Section 5.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes
 
 ## Slide 19: Speaking Time Changes the Comparison
 
+Pricing language in earnings calls: managers and analysts contribute different amounts of speech.
+
 Observed calls; heuristic roles. Management includes prepared remarks and Q&A.
 
 **Figure description:** Management has 127 core occurrences in 16,685,338 words, versus analysts' 23 in 2,761,999 words. Rates are 0.076 and 0.083 per 10,000 words.
@@ -351,6 +355,8 @@ Source: M5 §5.27. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analy
 
 ## Slide 30: Follow the Cost into the Bill
 
+Utility disclosures: trace data-center infrastructure spending through cost recovery to residential charges.
+
 Each transition requires evidence appropriate to its institutional stage.
 
 **Figure description:** Investment plans lead to recovery requests, then authorized charges and household bills. New-load revenue and protections can reduce the requested amount. Dashed arrows identify transitions requiring additional records.
@@ -382,6 +388,8 @@ This is directed content analysis with a codebook. Independent human coding has 
 Source: M5 §5.27. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md (Hsieh and Shannon, 2005), https://doi.org/10.1177/1049732305276687; (O'Brien et al., 2014), https://doi.org/10.1097/ACM.0000000000000388; (Gale et al., 2013), https://doi.org/10.1186/1471-2288-13-117; (O'Connor and Joffe, 2020), https://doi.org/10.1177/1609406919899220; (Braun and Clarke, 2021), https://doi.org/10.1080/14780887.2020.1769238.
 
 ## Slide 33: Citations and Supporting Evidence
+
+AI-assisted evidence review: four constructed pricing answers cite sources with different levels of support.
 
 Four fictional pricing questions; authored answers and reference annotations.
 
@@ -476,6 +484,8 @@ Affinity is defined as one divided by travel minutes; coarse adjacency sums affi
 Source: Marketing Analytics Lecture Notes, M5 §5.24. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
 ## Slide 41: Affiliation Groups Depend on the Representation
+
+Marketing journal review, 2023–2026: connect papers through their authors’ university affiliations.
 
 Fractional papers in the six largest of 19 communities. All 745 papers contribute one in total.
 

@@ -390,6 +390,8 @@ Source: ../01_Resources/44_Bad_Controls_and_Project_Exposure/README.md
 
 ## Slide 36: The Same Ranking Leaves Welfare Unresolved
 
+Product choice: identical purchase probabilities and preference rankings can support different monetary valuations.
+
 Same purchases and ranking: USD 4.80 gain or USD 4.90 loss per customer.
 
 **Figure description:** Left: cumulative alternative-minus-baseline purchase changes of +5, −5, −5, and 0 percentage points across four rank cutoffs. Right: gains under value systems (100,2,1,0) and (100,99,98,0).
@@ -402,6 +404,8 @@ Source: M4 §4.29. ../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV
 
 ## Slide 37: A Fitted Response Leaves Its Mechanism Open
 
+Retail cheese sales: a constructed decomposition separates latent tastes from possible restrictions on choice.
+
 An imposed restriction shift is offset by the latent taste distribution.
 
 **Figure description:** Two decompositions preserve the mean observed response and every likelihood contribution. Both have log likelihood −124.520; neither supplies a measured restriction.
@@ -413,6 +417,8 @@ The account data establish the fitted distribution. The taste-versus-restriction
 Source: M4 §4.31.2. ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md
 
 ## Slide 38: Follow the Cost into the Bill
+
+Utility disclosures: trace data-center infrastructure spending through cost recovery to residential charges.
 
 Each transition requires evidence appropriate to its institutional stage.
 

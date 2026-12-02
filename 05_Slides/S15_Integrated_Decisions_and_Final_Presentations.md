@@ -400,6 +400,8 @@ Source: ../01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/README.md 
 
 ## Slide 37: How Agreements Can Shape the Public Record
 
+Company-provided research data: confidentiality and publication terms govern what outsiders can inspect.
+
 Identify actual terms: access, permitted analysis, and publication are separate gates.
 
 **Figure description:** Three gates affect the available records, questions, and outputs. Confidentiality review can protect identities; restrictions on questions or approval of conclusions can shape public evidence. An NDA label alone establishes neither a veto nor its absence.
@@ -411,6 +413,8 @@ An NDA may concern confidentiality alone; a data-use or research agreement may a
 Source: M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
 ## Slide 38: Opening Can Follow Economic Exposure
+
+Phantom data centers: a synthetic comparison includes completed, cancelled, and unexposed projects.
 
 The baseline and donor population change the comparison.
 
@@ -424,6 +428,8 @@ Source: ../03_Data_and_Code/Bad_Controls/README.md
 
 ## Slide 39: Different Questions Have Different Rejection Regions
 
+Data-center electricity study: compare detecting a price effect with excluding a specified harmful increase.
+
 Fixed Gaussian SE: USD 1.059/MWh; 5% tests; illustrative margin USD 2/MWh.
 
 **Figure description:** The horizontal axis is a possible residential reference estimate in USD/MWh. The two-sided zero-null test rejects outside plus or minus 2.075. The positive-margin test rejects when the estimate is below 0.258. The observed 1.749 estimate falls outside both rejection regions.
@@ -435,6 +441,8 @@ Both regions use the same fixed reported uncertainty. The zero-null test detects
 Source: ../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md
 
 ## Slide 40: A Fitted Response Leaves Its Mechanism Open
+
+Retail cheese sales: a constructed decomposition separates latent tastes from possible restrictions on choice.
 
 An imposed restriction shift is offset by the latent taste distribution.
 
@@ -448,6 +456,8 @@ Source: M4 §4.31.2. ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/R
 
 ## Slide 41: Small Weight Changes Can Change the First Item
 
+Product recommendations: a customer’s stated goal and predicted relevance receive different weights.
+
 Synthetic item scores. Relevance and goal scores stay fixed.
 
 **Figure description:** A ranks first at low goal weights, B in a middle range, and C at high weights. The maximizing item switches at crossings even though each score changes smoothly.
@@ -460,6 +470,8 @@ Source: M7, Section 7.12.1, Marketing Analytics Lecture Notes. ../06_Lecture_Not
 
 ## Slide 42: Average and Marginal Returns Can Disagree
 
+Marketing budgets: allocate the next dollar across channels with different response curves.
+
 Synthetic known response curves. Total spending is fixed at 60 thousand dollars.
 
 **Figure description:** At the starting allocation, A has higher average return while B has higher marginal return. A transfer from A to B increases total contribution.
@@ -471,6 +483,8 @@ The response curves are 100 times one minus exp(-sA/20) and 80 times one minus e
 Source: M8, Section 8.4, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md
 
 ## Slide 43: Compare Reasons for Rejecting Each Principle
+
+Subscription cancellation: compare mandatory retention talks with optional offers after a valid exit request (Scanlon, 1998).
 
 Compare affected positions and feasible alternatives; answer the strongest objection.
 

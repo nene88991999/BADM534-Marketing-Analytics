@@ -382,6 +382,8 @@ Source: M7 §7.25. ../03_Data_and_Code/Conformal_Prediction/complaint_sets.py
 
 ## Slide 31: Reconstruction and Customer Review
 
+Synthetic customer records: compare preserving dominant stylistic variation with retaining a signal for review.
+
 A preserves dominant variation while losing the signal required for review.
 
 **Figure description:** Four invented vectors have style coordinates of plus or minus 100 and review coordinates of plus or minus 1. A has 0.010% total FVU and 0 of 2 review recall; B has 0.040% FVU and 2 of 2 recall. Rescaling style to 1 reverses the FVU ranking without changing routing.
@@ -407,6 +409,8 @@ V_j is the sum of squared deviations from the coordinate mean. Each component FV
 Source: M7 §§7.39–7.40. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md Nathan Delisle and Chenhao Tan, Massive Activations Confound Sparse Autoencoders, v1. https://arxiv.org/abs/2611.13548v1
 
 ## Slide 33: Exact Reconstruction, Different Features
+
+Model interpretation: two dictionaries reconstruct the same synthetic response using different features.
 
 The selected dictionary determines the contribution removed.
 
@@ -520,6 +524,8 @@ Source: M7 §§7.29–7.30. ../03_Data_and_Code/Anomaly_Diagnosis/README.md
 
 ## Slide 42: A Changed Record Needs a Matched Comparison
 
+Virtual-customer tests: edit a fictional record’s ownership, memory, ability, or goal and compare responses.
+
 Hold the model and task fixed; compare action, report, and control outcomes.
 
 **Figure description:** A record intervention branches into action choices, matched and unrelated controls, and a separately elicited report. The final interpretation preserves coverage and answer-order checks.
@@ -532,6 +538,8 @@ Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins]
 
 ## Slide 43: Stable Answers Can Ignore the Record
 
+Virtual-customer tests: copy or delete fictional histories, then check whether the model uses the changed record.
+
 Recorded model outputs on fiction: stability and control accuracy answer different questions.
 
 **Figure description:** Three model sizes are compared on agreement after copying, rewriting, and removing history, alongside arithmetic-control accuracy. Each agreement pools 24 matched behavior probes; arithmetic uses 168 prompts.
@@ -543,6 +551,8 @@ A constant answer rule can preserve every response across copies and deleted his
 Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).
 
 ## Slide 44: Nike: Forecasts and a Changed Marketplace
+
+Nike acquired Zodiac in 2018 to support its direct strategy; later disclosures reassessed channel balance.
 
 A channel decision can change the conditions behind a forecast.
 

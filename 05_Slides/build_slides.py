@@ -47,6 +47,8 @@ def frame_tex(s):
                 '\\end{tikzpicture}\n')
     else:
         body='\\begin{frame}'+('[fragile]' if kind=='code' else '')+'{'+esc(s['title'])+'}\n\\usebeamercolor[fg]{normal text}\n'
+        if s.get('context'):
+            body+='\\framesubtitle{\\fontsize{11}{13.2}\\selectfont\\mdseries '+esc(s['context'])+'}\n'
         if kind=='bullets':
             body+='\\vfill\n\\begin{slidebullets}\n'+'\n'.join('\\item '+esc(x) for x in s['bullets'])+'\n\\end{slidebullets}\n\\vfill\n'
         elif kind=='equation':
@@ -60,6 +62,8 @@ def frame_tex(s):
             height = float(s.get('figure_height', 0.65))
             if not 0 < height <= 0.8:
                 raise ValueError('Figure height must be between zero and 0.8')
+            if s.get('context'):
+                height -= 0.08
             body+='\\begin{adjustbox}{max width=0.98\\textwidth,max totalheight='+str(height)+'\\textheight}\n\\input{'+s['figure']+'}\n\\end{adjustbox}\n\\endgroup\n\\par\\medskip\n{\\small '+esc(s['caption'])+'\\par}\n'
         elif kind=='code':
             body+='\\noindent '+esc(s['intro'])+'\n\\begin{lstlisting}\n'+s['code'].rstrip()+'\n\\end{lstlisting}\n{\\small '+esc(s['check'])+'\\par}\n'
@@ -89,6 +93,8 @@ def companion(session):
     lines+=['','## Slide 1: '+session['title'],'','Marketing Analytics. By Nathan Yang.']
     for n,s in enumerate(session['slides'],2):
         lines+=['',f"## Slide {n}: {s['title']}",'']
+        if s.get('context'):
+            lines += [s['context'], '']
         k=s['kind']
         if k=='bullets': lines+=['- '+x for x in s['bullets']]
         elif k=='equation': lines += [s['intro'],'','$$',s['equation'],'$$','',s['interpretation']]

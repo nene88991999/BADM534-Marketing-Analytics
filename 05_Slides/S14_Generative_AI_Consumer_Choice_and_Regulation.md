@@ -147,6 +147,8 @@ Source: Marketing Dialectics, §§9.1–9.3. ../06_Lecture_Notes/modules/M09_Mar
 
 ## Slide 11: The Definition Does Not Supply Permission
 
+Virtual customers: a model of a person’s choices raises separate questions about representation and permission.
+
 A functional description leaves identity, authority, and moral justification open.
 
 **Figure description:** Four panels distinguish prediction, preservation of reasons, authority to act for the human, and possible interests of the artificial system.
@@ -194,6 +196,8 @@ Source: Marketing Dialectics, §9.10. ../06_Lecture_Notes/modules/M09_Marketing_
 
 ## Slide 15: Commercial Rewards and Analytical Judgment
 
+Engagement design: a platform rewards continued use while an analyst owes users truthful evaluation and control.
+
 Specify the responsibility that a competing interest threatens.
 
 **Figure description:** Employer rewards and responsibilities both influence analytical judgment. A decision affects users, whose effective challenge can change its objective and interpretation.
@@ -216,6 +220,8 @@ Source: M9 §§9.56.2–9.56.4. [Conceptual-engineering readings](../01_Resource
 
 ## Slide 17: Who Bears the Cost of Rigor?
 
+Consumer protection: compare waiting for a specified causal threshold with investigating a credible concern now.
+
 Specify the requirement, response, affected people, and feasible alternative.
 
 **Figure description:** The same available records feed two institutional rules. One withholds every response pending a causal threshold; the other permits an inquiry or safeguard while attribution remains open. Compare continued exposure with the burdens of acting over the same horizon. This conceptual comparison supplies no estimated effect.
@@ -227,6 +233,8 @@ The proposed cost of rigor concerns the burdens created when satisfying an evide
 Source: M9 §9.56.3. [Concept-development worksheet](../07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md).
 
 ## Slide 18: Compare Reasons for Rejecting Each Principle
+
+Subscription cancellation: compare mandatory retention talks with optional offers after a valid exit request (Scanlon, 1998).
 
 Compare affected positions and feasible alternatives; answer the strongest objection.
 
@@ -338,6 +346,8 @@ Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
 ## Slide 28: The HBS No-Increase Claim is Misleading
 
+Data-center electricity study: HBS coverage describes no price increase for the four-developer subgroup (Kost, 2026).
+
 - Weak detection does not establish small economic costs.
 - The four-developer estimate leaves positive price increases unresolved.
 - The categorical historical reassurance warrants correction.
@@ -347,6 +357,8 @@ The categorical subgroup claim is documented in M8 §8.31 (Kost, 2026). Table 4 
 Source: (Kost, 2026): https://www.library.hbs.edu/working-knowledge/blaming-data-centers-for-higher-electric-bills-its-not-that-simple ; (Rana et al., 2026, Table 4); (Zhao, 2026): https://www.theenergymag.com/news/market-news/data-center-add-little-home-power-cost-study ; M8 §8.31.1 and M9 §9.26. ../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md
 
 ## Slide 29: The Same Average Can Conceal Unequal Burdens
+
+Household electricity: a common average price increase can conceal different allocations across residents.
 
 Synthetic monthly allocations. The same average leaves household burdens unresolved.
 
@@ -360,6 +372,8 @@ Source: M9 §§9.25–9.26. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics
 
 ## Slide 30: Public Authority Can Magnify a Weak Inference
 
+Electricity-cost claims: institutional prestige can widen the reach of an inference drawn from weak detection.
+
 The public claim must preserve uncertainty that changes its interpretation.
 
 **Figure description:** An uncertain estimate can be turned into categorical reassurance and amplified by institutional publicity. Correction targets the claim at the same public stage.
@@ -372,17 +386,21 @@ Source: Marketing Analytics Lecture Notes, corresponding module.
 
 ## Slide 31: A Familiar Pattern Can Conceal Danger
 
+On Induction: daily feeding ends in slaughter for the chicken (Russell, 1912, ch. VI).
+
 More detail earns its place when it helps distinguish the processes.
 
 **Figure description:** One repeated feeding history branches to continued care and preparation for slaughter. The branches imply different future treatment. A separate box identifies evidence about purpose, arrangements, and other birds as potentially distinguishing the accounts. This is a conceptual comparison with no estimated probabilities.
 
 [Editable TikZ](../06_Lecture_Notes/figures/M09_induction_and_mechanism.tex)
 
-The example concerns induction: an observed regularity does not by itself establish future safety. A richer model can fit that regularity while leaving the generating process unresolved. Useful refinement supplies evidence with different implications under the competing accounts. The nuance trap arises when additions merely accommodate observations without disciplining the explanation (Healy, 2017). In the pricing construction, distinct taste and restriction components preserve the same likelihood; in the electricity case, future obligations require institutional records. These are related limits of inference, with different formal structures. A rule advertising safety whenever a test fails to reject rewards insensitive measurement. Kantian respect concerns the household’s ability to assess the offered reasons; Confucian trustworthiness requires descriptions that match evidence and correction when they fail. Self-interest motivates scrutiny without establishing deliberate deception. A proportionate inquiry can be justified before a liability claim is established.
+Daily feeding leads a chicken to expect food from the person who eventually kills it (Russell, 1912, chapter VI, On Induction). The feeding history leaves continued care and preparation for slaughter consistent with observation. Evidence about purpose, arrangements, or other birds could distinguish these processes. A richer model can fit the same history while leaving that distinction unresolved. The nuance trap arises when additions merely accommodate observations without disciplining the explanation (Healy, 2017). In the pricing construction, distinct taste and restriction components preserve the same likelihood; in the electricity case, future obligations require institutional records. These are related limits of inference, with different formal structures. A rule advertising safety whenever a test fails to reject rewards insensitive measurement. Kantian respect concerns the household’s ability to assess the offered reasons; Confucian trustworthiness requires descriptions that match evidence and correction when they fail. Self-interest motivates scrutiny without establishing deliberate deception. A proportionate inquiry can be justified before a liability claim is established.
 
 Source: (Russell, 1912), [On Induction](https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_6); (Healy, 2017, pp. 120–123), [article](https://doi.org/10.1177/0735275117709046); M9 §9.67.6. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
 ## Slide 32: Nike: From Endorsement to Reassessment
+
+Nike’s acquisition of Zodiac connected customer-lifetime-value forecasts to a wider direct-to-consumer strategy.
 
 - 2018: acquisition established commercial commitment.
 - 2023: a trade interview praised Nike and reserved causal attribution.
@@ -403,6 +421,8 @@ A paper need not be released in a form that attaches unsupported reassurance to 
 Source: M9 §§9.28–9.30. ../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md
 
 ## Slide 34: Technical Credibility Leaves Further Questions
+
+Public endorsements of analytics: distinguish forecast performance, strategic benefit, and permission to act.
 
 A forecast, a strategic return, and permission need different reasons.
 
@@ -446,6 +466,8 @@ Source: ../01_Resources/16_AI_Experimentation_and_Pricing/02_Policy/README.md
 
 ## Slide 38: Created Records and Reasons Owed to People
 
+Household electricity records: institutions choose the categories and access rules used to evaluate costs.
+
 Creation, evidential warrant, and justification require different premises.
 
 **Figure description:** Creation concerns purpose, schema, authority, and revision. Evidence concerns events, coverage, and comparison. Justification concerns people, objections, and alternatives. An objection can require changes to the evidence or the practice.
@@ -457,6 +479,8 @@ The artifactual application asks who designed the record and what practices gove
 Source: M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
 ## Slide 39: How Agreements Can Shape the Public Record
+
+Company-provided research data: confidentiality and publication terms govern what outsiders can inspect.
 
 Identify actual terms: access, permitted analysis, and publication are separate gates.
 
@@ -515,6 +539,8 @@ A maxim should faithfully describe the actual rule of action (Kant, 1785, 4:400n
 Source: M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
 ## Slide 44: How Correction Becomes Possible
+
+Research integrity: revisit the archived car-insurance mileage records behind a retracted honesty study.
 
 Access, investigation, response, and institutional action work together.
 
