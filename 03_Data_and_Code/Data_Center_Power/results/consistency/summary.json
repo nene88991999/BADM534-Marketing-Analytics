@@ -1,0 +1,79 @@
+{
+  "source_sha256": "8893d5ca22d089763beb120b3bdee40d120ae94beea21e0aff7c9d1e237b9e53",
+  "checked_on": "2026-12-03",
+  "capacity": {
+    "subset_excess_mw": "170.49",
+    "smallest_excess_after_rounding_mw": "156.395",
+    "excluded_count": 697,
+    "implied_excluded_mean_mw": "-0.2446054519368723098995695839",
+    "excluded_mean_interval": [
+      "-0.2648278335724533715925394548",
+      "-0.2243830703012912482065997131"
+    ],
+    "cloud_third_count_matches": true,
+    "cloud_third_total_difference_mw": "3.07",
+    "cloud_third_total_rounding_compatible": true,
+    "all_individual_summary_constraints_pass": true
+  },
+  "inference": {
+    "coefficients": 48,
+    "normal_incompatible": [],
+    "t_incompatible": [
+      "residential_ratio_fe"
+    ],
+    "both_prose_pvalues_compatible": true
+  },
+  "donors": {
+    "rows": 83,
+    "invalid_largest_weights": [],
+    "summary_checks": 10,
+    "all_summary_checks_pass": true,
+    "industrial_only": [
+      "Tennessee Valley Authority"
+    ],
+    "residential_only": []
+  },
+  "cross_text": {
+    "virginia_difference_mw": "744.61",
+    "developer_wald_p_interval": [
+      "0.1005",
+      "0.1015"
+    ],
+    "developer_wald_below_10_percent": false,
+    "a2_cloud_total_mw": "24948.14",
+    "a3_cloud_total_mw": "24947.00",
+    "cloud_totals_intervals_overlap": true,
+    "industrial_reference_effect": "5.408465608465608465608465608",
+    "industrial_baseline_percent": "7.972384446441050214635120295",
+    "industrial_growth_share_percent": "15.76812130747990806299844201",
+    "industrial_2020_discount_percent": "33.03721251603987760339551870",
+    "residential_2020_discount_percent": "7.193812420214763084778854096",
+    "residential_reference_effect": "1.749206349206349206349206349",
+    "residential_baseline_percent": "1.415330001785216608422369406",
+    "residential_growth_share_percent": "4.043472836815416565763306401"
+  },
+  "sample": {
+    "model_columns": 32,
+    "all_broad_count_bounds_pass": true,
+    "eligible_facilities": 561,
+    "retained_facilities": 385,
+    "excluded_facilities": 176,
+    "retained_fraction": 0.6862745098039216,
+    "exact_row_membership_verified": false
+  },
+  "duplicates": {
+    "repeated_coefficient_se_pairs": [
+      {
+        "estimate": "0.005",
+        "se": "0.002",
+        "ids": [
+          "residential_mw_no_fe",
+          "residential_mw_fe"
+        ]
+      }
+    ],
+    "embedded_image_count": 10,
+    "unique_image_hashes": 10,
+    "scope": "Exact image payload equality only; curves, confidence intervals, and source data are not numerically reconstructed."
+  }
+}

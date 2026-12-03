@@ -29,3 +29,7 @@ This companion is a selective guide and original assessment, not a full text con
 ## Detailed Power and Identification Assessment
 
 The [extended assessment](DEEPER_POWER_ASSESSMENT.md) provides table-level uncertainty, detection and harm-exclusion power, direct-contrast sensitivity, donor concentration bounds, and an algebraic assessment of the post-entry fixed-effects design. [Complete code and numerical companions](../../03_Data_and_Code/Data_Center_Power/README.md) preserve source locations and separate published estimates from hypothetical scenarios.
+
+## Internal Consistency of Reported Results
+
+Table A.3's reported counts and means imply more capacity in the above-10-MW subset than in all facilities. The discrepancy survives rounding by at least 156.395 MW. The [consistency assessment](INTERNAL_CONSISTENCY_ASSESSMENT.md) documents this contradiction, unreconciled prose-table differences, and passing checks of regression stars, subgroup sums, and donor summaries. A corrected inventory and executable construction files are needed to determine whether the descriptive error affects the regression treatment. The source PDF remains unchanged.

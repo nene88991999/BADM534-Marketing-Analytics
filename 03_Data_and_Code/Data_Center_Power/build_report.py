@@ -13,7 +13,9 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--pandoc', default='pandoc')
     parser.add_argument('--tectonic', default='tectonic')
+    parser.add_argument('--assessment', choices=['power', 'consistency'], default='power')
     args = parser.parse_args()
+    report = REPORT if args.assessment == 'power' else REPORT.with_name('INTERNAL_CONSISTENCY_ASSESSMENT.md')
     pandoc = str(Path(args.pandoc).resolve()) if '/' in args.pandoc else args.pandoc
     tectonic = str(Path(args.tectonic).resolve()) if '/' in args.tectonic else args.tectonic
     with tempfile.TemporaryDirectory(prefix='data-center-report-') as work:
@@ -57,24 +59,37 @@ def main():
 \begin{document}
 \maketitle
 '''
+        if args.assessment == 'consistency':
+            preamble = preamble.replace('Data Centers, Electricity Prices, and Statistical Power',
+                                         'Data Centers and Electricity Prices: Internal Consistency')
+            preamble = preamble.replace('Precision, Small-Effect Claims, Heterogeneity, and Identification',
+                                         'Capacity Accounting, Statistical Reporting, and Reproducibility')
+            preamble = preamble.replace('Data-Center Power Assessment', 'Internal Consistency')
+            preamble = preamble.replace(r'\setlength{\parskip}{4pt}', r'\setlength{\parskip}{3pt}')
+            preamble = preamble.replace(r'\linespread{1.04}', r'\linespread{1.02}')
         tex = work / 'report.tex'
-        subprocess.run([pandoc, str(REPORT), '--from=markdown+raw_tex', '--to=latex', '--output', str(tex)],
-                       cwd=REPORT.parent, check=True)
+        subprocess.run([pandoc, str(report), '--from=markdown+raw_tex', '--to=latex', '--output', str(tex)],
+                       cwd=report.parent, check=True)
         text = tex.read_text()
         def image_path(match):
-            path = (REPORT.parent / match.group(2)).resolve()
+            path = (report.parent / match.group(2)).resolve()
             vector = path.with_suffix('.pdf')
             if vector.is_file():
                 path = vector
             return match.group(1) + '{' + str(path) + '}'
         text = re.sub(r'(\\includegraphics(?:\[[^\]]*\])?)\{([^}]+)\}', image_path, text)
-        # All six report tables are short; keep their headers and rows together.
+        # The report tables are short; keep their headers and rows together.
         text = text.replace('\\begin{longtable}', '\\Needspace{12\\baselineskip}\n\\begin{longtable}')
         # Honor explicit first-paragraph indentation convention in generated TeX.
         text = re.sub(r'(\\label\{[^\n]*\}\}\s*)', r'\1\n\\noindent\n', text)
+        if args.assessment == 'consistency':
+            text = re.sub(r'(\\hypertarget\{[^\n]+\}\{%\n\\(?:sub)*section)',
+                          r'\\Needspace{5\\baselineskip}\n\1', text)
+            text = re.sub(r'\\Needspace\{5\\baselineskip\}(\n\\hypertarget\{[^\n]+\}\{%\n\\section)',
+                          r'\\Needspace{8\\baselineskip}\1', text)
         tex.write_text(preamble + text + '\n\\end{document}\n')
-        subprocess.run([tectonic, str(tex), '--outdir', str(work)], cwd=REPORT.parent, check=True)
-        destination = REPORT.with_suffix('.pdf')
+        subprocess.run([tectonic, str(tex), '--outdir', str(work)], cwd=report.parent, check=True)
+        destination = report.with_suffix('.pdf')
         payload = (work / 'report.pdf').read_bytes()
         if not payload.startswith(b'%PDF-'):
             raise ValueError('Build output is not a PDF')

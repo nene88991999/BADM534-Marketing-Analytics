@@ -40,3 +40,19 @@ git diff --check
 ```
 
 The manifest records dependency versions and hashes of inputs, original programs, numerical outputs, figures, and the report. Byte hashes identify this saved execution; PDF metadata may change across builds without changing the underlying numerical results. The report builder resolves image paths from the repository and uses the vector PDF figures when available.
+
+## Internal-Consistency Assessment
+
+The original `consistency.py` executed against the same source hash on December 3, 2026. It produced seven CSV files and `results/consistency/summary.json`. The inputs contain all five Table A.3 capacity columns and all 48 regression star categories, linked to the existing coefficient and donor transcriptions. The program also records selected prose-table comparisons with PDF page references.
+
+Eight additional numerical tests passed, giving 24 passing tests across the package. They check decimal precision and signed intervals, an independent integer-arithmetic proof of the capacity contradiction, an explicit feasible developer partition, sharp median/endpoint bounds against linear programming, p-value envelopes against dense grids, a one-star rounding example, a joint feasible coefficient/SE/p-value example, and transcription-key reconciliation. Passing software tests include detection of the source contradiction; they do not mean that every source check passed.
+
+The empirical checks cover 48 regression star categories, two prose linear combinations, ten donor-summary statistics, 83 donor weight bounds, 32 model-column observation counts, five capacity-summary groups, repeated coefficient–SE pairs, and all ten embedded raster images. Source Tables 1–7, A.1, and A.3 were visually checked; text extraction supplied the remaining comparisons. The complete eight-page companion PDF was rendered and inspected for equations, table readability, paragraph continuity, headings, and page boundaries. One short source paragraph was omitted from the PDF's final page after review because its provenance and commands were already preserved in this documentation and the source review.
+
+The image check establishes only that decoded image payloads have different hashes. The regression p-value checks establish compatibility with rounding under specified reference distributions. Facility IDs, complete estimation inputs, covariance matrices, plot arrays, and full donor vectors were unavailable. No source-data authentication, curve-level duplicate assessment, or empirical re-estimation is claimed. The source PDF and the previous power estimates and figures remain unchanged.
+
+```bash
+python 03_Data_and_Code/Data_Center_Power/consistency.py
+python -m unittest discover -s 03_Data_and_Code/Data_Center_Power -p 'test_*.py' -v
+python 03_Data_and_Code/Data_Center_Power/build_report.py --assessment consistency --pandoc /path/to/pandoc --tectonic /path/to/tectonic
+```

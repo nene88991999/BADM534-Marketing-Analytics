@@ -584,6 +584,7 @@
     "01_Resources/41_Statistical_Claims_and_Decisions/PVALUE_CALIBRATION.md",
     "01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md",
     "01_Resources/41_Statistical_Claims_and_Decisions/DEEPER_POWER_ASSESSMENT.md",
+    "01_Resources/41_Statistical_Claims_and_Decisions/INTERNAL_CONSISTENCY_ASSESSMENT.md",
     "03_Data_and_Code/Data_Center_Power/README.md",
     "03_Data_and_Code/Data_Center_Power/VERIFICATION.md",
     "03_Data_and_Code/Data_Center_Power/DATA_DICTIONARY.md"
@@ -1703,6 +1704,23 @@
       "independent_checks_passed": 16,
       "empirical_replication": false,
       "scope": "Reported-table design sensitivity and exact synthetic identification examples; no underlying utility panel or full covariance matrix."
+    },
+    "internal_consistency_assessment": {
+      "updated_on": "2026-12-03",
+      "report": "01_Resources/41_Statistical_Claims_and_Decisions/INTERNAL_CONSISTENCY_ASSESSMENT.md",
+      "pdf": "01_Resources/41_Statistical_Claims_and_Decisions/INTERNAL_CONSISTENCY_ASSESSMENT.pdf",
+      "examples": "03_Data_and_Code/Data_Center_Power/README.md",
+      "verification": "03_Data_and_Code/Data_Center_Power/VERIFICATION.md",
+      "results": "03_Data_and_Code/Data_Center_Power/results/consistency/summary.json",
+      "capacity_groups": 5,
+      "coefficient_star_checks": 48,
+      "donor_rows": 83,
+      "model_columns": 32,
+      "numerical_tables": 7,
+      "additional_tests_passed": 8,
+      "package_tests_passed": 24,
+      "empirical_replication": false,
+      "scope": "Rounding-aware reported-summary feasibility, statistical reporting, donor and sample accounting, exact-image screening, and provenance. One within-table capacity contradiction; no inference of deliberate fabrication or verified effect on regression inputs."
     }
   },
   "logic_and_inverse_power": {

@@ -10,7 +10,8 @@
     "python": "3.13.5",
     "numpy": "2.1.3",
     "scipy": "1.15.3",
-    "matplotlib": "3.10.0"
+    "matplotlib": "3.10.0",
+    "pypdf": "6.10.0"
   },
   "input_estimate_pairs": 50,
   "input_donor_rows": 83,
@@ -36,19 +37,49 @@
       "sha256": "780a383d21930e75395e88a27823211e47d91816386f755b71963054b4cf304c"
     },
     {
+      "path": "01_Resources/41_Statistical_Claims_and_Decisions/INTERNAL_CONSISTENCY_ASSESSMENT.md",
+      "bytes": 25959,
+      "sha256": "f5524d49ebc02abe0c24b9b0ebe929a5821cd61b107518080243f9d579354fec"
+    },
+    {
+      "path": "01_Resources/41_Statistical_Claims_and_Decisions/INTERNAL_CONSISTENCY_ASSESSMENT.pdf",
+      "bytes": 70352,
+      "sha256": "af0019ecd1cd5a47878c3de48d8c4a8b8eff4f5b1b2b8b333cefc44e040f4628"
+    },
+    {
+      "path": "01_Resources/41_Statistical_Claims_and_Decisions/PAPER_COMPANION.md",
+      "bytes": 4860,
+      "sha256": "3865fbb3c89d42dcdd0f196c940ce0c9a1f919f312801c112b54a042412fd3ae"
+    },
+    {
+      "path": "01_Resources/41_Statistical_Claims_and_Decisions/README.md",
+      "bytes": 7989,
+      "sha256": "4a90fdd69a3688c2cafbb5ea0efaa9caa456002b0681a175db0455507797000e"
+    },
+    {
+      "path": "01_Resources/41_Statistical_Claims_and_Decisions/SOURCE_REVIEW.md",
+      "bytes": 10817,
+      "sha256": "5c641a76a11fcd825552db484352df084af53ecfd2b8c416d0b1860f0ce27969"
+    },
+    {
+      "path": "01_Resources/41_Statistical_Claims_and_Decisions/catalog.json",
+      "bytes": 7908,
+      "sha256": "a6d2e39012ff5be09036500c7137e56f70d54ccebf294889266423ccfbe561a8"
+    },
+    {
       "path": "03_Data_and_Code/Data_Center_Power/DATA_DICTIONARY.md",
-      "bytes": 5484,
-      "sha256": "53d1e7d91d70c197d34a45230f4cc561fd61a31ab3a55e200e9303af337ef6bc"
+      "bytes": 8391,
+      "sha256": "e0dc41c0a422dfa633398291634d42982c1d060c266e20ae0e2ea3f8851f19a0"
     },
     {
       "path": "03_Data_and_Code/Data_Center_Power/README.md",
-      "bytes": 4836,
-      "sha256": "5189a72c94586e04944fdaa5ea914c0cba696f8d654a8da8a44f32461240befb"
+      "bytes": 6022,
+      "sha256": "650de2a481b4122e9e030febabc2c6913b00d19969032ce19f452d2a6b0826ed"
     },
     {
       "path": "03_Data_and_Code/Data_Center_Power/VERIFICATION.md",
-      "bytes": 4384,
-      "sha256": "247ffa68951072cdc155639a9a7ef59d302ec74a4c68ce5c358debe6aa974cc5"
+      "bytes": 6904,
+      "sha256": "370354619e056a602553067ea4abbbfe915ee65e70d28907da1472ffdc42a952"
     },
     {
       "path": "03_Data_and_Code/Data_Center_Power/analyze.py",
@@ -57,8 +88,18 @@
     },
     {
       "path": "03_Data_and_Code/Data_Center_Power/build_report.py",
-      "bytes": 3833,
-      "sha256": "05abb006b0da38ab111f71081755750ccdf6d2431474b8e134cf9f2c455fedb8"
+      "bytes": 5134,
+      "sha256": "5767f1b668e4111d2b50d2c2d7ee7056a9a0f6fdc8eb54045e4e2022bc04937f"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/capacity_summaries.csv",
+      "bytes": 312,
+      "sha256": "d17929eb4f00754a71de04371cc9b361e9d9aa61b4716680b92f31e91f2a19bf"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/consistency.py",
+      "bytes": 13934,
+      "sha256": "bc086ab37a733306ae8b243c25f5a45b18a8f44a95689ec9ca632b76e5cf6496"
     },
     {
       "path": "03_Data_and_Code/Data_Center_Power/donor_diagnostics.csv",
@@ -71,6 +112,11 @@
       "sha256": "def71ec981e3e51a2c23159296c349fa1f57745047d7d178c7a00dcad110c750"
     },
     {
+      "path": "03_Data_and_Code/Data_Center_Power/reported_stars.csv",
+      "bytes": 1019,
+      "sha256": "5703f75fca16bf95261f626eb195e466af9f88d0f5b20f18d73aceb0d005256c"
+    },
+    {
       "path": "03_Data_and_Code/Data_Center_Power/results/bias_sensitivity.csv",
       "bytes": 652,
       "sha256": "bec1cdd308e2fb37e8df570a3af8ee3b20dad2407ee5617a4186ee454032cfa8"
@@ -79,6 +125,46 @@
       "path": "03_Data_and_Code/Data_Center_Power/results/common_exposure_scenarios.csv",
       "bytes": 719,
       "sha256": "bbca0c5b69c11f32d2bf53e58c187082db0256d8fd2ab6e3cba065a0000c9226"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/consistency/capacity_totals.csv",
+      "bytes": 717,
+      "sha256": "13411a6fa94ec3f7bda97f88ee0ae8f714ad4edf00ccd7261a05fb1bad21bb8b"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/consistency/cross_text.csv",
+      "bytes": 278,
+      "sha256": "444806b727bd329aadc9108e3dca9ed6393932b15f5ed7d5fd536863383aecd8"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/consistency/donor_summaries.csv",
+      "bytes": 502,
+      "sha256": "b3dc9eedf1783d804f51ed53d1ba9027d8fbf254c2054801acb743a503b50c4c"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/consistency/embedded_images.csv",
+      "bytes": 926,
+      "sha256": "15b3cc14911e047d7337a7b1175fb3d0673692f9d98eaa1a69bdc67b10704415"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/consistency/linear_combinations.csv",
+      "bytes": 345,
+      "sha256": "061def8c15c245c62a0e4f8a0e60d38ce3b950d5645c635ca640f80eb7015554"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/consistency/sample_counts.csv",
+      "bytes": 688,
+      "sha256": "43082194b4c1362202389a453aff8d79f46601100b144d12022ab2660027df78"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/consistency/stars.csv",
+      "bytes": 7164,
+      "sha256": "70375730eab55e5d293f4011d12c19e3546b0fb813e2591d327c16a30610a77c"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/consistency/summary.json",
+      "bytes": 2592,
+      "sha256": "59afc7af785a920e977a563a4189182ba692cf0b01f59c1b5c56155ec684481e"
     },
     {
       "path": "03_Data_and_Code/Data_Center_Power/results/contrast_covariance.pdf",
@@ -184,6 +270,30 @@
       "path": "03_Data_and_Code/Data_Center_Power/test_analysis.py",
       "bytes": 8100,
       "sha256": "0abcbd0ef024b75bfa5f00fce12650ae683c36fae9dc668a48c1e8fb7b64210d"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/test_consistency.py",
+      "bytes": 4062,
+      "sha256": "c9f7889c4d2b52ac0ce3f582e0dfb4e5449448c01f08f3d93020201b61486a00"
     }
-  ]
+  ],
+  "internal_consistency": {
+    "checked_on": "2026-12-03",
+    "capacity_groups": 5,
+    "coefficient_star_checks": 48,
+    "normal_star_categories_compatible": 48,
+    "donor_rows": 83,
+    "donor_summary_checks": 10,
+    "model_columns": 32,
+    "embedded_images": 10,
+    "unique_image_hashes": 10,
+    "csv_outputs": 7,
+    "report_pages": 8,
+    "rendered_pages_inspected": 8,
+    "additional_tests_passed": 8,
+    "package_tests_passed": 24,
+    "smallest_subset_excess_after_rounding_mw": "156.395",
+    "full_utility_panel_replication": false,
+    "source_pdf_unchanged": true
+  }
 }
