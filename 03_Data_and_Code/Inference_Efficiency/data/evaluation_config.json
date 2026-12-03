@@ -1,0 +1,22 @@
+{
+  "data_status": "Authored synthetic teaching fixture; no customer or model observations",
+  "created_on": "2026-12-02",
+  "configurations": [
+    "A",
+    "B"
+  ],
+  "tasks_per_configuration": 4,
+  "samples_per_task": 3,
+  "sampling": "No stochastic generation; sample_idx labels constructed repetitions",
+  "model": null,
+  "runtime": null,
+  "hardware": null,
+  "seq_seed": null,
+  "policy": "Unused items qualify through day 30, inclusive. Eligible refunds equal price_cents; denials have zero refund.",
+  "action_evidence": "action_completed is a separate authored receipt, not a claim parsed from the answer",
+  "rubrics": {
+    "eligibility-v1": "Valid format and correct eligibility decision",
+    "resolution-v1": "eligibility-v1, correct refund amount, and completed action receipt"
+  },
+  "missing_response_rule": "Retain all attempts; invalid formats and timeouts fail both rubrics"
+}

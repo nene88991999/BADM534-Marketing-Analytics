@@ -1,12 +1,12 @@
 # Choosing a Configuration for a Customer-Service Assistant
 
-A retailer compares response quality, waiting time, operating cost, and correct resolution when selecting an assistant. The implemented case connects [M7 §§7.31–7.32](../../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md), [Session 11](../../05_Slides/S11_Prediction_Validation_and_Marketing_Actions.md), [two complete Python programs](../../03_Data_and_Code/Inference_Efficiency/README.md), and [optional ungraded practice](../../07_Labs/Inference_Efficiency/README.md).
+A retailer compares response quality, waiting time, operating cost, and correct resolution when selecting an assistant. The implemented case connects [M7 §§7.31–7.32](../../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md), [Session 11](../../05_Slides/S11_Prediction_Validation_and_Marketing_Actions.md), [three complete Python programs](../../03_Data_and_Code/Inference_Efficiency/README.md), and [optional ungraded practice](../../07_Labs/Inference_Efficiency/README.md).
 
-## Ten-Minute Classroom Comparison
+## Classroom Comparison
 
-Use minutes 60–70 of Session 11, within its existing worked-comparison allocation. Compare the source paper's 26B length-four and length-twelve rows: block efficiency rises from 3.27 to 4.39 while throughput falls from 334.0 to 209.5 tokens per second. Explain drafting and verification work, then use the original synthetic curve to separate progress per pass from total time. Compare target-only and two-stage tuning on SciQA, preserving the distinction between teacher-forced next-token accuracy and whole-answer correctness.
+Session 11 uses slide 34 for a fixed-step acceptance sensitivity and slide 45 for the customer-service comparison, within the existing application and closing-discussion blocks. Hold 20 imposed steps per second and draft length three fixed while varying the assumed acceptance fraction from 0.50 to 0.75. Then compare format validity, eligibility, and resolution on identical saved responses under two explicit rubrics. Distinguish four tasks from twelve responses per configuration and preserve the timeout.
 
-The customer-service table then contrasts token agreement, generated answers, and correct automatic resolution. Failed requests remain in the denominator. Full coding practice is optional outside this ten-minute discussion. The existing conformal Python exercise, anomaly-diagnosis block, and 170-minute meeting remain in place.
+The earlier G-MTP drafting-length and teacher-forced accuracy comparisons remain in M7 §§7.31–7.32 and the optional lab. The feature-interpretation points formerly on slide 34 remain beside the existing reconstruction example on slide 33 and in the full notes. Sessions 1 and 7 connect configuration records and generator–judge comparisons. Each meeting retains 45 slides, 170 minutes, and its existing midpoint activity.
 
 ## Original Synthetic Programs
 
@@ -19,3 +19,7 @@ Two editable TikZ diagrams separate token verification from task evaluation and 
 ## Customer Outcomes
 
 Cheaper inference can expand access to assistance or increase automated persuasion. Evaluate correct resolution, unwanted contacts, routes to human review, and the ability to correct an answer. These marketing implications are application questions, separate from the source paper's decoding evidence.
+
+## Preserved Responses and Alternative Rubrics
+
+The third program reads four additional authored requests and 24 fixed responses, checks every configuration–task–sample key, and scores eligibility and resolution separately. Configuration B has eleven correct eligibility decisions to A's nine, while A has eight correct resolutions to B's seven. Both have at least one correct eligibility answer on every task. The source guide documents the published procedure separately from these synthetic values. The example and all sixteen package checks execute without model calls or upstream software.

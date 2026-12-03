@@ -155,7 +155,7 @@
         "figure": "figures/S01_checks.tex",
         "caption": "Passing one check leaves the other questions open.",
         "description": "Four independent checks align execution, calculation, measurement, and justification with different evidence.",
-        "notes": "A duplicate join can execute while doubling revenue. An exact total can still use purchasers as the denominator for a claim about all accounts. Correct measurement can support an action customers reasonably reject. Each failure requires a different response.",
+        "notes": "A duplicate join can execute while doubling revenue. An exact total can still use purchasers as the denominator for a claim about all accounts. Correct measurement can support an action customers reasonably reject. Each failure requires a different response. A generated refund can satisfy a JSON schema while specifying the wrong amount. A separate action receipt is needed to establish that the authorized refund occurred. M7 §7.32.4 supplies fixed responses for examining these distinctions.",
         "source": "Marketing Analytics Lecture Notes, corresponding module.",
         "figure_height": 0.68
       },
@@ -346,12 +346,12 @@
         "kind": "bullets",
         "title": "Versioned Evidence",
         "bullets": [
-          "Record the model, date, prompts, tools, settings, parser, and scoring rule.",
-          "Keep known failure cases and evaluate transfer on fresh cases.",
-          "Check parsing, execution, and analytical correctness separately."
+          "Record model, inputs, prompts, runtime, batching, and sampling settings.",
+          "Preserve raw outputs with the parser and scoring-rule versions.",
+          "Use known failure cases and fresh tasks for different evaluation purposes."
         ],
-        "notes": "A historical finding concerns the tested configuration. A current workflow can differ through the model, interface, data, or judgment rule. Chen, Zaharia, and Zou separate code formatting from correctness after postprocessing. A code generator can improve on one measure while an automated pipeline breaks on another.",
-        "source": "M1 §1.13. (Chen et al., 2024, §3.5). https://hdsr.mitpress.mit.edu/pub/y95zitmz/release/2 ../01_Resources/14_LLM_Evidence_and_Revalidation/README.md"
+        "notes": "A historical finding concerns the tested configuration. A current workflow can differ through the model, interface, data, or judgment rule. Chen, Zaharia, and Zou separate code formatting from correctness after postprocessing. A code generator can improve on one measure while an automated pipeline breaks on another. The documented DeepInfer deterministic recipe combines a fixed sequence seed, batch-invariant inference, and disabled variable-length draft verification. Treat this as a configuration-specific recipe. A seed alone does not establish reproducibility across arbitrary software, hardware, and scheduling changes.",
+        "source": "M1 §1.13. (Chen et al., 2024, §3.5). https://hdsr.mitpress.mit.edu/pub/y95zitmz/release/2 ../01_Resources/14_LLM_Evidence_and_Revalidation/README.md DeepSeek-AI (2026), configuration documentation. https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/README.md"
       },
       {
         "kind": "bullets",
@@ -4103,8 +4103,8 @@
         "figure": "../06_Lecture_Notes/figures/M05_judge_change.tex",
         "caption": "Identical saved outputs are scored by both judges. All scores are stipulated.",
         "description": "Old-judge scores are 60 and 62; new-judge scores are 75 and 77. The generator gain is two points within either judge, while the diagonal comparison is seventeen.",
-        "notes": "A stable judge supplies a common comparison but still requires validation. Position, verbosity, and self-preference can affect evaluation. For earnings-call summaries, independently check factual support, speaker role, and whether a statement concerns a plan or an implemented action. Preserve inconsistent judgments.",
-        "source": "M5 §5.18. (Zheng et al., 2023), https://arxiv.org/abs/2306.05685; (Panickssery et al., 2024), https://arxiv.org/abs/2404.13076"
+        "notes": "A stable judge supplies a common comparison but still requires validation. Position, verbosity, and self-preference can affect evaluation. For earnings-call summaries, independently check factual support, speaker role, and whether a statement concerns a plan or an implemented action. Preserve inconsistent judgments. The DeepInfer evaluation pipeline retains raw outputs and separates generation from scoring. Preserve question and repetition identifiers so repeated answers remain grouped. In the separate synthetic refund case, B has 11 correct eligibility answers to A’s 9, while A has 8 correct resolutions to B’s 7. The rubric change holds raw responses fixed and changes the measured outcome. It does not measure an improvement in the generator.",
+        "source": "M5 §5.18. (Zheng et al., 2023), https://arxiv.org/abs/2306.05685; (Panickssery et al., 2024), https://arxiv.org/abs/2404.13076 DeepSeek-AI (2026), scoring implementation. https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/eval/score.py M7 §§7.32.3–7.32.5."
       },
       {
         "kind": "bullets",
@@ -6170,7 +6170,7 @@
     "objectives": [
       "Match validation to deployment, prevent leakage, and distinguish numerical convergence from support for a future prediction.",
       "Compare ranking, calibration, prediction coverage, and decision costs.",
-      "Assess representations, source mixtures, and efficiency through the outcomes they support.",
+      "Assess representations and AI efficiency through explicit task populations, benchmark assumptions, and scoring rules.",
       "Explain how a decision threshold allocates errors and burdens."
     ],
     "slides": [
@@ -6535,21 +6535,18 @@
         "figure": "../06_Lecture_Notes/figures/M07_nonunique_features.tex",
         "caption": "The selected dictionary determines the contribution removed.",
         "description": "Contributions (1,1) and (1,-1), or (1,2) and (1,-2), both sum to (2,0). Dashed arrows translate the second contribution. Removing the first leaves squared error 2 or 5. Positive coefficients multiply unit vectors; the coefficient penalties differ.",
-        "notes": "Set the two slopes to one and two. The positive coefficient sums are two times square root of 2 and two times square root of 5, so equal reconstruction can coexist with different full sparse-autoencoder losses. Removing a contribution measures its role within the chosen dictionary; a psychological interpretation requires evidence connecting it to customer behavior.",
+        "notes": "Set the two slopes to one and two. The positive coefficient sums are two times square root of 2 and two times square root of 5, so equal reconstruction can coexist with different full sparse-autoencoder losses. Removing a contribution measures its role within the chosen dictionary; a psychological interpretation requires evidence connecting it to customer behavior. Compare matched features across repeated fits, evaluate retained information on the intended task, and check the proposed meaning against independent records. Feature order and sign conventions require explicit matching. Keep causal claims and permission evidence separate.",
         "source": "M7 §§7.39–7.40. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md",
         "context": "Model interpretation: two dictionaries reconstruct the same synthetic response using different features."
       },
       {
-        "kind": "bullets",
-        "title": "A Feature and Its Interpretation",
-        "bullets": [
-          "Compare matched features across repeated fits.",
-          "Evaluate retained information on the intended task.",
-          "Check the proposed meaning against independent records.",
-          "Keep causal claims and permission evidence separate."
-        ],
-        "notes": "Feature ordering and any relevant sign convention require an explicit matching procedure. Reproducibility, task utility, and substantive meaning answer different questions. Feature intervention assesses the changed model; an economic causal interpretation needs additional assumptions and evidence. Full calculations and AI-assisted coding extensions are available as optional ungraded practice.",
-        "source": "M7 §§7.39–7.40. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md"
+        "kind": "equation",
+        "title": "Measured Steps and Assumed Acceptance",
+        "intro": "Synthetic sensitivity: 20 steps per second and three draft tokens.",
+        "equation": "Q(a)=20(1+3a),\\qquad Q(0.50)=50,\\quad Q(0.75)=65",
+        "interpretation": "Estimated tokens per second depend on the assumed acceptance fraction.",
+        "notes": "The published DeepInfer decode curves use an assumed 75% acceptance fraction. Their fixed-draft plotting convention multiplies measured steps by one plus draft length times that fraction. Here the step rate is an imposed input held fixed to isolate the accounting effect. A real change in acceptance can change runtime too. Record hardware, concurrency, context, cache reuse, and timing boundaries. Measure actual emitted tokens and elapsed time on the service workload, then evaluate correct resolution. The rate is per sequence, with no device normalization in this synthetic example.",
+        "source": "M7 §7.31.4. DeepSeek-AI (2026), sweep instructions and plotting implementation. https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/examples/README.md ../03_Data_and_Code/Inference_Efficiency/evaluation_protocol.py"
       },
       {
         "kind": "figure",
@@ -6693,15 +6690,33 @@
         "context": "Nike acquired Zodiac in 2018 to support its direct strategy; later disclosures reassessed channel balance."
       },
       {
-        "kind": "bullets",
-        "title": "Prediction Discussion",
-        "bullets": [
-          "Which error uses scarce review capacity?",
-          "Which feature becomes available too late?",
-          "Does the score support a forecast, an intervention, or both?"
+        "kind": "table",
+        "title": "Evaluate a Customer-Service Assistant",
+        "headers": [
+          "Outcome per 12 Attempts",
+          "A",
+          "B"
         ],
-        "notes": "A deployment decision needs an explicit chain from information to prediction to action. Each link has its own empirical requirements. A request for more detail should identify the unresolved premise and an observation with different implications under the competing accounts. The protection threshold must also consider who bears the cost of waiting.",
-        "source": "M7, Section 7.9, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md"
+        "rows": [
+          [
+            "Valid Format",
+            "11",
+            "12"
+          ],
+          [
+            "Correct Eligibility",
+            "9",
+            "11"
+          ],
+          [
+            "Correct Resolution",
+            "8",
+            "7"
+          ]
+        ],
+        "caption": "Synthetic: four tasks, three responses per task, and fixed saved outputs.",
+        "notes": "A retailer needs correct eligibility decisions, refund amounts, and completed actions. All 24 responses and action receipts are authored. B ranks higher on eligibility, while A ranks higher on resolution. A has one timeout. B has schema-valid wrong amounts and incomplete actions. Both configurations have at least one correct eligibility response on each task, but choosing that response would require further information. Twelve responses still cover four distinct tasks. Preserve task grouping, exact attempt keys, raw outputs, and the rubric version. The DeepInfer protocol similarly distinguishes repeated samples from distinct questions and separates generation from scoring. Ask which outcome answers the service decision, which error consumes review capacity, and what fresh cases could change the recommendation.",
+        "source": "M7 §§7.32.3–7.32.5. ../03_Data_and_Code/Inference_Efficiency/evaluation_protocol.py ../07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md DeepSeek-AI (2026). https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/eval/README.md"
       }
     ],
     "links": [

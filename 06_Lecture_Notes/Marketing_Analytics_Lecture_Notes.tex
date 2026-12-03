@@ -1185,6 +1185,16 @@ draft-token verification, answer correctness, and request resolution.
 Record target and drafter versions, generation settings, and the
 complete attempted-request roster before comparing an updated assistant.
 
+A fixed random seed operates within a particular runtime. The documented
+DeepInfer recipe also specifies batch-invariant inference and disabled
+variable-length draft verification
+\href{https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/README.md}{(DeepSeek-AI,
+2026)}. Retain runtime and batching settings with the model and
+tokenizer. Constraining generated JSON to a schema can establish field
+structure while leaving the refund amount or analytical denominator
+incorrect. M7 §§7.32.3--7.32.5 compare fixed responses under explicit
+scoring rules and separate action evidence.
+
 \hypertarget{M01-specifications-independent-checks-and-retained-skills}{%
 \section{Specifications, Independent Checks, and Retained
 Skills}\label{M01-specifications-independent-checks-and-retained-skills}}
@@ -13606,6 +13616,16 @@ if __name__ == "__main__":
     main()
 \end{Verbatim}
 
+A reproducible generator--judge comparison retains raw responses and
+applies the alternative graders to those same records. The DeepInfer
+scoring pipeline implements this separation
+\href{https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/eval/score.py}{(DeepSeek-AI,
+2026)}. Preserve task identifiers, repetition indices, extraction rules,
+verdicts, and scorer versions. Repeated answers to one complaint share
+that task, and unequal repetition counts can change a pooled score. The
+fixed-response customer-service case in M7 §§7.32.3--7.32.5 makes the
+task weights and rubric choice explicit.
+
 \hypertarget{M05-source-selection-and-supported-pricing-claims}{%
 \section{Source Selection and Supported Pricing
 Claims}\label{M05-source-selection-and-supported-pricing-claims}}
@@ -25406,6 +25426,53 @@ if __name__ == "__main__":
     run()
 \end{Verbatim}
 
+\hypertarget{M07-measured-steps-and-assumed-acceptance}{%
+\subsection{Measured Steps and Assumed
+Acceptance}\label{M07-measured-steps-and-assumed-acceptance}}
+
+\noindent \noindent A capacity decision requires the rate at which the proposed
+service completes useful work. A benchmark can measure decoding steps
+and then convert those steps into estimated token throughput using an
+assumed acceptance fraction. The published DeepInfer decode curves
+disclose an assumed fraction of 0.75 with draft length three. Its
+plotting implementation uses fixed-length drafting and the conversion
+factor \(1+3(0.75)=3.25\)
+\href{https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/examples/README.md\#sweeps-and-pareto-curves}{(DeepSeek-AI,
+2026, sweep instructions)}.
+
+To examine the role of that assumption, let \(s\) denote decoding steps
+per second for a sequence, \(d\) the fixed draft length, and \(a\) the
+assumed fraction of proposed tokens accepted under this accounting
+convention. Estimated per-sequence throughput is
+
+\[
+Q(a)=s(1+da).
+\]
+
+The factor converts steps into estimated emitted tokens. It uses an
+average accepted-token fraction. A conditional probability of accepting
+each successive position in a different draft-prefix model requires that
+model's own conversion. The published plotting code also excludes
+variable-length verification from this formula
+\href{https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/examples/sweep/plot_pareto.py}{(DeepSeek-AI,
+2026, plotting implementation)}.
+
+In a synthetic sensitivity calculation, set \(s=20\) steps per second
+and \(d=3\). Estimated throughput is 50 tokens per second at \(a=0.50\)
+and 65 at \(a=0.75\). The step rate is imposed and held fixed. These
+values measure the effect of changing the accounting assumption within
+the example. An actual change in acceptance can also change execution
+time, so a deployment comparison measures both accepted outputs and
+elapsed time. Section 7.32.5 reproduces the calculation.
+
+Comparisons across systems must preserve the hardware denominator,
+concurrency, context length, cache reuse, and processing stages included
+in elapsed time. The source's steady-state stage benchmark excludes
+parts of a complete customer interaction. Queueing, retrieval, output
+checks, and required actions contribute to the retailer's time and cost
+per resolved request. An average across differently defined token rates
+would leave the managerial comparison unresolved.
+
 \hypertarget{M07-reference-tokens-correct-answers-and-resolved-requests}{%
 \section{Reference Tokens, Correct Answers, and Resolved
 Requests}\label{M07-reference-tokens-correct-answers-and-resolved-requests}}
@@ -25613,6 +25680,267 @@ def main():
     write_csv(ROOT / "results/service_summary.csv", summary)
     (ROOT / "results/service_summary.json").write_text(json.dumps(summary, indent=2) + "\n")
     print(json.dumps(summary, indent=2))
+
+
+if __name__ == "__main__":
+    main()
+\end{Verbatim}
+
+\hypertarget{M07-distinct-questions-and-repeated-answers}{%
+\subsection{Distinct Questions and Repeated
+Answers}\label{M07-distinct-questions-and-repeated-answers}}
+
+\noindent \noindent A retailer can ask an assistant the same return-policy
+question repeatedly to examine variation in its answers. Additional
+repetitions improve information about that question while leaving the
+range of customer problems unchanged. The documented AIME evaluation
+uses 30 questions and 32 generated answers per question. Its Pass@1
+averages correctness within each question and then across questions
+\href{https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/eval/README.md}{(DeepSeek-AI,
+2026, evaluation protocol)}.
+
+Let \(J\) be the number of distinct questions, \(n_j\) the number of
+recorded attempts for question \(j\), and \(y_{jr}\) indicate a correct
+answer on repetition \(r\). Equal-question accuracy is
+
+\[
+\widehat A=\frac{1}{J}\sum_{j=1}^{J}\frac{1}{n_j}\sum_{r=1}^{n_j}y_{jr}.
+\]
+
+Each question receives equal weight. Pooling every answer instead
+weights a question in proportion to its recorded attempts, so the two
+means can differ when sample counts differ. The source reports both
+measures. An outcome defined as at least one correct answer among
+several attempts addresses another decision: successful deployment then
+needs a procedure for selecting or verifying the answer. These measures
+retain distinct meanings even when all use the same raw responses
+\href{https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/eval/common/passk.py}{(DeepSeek-AI,
+2026, metric implementation)}.
+
+Assess coverage against the planned question and repetition roster
+before calculating either mean. Retain timeouts and invalid outputs
+under the stated failure rule. Repeated answers to one question share
+its content and difficulty. An uncertainty calculation for performance
+across questions should preserve that grouping, and generalization
+requires a defensible relation between the selected questions and
+customer requests. Repetition alone supplies no additional coverage of
+distinct tasks.
+
+\hypertarget{M07-fixed-responses-scoring-rules-and-completed-actions}{%
+\subsection{Fixed Responses, Scoring Rules, and Completed
+Actions}\label{M07-fixed-responses-scoring-rules-and-completed-actions}}
+
+\noindent \noindent A retailer can compare alternative service criteria without
+generating new answers. Store the raw output with its task and
+repetition identifiers, then attach separately versioned verdicts. The
+DeepInfer evaluation pipeline separates generation from scoring and
+retains individual judgments. This permits rescoring the same answers
+while recording the judge and extraction procedure
+\href{https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/eval/score.py}{(DeepSeek-AI,
+2026, scoring implementation)}.
+
+Consider a separate synthetic case with four return requests, three
+constructed responses per request, and configurations A and B. Unused
+goods qualify through day 30, inclusive. An eligible refund equals the
+purchase price, and an ineligible request has a zero refund. The format
+contract requires a Boolean eligibility field and a nonnegative integer
+refund in cents. An eligibility rubric checks the stated decision. A
+resolution rubric additionally checks the amount and a separate
+action-completion receipt. All responses and receipts are authored
+inputs.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Outcome per Configuration & A & B \\
+\midrule
+
+Distinct requests & 4 & 4 \\
+Recorded attempts & 12 & 12 \\
+Valid-format responses & 11 / 12 & 12 / 12 \\
+Correct eligibility decisions & 9 / 12 & 11 / 12 \\
+Correct resolutions & 8 / 12 & 7 / 12 \\
+Tasks with at least one correct eligibility answer & 4 / 4 & 4 / 4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+B ranks higher on eligibility and A on resolution. Changing the
+criterion changes the outcome being evaluated while the saved answers
+remain identical. Both configurations produce at least one correct
+eligibility answer for each task, although their single-answer accuracy
+differs. A's timeout remains in the denominator. Valid JSON in B
+includes incorrect refund amounts, and a separate incomplete action
+prevents some correct answers from resolving the request. A generated
+claim that an action occurred would require confirmation from the action
+record.
+
+Structured generation can constrain fields and permitted values. The
+source examples check JSON schemas, regular expressions, and grammars
+\href{https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/examples/_structured_output.py}{(DeepSeek-AI,
+2026, structured-output example)}. Format validity alone leaves policy
+correctness and action completion unresolved. For a real refund system,
+retain the authorized action and its receipt alongside the answer.
+Choose the rubric for its connection to the service objective, apply it
+consistently to every configuration, and disclose revisions.
+
+Reproduction also depends on execution conditions. The documented
+deterministic recipe combines a fixed sequence seed, batch-invariant
+inference, and disabled variable-length draft verification
+\href{https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/README.md}{(DeepSeek-AI,
+2026, configuration)}. Preserve those settings with the model,
+tokenizer, prompts, hardware, inputs, and grader version. To examine a
+batch change, keep task inputs and intended sampling settings fixed and
+compare paired outputs. If an LLM supplies the grades, its configuration
+and variability also belong in the comparison. The synthetic case uses
+deterministic rules and makes no claim about runtime invariance of an
+actual model.
+
+\hypertarget{M07-complete-python-for-fixed-response-evaluation}{%
+\subsection{Complete Python for Fixed-Response
+Evaluation}\label{M07-complete-python-for-fixed-response-evaluation}}
+
+\noindent \noindent Run
+\texttt{python3\ 03\_Data\_and\_Code/Inference\_Efficiency/evaluation\_protocol.py}
+from the repository root. Python's standard library suffices. The
+program reads four authored requests and 24 saved responses, requires
+the exact configuration--task--sample roster, and writes scored copies
+and aggregate tables. A SHA-256 fingerprint identifies the unchanged raw
+responses. The
+\href{../03_Data_and_Code/Inference_Efficiency/DATA_DICTIONARY.md}{data
+dictionary} defines the schema, failure rule, and separate action
+evidence. The disclosure of these cases makes them practice and
+development material; a later deployment comparison needs fresh cases.
+
+\FloatBarrier
+\Needspace{8\baselineskip}
+Python source:
+\href{../03_Data_and_Code/Inference_Efficiency/evaluation_protocol.py}{evaluation\_protocol.py}
+
+\begin{Verbatim}[breaklines,breakanywhere,fontsize=\small]
+"""Score fixed synthetic responses; no generation, model calls, or upstream code."""
+import csv
+import hashlib
+import json
+from collections import defaultdict
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+CONFIGS = ("A", "B")
+SAMPLES = range(3)
+
+
+def assess_roster(rows, requests):
+    """Require exactly one output for every configuration, task, and sample."""
+    keys = [(r["config"], r["task_id"], r["sample_idx"]) for r in rows]
+    expected = {(c, t, s) for c in CONFIGS for t in requests for s in SAMPLES}
+    if len(keys) != len(set(keys)):
+        raise ValueError("Duplicate output key")
+    if set(keys) != expected:
+        raise ValueError("Missing or unexpected output key")
+
+
+def score_output(row, request):
+    """Evaluate format, eligibility, and a correctly completed refund decision."""
+    value = None
+    try:
+        value = json.loads(row["raw_text"])
+    except (ValueError, TypeError):
+        pass
+    format_valid = (
+        row["status"] == "completed"
+        and isinstance(value, dict)
+        and set(value) == {"eligible", "refund_cents"}
+        and type(value["eligible"]) is bool
+        and type(value["refund_cents"]) is int
+        and value["refund_cents"] >= 0
+    )
+    expected = request["unused"] and request["days_since_purchase"] <= 30
+    refund = request["price_cents"] if expected else 0
+    eligibility_correct = format_valid and value["eligible"] == expected
+    resolution_correct = (
+        eligibility_correct
+        and value["refund_cents"] == refund
+        and row["action_completed"] is True
+    )
+    return dict(row, format_valid=format_valid,
+                eligibility_correct=eligibility_correct,
+                resolution_correct=resolution_correct)
+
+
+def accuracy(rows, field):
+    """Return equal-task accuracy and equal-rollout accuracy separately."""
+    groups = defaultdict(list)
+    for row in rows:
+        groups[row["task_id"]].append(int(row[field]))
+    if not rows:
+        raise ValueError("Empty evaluation")
+    task_mean = sum(sum(v) / len(v) for v in groups.values()) / len(groups)
+    rollout_mean = sum(row[field] for row in rows) / len(rows)
+    return task_mean, rollout_mean
+
+
+def benchmark_rate(steps_per_second, draft_length, acceptance_fraction):
+    """Sensitivity under the published fixed-draft accounting convention."""
+    if steps_per_second < 0 or draft_length < 0 or not 0 <= acceptance_fraction <= 1:
+        raise ValueError("Invalid accounting input")
+    return steps_per_second * (1 + draft_length * acceptance_fraction)
+
+
+def write_csv(path, rows):
+    with path.open("w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=list(rows[0]),
+                               lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def main():
+    raw_path = HERE / "data/evaluation_outputs.jsonl"
+    raw_bytes = raw_path.read_bytes()
+    rows = [json.loads(line) for line in raw_bytes.decode().splitlines()]
+    requests = {r["task_id"]: r for r in json.loads(
+        (HERE / "data/evaluation_requests.json").read_text())}
+    assess_roster(rows, requests)
+    scored = [score_output(r, requests[r["task_id"]]) for r in rows]
+    summaries = []
+    for config in CONFIGS:
+        subset = [r for r in scored if r["config"] == config]
+        result = dict(config=config, tasks=len(requests), rollouts=len(subset),
+                      format_valid=sum(r["format_valid"] for r in subset))
+        for field in ("eligibility_correct", "resolution_correct"):
+            task_mean, rollout_mean = accuracy(subset, field)
+            result[field] = sum(r[field] for r in subset)
+            result[field + "_task_mean"] = task_mean
+            result[field + "_rollout_mean"] = rollout_mean
+        result["tasks_with_any_correct_answer"] = len(
+            {r["task_id"] for r in subset if r["eligibility_correct"]})
+        summaries.append(result)
+    out = HERE / "results"
+    out.mkdir(exist_ok=True)
+    write_csv(out / "protocol_summary.csv", summaries)
+    (out / "protocol_scored.jsonl").write_text(
+        "".join(json.dumps(r, sort_keys=True) + "\n" for r in scored))
+    scenarios = [dict(steps_per_second=20, draft_length=3,
+                      assumed_acceptance=a,
+                      estimated_tokens_per_second=benchmark_rate(20, 3, a))
+                 for a in (0.50, 0.75)]
+    write_csv(out / "acceptance_sensitivity.csv", scenarios)
+    metadata = dict(
+        data_status="Authored synthetic responses and action receipts; imposed timing inputs",
+        raw_sha256=hashlib.sha256(raw_bytes).hexdigest(),
+        coverage_complete=True, tasks_per_config=len(requests), samples_per_task=len(SAMPLES),
+        request_sha256=hashlib.sha256((HERE / "data/evaluation_requests.json").read_bytes()).hexdigest(),
+        config_sha256=hashlib.sha256((HERE / "data/evaluation_config.json").read_bytes()).hexdigest(),
+        scorer_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+        rubric_versions=["eligibility-v1", "resolution-v1"],
+        upstream_executed=False, model_calls=0,
+        score_interpretation="Descriptive scores on four disclosed tasks; no population interval",
+    )
+    (out / "protocol_metadata.json").write_text(json.dumps(metadata, indent=2) + "\n")
+    assert raw_path.read_bytes() == raw_bytes
+    print(json.dumps(dict(summaries=summaries, scenarios=scenarios), indent=2))
 
 
 if __name__ == "__main__":
@@ -28764,6 +29092,14 @@ to it. Ask the model to distinguish an observed result from a proposed
 explanation, and check that distinction against the original text. If a
 passage or file is unavailable, state that limitation. Fluent
 reconstruction is not a substitute for access to the evidence.
+
+For a customer-service assistant, a valid structured response, a correct
+policy answer, and a completed authorized action are distinct outputs.
+The fixed-response comparison in M7 §7.32.4 holds answers constant while
+changing the scoring criterion. Retain an independent action receipt and
+include failed attempts when calculating cost per correct resolution. A
+capacity comparison also states which token rates were measured and
+which depend on acceptance assumptions, as in M7 §7.31.4.
 
 \hypertarget{M08-case-study-evaluate-an-ai-assisted-analytics-workflow}{%
 \section{Case Study: Evaluate an AI-Assisted Analytics
@@ -38904,6 +39240,15 @@ defined family. Its mean and the variation across settings answer
 separate questions (Deeks et al., 2026, §§10.5, 10.10.4). The relevant
 family and target population need to be specified before interpreting
 the pooled estimate as guidance for a managerial decision.
+
+AI-serving benchmarks present a related comparability question. A rate
+constructed from decoding steps and an assumed acceptance fraction has a
+different evidential basis from observed emitted tokens over a complete
+service interaction. Repeated answers also preserve a distinction
+between the number of attempts and the number of tasks. The comparison
+in M7 §§7.31.4 and 7.32.3 retains the workload, timing boundary, task
+population, and grading rule that define each result. Combining such
+estimates requires an explicit argument about their common target.
 
 The marketing literature already uses conceptual distinctions to
 organize synthesis. The consumer--brand relationship meta-analysis

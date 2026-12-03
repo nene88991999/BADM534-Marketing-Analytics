@@ -175,3 +175,7 @@ Session 14 uses slides 32 and 34 for public endorsement, strategic evidence, and
 ## Relations and Evidence Synthesis
 
 Session 2 examines which relationship a record linkage supports. Session 14 uses AI-acceptance meta-analysis to assess construct comparability, heterogeneous effects, and the target decision population. The related philosophical argument and its limits are developed in M9 §§9.60.4–9.60.6.
+
+## AI Benchmark and Evaluation Comparison
+
+Session 1 records runtime and batch conditions with the model and scorer. Session 7 uses preserved outputs to separate generator and judge comparisons. Session 11 uses slide 34 for measured steps and assumed acceptance, and slide 45 for task coverage and fixed-response grading. These examples occupy existing application and closing-discussion time. Each session retains 45 slides, 170 minutes, and the current midpoint allocation. The [extended exercise](../07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md) is optional and ungraded.

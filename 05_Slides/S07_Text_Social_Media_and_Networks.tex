@@ -459,9 +459,9 @@ M5 §5.19. \url{../03_Data_and_Code/AI_Evidence_and_Evaluation/README.md}}
 \endgroup
 \par\medskip
 {\small Identical saved outputs are scored by both judges. All scores are stipulated.\par}
-\note{A stable judge supplies a common comparison but still requires validation. Position, verbosity, and self-preference can affect evaluation. For earnings-call summaries, independently check factual support, speaker role, and whether a statement concerns a plan or an implemented action. Preserve inconsistent judgments.
+\note{A stable judge supplies a common comparison but still requires validation. Position, verbosity, and self-preference can affect evaluation. For earnings-call summaries, independently check factual support, speaker role, and whether a statement concerns a plan or an implemented action. Preserve inconsistent judgments. The DeepInfer evaluation pipeline retains raw outputs and separates generation from scoring. Preserve question and repetition identifiers so repeated answers remain grouped. In the separate synthetic refund case, B has 11 correct eligibility answers to A’s 9, while A has 8 correct resolutions to B’s 7. The rubric change holds raw responses fixed and changes the measured outcome. It does not measure an improvement in the generator.
 
-M5 §5.18. (Zheng et al., 2023), \url{https://arxiv.org/abs/2306.05685;} (Panickssery et al., 2024), \url{https://arxiv.org/abs/2404.13076}}
+M5 §5.18. (Zheng et al., 2023), \url{https://arxiv.org/abs/2306.05685;} (Panickssery et al., 2024), \url{https://arxiv.org/abs/2404.13076} DeepSeek-AI (2026), scoring implementation. \url{https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/eval/score.py} M7 §§7.32.3–7.32.5.}
 \end{frame}
 \begin{frame}{Network Objects}
 \usebeamercolor[fg]{normal text}

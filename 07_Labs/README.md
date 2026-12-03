@@ -20,7 +20,7 @@ The [in-class worksheets](../05_Slides/activities/README.md) provide shorter dis
 | [Evidence, Authority, and Correction](Evidence_Governance/README.md) | Trace sources, assess claims, and preserve corrections. |
 | [Evidence Standards, Error Costs, and Reasonable Protection](Evidence_Standards/README.md) | Compare errors, staggered-design detection, qualitative inquiry, and feasible safeguards. |
 | [Network Compression and Predictive Evidence](Graph_Coarsening/README.md) | Preserve population weights and detect label leakage. |
-| [Faster Generation and Correct Customer Service](Inference_Efficiency/README.md) | Compare generation costs with correct customer resolution. |
+| [Faster Generation and Correct Customer Service](Inference_Efficiency/README.md) | Compare generation costs, fixed-response scoring, task coverage, and correct customer resolution. |
 | [Cancellation Evidence and Definitions](Ontology_and_Evidence/README.md) | Distinguish cancellation events, definitions, and evidence. |
 | [Philosophical Arguments and Stakeholder Reasons](Philosophical_Arguments/README.md) | Defend premises and ought claims, including sunk-cost salience. |
 | [Pricing Information and Customer Outcomes](Pricing_Competition/README.md) | Separate information quality from the pricing objective. |

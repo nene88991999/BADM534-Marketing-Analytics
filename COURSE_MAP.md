@@ -138,3 +138,5 @@ The [induction comparison](06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#
 ## Relations and Research Synthesis
 
 [Relations and unity](01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md) connects entity linkage in M2 §2.33.3, recovery evidence in M6 §6.43, and argument assessment in M9 §§9.60.4–9.60.6. Session 14 applies these distinctions to [marketing meta-analysis](01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/META_ANALYSIS.md): comparability, statistical heterogeneity, and generalization to a managerial decision.
+
+The [AI benchmark and evaluation guide](01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) connects M7 §§7.31.4 and 7.32.3–7.32.5 with runtime records in M1, grader comparisons in M5, service outcomes in M8, and evidence comparability in M9. [Optional practice](07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md) preserves raw responses and distinguishes task coverage, repetition, format validity, and completed actions.

@@ -1,6 +1,6 @@
 # Inference Efficiency and Customer-Service Outcomes
 
-A retailer choosing an assistant needs both computational and service outcomes. Two original, executed Python programs separate accepted draft tokens, response time, reference-token accuracy, generated-answer correctness, and correct automatic resolution. All requests, predictions, answers, costs, and timing functions are synthetic. The [G-MTP source review](../../01_Resources/27_AI_Inference_Efficiency/README.md) motivates the mechanisms; these programs estimate no Gemma performance and run no upstream code.
+A retailer choosing an assistant needs both computational and service outcomes. Three original, executed Python programs separate accepted draft tokens, response time, reference-token accuracy, generated-answer correctness, and correct automatic resolution. All requests, predictions, answers, costs, and timing functions are synthetic. The [G-MTP source review](../../01_Resources/27_AI_Inference_Efficiency/README.md) motivates the mechanisms; these programs estimate no Gemma performance and run no upstream code.
 
 ## Run Commands
 
@@ -9,6 +9,7 @@ Python 3.10 or later and its standard library suffice. From the repository root:
 ```bash
 python3 03_Data_and_Code/Inference_Efficiency/drafting_simulation.py
 python3 03_Data_and_Code/Inference_Efficiency/service_evaluation.py
+python3 03_Data_and_Code/Inference_Efficiency/evaluation_protocol.py
 python3 -m unittest discover -s 03_Data_and_Code/Inference_Efficiency -p 'test_*.py' -v
 ```
 
@@ -33,3 +34,13 @@ Compute costs $0.002 per second and each unresolved request incurs $0.20 for tri
 ## Verification and Practice
 
 Both programs and nine independent checks ran on November 22, 2026. Checks cover end of sequence, accepted prefixes, charged rejected suffixes, ordinary generation, invalid termination, the return-policy boundary, failed-request denominators, zero resolutions, cost arithmetic, saved aggregates, and selection on development data. [Optional practice](../../07_Labs/Inference_Efficiency/README.md) extends Session 11's ten-minute comparison. Public synthetic labels support practice; new cases are needed for independent evaluation after revision.
+
+## Fixed Responses and Evaluation Rules
+
+Run `python3 03_Data_and_Code/Inference_Efficiency/evaluation_protocol.py` to score four new authored requests, three constructed repetitions per configuration, and two configurations. The program reads `data/evaluation_requests.json` and `data/evaluation_outputs.jsonl`. The contract is documented in `data/evaluation_config.json`. It preserves raw responses, records their hash, and writes `protocol_scored.jsonl`, `protocol_summary.csv`, `protocol_metadata.json`, and `acceptance_sensitivity.csv` under `results/`.
+
+The eligibility rubric ranks B above A, with 11 versus 9 correct decisions per twelve attempts. The resolution rubric ranks A above B, with 8 versus 7 correct resolutions. Both configurations have at least one correct eligibility answer on every task. The denominator remains four distinct tasks with three repetitions each. One timeout, incorrect refund amounts, and incomplete actions have explicit treatment. Action completion comes from a separate authored receipt. A valid JSON field does not verify that receipt or the refund amount.
+
+The sensitivity calculation imposes 20 decoding steps per second and draft length three. Under the documented fixed-draft accounting convention, acceptance fractions 0.50 and 0.75 imply estimated rates of 50 and 65 tokens per second. These are conditional calculations, without device measurements or DeepInfer execution.
+
+Seven additional checks bring the package total to sixteen. They assess exact roster coverage, duplicate keys, equal-task versus equal-rollout weights, rubric-dependent rankings, format versus policy correctness, and accounting boundaries. Complete Python appears in M7 §7.32.5. The [pinned source guide](../../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) and [optional exercise](../../07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md) distinguish source claims from these synthetic results.

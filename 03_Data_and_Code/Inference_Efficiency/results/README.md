@@ -24,3 +24,9 @@ Mean response wait is 2.0 versus 1.0 seconds. Resource cost is $0.848 versus $1.
 ## Scope
 
 The programs disclose every input and label. Results describe these finite constructed rosters. They provide neither empirical uncertainty estimates nor guarantees for real customer requests. A changed policy, cost function, workload, tokenizer, or failure process requires a new comparison.
+
+## Fixed-Response Evaluation
+
+The [protocol summary](protocol_summary.csv) uses four tasks and twelve attempted responses per configuration. A has 11 valid formats, 9 correct eligibility decisions, and 8 correct resolutions. B has 12 valid formats, 11 correct eligibility decisions, and 7 correct resolutions. Both have at least one correct eligibility answer on all four tasks. The [scored records](protocol_scored.jsonl) retain each attempt, including A's timeout. The [metadata](protocol_metadata.json) fingerprints the fixed raw responses.
+
+The [acceptance sensitivity table](acceptance_sensitivity.csv) fixes an imposed step rate at 20 and draft length at three. The accounting estimates are 50 tokens per second at assumed acceptance 0.50 and 65 at 0.75. These are synthetic conditional estimates. Sixteen package checks passed on December 2, 2026. No upstream program, model generation, or hardware benchmark ran.

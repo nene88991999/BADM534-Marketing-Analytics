@@ -142,6 +142,8 @@ For coding, begin with an analytical specification and a small example with a kn
 
 For retrieval and summarization, maintain the connection between a claim and its source. A citation should support the particular statement next to it. Ask the model to distinguish an observed result from a proposed explanation, and check that distinction against the original text. If a passage or file is unavailable, state that limitation. Fluent reconstruction is not a substitute for access to the evidence.
 
+For a customer-service assistant, a valid structured response, a correct policy answer, and a completed authorized action are distinct outputs. The fixed-response comparison in M7 §7.32.4 holds answers constant while changing the scoring criterion. Retain an independent action receipt and include failed attempts when calculating cost per correct resolution. A capacity comparison also states which token rates were measured and which depend on acceptance assumptions, as in M7 §7.31.4.
+
 ## 8.6 Case Study: Evaluate an AI-Assisted Analytics Workflow
 
 Suppose a firm wants to know whether access to a coding assistant improves analysts' work on customer-retention tasks. Define treatment as access under a specified protocol and version, and define an outcome that incorporates both completion and validity. A useful primary outcome could be the fraction of assigned tasks meeting a prespecified analytical rubric within a fixed time budget. Secondary outcomes could include completion time, independent error severity, and a later explanation task completed without assistance.

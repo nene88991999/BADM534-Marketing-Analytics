@@ -606,6 +606,8 @@ Retain a fixed set of known failure cases to detect regressions and a separate s
 
 \noindent A model change can alter the behavior of dependent components even when its own reference score improves. M7 §§7.31–7.32 separate draft-token verification, answer correctness, and request resolution. Record target and drafter versions, generation settings, and the complete attempted-request roster before comparing an updated assistant.
 
+A fixed random seed operates within a particular runtime. The documented DeepInfer recipe also specifies batch-invariant inference and disabled variable-length draft verification [(DeepSeek-AI, 2026)](https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/README.md). Retain runtime and batching settings with the model and tokenizer. Constraining generated JSON to a schema can establish field structure while leaving the refund amount or analytical denominator incorrect. M7 §§7.32.3–7.32.5 compare fixed responses under explicit scoring rules and separate action evidence.
+
 ## 1.14 Specifications, Independent Checks, and Retained Skills
 
 \noindent A manager who delegates a customer analysis must still define the decision, the observation unit, and the evidence that would justify action. Before requesting code, write the required inputs, transformation, output, and a small calculation that can be checked independently. If the objective is retention, specify the starting cohort and horizon. If it is an incremental marketing effect, specify the treatment comparison and assignment process. A working program can faithfully implement an unsuitable target.

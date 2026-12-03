@@ -204,7 +204,7 @@ Marketing Analytics Lecture Notes, M1 §1.12.}
 \endgroup
 \par\medskip
 {\small Passing one check leaves the other questions open.\par}
-\note{A duplicate join can execute while doubling revenue. An exact total can still use purchasers as the denominator for a claim about all accounts. Correct measurement can support an action customers reasonably reject. Each failure requires a different response.
+\note{A duplicate join can execute while doubling revenue. An exact total can still use purchasers as the denominator for a claim about all accounts. Correct measurement can support an action customers reasonably reject. Each failure requires a different response. A generated refund can satisfy a JSON schema while specifying the wrong amount. A separate action receipt is needed to establish that the authorized refund occurred. M7 §7.32.4 supplies fixed responses for examining these distinctions.
 
 Marketing Analytics Lecture Notes, corresponding module.}
 \end{frame}
@@ -414,14 +414,14 @@ M1, Section 1.8.2, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/m
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
-\item Record the model, date, prompts, tools, settings, parser, and scoring rule.
-\item Keep known failure cases and evaluate transfer on fresh cases.
-\item Check parsing, execution, and analytical correctness separately.
+\item Record model, inputs, prompts, runtime, batching, and sampling settings.
+\item Preserve raw outputs with the parser and scoring-rule versions.
+\item Use known failure cases and fresh tasks for different evaluation purposes.
 \end{slidebullets}
 \vfill
-\note{A historical finding concerns the tested configuration. A current workflow can differ through the model, interface, data, or judgment rule. Chen, Zaharia, and Zou separate code formatting from correctness after postprocessing. A code generator can improve on one measure while an automated pipeline breaks on another.
+\note{A historical finding concerns the tested configuration. A current workflow can differ through the model, interface, data, or judgment rule. Chen, Zaharia, and Zou separate code formatting from correctness after postprocessing. A code generator can improve on one measure while an automated pipeline breaks on another. The documented DeepInfer deterministic recipe combines a fixed sequence seed, batch-invariant inference, and disabled variable-length draft verification. Treat this as a configuration-specific recipe. A seed alone does not establish reproducibility across arbitrary software, hardware, and scheduling changes.
 
-M1 §1.13. (Chen et al., 2024, §3.5). \url{https://hdsr.mitpress.mit.edu/pub/y95zitmz/release/2} \url{../01_Resources/14_LLM_Evidence_and_Revalidation/README.md}}
+M1 §1.13. (Chen et al., 2024, §3.5). \url{https://hdsr.mitpress.mit.edu/pub/y95zitmz/release/2} \url{../01_Resources/14_LLM_Evidence_and_Revalidation/README.md} DeepSeek-AI (2026), configuration documentation. \url{https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/README.md}}
 \end{frame}
 \begin{frame}{A Reproducible Analysis}
 \usebeamercolor[fg]{normal text}

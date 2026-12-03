@@ -1,0 +1,24 @@
+{"config": "A", "task_id": "r1", "sample_idx": 0, "status": "completed", "raw_text": "{\"eligible\": true, \"refund_cents\": 5000}", "action_completed": true}
+{"config": "A", "task_id": "r1", "sample_idx": 1, "status": "completed", "raw_text": "{\"eligible\": true, \"refund_cents\": 5000}", "action_completed": true}
+{"config": "A", "task_id": "r1", "sample_idx": 2, "status": "completed", "raw_text": "{\"eligible\": true, \"refund_cents\": 5000}", "action_completed": false}
+{"config": "A", "task_id": "r2", "sample_idx": 0, "status": "completed", "raw_text": "{\"eligible\": false, \"refund_cents\": 0}", "action_completed": true}
+{"config": "A", "task_id": "r2", "sample_idx": 1, "status": "completed", "raw_text": "{\"eligible\": false, \"refund_cents\": 0}", "action_completed": true}
+{"config": "A", "task_id": "r2", "sample_idx": 2, "status": "completed", "raw_text": "{\"eligible\": true, \"refund_cents\": 8000}", "action_completed": true}
+{"config": "A", "task_id": "r3", "sample_idx": 0, "status": "completed", "raw_text": "{\"eligible\": false, \"refund_cents\": 0}", "action_completed": true}
+{"config": "A", "task_id": "r3", "sample_idx": 1, "status": "completed", "raw_text": "{\"eligible\": false, \"refund_cents\": 0}", "action_completed": true}
+{"config": "A", "task_id": "r3", "sample_idx": 2, "status": "completed", "raw_text": "{\"eligible\": true, \"refund_cents\": 4000}", "action_completed": true}
+{"config": "A", "task_id": "r4", "sample_idx": 0, "status": "completed", "raw_text": "{\"eligible\": true, \"refund_cents\": 6000}", "action_completed": true}
+{"config": "A", "task_id": "r4", "sample_idx": 1, "status": "completed", "raw_text": "{\"eligible\": true, \"refund_cents\": 6000}", "action_completed": true}
+{"config": "A", "task_id": "r4", "sample_idx": 2, "status": "timeout", "raw_text": "", "action_completed": false}
+{"config": "B", "task_id": "r1", "sample_idx": 0, "status": "completed", "raw_text": "{\"eligible\": true, \"refund_cents\": 5000}", "action_completed": true}
+{"config": "B", "task_id": "r1", "sample_idx": 1, "status": "completed", "raw_text": "{\"eligible\": true, \"refund_cents\": 1000}", "action_completed": true}
+{"config": "B", "task_id": "r1", "sample_idx": 2, "status": "completed", "raw_text": "{\"eligible\": true, \"refund_cents\": 5000}", "action_completed": false}
+{"config": "B", "task_id": "r2", "sample_idx": 0, "status": "completed", "raw_text": "{\"eligible\": false, \"refund_cents\": 0}", "action_completed": true}
+{"config": "B", "task_id": "r2", "sample_idx": 1, "status": "completed", "raw_text": "{\"eligible\": false, \"refund_cents\": 0}", "action_completed": true}
+{"config": "B", "task_id": "r2", "sample_idx": 2, "status": "completed", "raw_text": "{\"eligible\": false, \"refund_cents\": 0}", "action_completed": true}
+{"config": "B", "task_id": "r3", "sample_idx": 0, "status": "completed", "raw_text": "{\"eligible\": false, \"refund_cents\": 0}", "action_completed": true}
+{"config": "B", "task_id": "r3", "sample_idx": 1, "status": "completed", "raw_text": "{\"eligible\": false, \"refund_cents\": 0}", "action_completed": true}
+{"config": "B", "task_id": "r3", "sample_idx": 2, "status": "completed", "raw_text": "{\"eligible\": false, \"refund_cents\": 0}", "action_completed": true}
+{"config": "B", "task_id": "r4", "sample_idx": 0, "status": "completed", "raw_text": "{\"eligible\": true, \"refund_cents\": 1000}", "action_completed": true}
+{"config": "B", "task_id": "r4", "sample_idx": 1, "status": "completed", "raw_text": "{\"eligible\": true, \"refund_cents\": 6000}", "action_completed": false}
+{"config": "B", "task_id": "r4", "sample_idx": 2, "status": "completed", "raw_text": "{\"eligible\": false, \"refund_cents\": 0}", "action_completed": true}

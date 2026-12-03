@@ -409,9 +409,9 @@ Identical saved outputs are scored by both judges. All scores are stipulated.
 
 [Editable TikZ](../06_Lecture_Notes/figures/M05_judge_change.tex)
 
-A stable judge supplies a common comparison but still requires validation. Position, verbosity, and self-preference can affect evaluation. For earnings-call summaries, independently check factual support, speaker role, and whether a statement concerns a plan or an implemented action. Preserve inconsistent judgments.
+A stable judge supplies a common comparison but still requires validation. Position, verbosity, and self-preference can affect evaluation. For earnings-call summaries, independently check factual support, speaker role, and whether a statement concerns a plan or an implemented action. Preserve inconsistent judgments. The DeepInfer evaluation pipeline retains raw outputs and separates generation from scoring. Preserve question and repetition identifiers so repeated answers remain grouped. In the separate synthetic refund case, B has 11 correct eligibility answers to A’s 9, while A has 8 correct resolutions to B’s 7. The rubric change holds raw responses fixed and changes the measured outcome. It does not measure an improvement in the generator.
 
-Source: M5 §5.18. (Zheng et al., 2023), https://arxiv.org/abs/2306.05685; (Panickssery et al., 2024), https://arxiv.org/abs/2404.13076
+Source: M5 §5.18. (Zheng et al., 2023), https://arxiv.org/abs/2306.05685; (Panickssery et al., 2024), https://arxiv.org/abs/2404.13076 DeepSeek-AI (2026), scoring implementation. https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/eval/score.py M7 §§7.32.3–7.32.5.
 
 ## Slide 35: Network Objects
 

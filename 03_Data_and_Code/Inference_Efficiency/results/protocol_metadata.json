@@ -1,0 +1,17 @@
+{
+  "data_status": "Authored synthetic responses and action receipts; imposed timing inputs",
+  "raw_sha256": "0aaa92fa42c3f8cdd348a3ce5ae3894c710abc208bbeb11524edba3385643aef",
+  "coverage_complete": true,
+  "tasks_per_config": 4,
+  "samples_per_task": 3,
+  "request_sha256": "05bb17aef73b655a56f036a6ed0cf0a4ce8c57180d7d25fdf6527e73338ea295",
+  "config_sha256": "40b41afdf7b1169e09ccba1db3e094e89272cec8d1d54d17a580c351c183d303",
+  "scorer_sha256": "0598af1c70dfd87795fb232e20d0aaf9a16d3fee160bb7ee788d9ae8973668cd",
+  "rubric_versions": [
+    "eligibility-v1",
+    "resolution-v1"
+  ],
+  "upstream_executed": false,
+  "model_calls": 0,
+  "score_interpretation": "Descriptive scores on four disclosed tasks; no population interval"
+}

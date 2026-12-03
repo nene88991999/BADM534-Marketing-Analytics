@@ -27,3 +27,17 @@ All records are original synthetic teaching inputs or derived results. No custom
 ## Service Aggregates
 
 `results/service_summary.csv` and `.json` contain identical two-row results. Reference-token accuracy uses all 120 tokens per target. `attempted`, `completed`, and `failed` retain the entire request roster. `correct_answers` and `correctly_resolved` count different outcomes. Answer accuracy among completed responses conditions on completion; answer accuracy and resolution per attempt divide by twelve. `mean_wait_seconds` includes all attempts. Total cost adds compute and triage for all attempts. `cost_per_correct_resolution` divides that cost by correct automatic resolutions and is null when zero. Accuracy among completed responses is null when none complete.
+
+## Fixed-Response Evaluation Inputs and Outputs
+
+`data/evaluation_requests.json` contains four new authored requests. `task_id` identifies the question, `days_since_purchase` counts elapsed whole days, `unused` is Boolean, and `price_cents` is the purchase price in cents. These requests are distinct from the original twelve-request service example.
+
+`data/evaluation_outputs.jsonl` has 24 immutable authored response records: configurations A and B, four tasks, and sample indices 0, 1, and 2. `raw_text` contains JSON with Boolean `eligible` and nonnegative integer `refund_cents`, or an empty string for a timeout. `status` is completed or timeout. `action_completed` is a separate synthetic execution receipt. It is not extracted from the response. The exact composite key is `(config, task_id, sample_idx)`. No random generation occurred.
+
+`data/evaluation_config.json` states the format contract, return policy, rubric definitions, failure treatment, and synthetic provenance. Actual model, runtime, hardware, and seed fields are null because no inference occurred. The two deterministic rubric versions are `eligibility-v1` and `resolution-v1`.
+
+`results/protocol_scored.jsonl` retains every raw record and adds Boolean `format_valid`, `eligibility_correct`, and `resolution_correct`. Eligibility requires valid format and the correct policy decision. Resolution additionally requires the correct amount and a completed action receipt. Timeouts fail all three checks. Every expected attempt remains in the denominator.
+
+`results/protocol_summary.csv` reports counts and both equal-task and equal-rollout accuracies. They coincide here because every task has three attempts. `tasks_with_any_correct_answer` counts questions with at least one correct eligibility response and supplies no procedure for choosing that response. `results/protocol_metadata.json` records the raw-response, request, configuration, and scorer hashes, rubric versions, task and repetition counts, and execution scope.
+
+`results/acceptance_sensitivity.csv` contains two imposed scenarios with 20 steps per second, draft length three, and assumed acceptance fractions 0.50 and 0.75. `estimated_tokens_per_second` follows the published fixed-draft plotting convention `s * (1 + d * a)`. It is a per-sequence estimate at fixed step rate, without hardware normalization or a measured acceptance rate.

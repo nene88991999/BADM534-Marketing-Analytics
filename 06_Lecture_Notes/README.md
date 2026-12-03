@@ -95,3 +95,7 @@ M9 §§9.56.2–9.56.4 develops concept creation through the proposed cost of ri
 ## Public Analytics Claims
 
 M7 §7.1.3 and M9 §§9.67.8–9.67.9 connect public endorsements to Nike’s strategic reversal. The [source comparison](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md) retains attribution, qualifications, and counterexamples. A shared TikZ diagram separates forecast performance, strategic benefit, and permissible action.
+
+## AI Benchmarks and Evaluation Procedures
+
+The [DeepInfer guide](../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) supports M7 §§7.31.4 and 7.32.3–7.32.5, with connections in M1, M5, M8, and M9. The [fixed-response example](../03_Data_and_Code/Inference_Efficiency/README.md#fixed-responses-and-evaluation-rules) includes complete Python, exact roster assessment, and alternative scoring rules. All values in that example are synthetic.

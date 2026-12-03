@@ -757,6 +757,8 @@ if __name__ == "__main__":
     main()
 ```
 
+A reproducible generator–judge comparison retains raw responses and applies the alternative graders to those same records. The DeepInfer scoring pipeline implements this separation [(DeepSeek-AI, 2026)](https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/eval/score.py). Preserve task identifiers, repetition indices, extraction rules, verdicts, and scorer versions. Repeated answers to one complaint share that task, and unequal repetition counts can change a pooled score. The fixed-response customer-service case in M7 §§7.32.3–7.32.5 makes the task weights and rubric choice explicit.
+
 ## 5.19 Source Selection and Supported Pricing Claims
 
 \noindent A marketing team reviewing earnings calls wants to identify pricing decisions and the evidence about their consequences. Source selection affects the material available to an assistant. The team must also assess whether the resulting claims preserve speaker role, timing, and the scope of the evidence. A source can be accurately cited while supplying no basis for the conclusion attributed to it.

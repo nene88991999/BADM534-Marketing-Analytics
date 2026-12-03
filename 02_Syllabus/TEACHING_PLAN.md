@@ -70,3 +70,7 @@ Session 5 connects virtual records to product decisions. Session 11 examines com
 ## Utility-Call Case Option
 
 The [utility-call sequence](../05_Slides/C03_Utility_Calls_and_Household_Costs.md) provides an alternative 170-minute treatment of M5, M6, and M9. Its midpoint activity traces cost recovery through customer allocation and regulatory evidence. It adds no meeting or graded requirement to the released calendar.
+
+## AI Benchmark Assumptions and Evaluation Records
+
+Within existing coverage, Session 1 connects runtime records to reproducibility, Session 7 preserves raw answers in generator–judge comparisons, and Session 11 compares benchmark assumptions and fixed-response service outcomes. The [source guide](../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) and [optional practice](../07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md) retain task denominators and scoring rules. Meeting dates, 170-minute allocations, and assessment status are unchanged.

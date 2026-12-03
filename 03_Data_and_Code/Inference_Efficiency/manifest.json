@@ -10,10 +10,26 @@
   "llm_calls": 0,
   "executed_programs": [
     "drafting_simulation.py",
-    "service_evaluation.py"
+    "service_evaluation.py",
+    "evaluation_protocol.py"
   ],
-  "tests_passed": 9,
+  "tests_passed": 16,
   "files": [
+    {
+      "path": "data/evaluation_config.json",
+      "sha256": "40b41afdf7b1169e09ccba1db3e094e89272cec8d1d54d17a580c351c183d303",
+      "bytes": 899
+    },
+    {
+      "path": "data/evaluation_outputs.jsonl",
+      "sha256": "0aaa92fa42c3f8cdd348a3ce5ae3894c710abc208bbeb11524edba3385643aef",
+      "bytes": 3752
+    },
+    {
+      "path": "data/evaluation_requests.json",
+      "sha256": "05bb17aef73b655a56f036a6ed0cf0a4ce8c57180d7d25fdf6527e73338ea295",
+      "bytes": 423
+    },
     {
       "path": "data/free_responses.csv",
       "sha256": "90775c532217f443d58517834975918dd6a41fa5e7051096f43d16d1418859ea",
@@ -40,6 +56,16 @@
       "bytes": 5434
     },
     {
+      "path": "evaluation_protocol.py",
+      "sha256": "0598af1c70dfd87795fb232e20d0aaf9a16d3fee160bb7ee788d9ae8973668cd",
+      "bytes": 5468
+    },
+    {
+      "path": "results/acceptance_sensitivity.csv",
+      "sha256": "ccc122d6c73488a207901d160996211954055f6949a1a899a39442a1237873f5",
+      "bytes": 106
+    },
+    {
       "path": "results/decoding_summary.csv",
       "sha256": "43ba9c7faeff1eedd86ef96346f571dc798c0d4bbca2f1e65fa44fecdb936108",
       "bytes": 11582
@@ -48,6 +74,21 @@
       "path": "results/frozen_choices.csv",
       "sha256": "2b2179548d179abdd52460436e8c3b4701dd0da3cb9783d4f70a64cdfdd4ab24",
       "bytes": 298
+    },
+    {
+      "path": "results/protocol_metadata.json",
+      "sha256": "013d0f2ceb70730995e246ce47cff143dba7af1d892cf04c39d257ca0f33fa4a",
+      "bytes": 736
+    },
+    {
+      "path": "results/protocol_scored.jsonl",
+      "sha256": "3bb525c4559433db8b79da027ca8a76960491e8e1f41405d1200a06fdedb9c7a",
+      "bytes": 5662
+    },
+    {
+      "path": "results/protocol_summary.csv",
+      "sha256": "d834df8c07756b325922e335d8b082279d4dab79b1026084db36323e94435284",
+      "bytes": 385
     },
     {
       "path": "results/rounds.csv",
@@ -70,9 +111,18 @@
       "bytes": 4985
     },
     {
+      "path": "test_evaluation_protocol.py",
+      "sha256": "03153ce0b193490bf5f770c2693dc43dd848e4a07c7c47c17924bebaa8a6faa9",
+      "bytes": 2647
+    },
+    {
       "path": "test_examples.py",
       "sha256": "002c97b16ba15babe43a11ede215a771e064434a1eaf1c32df88be42364e52d3",
       "bytes": 4381
     }
-  ]
+  ],
+  "updated_on": "2026-12-02",
+  "protocol_tasks_per_configuration": 4,
+  "protocol_responses_per_task": 3,
+  "protocol_configurations": 2
 }

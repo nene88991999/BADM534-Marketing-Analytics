@@ -587,7 +587,9 @@ Generated from course.json and the source files identified below. This file cont
     "07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md",
     "01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md",
     "01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/META_ANALYSIS.md",
-    "01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/RETRIEVAL.md"
+    "01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/RETRIEVAL.md",
+    "01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md",
+    "07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -636,12 +638,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-12-02-relations-unity-and-meta-analysis",
+    "revision": "2026-12-02-ai-evaluation-protocols",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 835,
+    "pages": 841,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -676,7 +678,7 @@ Generated from course.json and the source files identified below. This file cont
     "bad_control_examples": "03_Data_and_Code/Bad_Controls/README.md",
     "data_production_examples": "03_Data_and_Code/Data_Production/README.md",
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
-    "python_source_blocks": 158,
+    "python_source_blocks": 159,
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 301,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
@@ -855,7 +857,7 @@ Generated from course.json and the source files identified below. This file cont
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "2026-12-02-relations-unity-and-meta-analysis",
+    "revision": "2026-12-02-ai-evaluation-protocols",
     "context_subtitles": 67
   },
   "term": "Spring 2027",
@@ -1112,12 +1114,14 @@ Generated from course.json and the source files identified below. This file cont
     "source_package_executed": false,
     "status": "available in M7 with original executed examples and optional ungraded practice",
     "primary_module": "M7",
-    "scope": "Published decoding and training results are reviewed references. Course programs execute original synthetic cost and service comparisons; no upstream model or benchmark was run.",
+    "scope": "Published G-MTP and DeepInfer procedures are reviewed references. Three original programs execute synthetic drafting, service, and fixed-response comparisons. No upstream model or benchmark was run.",
     "modules": [
       "M1",
       "M4",
+      "M5",
       "M7",
-      "M8"
+      "M8",
+      "M9"
     ],
     "examples": "03_Data_and_Code/Inference_Efficiency/README.md",
     "lab": "07_Labs/Inference_Efficiency/README.md",
@@ -1125,10 +1129,28 @@ Generated from course.json and the source files identified below. This file cont
       "M7 \u00a7\u00a77.31\u20137.32"
     ],
     "session": 11,
-    "discussion_minutes": 10,
-    "executed_course_programs": 2,
-    "independent_checks": 9,
-    "llm_calls": 0
+    "executed_course_programs": 3,
+    "independent_checks": 16,
+    "llm_calls": 0,
+    "updated_on": "2026-12-02",
+    "sessions": [
+      1,
+      7,
+      11
+    ],
+    "deepinfer": {
+      "guide": "01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md",
+      "commit": "68f0edbe7f273b2465303b014a5b763b0d3643df",
+      "source_files": 10,
+      "source_package_executed": false,
+      "example": "03_Data_and_Code/Inference_Efficiency/evaluation_protocol.py",
+      "practice": "07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md",
+      "tasks_per_configuration": 4,
+      "responses_per_task": 3,
+      "configurations": 2,
+      "raw_responses": 24
+    },
+    "discussion_placement": "Session 11 application and closing discussion within existing time blocks."
   },
   "training_data_mixtures": {
     "resources": "01_Resources/28_Training_Data_Mixtures/README.md",
@@ -1431,7 +1453,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-12-02-relations-unity-and-meta-analysis",
+  "revision": "2026-12-02-ai-evaluation-protocols",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2801,6 +2823,8 @@ The [induction comparison](06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#
 
 [Relations and unity](01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md) connects entity linkage in M2 §2.33.3, recovery evidence in M6 §6.43, and argument assessment in M9 §§9.60.4–9.60.6. Session 14 applies these distinctions to [marketing meta-analysis](01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/META_ANALYSIS.md): comparability, statistical heterogeneity, and generalization to a managerial decision.
 
+The [AI benchmark and evaluation guide](01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) connects M7 §§7.31.4 and 7.32.3–7.32.5 with runtime records in M1, grader comparisons in M5, service outcomes in M8, and evidence comparability in M9. [Optional practice](07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md) preserves raw responses and distinguishes task coverage, repetition, format validity, and completed actions.
+
 ---
 
 ## Source: LLM_GUIDE.md
@@ -3167,6 +3191,10 @@ The [historical tobacco case](Tobacco_Advertising/README.md) keeps 36 original a
 
 [Utility Calls and Household Costs](Utility_Cost_Recovery/README.md) provides the third standalone case. The collection and offline analysis reproduce a source matrix, bill illustrations, normalized lexical counts, and passage-retrieval diagnostics, with institutional interpretation in the linked notes.
 
+## AI Evaluation Procedures
+
+The [inference-efficiency examples](Inference_Efficiency/README.md#fixed-responses-and-evaluation-rules) include a fixed-response protocol with four authored requests, repeated answers, alternative rubrics, and separate action receipts. Three standard-library programs and sixteen checks cover computational accounting and service outcomes. No upstream model or benchmark runs.
+
 ---
 
 ## Source: 06_Lecture_Notes/README.md
@@ -3268,6 +3296,10 @@ M9 §§9.56.2–9.56.4 develops concept creation through the proposed cost of ri
 ## Public Analytics Claims
 
 M7 §7.1.3 and M9 §§9.67.8–9.67.9 connect public endorsements to Nike’s strategic reversal. The [source comparison](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md) retains attribution, qualifications, and counterexamples. A shared TikZ diagram separates forecast performance, strategic benefit, and permissible action.
+
+## AI Benchmarks and Evaluation Procedures
+
+The [DeepInfer guide](../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) supports M7 §§7.31.4 and 7.32.3–7.32.5, with connections in M1, M5, M8, and M9. The [fixed-response example](../03_Data_and_Code/Inference_Efficiency/README.md#fixed-responses-and-evaluation-rules) includes complete Python, exact roster assessment, and alternative scoring rules. All values in that example are synthetic.
 
 ---
 
@@ -4085,6 +4117,10 @@ Session 14 connects public endorsements to Nike’s reassessment on slide 32 and
 
 Session 2 distinguishes a location match from ownership and responsibility. Session 14 connects the unity problem to the premises behind pooling research findings, using AI acceptance as a marketing example. [M9 §§9.60.4–9.60.6](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9604-relations-and-the-unity-problem) and the [reading guide](../01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md) provide the philosophical debate, statistical interpretation, and source scope.
 
+## AI Evaluation Procedures
+
+Sessions 1, 7, and 11 connect versioned runtime records, preserved responses, benchmark assumptions, and service outcomes. Session 11's fixed-response comparison uses four synthetic tasks with three repetitions per configuration. The [source guide](../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) and [optional exercise](../07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md) provide the protocol and complete calculation.
+
 ---
 
 ## Source: 05_Slides/AGENTS.md
@@ -4595,7 +4631,7 @@ The [SHAD review](../01_Resources/26_Anomaly_Detection_and_Diagnosis/README.md) 
 
 ## AI Inference Efficiency
 
-The [G-MTP paper and source review](../01_Resources/27_AI_Inference_Efficiency/README.md) motivate M7 §§7.31–7.32. [Two original standard-library programs](../03_Data_and_Code/Inference_Efficiency/README.md) generate synthetic decoding rounds and separately constructed teacher-forced predictions and free responses. Nine checks verify boundary cases, failed-request denominators, costs, and development selection. Two editable figures and four Session 11 slides connect computation to correct customer resolution. M1, M4, and M8 supply short conceptual links. Published figures remain attributed and configuration-specific. No upstream model, training code, benchmark, or external inference service was executed.
+The [G-MTP paper and source review](../01_Resources/27_AI_Inference_Efficiency/README.md) motivate M7 §§7.31–7.32. [Two original standard-library programs](../03_Data_and_Code/Inference_Efficiency/README.md) generate synthetic decoding rounds and separately constructed teacher-forced predictions and free responses. Nine checks verify boundary cases, failed-request denominators, costs, and development selection. Two editable figures connect computation to correct customer resolution. The current Session 11 sequence uses a benchmark-assumption comparison and a fixed-response service case. M1, M4, and M8 supply short conceptual links. Published figures remain attributed and configuration-specific. No upstream model, training code, benchmark, or external inference service was executed.
 
 ## Training Data Mixtures
 
@@ -4762,6 +4798,10 @@ The [18-source comparison](../01_Resources/58_Abstraction_Institutions_and_Expla
 ## Relations, Unity, and Research Synthesis
 
 The [nine-source guide](../01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md) distinguishes ontological unity, truthmaking, representation, evidence, and causality. M2 §2.33.3 examines the relation represented by a join; M6 §6.43 separates linkage and recovery evidence from causal incidence; M9 §§9.60.4–9.60.6 develops the philosophical disagreement and a marketing meta-analysis application. Seven source files are retained locally. The 2019 brand-relationship article is summarized only from its publisher abstract; the 2026 AI-acceptance accepted manuscript supplies the detailed pooling example. An original editable diagram supports Session 14. No original-study data were reanalyzed.
+
+## Benchmark Assumptions and Fixed-Response Evaluation
+
+The [DeepInfer source guide](../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) extends M7 §§7.31–7.32 with measured versus assumed quantities, task and repetition denominators, rescoring, runtime reproducibility, and structured-output validity. Ten pinned text files were verified against their Git blobs. The third original program scores 24 authored responses on four tasks and reproduces a fixed-step sensitivity calculation. Seven additional checks bring the inference-efficiency package to sixteen. Sessions 1, 7, and 11 integrate the material within existing allocations. The inspected upstream code and benchmarks were not executed.
 
 ---
 
@@ -5284,6 +5324,10 @@ Session 14 uses slides 32 and 34 for public endorsement, strategic evidence, and
 
 Session 2 examines which relationship a record linkage supports. Session 14 uses AI-acceptance meta-analysis to assess construct comparability, heterogeneous effects, and the target decision population. The related philosophical argument and its limits are developed in M9 §§9.60.4–9.60.6.
 
+## AI Benchmark and Evaluation Comparison
+
+Session 1 records runtime and batch conditions with the model and scorer. Session 7 uses preserved outputs to separate generator and judge comparisons. Session 11 uses slide 34 for measured steps and assumed acceptance, and slide 45 for task coverage and fixed-response grading. These examples occupy existing application and closing-discussion time. Each session retains 45 slides, 170 minutes, and the current midpoint allocation. The [extended exercise](../07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md) is optional and ungraded.
+
 ---
 
 ## Source: 02_Syllabus/TEACHING_PLAN.md
@@ -5360,6 +5404,10 @@ Session 5 connects virtual records to product decisions. Session 11 examines com
 ## Utility-Call Case Option
 
 The [utility-call sequence](../05_Slides/C03_Utility_Calls_and_Household_Costs.md) provides an alternative 170-minute treatment of M5, M6, and M9. Its midpoint activity traces cost recovery through customer allocation and regulatory evidence. It adds no meeting or graded requirement to the released calendar.
+
+## AI Benchmark Assumptions and Evaluation Records
+
+Within existing coverage, Session 1 connects runtime records to reproducibility, Session 7 preserves raw answers in generator–judge comparisons, and Session 11 compares benchmark assumptions and fixed-response service outcomes. The [source guide](../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) and [optional practice](../07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md) retain task denominators and scoring rules. Meeting dates, 170-minute allocations, and assessment status are unchanged.
 
 ---
 
@@ -8834,6 +8882,8 @@ The roles of unifying a complex and making a proposition true must be considered
 
 Standardizing effects permits comparisons across numerical scales. It does not establish that favorable attitudes, stated intentions, initial use, and completed service measure the same response. A random-effects model can summarize different, related effects within an explicitly defined family. Its mean and the variation across settings answer separate questions (Deeks et al., 2026, §§10.5, 10.10.4). The relevant family and target population need to be specified before interpreting the pooled estimate as guidance for a managerial decision.
 
+AI-serving benchmarks present a related comparability question. A rate constructed from decoding steps and an assumed acceptance fraction has a different evidential basis from observed emitted tokens over a complete service interaction. Repeated answers also preserve a distinction between the number of attempts and the number of tasks. The comparison in M7 §§7.31.4 and 7.32.3 retains the workload, timing boundary, task population, and grading rule that define each result. Combining such estimates requires an explicit argument about their common target.
+
 The marketing literature already uses conceptual distinctions to organize synthesis. The consumer–brand relationship meta-analysis distinguishes love, attachment, self-brand connection, identification, and trust, and reports differences associated with attitudinal and behavioral loyalty measures (Khamitov, Wang, and Thomson, 2019). Its average relationship needs to be read alongside that variation. A campaign recommendation further requires an argument connecting a feasible intervention to the measured relationship and desired customer behavior.
 
 The AI-acceptance meta-analysis separates attitudinal and behavioral outcomes and uses a three-level model to represent dependent estimates and heterogeneity. It also examines moderators and robustness (Li, Lai, and Wang, 2026, accepted manuscript pp. 26–34). Its decision to combine outcome types in subsequent analyses follows a comparison that fails to reject equal average effects. This result leaves measurement equivalence unresolved. Different constructs can have similar average effects, and their responses to particular moderators can differ. The conceptual definitions, separate outcome estimates, and sensitivity to outcome-specific models remain relevant to the pooling decision.
@@ -10725,7 +10775,7 @@ The [in-class worksheets](../05_Slides/activities/README.md) provide shorter dis
 | [Evidence, Authority, and Correction](Evidence_Governance/README.md) | Trace sources, assess claims, and preserve corrections. |
 | [Evidence Standards, Error Costs, and Reasonable Protection](Evidence_Standards/README.md) | Compare errors, staggered-design detection, qualitative inquiry, and feasible safeguards. |
 | [Network Compression and Predictive Evidence](Graph_Coarsening/README.md) | Preserve population weights and detect label leakage. |
-| [Faster Generation and Correct Customer Service](Inference_Efficiency/README.md) | Compare generation costs with correct customer resolution. |
+| [Faster Generation and Correct Customer Service](Inference_Efficiency/README.md) | Compare generation costs, fixed-response scoring, task coverage, and correct customer resolution. |
 | [Cancellation Evidence and Definitions](Ontology_and_Evidence/README.md) | Distinguish cancellation events, definitions, and evidence. |
 | [Philosophical Arguments and Stakeholder Reasons](Philosophical_Arguments/README.md) | Defend premises and ought claims, including sunk-cost salience. |
 | [Pricing Information and Customer Outcomes](Pricing_Competition/README.md) | Separate information quality from the pricing objective. |
@@ -11826,6 +11876,10 @@ The repository's next-token calculation supplies the reference answer as context
 
 The [source inspection](SOURCE_REVIEW.md) also records an incomplete failure roster, reliance on generation-library callback semantics, unpinned dependencies, and differences between the paper's configurations and the repository defaults. These are reasons to specify a replication carefully. No observed failure rate or unpublished benchmark outcome is inferred from the source inspection.
 
+## Benchmark Assumptions and Evaluation Records
+
+The [DeepInfer guide](DEEPINFER.md) adds measured-step accounting, assumed acceptance, task and repetition denominators, preserved raw outputs, runtime reproducibility, and structured-output validity. Its pinned source record is IE05. An original fixed-response exercise applies two rubrics to the same authored answers and preserves separate action receipts.
+
 ## Course Placement
 
 | Existing Material | Useful Extension |
@@ -11836,7 +11890,7 @@ The [source inspection](SOURCE_REVIEW.md) also records an incomplete failure ros
 | [M4 §§4.19–4.20](../../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md) | Use vocabulary clustering as an application of reducing search and projection cost |
 | [M8 §§8.5–8.6](../../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md) | Compare the total cost of producing a usable response and the customer's resulting service |
 
-The [implemented case](CASE_DESIGN.md) adds M7 §§7.31–7.32, four Session 11 slides, two editable TikZ figures, and [two original Python programs](../../03_Data_and_Code/Inference_Efficiency/README.md). Both programs and nine checks ran successfully. The ten-minute comparison occupies minutes 60–70 of the existing meeting; [longer coding practice](../../07_Labs/Inference_Efficiency/README.md) is optional and ungraded. M1, M4, and M8 connect component compatibility, vocabulary clustering, and total service costs.
+The [implemented case](CASE_DESIGN.md) develops M7 §§7.31–7.32 with [three original Python programs](../../03_Data_and_Code/Inference_Efficiency/README.md), two existing editable figures, and sixteen checks. Session 11 uses benchmark-assumption sensitivity and the fixed-response comparison within its current sequence. Sessions 1 and 7 connect runtime records and rescoring. [Longer coding practice](../../07_Labs/Inference_Efficiency/README.md) is optional and ungraded. M1, M4, M5, M8, and M9 supply related conceptual links.
 
 ## Sources and Reuse
 
@@ -11907,13 +11961,13 @@ Nine files were retained unchanged: the README, Apache 2.0 license, six Python f
 
 # Choosing a Configuration for a Customer-Service Assistant
 
-A retailer compares response quality, waiting time, operating cost, and correct resolution when selecting an assistant. The implemented case connects [M7 §§7.31–7.32](../../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md), [Session 11](../../05_Slides/S11_Prediction_Validation_and_Marketing_Actions.md), [two complete Python programs](../../03_Data_and_Code/Inference_Efficiency/README.md), and [optional ungraded practice](../../07_Labs/Inference_Efficiency/README.md).
+A retailer compares response quality, waiting time, operating cost, and correct resolution when selecting an assistant. The implemented case connects [M7 §§7.31–7.32](../../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md), [Session 11](../../05_Slides/S11_Prediction_Validation_and_Marketing_Actions.md), [three complete Python programs](../../03_Data_and_Code/Inference_Efficiency/README.md), and [optional ungraded practice](../../07_Labs/Inference_Efficiency/README.md).
 
-## Ten-Minute Classroom Comparison
+## Classroom Comparison
 
-Use minutes 60–70 of Session 11, within its existing worked-comparison allocation. Compare the source paper's 26B length-four and length-twelve rows: block efficiency rises from 3.27 to 4.39 while throughput falls from 334.0 to 209.5 tokens per second. Explain drafting and verification work, then use the original synthetic curve to separate progress per pass from total time. Compare target-only and two-stage tuning on SciQA, preserving the distinction between teacher-forced next-token accuracy and whole-answer correctness.
+Session 11 uses slide 34 for a fixed-step acceptance sensitivity and slide 45 for the customer-service comparison, within the existing application and closing-discussion blocks. Hold 20 imposed steps per second and draft length three fixed while varying the assumed acceptance fraction from 0.50 to 0.75. Then compare format validity, eligibility, and resolution on identical saved responses under two explicit rubrics. Distinguish four tasks from twelve responses per configuration and preserve the timeout.
 
-The customer-service table then contrasts token agreement, generated answers, and correct automatic resolution. Failed requests remain in the denominator. Full coding practice is optional outside this ten-minute discussion. The existing conformal Python exercise, anomaly-diagnosis block, and 170-minute meeting remain in place.
+The earlier G-MTP drafting-length and teacher-forced accuracy comparisons remain in M7 §§7.31–7.32 and the optional lab. The feature-interpretation points formerly on slide 34 remain beside the existing reconstruction example on slide 33 and in the full notes. Sessions 1 and 7 connect configuration records and generator–judge comparisons. Each meeting retains 45 slides, 170 minutes, and its existing midpoint activity.
 
 ## Original Synthetic Programs
 
@@ -11927,13 +11981,17 @@ Two editable TikZ diagrams separate token verification from task evaluation and 
 
 Cheaper inference can expand access to assistance or increase automated persuasion. Evaluate correct resolution, unwanted contacts, routes to human review, and the ability to correct an answer. These marketing implications are application questions, separate from the source paper's decoding evidence.
 
+## Preserved Responses and Alternative Rubrics
+
+The third program reads four additional authored requests and 24 fixed responses, checks every configuration–task–sample key, and scores eligibility and resolution separately. Configuration B has eleven correct eligibility decisions to A's nine, while A has eight correct resolutions to B's seven. Both have at least one correct eligibility answer on every task. The source guide documents the published procedure separately from these synthetic values. The example and all sixteen package checks execute without model calls or upstream software.
+
 ---
 
 ## Source: 03_Data_and_Code/Inference_Efficiency/README.md
 
 # Inference Efficiency and Customer-Service Outcomes
 
-A retailer choosing an assistant needs both computational and service outcomes. Two original, executed Python programs separate accepted draft tokens, response time, reference-token accuracy, generated-answer correctness, and correct automatic resolution. All requests, predictions, answers, costs, and timing functions are synthetic. The [G-MTP source review](../../01_Resources/27_AI_Inference_Efficiency/README.md) motivates the mechanisms; these programs estimate no Gemma performance and run no upstream code.
+A retailer choosing an assistant needs both computational and service outcomes. Three original, executed Python programs separate accepted draft tokens, response time, reference-token accuracy, generated-answer correctness, and correct automatic resolution. All requests, predictions, answers, costs, and timing functions are synthetic. The [G-MTP source review](../../01_Resources/27_AI_Inference_Efficiency/README.md) motivates the mechanisms; these programs estimate no Gemma performance and run no upstream code.
 
 ## Run Commands
 
@@ -11942,6 +12000,7 @@ Python 3.10 or later and its standard library suffice. From the repository root:
 ```bash
 python3 03_Data_and_Code/Inference_Efficiency/drafting_simulation.py
 python3 03_Data_and_Code/Inference_Efficiency/service_evaluation.py
+python3 03_Data_and_Code/Inference_Efficiency/evaluation_protocol.py
 python3 -m unittest discover -s 03_Data_and_Code/Inference_Efficiency -p 'test_*.py' -v
 ```
 
@@ -11966,6 +12025,16 @@ Compute costs $0.002 per second and each unresolved request incurs $0.20 for tri
 ## Verification and Practice
 
 Both programs and nine independent checks ran on November 22, 2026. Checks cover end of sequence, accepted prefixes, charged rejected suffixes, ordinary generation, invalid termination, the return-policy boundary, failed-request denominators, zero resolutions, cost arithmetic, saved aggregates, and selection on development data. [Optional practice](../../07_Labs/Inference_Efficiency/README.md) extends Session 11's ten-minute comparison. Public synthetic labels support practice; new cases are needed for independent evaluation after revision.
+
+## Fixed Responses and Evaluation Rules
+
+Run `python3 03_Data_and_Code/Inference_Efficiency/evaluation_protocol.py` to score four new authored requests, three constructed repetitions per configuration, and two configurations. The program reads `data/evaluation_requests.json` and `data/evaluation_outputs.jsonl`. The contract is documented in `data/evaluation_config.json`. It preserves raw responses, records their hash, and writes `protocol_scored.jsonl`, `protocol_summary.csv`, `protocol_metadata.json`, and `acceptance_sensitivity.csv` under `results/`.
+
+The eligibility rubric ranks B above A, with 11 versus 9 correct decisions per twelve attempts. The resolution rubric ranks A above B, with 8 versus 7 correct resolutions. Both configurations have at least one correct eligibility answer on every task. The denominator remains four distinct tasks with three repetitions each. One timeout, incorrect refund amounts, and incomplete actions have explicit treatment. Action completion comes from a separate authored receipt. A valid JSON field does not verify that receipt or the refund amount.
+
+The sensitivity calculation imposes 20 decoding steps per second and draft length three. Under the documented fixed-draft accounting convention, acceptance fractions 0.50 and 0.75 imply estimated rates of 50 and 65 tokens per second. These are conditional calculations, without device measurements or DeepInfer execution.
+
+Seven additional checks bring the package total to sixteen. They assess exact roster coverage, duplicate keys, equal-task versus equal-rollout weights, rubric-dependent rankings, format versus policy correctness, and accounting boundaries. Complete Python appears in M7 §7.32.5. The [pinned source guide](../../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) and [optional exercise](../../07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md) distinguish source claims from these synthetic results.
 
 ---
 
@@ -12001,6 +12070,20 @@ All records are original synthetic teaching inputs or derived results. No custom
 
 `results/service_summary.csv` and `.json` contain identical two-row results. Reference-token accuracy uses all 120 tokens per target. `attempted`, `completed`, and `failed` retain the entire request roster. `correct_answers` and `correctly_resolved` count different outcomes. Answer accuracy among completed responses conditions on completion; answer accuracy and resolution per attempt divide by twelve. `mean_wait_seconds` includes all attempts. Total cost adds compute and triage for all attempts. `cost_per_correct_resolution` divides that cost by correct automatic resolutions and is null when zero. Accuracy among completed responses is null when none complete.
 
+## Fixed-Response Evaluation Inputs and Outputs
+
+`data/evaluation_requests.json` contains four new authored requests. `task_id` identifies the question, `days_since_purchase` counts elapsed whole days, `unused` is Boolean, and `price_cents` is the purchase price in cents. These requests are distinct from the original twelve-request service example.
+
+`data/evaluation_outputs.jsonl` has 24 immutable authored response records: configurations A and B, four tasks, and sample indices 0, 1, and 2. `raw_text` contains JSON with Boolean `eligible` and nonnegative integer `refund_cents`, or an empty string for a timeout. `status` is completed or timeout. `action_completed` is a separate synthetic execution receipt. It is not extracted from the response. The exact composite key is `(config, task_id, sample_idx)`. No random generation occurred.
+
+`data/evaluation_config.json` states the format contract, return policy, rubric definitions, failure treatment, and synthetic provenance. Actual model, runtime, hardware, and seed fields are null because no inference occurred. The two deterministic rubric versions are `eligibility-v1` and `resolution-v1`.
+
+`results/protocol_scored.jsonl` retains every raw record and adds Boolean `format_valid`, `eligibility_correct`, and `resolution_correct`. Eligibility requires valid format and the correct policy decision. Resolution additionally requires the correct amount and a completed action receipt. Timeouts fail all three checks. Every expected attempt remains in the denominator.
+
+`results/protocol_summary.csv` reports counts and both equal-task and equal-rollout accuracies. They coincide here because every task has three attempts. `tasks_with_any_correct_answer` counts questions with at least one correct eligibility response and supplies no procedure for choosing that response. `results/protocol_metadata.json` records the raw-response, request, configuration, and scorer hashes, rubric versions, task and repetition counts, and execution scope.
+
+`results/acceptance_sensitivity.csv` contains two imposed scenarios with 20 steps per second, draft length three, and assumed acceptance fractions 0.50 and 0.75. `estimated_tokens_per_second` follows the published fixed-draft plotting convention `s * (1 + d * a)`. It is a per-sequence estimate at fixed step rate, without hardware normalization or a measured acceptance rate.
+
 ---
 
 ## Source: 03_Data_and_Code/Inference_Efficiency/AGENTS.md
@@ -12014,6 +12097,10 @@ Keep all configuration comparisons on paired request rosters. Select draft lengt
 Teacher-forced predictions and free responses have separate information sets. The service example compares different hypothetical targets, while the decoding simulator holds output fixed. Preserve timeouts and incomplete actions in attempted-request denominators. Triage cost does not imply that a human resolved the case.
 
 Run both programs and the independent checks after changes. Reconcile full Python listings in M7, saved results, figures, slides, and manifests. Never execute the downloaded upstream model code merely to explain this case. The optional lab releases no graded requirements.
+
+## Fixed-Response Protocol
+
+Treat `evaluation_outputs.jsonl` as authored fixed input. The scorer writes separate verdicts and fingerprints the raw responses. Keep the exact configuration–task–sample roster, all attempts, rubric versions, and independent action receipt. Distinguish equal-task accuracy from equal-rollout accuracy and any-correct success. The acceptance sensitivity uses an imposed step rate and the source's fixed-draft accounting convention. It measures no device performance. Run all sixteen package checks after changing this example.
 
 ---
 
@@ -12046,6 +12133,12 @@ Mean response wait is 2.0 versus 1.0 seconds. Resource cost is $0.848 versus $1.
 
 The programs disclose every input and label. Results describe these finite constructed rosters. They provide neither empirical uncertainty estimates nor guarantees for real customer requests. A changed policy, cost function, workload, tokenizer, or failure process requires a new comparison.
 
+## Fixed-Response Evaluation
+
+The [protocol summary](protocol_summary.csv) uses four tasks and twelve attempted responses per configuration. A has 11 valid formats, 9 correct eligibility decisions, and 8 correct resolutions. B has 12 valid formats, 11 correct eligibility decisions, and 7 correct resolutions. Both have at least one correct eligibility answer on all four tasks. The [scored records](protocol_scored.jsonl) retain each attempt, including A's timeout. The [metadata](protocol_metadata.json) fingerprints the fixed raw responses.
+
+The [acceptance sensitivity table](acceptance_sensitivity.csv) fixes an imposed step rate at 20 and draft length at three. The accounting estimates are 50 tokens per second at assumed acceptance 0.50 and 65 at 0.75. These are synthetic conditional estimates. Sixteen package checks passed on December 2, 2026. No upstream program, model generation, or hardware benchmark ran.
+
 ---
 
 ## Source: 07_Labs/Inference_Efficiency/README.md
@@ -12056,7 +12149,7 @@ A retailer can shorten response waits by changing its drafting configuration or 
 
 ## Reproduce the Comparison
 
-Read the [example guide](../../03_Data_and_Code/Inference_Efficiency/README.md) and [variable definitions](../../03_Data_and_Code/Inference_Efficiency/DATA_DICTIONARY.md). Run the two programs and nine checks using the listed commands. Reconstruct the aligned k = 4 total from the round records. Include the discarded draft suffix, final partial round, EOS, and prefill. Compare the resulting throughput with k = 12 and ordinary generation.
+Read the [example guide](../../03_Data_and_Code/Inference_Efficiency/README.md) and [variable definitions](../../03_Data_and_Code/Inference_Efficiency/DATA_DICTIONARY.md). Run the drafting and service programs, then the package checks using the listed commands. Reconstruct the aligned k = 4 total from the round records. Include the discarded draft suffix, final partial round, EOS, and prefill. Compare the resulting throughput with k = 12 and ordinary generation.
 
 Trace the hand-checkable target `a, b, c, <EOS>` with k = 2 and complete agreement. The rounds emit three tokens and then one. The second round accepts EOS and adds no bonus. Total drafting and verification cost is 9.79 imposed milliseconds. Explain why counting one extra target token on that last pass would misstate efficiency.
 
@@ -12077,6 +12170,10 @@ The general target spends $0.048 on compute and sends four requests to triage. T
 Specify the workload, target and drafter versions, hardware, concurrency, timing boundary, policy reference, missing-response treatment, and customer outcomes needed for a real comparison. Teacher-forced reference prefixes differ from generated prefixes. Draft-token verification alone establishes no factual or task correctness.
 
 The supplied results are fully disclosed synthetic practice cases. Revising a prompt or rule on those cases makes them development evidence. Fresh requests and independent judgments are needed for a subsequent deployment evaluation. Preserve access to human review and the customer's ability to contest an incorrect decision.
+
+## Benchmark Assumptions and Fixed-Response Evaluation
+
+The [evaluation-protocol exercise](EVALUATION_PROTOCOL.md) compares task coverage, repeated answers, alternative rubrics, runtime records, and structured-output validity. It uses a separate four-request fixture with three responses per configuration. Run `evaluation_protocol.py` and the full sixteen-check suite using the commands in that exercise. Its [DeepInfer source guide](../../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) supplies the published benchmark and evaluation procedures. The longer exercise is optional and ungraded.
 
 ---
 
@@ -21213,6 +21310,10 @@ Predictive metrics answer different questions. A model’s ranking, probability 
 - [Training Mixtures and Conditional Service Outcomes](../../03_Data_and_Code/Training_Data_Mixtures/README.md)
 - [Representation Quality and Customer Decisions](../../03_Data_and_Code/Representation_Evaluation/README.md)
 
+## Extension: A Customer-Service Assistant
+
+During the closing discussion, compare the fixed responses in [the evaluation-protocol exercise](../../07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md). Identify the task and repetition denominators, explain the ranking reversal across eligibility and resolution, and specify what would validate a throughput claim for the intended service. The extended coding work is optional and adds no time to the midpoint activity.
+
 ---
 
 ## Source: 05_Slides/activities/S12.md
@@ -26834,6 +26935,91 @@ Original source files remain in the instructor’s Dropbox library. Public outpu
 ## Verification
 
 PDF file signatures and readability were checked during retrieval; bibliographic metadata and the passages used in the teaching annotations were inspected. Catalog digests identify the saved versions. The integration uses conceptual comparisons and hypothetical institutional histories, with no new numerical dataset or empirical estimate. The published statistical findings are attributed to their sources. Build and layout checks for the teaching artifacts are recorded in the course verification metadata.
+
+---
+
+## Source: 01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md
+
+# Benchmark Assumptions and Reproducible AI Evaluation
+
+A retailer choosing a service assistant needs evidence about response time, correct answers, and completed customer requests. A token-throughput comparison informs the capacity decision only when its workload and accounting match the proposed service. Repeated answers and changes in grading create further choices about the meaning of a reported quality score.
+
+## Measured Steps and Assumed Acceptance
+
+The published decode curves convert measured decoding steps into estimated tokens using an assumed 75% draft-token acceptance rate. The plotting rule is `steps_per_second * (1 + draft_length * acceptance_fraction)`. With draft length three, its conversion factor is 3.25. The documentation explicitly identifies acceptance as an assumption (DeepSeek-AI, 2026, [sweep instructions](https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/examples/README.md#sweeps-and-pareto-curves), [plotting code](https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/examples/sweep/plot_pareto.py)).
+
+That accounting rule provides a conditional capacity comparison. A deployment evaluation additionally measures emitted tokens, queueing, response completion, and correct resolution on the intended requests. Hold hardware, concurrency, context length, cache conditions, and timing boundaries explicit. The plotting code restricts this conversion to fixed-length drafting. Its acceptance fraction should not be substituted for a conditional probability of accepting each successive position in a different speculative-decoding model.
+
+## Questions, Repetitions, and Coverage
+
+The documented AIME protocol uses 30 tasks and 32 samples per task. Pass@1 averages correctness across samples within each task and then across tasks. Repetition estimates variation in responses to those questions. The number of distinct questions remains 30. Success in at least one of several attempts measures a different outcome and requires a rule for selecting or verifying an answer before deployment (DeepSeek-AI, 2026, [evaluation protocol](https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/eval/README.md), [metric implementation](https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/eval/common/passk.py)).
+
+The implementation separately reports the mean across tasks and the mean across all rollouts. Those means can differ with unequal sample counts. It also retains coverage information. The course example strengthens the roster assessment by requiring exactly one output for every planned configuration, task, and sample index. A single total row count cannot establish that coverage. For statistical uncertainty, preserve dependence among repeated answers to the same task and specify how tasks represent the intended customer population.
+
+## Fixed Outputs and Alternative Scoring Rules
+
+Generation and scoring are separate stages. Saved raw answers can be rescored, and the output retains individual verdicts and configuration metadata. For several benchmarks, the default scoring procedure uses an LLM judge. A reported score consequently depends on the judge and its extraction procedure as well as the generator (DeepSeek-AI, 2026, [scoring code](https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/eval/score.py)).
+
+A retailer can apply an eligibility rubric and a resolution rubric to identical saved answers. The second rubric also checks the refund amount and a separate record of the action. This comparison changes the outcome definition. Its appropriate use is to expose which decision each score supports. A revised rubric should be reported and applied consistently to both configurations. Subsequent model selection requires fresh evaluation cases when the disclosed cases have guided revisions.
+
+## Runtime Conditions and Structured Outputs
+
+The documented deterministic recipe combines a fixed sequence seed, batch-invariant inference, and disabled variable-length draft verification. Reproduction therefore includes runtime settings alongside model and prompt versions. The inspected batch-invariance test compares a batch with single-sequence replays supplied with the batch's token sequence. That test has a narrower scope than independently rerunning every production request under arbitrary hardware and scheduling conditions (DeepSeek-AI, 2026, [configuration](https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/README.md), [test](https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/tests/models/test_batch_invariant.py)).
+
+Structured-output examples constrain generation to a regular expression, JSON schema, or grammar. Their assertions check properties such as required fields, permitted values, and output termination. A refund amount can satisfy an integer field while misstating the customer's entitlement. Format validity, policy correctness, and completion of the authorized action require distinct evidence (DeepSeek-AI, 2026, [structured-output example](https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/examples/_structured_output.py)).
+
+## Course Application
+
+[M7 §§7.31.4 and 7.32.3–7.32.5](../../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md) connect the source to an [original executed comparison](../../03_Data_and_Code/Inference_Efficiency/README.md#fixed-responses-and-evaluation-rules) and [optional practice](../../07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md). Four authored return requests have three responses per configuration. The case preserves invalid and incomplete attempts, compares two rubrics on fixed answers, and varies an assumed acceptance fraction under an imposed step rate. These calculations estimate no actual model performance.
+
+M1 §1.13 connects runtime conditions and schema validity to coding workflows. M5 §5.18 connects stored responses to generator–judge comparisons. M8 §8.5 connects output validity to service completion. M9 §9.60.6 connects benchmark comparability to the conditions needed for evidence synthesis. Sessions 1, 7, and 11 use these distinctions within their existing allocations.
+
+## Source and Inspection Record
+
+Source: DeepSeek-AI (2026), *DeepInfer: High-performance, large-scale inference framework for DeepSeek models*. Inspected commit `68f0edbe7f273b2465303b014a5b763b0d3643df`, dated December 2, 2026. Catalog record **IE05** uses the `inference-efficiency` namespace in [catalog.json](catalog.json). Ten unchanged text files, including the Apache 2.0 license, are retained in `local_sources/DeepInfer/`; their Git blob hashes were verified. Documentation and selected code were inspected. Source tests, model inference, and reported benchmarks were not executed.
+
+The open release provides offline inference and identifies additional infrastructure required for a complete service. Its listed hardware targets are NVIDIA SM100 and Huawei Ascend 950. Course programs use Python's standard library and synthetic inputs. They require no DeepInfer installation, model weights, accelerator, or external AI service. This guide covers evaluation and measurement choices; the complete engine, kernels, deployment architecture, and numerical benchmark charts are outside its inspection scope.
+
+---
+
+## Source: 07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md
+
+# Evaluate a Customer-Service Assistant
+
+A retailer compares two proposed assistants under a return policy: unused goods qualify through day 30, inclusive. Eligible refunds equal the purchase price. The manager needs correct policy decisions and completed actions. This optional, public, ungraded exercise uses four authored requests, three constructed responses per request, and two configurations. The records contain no customer data or observed model behavior.
+
+## Preserve the Inputs
+
+Read `data/evaluation_config.json` in the [example folder](../../03_Data_and_Code/Inference_Efficiency/). Inspect the request roster, saved raw responses, and the separate action-completion field. Run:
+
+```bash
+python3 03_Data_and_Code/Inference_Efficiency/evaluation_protocol.py
+python3 -m unittest discover -s 03_Data_and_Code/Inference_Efficiency -p 'test_*.py' -v
+```
+
+The program writes scored copies and a SHA-256 fingerprint of the raw responses. Confirm that both rubric comparisons use that same input fingerprint. Identify the information that a real run would need to retain about the model, prompts, tokenizer, hardware, batch conditions, sampling settings, and scorer. In the supplied synthetic fixture those runtime fields are explicitly absent.
+
+## Questions and Repeated Answers
+
+Reconstruct the full set of configuration, task, and sample keys. Explain why twelve responses per configuration cover four distinct questions. Compare mean task accuracy with mean rollout accuracy. Then, in a separate copy, remove an answer from one task and add an unexpected sample index to another. Explain why an unchanged total row count leaves a coverage problem. The program should reject this roster.
+
+Both configurations answer each task correctly on at least one attempt. Compare that outcome with single-answer accuracy. Specify what information a deployed system would need to select the correct answer among its attempts. Describe how an uncertainty calculation would preserve task dependence and what task-sampling design would support generalization to customers. The four disclosed tasks supply descriptive practice results.
+
+## Rescore Identical Responses
+
+For each configuration, reconstruct valid-format counts, correct eligibility decisions, and correct resolutions from `results/protocol_scored.jsonl`. Locate one valid JSON response with an incorrect amount and one correct answer with an incomplete action. Keep the timeout in the attempted-response denominator.
+
+Explain why configuration B ranks higher on eligibility while A ranks higher on resolution. Identify the managerial objective that makes each rubric relevant. A change in outcome definition needs an explicit justification and symmetric application to the alternatives. It supplies no evidence that the generator improved between the two scoring passes.
+
+## Assess a Throughput Claim
+
+The [source guide](../../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) documents a plot that converts decoding steps into estimated tokens using an assumed acceptance fraction. The course calculation imposes 20 steps per second and draft length three. Reconstruct the estimates at acceptance fractions 0.50 and 0.75. Identify the measured quantity that would be needed in a real benchmark and the additional observations needed for cost per correct customer resolution.
+
+Use this as a fixed-step sensitivity calculation. A change in acceptance can also change runtime behavior in an actual system. Record the hardware, concurrency, request lengths, cache conditions, and included processing stages before comparing reported rates across implementations.
+
+## Decision and Revision
+
+Write a recommendation that states the outcome, denominator, source of action evidence, and the uncertainty that matters for deployment. Specify a fresh request population and a result that would change the recommendation. An AI assistant may help inspect code or propose additional cases. Verify its proposed roster and rubric changes, and describe its contribution accurately.
 
 ---
 

@@ -229,3 +229,7 @@ The [historical tobacco case](Tobacco_Advertising/README.md) keeps 36 original a
 ## Utility-Call Case
 
 [Utility Calls and Household Costs](Utility_Cost_Recovery/README.md) provides the third standalone case. The collection and offline analysis reproduce a source matrix, bill illustrations, normalized lexical counts, and passage-retrieval diagnostics, with institutional interpretation in the linked notes.
+
+## AI Evaluation Procedures
+
+The [inference-efficiency examples](Inference_Efficiency/README.md#fixed-responses-and-evaluation-rules) include a fixed-response protocol with four authored requests, repeated answers, alternative rubrics, and separate action receipts. Three standard-library programs and sixteen checks cover computational accounting and service outcomes. No upstream model or benchmark runs.

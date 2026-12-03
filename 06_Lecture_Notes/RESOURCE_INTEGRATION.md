@@ -166,7 +166,7 @@ The [SHAD review](../01_Resources/26_Anomaly_Detection_and_Diagnosis/README.md) 
 
 ## AI Inference Efficiency
 
-The [G-MTP paper and source review](../01_Resources/27_AI_Inference_Efficiency/README.md) motivate M7 §§7.31–7.32. [Two original standard-library programs](../03_Data_and_Code/Inference_Efficiency/README.md) generate synthetic decoding rounds and separately constructed teacher-forced predictions and free responses. Nine checks verify boundary cases, failed-request denominators, costs, and development selection. Two editable figures and four Session 11 slides connect computation to correct customer resolution. M1, M4, and M8 supply short conceptual links. Published figures remain attributed and configuration-specific. No upstream model, training code, benchmark, or external inference service was executed.
+The [G-MTP paper and source review](../01_Resources/27_AI_Inference_Efficiency/README.md) motivate M7 §§7.31–7.32. [Two original standard-library programs](../03_Data_and_Code/Inference_Efficiency/README.md) generate synthetic decoding rounds and separately constructed teacher-forced predictions and free responses. Nine checks verify boundary cases, failed-request denominators, costs, and development selection. Two editable figures connect computation to correct customer resolution. The current Session 11 sequence uses a benchmark-assumption comparison and a fixed-response service case. M1, M4, and M8 supply short conceptual links. Published figures remain attributed and configuration-specific. No upstream model, training code, benchmark, or external inference service was executed.
 
 ## Training Data Mixtures
 
@@ -333,3 +333,7 @@ The [18-source comparison](../01_Resources/58_Abstraction_Institutions_and_Expla
 ## Relations, Unity, and Research Synthesis
 
 The [nine-source guide](../01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md) distinguishes ontological unity, truthmaking, representation, evidence, and causality. M2 §2.33.3 examines the relation represented by a join; M6 §6.43 separates linkage and recovery evidence from causal incidence; M9 §§9.60.4–9.60.6 develops the philosophical disagreement and a marketing meta-analysis application. Seven source files are retained locally. The 2019 brand-relationship article is summarized only from its publisher abstract; the 2026 AI-acceptance accepted manuscript supplies the detailed pooling example. An original editable diagram supports Session 14. No original-study data were reanalyzed.
+
+## Benchmark Assumptions and Fixed-Response Evaluation
+
+The [DeepInfer source guide](../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) extends M7 §§7.31–7.32 with measured versus assumed quantities, task and repetition denominators, rescoring, runtime reproducibility, and structured-output validity. Ten pinned text files were verified against their Git blobs. The third original program scores 24 authored responses on four tasks and reproduces a fixed-step sensitivity calculation. Seven additional checks bring the inference-efficiency package to sixteen. Sessions 1, 7, and 11 integrate the material within existing allocations. The inspected upstream code and benchmarks were not executed.

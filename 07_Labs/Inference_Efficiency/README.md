@@ -4,7 +4,7 @@ A retailer can shorten response waits by changing its drafting configuration or 
 
 ## Reproduce the Comparison
 
-Read the [example guide](../../03_Data_and_Code/Inference_Efficiency/README.md) and [variable definitions](../../03_Data_and_Code/Inference_Efficiency/DATA_DICTIONARY.md). Run the two programs and nine checks using the listed commands. Reconstruct the aligned k = 4 total from the round records. Include the discarded draft suffix, final partial round, EOS, and prefill. Compare the resulting throughput with k = 12 and ordinary generation.
+Read the [example guide](../../03_Data_and_Code/Inference_Efficiency/README.md) and [variable definitions](../../03_Data_and_Code/Inference_Efficiency/DATA_DICTIONARY.md). Run the drafting and service programs, then the package checks using the listed commands. Reconstruct the aligned k = 4 total from the round records. Include the discarded draft suffix, final partial round, EOS, and prefill. Compare the resulting throughput with k = 12 and ordinary generation.
 
 Trace the hand-checkable target `a, b, c, <EOS>` with k = 2 and complete agreement. The rounds emit three tokens and then one. The second round accepts EOS and adds no bonus. Total drafting and verification cost is 9.79 imposed milliseconds. Explain why counting one extra target token on that last pass would misstate efficiency.
 
@@ -25,3 +25,7 @@ The general target spends $0.048 on compute and sends four requests to triage. T
 Specify the workload, target and drafter versions, hardware, concurrency, timing boundary, policy reference, missing-response treatment, and customer outcomes needed for a real comparison. Teacher-forced reference prefixes differ from generated prefixes. Draft-token verification alone establishes no factual or task correctness.
 
 The supplied results are fully disclosed synthetic practice cases. Revising a prompt or rule on those cases makes them development evidence. Fresh requests and independent judgments are needed for a subsequent deployment evaluation. Preserve access to human review and the customer's ability to contest an incorrect decision.
+
+## Benchmark Assumptions and Fixed-Response Evaluation
+
+The [evaluation-protocol exercise](EVALUATION_PROTOCOL.md) compares task coverage, repeated answers, alternative rubrics, runtime records, and structured-output validity. It uses a separate four-request fixture with three responses per configuration. Run `evaluation_protocol.py` and the full sixteen-check suite using the commands in that exercise. Its [DeepInfer source guide](../../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) supplies the published benchmark and evaluation procedures. The longer exercise is optional and ungraded.

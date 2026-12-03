@@ -222,3 +222,7 @@ The [11-source collection](51_Modern_Power_and_Harm_Bounds/README.md) covers 201
 ## Public Promises about Analytics
 
 [The public-claims collection](58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md) compares 18 selected sources, their speakers, qualifications, and incentives. It connects the Nike chronology to forecast validation and moral justification. The separate register overlaps the core abstraction catalog at PUB12/N02.
+
+## Benchmark Assumptions and Evaluation Procedures
+
+The [DeepInfer guide](27_AI_Inference_Efficiency/DEEPINFER.md), catalog record IE05 in the `inference-efficiency` namespace, connects conditional token rates, repeated questions, preserved outputs, runtime configuration, and structured-output validity. Ten unchanged source files are retained locally. The [course example](../03_Data_and_Code/Inference_Efficiency/README.md#fixed-responses-and-evaluation-rules) uses authored responses and independent checks, with no upstream execution.

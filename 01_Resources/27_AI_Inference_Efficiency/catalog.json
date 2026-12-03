@@ -1,6 +1,6 @@
 {
   "namespace": "inference-efficiency",
-  "reviewed_on": "2026-11-22",
+  "reviewed_on": "2026-12-02",
   "source_commit": "3ca321f2a356bd29d99c5d5fcea4018960f8b691",
   "upstream_executed": false,
   "review": "SOURCE_REVIEW.md",
@@ -199,6 +199,121 @@
       "teaching_use": "Distinguish preserving the target output distribution from verifying factual or task correctness.",
       "scope": "Official publication page and abstract reviewed; full paper not downloaded in this review.",
       "files": []
+    },
+    {
+      "id": "IE05",
+      "title": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
+      "authors": [
+        "DeepSeek-AI"
+      ],
+      "url": "https://github.com/deepseek-ai/DeepInfer",
+      "version": "68f0edbe7f273b2465303b014a5b763b0d3643df",
+      "commit_date": "2026-12-02",
+      "accessed_on": "2026-12-02",
+      "rights": "Apache-2.0; ten unchanged text reference files including the full license.",
+      "license_path": "local_sources/DeepInfer/LICENSE",
+      "modules": [
+        "M1",
+        "M5",
+        "M7",
+        "M8",
+        "M9"
+      ],
+      "teaching_use": "Benchmark accounting assumptions, repeated-task denominators, raw-output rescoring, runtime records, and structured-output validity.",
+      "scope": "Documentation and selected code inspection. No upstream execution, model downloads, device measurements, or benchmark reproduction.",
+      "companion": "DEEPINFER.md",
+      "files": [
+        {
+          "path": "local_sources/DeepInfer/README.md",
+          "source_path": "README.md",
+          "source_url": "https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/README.md",
+          "git_blob_sha": "1b53ed79639a83e69af93e382d9b70b900605477",
+          "sha256": "3108aa9f990376a6b75d6635851c8ee9c0b24756b4873c58de12daaba57b368a",
+          "bytes": 6035,
+          "transformation": "None; unchanged UTF-8 bytes verified against the pinned Git blob."
+        },
+        {
+          "path": "local_sources/DeepInfer/examples/README.md",
+          "source_path": "examples/README.md",
+          "source_url": "https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/examples/README.md",
+          "git_blob_sha": "bd7f515d7a508136005f6db6869754501ac17d6b",
+          "sha256": "605fd6b5fa4fa5c99f9a088cfc9a6979bef9cb23edd3778bc23a917912f5f9cb",
+          "bytes": 14554,
+          "transformation": "None; unchanged UTF-8 bytes verified against the pinned Git blob."
+        },
+        {
+          "path": "local_sources/DeepInfer/eval/README.md",
+          "source_path": "eval/README.md",
+          "source_url": "https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/eval/README.md",
+          "git_blob_sha": "2475dd5a63c950319b29ba1522a8a6d880f7bfd4",
+          "sha256": "34b856541650407e0193bf4d58a5df980b4b43e8ea9232374ac5ae357a4cc1dc",
+          "bytes": 8497,
+          "transformation": "None; unchanged UTF-8 bytes verified against the pinned Git blob."
+        },
+        {
+          "path": "local_sources/DeepInfer/eval/score.py",
+          "source_path": "eval/score.py",
+          "source_url": "https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/eval/score.py",
+          "git_blob_sha": "a948b904287230a137f02c0855ad619146c181b5",
+          "sha256": "af3755cd5c0a1bb050296b03999773d6aead6360e197234b1bd8438fbcb293a4",
+          "bytes": 10988,
+          "transformation": "None; unchanged UTF-8 bytes verified against the pinned Git blob."
+        },
+        {
+          "path": "local_sources/DeepInfer/eval/common/passk.py",
+          "source_path": "eval/common/passk.py",
+          "source_url": "https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/eval/common/passk.py",
+          "git_blob_sha": "55d830a9ed77fd8fb7a04076c7a4c6e58cbd0595",
+          "sha256": "aee51e7d444205c49cbcef815e62dd918b9d98726a04e1c388c8a2695869c7f7",
+          "bytes": 4032,
+          "transformation": "None; unchanged UTF-8 bytes verified against the pinned Git blob."
+        },
+        {
+          "path": "local_sources/DeepInfer/examples/sweep/plot_pareto.py",
+          "source_path": "examples/sweep/plot_pareto.py",
+          "source_url": "https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/examples/sweep/plot_pareto.py",
+          "git_blob_sha": "0c2c44e78301083173dc2fac490fbdf6e442968b",
+          "sha256": "c2baaa408c7a8782bad16ea7dbd2d762f9f320cd722afc78b3668306e9a04e61",
+          "bytes": 9186,
+          "transformation": "None; unchanged UTF-8 bytes verified against the pinned Git blob."
+        },
+        {
+          "path": "local_sources/DeepInfer/examples/_structured_output.py",
+          "source_path": "examples/_structured_output.py",
+          "source_url": "https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/examples/_structured_output.py",
+          "git_blob_sha": "9a0756fc183014050dafc6c79d58b2c4206e0f19",
+          "sha256": "cade14c5f7eaf981d4129e983a4451fd3200ebaef375555017cae85e0e3bd948",
+          "bytes": 2834,
+          "transformation": "None; unchanged UTF-8 bytes verified against the pinned Git blob."
+        },
+        {
+          "path": "local_sources/DeepInfer/deepinfer/sampling_params.py",
+          "source_path": "deepinfer/sampling_params.py",
+          "source_url": "https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/deepinfer/sampling_params.py",
+          "git_blob_sha": "efac0be2248354a495f599dda12393cc4a513c6c",
+          "sha256": "aaed11220f7c724c25f372d27b4b42e95be8bcdc1f0ef3ff2fb58478758153f7",
+          "bytes": 5459,
+          "transformation": "None; unchanged UTF-8 bytes verified against the pinned Git blob."
+        },
+        {
+          "path": "local_sources/DeepInfer/tests/models/test_batch_invariant.py",
+          "source_path": "tests/models/test_batch_invariant.py",
+          "source_url": "https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/tests/models/test_batch_invariant.py",
+          "git_blob_sha": "693a075cbdac908ab0641473d53139ff5fe8d316",
+          "sha256": "10ceb7fec656188623de450fab4dfffed98bc2ffe9510f8f545dff6f0b5dd887",
+          "bytes": 3993,
+          "transformation": "None; unchanged UTF-8 bytes verified against the pinned Git blob."
+        },
+        {
+          "path": "local_sources/DeepInfer/LICENSE",
+          "source_path": "LICENSE",
+          "source_url": "https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/LICENSE",
+          "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357,
+          "transformation": "None; unchanged UTF-8 bytes verified against the pinned Git blob."
+        }
+      ]
     }
   ],
   "course_implementation": {
@@ -207,8 +322,15 @@
     "sections": [
       "M7 §§7.31–7.32"
     ],
-    "executed_programs": 2,
-    "independent_checks": 9,
-    "scope": "Original synthetic teaching examples; separate from the source benchmark."
+    "executed_programs": 3,
+    "independent_checks": 16,
+    "scope": "Original synthetic teaching examples; separate from the source benchmark.",
+    "updated_on": "2026-12-02"
+  },
+  "deepinfer_review": {
+    "date": "2026-12-02",
+    "companion": "DEEPINFER.md",
+    "pinned_git_blobs_verified": 10,
+    "upstream_executed": false
   }
 }

@@ -79,3 +79,7 @@ Session 14 connects public endorsements to Nike’s reassessment on slide 32 and
 ## Research Synthesis and Relational Claims
 
 Session 2 distinguishes a location match from ownership and responsibility. Session 14 connects the unity problem to the premises behind pooling research findings, using AI acceptance as a marketing example. [M9 §§9.60.4–9.60.6](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9604-relations-and-the-unity-problem) and the [reading guide](../01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md) provide the philosophical debate, statistical interpretation, and source scope.
+
+## AI Evaluation Procedures
+
+Sessions 1, 7, and 11 connect versioned runtime records, preserved responses, benchmark assumptions, and service outcomes. Session 11's fixed-response comparison uses four synthetic tasks with three repetitions per configuration. The [source guide](../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) and [optional exercise](../07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md) provide the protocol and complete calculation.

@@ -10,7 +10,7 @@ Session 11. M7. 170 minutes.
 
 - Match validation to deployment, prevent leakage, and distinguish numerical convergence from support for a future prediction.
 - Compare ranking, calibration, prediction coverage, and decision costs.
-- Assess representations, source mixtures, and efficiency through the outcomes they support.
+- Assess representations and AI efficiency through explicit task populations, benchmark assumptions, and scoring rules.
 - Explain how a decision threshold allocates errors and burdens.
 
 ## Related Materials
@@ -418,20 +418,23 @@ The selected dictionary determines the contribution removed.
 
 [Editable TikZ](../06_Lecture_Notes/figures/M07_nonunique_features.tex)
 
-Set the two slopes to one and two. The positive coefficient sums are two times square root of 2 and two times square root of 5, so equal reconstruction can coexist with different full sparse-autoencoder losses. Removing a contribution measures its role within the chosen dictionary; a psychological interpretation requires evidence connecting it to customer behavior.
+Set the two slopes to one and two. The positive coefficient sums are two times square root of 2 and two times square root of 5, so equal reconstruction can coexist with different full sparse-autoencoder losses. Removing a contribution measures its role within the chosen dictionary; a psychological interpretation requires evidence connecting it to customer behavior. Compare matched features across repeated fits, evaluate retained information on the intended task, and check the proposed meaning against independent records. Feature order and sign conventions require explicit matching. Keep causal claims and permission evidence separate.
 
 Source: M7 §§7.39–7.40. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md
 
-## Slide 34: A Feature and Its Interpretation
+## Slide 34: Measured Steps and Assumed Acceptance
 
-- Compare matched features across repeated fits.
-- Evaluate retained information on the intended task.
-- Check the proposed meaning against independent records.
-- Keep causal claims and permission evidence separate.
+Synthetic sensitivity: 20 steps per second and three draft tokens.
 
-Feature ordering and any relevant sign convention require an explicit matching procedure. Reproducibility, task utility, and substantive meaning answer different questions. Feature intervention assesses the changed model; an economic causal interpretation needs additional assumptions and evidence. Full calculations and AI-assisted coding extensions are available as optional ungraded practice.
+$$
+Q(a)=20(1+3a),\qquad Q(0.50)=50,\quad Q(0.75)=65
+$$
 
-Source: M7 §§7.39–7.40. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md
+Estimated tokens per second depend on the assumed acceptance fraction.
+
+The published DeepInfer decode curves use an assumed 75% acceptance fraction. Their fixed-draft plotting convention multiplies measured steps by one plus draft length times that fraction. Here the step rate is an imposed input held fixed to isolate the accounting effect. A real change in acceptance can change runtime too. Record hardware, concurrency, context, cache reuse, and timing boundaries. Measure actual emitted tokens and elapsed time on the service workload, then evaluate correct resolution. The rate is per sequence, with no device normalization in this synthetic example.
+
+Source: M7 §7.31.4. DeepSeek-AI (2026), sweep instructions and plotting implementation. https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/examples/README.md ../03_Data_and_Code/Inference_Efficiency/evaluation_protocol.py
 
 ## Slide 35: Distances Survive a Change of Coordinates
 
@@ -564,12 +567,16 @@ Nike acquired Zodiac in 2018 as part of its direct strategy. The acquired busine
 
 Source: [Nike source record](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md); M7 §7.1.2 and M9 §9.67.7.
 
-## Slide 45: Prediction Discussion
+## Slide 45: Evaluate a Customer-Service Assistant
 
-- Which error uses scarce review capacity?
-- Which feature becomes available too late?
-- Does the score support a forecast, an intervention, or both?
+| Outcome per 12 Attempts | A | B |
+| --- | --- | --- |
+| Valid Format | 11 | 12 |
+| Correct Eligibility | 9 | 11 |
+| Correct Resolution | 8 | 7 |
 
-A deployment decision needs an explicit chain from information to prediction to action. Each link has its own empirical requirements. A request for more detail should identify the unresolved premise and an observation with different implications under the competing accounts. The protection threshold must also consider who bears the cost of waiting.
+Synthetic: four tasks, three responses per task, and fixed saved outputs.
 
-Source: M7, Section 7.9, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md
+A retailer needs correct eligibility decisions, refund amounts, and completed actions. All 24 responses and action receipts are authored. B ranks higher on eligibility, while A ranks higher on resolution. A has one timeout. B has schema-valid wrong amounts and incomplete actions. Both configurations have at least one correct eligibility response on each task, but choosing that response would require further information. Twelve responses still cover four distinct tasks. Preserve task grouping, exact attempt keys, raw outputs, and the rubric version. The DeepInfer protocol similarly distinguishes repeated samples from distinct questions and separates generation from scoring. Ask which outcome answers the service decision, which error consumes review capacity, and what fresh cases could change the recommendation.
+
+Source: M7 §§7.32.3–7.32.5. ../03_Data_and_Code/Inference_Efficiency/evaluation_protocol.py ../07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md DeepSeek-AI (2026). https://github.com/deepseek-ai/DeepInfer/blob/68f0edbe7f273b2465303b014a5b763b0d3643df/eval/README.md

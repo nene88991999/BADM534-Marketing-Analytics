@@ -32,6 +32,10 @@ The repository's next-token calculation supplies the reference answer as context
 
 The [source inspection](SOURCE_REVIEW.md) also records an incomplete failure roster, reliance on generation-library callback semantics, unpinned dependencies, and differences between the paper's configurations and the repository defaults. These are reasons to specify a replication carefully. No observed failure rate or unpublished benchmark outcome is inferred from the source inspection.
 
+## Benchmark Assumptions and Evaluation Records
+
+The [DeepInfer guide](DEEPINFER.md) adds measured-step accounting, assumed acceptance, task and repetition denominators, preserved raw outputs, runtime reproducibility, and structured-output validity. Its pinned source record is IE05. An original fixed-response exercise applies two rubrics to the same authored answers and preserves separate action receipts.
+
 ## Course Placement
 
 | Existing Material | Useful Extension |
@@ -42,7 +46,7 @@ The [source inspection](SOURCE_REVIEW.md) also records an incomplete failure ros
 | [M4 §§4.19–4.20](../../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md) | Use vocabulary clustering as an application of reducing search and projection cost |
 | [M8 §§8.5–8.6](../../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md) | Compare the total cost of producing a usable response and the customer's resulting service |
 
-The [implemented case](CASE_DESIGN.md) adds M7 §§7.31–7.32, four Session 11 slides, two editable TikZ figures, and [two original Python programs](../../03_Data_and_Code/Inference_Efficiency/README.md). Both programs and nine checks ran successfully. The ten-minute comparison occupies minutes 60–70 of the existing meeting; [longer coding practice](../../07_Labs/Inference_Efficiency/README.md) is optional and ungraded. M1, M4, and M8 connect component compatibility, vocabulary clustering, and total service costs.
+The [implemented case](CASE_DESIGN.md) develops M7 §§7.31–7.32 with [three original Python programs](../../03_Data_and_Code/Inference_Efficiency/README.md), two existing editable figures, and sixteen checks. Session 11 uses benchmark-assumption sensitivity and the fixed-response comparison within its current sequence. Sessions 1 and 7 connect runtime records and rescoring. [Longer coding practice](../../07_Labs/Inference_Efficiency/README.md) is optional and ungraded. M1, M4, M5, M8, and M9 supply related conceptual links.
 
 ## Sources and Reuse
 

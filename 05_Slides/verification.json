@@ -2,12 +2,12 @@
   "verified_on": "2026-12-02",
   "artifacts": {
     "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": {
-      "pages": 835,
-      "sha256": "d508ac36c4c1f75db7e24b8fbd5d88b0850d3cfcdc7ac0a2cd6ed4ca145e39fd"
+      "pages": 841,
+      "sha256": "e2ce87f0a1b43730a33422b1552fe1d6c54f2b4cbf28a6aaaea03f3f21763696"
     },
     "06_Lecture_Notes/Marketing_Dialectics.pdf": {
       "pages": 276,
-      "sha256": "681d3c563cc23821a029547d7c3f87c2e5edda6c39917076f2adf21bae8a69a4"
+      "sha256": "828f9f6f174d44fe4974e2e12120ee182c2ad776e78191d966046f721b5c781b"
     },
     "02_Syllabus/Marketing_Analytics_Syllabus.pdf": {
       "pages": 2,
@@ -15,11 +15,11 @@
     },
     "05_Slides/Marketing_Analytics_Lectures.pdf": {
       "pages": 675,
-      "sha256": "59111eefa37a3203a1b732018e1e589cfd09a6bdcecc6ad6eceedac35aca995d"
+      "sha256": "91ba3dfff71b8cdc3d467de2ac42beaf01a5b579cabf81cf0aff0d0de9dbcf81"
     },
     "05_Slides/S01_Marketing_Decisions_and_AI_Coding.pdf": {
       "pages": 45,
-      "sha256": "75d55439773584a63e9e907a2b5de29e078a305b33da455c7d368be38994a8f2"
+      "sha256": "3febbffc8720f9910be7a35218726b76971eb6302486ff48b843618035b08ae3"
     },
     "05_Slides/S02_Customer_Data_and_Measurement.pdf": {
       "pages": 45,
@@ -43,7 +43,7 @@
     },
     "05_Slides/S07_Text_Social_Media_and_Networks.pdf": {
       "pages": 45,
-      "sha256": "8e7e03e89cf8ec66b5b8410b5915e7ad1ca2968e0289853c34ac4f0ef8a35f0c"
+      "sha256": "c92c87e0d61e09176204ec151563aff5b1d2b325c93fb65e5abeb5ebe5bdafa4"
     },
     "05_Slides/S08_Project_Evidence_and_Midterm_Presentations.pdf": {
       "pages": 45,
@@ -59,7 +59,7 @@
     },
     "05_Slides/S11_Prediction_Validation_and_Marketing_Actions.pdf": {
       "pages": 45,
-      "sha256": "f249b471137bd73517878f99dbfb9b346637c6e657d338d60384d4109b8edecb"
+      "sha256": "2512661ba587fa3c61060f1bb874fdb206cf83721bbdadf43d4825715a6df144"
     },
     "05_Slides/S12_Recommendation_Systems_and_Customer_Goals.pdf": {
       "pages": 45,
@@ -130,116 +130,54 @@
     "scheduled_session_artworks": 30,
     "case_artworks": 7,
     "distinct_tikz_sources": 166,
-    "local_links_checked": 980,
+    "local_links_checked": 984,
     "context_subtitles": 67,
-    "clarified_existing_bullets": 1,
-    "changed_pages": 67,
     "combined_pages_text_matches_individual_decks": 675,
-    "scope": "Slide context and presentation only. Numerical analyses, figures, session coverage, and timing are unchanged.",
+    "lecture_python_source_blocks": 159,
+    "inference_efficiency_checks_passed": 16,
     "visual_review": {
-      "changed_session_pdf_pages": {
+      "note_pdf_pages": [
+        35,
+        36,
+        255,
+        256,
+        461,
+        462,
+        463,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        470,
+        525,
+        526,
+        691,
+        692
+      ],
+      "dialectics_pdf_pages": [
+        126,
+        127
+      ],
+      "session_pdf_pages": {
         "S01": [
-          17,
-          32
-        ],
-        "S02": [
-          18,
-          28,
-          30,
-          33,
-          38
-        ],
-        "S03": [
-          28,
-          30,
-          32,
-          35,
-          43,
-          44
-        ],
-        "S04": [
-          31,
-          43
-        ],
-        "S05": [
-          28,
-          37
-        ],
-        "S06": [
-          9,
-          35,
-          36,
-          38
+          15,
+          30
         ],
         "S07": [
-          8,
-          19,
-          30,
-          33,
-          41
-        ],
-        "S08": [
-          36,
-          37,
-          38
-        ],
-        "S09": [
-          14,
-          17,
-          28,
-          41,
-          44
-        ],
-        "S10": [
-          8,
-          20,
-          34,
-          40
+          34
         ],
         "S11": [
-          31,
           33,
-          42,
-          43,
-          44
-        ],
-        "S12": [
-          20,
-          31,
-          44
-        ],
-        "S13": [
-          33
-        ],
-        "S14": [
-          11,
-          15,
-          17,
-          18,
-          28,
-          29,
-          30,
-          31,
-          32,
           34,
-          38,
-          39,
-          44
-        ],
-        "S15": [
-          37,
-          38,
-          39,
-          40,
-          41,
-          42,
-          43
+          45
         ]
       },
-      "finding": "All changed pages rendered and inspected. Context, captions, and figures remain legible without clipping or overlap."
+      "finding": "New and adjacent pages were rendered and visually inspected. Prose, equations, tables, code listings, and slide captions remain legible without clipping or overlap."
     }
   },
-  "execution_scope": "Added 66 concise case subtitles and clarified one existing bullet across all 15 meetings. Rebuilt 15 session PDFs and the combined 675-slide file. Checked rendered layout on every changed page, context extraction, Markdown companions, source-change scope, and all combined-page text against the individual decks. No numerical analyses or downloaded code were executed.",
+  "execution_scope": "Inspected ten pinned DeepInfer documentation and code files without executing upstream code. Executed three original synthetic course programs and sixteen checks. Rebuilt the full lecture notes, Marketing Dialectics, Sessions 1, 7, and 11, and the combined 675-page slide file. Checked rendered pages, companion consistency, source hashes, local links, and all combined-page text against individual decks.",
   "reorganization_and_terminology_checks": {
     "slide_folder": "05_Slides",
     "student_slide_pages_visually_rechecked": 12,
@@ -426,7 +364,7 @@
     },
     "execution_scope": "Three original synthetic examples cover observational discount responses, randomized store-level partial pooling, and imposed revenue/profit/complaint objectives. Seven independent tests and saved-output reconciliation passed. Conditional interval coverage was evaluated across 200 samples; the intervals omit nuisance uncertainty and smoothing bias. All new figures and slides were visually reviewed. After shortening two cross-references, the final module endings and four contents pages were rechecked. Historical checks in other fields concern earlier revisions."
   },
-  "latest_revision": "2026-12-02-relations-unity-and-meta-analysis",
+  "latest_revision": "2026-12-02-ai-evaluation-protocols",
   "retail_accessibility_checks_2026_11_18": {
     "verified_on": "2026-11-18",
     "artifacts": {
@@ -3724,5 +3662,215 @@
       "No source originals or private records tracked."
     ],
     "scope_note": "Published findings are attributed. The added comparisons are conceptual and hypothetical, with no new empirical estimate."
+  },
+  "previous_top_level_verification_before_deepinfer": {
+    "checks": {
+      "sessions": 15,
+      "slides": 675,
+      "slides_per_session": [
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "minutes_per_session": 170,
+      "midpoint_activities": 15,
+      "distinct_artworks": 37,
+      "scheduled_session_artworks": 30,
+      "case_artworks": 7,
+      "distinct_tikz_sources": 166,
+      "local_links_checked": 980,
+      "context_subtitles": 67,
+      "clarified_existing_bullets": 1,
+      "changed_pages": 67,
+      "combined_pages_text_matches_individual_decks": 675,
+      "scope": "Slide context and presentation only. Numerical analyses, figures, session coverage, and timing are unchanged.",
+      "visual_review": {
+        "changed_session_pdf_pages": {
+          "S01": [
+            17,
+            32
+          ],
+          "S02": [
+            18,
+            28,
+            30,
+            33,
+            38
+          ],
+          "S03": [
+            28,
+            30,
+            32,
+            35,
+            43,
+            44
+          ],
+          "S04": [
+            31,
+            43
+          ],
+          "S05": [
+            28,
+            37
+          ],
+          "S06": [
+            9,
+            35,
+            36,
+            38
+          ],
+          "S07": [
+            8,
+            19,
+            30,
+            33,
+            41
+          ],
+          "S08": [
+            36,
+            37,
+            38
+          ],
+          "S09": [
+            14,
+            17,
+            28,
+            41,
+            44
+          ],
+          "S10": [
+            8,
+            20,
+            34,
+            40
+          ],
+          "S11": [
+            31,
+            33,
+            42,
+            43,
+            44
+          ],
+          "S12": [
+            20,
+            31,
+            44
+          ],
+          "S13": [
+            33
+          ],
+          "S14": [
+            11,
+            15,
+            17,
+            18,
+            28,
+            29,
+            30,
+            31,
+            32,
+            34,
+            38,
+            39,
+            44
+          ],
+          "S15": [
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43
+          ]
+        },
+        "finding": "All changed pages rendered and inspected. Context, captions, and figures remain legible without clipping or overlap."
+      }
+    },
+    "execution_scope": "Added 66 concise case subtitles and clarified one existing bullet across all 15 meetings. Rebuilt 15 session PDFs and the combined 675-slide file. Checked rendered layout on every changed page, context extraction, Markdown companions, source-change scope, and all combined-page text against the individual decks. No numerical analyses or downloaded code were executed.",
+    "latest_revision": "2026-12-02-relations-unity-and-meta-analysis"
+  },
+  "deepinfer_evaluation_2026_12_02": {
+    "scope": "Benchmark accounting, repeated tasks, fixed-response rescoring, runtime conditions, and structured-output validity in M1, M5, M7, M8, M9 and Sessions 1, 7, 11.",
+    "source_commit": "68f0edbe7f273b2465303b014a5b763b0d3643df",
+    "source_files_verified": 10,
+    "source_originals_tracked": false,
+    "upstream_code_executed": false,
+    "model_calls": 0,
+    "original_programs_executed": 3,
+    "independent_checks_passed": 16,
+    "example_file_hashes_verified": 21,
+    "raw_response_records": 24,
+    "configurations": 2,
+    "tasks_per_configuration": 4,
+    "responses_per_task": 3,
+    "data_status": "Authored synthetic responses and separate action receipts; imposed throughput inputs. No observed model performance or population uncertainty estimate.",
+    "note_pdf_pages": 841,
+    "dialectics_pdf_pages": 276,
+    "combined_slide_pages": 675,
+    "lecture_python_source_blocks": 159,
+    "markdown_prose_links_checked": 1105,
+    "visual_review": {
+      "note_pdf_pages": [
+        35,
+        36,
+        255,
+        256,
+        461,
+        462,
+        463,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        470,
+        525,
+        526,
+        691,
+        692
+      ],
+      "dialectics_pdf_pages": [
+        126,
+        127
+      ],
+      "session_pdf_pages": {
+        "S01": [
+          15,
+          30
+        ],
+        "S07": [
+          34
+        ],
+        "S11": [
+          33,
+          34,
+          45
+        ]
+      },
+      "finding": "New and adjacent pages were rendered and visually inspected. Prose, equations, tables, code listings, and slide captions remain legible without clipping or overlap."
+    },
+    "checks": [
+      "Exact planned task and repetition roster, including an unchanged-row-count failure case.",
+      "Rubric rankings, schema-valid wrong amounts, incomplete actions, and timeout denominators.",
+      "Equal-task and equal-rollout weighting, fixed-step sensitivity bounds, and immutable raw-response fingerprints.",
+      "All 159 embedded Python blocks match source and parse successfully.",
+      "All 675 combined slide pages match individual-deck text.",
+      "No overfull notes warnings; publication companions and session checks pass.",
+      "CSV output line endings are fixed to LF so recorded hashes remain stable after Git checkout."
+    ]
   }
 }
