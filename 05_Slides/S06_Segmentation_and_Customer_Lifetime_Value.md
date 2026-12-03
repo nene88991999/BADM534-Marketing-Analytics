@@ -46,7 +46,7 @@ Useful segments can still contain important individual differences.
 
 **Image description:** A gardener observes several groves under different soil and sunlight.
 
-Grouping can inform a decision while leaving meaningful differences within each group.
+Grouping can inform a decision while leaving meaningful differences within each group. The groves suggest variation in circumstances as well as shared features. Customer segments depend on chosen variables and a purpose. Ask which individual differences the grouping conceals and how customers can express goals the classification misses.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 

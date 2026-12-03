@@ -338,7 +338,7 @@ The cost of an error matters alongside forecast accuracy.
 
 **Image description:** A clear foreground stream spreads into several faint, overlapping courses beside a grain store.
 
-A forecast distribution supports decisions about capacity, protection, or abstention. The chosen action depends on the losses attached to different outcomes and the coverage of the uncertainty statement.
+A forecast distribution supports decisions about capacity, protection, or abstention. The chosen action depends on the losses attached to different outcomes and the coverage of the uncertainty statement. The painted waterways suggest possible courses. Their widths and darkness encode no probabilities. Identify who bears each forecast error before choosing the action.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 

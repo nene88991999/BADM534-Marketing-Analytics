@@ -43,7 +43,7 @@ An appeal to independence can promote dependence.
 
 **Image description:** Cigarette smoke partly obscures the needle of an open compass beside a loose orange ribbon.
 
-Advertising can attach a commercial product to the language of independence while dependence narrows later choices. Evaluate the historical messages with the archived advertisements and distinguish the appeal from the health consequences.
+Advertising can attach a commercial product to the language of independence while dependence narrows later choices. The obscured compass makes that tension visible. Evaluate the historical messages with the archived advertisements and distinguish the appeal from the health consequences. Ask how an attractive presentation can encourage an action whose consequences undermine the value it invokes.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
@@ -449,7 +449,7 @@ Health consequences unfold over decades and extend to families.
 
 **Image description:** Smoke drifts from a spent cigarette toward paired branching forms above two empty cups.
 
-Lung-cancer mortality concerns deaths occurring long after exposure and burdens borne by families as well as purchasers. Interpret the historical mortality series with its population, latency, and competing explanations; the painting supplies no quantitative attribution.
+Lung-cancer mortality concerns deaths occurring long after exposure and burdens borne by families as well as purchasers. The empty cups suggest relationships affected by illness, while the branching forms evoke lungs. Interpret the historical mortality series with its population, latency, and competing explanations. The painting supplies no quantitative attribution or anatomical account.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 

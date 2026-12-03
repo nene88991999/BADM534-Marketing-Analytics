@@ -46,7 +46,7 @@ The collection process determines whose behavior becomes data.
 
 **Image description:** A fisher records a selected catch while smaller fish remain in the river.
 
-The recorded sample depends on the collection process. The analogy concerns selection, not the numerical size of any bias.
+The recorded sample depends on the collection process. The net illustrates selection into a record. In customer research, participation also depends on consent, access, and the purpose people understand. Identify who is absent and what their absence changes in the inference. The painting supplies no estimate of selection bias.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 

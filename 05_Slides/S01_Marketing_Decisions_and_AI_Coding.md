@@ -47,7 +47,7 @@ A forecast is useful when it improves an available decision.
 
 **Image description:** A merchant compares routes to different markets.
 
-The usefulness of a forecast depends on which action the merchant can change.
+The usefulness of a forecast depends on which action the merchant can change. Ask whose work and welfare depend on that choice, including customers and the people carrying the goods. The merchant's elevated viewpoint represents a decision position with incomplete information.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 

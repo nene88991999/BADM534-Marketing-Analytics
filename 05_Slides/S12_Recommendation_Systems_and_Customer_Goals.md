@@ -46,7 +46,7 @@ Ranking begins with the alternatives a system makes available.
 
 **Image description:** A reader considers several scrolls while an attendant selects a few from a large library.
 
-A recommendation begins with the options made available. Accurate ranking within a restricted selection can still omit a useful alternative.
+A recommendation begins with the options made available. Accurate ranking within a restricted selection can still omit a useful alternative. The reader has purposes that the attendant must learn. Ask how the reader can seek an omitted work, decline the selection, or revise the request.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 

@@ -351,7 +351,7 @@
     },
     "execution_scope": "Three original synthetic examples cover observational discount responses, randomized store-level partial pooling, and imposed revenue/profit/complaint objectives. Seven independent tests and saved-output reconciliation passed. Conditional interval coverage was evaluated across 200 samples; the intervals omit nuisance uncertainty and smoothing bias. All new figures and slides were visually reviewed. After shortening two cross-references, the final module endings and four contents pages were rechecked. Historical checks in other fields concern earlier revisions."
   },
-  "latest_revision": "2026-12-03-calibration-and-study-comparability",
+  "latest_revision": "2026-12-03-confucian-aesthetic-assessment",
   "retail_accessibility_checks_2026_11_18": {
     "verified_on": "2026-11-18",
     "artifacts": {
@@ -3982,5 +3982,36 @@
       "finding": "Changed pages and adjacent material were rendered and inspected. A long slide title and inline command were shortened or moved to a code block; final text, formulas, tables, and code remain readable without clipping."
     },
     "notes_overfull_warnings": 0
+  },
+  "confucian_art_assessment_2026_12_03": {
+    "assessment": "05_Slides/ART_DIRECTION.md#artwork-assessment",
+    "asset_record": "05_Slides/assets/aesthetic_review.json",
+    "scope": {
+      "original_illustrations": 37,
+      "scheduled_decks": 15,
+      "case_decks": 3,
+      "historical_advertisements": 5,
+      "historical_advertisement_placements": 6,
+      "additional_raster_charts": 3,
+      "raster_slide_placements_visually_reviewed": 46
+    },
+    "original_images_retained": 37,
+    "presenter_interpretations_refined": 10,
+    "source_changes_limited_to_art_presenter_notes": true,
+    "artwork_hashes_match_existing_manifest": true,
+    "assessment_matches_all_source_art_placements": true,
+    "additional_local_links_checked": 155,
+    "rebuilt_session_decks": 15,
+    "rebuilt_case_decks": [
+      "C01_Tobacco_Advertising"
+    ],
+    "combined_slide_pages": 675,
+    "public_pdf_comparison": "All page-content streams, page dimensions, and decoded resources match the preceding release for 17 rebuilt PDFs. Original published binaries retained.",
+    "visual_review": {
+      "raster_slide_placements": 46,
+      "revised_presenter_frames": 10,
+      "finding": "Paintings and captions remain legible in slide context. Revised presenter notes fit without clipping. Historical advertisements remain intact as evidence for critical examination."
+    },
+    "execution_scope": "Read the Analects and scholarly and museum sources, inspected all 37 original images and all 46 raster-image slide placements, rebuilt 15 session decks and the tobacco case, and rendered ten revised art frames in presenter mode. Verified note-only source changes, artwork hashes, review coverage, local links, and unchanged public PDF content. No artwork was regenerated and no numerical analysis was changed."
   }
 }

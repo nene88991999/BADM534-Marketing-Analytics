@@ -335,7 +335,7 @@ Resources used for one objective are unavailable to another.
 
 **Image description:** A keeper allocates water from one reservoir among several garden channels.
 
-Resources assigned to one use are unavailable to another. Compare marginal consequences and the people dependent on each use.
+Resources assigned to one use are unavailable to another. Compare marginal consequences and the people dependent on each use. The figures at the gate invite discussion of those claims. An orderly channel system leaves the justification of the allocation open. Ask which affected users remain outside that discussion.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 

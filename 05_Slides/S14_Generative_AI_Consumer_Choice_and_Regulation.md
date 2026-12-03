@@ -55,7 +55,7 @@ The same policy can impose very different personal costs.
 
 **Image description:** A level beam rests on stone and fragile porcelain; the porcelain support shows a fine crack.
 
-A uniform rule can impose unequal burdens because people differ in resources, dependence, and feasible alternatives. Assess the reasons each affected person has to reject the rule; aggregate performance does not settle that comparison.
+A uniform rule can impose unequal burdens because people differ in resources, dependence, and feasible alternatives. The supports illustrate differences in circumstances and exposure. Their materials imply no ranking of people's worth or fixed personal character. Assess the reasons each affected person has to reject the rule. Aggregate performance leaves those reasons to be examined.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 

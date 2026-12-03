@@ -864,8 +864,10 @@ Generated from course.json and the source files identified below. This file cont
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "2026-12-02-ai-evaluation-protocols",
-    "context_subtitles": 67
+    "revision": "2026-12-03-confucian-aesthetic-assessment",
+    "context_subtitles": 67,
+    "artwork_review": "05_Slides/assets/aesthetic_review.json",
+    "artwork_reviewed_on": "2026-12-03"
   },
   "term": "Spring 2027",
   "instructor_email": "ncyang@illinois.edu",
@@ -4150,7 +4152,7 @@ Brief subtitles identify the setting at selected case transitions. The induction
 
 ## Figures, Artwork, and Editing
 
-The decks follow the 16:9 parchment Beamer template and Illinois palette. Thirty-one conceptual TikZ figures supplement the analytical figures shared with the lecture notes. Thirty-seven distinct Chinese ink-and-color illustrations provide two scenes per scheduled meeting and seven additional images for the tobacco, Grubhub, and utility-call cases. Each painting has a projected title and concise conceptual caption. Subjects include linked threads for paired observations, overlapping washes for common support, a missing keystone for an unresolved premise, and a folded receipt for price disclosure. [Art direction](ART_DIRECTION.md) records the brushwork and composition conventions; [provenance and prompts](assets/PROVENANCE.md) identify the generated artwork. Quantitative comparisons remain in editable analytical figures.
+The decks follow the 16:9 parchment Beamer template and Illinois palette. Thirty-one conceptual TikZ figures supplement the analytical figures shared with the lecture notes. Thirty-seven distinct Chinese ink-and-color illustrations provide two scenes per scheduled meeting and seven additional images for the tobacco, Grubhub, and utility-call cases. Each painting has a projected title and concise conceptual caption. Subjects include linked threads for paired observations, overlapping washes for common support, a missing keystone for an unresolved premise, and a folded receipt for price disclosure. [Art direction](ART_DIRECTION.md) records the brushwork, composition, and Confucian aesthetic orientation. Its [complete artwork assessment](ART_DIRECTION.md#artwork-assessment) covers all 37 paintings and the historical images in their teaching contexts. [Provenance and prompts](assets/PROVENANCE.md) identify the generated artwork. Quantitative comparisons remain in editable analytical figures.
 
 Edit [session sources](source/sessions.json), [the common theme](theme.tex), and the relevant figure source. Follow [the build commands](BUILD.md) to regenerate LaTeX, Markdown, and PDF together. [AGENTS.md](AGENTS.md) records the editing and verification conventions.
 
@@ -22922,7 +22924,7 @@ An appeal to independence can promote dependence.
 
 **Image description:** Cigarette smoke partly obscures the needle of an open compass beside a loose orange ribbon.
 
-Advertising can attach a commercial product to the language of independence while dependence narrows later choices. Evaluate the historical messages with the archived advertisements and distinguish the appeal from the health consequences.
+Advertising can attach a commercial product to the language of independence while dependence narrows later choices. The obscured compass makes that tension visible. Evaluate the historical messages with the archived advertisements and distinguish the appeal from the health consequences. Ask how an attractive presentation can encourage an action whose consequences undermine the value it invokes.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
@@ -23328,7 +23330,7 @@ Health consequences unfold over decades and extend to families.
 
 **Image description:** Smoke drifts from a spent cigarette toward paired branching forms above two empty cups.
 
-Lung-cancer mortality concerns deaths occurring long after exposure and burdens borne by families as well as purchasers. Interpret the historical mortality series with its population, latency, and competing explanations; the painting supplies no quantitative attribution.
+Lung-cancer mortality concerns deaths occurring long after exposure and burdens borne by families as well as purchasers. The empty cups suggest relationships affected by illness, while the branching forms evoke lungs. Interpret the historical mortality series with its population, latency, and competing explanations. The painting supplies no quantitative attribution or anatomical account.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 

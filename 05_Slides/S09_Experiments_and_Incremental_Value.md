@@ -338,7 +338,7 @@ A quiet indicator can miss a consequential change.
 
 **Image description:** A watchkeeper studies a still pond while clouds gather beyond a ridge.
 
-A quiet indicator can miss a consequential change. Detection depends on the indicator, noise, and the size of the change.
+Detection depends on the indicator, noise, and the size of the change. The storm illustrates a consequential possibility that a quiet indicator could miss. Assess its plausibility and cost using the evidence. A nonsignificant result alone establishes neither safety nor harm.
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 

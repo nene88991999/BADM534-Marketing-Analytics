@@ -1,6 +1,6 @@
 # Artwork Provenance
 
-Thirty-five original digital illustrations accompany the lectures: thirty in the fifteen scheduled sessions, two in the tobacco case, and three in the Grubhub case. Twenty-two images were generated with the built-in image-generation tool on November 29, 2026 for specific conceptual relationships; thirteen earlier images remain in use. Each image has a projected title and conceptual caption, a text description, and an interpretation in its Markdown companion.
+Thirty-seven original digital illustrations accompany the lectures: thirty in the fifteen scheduled sessions, two in the tobacco case, three in the Grubhub case, and two in the utility-call case. Twenty-two images were generated with the built-in image-generation tool on November 29, 2026 for specific conceptual relationships; thirteen earlier images remain in use. The two utility-call images were generated on November 30, 2026. Each image has a projected title and conceptual caption, a text description, and an interpretation in its Markdown companion.
 
 The visual conventions emphasize calligraphic variation, dry-brush breaks, restrained washes, open paper, and Illinois navy and orange. Subjects include objects, interiors, landscapes, and abstract patterns. The [art direction](../ART_DIRECTION.md) records the museum sources and technique. No museum artwork was copied into these assets. These conceptual paintings supply no numerical evidence, historical reconstruction, or documentation of an observed company practice.
 
@@ -47,3 +47,7 @@ The visual conventions emphasize calligraphic variation, dry-brush breaks, restr
 ## Utility-Call Case Illustrations
 
 [Shared channels](utility_shared_channels.png) uses a branching water system to connect infrastructure with allocation rules. [Documents and households](utility_documents_and_households.png) connects institutional documents with the residents whose reasons require consideration. Both are original digital ink-and-color illustrations generated with the built-in image-generation tool on November 30, 2026. They are conceptual analogies. [Exact prompts and provenance](utility_art_provenance.json) are retained alongside the assets.
+
+## Confucian Aesthetic Assessment
+
+The December 3, 2026 [assessment](../ART_DIRECTION.md#artwork-assessment) retained all 37 paintings and refined ten presenter interpretations. Image files and generation prompts are unchanged. [The per-asset record](aesthetic_review.json) connects each disposition to its deck and slide. The philosophical orientation draws on the *Analects* while preserving the separate historical basis of the ink-painting techniques.
