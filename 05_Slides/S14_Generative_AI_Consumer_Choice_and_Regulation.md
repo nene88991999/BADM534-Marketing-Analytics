@@ -145,7 +145,7 @@ Comparability, statistical variation, and the target decision require distinct p
 
 [Editable TikZ](../06_Lecture_Notes/figures/M09_meta_analysis_comparability.tex)
 
-Transcendental dialectic concerns metaphysical cognition (Kant, 1781/1787). These marketing cases adapt the practice of examining premises; an ordinary empirical dispute is not a cosmological antinomy. The third antinomy does not imply that accurate purchase prediction proves lost agency. Critical examination may support, restrict, or reject a claim; no forced synthesis is required. The unity problem concerns relations and their terms; its application here is an analogy, not a statistical theorem (Betti, 2015, pp. 39–45, 50–51). The AI paper separates attitudinal and behavioral outcomes, uses a three-level model, and examines heterogeneity (Li, Lai, and Wang, 2026). It pools outcome types after failing to reject equal average effects. Nonrejection alone does not establish measurement equivalence. Ask students whether willingness to use an assistant before interaction and completed returns after interaction answer the same managerial question. Discuss separate summaries, explicit subgroups, or a defended model relating the outcomes. Source manuscripts and inspection scope are in the resource guide.
+Transcendental dialectic concerns metaphysical cognition (Kant, 1781/1787). These marketing cases adapt the practice of examining premises; an ordinary empirical dispute is not a cosmological antinomy. The third antinomy does not imply that accurate purchase prediction proves lost agency. Critical examination may support, restrict, or reject a claim; no forced synthesis is required. The unity problem concerns relations and their terms; its application here is an analogy, not a statistical theorem (Betti, 2015, pp. 39–45, 50–51). The AI paper separates attitudinal and behavioral outcomes, uses a three-level model, and examines heterogeneity (Li, Lai, and Wang, 2026). It pools outcome types after failing to reject equal average effects. Nonrejection alone does not establish measurement equivalence. Ask students whether willingness to use an assistant before interaction and completed returns after interaction answer the same managerial question. Discuss separate summaries, explicit subgroups, or a defended model relating the outcomes. Source manuscripts and inspection scope are in the resource guide. The electricity studies in M6 §6.33.4 compare first entry, cumulative additions, and instrument-driven capacity. Their signs cannot be pooled without a common target and a defended mapping between interventions.
 
 Source: M9 §9.60.6. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md | Li, Lai, and Wang (2026), https://doi.org/10.1177/00222429251355266 | Deeks et al. (2026), Cochrane Handbook, ch. 10.
 
@@ -374,19 +374,17 @@ Both scenarios add USD 2,000 to bills for 1,000 households using one MWh each. D
 
 Source: M9 §§9.25–9.26. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 30: Public Authority Can Magnify a Weak Inference
+## Slide 30: Comparing Electricity Studies
 
-Electricity-cost claims: institutional prestige can widen the reach of an inference drawn from weak detection.
+Historical estimates address different interventions and populations.
 
-The public claim must preserve uncertainty that changes its interpretation.
+- Capacity additions, 2020–2025: synthetic-control price gaps.
+- First entry, 2010–2024: utility-state comparisons with never-treated controls.
+- Transformed capacity, 2015–2024: state IV conditional on residential demand.
 
-**Figure description:** An uncertain estimate can be turned into categorical reassurance and amplified by institutional publicity. Correction targets the claim at the same public stage.
+Rana, Kaps, and Netessine (2026), Table 2, reports a capacity slope of 0.261 (SE 0.158), in USD/MWh per exposure percentage point. Meeks, Pless, Qi, and Wang (2026), Tables 2–3, reports residential log-price ATT 0.021 (0.008), and 0.052 (0.014) for investor-owned treated utilities. Watten, Bistline, and Blanford (2026), Table 2, reports IHS-capacity coefficient −0.035 with Anderson–Rubin interval [−0.121, −0.014]. Its displayed functional form implies about −2.40% for doubling large positive capacity, with residential demand fixed; the paper’s 3.5% wording requires correction. Compare the estimands and identification conditions before treating the signs as contradictory. M6 §6.33.4 gives the transformations and a hypothetical USD 2 monthly burden at different usage levels. A statement that a test failed to detect an effect differs from a bound excluding an economically meaningful harm. Public prominence raises the practical consequences of that inferential change. The electricity case compares the reported uncertainty with the HBS coverage’s reassurance, preserving the distinction between the empirical result and its public interpretation. In the electricity case, new 2026 disclosures raise questions about future costs and allocations beyond the 2020–2025 historical window. They do not overturn that coefficient by themselves. PSEG's February 2025 residential-bill statement concerns wholesale capacity and procurement, which is a separate channel from construction cost recovery. M6 §6.36 develops the causal comparison.
 
-[Editable TikZ](figures/S14_publicity.tex)
-
-A statement that a test failed to detect an effect differs from a bound excluding an economically meaningful harm. Public prominence raises the practical consequences of that inferential change. The electricity case compares the reported uncertainty with the HBS coverage’s reassurance, preserving the distinction between the empirical result and its public interpretation. In the electricity case, new 2026 disclosures raise questions about future costs and allocations beyond the 2020–2025 historical window. They do not overturn that coefficient by themselves. PSEG's February 2025 residential-bill statement concerns wholesale capacity and procurement, which is a separate channel from construction cost recovery. M6 §6.36 develops the causal comparison.
-
-Source: Marketing Analytics Lecture Notes, corresponding module.
+Source: M6 §6.33.4 and M8 §8.31.2. ../01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md
 
 ## Slide 31: A Familiar Pattern Can Conceal Danger
 

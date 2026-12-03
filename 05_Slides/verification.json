@@ -1,13 +1,13 @@
 {
-  "verified_on": "2026-12-02",
+  "verified_on": "2026-12-03",
   "artifacts": {
     "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": {
-      "pages": 841,
-      "sha256": "e2ce87f0a1b43730a33422b1552fe1d6c54f2b4cbf28a6aaaea03f3f21763696"
+      "pages": 847,
+      "sha256": "4bac7d5610108af216b8c3844b49165d84bf042c2ff9672f5daa944616b4729f"
     },
     "06_Lecture_Notes/Marketing_Dialectics.pdf": {
       "pages": 276,
-      "sha256": "828f9f6f174d44fe4974e2e12120ee182c2ad776e78191d966046f721b5c781b"
+      "sha256": "e70e3e3959d166a06490cc055ae7fcf011f972809f4b30d7f1d007f70652206f"
     },
     "02_Syllabus/Marketing_Analytics_Syllabus.pdf": {
       "pages": 2,
@@ -15,7 +15,7 @@
     },
     "05_Slides/Marketing_Analytics_Lectures.pdf": {
       "pages": 675,
-      "sha256": "91ba3dfff71b8cdc3d467de2ac42beaf01a5b579cabf81cf0aff0d0de9dbcf81"
+      "sha256": "0e65fa0263d233838fd06ef18f5e7da648bf15fe514213f1c99dbcc879df73a4"
     },
     "05_Slides/S01_Marketing_Decisions_and_AI_Coding.pdf": {
       "pages": 45,
@@ -51,7 +51,7 @@
     },
     "05_Slides/S09_Experiments_and_Incremental_Value.pdf": {
       "pages": 45,
-      "sha256": "8a40ead323e4a5f321426ee0e7f7945899e2195cffb77a4d349f22b790841710"
+      "sha256": "199986592210841e0b6cd2f2374ac84031e111c4283d95352eb65d02271e5b35"
     },
     "05_Slides/S10_Causal_Comparisons_and_Policy_Evaluation.pdf": {
       "pages": 45,
@@ -71,7 +71,7 @@
     },
     "05_Slides/S14_Generative_AI_Consumer_Choice_and_Regulation.pdf": {
       "pages": 45,
-      "sha256": "d27214df4ba0801ea830f54a584d88d5e49dc5a07fabe28ed8e10af897302e9b"
+      "sha256": "2fab342798e0dda6152e74b6734a53c724d596e6dcfa6051d88b066a0fb39e0b"
     },
     "05_Slides/S15_Integrated_Decisions_and_Final_Presentations.pdf": {
       "pages": 45,
@@ -129,55 +129,42 @@
     "distinct_artworks": 37,
     "scheduled_session_artworks": 30,
     "case_artworks": 7,
-    "distinct_tikz_sources": 166,
+    "distinct_tikz_sources": 165,
     "local_links_checked": 984,
-    "context_subtitles": 67,
     "combined_pages_text_matches_individual_decks": 675,
-    "lecture_python_source_blocks": 159,
-    "inference_efficiency_checks_passed": 16,
+    "lecture_python_source_blocks": 161,
+    "statistical_inference_tests_passed": 47,
     "visual_review": {
       "note_pdf_pages": [
-        35,
-        36,
-        255,
-        256,
-        461,
-        462,
-        463,
-        464,
-        465,
-        466,
-        467,
-        468,
-        469,
-        470,
-        525,
-        526,
-        691,
-        692
+        341,
+        342,
+        343,
+        344,
+        349,
+        350,
+        351,
+        352,
+        383,
+        574,
+        697
       ],
       "dialectics_pdf_pages": [
-        126,
-        127
+        126
       ],
       "session_pdf_pages": {
-        "S01": [
-          15,
+        "S09": [
+          12
+        ],
+        "S14": [
+          10,
           30
-        ],
-        "S07": [
-          34
-        ],
-        "S11": [
-          33,
-          34,
-          45
         ]
       },
-      "finding": "New and adjacent pages were rendered and visually inspected. Prose, equations, tables, code listings, and slide captions remain legible without clipping or overlap."
-    }
+      "finding": "Changed pages and adjacent material were rendered and inspected. A long slide title and inline command were shortened or moved to a code block; final text, formulas, tables, and code remain readable without clipping."
+    },
+    "context_subtitles": 68
   },
-  "execution_scope": "Inspected ten pinned DeepInfer documentation and code files without executing upstream code. Executed three original synthetic course programs and sixteen checks. Rebuilt the full lecture notes, Marketing Dialectics, Sessions 1, 7, and 11, and the combined 675-page slide file. Checked rendered pages, companion consistency, source hashes, local links, and all combined-page text against individual decks.",
+  "execution_scope": "Inspected primary-source derivations and selected electricity-study passages and tables. Executed two original standard-library programs, all 47 inference tests, and independent decimal transformations. Rebuilt notes, Marketing Dialectics, Sessions 9 and 14, and the combined 675-page slides; checked changed rendered pages and all embedded Python listings. No upstream code or empirical utility panel was executed.",
   "reorganization_and_terminology_checks": {
     "slide_folder": "05_Slides",
     "student_slide_pages_visually_rechecked": 12,
@@ -364,7 +351,7 @@
     },
     "execution_scope": "Three original synthetic examples cover observational discount responses, randomized store-level partial pooling, and imposed revenue/profit/complaint objectives. Seven independent tests and saved-output reconciliation passed. Conditional interval coverage was evaluated across 200 samples; the intervals omit nuisance uncertainty and smoothing bias. All new figures and slides were visually reviewed. After shortening two cross-references, the final module endings and four contents pages were rechecked. Historical checks in other fields concern earlier revisions."
   },
-  "latest_revision": "2026-12-02-ai-evaluation-protocols",
+  "latest_revision": "2026-12-03-calibration-and-study-comparability",
   "retail_accessibility_checks_2026_11_18": {
     "verified_on": "2026-11-18",
     "artifacts": {
@@ -3872,5 +3859,128 @@
       "No overfull notes warnings; publication companions and session checks pass.",
       "CSV output line endings are fixed to LF so recorded hashes remain stable after Git checkout."
     ]
+  },
+  "previous_top_level_verification_before_calibration": {
+    "verified_on": "2026-12-02",
+    "latest_revision": "2026-12-02-ai-evaluation-protocols",
+    "checks": {
+      "sessions": 15,
+      "slides": 675,
+      "slides_per_session": [
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "minutes_per_session": 170,
+      "midpoint_activities": 15,
+      "distinct_artworks": 37,
+      "scheduled_session_artworks": 30,
+      "case_artworks": 7,
+      "distinct_tikz_sources": 166,
+      "local_links_checked": 984,
+      "context_subtitles": 67,
+      "combined_pages_text_matches_individual_decks": 675,
+      "lecture_python_source_blocks": 159,
+      "inference_efficiency_checks_passed": 16,
+      "visual_review": {
+        "note_pdf_pages": [
+          35,
+          36,
+          255,
+          256,
+          461,
+          462,
+          463,
+          464,
+          465,
+          466,
+          467,
+          468,
+          469,
+          470,
+          525,
+          526,
+          691,
+          692
+        ],
+        "dialectics_pdf_pages": [
+          126,
+          127
+        ],
+        "session_pdf_pages": {
+          "S01": [
+            15,
+            30
+          ],
+          "S07": [
+            34
+          ],
+          "S11": [
+            33,
+            34,
+            45
+          ]
+        },
+        "finding": "New and adjacent pages were rendered and visually inspected. Prose, equations, tables, code listings, and slide captions remain legible without clipping or overlap."
+      }
+    },
+    "execution_scope": "Inspected ten pinned DeepInfer documentation and code files without executing upstream code. Executed three original synthetic course programs and sixteen checks. Rebuilt the full lecture notes, Marketing Dialectics, Sessions 1, 7, and 11, and the combined 675-page slide file. Checked rendered pages, companion consistency, source hashes, local links, and all combined-page text against individual decks."
+  },
+  "calibration_and_comparability_2026_12_03": {
+    "scope": "P-value calibration with sufficient conditions; comparison of electricity-study estimands, IHS transformation, and imposed household margins.",
+    "programs_executed": 2,
+    "new_tests_passed": 8,
+    "all_inference_tests_passed": 47,
+    "fresh_outputs_byte_identical": 5,
+    "independent_decimal_checks": "Household dollars and margins for three use levels; two log-price transformations.",
+    "source_originals_published": false,
+    "upstream_code_executed": false,
+    "empirical_reestimation": false,
+    "note_pdf_pages": 847,
+    "dialectics_pdf_pages": 276,
+    "combined_slide_pages": 675,
+    "lecture_python_source_blocks": 161,
+    "markdown_local_paths_checked": 838,
+    "visual_review": {
+      "note_pdf_pages": [
+        341,
+        342,
+        343,
+        344,
+        349,
+        350,
+        351,
+        352,
+        383,
+        574,
+        697
+      ],
+      "dialectics_pdf_pages": [
+        126
+      ],
+      "session_pdf_pages": {
+        "S09": [
+          12
+        ],
+        "S14": [
+          10,
+          30
+        ]
+      },
+      "finding": "Changed pages and adjacent material were rendered and inspected. A long slide title and inline command were shortened or moved to a code block; final text, formulas, tables, and code remain readable without clipping."
+    },
+    "notes_overfull_warnings": 0
   }
 }

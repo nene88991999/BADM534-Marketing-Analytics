@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-11-26",
+  "checked_on": "2026-12-03",
   "source_pdf": {
     "file": "RanaKapsNetessine_WorkingPaper2026.pdf",
     "authors": [
@@ -18,5 +18,35 @@
   },
   "upstream_code_executed": false,
   "private_instructor_material_published": false,
-  "company_x_post_verified": false
+  "company_x_post_verified": false,
+  "calibration_and_comparability_2026_12_03": {
+    "review_guides": [
+      "PVALUE_CALIBRATION.md",
+      "STUDY_COMPARISON.md"
+    ],
+    "source_originals_published": false,
+    "empirical_replication": false,
+    "sources": [
+      {
+        "filename": "SellkeBayarriBerger_AmericanStatistician2001.pdf",
+        "url": "https://www2.stat.duke.edu/courses/Spring09/sta122/Labs/Lab6.pdf",
+        "sha256": "05b69106e9b4ab6f8a67cc66a9e6f82a4f08f0ce7d14f22a957a0fd315eba67b"
+      },
+      {
+        "filename": "MeeksPlessQiWang_WorkingPaper2026.pdf",
+        "url": "https://ceepr.mit.edu/wp-content/uploads/2026/06/MIT-CEEPR-WP-2026-13.pdf",
+        "sha256": "b90d17db3759dec4cffa5460cbf31b09d84099f2e51e1e319e6c4baab4465b5e"
+      },
+      {
+        "filename": "WattenBistlineBlanford_Brief2026.pdf",
+        "url": "https://esca.epri.com/_astro/2026-06-have-data-centers-raised-your-electric-bill.CVr2j5ls.pdf",
+        "sha256": "ce70d3feb8e1bef6c23f05938e09506b514be6fc5b0b278bbab1e3e1f96f9371"
+      },
+      {
+        "filename": "WattenBistlineBlanford_WorkingPaper2026.pdf",
+        "url": "https://arxiv.org/pdf/2606.19777v1",
+        "sha256": "447008bb03ac95da096c5d9c4d1ec23d6983b332f570a184e740f24d0c448b2b"
+      }
+    ]
+  }
 }

@@ -18510,6 +18510,172 @@ if __name__ == "__main__":
     main()
 \end{Verbatim}
 
+\hypertarget{M06-calibrating-evidence-about-a-nonzero-effect}{%
+\subsection{Calibrating Evidence About a Nonzero
+Effect}\label{M06-calibrating-evidence-about-a-nonzero-effect}}
+
+\noindent \noindent A campaign analyst may ask how much a result should change
+belief that a purchase effect exists. Define \(H_0:\delta=0\) and
+\(H_1:\delta\ne0\), where \(\delta\) is the campaign's
+purchase-probability effect. Let \(q_1=\Pr(H_1)\) be the prior
+probability specified before observing the result. A posterior
+probability conditional on the observed p-value requires a model for
+that p-value under both hypotheses. The following sufficient conditions
+support a bound on this update (Sellke, Bayarri, and Berger, 2001,
+§3.1.3).
+
+\begin{assumption}[P-Value Calibration]\label{ass:m6-pvalue-calibration}
+The continuous statistic $P$ is uniform on $(0,1)$ under $H_0$. Under the prior-predictive alternative, $Y=-\log P$ has an absolutely continuous distribution with nonincreasing hazard $h_1(y)$. The hypotheses, predictive model, and prior probability $q_1$ are specified before observing $P=p$. The calculation conditions on this p-value, with $0<p<1/e$.
+\end{assumption}
+
+The hazard is the density of \(Y\) divided by its probability of
+exceeding \(y\). It describes the predictive distribution of evidence
+under the alternative; it is an additional modeling restriction. A
+regression or A/B-test label does not establish Assumption
+\ref{ass:m6-pvalue-calibration}. Selection among analyses and unadjusted
+repeated inspection can also invalidate null calibration.
+
+To bound the evidence supplied by \(p\), define \(b(p)=-ep\log p\) and
+let \(B_{10}(p)\) be the alternative-to-null density ratio for \(P\).
+Under Assumption \ref{ass:m6-pvalue-calibration},
+
+\[
+B_{10}(p)\leq\frac{1}{b(p)},\qquad
+\Pr(H_1\mid P=p)\leq U(p,q_1)
+=\frac{q_1}{q_1+(1-q_1)b(p)}.
+\]
+
+The first expression limits the multiplier on prior odds. The second
+converts that limit into a posterior ceiling. To see the source of the
+bound, write the alternative density as
+\(f_1(y)=h_1(y)\exp[-\int_0^y h_1(t)dt]\). A nonincreasing hazard gives
+\(f_1(y)\leq h_1(y)e^{-yh_1(y)}\leq1/(ey)\). The null density is
+\(e^{-y}=p\), which yields the stated density-ratio bound. This is a
+calculation using evidence in \(P\); it supplies no universal bound on
+updating with additional features of the full data.
+
+The hypothetical inputs below vary the p-value while holding the
+specified prior at 0.20 or 0.50. No campaign dataset is fitted. The
+figures are upper bounds within the assumed class, and the actual
+posterior can be lower.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.20}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.26}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.26}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.28}}@{}}
+\toprule
+p-Value & Maximum \(B_{10}\) & Posterior Ceiling, \(q_1=0.20\) &
+Posterior Ceiling, \(q_1=0.50\) \\
+\midrule
+
+0.10 & 1.60 & 0.285 & 0.615 \\
+0.05 & 2.46 & 0.380 & 0.711 \\
+0.03 & 3.50 & 0.466 & 0.778 \\
+0.01 & 7.99 & 0.666 & 0.889 \\
+0.001 & 53.26 & 0.930 & 0.982 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At p = 0.05 and prior 0.90, the posterior ceiling is 0.957. A high prior
+can therefore support a high posterior despite a limited update. The
+largest increase over a prior at a fixed p-value is
+
+\[
+\max_{q_1\in[0,1]}\{U(p,q_1)-q_1\}
+=\frac{1-\sqrt{b(p)}}{1+\sqrt{b(p)}}.
+\]
+
+Differentiating \(U-q_1\) gives an interior maximizer
+\(q_1^*=\sqrt{b}/(1+\sqrt{b})\); the endpoints give zero. At p = 0.05
+the maximum increase is 22.09 percentage points. This sensitivity
+envelope does not authorize choosing the actual prior after seeing the
+result. The comparison makes the size of a possible belief update
+concrete (Miller, 2026).
+
+A nonzero effect can be negative or too small to cover campaign costs.
+The rollout decision requires the distribution of incremental
+contribution, including effects relative to the 0.25-percentage-point
+break-even lift in §6.32. Similarly, a probability of household harm in
+§6.44.3 concerns a specified adverse outcome. Neither decision
+probability follows from the nonzero-effect ceiling. The
+\href{../01_Resources/41_Statistical_Claims_and_Decisions/PVALUE_CALIBRATION.md}{source
+guide} records the mathematical reference and its scope.
+
+Run
+\texttt{python3\ 03\_Data\_and\_Code/Statistical\_Inference/pvalue\_calibration.py}
+from the repository root. The standard-library program exports fifteen
+comparisons and a JSON record of the hypothetical inputs and
+restrictions.
+
+\FloatBarrier
+\Needspace{8\baselineskip}
+Python source:
+\href{../03_Data_and_Code/Statistical_Inference/pvalue_calibration.py}{pvalue\_calibration.py}
+
+\begin{Verbatim}[breaklines,breakanywhere,fontsize=\small]
+"""Conditional p-value evidence bounds; hypothetical inputs, standard library."""
+import csv
+import json
+from math import e, isfinite, log, sqrt
+from pathlib import Path
+
+OUTPUT = Path(__file__).resolve().parent / "results"
+
+
+def calibration(p, prior):
+    """SBB bound under M6 Assumption m6-pvalue-calibration, for 0 < p < 1/e."""
+    if not isfinite(p) or not 0 < p < 1 / e:
+        raise ValueError("Require a finite p-value strictly between 0 and 1/e")
+    if not isfinite(prior) or not 0 <= prior <= 1:
+        raise ValueError("Require a finite prior probability in [0, 1]")
+    b = -e * p * log(p)
+    ceiling = prior / (prior + (1 - prior) * b)
+    root = sqrt(b)
+    return {
+        "p_value": p, "prior_nonzero": prior, "bf10_upper": 1 / b,
+        "posterior_nonzero_upper": ceiling,
+        "increase_upper_pp": 100 * (ceiling - prior),
+        "max_increase_pp": 100 * (1 - root) / (1 + root),
+        "maximizing_prior": root / (1 + root),
+    }
+
+
+def main():
+    p_values = [0.10, 0.05, 0.03, 0.01, 0.001]
+    priors = [0.20, 0.50, 0.90]
+    rows = [calibration(p, q) for p in p_values for q in priors]
+    OUTPUT.mkdir(exist_ok=True)
+    with (OUTPUT / "pvalue_calibration.csv").open("w", newline="") as stream:
+        writer = csv.DictWriter(stream, rows[0], lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+    setup = {
+        "data_status": "Hypothetical p-values and priors; no fitted experiment",
+        "p_values": p_values, "prior_nonzero_probabilities": priors,
+        "null": "Effect exactly zero", "alternative": "Effect nonzero",
+        "conditioning": "Observed p-value, not unrestricted full-data evidence",
+        "requirements": [
+            "Continuous P is uniform under the null",
+            "Y=-log(P) has a nonincreasing hazard under the predictive alternative",
+            "Model and prior are specified before observing the result",
+        ],
+        "interpretation": "Upper bounds, not posterior estimates or harm bounds",
+        "reference": "Sellke, Bayarri, and Berger (2001), section 3.1.3",
+    }
+    (OUTPUT / "pvalue_calibration.json").write_text(
+        json.dumps(setup, indent=2) + "\n"
+    )
+    print(f"Wrote {len(rows)} conditional calibration comparisons.")
+
+
+if __name__ == "__main__":
+    main()
+\end{Verbatim}
+
 \hypertarget{M06-testing-electricity-price-interpretations-against-the-reported-tables}{%
 \section{Testing Electricity-Price Interpretations Against the Reported
 Tables}\label{M06-testing-electricity-price-interpretations-against-the-reported-tables}}
@@ -18794,6 +18960,166 @@ def main():
                          aggregate_extra_revenue=total,
                          average_increase_usd_per_mwh=total/(n*mwh)))
     pd.DataFrame(rows).to_csv(RESULTS / "data_center_incidence_illustration.csv", index=False)
+
+
+if __name__ == "__main__":
+    main()
+\end{Verbatim}
+
+\hypertarget{M06-comparing-studies-and-translating-household-costs}{%
+\subsection{Comparing Studies and Translating Household
+Costs}\label{M06-comparing-studies-and-translating-household-costs}}
+
+\noindent \noindent A regulator considering a developer guarantee needs evidence
+about the customers, capacity increment, and recovery horizon it would
+protect. Studies can differ in their estimates because they examine
+different interventions and populations. The
+\href{../01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md}{study
+comparison} records the source versions and identification conditions.
+Three historical comparisons are relevant:
+
+\begin{itemize}
+\tightlist
+\item
+  The existing residential estimate concerns cumulative capacity
+  additions during 2020--2025 and synthetic-control price gaps (Rana et
+  al., 2026, Table 2).
+\item
+  First large entry during 2010--2024 yields a residential log-price ATT
+  of 0.021, with clustered SE 0.008; the investor-owned treated group
+  has an estimate of 0.052, with SE 0.014 (Meeks et al., 2026, Tables
+  2--3). The comparison uses utility-state-year outcomes and
+  never-treated controls. Exponentiating gives 2.12\% and 5.34\%,
+  respectively, as transformations of average log effects.
+\item
+  The state-level IV comparison during 2015--2024 reports an
+  IHS-capacity coefficient of −0.035 and an Anderson--Rubin 95\%
+  interval of {[}−0.121, −0.014{]} (Watten et al., 2026, Table 2). Log
+  residential revenue is conditioned on residential sales and other
+  controls; planned highway length instruments capacity.
+\end{itemize}
+
+A common percentage label would leave the first-entry and
+additional-capacity estimands distinct. Credible untreated paths,
+parallel trends, and an excluded instrument impose different
+requirements. Instrument relevance does not establish exclusion of other
+highway-related channels. Conditioning on residential sales also fixes a
+quantity that matters when translating prices into bills. The historical
+estimates require additional support before applying them to future
+loads, new regulatory terms, or a particular household. A pooled average
+requires an explicit common target and a defended mapping from each
+design to that target.
+
+The functional form further affects magnitude. For positive baseline
+capacity \(K\) measured in kW, the stated IHS specification gives the
+following conditional percentage change when capacity doubles:
+
+\[
+100\left\{\exp\left[\beta\{\operatorname{asinh}(2K)-\operatorname{asinh}(K)\}\right]-1\right\}.
+\]
+
+Here \(\beta=-0.035\) is the reported coefficient, and residential
+demand and other controls remain fixed. At large \(K\), the
+transformation difference approaches \(\log 2\), giving approximately
+minus 2.40\%. The paper and its brief describe a 3.5\% decrease for
+doubling. That wording does not follow from the displayed specification.
+The calculation preserves the negative estimate while correcting the
+transformation. The original model and source definitions should be
+reconciled before empirical replication.
+
+A second translation concerns household burden. The existing reference
+estimate of USD 1.749/MWh accounts for about 4.04\% of observed
+historical price growth. That denominator supplies no acceptable-loss
+threshold. Assume, for an illustration, uniform pass-through, fixed
+monthly consumption, unchanged fixed charges, and no other bill changes.
+At 1,000 kWh per month, the price estimate implies USD 1.75 per month
+and its normal one-sided 95\% upper bound implies USD 3.49. These are
+conditional translations of utility-average price estimates, with all
+household inputs imposed.
+
+Suppose a household regards USD 2 per month as consequential. At 500,
+1,000, and 1,500 kWh, the corresponding price margins are USD 4, 2, and
+1.33/MWh. The same price estimate can therefore leave different monetary
+margins unresolved at different usage levels. The hypothetical threshold
+requires a substantive defense; income, fixed charges, heterogeneous
+tariffs, and future recovery can alter the burden. A small share of
+total historical growth neither establishes affordability nor identifies
+the causes of the residual growth.
+
+The program below reproduces these transformations using rounded source
+entries and hypothetical household inputs. It does not estimate any
+utility panel or assign a posterior probability to a reported p-value.
+From the repository root:
+
+\begin{Verbatim}[breaklines,breakanywhere,fontsize=\small]
+python3 03_Data_and_Code/Statistical_Inference/electricity_study_scaling.py
+\end{Verbatim}
+
+\FloatBarrier
+\Needspace{8\baselineskip}
+Python source:
+\href{../03_Data_and_Code/Statistical_Inference/electricity_study_scaling.py}{electricity\_study\_scaling.py}
+
+\begin{Verbatim}[breaklines,breakanywhere,fontsize=\small]
+"""Source-table transformations and hypothetical household use; no panel fit."""
+import csv
+from math import asinh, expm1, isfinite
+from pathlib import Path
+from statistics import NormalDist
+
+OUTPUT = Path(__file__).resolve().parent / "results"
+
+
+def doubling_percent(coefficient, capacity_kw):
+    """Exact log-response change when positive capacity in kW doubles."""
+    if not isfinite(capacity_kw) or capacity_kw <= 0:
+        raise ValueError("Require finite positive baseline capacity in kW")
+    if not isfinite(coefficient):
+        raise ValueError("Require a finite coefficient")
+    change = asinh(2 * capacity_kw) - asinh(capacity_kw)
+    return 100 * expm1(coefficient * change)
+
+
+def write_csv(name, rows):
+    with (OUTPUT / name).open("w", newline="") as stream:
+        writer = csv.DictWriter(stream, rows[0], lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def main():
+    OUTPUT.mkdir(exist_ok=True)
+    # Rana et al. (2026), Tables 2 column 4 and A.4; rounded reported inputs.
+    exposure = 100 * 456 / 6804
+    estimate, se = 0.261 * exposure, 0.158 * exposure
+    upper = estimate + NormalDist().inv_cdf(0.95) * se
+    # Consumption and a USD 2 monthly margin are hypothetical, fixed inputs.
+    write_csv("electricity_household_translation.csv", [
+        {"monthly_kwh": kwh, "fixed_monthly_margin_usd": 2.0,
+         "implied_price_margin_usd_mwh": 2 / (kwh / 1000),
+         "reference_estimate_usd_mwh": estimate,
+         "normal_upper95_usd_mwh": upper,
+         "implied_monthly_point_usd": estimate * kwh / 1000,
+         "implied_monthly_upper95_usd": upper * kwh / 1000,
+         "share_of_observed_growth": estimate / (166.85 - 123.59)}
+        for kwh in [500, 1000, 1500]
+    ])
+    # Meeks et al. (2026), Tables 2 and 3: log-price ATT and clustered SE.
+    write_csv("electricity_entry_transformations.csv", [
+        {"sample": label, "log_price_att": beta, "clustered_se": s,
+         "exp_att_minus_one_percent": 100 * expm1(beta)}
+        for label, beta, s in [("all_utilities", 0.021, 0.008),
+                              ("investor_owned_treated", 0.052, 0.014)]
+    ])
+    # Watten et al. (2026), Table 2 column 4; illustrative positive baselines.
+    write_csv("electricity_capacity_transformations.csv", [
+        {"baseline_capacity_kw": k, "ihs_coefficient": -0.035,
+         "doubling_percent": doubling_percent(-0.035, k),
+         "transformed_ar95_low_percent": doubling_percent(-0.121, k),
+         "transformed_ar95_high_percent": doubling_percent(-0.014, k)}
+        for k in [1, 1000, 100000]
+    ])
+    print("Wrote three source-transformation tables; no empirical re-estimation.")
 
 
 if __name__ == "__main__":
@@ -20622,6 +20948,12 @@ threshold is \(1/21\). A p-value measures a tail probability under a
 specified null. The decision threshold requires a posterior probability
 of harm, \(q\). Substituting the p-value for \(q\) therefore changes the
 object in the formula and invalidates that decision interpretation.
+
+The calibration in §6.32.1 bounds belief in an exactly nonzero effect
+under explicit predictive restrictions. It supplies neither a posterior
+probability of harm nor the effect-size distribution needed for expected
+monetary loss. Using it in this decision requires matching the event and
+the information set.
 
 Power likewise belongs to a specified alternative and design. The
 inverse-power analysis in §6.34 evaluates plausible effects and
@@ -31654,6 +31986,29 @@ a useful comparison
 statement of uncertainty and a justified decision about further inquiry.
 A categorical assurance must earn its certainty.
 
+\hypertarget{M08-comparing-public-claims-across-studies}{%
+\subsection{Comparing Public Claims Across
+Studies}\label{M08-comparing-public-claims-across-studies}}
+
+\noindent \noindent A public statement about electricity costs needs a stated
+population, intervention, period, and burden. The
+\href{../01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md}{study
+comparison} distinguishes first entry, cumulative additions, and
+instrument-driven transformed capacity. Opposite signs across those
+designs do not establish a contradiction. Their different targets and
+identifying restrictions need assessment before a combined conclusion is
+warranted.
+
+For reassurance about households, retain the price estimate and
+uncertainty, specify the consumption and tariff assumptions, and defend
+the loss margin. M6 §6.33.4 translates a utility-average price effect
+into a hypothetical monthly bill and checks a published doubling
+interpretation against its functional form. A small share of historical
+price growth does not establish a small household burden. The residual
+share also supplies no causal allocation among named explanations.
+Public communication should preserve these distinctions and identify
+which new evidence would change the conclusion.
+
 \hypertarget{M08-pricing-evidence-customer-reasons-and-competition}{%
 \section{Pricing Evidence, Customer Reasons, and
 Competition}\label{M08-pricing-evidence-customer-reasons-and-competition}}
@@ -39249,6 +39604,16 @@ between the number of attempts and the number of tasks. The comparison
 in M7 §§7.31.4 and 7.32.3 retains the workload, timing boundary, task
 population, and grading rule that define each result. Combining such
 estimates requires an explicit argument about their common target.
+
+The electricity studies in M6 §6.33.4 make the target problem concrete.
+First entry, additional capacity, and instrument-driven variation
+concern different interventions. A common outcome label does not make
+their effects interchangeable. Pooling requires a defended mapping to a
+common target, together with an account of identification, dependence,
+and variation. The
+\href{../01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md}{primary-source
+comparison} retains these distinctions before considering a
+literature-level conclusion.
 
 The marketing literature already uses conceptual distinctions to
 organize synthesis. The consumer--brand relationship meta-analysis

@@ -12,7 +12,7 @@ Generated from course.json and the source files identified below. This file cont
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-12-02",
+  "updated_on": "2026-12-03",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -589,12 +589,14 @@ Generated from course.json and the source files identified below. This file cont
     "01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/META_ANALYSIS.md",
     "01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/RETRIEVAL.md",
     "01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md",
-    "07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md"
+    "07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md",
+    "01_Resources/41_Statistical_Claims_and_Decisions/PVALUE_CALIBRATION.md",
+    "01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-12-02",
+    "updated_on": "2026-12-03",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -643,7 +645,7 @@ Generated from course.json and the source files identified below. This file cont
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 841,
+    "pages": 847,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -678,7 +680,7 @@ Generated from course.json and the source files identified below. This file cont
     "bad_control_examples": "03_Data_and_Code/Bad_Controls/README.md",
     "data_production_examples": "03_Data_and_Code/Data_Production/README.md",
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
-    "python_source_blocks": 159,
+    "python_source_blocks": 161,
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 301,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
@@ -809,7 +811,7 @@ Generated from course.json and the source files identified below. This file cont
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
   "lectures": {
     "status": "available",
-    "updated_on": "2026-12-02",
+    "updated_on": "2026-12-03",
     "index": "05_Slides/README.md",
     "combined_pdf": "05_Slides/Marketing_Analytics_Lectures.pdf",
     "session_plan": "05_Slides/SESSION_PLAN.md",
@@ -1453,7 +1455,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-12-02-ai-evaluation-protocols",
+  "revision": "2026-12-03-calibration-and-study-comparability",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -1671,7 +1673,27 @@ Generated from course.json and the source files identified below. This file cont
     "related_philosophical_arguments": "philosophical_arguments",
     "public_communication_updated_on": "2026-11-28",
     "public_communication_focus": "Inverse power and the failure to exclude consequential price increases; distinction between weak detection and economic reassurance, linked to controls and pooling in pricing investigations.",
-    "public_communication_review": "01_Resources/41_Statistical_Claims_and_Decisions/HBS_REVIEW.md"
+    "public_communication_review": "01_Resources/41_Statistical_Claims_and_Decisions/HBS_REVIEW.md",
+    "calibration_and_study_comparability": {
+      "updated_on": "2026-12-03",
+      "calibration_guide": "01_Resources/41_Statistical_Claims_and_Decisions/PVALUE_CALIBRATION.md",
+      "study_comparison": "01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md",
+      "sections": [
+        "M6 \u00a76.32.1",
+        "M6 \u00a76.33.4",
+        "M8 \u00a78.31.2",
+        "M9 \u00a79.60.6"
+      ],
+      "sessions": [
+        9,
+        14
+      ],
+      "programs": [
+        "03_Data_and_Code/Statistical_Inference/pvalue_calibration.py",
+        "03_Data_and_Code/Statistical_Inference/electricity_study_scaling.py"
+      ],
+      "data_status": "Hypothetical priors and consumption; reported source-table transformations; no empirical re-estimation."
+    }
   },
   "logic_and_inverse_power": {
     "implemented_on": "2026-11-26",
@@ -2825,6 +2847,10 @@ The [induction comparison](06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#
 
 The [AI benchmark and evaluation guide](01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) connects M7 §§7.31.4 and 7.32.3–7.32.5 with runtime records in M1, grader comparisons in M5, service outcomes in M8, and evidence comparability in M9. [Optional practice](07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md) preserves raw responses and distinguishes task coverage, repetition, format validity, and completed actions.
 
+## Calibration and Study Comparability
+
+M6 §§6.32.1 and 6.33.4 connect [belief calibration and study comparability](01_Resources/41_Statistical_Claims_and_Decisions/README.md#belief-calibration-and-comparability-across-studies) to Sessions 9 and 14, M8 §8.31.2, M9 §9.60.6, and [optional practice](07_Labs/Statistical_Inference/README.md#calibrate-evidence-and-compare-electricity-studies).
+
 ---
 
 ## Source: LLM_GUIDE.md
@@ -3195,6 +3221,10 @@ The [historical tobacco case](Tobacco_Advertising/README.md) keeps 36 original a
 
 The [inference-efficiency examples](Inference_Efficiency/README.md#fixed-responses-and-evaluation-rules) include a fixed-response protocol with four authored requests, repeated answers, alternative rubrics, and separate action receipts. Three standard-library programs and sixteen checks cover computational accounting and service outcomes. No upstream model or benchmark runs.
 
+## Calibration and Study Comparability
+
+The [conditional calibration and study-transformation programs](Statistical_Inference/README.md#conditional-belief-bounds-and-study-comparability) add two standard-library examples with complete M6 listings. They compute hypothetical belief ceilings, source-table transformations, and explicitly imposed household comparisons.
+
 ---
 
 ## Source: 06_Lecture_Notes/README.md
@@ -3300,6 +3330,10 @@ M7 §7.1.3 and M9 §§9.67.8–9.67.9 connect public endorsements to Nike’s st
 ## AI Benchmarks and Evaluation Procedures
 
 The [DeepInfer guide](../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) supports M7 §§7.31.4 and 7.32.3–7.32.5, with connections in M1, M5, M8, and M9. The [fixed-response example](../03_Data_and_Code/Inference_Efficiency/README.md#fixed-responses-and-evaluation-rules) includes complete Python, exact roster assessment, and alternative scoring rules. All values in that example are synthetic.
+
+## Calibration and Study Comparability
+
+M6 §§6.32.1 and 6.33.4 add [conditional p-value calibration](../01_Resources/41_Statistical_Claims_and_Decisions/PVALUE_CALIBRATION.md) and [electricity-study comparability](../01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md), with complete Python and household-threshold calculations. M8 §8.31.2 and M9 §9.60.6 connect the comparisons to public claims and evidence synthesis.
 
 ---
 
@@ -4120,6 +4154,10 @@ Session 2 distinguishes a location match from ownership and responsibility. Sess
 ## AI Evaluation Procedures
 
 Sessions 1, 7, and 11 connect versioned runtime records, preserved responses, benchmark assumptions, and service outcomes. Session 11's fixed-response comparison uses four synthetic tasks with three repetitions per configuration. The [source guide](../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) and [optional exercise](../07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md) provide the protocol and complete calculation.
+
+## Calibration and Study Comparability
+
+Session 9 includes conditional p-value calibration; Session 14 compares electricity-study targets and public claims. The [source guides](../01_Resources/41_Statistical_Claims_and_Decisions/README.md#belief-calibration-and-comparability-across-studies) and M6 §§6.32.1 and 6.33.4 provide assumptions and complete calculations. Each session retains 45 slides and 170 minutes.
 
 ---
 
@@ -5327,6 +5365,10 @@ Session 2 examines which relationship a record linkage supports. Session 14 uses
 ## AI Benchmark and Evaluation Comparison
 
 Session 1 records runtime and batch conditions with the model and scorer. Session 7 uses preserved outputs to separate generator and judge comparisons. Session 11 uses slide 34 for measured steps and assumed acceptance, and slide 45 for task coverage and fixed-response grading. These examples occupy existing application and closing-discussion time. Each session retains 45 slides, 170 minutes, and the current midpoint allocation. The [extended exercise](../07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md) is optional and ungraded.
+
+## Calibration and Study Comparability
+
+Session 9 uses slide 12 for a conditional p-value calibration, retaining the test-portfolio denominator in presenter notes and the linked module. Session 14 uses slide 30 for three electricity-study targets and adds the comparison to slide 10’s synthesis discussion. These changes use the existing evidence and interpretation blocks; activities, breaks, and the 170-minute total remain unchanged.
 
 ---
 
@@ -8883,6 +8925,8 @@ The roles of unifying a complex and making a proposition true must be considered
 Standardizing effects permits comparisons across numerical scales. It does not establish that favorable attitudes, stated intentions, initial use, and completed service measure the same response. A random-effects model can summarize different, related effects within an explicitly defined family. Its mean and the variation across settings answer separate questions (Deeks et al., 2026, §§10.5, 10.10.4). The relevant family and target population need to be specified before interpreting the pooled estimate as guidance for a managerial decision.
 
 AI-serving benchmarks present a related comparability question. A rate constructed from decoding steps and an assumed acceptance fraction has a different evidential basis from observed emitted tokens over a complete service interaction. Repeated answers also preserve a distinction between the number of attempts and the number of tasks. The comparison in M7 §§7.31.4 and 7.32.3 retains the workload, timing boundary, task population, and grading rule that define each result. Combining such estimates requires an explicit argument about their common target.
+
+The electricity studies in M6 §6.33.4 make the target problem concrete. First entry, additional capacity, and instrument-driven variation concern different interventions. A common outcome label does not make their effects interchangeable. Pooling requires a defended mapping to a common target, together with an account of identification, dependence, and variation. The [primary-source comparison](../../01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md) retains these distinctions before considering a literature-level conclusion.
 
 The marketing literature already uses conceptual distinctions to organize synthesis. The consumer–brand relationship meta-analysis distinguishes love, attachment, self-brand connection, identification, and trust, and reports differences associated with attitudinal and behavioral loyalty measures (Khamitov, Wang, and Thomson, 2019). Its average relationship needs to be read alongside that variation. A campaign recommendation further requires an argument connecting a feasible intervention to the measured relationship and desired customer behavior.
 
@@ -15469,6 +15513,22 @@ Run `python3 03_Data_and_Code/Statistical_Inference/institutional_exposure.py`, 
 
 The [Modern Power example](../Modern_Power/README.md) connects the reported-price assessment to explicit harm margins, scalar equivalence, and bounded bias. Its six comparisons and complete Python appear in M6 §§6.47–6.51; [optional practice](../../07_Labs/Statistical_Inference/README.md#modern-power-and-harm-bounds) develops the interpretation.
 
+## Conditional Belief Bounds and Study Comparability
+
+Two additional standard-library programs require Python 3.10 or later and no external data:
+
+```bash
+python3 03_Data_and_Code/Statistical_Inference/pvalue_calibration.py
+python3 03_Data_and_Code/Statistical_Inference/electricity_study_scaling.py
+python3 -m unittest discover -s 03_Data_and_Code/Statistical_Inference -p 'test_evidence_calibration.py' -v
+```
+
+`pvalue_calibration.py` exports fifteen conditional bounds from five hypothetical p-values and three priors, with its restrictions in JSON. The p=0.05, prior=0.50 posterior ceiling is 0.710650; the maximum increase across priors is 22.093 percentage points. Complete code and the sufficient distributional assumption are in M6 §6.32.1. This is a bound for evidence in a calibrated p-value within a restricted predictive class. It estimates no actual posterior or effect size.
+
+`electricity_study_scaling.py` exports three tables using reported rounded coefficients, reference exposure, and hypothetical fixed household consumption. It checks the distinction between a log effect, its exponentiated transformation, and an IHS capacity change. At large positive capacity, the reported −0.035 IHS coefficient implies about −2.40% for doubling. At imposed use of 1,000 kWh/month, the existing residential reference estimate translates to USD 1.75/month with a normal one-sided 95% upper bound of USD 3.49. Uniform pass-through and unchanged fixed charges are imposed. Complete code is in M6 §6.33.4. Neither program reconstructs a utility panel or executes upstream code.
+
+Read the [calibration guide](../../01_Resources/41_Statistical_Claims_and_Decisions/PVALUE_CALIBRATION.md), [study comparison](../../01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md), and [optional practice](../../07_Labs/Statistical_Inference/README.md#calibrate-evidence-and-compare-electricity-studies). All new outputs use relative paths under `results/` and deterministic inputs; no seed is needed.
+
 ---
 
 ## Source: 03_Data_and_Code/Statistical_Inference/DATA_DICTIONARY.md
@@ -15524,6 +15584,13 @@ All `institutional_*.csv` inputs are synthetic. `institutional_bills.csv` record
 `institutional_donors.csv` has one row per imposed utility: completed, cancelled after investment, or unexposed. Operating additions are MW; initial/later prices and project-related increases are USD/MWh. Donor weights 0.75 and 0.25 sum to one. `institutional_comparisons.csv` reports treated and donor changes and their difference in USD/MWh. The no-project changes are stipulated equal. These are two-period comparisons, separate from the published within-utility regression.
 
 `institutional_recovery.csv` uses annual USD for the revenue requirement, collectible developer contribution, and reuse offset; annual residential MWh for sales; and unitless recovery/allocation fractions in [0,1]. The derived USD/MWh increase follows a stated allocation rule. Upfront capital expenditures are not substituted for annual costs.
+
+## Calibration and Study-Transformation Outputs
+
+- `pvalue_calibration.csv`: one row per hypothetical p-value/prior pair. `prior_nonzero` and `posterior_nonzero_upper` are probabilities; `bf10_upper` bounds the alternative-to-null density ratio. `increase_upper_pp` and `max_increase_pp` use percentage points. `maximizing_prior` is the optimizer of the sensitivity envelope, not a fitted prior. `pvalue_calibration.json` records the model, input grid, and scope.
+- `electricity_household_translation.csv`: one row per imposed monthly use in kWh. Dollar bill changes equal USD/MWh times kWh divided by 1,000, under fixed use, uniform pass-through, and unchanged fixed charges. The USD 2 monthly margin is hypothetical. `share_of_observed_growth` uses the reported USD 43.26/MWh growth denominator. The normal upper bound preserves the existing utility-average estimand.
+- `electricity_entry_transformations.csv`: two reported residential log-price ATT estimates, their clustered SEs, and `100 * (exp(ATT) - 1)`. These are transformed average log effects; they need not equal average individual percentage effects. The investor-owned row restricts treated utilities; the source retains all never-treated controls.
+- `electricity_capacity_transformations.csv`: imposed positive baseline capacity in the source's kW units, a reported IHS coefficient, and exact percentage transformations for doubling. Interval columns transform the source's reported Anderson–Rubin endpoints monotonically at each fixed baseline. These are conditional fitted comparisons, not newly estimated data-center effects.
 
 ---
 
@@ -15585,6 +15652,12 @@ The new synthetic examples construct counterexamples to general inferences. The 
 
 The argument record distinguishes claims made in the paper or verified HBS coverage from broader inferences an audience might draw. Positive findings and acknowledged limitations remain in the course. Corporate X dissemination remains unverified. Instructor notes and manuscripts are neither published nor linked in public course files. The supplemental philosophical catalog records 12 primary-source records, including four local PDFs and eight sources reviewed through primary author or publisher abstracts. Full-text access and selected reading scope are stated for each record.
 
+## December 3, 2026: Calibration and Study Transformations
+
+Executed both new standard-library programs and all 47 statistical-inference tests; all passed. Eight new tests cover a numerical benchmark, Bayes odds, an independently enumerated maximum over priors, admissible inputs and endpoint priors, sensitivity, an exponential-density case attaining the evidence bound at a fixed p-value, direct IHS level predictions, and the large-capacity limit. Five generated CSV/JSON files were reproduced byte for byte. Independent high-precision decimal calculations checked household dollar translations and margins at three consumption levels and both exponentiated entry estimates.
+
+The source check read the SBB sufficient-condition derivation, Meeks et al. Tables 2–3, and Watten et al. Table 2 and surrounding specification. The displayed IHS specification gives about minus 2.40% for doubling large positive capacity, holding residential demand and other controls fixed. The source's 3.5% doubling wording differs from that transformation. Its coefficient and reported Anderson–Rubin interval are preserved. No empirical panel or upstream code was executed, and no actual household or posterior probability was estimated. All 161 embedded Python listings matched their maintained source files before rebuilding the notes.
+
 ---
 
 ## Source: 03_Data_and_Code/Statistical_Inference/results/README.md
@@ -15623,6 +15696,10 @@ The synthetic linear and threshold response functions agree throughout the assum
 ## Institutional Counterexamples
 
 The four `institutional_*.csv` files are synthetic. They preserve monthly bill denominators, MW versus MWh, three project states, fixed donor weights, and annual cost-recovery units. A USD 10/MWh completed-project increase and USD 6 weighted donor increase produce a USD 4 change difference. The unprotected annual-recovery scenario gives USD 8/MWh; enforceable contributions or disallowed recovery change that result. These files contain no observed utility or household records.
+
+## Conditional Calibration and Source Transformations
+
+`pvalue_calibration.csv` and its JSON companion contain fifteen hypothetical comparisons under the stated SBB restrictions. The three tables `electricity_entry_transformations.csv`, `electricity_capacity_transformations.csv`, and `electricity_household_translation.csv` preserve the source estimands and imposed household inputs. See the [data dictionary](../DATA_DICTIONARY.md#calibration-and-study-transformation-outputs). Reproduce with `pvalue_calibration.py` and `electricity_study_scaling.py`; no utility-level empirical model is fitted.
 
 ---
 
@@ -15735,6 +15812,19 @@ A household is deciding whether public reassurance about data centers and electr
 6. Select one full-design method from the reading guide. Specify its missing inputs and explain how canceled-project exposure could affect the target or donor comparison. Do not substitute an assumed SE multiplier for those inputs.
 7. State a definite judgment about the categorical HBS reassurance and support it with the reported estimate and unresolved margins. Separately identify the paper's unsupported affordability interpretation, residual attribution, and significance convention. Defend a correction through a normative premise about reasons owed to residents. Distinguish this demonstrated communication failure from an allegation about intention or a realized household loss.
 
+## Calibrate Evidence and Compare Electricity Studies
+
+This practice is optional and ungraded. Read M6 §§6.32.1 and 6.33.4 and the [primary-source comparison](../../01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md).
+
+1. Run `pvalue_calibration.py`. For p=0.05, compare priors 0.20, 0.50, and 0.90. Explain the difference between a posterior ceiling, an actual posterior, and a maximum increase over the prior. State the uniform-null and predictive-hazard restrictions.
+2. Reconstruct the bound using prior odds and the density-ratio ceiling. Explain why a probability of a nonzero effect leaves direction and profitability unresolved. Identify the event needed for the decision rule in §6.44.3.
+3. For each electricity study, record the intervention, unit, period, outcome, comparison group, controls, and identifying assumptions. Explain what a common target would require before pooling their estimates. Separate a genuine disagreement from a change in estimand.
+4. Run `electricity_study_scaling.py`. Check the IHS doubling calculation directly from predicted levels at a stated positive baseline. Compare it with the wording in the EPRI brief. Explain the large-capacity approximation and preserve the paper's negative coefficient and reported interval.
+5. Reconstruct the hypothetical USD 2 monthly margin at 500, 1,000, and 1,500 kWh. State which margins the fixed normal upper bound excludes under uniform pass-through. Defend or revise the monetary threshold using the household's circumstances. Explain why these calculations do not estimate actual household incidence.
+6. Write a public claim preserving target, uncertainty, and the relevant burden. Explain why a 4% share of historical price growth supplies neither a household-loss criterion nor a decomposition of the remaining growth. Identify evidence that would warrant changing the claim.
+
+An acceptable analysis preserves distinct estimands, labels imposed inputs, checks transformations, and connects a justified threshold to the proposed decision. It assigns no posterior probability to a published electricity coefficient without a defensible probability model.
+
 ---
 
 ## Source: 01_Resources/40_Econometric_Coding_Workflows/README.md
@@ -15846,6 +15936,10 @@ The [institutional assessment](INSTITUTIONAL_ASSESSMENT.md) connects the project
 
 The [newer-method collection](../51_Modern_Power_and_Harm_Bounds/README.md) and [price calculations](../../03_Data_and_Code/Modern_Power/README.md) extend the inverse-power discussion with explicit positive-margin tests, scalar equivalence, and imposed bias bounds. The six price comparisons in M6 §§6.47–6.51 leave the displayed increases unresolved. Full-panel and joint pre-trend procedures require additional inputs.
 
+## Belief Calibration and Comparability Across Studies
+
+[P-Values and Conditional Belief Bounds](PVALUE_CALIBRATION.md) supports M6 §6.32.1 with a formal sufficient condition, prior sensitivity, and a distinction between posterior bounds and decision probabilities. [Electricity Studies and the Claims They Support](STUDY_COMPARISON.md) compares three historical estimands, checks functional-form transformations, and translates a price estimate into hypothetical monthly burdens. M6 §6.33.4, M8 §8.31.2, and M9 §9.60.6 connect those calculations to evidence synthesis and public claims. Sessions 9 and 14 and the optional statistical-inference practice use these comparisons.
+
 ---
 
 ## Source: 01_Resources/41_Statistical_Claims_and_Decisions/SOURCE_REVIEW.md
@@ -15897,6 +15991,10 @@ The hypothetical Harvard/Wharton headline is a course construction. The verified
 The linked HBS (Kost, 2026), TheEnergyMag (Zhao, 2026), and Washington Post (Osaka, 2026) pages were read directly, including their body text and qualifications. Bibliographic dates and authors are recorded in `catalog.json`. The HBS historical developer claim is assessed as overstatement against Table 4. TheEnergyMag explicitly preserves the distinction between nonrejection and absence. The third article is linked for student comparison. The pages are not mirrored in the course repository; new annotations and exercises are original course material.
 
 Table 4, printed/PDF page 26 of the existing reading copy, was extracted and visually rechecked. The teaching calculation uses the preferred residential column: coefficient 0.158, clustered SE 0.160, 627 observations, 41 treated utilities, and direct equality-test p=0.101. Its interval is a normal approximation from reported summaries. The comparison does not re-estimate the utility panel or establish downstream policy effects. Prior company-dissemination searches remain inconclusive; the three news pages are evidence of public coverage.
+
+## December 3, 2026 Additions
+
+The [calibration record](PVALUE_CALIBRATION.md#source-and-reproduction-record) identifies the Miller post, the primary SBB derivation, and the limited Held–Ott reading scope. The [study comparison](STUDY_COMPARISON.md#reading-scope-and-rights) records the selected MIT working-paper passages, EPRI brief and working-paper pages, and the source-table interpretation. Additional source PDFs remain local and excluded from publication. Their URLs, versions, and hashes are in `manifest.json`; no upstream code or empirical panel was executed.
 
 ---
 
@@ -16379,6 +16477,10 @@ Compare the contribution of the evidence with the claims proposed for release. A
 [Mill's discussion of free inquiry in *On Liberty*, chapter II](https://dhspriory.org/kenny/PhilTexts/Mill/Liberty2.html) gives reasons to preserve criticism and contestable evidence. [Registered Reports](https://www.cos.io/initiatives/registered-reports) illustrate an institutional separation of design assessment from the direction of results. Neither requires publication of an unsupported interpretation. The practical question is which version, evidence, and review conditions justify release.
 
 For the electricity case, students should state the defect precisely, demonstrate it using the paper's own numbers where possible, and explain why the proposed remedy addresses it. The argument evaluates evidence and public claims. It does not infer misconduct or intent from a methodological criticism.
+
+## Comparability and the Burden Being Claimed
+
+Use the [three-study comparison](STUDY_COMPARISON.md) to assess an electricity-cost statement against its target and identifying conditions. First entry, added capacity, and an IV coefficient conditional on residential demand answer distinct questions. M6 §6.33.4 supplies original calculations for functional-form transformations and hypothetical monthly bills. A historical-growth share supplies no household-loss threshold. A public statement should preserve both uncertainty and the conditions connecting the measured average to the people being reassured.
 
 ---
 
@@ -27020,6 +27122,58 @@ Use this as a fixed-step sensitivity calculation. A change in acceptance can als
 ## Decision and Revision
 
 Write a recommendation that states the outcome, denominator, source of action evidence, and the uncertainty that matters for deployment. Specify a fresh request population and a result that would change the recommendation. An AI assistant may help inspect code or propose additional cases. Verify its proposed roster and rubric changes, and describe its contribution accurately.
+
+---
+
+## Source: 01_Resources/41_Statistical_Claims_and_Decisions/PVALUE_CALIBRATION.md
+
+# P-Values and Conditional Belief Bounds
+
+A campaign decision depends on the effect needed to cover its costs. A probability assigned to an exactly nonzero effect answers a narrower question. [M6 §6.32.1](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md#6321-calibrating-evidence-about-a-nonzero-effect) derives a bound on that probability, states sufficient conditions, and supplies complete original Python. The [optional practice](../../07_Labs/Statistical_Inference/README.md#calibrate-evidence-and-compare-electricity-studies) connects it to decision thresholds.
+
+The teaching motivation is the distinction between a p-value and the change it can support in prior belief [(Miller, 2026)](https://alexmiller.phd/posts/weak-significance/). The mathematical source is [Sellke, Bayarri, and Berger (2001), §3.1.3, printed p. 69](https://www2.stat.duke.edu/courses/Spring09/sta122/Labs/Lab6.pdf). A sufficient condition combines a continuous uniform null p-value with a nonincreasing hazard for minus its logarithm under the predictive alternative. The calibration concerns evidence in the p-value and supplies a bound over a restricted class of alternatives. It does not identify an actual posterior from the p-value alone. The test's name does not verify the condition.
+
+The original course calculation varies five hypothetical p-values and three prior probabilities. At p = 0.05, prior probabilities 0.20, 0.50, and 0.90 give posterior ceilings of 0.380, 0.711, and 0.957. The largest possible increase over a prior at that p-value is 22.09 percentage points. The ceiling can therefore be high when the prior is high. Optimizing over priors describes a sensitivity envelope; an analyst should specify the actual prior before observing the result.
+
+Profitable growth, a positive effect, an exactly nonzero effect, and a burden below a meaningful margin are distinct events. A posterior decision rule must use the event relevant to its losses. The [electricity comparison](STUDY_COMPARISON.md) uses confidence bounds and explicit price margins; it assigns no posterior probability to a published coefficient.
+
+## Source and Reproduction Record
+
+Checked December 3, 2026. The Miller post and SBB introduction, calibration, and §3.1.3 were read. SBB is linked through the author-hosted PDF; redistribution permission was not established, so its downloaded review copy is excluded from publication. The post is linked only. No upstream code was executed. [Held and Ott (2018)](https://www.annualreviews.org/content/journals/10.1146/annurev-statistics-031017-100307) is further reading: its abstract and metadata were inspected, while its full text was not retrieved. Its distinction between data-based and p-value-based Bayes factors supports keeping the information set explicit.
+
+Run `python3 03_Data_and_Code/Statistical_Inference/pvalue_calibration.py` from the repository root. Inputs, domain, units, outputs, and verification are recorded in the [example README](../../03_Data_and_Code/Statistical_Inference/README.md), [data dictionary](../../03_Data_and_Code/Statistical_Inference/DATA_DICTIONARY.md), and [verification record](../../03_Data_and_Code/Statistical_Inference/VERIFICATION.md).
+
+---
+
+## Source: 01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md
+
+# Electricity Studies and the Claims They Support
+
+A regulator considering developer guarantees needs the cost exposure, customers, and horizon that a proposed guarantee would cover. A literature comparison must establish those objects before combining estimates. The following primary sources supply different comparisons. All are 2026 working papers; the entries preserve their particular estimands.
+
+| Source and Locator | Population and Comparison | Reported Result |
+| --- | --- | --- |
+| [Rana, Kaps, and Netessine](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7580459), Table 2, column 4 | 2020–2025 additions of at least 10 MW; 41 treated bundled-service utilities, 627 residential utility-quarters. Synthetic-control gaps regressed on cumulative capacity relative to pre-treatment peak demand. | Slope 0.261, clustered SE 0.158, USD/MWh per exposure percentage point. |
+| [Meeks, Pless, Qi, and Wang](https://ceepr.mit.edu/wp-content/uploads/2026/06/MIT-CEEPR-WP-2026-13.pdf), Tables 2–3, printed pp. 54–55 | First large entry during 2010–2024; utility-state-year staggered ATT with never-treated comparisons. Entries before 2010 are excluded. | Residential log-price ATT 0.021 (SE 0.008); investor-owned treated group 0.052 (0.014), each with never-treated controls. |
+| [Watten, Bistline, and Blanford](https://arxiv.org/abs/2606.19777v1), Table 2, printed p. 20 | 2015–2024, 480 state-years; 1947 planned-highway length instruments transformed capacity. Log residential revenue is conditioned on residential sales, population, GDP, year, and region. | IHS-capacity coefficient −0.035 (SE 0.014); reported Anderson–Rubin 95% interval [−0.121, −0.014]. |
+
+The synthetic comparison requires credible untreated paths and exposure measurement. The entry comparison requires parallel untreated trends, defensible treatment timing, and controls unaffected by the treatment. The instrument requires relevance and exclusion of other pathways from planned highways to electricity prices after conditioning. Controls alone do not establish exclusion. The preferred IV drops state fixed effects because the instrument is time invariant; the source reports weak-instrument-robust inference. These are empirical interpretation conditions, with further support needed for a new population or future capacity regime.
+
+## Transformations and Household Burdens
+
+The [original course calculation](../../03_Data_and_Code/Statistical_Inference/electricity_study_scaling.py) converts source-table quantities without re-estimating any panel. Exponentiating the entry estimates gives 2.12% and 5.34%; these are transformations of log-price ATT estimates, with the source's approximate percentage interpretation retained. Exponentiating an average log effect does not generally recover an average individual percentage effect.
+
+The EPRI [brief](https://esca.epri.com/_astro/2026-06-have-data-centers-raised-your-electric-bill.CVr2j5ls.pdf), p. 3, and working paper p. 21 describe a 3.5% decrease for doubling capacity. Table 2's stated transformation requires the change in inverse hyperbolic sine. For positive baseline capacity K in the paper's kW units, the fitted log-response change is −0.035[asinh(2K) − asinh(K)]. At large K this approaches −0.035 log(2), implying about −2.40%. This functional-form calculation identifies a discrepancy in the doubling interpretation and preserves the negative coefficient. It holds residential demand and other controls fixed. The paper's equation description refers to additions since 2018, whereas Table 2 specifies 2015 for its main sample; that baseline inconsistency requires clarification before replication.
+
+The existing residential reference estimate is USD 1.749/MWh, about 4.04% of the observed USD 43.26/MWh price growth. That historical-growth denominator does not define an acceptable household burden. With fixed use of 1,000 kWh/month, uniform pass-through, and unchanged fixed charges, the implied monthly increase is USD 1.75 and its normal one-sided 95% upper bound is USD 3.49. A hypothetical USD 2 monthly margin maps to USD 2/MWh at this use level, USD 4/MWh at 500 kWh, and USD 1.33/MWh at 1,500 kWh. The margin is imposed for discussion. Actual household inference needs consumption, tariff allocation, fixed charges, income, and the recovery horizon.
+
+An arithmetic residual does not identify inflation, fuel, or grid investment contributions. A small share of past growth also leaves distribution and future costs unresolved. Report the supported estimate, uncertainty, and target before evaluating protection or reassurance. A vote across positive and negative study findings would discard these distinctions.
+
+## Reading Scope and Rights
+
+Checked December 3, 2026. Rana et al. uses the existing CC BY 4.0 course copy and recorded review. For Meeks et al., the abstract, introduction, selected design and results passages, and Tables 2–3 were inspected. For Watten et al., the four-page brief, working-paper pp. 14–21, and arXiv version metadata were inspected. Neither additional empirical paper was fully reviewed or replicated. Source PDFs used for review remain outside the published repository; no redistribution permission is asserted. Their source hashes and URLs are recorded in [manifest.json](manifest.json).
+
+[Osaka (2026)](https://www.washingtonpost.com/climate-environment/2026/11/06/data-centers-may-not-be-raising-americans-electricity-bills-that-much/) supplies a news application. The numerical teaching comparison rests on the primary papers above. M6 §6.33.4 develops the calculations, M8 §8.31.2 addresses public claims, and M9 §9.60.6 connects comparability to synthesis.
 
 ---
 

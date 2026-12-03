@@ -34,3 +34,7 @@ The [institutional assessment](INSTITUTIONAL_ASSESSMENT.md) connects the project
 ## Modern Power and Harm Bounds
 
 The [newer-method collection](../51_Modern_Power_and_Harm_Bounds/README.md) and [price calculations](../../03_Data_and_Code/Modern_Power/README.md) extend the inverse-power discussion with explicit positive-margin tests, scalar equivalence, and imposed bias bounds. The six price comparisons in M6 §§6.47–6.51 leave the displayed increases unresolved. Full-panel and joint pre-trend procedures require additional inputs.
+
+## Belief Calibration and Comparability Across Studies
+
+[P-Values and Conditional Belief Bounds](PVALUE_CALIBRATION.md) supports M6 §6.32.1 with a formal sufficient condition, prior sensitivity, and a distinction between posterior bounds and decision probabilities. [Electricity Studies and the Claims They Support](STUDY_COMPARISON.md) compares three historical estimands, checks functional-form transformations, and translates a price estimate into hypothetical monthly burdens. M6 §6.33.4, M8 §8.31.2, and M9 §9.60.6 connect those calculations to evidence synthesis and public claims. Sessions 9 and 14 and the optional statistical-inference practice use these comparisons.

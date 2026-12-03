@@ -48,7 +48,7 @@
     },
     {
       "path": "results/data_center_estimates.csv",
-      "sha256": "2f08928b73a2d7abf9d721c39c32e57410d21e562773240abce20596dba740e2"
+      "sha256": "870eda2d6640b4b454e104032b09d05ad1286135f5aa0fdd827cbabd22e33f8f"
     },
     {
       "path": "results/data_center_incidence_illustration.csv",
@@ -149,11 +149,31 @@
     {
       "path": "results/test_portfolio.csv",
       "sha256": "0e450f33a889aa5d3209a8e140a9281a41f018856d34a2eff9c7196f046fb324"
+    },
+    {
+      "path": "results/pvalue_calibration.csv",
+      "sha256": "38266c908a0adec9555dda735bacc4eb5dbe22c1924a621853ad6f1fcbdc7a67"
+    },
+    {
+      "path": "results/pvalue_calibration.json",
+      "sha256": "0a305c0b0dd3e7d2d3c056e96d7380bd356865526fc9bd02ae38a37f70e3f2ce"
+    },
+    {
+      "path": "results/electricity_household_translation.csv",
+      "sha256": "0e14d958837cf499cbcb715c8362ca722dc3de97d60362d97cf7fedb96d4448c"
+    },
+    {
+      "path": "results/electricity_entry_transformations.csv",
+      "sha256": "755a1e8559db30667b3d1bb2209ddb93512589e1fd265a3c8b689015e67216c5"
+    },
+    {
+      "path": "results/electricity_capacity_transformations.csv",
+      "sha256": "1df147252ab6f9ecc2ed080257047ee92df57a051c474fad487c31dbdd002373"
     }
   ],
   "upstream_code_executed": false,
   "model_api_calls": 0,
-  "updated_on": "2026-11-26",
+  "updated_on": "2026-12-03",
   "claims_examples": {
     "source_manifest": "../../01_Resources/41_Statistical_Claims_and_Decisions/manifest.json",
     "pvalue_setup": "results/pvalue_setup.json",
@@ -168,7 +188,7 @@
   "logic_and_inverse_power": {
     "implemented_on": "2026-11-26",
     "power_reference": "https://doi.org/10.2307/1913623",
-    "source_scope": "Read 1986 Cowles version printed pp. 1–8; published 1989 record verified.",
+    "source_scope": "Read 1986 Cowles version printed pp. 1\u20138; published 1989 record verified.",
     "new_programs_executed": 2,
     "new_tests_passed": 8,
     "total_tests_passed": 39,
@@ -185,5 +205,29 @@
     "fresh_results_byte_identical": 4,
     "fresh_tikz_byte_identical": 1,
     "data_status": "All values synthetic; no actual project-level or household data."
+  },
+  "calibration_and_comparability": {
+    "date": "2026-12-03",
+    "programs_executed": 2,
+    "new_tests_passed": 8,
+    "all_inference_tests_passed": 47,
+    "fresh_outputs_byte_identical": 5,
+    "independent_decimal_checks": "Household dollars and margins for three use levels; two log-price transformations.",
+    "data_status": "Hypothetical calibration and household inputs; reported table transformations; no utility panel re-estimation.",
+    "source_files": [
+      {
+        "path": "pvalue_calibration.py",
+        "sha256": "a1adcf27b0775c11ef2e84fb5fd0d9fd82daaeec323aa6f3414c199212cf8c6b"
+      },
+      {
+        "path": "electricity_study_scaling.py",
+        "sha256": "9dc2638a07635d760112ea39478a194102aba1c08f02e8569f02b35d282d8d2b"
+      },
+      {
+        "path": "test_evidence_calibration.py",
+        "sha256": "5bd7cbce19ad1950cd6600b685fbd76500199d5340e1391593b02e1e0f0fc3a9"
+      }
+    ],
+    "existing_estimates_hash_reconciled": "The unchanged data_center_estimates.csv from commit addca6e had a stale manifest hash. All four rows were checked against the maintained summary function at 1e-12 tolerance; the manifest now records the existing file bytes."
   }
 }

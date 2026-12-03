@@ -226,3 +226,7 @@ The [11-source collection](51_Modern_Power_and_Harm_Bounds/README.md) covers 201
 ## Benchmark Assumptions and Evaluation Procedures
 
 The [DeepInfer guide](27_AI_Inference_Efficiency/DEEPINFER.md), catalog record IE05 in the `inference-efficiency` namespace, connects conditional token rates, repeated questions, preserved outputs, runtime configuration, and structured-output validity. Ten unchanged source files are retained locally. The [course example](../03_Data_and_Code/Inference_Efficiency/README.md#fixed-responses-and-evaluation-rules) uses authored responses and independent checks, with no upstream execution.
+
+## Calibration and Study Comparability
+
+[Conditional belief calibration](41_Statistical_Claims_and_Decisions/PVALUE_CALIBRATION.md) and [electricity-study comparability](41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md) connect p-values, source estimands, functional forms, and household burdens. The source records are in that folder’s catalog; original course calculations accompany M6 §§6.32.1 and 6.33.4.

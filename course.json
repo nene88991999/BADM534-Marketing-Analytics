@@ -3,7 +3,7 @@
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-12-02",
+  "updated_on": "2026-12-03",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -580,12 +580,14 @@
     "01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/META_ANALYSIS.md",
     "01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/RETRIEVAL.md",
     "01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md",
-    "07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md"
+    "07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md",
+    "01_Resources/41_Statistical_Claims_and_Decisions/PVALUE_CALIBRATION.md",
+    "01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-12-02",
+    "updated_on": "2026-12-03",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -634,7 +636,7 @@
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 841,
+    "pages": 847,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -669,7 +671,7 @@
     "bad_control_examples": "03_Data_and_Code/Bad_Controls/README.md",
     "data_production_examples": "03_Data_and_Code/Data_Production/README.md",
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
-    "python_source_blocks": 159,
+    "python_source_blocks": 161,
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 301,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
@@ -800,7 +802,7 @@
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
   "lectures": {
     "status": "available",
-    "updated_on": "2026-12-02",
+    "updated_on": "2026-12-03",
     "index": "05_Slides/README.md",
     "combined_pdf": "05_Slides/Marketing_Analytics_Lectures.pdf",
     "session_plan": "05_Slides/SESSION_PLAN.md",
@@ -1444,7 +1446,7 @@
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-12-02-ai-evaluation-protocols",
+  "revision": "2026-12-03-calibration-and-study-comparability",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -1662,7 +1664,27 @@
     "related_philosophical_arguments": "philosophical_arguments",
     "public_communication_updated_on": "2026-11-28",
     "public_communication_focus": "Inverse power and the failure to exclude consequential price increases; distinction between weak detection and economic reassurance, linked to controls and pooling in pricing investigations.",
-    "public_communication_review": "01_Resources/41_Statistical_Claims_and_Decisions/HBS_REVIEW.md"
+    "public_communication_review": "01_Resources/41_Statistical_Claims_and_Decisions/HBS_REVIEW.md",
+    "calibration_and_study_comparability": {
+      "updated_on": "2026-12-03",
+      "calibration_guide": "01_Resources/41_Statistical_Claims_and_Decisions/PVALUE_CALIBRATION.md",
+      "study_comparison": "01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md",
+      "sections": [
+        "M6 §6.32.1",
+        "M6 §6.33.4",
+        "M8 §8.31.2",
+        "M9 §9.60.6"
+      ],
+      "sessions": [
+        9,
+        14
+      ],
+      "programs": [
+        "03_Data_and_Code/Statistical_Inference/pvalue_calibration.py",
+        "03_Data_and_Code/Statistical_Inference/electricity_study_scaling.py"
+      ],
+      "data_status": "Hypothetical priors and consumption; reported source-table transformations; no empirical re-estimation."
+    }
   },
   "logic_and_inverse_power": {
     "implemented_on": "2026-11-26",

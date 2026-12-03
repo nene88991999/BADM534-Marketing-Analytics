@@ -99,3 +99,7 @@ M7 §7.1.3 and M9 §§9.67.8–9.67.9 connect public endorsements to Nike’s st
 ## AI Benchmarks and Evaluation Procedures
 
 The [DeepInfer guide](../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) supports M7 §§7.31.4 and 7.32.3–7.32.5, with connections in M1, M5, M8, and M9. The [fixed-response example](../03_Data_and_Code/Inference_Efficiency/README.md#fixed-responses-and-evaluation-rules) includes complete Python, exact roster assessment, and alternative scoring rules. All values in that example are synthetic.
+
+## Calibration and Study Comparability
+
+M6 §§6.32.1 and 6.33.4 add [conditional p-value calibration](../01_Resources/41_Statistical_Claims_and_Decisions/PVALUE_CALIBRATION.md) and [electricity-study comparability](../01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md), with complete Python and household-threshold calculations. M8 §8.31.2 and M9 §9.60.6 connect the comparisons to public claims and evidence synthesis.

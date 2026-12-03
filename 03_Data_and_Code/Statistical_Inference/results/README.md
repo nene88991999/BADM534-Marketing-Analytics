@@ -32,3 +32,7 @@ The synthetic linear and threshold response functions agree throughout the assum
 ## Institutional Counterexamples
 
 The four `institutional_*.csv` files are synthetic. They preserve monthly bill denominators, MW versus MWh, three project states, fixed donor weights, and annual cost-recovery units. A USD 10/MWh completed-project increase and USD 6 weighted donor increase produce a USD 4 change difference. The unprotected annual-recovery scenario gives USD 8/MWh; enforceable contributions or disallowed recovery change that result. These files contain no observed utility or household records.
+
+## Conditional Calibration and Source Transformations
+
+`pvalue_calibration.csv` and its JSON companion contain fifteen hypothetical comparisons under the stated SBB restrictions. The three tables `electricity_entry_transformations.csv`, `electricity_capacity_transformations.csv`, and `electricity_household_translation.csv` preserve the source estimands and imposed household inputs. See the [data dictionary](../DATA_DICTIONARY.md#calibration-and-study-transformation-outputs). Reproduce with `pvalue_calibration.py` and `electricity_study_scaling.py`; no utility-level empirical model is fitted.

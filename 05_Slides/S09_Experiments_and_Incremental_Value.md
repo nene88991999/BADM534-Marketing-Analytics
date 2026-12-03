@@ -162,15 +162,17 @@ One million independent customers per arm yield 100,000 control purchases and 10
 
 Source: M6 §§6.32–6.33. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 12: False Positives Need the Right Denominator
+## Slide 12: What Can a P-Value Add to Belief?
 
-- Suppose 800 true nulls and 200 nonzero effects are tested.
-- Size 5% and power 80% imply 40 false and 160 true rejections in expectation.
-- False rejections are 20% of expected rejections.
+Hypothetical inputs; uniform null p-values and a nonincreasing predictive hazard.
 
-These are hypothetical prespecified tests. The ratio of expected counts differs from size conditional on a true null. It is not automatically the expected realized false-discovery proportion or the probability that a particular claim is false. Selection and multiplicity require explicit procedures. The program varies the null fraction and power.
+- At p = 0.05, evidence can multiply prior odds by at most 2.46 under these conditions.
+- Prior 20%: posterior ceiling 38%. Prior 50%: ceiling 71%.
+- A nonzero-effect ceiling leaves profitability unresolved.
 
-Source: M6 §§6.32–6.33. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
+The bound conditions on a continuous p-value uniform under the null and requires a nonincreasing hazard for minus log(P) under the predictive alternative. The model and actual prior are specified before observing the result. These are restrictions, not automatic properties of all A/B tests. The values are hypothetical upper bounds, not fitted posterior probabilities. A prior of 90% gives a ceiling of 95.7%; the maximum possible increase across priors at p=0.05 is 22.09 percentage points. Campaign profitability requires effects relative to costs. For a separate hypothetical portfolio, 800 true nulls and 200 nonzero effects, size 5%, and power 80% give 40 false and 160 true rejections in expectation. Their 20% ratio is distinct from test size and from the probability that a particular claim is false. Selection and multiplicity require explicit procedures; the portfolio program varies the null fraction and power.
+
+Source: M6 §6.32.1. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md | Sellke, Bayarri, and Berger (2001), §3.1.3. https://www2.stat.duke.edu/courses/Spring09/sta122/Labs/Lab6.pdf
 
 ## Slide 13: Power Begins with the Useful Effect
 

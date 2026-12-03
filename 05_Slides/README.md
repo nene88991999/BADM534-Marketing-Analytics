@@ -83,3 +83,7 @@ Session 2 distinguishes a location match from ownership and responsibility. Sess
 ## AI Evaluation Procedures
 
 Sessions 1, 7, and 11 connect versioned runtime records, preserved responses, benchmark assumptions, and service outcomes. Session 11's fixed-response comparison uses four synthetic tasks with three repetitions per configuration. The [source guide](../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) and [optional exercise](../07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md) provide the protocol and complete calculation.
+
+## Calibration and Study Comparability
+
+Session 9 includes conditional p-value calibration; Session 14 compares electricity-study targets and public claims. The [source guides](../01_Resources/41_Statistical_Claims_and_Decisions/README.md#belief-calibration-and-comparability-across-studies) and M6 §§6.32.1 and 6.33.4 provide assumptions and complete calculations. Each session retains 45 slides and 170 minutes.

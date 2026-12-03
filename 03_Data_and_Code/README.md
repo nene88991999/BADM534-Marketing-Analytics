@@ -233,3 +233,7 @@ The [historical tobacco case](Tobacco_Advertising/README.md) keeps 36 original a
 ## AI Evaluation Procedures
 
 The [inference-efficiency examples](Inference_Efficiency/README.md#fixed-responses-and-evaluation-rules) include a fixed-response protocol with four authored requests, repeated answers, alternative rubrics, and separate action receipts. Three standard-library programs and sixteen checks cover computational accounting and service outcomes. No upstream model or benchmark runs.
+
+## Calibration and Study Comparability
+
+The [conditional calibration and study-transformation programs](Statistical_Inference/README.md#conditional-belief-bounds-and-study-comparability) add two standard-library examples with complete M6 listings. They compute hypothetical belief ceilings, source-table transformations, and explicitly imposed household comparisons.

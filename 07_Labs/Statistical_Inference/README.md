@@ -104,3 +104,16 @@ A household is deciding whether public reassurance about data centers and electr
 5. Defend a meaningful price margin from a household's perspective. Identify the consumption, fixed-charge, income, distributional, and horizon information needed to translate a utility-average price effect into a burden.
 6. Select one full-design method from the reading guide. Specify its missing inputs and explain how canceled-project exposure could affect the target or donor comparison. Do not substitute an assumed SE multiplier for those inputs.
 7. State a definite judgment about the categorical HBS reassurance and support it with the reported estimate and unresolved margins. Separately identify the paper's unsupported affordability interpretation, residual attribution, and significance convention. Defend a correction through a normative premise about reasons owed to residents. Distinguish this demonstrated communication failure from an allegation about intention or a realized household loss.
+
+## Calibrate Evidence and Compare Electricity Studies
+
+This practice is optional and ungraded. Read M6 §§6.32.1 and 6.33.4 and the [primary-source comparison](../../01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md).
+
+1. Run `pvalue_calibration.py`. For p=0.05, compare priors 0.20, 0.50, and 0.90. Explain the difference between a posterior ceiling, an actual posterior, and a maximum increase over the prior. State the uniform-null and predictive-hazard restrictions.
+2. Reconstruct the bound using prior odds and the density-ratio ceiling. Explain why a probability of a nonzero effect leaves direction and profitability unresolved. Identify the event needed for the decision rule in §6.44.3.
+3. For each electricity study, record the intervention, unit, period, outcome, comparison group, controls, and identifying assumptions. Explain what a common target would require before pooling their estimates. Separate a genuine disagreement from a change in estimand.
+4. Run `electricity_study_scaling.py`. Check the IHS doubling calculation directly from predicted levels at a stated positive baseline. Compare it with the wording in the EPRI brief. Explain the large-capacity approximation and preserve the paper's negative coefficient and reported interval.
+5. Reconstruct the hypothetical USD 2 monthly margin at 500, 1,000, and 1,500 kWh. State which margins the fixed normal upper bound excludes under uniform pass-through. Defend or revise the monetary threshold using the household's circumstances. Explain why these calculations do not estimate actual household incidence.
+6. Write a public claim preserving target, uncertainty, and the relevant burden. Explain why a 4% share of historical price growth supplies neither a household-loss criterion nor a decomposition of the remaining growth. Identify evidence that would warrant changing the claim.
+
+An acceptable analysis preserves distinct estimands, labels imposed inputs, checks transformations, and connects a justified threshold to the proposed decision. It assigns no posterior probability to a published electricity coefficient without a defensible probability model.

@@ -179,3 +179,7 @@ Session 2 examines which relationship a record linkage supports. Session 14 uses
 ## AI Benchmark and Evaluation Comparison
 
 Session 1 records runtime and batch conditions with the model and scorer. Session 7 uses preserved outputs to separate generator and judge comparisons. Session 11 uses slide 34 for measured steps and assumed acceptance, and slide 45 for task coverage and fixed-response grading. These examples occupy existing application and closing-discussion time. Each session retains 45 slides, 170 minutes, and the current midpoint allocation. The [extended exercise](../07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md) is optional and ungraded.
+
+## Calibration and Study Comparability
+
+Session 9 uses slide 12 for a conditional p-value calibration, retaining the test-portfolio denominator in presenter notes and the linked module. Session 14 uses slide 30 for three electricity-study targets and adds the comparison to slide 10’s synthesis discussion. These changes use the existing evidence and interpretation blocks; activities, breaks, and the 170-minute total remain unchanged.

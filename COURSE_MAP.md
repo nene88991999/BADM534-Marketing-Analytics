@@ -140,3 +140,7 @@ The [induction comparison](06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#
 [Relations and unity](01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md) connects entity linkage in M2 §2.33.3, recovery evidence in M6 §6.43, and argument assessment in M9 §§9.60.4–9.60.6. Session 14 applies these distinctions to [marketing meta-analysis](01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/META_ANALYSIS.md): comparability, statistical heterogeneity, and generalization to a managerial decision.
 
 The [AI benchmark and evaluation guide](01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) connects M7 §§7.31.4 and 7.32.3–7.32.5 with runtime records in M1, grader comparisons in M5, service outcomes in M8, and evidence comparability in M9. [Optional practice](07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md) preserves raw responses and distinguishes task coverage, repetition, format validity, and completed actions.
+
+## Calibration and Study Comparability
+
+M6 §§6.32.1 and 6.33.4 connect [belief calibration and study comparability](01_Resources/41_Statistical_Claims_and_Decisions/README.md#belief-calibration-and-comparability-across-studies) to Sessions 9 and 14, M8 §8.31.2, M9 §9.60.6, and [optional practice](07_Labs/Statistical_Inference/README.md#calibrate-evidence-and-compare-electricity-studies).

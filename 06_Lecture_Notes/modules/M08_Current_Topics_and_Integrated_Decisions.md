@@ -1312,6 +1312,12 @@ A defensible replacement for the subgroup claim would state that the estimate is
 
 The [communication exercise](../../07_Labs/Statistical_Inference/README.md#evaluate-public-reassurance-and-household-agency) asks students to identify the error, defend a correction, and explain the corresponding obligation to affected residents. Coverage that preserves the distinction between nonrejection and absence supplies a useful comparison [(Zhao, 2026)](https://www.theenergymag.com/news/market-news/data-center-add-little-home-power-cost-study). The appropriate response to unresolved costs is a supported statement of uncertainty and a justified decision about further inquiry. A categorical assurance must earn its certainty.
 
+### 8.31.2 Comparing Public Claims Across Studies
+
+\noindent A public statement about electricity costs needs a stated population, intervention, period, and burden. The [study comparison](../../01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md) distinguishes first entry, cumulative additions, and instrument-driven transformed capacity. Opposite signs across those designs do not establish a contradiction. Their different targets and identifying restrictions need assessment before a combined conclusion is warranted.
+
+For reassurance about households, retain the price estimate and uncertainty, specify the consumption and tariff assumptions, and defend the loss margin. M6 §6.33.4 translates a utility-average price effect into a hypothetical monthly bill and checks a published doubling interpretation against its functional form. A small share of historical price growth does not establish a small household burden. The residual share also supplies no causal allocation among named explanations. Public communication should preserve these distinctions and identify which new evidence would change the conclusion.
+
 ## 8.32 Pricing Evidence, Customer Reasons, and Competition
 
 \noindent A pricing model can reveal a profitable policy while leaving its justification unresolved. M9 §§9.34–9.36 separate rich customer features, assumptions about demand between tested prices, and the reasons of people who bear a price increase. The synthetic examples show how identical tested demand can support opposite aggregate welfare conclusions and how a majority of beneficiaries can coexist with a substantial minority burden. A profitable discount-only alternative makes the comparison between principles concrete.

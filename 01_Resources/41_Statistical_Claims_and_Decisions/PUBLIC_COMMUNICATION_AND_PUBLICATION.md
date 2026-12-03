@@ -47,3 +47,7 @@ Compare the contribution of the evidence with the claims proposed for release. A
 [Mill's discussion of free inquiry in *On Liberty*, chapter II](https://dhspriory.org/kenny/PhilTexts/Mill/Liberty2.html) gives reasons to preserve criticism and contestable evidence. [Registered Reports](https://www.cos.io/initiatives/registered-reports) illustrate an institutional separation of design assessment from the direction of results. Neither requires publication of an unsupported interpretation. The practical question is which version, evidence, and review conditions justify release.
 
 For the electricity case, students should state the defect precisely, demonstrate it using the paper's own numbers where possible, and explain why the proposed remedy addresses it. The argument evaluates evidence and public claims. It does not infer misconduct or intent from a methodological criticism.
+
+## Comparability and the Burden Being Claimed
+
+Use the [three-study comparison](STUDY_COMPARISON.md) to assess an electricity-cost statement against its target and identifying conditions. First entry, added capacity, and an IV coefficient conditional on residential demand answer distinct questions. M6 §6.33.4 supplies original calculations for functional-form transformations and hypothetical monthly bills. A historical-growth share supplies no household-loss threshold. A public statement should preserve both uncertainty and the conditions connecting the measured average to the people being reassured.

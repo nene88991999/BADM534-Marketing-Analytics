@@ -175,5 +175,92 @@
     ],
     "course_use": "Third reading for comparison of headline, body, and qualifications.",
     "local_copy": null
+  },
+  {
+    "id": "miller_weak_significance",
+    "title": "Weak significance is significantly weaker than you think",
+    "authors": [
+      "Alex P. Miller"
+    ],
+    "year": 2026,
+    "url": "https://alexmiller.phd/posts/weak-significance/",
+    "modules": [
+      "M6"
+    ],
+    "checked": "2026-12-03",
+    "reading_scope": "Post read; teaching motivation; primary calibration verified separately.",
+    "local_copy": null
+  },
+  {
+    "id": "sellke_bayarri_berger_calibration",
+    "title": "Calibration of p Values for Testing Precise Null Hypotheses",
+    "authors": [
+      "Thomas Sellke",
+      "M. J. Bayarri",
+      "James O. Berger"
+    ],
+    "year": 2001,
+    "url": "https://www2.stat.duke.edu/courses/Spring09/sta122/Labs/Lab6.pdf",
+    "modules": [
+      "M6"
+    ],
+    "checked": "2026-12-03",
+    "reading_scope": "Introduction, calibration, and section 3.1.3 read; printed p. 69 derivation verified.",
+    "local_copy": null
+  },
+  {
+    "id": "held_ott_bayes_factors",
+    "title": "On p-Values and Bayes Factors",
+    "authors": [
+      "Leonhard Held",
+      "Manuela Ott"
+    ],
+    "year": 2018,
+    "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-statistics-031017-100307",
+    "modules": [
+      "M6"
+    ],
+    "checked": "2026-12-03",
+    "reading_scope": "Abstract and metadata only; full text not retrieved.",
+    "local_copy": null
+  },
+  {
+    "id": "meeks_pless_qi_wang_grid",
+    "title": "Who Pays for Growth? Evidence from Data Centers and the Grid",
+    "authors": [
+      "Robyn Meeks",
+      "Jacquelyn Pless",
+      "Zhiyuan Qi",
+      "Zhenxuan Wang"
+    ],
+    "year": 2026,
+    "url": "https://ceepr.mit.edu/wp-content/uploads/2026/06/MIT-CEEPR-WP-2026-13.pdf",
+    "modules": [
+      "M6",
+      "M8",
+      "M9"
+    ],
+    "checked": "2026-12-03",
+    "reading_scope": "June 19 working paper; selected design/results passages and Tables 2–3 reviewed; no replication.",
+    "local_copy": null
+  },
+  {
+    "id": "watten_bistline_blanford_grid",
+    "title": "Have Data Centers Raised Your Electric Bill? Causal Evidence from the United States",
+    "authors": [
+      "Asa Watten",
+      "John Bistline",
+      "Geoffrey Blanford"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2606.19777v1",
+    "modules": [
+      "M6",
+      "M8",
+      "M9"
+    ],
+    "checked": "2026-12-03",
+    "reading_scope": "June 18 v1; pages 14–21 and linked four-page EPRI brief reviewed; no replication.",
+    "local_copy": null
   }
 ]

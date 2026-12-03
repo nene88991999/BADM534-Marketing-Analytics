@@ -1,0 +1,25 @@
+{
+  "data_status": "Hypothetical p-values and priors; no fitted experiment",
+  "p_values": [
+    0.1,
+    0.05,
+    0.03,
+    0.01,
+    0.001
+  ],
+  "prior_nonzero_probabilities": [
+    0.2,
+    0.5,
+    0.9
+  ],
+  "null": "Effect exactly zero",
+  "alternative": "Effect nonzero",
+  "conditioning": "Observed p-value, not unrestricted full-data evidence",
+  "requirements": [
+    "Continuous P is uniform under the null",
+    "Y=-log(P) has a nonincreasing hazard under the predictive alternative",
+    "Model and prior are specified before observing the result"
+  ],
+  "interpretation": "Upper bounds, not posterior estimates or harm bounds",
+  "reference": "Sellke, Bayarri, and Berger (2001), section 3.1.3"
+}
