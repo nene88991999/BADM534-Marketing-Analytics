@@ -49,3 +49,7 @@ Table 4, printed/PDF page 26 of the existing reading copy, was extracted and vis
 ## December 3, 2026 Additions
 
 The [calibration record](PVALUE_CALIBRATION.md#source-and-reproduction-record) identifies the Miller post, the primary SBB derivation, and the limited Held–Ott reading scope. The [study comparison](STUDY_COMPARISON.md#reading-scope-and-rights) records the selected MIT working-paper passages, EPRI brief and working-paper pages, and the source-table interpretation. Additional source PDFs remain local and excluded from publication. Their URLs, versions, and hashes are in `manifest.json`; no upstream code or empirical panel was executed.
+
+## Conditional Sign and Magnitude Errors
+
+(Gelman and Carlin, 2014), *Beyond Power Calculations: Assessing Type S (Sign) and Type M (Magnitude) Errors*, *Perspectives on Psychological Science*, 9(6), 641–651. DOI: [10.1177/1745691614551642](https://doi.org/10.1177/1745691614551642). The [author manuscript](https://sites.stat.columbia.edu/gelman/research/published/retropower20.pdf) and publisher definitions were inspected on December 3, 2026. Reading scope: introductory design discussion and definitions of conditional sign and magnitude errors; no claim of a complete proof review. The source motivates original fixed-normal calculations in [the deeper assessment](DEEPER_POWER_ASSESSMENT.md). Its PDF has not been republished. Source availability does not establish redistribution rights.

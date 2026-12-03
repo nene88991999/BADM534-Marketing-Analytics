@@ -237,3 +237,7 @@ The [inference-efficiency examples](Inference_Efficiency/README.md#fixed-respons
 ## Calibration and Study Comparability
 
 The [conditional calibration and study-transformation programs](Statistical_Inference/README.md#conditional-belief-bounds-and-study-comparability) add two standard-library examples with complete M6 listings. They compute hypothetical belief ceilings, source-table transformations, and explicitly imposed household comparisons.
+
+## Data-Center Power and Interpretation
+
+The [data-center power analysis](Data_Center_Power/README.md) reconstructs 50 published coefficient–SE pairs and 83 donor diagnostics. Thirteen numerical tables, four figures, and 16 independent checks support the [detailed assessment](../01_Resources/41_Statistical_Claims_and_Decisions/DEEPER_POWER_ASSESSMENT.md). Calculations distinguish detection, harm exclusion, equivalence, subgroup contrasts, donor concentration, and conditional sensitivity to precision and bias. Exact synthetic examples verify the identification restrictions imposed by post-entry fixed effects. No underlying utility-panel replication is claimed.

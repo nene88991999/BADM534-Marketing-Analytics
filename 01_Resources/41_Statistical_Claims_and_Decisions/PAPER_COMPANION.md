@@ -25,3 +25,7 @@ These results motivate scrutiny of the effects that remain plausible, the claims
 - Tables B.5–B.7, PDF pp. 40–42: pre-treatment fit and donor concentration. Pre-treatment fit supports a diagnostic; post-treatment validity requires additional conditions.
 
 This companion is a selective guide and original assessment, not a full text conversion. Mathematical model derivations, all reference entries, facility maps, and detailed utility rows remain in the PDF. Course figures and programs reproduce selected implications of reported entries, not the original figures or underlying utility estimates.
+
+## Detailed Power and Identification Assessment
+
+The [extended assessment](DEEPER_POWER_ASSESSMENT.md) provides table-level uncertainty, detection and harm-exclusion power, direct-contrast sensitivity, donor concentration bounds, and an algebraic assessment of the post-entry fixed-effects design. [Complete code and numerical companions](../../03_Data_and_Code/Data_Center_Power/README.md) preserve source locations and separate published estimates from hypothetical scenarios.

@@ -582,7 +582,11 @@
     "01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md",
     "07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md",
     "01_Resources/41_Statistical_Claims_and_Decisions/PVALUE_CALIBRATION.md",
-    "01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md"
+    "01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md",
+    "01_Resources/41_Statistical_Claims_and_Decisions/DEEPER_POWER_ASSESSMENT.md",
+    "03_Data_and_Code/Data_Center_Power/README.md",
+    "03_Data_and_Code/Data_Center_Power/VERIFICATION.md",
+    "03_Data_and_Code/Data_Center_Power/DATA_DICTIONARY.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -1684,6 +1688,21 @@
         "03_Data_and_Code/Statistical_Inference/electricity_study_scaling.py"
       ],
       "data_status": "Hypothetical priors and consumption; reported source-table transformations; no empirical re-estimation."
+    },
+    "deeper_power_assessment": {
+      "updated_on": "2026-12-03",
+      "report": "01_Resources/41_Statistical_Claims_and_Decisions/DEEPER_POWER_ASSESSMENT.md",
+      "pdf": "01_Resources/41_Statistical_Claims_and_Decisions/DEEPER_POWER_ASSESSMENT.pdf",
+      "examples": "03_Data_and_Code/Data_Center_Power/README.md",
+      "verification": "03_Data_and_Code/Data_Center_Power/VERIFICATION.md",
+      "manifest": "03_Data_and_Code/Data_Center_Power/manifest.json",
+      "reported_estimates": 50,
+      "utility_donor_rows": 83,
+      "numerical_tables": 13,
+      "figures": 4,
+      "independent_checks_passed": 16,
+      "empirical_replication": false,
+      "scope": "Reported-table design sensitivity and exact synthetic identification examples; no underlying utility panel or full covariance matrix."
     }
   },
   "logic_and_inverse_power": {

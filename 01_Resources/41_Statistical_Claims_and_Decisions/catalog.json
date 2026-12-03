@@ -262,5 +262,24 @@
     "checked": "2026-12-03",
     "reading_scope": "June 18 v1; pages 14–21 and linked four-page EPRI brief reviewed; no replication.",
     "local_copy": null
+  },
+  {
+    "id": "gelman_carlin_type_s_m",
+    "authors": [
+      "Andrew Gelman",
+      "John Carlin"
+    ],
+    "year": 2014,
+    "title": "Beyond Power Calculations: Assessing Type S (Sign) and Type M (Magnitude) Errors",
+    "url": "https://doi.org/10.1177/1745691614551642",
+    "accessible_version": "https://sites.stat.columbia.edu/gelman/research/published/retropower20.pdf",
+    "modules": [
+      "M6",
+      "M9"
+    ],
+    "checked": "2026-12-03",
+    "inspection_scope": "Introductory design discussion and conditional sign/magnitude definitions",
+    "local_copy": null,
+    "course_use": "Original fixed-normal design scenarios; no estimate of actual selection bias or author intent."
   }
 ]

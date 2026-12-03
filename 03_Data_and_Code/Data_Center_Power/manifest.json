@@ -1,0 +1,189 @@
+{
+  "checked_on": "2026-12-03",
+  "source_pdf": {
+    "path": "01_Resources/41_Statistical_Claims_and_Decisions/RanaKapsNetessine_WorkingPaper2026.pdf",
+    "sha256": "8893d5ca22d089763beb120b3bdee40d120ae94beea21e0aff7c9d1e237b9e53",
+    "pages": 42,
+    "unchanged": true
+  },
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.0"
+  },
+  "input_estimate_pairs": 50,
+  "input_donor_rows": 83,
+  "csv_outputs": 13,
+  "figures": 4,
+  "report_pages": 18,
+  "independent_checks_passed": 16,
+  "full_utility_panel_replication": false,
+  "rendered_pages_inspected": 18,
+  "simulation_seeds": [
+    20261203,
+    56
+  ],
+  "files": [
+    {
+      "path": "01_Resources/41_Statistical_Claims_and_Decisions/DEEPER_POWER_ASSESSMENT.md",
+      "bytes": 53127,
+      "sha256": "09e6d0d2675de10ab784d6459b028918abf7d6c0915335efa574fb47fc317182"
+    },
+    {
+      "path": "01_Resources/41_Statistical_Claims_and_Decisions/DEEPER_POWER_ASSESSMENT.pdf",
+      "bytes": 173292,
+      "sha256": "780a383d21930e75395e88a27823211e47d91816386f755b71963054b4cf304c"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/DATA_DICTIONARY.md",
+      "bytes": 5484,
+      "sha256": "53d1e7d91d70c197d34a45230f4cc561fd61a31ab3a55e200e9303af337ef6bc"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/README.md",
+      "bytes": 4836,
+      "sha256": "5189a72c94586e04944fdaa5ea914c0cba696f8d654a8da8a44f32461240befb"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/VERIFICATION.md",
+      "bytes": 4384,
+      "sha256": "247ffa68951072cdc155639a9a7ef59d302ec74a4c68ce5c358debe6aa974cc5"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/analyze.py",
+      "bytes": 20111,
+      "sha256": "26d74603e5f999d93bc4a1f01c76e1f0eaaf272b071b00c9680b51c00a702f5a"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/build_report.py",
+      "bytes": 3833,
+      "sha256": "05abb006b0da38ab111f71081755750ccdf6d2431474b8e134cf9f2c455fedb8"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/donor_diagnostics.csv",
+      "bytes": 5361,
+      "sha256": "b56ec3c7e421225dbb2d64163540e029d4d4b7e924dbc46c051bb4f00e076beb"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/reported_estimates.csv",
+      "bytes": 4432,
+      "sha256": "def71ec981e3e51a2c23159296c349fa1f57745047d7d178c7a00dcad110c750"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/bias_sensitivity.csv",
+      "bytes": 652,
+      "sha256": "bec1cdd308e2fb37e8df570a3af8ee3b20dad2407ee5617a4186ee454032cfa8"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/common_exposure_scenarios.csv",
+      "bytes": 719,
+      "sha256": "bbca0c5b69c11f32d2bf53e58c187082db0256d8fd2ab6e3cba065a0000c9226"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/contrast_covariance.pdf",
+      "bytes": 17893,
+      "sha256": "5e31ab3a9546c6e9d1ba66c2c5e9e0bad22530435aee2ec021e8d3c581cc4145"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/contrast_covariance.png",
+      "bytes": 100115,
+      "sha256": "1c3c43b83b3ff97687a44835560346265e559cd5141dfa48d4e1945b49947cc2"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/contrast_sensitivity.csv",
+      "bytes": 2961,
+      "sha256": "f3aaad4ed3597e0fd06cc60813d40f235bcd545981a31a3aa77829513ecd9ce8"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/detection_and_reassurance.pdf",
+      "bytes": 19122,
+      "sha256": "d96120ebbfb57b1547afc22a6e51a9fcf93d050233a0c84deb3e54fa5874614a"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/detection_and_reassurance.png",
+      "bytes": 115072,
+      "sha256": "1275f5c946d226755668e9dbfe2c9b28f40e9316d0b300e30e4d2ef3b30ccb8b"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/detection_power.csv",
+      "bytes": 339,
+      "sha256": "463402af4266ba16ad5a8e5a6b7c7bde9ef156a2ad40b2b63ee1f17fb99b1685"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/developer_contrast_reconstruction.csv",
+      "bytes": 379,
+      "sha256": "5c5e75e58c1fc1a0566b07db48c46ebe90d613e20d755a38e4ed9cf9e8d0b16b"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/donor_bounds.csv",
+      "bytes": 10689,
+      "sha256": "dbfab168a0100211dbff349cdc491c1bea947f0861cb661e8bbf9445a67fc236"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/donor_concentration.pdf",
+      "bytes": 14281,
+      "sha256": "143e05cd7a19266c86e6601455e88f5c9f3a1f371d2ac61085c480e36494da46"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/donor_concentration.png",
+      "bytes": 53183,
+      "sha256": "0db8b1298149d34f92097c05577ccff01de8dffc8a3e11f5f4a7198409e0914d"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/harm_exclusion.csv",
+      "bytes": 2216,
+      "sha256": "3bcedda755e0a92e6f180c0087c4b1c841559e69a577f345e1d4a3300fb15750"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/multiplicity_sensitivity.csv",
+      "bytes": 1261,
+      "sha256": "c17adc9042851fb19ed41c587692243e9012e0fb78f439da6a3a46d7117dd98f"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/precision.csv",
+      "bytes": 14302,
+      "sha256": "55bbe2988570643faad01a83e268ce84b488c6479368264ffd8ad6ba99f21fa4"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/ratio_precision.pdf",
+      "bytes": 17047,
+      "sha256": "f82f8f5d217c732e1e97a7482d13b1bb3c4836b8cc5c8376fe4e67656d0eaa60"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/ratio_precision.png",
+      "bytes": 79874,
+      "sha256": "69cd8138377439fb87b4217db0f288a3649e8688a12b671988394e88150b6d43"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/rounding_sensitivity.csv",
+      "bytes": 249,
+      "sha256": "0f4ce70968c0a2438cbe6713e741a68cbff8a0bf77920454942fa35ebf6b839b"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/sales_scenarios.csv",
+      "bytes": 409,
+      "sha256": "50d1ca2dc1120b4111115305f72e5b12c74d889fec0f0d636839e6fefd8329e4"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/se_sensitivity.csv",
+      "bytes": 564,
+      "sha256": "71b04bb35dc10e6014499cefe2d63429dd4551a18d0b25b2f0160a1c3d81ff19"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/selection.csv",
+      "bytes": 954,
+      "sha256": "477463448f28cdea341367d3f1e0b28e14eae3244bffac07835b7adb0f258f3d"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/results/summary.json",
+      "bytes": 1882,
+      "sha256": "d5ac9fe570acae8aa344b63b9cabdb0c03a290aadd8bb083f1294ce406315c50"
+    },
+    {
+      "path": "03_Data_and_Code/Data_Center_Power/test_analysis.py",
+      "bytes": 8100,
+      "sha256": "0abcbd0ef024b75bfa5f00fce12650ae683c36fae9dc668a48c1e8fb7b64210d"
+    }
+  ]
+}

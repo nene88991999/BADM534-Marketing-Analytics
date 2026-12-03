@@ -48,5 +48,15 @@
         "sha256": "447008bb03ac95da096c5d9c4d1ec23d6983b332f570a184e740f24d0c448b2b"
       }
     ]
+  },
+  "deeper_power_2026_12_03": {
+    "report": "DEEPER_POWER_ASSESSMENT.md",
+    "pdf": "DEEPER_POWER_ASSESSMENT.pdf",
+    "program": "../../03_Data_and_Code/Data_Center_Power/analyze.py",
+    "source_original_changed": false,
+    "empirical_replication": false,
+    "reported_estimates": 50,
+    "donor_diagnostics": 83,
+    "independent_checks": 16
   }
 }

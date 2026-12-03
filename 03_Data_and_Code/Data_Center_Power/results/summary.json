@@ -1,0 +1,51 @@
+{
+  "reference": {
+    "exposure_pp": 6.701940035273369,
+    "estimate_dollars_per_mwh": 1.7492063492063492,
+    "se": 1.0589065255731922,
+    "ci95_low": -0.32621230391154965,
+    "ci95_high": 3.824625002324248,
+    "upper95": 3.490952588397997,
+    "t40_upper95": 3.5322471753205043,
+    "mde80": 2.9666132361958115,
+    "mde90": 3.4324613722726394,
+    "growth_denominator": 43.25999999999999,
+    "growth_share_estimate": 0.04043472836815418,
+    "growth_share_upper95": 0.08069700851590379
+  },
+  "donors": {
+    "residential": {
+      "utilities": 41,
+      "largest_weight_above_half": 7,
+      "largest_weight_at_least_half": 7,
+      "max_largest_weight": 0.666,
+      "median_effective_donors_lower": 2.9968293545428932,
+      "median_effective_donors_upper": 4.841180241013317,
+      "pre_rmspe_max": 14.41
+    },
+    "industrial": {
+      "utilities": 42,
+      "largest_weight_above_half": 8,
+      "largest_weight_at_least_half": 9,
+      "max_largest_weight": 0.786,
+      "median_effective_donors_lower": 2.90322446231486,
+      "median_effective_donors_upper": 4.605296614843007,
+      "pre_rmspe_max": 16.229
+    }
+  },
+  "synthetic_fixed_effects": {
+    "synthetic_utilities": 4,
+    "synthetic_quarters_per_utility": 12,
+    "slope_original": 0.4999999999999887,
+    "slope_changed_entry_effects": 0.5000000000000101,
+    "max_residual_initial_stock": 5.329070518200751e-15,
+    "max_residual_difference_stock_vs_additions": 4.218847493575595e-15,
+    "single_entry_all_utilities_residual_norm": 1.9861514454267637e-14,
+    "level_effect_weights_sum": 0.9999999999999968,
+    "negative_level_effect_weight_count": 23,
+    "negative_level_effect_weight_sum": -1.6532507739938087,
+    "constructed_effects_zero_or_one_slope": -1.6532507739938087
+  },
+  "transcribed_estimates": 50,
+  "recent_vs_full_correlation_for_5pct_positive_difference": 0.9491900705428874
+}
