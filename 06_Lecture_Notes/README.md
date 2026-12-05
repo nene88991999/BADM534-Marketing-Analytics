@@ -105,3 +105,5 @@ The [DeepInfer guide](../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) s
 ## Calibration and Study Comparability
 
 M6 §§6.32.1 and 6.33.4 add [conditional p-value calibration](../01_Resources/41_Statistical_Claims_and_Decisions/PVALUE_CALIBRATION.md) and [electricity-study comparability](../01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md), with complete Python and household-threshold calculations. M8 §8.31.2 and M9 §9.60.6 connect the comparisons to public claims and evidence synthesis.
+
+M1 §1.1.1, M2 §2.1, M5 §5.28.1, M6 §§6.1.1 and 6.59, and M9 §9.90 extend the critique to methodological authority. The arguments examine conceptual premises, interpretive inquiry, access-driven research agendas, prosecutorial persuasion, explanatory unity, and the personal burdens of evidentiary rules. The [optional exercise](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) requires a source passage, its strongest defense, a feasible alternative, and conditions for revision.

@@ -34,3 +34,7 @@ See [M6 §6.58](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experime
 ## Verification
 
 Execution and exact-count checks passed on December 5, 2026. An additional enumeration of every feasible binary joint table with these margins confirmed that the harm share ranges from 0 to .20 in increments of .01 for populations of 100. Enumeration of the eight binary screen patterns confirmed the intersection bounds at marginal passing shares of two thirds. These calculations establish the logical examples; they do not measure textbook effects or household electricity impacts.
+
+## Philosophical Interpretation
+
+M9 §9.90.5 connects these constructions to the authority claimed for causal results. The common-witness example establishes a logical gap; the joint-outcome example establishes non-identification under the specified information. Neither calculation measures the prevalence or social effects of a research practice. The [argument exercise](../../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) asks which further premises support a unified explanation or a justified action.

@@ -91,3 +91,7 @@ Session 9 includes conditional p-value calibration; Session 14 compares electric
 ## Causal Evidence and the Scope of Inquiry
 
 Sessions 10 and 14 connect causal findings to empirical priorities, joint outcomes, and justification. Session 10 closes with two synthetic populations whose identical average effect conceals different shares harmed. Session 14 connects evidence synthesis to a common witness and offers the Mixtape critique within its existing midpoint activity. The [chapter review](../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md) and [exact code](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md) preserve sources and calculations. Both meetings retain 45 slides and 170 minutes.
+
+## Causal Methods and Intellectual Authority
+
+Sessions 1, 2, 7, 9, 10, and 14 integrate the critique in M9 §9.90. The projected comparisons address who selects a question, what records represent, the independent value of interpretation, causal purposes, access-driven agendas, rival explanations, and the limits of technical authority. Session 14 offers the [source-based argument exercise](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) within the existing 25-minute activity. Presenter notes preserve the source's strongest defenses and distinguish source claims from course applications.

@@ -456,9 +456,9 @@ Source: M1, Section 1.21, Marketing Analytics Lecture Notes. ../06_Lecture_Notes
 
 - Cowles adopted “Science is Measurement” in 1932 and “Theory and Measurement” in 1952.
 - Managerial questions acquired disciplinary prominence; societal inquiry continued.
-- Identify whose decision and whose interests organize the analysis.
+- Technical authority does not justify who selects the questions.
 
-Historical records support a shift in institutional emphasis without establishing that theory or ethics disappeared. The Cowles history includes concern with structure, identification, and policy. The managerial turn in marketing gave firms a central perspective while specialized venues continued societal research. A revenue effect and an ethical justification require different premises (Christ, 1952; Wilkie and Moore, 2012). Ask what the customer can reasonably contest even if the estimate is accurate.
+Historical records support a shift in institutional emphasis without establishing that theory or ethics disappeared. The Cowles history includes concern with structure, identification, and policy. The managerial turn in marketing gave firms a central perspective while specialized venues continued societal research. A revenue effect and an ethical justification require different premises (Christ, 1952; Wilkie and Moore, 2012). Ask what the customer can reasonably contest even if the estimate is accurate. A method earns authority over the comparison its premises support. The authority to decide which problems deserve attention requires a further argument about purposes, interests, and alternatives. M1 §1.1.1 and M9 §9.90 develop this criticism of causal curricula.
 
 Source: ../01_Resources/46_Measurement_and_Disciplinary_History/README.md
 
@@ -466,9 +466,9 @@ Source: ../01_Resources/46_Measurement_and_Disciplinary_History/README.md
 
 - Define the person, burden, or institution invoked by the conclusion.
 - Explain how the recorded variable represents that object.
-- Justify the broader interpretation and proposed action separately.
+- Correct estimation leaves the choice of object open to criticism.
 
-A recorded subscription can be measured perfectly while voluntary continuation remains unresolved. The fallacy of misplaced concreteness identifies the substitution of an abstraction for the concrete reality it represents (Whitehead, 1925). A narrow forecasting result can be useful. Ontological laziness occurs when its technical success is used to avoid examining the additional relations required by a wider claim. Ask the AI assistant for a consequential mismatch, evidence for it, the strongest reply, and a revised conclusion; verify every premise. M1 §1.24 and M9 §§9.66–9.69.
+A recorded subscription can be measured perfectly while voluntary continuation remains unresolved. The fallacy of misplaced concreteness identifies the substitution of an abstraction for the concrete reality it represents (Whitehead, 1925). A narrow forecasting result can be useful. Ontological laziness occurs when its technical success is used to avoid examining the additional relations required by a wider claim. Ask the AI assistant for a consequential mismatch, evidence for it, the strongest reply, and a revised conclusion; verify every premise. M1 §1.24 and M9 §§9.66–9.69. Identification can be correct for a recorded account while the interpretation as voluntary continuation remains mistaken. The selection of the outcome is a conceptual and institutional decision before it is an estimation problem. Distinguish an accurate narrow result from the broader authority claimed for it. M9 §9.90.1.
 
 Source: ../01_Resources/48_Statistical_Virtues_and_Ontology/README.md
 

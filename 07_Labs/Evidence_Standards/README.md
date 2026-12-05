@@ -140,3 +140,7 @@ python3 03_Data_and_Code/Heterogeneity_and_Consumer_Protection/harm_elasticity.p
 ## Opening an Investigation
 
 Use M9 §9.86.5 and the utility documents in M5 §5.27 to design an inquiry into a canceled data-center project's possible residential cost recovery. Identify the relevant project, tariff, decision dates, requested and approved charges, affected households, and alternative explanations. Preserve contrary cases and inaccessible records. Specify separately the evidence that warrants opening the inquiry, the evidence needed for causal attribution, and the reasons for any proposed interim response. Explain whose account would otherwise be absent from the record and what could change your conclusion.
+
+## The Authority to Set the Standard
+
+Read M9 §9.90.6 and use [Causal Methods and Intellectual Authority](../Philosophical_Arguments/CAUSAL_AUTHORITY.md). Identify the additional argument needed to turn a criterion for causal attribution into a rule governing investigation. Compare the strongest personal objections to waiting with objections to a feasible inquiry or safeguard. Defend the standard in terms of its consequences and reasons, preserving the distinction between an allegation, an investigation, and a remedy.

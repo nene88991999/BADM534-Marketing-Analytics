@@ -72,7 +72,7 @@ Applied causal inference and econometric research designs.
 
 **Teaching Use:** Compare identification, power, and grounds for investigation through the [reading crosswalk](../55_Identification_and_Consumer_Protection/README.md), M6 §§6.52–6.55, and M9 §9.86.
 
-**Conditions and Adaptation:** The current author site presents The Remix; references to the earlier Mixtape edition should be checked against the selected chapter.
+**Conditions and Adaptation:** The current author site presents The Remix; references to the earlier Mixtape edition should be checked against the selected chapter. M9 §9.90 critically examines the authority of this curriculum over research priorities, interpretation, and action. The [argument exercise](../../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) preserves the strongest source defenses and permits reasoned rejection of the course critique.
 
 **Access and Reuse:** Public web resource; linked services may require an account or payment. Link to the source; redistribution rights not established.
 

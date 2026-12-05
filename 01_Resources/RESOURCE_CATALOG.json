@@ -1493,13 +1493,19 @@
       "owner": "Scott Cunningham",
       "priority": "Reference",
       "kind": "Open web book",
-      "modules": "M6",
+      "modules": [
+        "M1",
+        "M2",
+        "M5",
+        "M6",
+        "M9"
+      ],
       "focus": "Applied causal inference and econometric research designs.",
-      "teaching_use": "Use selected examples to discuss difference-in-differences and observational designs.",
-      "cautions": "The current author site presents The Remix; references to the earlier Mixtape edition should be checked against the selected chapter.",
+      "teaching_use": "Compare causal identification with the further arguments needed to justify research priorities, interpretation, explanation, and action. Use M9 §9.90, the source review in resource collection 55, and the optional causal-authority exercise.",
+      "cautions": "Distinguish the original Mixtape from the current Remix. Preserve institutional, sensitivity, falsification, and scope qualifications when criticizing methodological authority. Source review is chapter-level with selected close reading; no societal effect of the book is estimated.",
       "rights": "Link to the source; redistribution rights not established.",
       "access": "Public web resource; linked services may require an account or payment.",
-      "reviewed_on": "2026-10-23",
+      "reviewed_on": "2026-12-05",
       "local_files": [],
       "link_check": {
         "id": "E03",

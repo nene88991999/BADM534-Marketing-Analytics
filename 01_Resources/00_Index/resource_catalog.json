@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02",
+ "built": "2026-12-05",
  "folders": {
   "M1": "01_M1_Marketing_Analytics_and_Python",
   "M2": "02_M2_Customer_Data_and_Visualization",
@@ -12921,32 +12921,37 @@
    "notes": "Anthropic and Gemini offer comparable structured-output features (not separately verified here). Schema enforcement fixes formatting but not validity, so a human-labeled check is still needed."
   },
   {
-   "id": "mixtape-cunningham",
-   "folder": "06_M6_Causal_Inference_and_Experiments",
-   "category": "M6",
-   "section": "Foundations",
-   "subtopic": "Foundations (free book)",
-   "priority": "core",
-   "title": "Causal Inference: The Mixtape",
-   "authors": "Cunningham, S.",
-   "year": 2021,
-   "type": "book",
-   "venue": "Yale University Press (free online edition)",
-   "url": "https://mixtape.scunning.com/",
-   "access": "open",
-   "level": "intermediate",
-   "modules": [
-    "M6"
-   ],
-   "ai_angle": false,
-   "summary": "A widely used, readable textbook on DAGs, potential outcomes, matching, IV, RDD, DiD and synthetic control. The free web edition runs alongside the print book.",
-   "wiki_use": "Assign chapters as background reading per method, e.g. the DiD and synthetic control chapters before the pyfixest and pysyncon labs.",
-   "tools": [
-    "R",
-    "Stata"
-   ],
-   "verified_via": "fetch",
-   "notes": "The online edition says its code is in R and Stata, not Python. Its datasets reach Python through the causaldata package (see the-effect entry). The Yale UP publisher and 2021 date come from the print ISBN (9780300251685) in search results; the web page itself doesn't state them. Companion page: https://www.scunning.com/mixtape. The author also runs 'Scott's Mixtape Substack' (https://causalinf.substack.com/), which describes itself as covering how AI agents are changing empirical research. I couldn't confirm individual AI posts there."
+    "id": "mixtape-cunningham",
+    "folder": "06_M6_Causal_Inference_and_Experiments",
+    "category": "M6",
+    "section": "Foundations",
+    "subtopic": "Foundations (free book)",
+    "priority": "core",
+    "title": "Causal Inference: The Mixtape and The Remix",
+    "authors": "Cunningham, S.",
+    "year": 2021,
+    "type": "book",
+    "venue": "Yale University Press (2021 first edition); author website (The Remix)",
+    "url": "https://mixtape.scunning.com/",
+    "access": "open",
+    "level": "intermediate",
+    "modules": [
+      "M1",
+      "M2",
+      "M5",
+      "M6",
+      "M9"
+    ],
+    "ai_angle": false,
+    "summary": "The first edition and revised online book teach DAGs, potential outcomes, matching, IV, RDD, DiD, and synthetic control. The current author website presents The Remix; the first edition is archived separately.",
+    "wiki_use": "Use selected design chapters alongside the philosophical review in resource collection 55 and M9 §9.90. Examine the authority claimed over research questions, interpretation, and action; preserve the strongest source defenses.",
+    "tools": [
+      "R",
+      "Stata"
+    ],
+    "verified_via": "fetch",
+    "notes": "Distinguish the original edition at https://mixtape-1ed.netlify.app/ from The Remix at https://mixtape.scunning.com/. The chapter-level review and selected close readings are recorded in 55_Identification_and_Consumer_Protection/REVIEW_SCOPE.json. Public access does not establish permission to republish the source. Optional causal-authority practice is in 07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md.",
+    "reviewed_on": "2026-12-05"
   },
   {
    "id": "facure-causal-inference-in-python",

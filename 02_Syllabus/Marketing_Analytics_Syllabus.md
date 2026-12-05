@@ -15,7 +15,7 @@
 
 Marketing decisions require evidence about customer preferences, behavior, and responses to a firm's actions. The course applies measurement, visualization, regression, conjoint analysis, segmentation, lifetime value, text and network analysis, experiments, causal inference, prediction, and recommendation to product design, acquisition, retention, pricing, and budgets.
 
-Students use AI-assisted Python to specify questions, verify calculations, and interpret results. Marketing Dialectics applies Kantian, Confucian, and Scanlonian reasoning to agency, conflicts of interest, and regulation. Cases include subscription-fee salience, household electricity costs, pricing, and online engagement. Disciplinary history, the phenomena–noumena distinction, and Chicago price theory connect measurement to persons, obligations, and market justification. Students assess objectives, evidence, and the unequal consequences of false alarms and missed harm, distinguishing grounds for investigation from proof of causation.
+Students use AI-assisted Python to specify questions, verify calculations, and interpret results. Marketing Dialectics applies Kantian, Confucian, and Scanlonian reasoning to agency, conflicts of interest, and regulation. Cases include subscription-fee salience, household electricity costs, pricing, and online engagement. Disciplinary history, the phenomena–noumena distinction, and Chicago price theory connect measurement to persons, obligations, and market justification. Students examine the authority of causal methods, interpretive inquiry, and the unequal costs of uncertainty, distinguishing grounds for investigation from proof of causation.
 
 ## Learning Objectives
 
@@ -25,7 +25,7 @@ Students use AI-assisted Python to specify questions, verify calculations, and i
 - Apply marketing analytics methods; distinguish descriptive patterns, prediction, and causal effects; justify controls, populations, and observation windows.
 - Evaluate AI-assisted workflows through independent checks, statistical design, meaningful-effect bounds, and the costs of false positives and missed harm.
 - Justify recommendations using evidence, clear figures, customer consequences, and critical examination of ethical premises.
-- Reconstruct arguments; distinguish fit, identification, and valuation; justify investigation or protection under uncertainty; state reasons for revising a conclusion.
+- Critique methodological authority; distinguish fit, identification, interpretation, and justification; defend inquiry or protection under uncertainty; state reasons for revision.
 
 ## Class Format and Materials
 

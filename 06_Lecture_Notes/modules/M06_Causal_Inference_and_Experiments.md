@@ -16,6 +16,14 @@ The expectation refers to the stated population and outcome window. An average t
 
 A well-defined treatment includes the offer, timing, channel, and implementation. “Digital marketing” is too broad to identify a single comparison. The outcome should include economically relevant costs and have enough follow-up to capture returns or delayed purchases. If customers can affect one another, an individual's outcome may depend on other customers' assignments. The assignment unit and outcome definition must then account for these spillovers.
 
+### 6.1.1 Causal Inquiry and the Authority of a Method
+
+\noindent Causal inquiry can seek attribution, explanation, or knowledge of what would happen under a specified intervention. An average treatment effect addresses one part of that inquiry. Its identification can leave the mechanism, the distribution of individual burdens, and the consequences of a different implementation unresolved. Moving a result into another setting requires evidence about the conditions supporting that move (Cartwright, 2010, §§4–5, [article](https://doi.org/10.1007/s11098-009-9450-2)).
+
+A credible causal result is therefore an intellectual contribution whose significance depends on the question it answers. The choice of treatment, population, outcome, and comparison precedes estimation and requires substantive defense. A narrow standard of professional achievement can reward a feasible design while leaving an important institutional question unanswered. The detailed critique of *Causal Inference: The Mixtape* in §9.90 examines this problem while retaining its explicit qualifications and methodological contributions (Cunningham, 2021; n.d.).
+
+The distinction matters before a result is revised. An identification theorem states what follows under its premises. Evidence must support applying those premises to the actual setting, and the report must preserve live alternatives. Calling the result causal supplies no additional certificate of truth. A positive average effect also supplies no complete principle for imposing the policy. The authority earned by identification remains bounded by the argument establishing it.
+
 ## 6.2 Why the Treated-Untreated Difference Can Be Biased
 
 The observed difference between treated and untreated customers can be decomposed as
@@ -3669,3 +3677,14 @@ def main():
 if __name__ == "__main__":
     main()
 ```
+
+
+## 6.59 Rival Explanations and the Researcher's Role
+
+\noindent A regulator considering an electricity-cost claim needs an assessment that could change its conclusion when the evidence changes. The investigation should examine competing accounts of investment, recovery, demand growth, and offsets. A preferred causal explanation must remain vulnerable to evidence against its treatment definition, comparison group, timing, and interpretation.
+
+The courtroom analogy in the revised DiD chapter distinguishes an assertion from supporting evidence and assigns the researcher the role of prosecutor (Cunningham, n.d., §9.7, [chapter](https://mixtape.scunning.com/09-difference_in_differences)). Its requests for policy uptake, falsifications, and plausible mechanisms strengthen a study. The role assignment nevertheless creates a philosophical tension: persuasion toward a designated conclusion can conflict with inquiry that treats abandonment of that conclusion as a successful outcome. The analogy gives grounds to criticize a research posture; it establishes no misconduct or intent.
+
+Write a rival account before interpreting favorable results. Identify an observation that would favor it and an outcome that would require narrowing or withdrawing the preferred claim. For the electricity case, distinguish a historical average-price effect from a proposed household-cost mechanism. Approved cost recovery, customer guarantees, consumption changes, and offsetting revenues can alter the interpretation in different directions. A rival need not be quantified as a competing regression before its premises deserve examination.
+
+The [methodological authority exercise](../../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) compares the source's strongest defense with objections to its broader intellectual authority. Students should separate a valid technical result, the substantive worth of its target, the adequacy of the explanation, and the reasons for action. An explicit condition for revision makes each judgment answerable to evidence or argument.

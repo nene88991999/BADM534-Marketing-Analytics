@@ -446,9 +446,9 @@
         "bullets": [
           "Cowles adopted “Science is Measurement” in 1932 and “Theory and Measurement” in 1952.",
           "Managerial questions acquired disciplinary prominence; societal inquiry continued.",
-          "Identify whose decision and whose interests organize the analysis."
+          "Technical authority does not justify who selects the questions."
         ],
-        "notes": "Historical records support a shift in institutional emphasis without establishing that theory or ethics disappeared. The Cowles history includes concern with structure, identification, and policy. The managerial turn in marketing gave firms a central perspective while specialized venues continued societal research. A revenue effect and an ethical justification require different premises (Christ, 1952; Wilkie and Moore, 2012). Ask what the customer can reasonably contest even if the estimate is accurate.",
+        "notes": "Historical records support a shift in institutional emphasis without establishing that theory or ethics disappeared. The Cowles history includes concern with structure, identification, and policy. The managerial turn in marketing gave firms a central perspective while specialized venues continued societal research. A revenue effect and an ethical justification require different premises (Christ, 1952; Wilkie and Moore, 2012). Ask what the customer can reasonably contest even if the estimate is accurate. A method earns authority over the comparison its premises support. The authority to decide which problems deserve attention requires a further argument about purposes, interests, and alternatives. M1 §1.1.1 and M9 §9.90 develop this criticism of causal curricula.",
         "source": "../01_Resources/46_Measurement_and_Disciplinary_History/README.md"
       },
       {
@@ -457,9 +457,9 @@
         "bullets": [
           "Define the person, burden, or institution invoked by the conclusion.",
           "Explain how the recorded variable represents that object.",
-          "Justify the broader interpretation and proposed action separately."
+          "Correct estimation leaves the choice of object open to criticism."
         ],
-        "notes": "A recorded subscription can be measured perfectly while voluntary continuation remains unresolved. The fallacy of misplaced concreteness identifies the substitution of an abstraction for the concrete reality it represents (Whitehead, 1925). A narrow forecasting result can be useful. Ontological laziness occurs when its technical success is used to avoid examining the additional relations required by a wider claim. Ask the AI assistant for a consequential mismatch, evidence for it, the strongest reply, and a revised conclusion; verify every premise. M1 §1.24 and M9 §§9.66–9.69.",
+        "notes": "A recorded subscription can be measured perfectly while voluntary continuation remains unresolved. The fallacy of misplaced concreteness identifies the substitution of an abstraction for the concrete reality it represents (Whitehead, 1925). A narrow forecasting result can be useful. Ontological laziness occurs when its technical success is used to avoid examining the additional relations required by a wider claim. Ask the AI assistant for a consequential mismatch, evidence for it, the strongest reply, and a revised conclusion; verify every premise. M1 §1.24 and M9 §§9.66–9.69. Identification can be correct for a recorded account while the interpretation as voluntary continuation remains mistaken. The selection of the outcome is a conceptual and institutional decision before it is an estimation problem. Distinguish an accurate narrow result from the broader authority claimed for it. M9 §9.90.1.",
         "source": "../01_Resources/48_Statistical_Virtues_and_Ontology/README.md"
       },
       {
@@ -1104,11 +1104,11 @@
         "kind": "bullets",
         "title": "A Valid Field Can Represent the Wrong Object",
         "bullets": [
-          "A complete value can still measure the wrong outcome.",
-          "Household bills depend on charges and consumption.",
-          "Utility-average prices answer a different question."
+          "A complete value can still represent the wrong outcome.",
+          "An active account can include a pending cancellation.",
+          "Identification does not settle what the record means."
         ],
-        "notes": "Schema validity confirms a data format. Construct validity concerns whether the measured object supports the substantive claim. An average price across a utility’s customers does not, by itself, bound a household’s total obligation or its distribution.",
+        "notes": "Schema validity confirms a data format. Construct validity concerns whether the measured object supports the substantive claim. An average price across a utility’s customers does not, by itself, bound a household’s total obligation or its distribution. Similarly, the effect on an active-account field can leave voluntary continuation unresolved when cancellation requests remain pending. The criticism concerns the substantive interpretation of a valid estimate. Examine the institutional procedure producing each field and the persons excluded from it. M2 §2.1 and M9 §9.90.1.",
         "source": "Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)"
       },
       {
@@ -4078,14 +4078,14 @@
       },
       {
         "kind": "bullets",
-        "title": "Qualitative Quality Depends on the Analytical Approach",
+        "title": "Interpretation Has Independent Intellectual Value",
         "bullets": [
-          "State selection rules, prior expectations, and changes to the codebook.",
-          "Compare within cases; retain source locators and negative cases.",
-          "Use independent review for the shared coding frame and explain disagreements."
+          "Meaning, authority, and obligation are substantive questions.",
+          "Judge an inquiry against its purpose and evidence.",
+          "Explain why a causal comparison is needed for the claim."
         ],
-        "notes": "This is directed content analysis with a codebook. Independent human coding has not yet been completed. Agreement would concern coding consistency, not the truth of a corporate statement. Reflexive thematic analysis makes different methodological commitments. Retain investigator interpretation and the limits of investor-facing documents. Hsieh and Shannon (2005), https://doi.org/10.1177/1049732305276687; O'Brien et al. (2014), https://doi.org/10.1097/ACM.0000000000000388; Gale et al. (2013), https://doi.org/10.1186/1471-2288-13-117; O'Connor and Joffe (2020), https://doi.org/10.1177/1609406919899220; Braun and Clarke (2021), https://doi.org/10.1080/14780887.2020.1769238.",
-        "source": "M5 §5.27. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md (Hsieh and Shannon, 2005), https://doi.org/10.1177/1049732305276687; (O'Brien et al., 2014), https://doi.org/10.1097/ACM.0000000000000388; (Gale et al., 2013), https://doi.org/10.1186/1471-2288-13-117; (O'Connor and Joffe, 2020), https://doi.org/10.1177/1609406919899220; (Braun and Clarke, 2021), https://doi.org/10.1080/14780887.2020.1769238."
+        "notes": "This is directed content analysis with a codebook. Independent human coding has not yet been completed. Agreement would concern coding consistency, not the truth of a corporate statement. Reflexive thematic analysis makes different methodological commitments. Retain investigator interpretation and the limits of investor-facing documents. Hsieh and Shannon (2005), https://doi.org/10.1177/1049732305276687; O'Brien et al. (2014), https://doi.org/10.1097/ACM.0000000000000388; Gale et al. (2013), https://doi.org/10.1186/1471-2288-13-117; O'Connor and Joffe (2020), https://doi.org/10.1177/1609406919899220; Braun and Clarke (2021), https://doi.org/10.1080/14780887.2020.1769238. The original Mixtape synthetic-control introduction evaluates qualitative cases through causal counterfactual comparison. Its strongest defense is the chapter’s focus on causal evaluation. Generalizing that criterion to interpretive inquiry makes a category mistake: explaining how an institution defines an obligation need not estimate an intervention effect. Retain the existing requirements for source selection, within-case comparison, negative cases, and disclosed interpretation. M5 §5.28.1 and M9 §9.90.2; Cunningham, 2021, §10.1, https://mixtape-1ed.netlify.app/10-synthetic_control.",
+        "source": "M5 §5.27. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md (Hsieh and Shannon, 2005), https://doi.org/10.1177/1049732305276687; (O'Brien et al., 2014), https://doi.org/10.1097/ACM.0000000000000388; (Gale et al., 2013), https://doi.org/10.1186/1471-2288-13-117; (O'Connor and Joffe, 2020), https://doi.org/10.1177/1609406919899220; (Braun and Clarke, 2021), https://doi.org/10.1080/14780887.2020.1769238. M5 §5.28.1; Cunningham (2021), §10.1, https://mixtape-1ed.netlify.app/10-synthetic_control."
       },
       {
         "kind": "figure",
@@ -4937,9 +4937,9 @@
         "bullets": [
           "Eligible customers receive either an email or no email.",
           "Measure purchases over a fixed response window.",
-          "The decision concerns contribution per assigned customer."
+          "An effect informs the decision; its objective needs justification."
         ],
-        "notes": "Assignment remains the denominator even when some customers do not open the email. Conditioning on opening selects a post-assignment group.",
+        "notes": "Assignment remains the denominator even when some customers do not open the email. Conditioning on opening selects a post-assignment group. The commercial estimand is contribution per assigned customer. Attribution, explanation, and prediction of a new intervention require distinct arguments. Accurate attribution alone supplies neither a worthy objective nor permission to pursue it. The design’s authority is conditional on its premises and confined to the comparison they support. M6 §6.1.1 and M9 §9.90.",
         "source": "M6, Section 6.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md"
       },
       {
@@ -5919,13 +5919,13 @@
       },
       {
         "kind": "bullets",
-        "title": "Research Design and Dataset Selection",
+        "title": "Design Opportunities Can Select the Question",
         "bullets": [
-          "Define the intervention, population, outcome, and horizon.",
-          "Retain canceled and pending proposals when the question concerns the pipeline.",
-          "Require an unexposed baseline and a defensible donor group."
+          "Defend the question’s importance alongside design feasibility.",
+          "Ask how institutional access selects the available records.",
+          "Retain canceled and pending projects when the question concerns the pipeline."
         ],
-        "notes": "Recent operating records may omit the stages that generate the burden of interest. Selection can cause an internal-validity problem when the counterfactual is wrong and an external-validity problem when a valid selected-population effect is generalized. A stated reason for a time window does not establish either validity condition. New data and precise estimation can coexist with a fundamentally inadequate comparison.",
+        "notes": "Recent operating records may omit the stages that generate the burden of interest. Selection can cause an internal-validity problem when the counterfactual is wrong and an external-validity problem when a valid selected-population effect is generalized. A stated reason for a time window does not establish either validity condition. New data and precise estimation can coexist with a fundamentally inadequate comparison. Original Mixtape §6.1.4 advises learning institutional assignment rules and building relationships to locate discontinuities. This can improve the chosen design. The further question concerns projects excluded by access and design availability. An access holder may expose billing records while withholding disputed obligations; this is a hypothetical selection mechanism, not a claim about a documented sponsor. A defensible baseline and donor group remain necessary for the proposed causal comparison. M9 §9.90.3; https://mixtape-1ed.netlify.app/06-regression_discontinuity.",
         "source": "../01_Resources/44_Bad_Controls_and_Project_Exposure/README.md"
       },
       {
@@ -6044,13 +6044,13 @@
       },
       {
         "kind": "bullets",
-        "title": "An Inquiry Matched to the Unresolved Mechanism",
+        "title": "Evidence That Could Defeat the Claim",
         "bullets": [
-          "Trace investment, recovery requests, approval, and billing.",
-          "Compare contracts and the relevant customer classes.",
-          "Retain evidence of guarantees and offsets."
+          "Specify a rival account of the observed price pattern.",
+          "Seek records that favor the rival as well as the preferred account.",
+          "State what would require narrowing or withdrawing the claim."
         ],
-        "notes": "An institutional inquiry can proceed while a causal magnitude remains uncertain. The records must distinguish anticipated recovery from approved and collected amounts, and account for arrangements that protect households.",
+        "notes": "An institutional inquiry can proceed while a causal magnitude remains uncertain. The records must distinguish anticipated recovery from approved and collected amounts, and account for arrangements that protect households. Trace investment, recovery requests, approval, billing, customer classes, guarantees, and offsets. Flat average prices could coexist with delayed recovery, offsetting demand changes, or burdens concentrated on a customer class. These are hypotheses requiring evidence. The Remix courtroom analogy assigns the researcher a prosecution role while also demanding falsification. A prosecutor’s directed brief creates a tension with inquiry that allows the question and preferred conclusion to change. Preserve the text’s actual safeguards and ask whether the researcher has sought the strongest rival account. M6 §6.59 and M9 §9.90.4; Cunningham, The Remix, §9.7, https://mixtape.scunning.com/09-difference_in_differences.",
         "source": "Marketing Analytics Lecture Notes. [M6 lecture notes](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)"
       },
       {
@@ -8184,9 +8184,9 @@
         "kind": "figure",
         "title": "What a Causal Effect Leaves Open",
         "figure": "../06_Lecture_Notes/figures/M09_claim_scope.tex",
-        "caption": "A valid average effect leaves mechanism, individual burden, and permission to be justified.",
+        "caption": "Identification leaves explanatory unity, individual burden, and permission to be justified.",
         "description": "Separate paths connect a practice to commercial effects and customer outcomes. A judgment about the practice also requires an ethical principle.",
-        "notes": "A randomized intervention can establish incremental purchases while leaving informed choice and customer benefit unresolved. Even exact binary outcome margins can support harm shares of zero or twenty percent with the same positive average effect, as M6 §6.58 shows. The unity problem motivates examination of how claims belong together; it provides no theorem against causal inference (Betti, 2015, chs. 2–3). A statement can be true without requiring a special fact entity over and above its constituents. The humanity formulation asks how persons are treated (Kant, 1785), while reasonable rejection considers their reasons against the governing principle and feasible alternatives (Scanlon, 1998, ch. 5).",
+        "notes": "A randomized intervention can establish incremental purchases while leaving informed choice and customer benefit unresolved. Even exact binary outcome margins can support harm shares of zero or twenty percent with the same positive average effect, as M6 §6.58 shows. The unity problem motivates examination of how claims belong together; it provides no theorem against causal inference (Betti, 2015, chs. 2–3). A statement can be true without requiring a special fact entity over and above its constituents. The humanity formulation asks how persons are treated (Kant, 1785), while reasonable rejection considers their reasons against the governing principle and feasible alternatives (Scanlon, 1998, ch. 5). Several supported local claims need common objects and compatible conditions before they support a unified explanation. Causal notation does not itself commit a researcher to the compositional-fact ontology criticized in Against Facts. The connection to Betti is a methodological analogy. A correct identification theorem also leaves its applicability and the interpretation of its variables to be defended. M9 §9.90.5.",
         "source": "M9 §9.89. [Causal evidence and empirical priorities](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md). [Exact synthetic examples](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md)."
       },
       {
@@ -8275,12 +8275,12 @@
         "kind": "bullets",
         "title": "A Scanlonian Assessment of an Article",
         "bullets": [
-          "Choose an electricity, pricing, subscription, or causal-evidence claim. Identify the action or reassurance it supports.",
+          "Choose an electricity, pricing, subscription, or causal-method claim. Identify the action or standard it supports.",
           "Which proposed principle could an affected person reasonably reject?",
           "Discuss in a small group and give one reason for your initial judgment."
         ],
-        "notes": "For the causal-evidence option, use the Mixtape DiD checklist or courtroom analogy alongside the strongest counterpassage. Assess a rule requiring a preferred causal design before investigating a documented burden. Compare personal reasons for rejecting that rule with the burdens of a feasible inquiry or safeguard. Students can defend or criticize the source. The activity uses the existing five phases and 25-minute allocation; this opening phase remains three minutes.",
-        "source": "[Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32. [Mixtape chapter review](../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md).",
+        "notes": "For the causal-method option, use the Causal Methods and Intellectual Authority worksheet. Select one source passage, reconstruct its strongest defense, and examine whether a method’s technical merits justify authority over research priorities, interpretation, or investigation. Assess a rule requiring a preferred causal design before investigating a documented burden. This rule is a course application, not a quoted Mixtape policy. Compare personal reasons for rejecting it with the burdens of a feasible inquiry or safeguard. Students may defend or criticize the source and reject the course argument. The five phases remain 3, 7, 7, 5, and 3 minutes; this opening phase is three minutes.",
+        "source": "[Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32. [Mixtape chapter review](../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md). [Causal methods and intellectual authority](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md); M9 §9.90.",
         "activity_phase": 1,
         "activity_minutes": 3
       },
@@ -8415,14 +8415,14 @@
       },
       {
         "kind": "figure",
-        "title": "Technical Credibility Leaves Further Questions",
+        "title": "Identification Does Not Confer Governing Authority",
         "figure": "../06_Lecture_Notes/figures/M09_public_analytics_claims.tex",
         "figure_height": 0.68,
-        "caption": "A forecast, a strategic return, and permission need different reasons.",
+        "caption": "The question, the explanation, and permission to act each require a defended argument.",
         "description": "Three boxes distinguish forecast performance, strategic benefit, and permissible action. Each has its own required comparison. A separate box shows that adoption and prestige can increase confidence while leaving the comparisons unresolved. The arrows are inferences to justify, not estimated causal effects.",
-        "notes": "Identify the exact bridge asserted in a public article. Independent forecast performance requires a specified evaluation; a proposed intervention needs evidence about changed behavior; moral justification addresses affected people’s reasons. A favorable example or university affiliation cannot supply all three. The source collection separates faculty statements from editorial language and company promotion, and retains explicit counterexamples to blanket criticism. Rigor has instrumental value when it helps answer the decision’s question. Treating sophistication as sufficient authority for an unexamined objective is the error under scrutiny. Connect this distinction to the cost of rigor by asking why favorable commercial claims and concerns about harm receive their respective evidentiary requirements.",
-        "source": "[Public claims and source register](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md); M9 §§9.67.8–9.67.9; (Scanlon, 1998, chapter 5).",
-        "context": "Public endorsements of analytics: distinguish forecast performance, strategic benefit, and permission to act."
+        "notes": "Identify the exact bridge asserted in a public article. Independent forecast performance requires a specified evaluation; a proposed intervention needs evidence about changed behavior; moral justification addresses affected people’s reasons. A favorable example or university affiliation cannot supply all three. The source collection separates faculty statements from editorial language and company promotion, and retains explicit counterexamples to blanket criticism. Rigor has instrumental value when it helps answer the decision’s question. Treating sophistication as sufficient authority for an unexamined objective is the error under scrutiny. Connect this distinction to the cost of rigor by asking why favorable commercial claims and concerns about harm receive their respective evidentiary requirements. M9 §9.90 applies the same problem to the intellectual authority of causal curricula. A well-executed design cannot establish that effect identification should govern all empirical inquiry. Examine conceptual premises, the standing of interpretation, access-driven agendas, prosecutorial persuasion, explanatory unity, and the allocation of uncertainty. The source’s scope disclaimer and warnings about assumptions constrain the criticism; they leave the proposed hierarchy open to argument. Preserve legitimate authority over a supported comparison while requiring reasons for broader authority.",
+        "source": "[Public claims and source register](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md); M9 §§9.67.8–9.67.9; (Scanlon, 1998, chapter 5). M9 §9.90; [Mixtape critical review](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md).",
+        "context": "Technical expertise, research priorities, and the authority to recommend action."
       },
       {
         "kind": "bullets",

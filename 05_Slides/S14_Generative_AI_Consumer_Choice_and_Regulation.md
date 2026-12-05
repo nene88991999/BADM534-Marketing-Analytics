@@ -176,13 +176,13 @@ Source: (Li et al., 2026, §§8–9). Original course applications: ../01_Resour
 
 ## Slide 13: What a Causal Effect Leaves Open
 
-A valid average effect leaves mechanism, individual burden, and permission to be justified.
+Identification leaves explanatory unity, individual burden, and permission to be justified.
 
 **Figure description:** Separate paths connect a practice to commercial effects and customer outcomes. A judgment about the practice also requires an ethical principle.
 
 [Editable TikZ](../06_Lecture_Notes/figures/M09_claim_scope.tex)
 
-A randomized intervention can establish incremental purchases while leaving informed choice and customer benefit unresolved. Even exact binary outcome margins can support harm shares of zero or twenty percent with the same positive average effect, as M6 §6.58 shows. The unity problem motivates examination of how claims belong together; it provides no theorem against causal inference (Betti, 2015, chs. 2–3). A statement can be true without requiring a special fact entity over and above its constituents. The humanity formulation asks how persons are treated (Kant, 1785), while reasonable rejection considers their reasons against the governing principle and feasible alternatives (Scanlon, 1998, ch. 5).
+A randomized intervention can establish incremental purchases while leaving informed choice and customer benefit unresolved. Even exact binary outcome margins can support harm shares of zero or twenty percent with the same positive average effect, as M6 §6.58 shows. The unity problem motivates examination of how claims belong together; it provides no theorem against causal inference (Betti, 2015, chs. 2–3). A statement can be true without requiring a special fact entity over and above its constituents. The humanity formulation asks how persons are treated (Kant, 1785), while reasonable rejection considers their reasons against the governing principle and feasible alternatives (Scanlon, 1998, ch. 5). Several supported local claims need common objects and compatible conditions before they support a unified explanation. Causal notation does not itself commit a researcher to the compositional-fact ontology criticized in Against Facts. The connection to Betti is a methodological analogy. A correct identification theorem also leaves its applicability and the interpretation of its variables to be defended. M9 §9.90.5.
 
 Source: M9 §9.89. [Causal evidence and empirical priorities](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md). [Exact synthetic examples](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md).
 
@@ -288,13 +288,13 @@ Source: ../01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/README.md 
 
 ## Slide 22: A Scanlonian Assessment of an Article
 
-- Choose an electricity, pricing, subscription, or causal-evidence claim. Identify the action or reassurance it supports.
+- Choose an electricity, pricing, subscription, or causal-method claim. Identify the action or standard it supports.
 - Which proposed principle could an affected person reasonably reject?
 - Discuss in a small group and give one reason for your initial judgment.
 
-For the causal-evidence option, use the Mixtape DiD checklist or courtroom analogy alongside the strongest counterpassage. Assess a rule requiring a preferred causal design before investigating a documented burden. Compare personal reasons for rejecting that rule with the burdens of a feasible inquiry or safeguard. Students can defend or criticize the source. The activity uses the existing five phases and 25-minute allocation; this opening phase remains three minutes.
+For the causal-method option, use the Causal Methods and Intellectual Authority worksheet. Select one source passage, reconstruct its strongest defense, and examine whether a method’s technical merits justify authority over research priorities, interpretation, or investigation. Assess a rule requiring a preferred causal design before investigating a documented burden. This rule is a course application, not a quoted Mixtape policy. Compare personal reasons for rejecting it with the burdens of a feasible inquiry or safeguard. Students may defend or criticize the source and reject the course argument. The five phases remain 3, 7, 7, 5, and 3 minutes; this opening phase is three minutes.
 
-Source: [Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32. [Mixtape chapter review](../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md).
+Source: [Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32. [Mixtape chapter review](../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md). [Causal methods and intellectual authority](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md); M9 §9.90.
 
 ## Slide 23: Evidence for the Comparison
 
@@ -422,19 +422,19 @@ A paper need not be released in a form that attaches unsupported reassurance to 
 
 Source: M9 §§9.28–9.30. ../01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md
 
-## Slide 34: Technical Credibility Leaves Further Questions
+## Slide 34: Identification Does Not Confer Governing Authority
 
-Public endorsements of analytics: distinguish forecast performance, strategic benefit, and permission to act.
+Technical expertise, research priorities, and the authority to recommend action.
 
-A forecast, a strategic return, and permission need different reasons.
+The question, the explanation, and permission to act each require a defended argument.
 
 **Figure description:** Three boxes distinguish forecast performance, strategic benefit, and permissible action. Each has its own required comparison. A separate box shows that adoption and prestige can increase confidence while leaving the comparisons unresolved. The arrows are inferences to justify, not estimated causal effects.
 
 [Editable TikZ](../06_Lecture_Notes/figures/M09_public_analytics_claims.tex)
 
-Identify the exact bridge asserted in a public article. Independent forecast performance requires a specified evaluation; a proposed intervention needs evidence about changed behavior; moral justification addresses affected people’s reasons. A favorable example or university affiliation cannot supply all three. The source collection separates faculty statements from editorial language and company promotion, and retains explicit counterexamples to blanket criticism. Rigor has instrumental value when it helps answer the decision’s question. Treating sophistication as sufficient authority for an unexamined objective is the error under scrutiny. Connect this distinction to the cost of rigor by asking why favorable commercial claims and concerns about harm receive their respective evidentiary requirements.
+Identify the exact bridge asserted in a public article. Independent forecast performance requires a specified evaluation; a proposed intervention needs evidence about changed behavior; moral justification addresses affected people’s reasons. A favorable example or university affiliation cannot supply all three. The source collection separates faculty statements from editorial language and company promotion, and retains explicit counterexamples to blanket criticism. Rigor has instrumental value when it helps answer the decision’s question. Treating sophistication as sufficient authority for an unexamined objective is the error under scrutiny. Connect this distinction to the cost of rigor by asking why favorable commercial claims and concerns about harm receive their respective evidentiary requirements. M9 §9.90 applies the same problem to the intellectual authority of causal curricula. A well-executed design cannot establish that effect identification should govern all empirical inquiry. Examine conceptual premises, the standing of interpretation, access-driven agendas, prosecutorial persuasion, explanatory unity, and the allocation of uncertainty. The source’s scope disclaimer and warnings about assumptions constrain the criticism; they leave the proposed hierarchy open to argument. Preserve legitimate authority over a supported comparison while requiring reasons for broader authority.
 
-Source: [Public claims and source register](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md); M9 §§9.67.8–9.67.9; (Scanlon, 1998, chapter 5).
+Source: [Public claims and source register](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md); M9 §§9.67.8–9.67.9; (Scanlon, 1998, chapter 5). M9 §9.90; [Mixtape critical review](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md).
 
 ## Slide 35: Federal Cancellation Policy: Current Status
 

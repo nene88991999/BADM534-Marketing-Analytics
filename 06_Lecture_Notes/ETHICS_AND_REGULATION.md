@@ -196,3 +196,7 @@ The [December 31, 2024 stipulated order](https://www.ftc.gov/system/files/ftc_go
 ## Virtual Twins and Customer Authorization
 
 M9 §9.18.5 distinguishes a model's prediction, its representation of customer reasons, authority to act for a person, and possible artificial moral standing. The [experiment](../03_Data_and_Code/Virtual_Twins/README.md) supports scrutiny of edited commitments without treating generated approval as consent. The argument uses the contractualist framework in M9 §§9.28–9.32 and the functional-self proposal (Yoshizawa and Kanai, 2026). It introduces no new legal proposition or course AI-use rule.
+
+## Methodological Authority and the Costs of Ignorance
+
+M9 §9.90 examines whether a method's technical merits justify authority over questions, forms of understanding, and rules for acting on documented burdens. The Scanlonian application compares personal objections to requiring a preferred causal design before investigation with objections to a feasible inquiry or safeguard. An institution must justify who bears the costs of unresolved evidence. This is a philosophical argument about an evidentiary principle; it does not attribute that principle verbatim to a textbook or establish legal powers. M1, M2, M5, and M6 introduce the conceptual and empirical premises, with an [optional argument exercise](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md).

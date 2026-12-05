@@ -12,6 +12,8 @@ A conversion rate requires an eligible exposure count. If $b$ eligible sessions 
 
 Returns require a substantive rule. Gross sales, net sales after returns, and contribution after variable costs answer different questions. A comparison that deducts online returns but observes only gross offline sales mixes measurement rules. Currency, tax, fulfillment fees, and discounts should be aligned across channels before interpreting differences.
 
+An apparently precise causal question can inherit a defective measurement choice. Suppose a cancellation policy changes the share of accounts labeled active. That label may include customers awaiting confirmation of a valid request. Identifying an effect on recorded activity would leave voluntary continuation unresolved. The account roster, definition of activity, and treatment of pending requests are conceptual and institutional choices with consequences for the claim. Correct estimation cannot authorize those choices after the fact. The artifact perspective in §9.60 and the critique in §9.90.1 require an argument connecting the recorded outcome to the person, relationship, or burden invoked by the conclusion.
+
 ## 2.2 Build a Customer Table Without Losing Customers
 
 Begin with a customer roster that defines eligibility. Aggregate eligible transactions to customer-period totals, then left-join those totals to the roster. A customer with no transactions can receive zero sales if the transaction system fully captures activity during the observation period. Zero should not replace a value that is missing because the customer was unobserved or the data feed failed.

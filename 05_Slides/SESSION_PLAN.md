@@ -187,3 +187,9 @@ Session 9 uses slide 12 for a conditional p-value calibration, retaining the tes
 ## Causal Findings, Unity, and Empirical Priorities
 
 Session 10 uses slides 43 and 45 for the scope of causal authority and the distinction between average effects and individual harm. Session 14 extends the pooling and claim-scope discussions on slides 10 and 13, the activity opening on slide 22, and the data-artifact discussion on slide 38. The Mixtape reading is an alternative within the existing 25-minute midpoint activity. The [critical review](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md), M6 §6.58, and M9 §9.89 supply the extended arguments. Both meetings retain 45 slides, 170 minutes, and the existing break.
+
+## Intellectual Authority and Causal Inquiry
+
+Session 1 slides 39–40 and Session 2 slide 42 examine the selection of questions and objects. Session 7 slide 32 examines the independent value of interpretive inquiry. Session 9 slide 3 introduces the purposes of causal work. Session 10 slides 35 and 44 address design opportunities, institutional access, and evidence that would defeat a preferred claim. Session 14 slides 13, 22, and 34 connect explanatory unity, moral burdens, and the limits of methodological authority. M9 §9.90 supplies the extended arguments.
+
+The [causal-methods worksheet](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) is an alternative within Session 14's existing midpoint activity. Its phases take 3, 7, 7, 5, and 3 minutes. Source counterevidence and a condition for rejecting the course critique are required parts of the discussion.

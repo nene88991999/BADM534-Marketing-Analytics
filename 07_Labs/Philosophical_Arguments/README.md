@@ -181,3 +181,7 @@ Use the [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketi
 ## Public Analytical Claims
 
 [Assess a Public Promise about Analytics](PUBLIC_ANALYTICS_CLAIMS.md) connects a public source, its missing premise, and an affected person’s reasons to a proposed channel decision. The 25-minute discussion preserves the source’s strongest qualification and a counterexample to the criticism.
+
+## Causal Methods and Intellectual Authority
+
+[Causal Methods and Intellectual Authority](CAUSAL_AUTHORITY.md) applies the strongest philosophical objections to specific Mixtape and Remix passages. The 25-minute alternative activity requires a source's strongest defense, a rival explanation, an affected person's objection, and a reason to revise or reject the course critique.

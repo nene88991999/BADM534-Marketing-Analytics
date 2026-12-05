@@ -1,29 +1,29 @@
 {
-  "verified_on": "2026-12-03",
+  "verified_on": "2026-12-05",
   "artifacts": {
     "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": {
-      "pages": 847,
-      "sha256": "4bac7d5610108af216b8c3844b49165d84bf042c2ff9672f5daa944616b4729f"
+      "pages": 859,
+      "sha256": "3a789db42a13df3752ad5f7efe5d3a71a9c99407953a88c4d6d090179dd20b15"
     },
     "06_Lecture_Notes/Marketing_Dialectics.pdf": {
-      "pages": 276,
-      "sha256": "e70e3e3959d166a06490cc055ae7fcf011f972809f4b30d7f1d007f70652206f"
+      "pages": 284,
+      "sha256": "f97ff32cc12650b2f8b16de8085968d4a812d05c97b07e6f16ab7e59f0ee1dae"
     },
     "02_Syllabus/Marketing_Analytics_Syllabus.pdf": {
       "pages": 2,
-      "sha256": "8e3661244f9f19c6de114789d39ca5687daf9ca9f572bba6aebcf48daaa07dc5"
+      "sha256": "a007fa6214c017f9ebd9fe7fd84264c69fc1e6bb4f11c18b6ab0226b354bf075"
     },
     "05_Slides/Marketing_Analytics_Lectures.pdf": {
       "pages": 675,
-      "sha256": "0e65fa0263d233838fd06ef18f5e7da648bf15fe514213f1c99dbcc879df73a4"
+      "sha256": "d861d44c55e6728bcc56963b0e6bd9b56d0800d294d084e74e991317943162a7"
     },
     "05_Slides/S01_Marketing_Decisions_and_AI_Coding.pdf": {
       "pages": 45,
-      "sha256": "3febbffc8720f9910be7a35218726b76971eb6302486ff48b843618035b08ae3"
+      "sha256": "a4fdf2a683c369734a16f1961b473cf46dc8ec29c05daa6d9bdbef45b7989beb"
     },
     "05_Slides/S02_Customer_Data_and_Measurement.pdf": {
       "pages": 45,
-      "sha256": "89be2fa98c853f14e51bbf8b4f7cb8a3d1f87658ad374e03a559336a9b3282de"
+      "sha256": "81daa819e19013c276d2f4b5951733f4c993b04c996b44295d72e01d9acc147d"
     },
     "05_Slides/S03_Visualization_and_Data_Quality.pdf": {
       "pages": 45,
@@ -43,7 +43,7 @@
     },
     "05_Slides/S07_Text_Social_Media_and_Networks.pdf": {
       "pages": 45,
-      "sha256": "c92c87e0d61e09176204ec151563aff5b1d2b325c93fb65e5abeb5ebe5bdafa4"
+      "sha256": "c64fc7d21d1b25370ae3aff548cbaaa829ce542ebadf3d9654d6474651b2a049"
     },
     "05_Slides/S08_Project_Evidence_and_Midterm_Presentations.pdf": {
       "pages": 45,
@@ -51,11 +51,11 @@
     },
     "05_Slides/S09_Experiments_and_Incremental_Value.pdf": {
       "pages": 45,
-      "sha256": "199986592210841e0b6cd2f2374ac84031e111c4283d95352eb65d02271e5b35"
+      "sha256": "7994fde2b80130f44ebc12e41278b4bebc399afc5310bbf123da8bb441f411cc"
     },
     "05_Slides/S10_Causal_Comparisons_and_Policy_Evaluation.pdf": {
       "pages": 45,
-      "sha256": "7308063b14899fa9f690ccc09e5d797bb84a71af37b063d06d93a3ae865883fb"
+      "sha256": "5bf26479a8f3ba5734bd4e42b570d1582e6a9d23b9b2930ed117bf7e51336e2b"
     },
     "05_Slides/S11_Prediction_Validation_and_Marketing_Actions.pdf": {
       "pages": 45,
@@ -71,7 +71,7 @@
     },
     "05_Slides/S14_Generative_AI_Consumer_Choice_and_Regulation.pdf": {
       "pages": 45,
-      "sha256": "2fab342798e0dda6152e74b6734a53c724d596e6dcfa6051d88b066a0fb39e0b"
+      "sha256": "e2ac589a6e0e37fdbee3299ef2aabb1d67002297006e27a34a87ad3d114452aa"
     },
     "05_Slides/S15_Integrated_Decisions_and_Final_Presentations.pdf": {
       "pages": 45,
@@ -130,41 +130,74 @@
     "scheduled_session_artworks": 30,
     "case_artworks": 7,
     "distinct_tikz_sources": 165,
-    "local_links_checked": 984,
+    "local_links_checked": 1001,
     "combined_pages_text_matches_individual_decks": 675,
-    "lecture_python_source_blocks": 161,
-    "statistical_inference_tests_passed": 47,
+    "lecture_python_source_blocks": 162,
     "visual_review": {
       "note_pdf_pages": [
-        341,
-        342,
-        343,
-        344,
-        349,
-        350,
-        351,
-        352,
-        383,
-        574,
-        697
+        1,
+        2,
+        12,
+        15,
+        16,
+        18,
+        19,
+        57,
+        58,
+        292,
+        293,
+        295,
+        296,
+        411,
+        412,
+        768,
+        769,
+        770,
+        771,
+        772
       ],
       "dialectics_pdf_pages": [
-        126
+        1,
+        2,
+        193,
+        194,
+        195,
+        196,
+        197
+      ],
+      "syllabus_pdf_pages": [
+        1,
+        2
       ],
       "session_pdf_pages": {
+        "S01": [
+          39,
+          40
+        ],
+        "S02": [
+          42
+        ],
+        "S07": [
+          32
+        ],
         "S09": [
-          12
+          3
+        ],
+        "S10": [
+          35,
+          44
         ],
         "S14": [
-          10,
-          30
+          13,
+          22,
+          34
         ]
       },
-      "finding": "Changed pages and adjacent material were rendered and inspected. A long slide title and inline command were shortened or moved to a code block; final text, formulas, tables, and code remain readable without clipping."
+      "finding": "Changed and adjacent pages were rendered and inspected; prose, titles, diagrams, captions, equations, and code are readable without clipping."
     },
     "context_subtitles": 68
   },
-  "execution_scope": "Inspected primary-source derivations and selected electricity-study passages and tables. Executed two original standard-library programs, all 47 inference tests, and independent decimal transformations. Rebuilt notes, Marketing Dialectics, Sessions 9 and 14, and the combined 675-page slides; checked changed rendered pages and all embedded Python listings. No upstream code or empirical utility panel was executed.",
+  "execution_scope": "Integrated philosophical critique across five note modules, six session decks, readings, syllabus, and optional practice. Compiled all session decks, the lecture notes, and Marketing Dialectics; rebuilt the syllabus. Verified slide structure, local links, combined text, embedded Python consistency, and changed rendered pages. No empirical panel, downloaded source code, or unchanged numerical example was rerun in this revision.",
   "reorganization_and_terminology_checks": {
     "slide_folder": "05_Slides",
     "student_slide_pages_visually_rechecked": 12,
@@ -351,7 +384,7 @@
     },
     "execution_scope": "Three original synthetic examples cover observational discount responses, randomized store-level partial pooling, and imposed revenue/profit/complaint objectives. Seven independent tests and saved-output reconciliation passed. Conditional interval coverage was evaluated across 200 samples; the intervals omit nuisance uncertainty and smoothing bias. All new figures and slides were visually reviewed. After shortening two cross-references, the final module endings and four contents pages were rechecked. Historical checks in other fields concern earlier revisions."
   },
-  "latest_revision": "2026-12-03-confucian-aesthetic-assessment",
+  "latest_revision": "2026-12-05-causal-methods-and-intellectual-authority",
   "retail_accessibility_checks_2026_11_18": {
     "verified_on": "2026-11-18",
     "artifacts": {
@@ -4013,5 +4046,259 @@
       "finding": "Paintings and captions remain legible in slide context. Revised presenter notes fit without clipping. Historical advertisements remain intact as evidence for critical examination."
     },
     "execution_scope": "Read the Analects and scholarly and museum sources, inspected all 37 original images and all 46 raster-image slide placements, rebuilt 15 session decks and the tobacco case, and rendered ten revised art frames in presenter mode. Verified note-only source changes, artwork hashes, review coverage, local links, and unchanged public PDF content. No artwork was regenerated and no numerical analysis was changed."
+  },
+  "previous_top_level_verification_before_causal_authority": {
+    "verified_on": "2026-12-03",
+    "latest_revision": "2026-12-03-confucian-aesthetic-assessment",
+    "artifacts": {
+      "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": {
+        "pages": 847,
+        "sha256": "4bac7d5610108af216b8c3844b49165d84bf042c2ff9672f5daa944616b4729f"
+      },
+      "06_Lecture_Notes/Marketing_Dialectics.pdf": {
+        "pages": 276,
+        "sha256": "e70e3e3959d166a06490cc055ae7fcf011f972809f4b30d7f1d007f70652206f"
+      },
+      "02_Syllabus/Marketing_Analytics_Syllabus.pdf": {
+        "pages": 2,
+        "sha256": "8e3661244f9f19c6de114789d39ca5687daf9ca9f572bba6aebcf48daaa07dc5"
+      },
+      "05_Slides/Marketing_Analytics_Lectures.pdf": {
+        "pages": 675,
+        "sha256": "0e65fa0263d233838fd06ef18f5e7da648bf15fe514213f1c99dbcc879df73a4"
+      },
+      "05_Slides/S01_Marketing_Decisions_and_AI_Coding.pdf": {
+        "pages": 45,
+        "sha256": "3febbffc8720f9910be7a35218726b76971eb6302486ff48b843618035b08ae3"
+      },
+      "05_Slides/S02_Customer_Data_and_Measurement.pdf": {
+        "pages": 45,
+        "sha256": "89be2fa98c853f14e51bbf8b4f7cb8a3d1f87658ad374e03a559336a9b3282de"
+      },
+      "05_Slides/S03_Visualization_and_Data_Quality.pdf": {
+        "pages": 45,
+        "sha256": "f7cf4e78f077e42b3571b1b8fc66f9a5ba4cdc10234244e121ef3ab34f8605a1"
+      },
+      "05_Slides/S04_Regression_and_Marketing_Interpretation.pdf": {
+        "pages": 45,
+        "sha256": "4c1981bac2e72547535f8547045ed58e2b7c1abae7067ceccf3941e419e26c57"
+      },
+      "05_Slides/S05_Conjoint_and_Product_Design.pdf": {
+        "pages": 45,
+        "sha256": "935623cc6a39ffb20545a50ea06f2142d46d8bd9d97f74715901213ada1704d6"
+      },
+      "05_Slides/S06_Segmentation_and_Customer_Lifetime_Value.pdf": {
+        "pages": 45,
+        "sha256": "5f0056609bb7badb684fd3bf741265bd6de761effb195cb89a36e466cbb96968"
+      },
+      "05_Slides/S07_Text_Social_Media_and_Networks.pdf": {
+        "pages": 45,
+        "sha256": "c92c87e0d61e09176204ec151563aff5b1d2b325c93fb65e5abeb5ebe5bdafa4"
+      },
+      "05_Slides/S08_Project_Evidence_and_Midterm_Presentations.pdf": {
+        "pages": 45,
+        "sha256": "7b979e020f577c3bfd21c4e4196b19a9bb51f52fc0a74bc9c2f98a126f5be9a9"
+      },
+      "05_Slides/S09_Experiments_and_Incremental_Value.pdf": {
+        "pages": 45,
+        "sha256": "199986592210841e0b6cd2f2374ac84031e111c4283d95352eb65d02271e5b35"
+      },
+      "05_Slides/S10_Causal_Comparisons_and_Policy_Evaluation.pdf": {
+        "pages": 45,
+        "sha256": "7308063b14899fa9f690ccc09e5d797bb84a71af37b063d06d93a3ae865883fb"
+      },
+      "05_Slides/S11_Prediction_Validation_and_Marketing_Actions.pdf": {
+        "pages": 45,
+        "sha256": "2512661ba587fa3c61060f1bb874fdb206cf83721bbdadf43d4825715a6df144"
+      },
+      "05_Slides/S12_Recommendation_Systems_and_Customer_Goals.pdf": {
+        "pages": 45,
+        "sha256": "2dbbf4b3f8c79f3151d0106c38440b9cd566acd656d6ec2269dfc941dec57c9d"
+      },
+      "05_Slides/S13_Adaptive_Recommendations_and_Marketing_Budgets.pdf": {
+        "pages": 45,
+        "sha256": "2e668b296963d1a1c572ef6dd711eae3d44327201d9493682e413e8d690890b2"
+      },
+      "05_Slides/S14_Generative_AI_Consumer_Choice_and_Regulation.pdf": {
+        "pages": 45,
+        "sha256": "2fab342798e0dda6152e74b6734a53c724d596e6dcfa6051d88b066a0fb39e0b"
+      },
+      "05_Slides/S15_Integrated_Decisions_and_Final_Presentations.pdf": {
+        "pages": 45,
+        "sha256": "c9ed43457beca486303ed3404148c7d07f53021ba3911f856657c7d0ee29d8f9"
+      },
+      "06_Lecture_Notes/Tobacco_Advertising_Case.pdf": {
+        "pages": 30,
+        "sha256": "f439c17ee928698d06214dd705df2f5342d3234c1fe67da0ad1dba3fa6a284f1"
+      },
+      "05_Slides/C01_Tobacco_Advertising.pdf": {
+        "pages": 45,
+        "sha256": "9a56ca61333949e2b40c5d4fbcbf26324ed8dd01680c98e310d0d7891fee2c4b"
+      },
+      "06_Lecture_Notes/Grubhub_Case.pdf": {
+        "pages": 21,
+        "sha256": "9b768e7ee84a59ff23d7e5101c738d25175feac8a9a9a88fb8d5cde21f6de4b9"
+      },
+      "05_Slides/C02_Grubhub.pdf": {
+        "pages": 45,
+        "sha256": "ca6cf8899a85647066aa30e3e8bc4ee3043bd6b4b785da9d1f5b8904910c6f37"
+      },
+      "05_Slides/C03_Utility_Calls_and_Household_Costs.pdf": {
+        "pages": 45,
+        "sha256": "498268988ef87813635bb431f9eef4d63c851d2f4f9f7c057303c18536311a52"
+      },
+      "06_Lecture_Notes/Utility_Calls_and_Household_Costs_Case.pdf": {
+        "pages": 17,
+        "sha256": "2c6d904898edbf951f1447826a9d6eed5cbcdd17972256d56d01e74936447679"
+      }
+    },
+    "checks": {
+      "sessions": 15,
+      "slides": 675,
+      "slides_per_session": [
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "minutes_per_session": 170,
+      "midpoint_activities": 15,
+      "distinct_artworks": 37,
+      "scheduled_session_artworks": 30,
+      "case_artworks": 7,
+      "distinct_tikz_sources": 165,
+      "local_links_checked": 984,
+      "combined_pages_text_matches_individual_decks": 675,
+      "lecture_python_source_blocks": 161,
+      "statistical_inference_tests_passed": 47,
+      "visual_review": {
+        "note_pdf_pages": [
+          341,
+          342,
+          343,
+          344,
+          349,
+          350,
+          351,
+          352,
+          383,
+          574,
+          697
+        ],
+        "dialectics_pdf_pages": [
+          126
+        ],
+        "session_pdf_pages": {
+          "S09": [
+            12
+          ],
+          "S14": [
+            10,
+            30
+          ]
+        },
+        "finding": "Changed pages and adjacent material were rendered and inspected. A long slide title and inline command were shortened or moved to a code block; final text, formulas, tables, and code remain readable without clipping."
+      },
+      "context_subtitles": 68
+    },
+    "execution_scope": "Inspected primary-source derivations and selected electricity-study passages and tables. Executed two original standard-library programs, all 47 inference tests, and independent decimal transformations. Rebuilt notes, Marketing Dialectics, Sessions 9 and 14, and the combined 675-page slides; checked changed rendered pages and all embedded Python listings. No upstream code or empirical utility panel was executed."
+  },
+  "causal_authority_checks_2026_12_05": {
+    "revision": "2026-12-05-causal-methods-and-intellectual-authority",
+    "visual_review": {
+      "note_pdf_pages": [
+        1,
+        2,
+        12,
+        15,
+        16,
+        18,
+        19,
+        57,
+        58,
+        292,
+        293,
+        295,
+        296,
+        411,
+        412,
+        768,
+        769,
+        770,
+        771,
+        772
+      ],
+      "dialectics_pdf_pages": [
+        1,
+        2,
+        193,
+        194,
+        195,
+        196,
+        197
+      ],
+      "syllabus_pdf_pages": [
+        1,
+        2
+      ],
+      "session_pdf_pages": {
+        "S01": [
+          39,
+          40
+        ],
+        "S02": [
+          42
+        ],
+        "S07": [
+          32
+        ],
+        "S09": [
+          3
+        ],
+        "S10": [
+          35,
+          44
+        ],
+        "S14": [
+          13,
+          22,
+          34
+        ]
+      },
+      "finding": "Changed and adjacent pages were rendered and inspected; prose, titles, diagrams, captions, equations, and code are readable without clipping."
+    },
+    "source_review": "../01_Resources/55_Identification_and_Consumer_Protection/REVIEW_SCOPE.json",
+    "review_verification": "../01_Resources/55_Identification_and_Consumer_Protection/REVIEW_VERIFICATION.md",
+    "note_pages": 859,
+    "dialectics_pages": 284,
+    "session_checker_local_links": 1001,
+    "combined_pages_text_matches_individual_decks": 675,
+    "unchanged_decks_content_stream_comparison": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      11,
+      12,
+      13,
+      15
+    ],
+    "overfull_boxes": 0,
+    "missing_characters": 0,
+    "artwork_changes": 0,
+    "timing_changes": 0,
+    "assessment_policy_changes": 0
   }
 }

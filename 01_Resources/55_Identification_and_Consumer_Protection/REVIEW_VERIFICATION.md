@@ -10,11 +10,13 @@ The [original example](../../03_Data_and_Code/Causal_Evidence_and_Unity/README.m
 
 ## Documents and Slides
 
-The full lecture notes and standalone Marketing Dialectics document were rebuilt with Pandoc and Tectonic. Their lengths are 853 and 280 PDF pages. The updated builds reported no overfull boxes or missing characters. Existing underfull-box and package warnings remain.
+The full lecture notes and standalone Marketing Dialectics document were rebuilt with Pandoc and Tectonic. Their lengths are 859 and 284 PDF pages. The updated builds reported no overfull boxes or missing characters. Existing underfull-box and package warnings remain. The two-page syllabus was regenerated with ReportLab.
 
-Rendered inspection covered the new M6 section and surrounding pages (full PDF pages 405–409), the new M9 section and surrounding pages (761–766), the added glossary entries (832 and 840), and the affected covers and contents pages. The standalone M9 addition and its boundary were also inspected on PDF pages 189–193. Tables, equations, code, and prose were readable without clipping.
+Rendered inspection covered the new or reflowed prose and its boundaries on full PDF pages 15–16, 18–19, 57–58, 292–293, 295–296, 411–412, and 768–772, as well as cover page 1 and contents pages 2 and 12. Standalone Marketing Dialectics pages 1–2 and 193–197 and both syllabus pages were inspected. Prose, figures, equations, and code remained readable without clipping.
 
-Sessions 10 and 14 were rebuilt from their maintained source. Rendered inspection covered changed slides 43 and 45 in Session 10 and slides 10, 13, 22, and 38 in Session 14. The combined deck was regenerated. The session checker verified 15 sessions, 675 slides, 45 slides per session, 170 minutes per session, 15 midpoint activities, and 996 local links. Existing artwork and editable diagrams were preserved.
+All 15 session decks were compiled from maintained sources. Rendered inspection covered Session 1 slides 39–40, Session 2 slide 42, Session 7 slide 32, Session 9 slide 3, Session 10 slides 35 and 44, and Session 14 slides 13, 22, and 34. Unchanged session PDFs were preserved after exact comparison of all their page-content streams. All 675 pages of the combined deck match their individual decks in extracted text. The session checker verified 15 sessions, 45 slides and 170 minutes per session, 15 midpoint activities, and 1,001 local links. Artwork and editable diagrams were preserved.
+
+The seven-part critique in M9 §9.90 is integrated into M1, M2, M5, and M6, the corresponding slides, both resource catalogs, syllabus coverage, and optional exercises. The new activity preserves the existing 25-minute allocation. Source claims, philosophical applications, and hypothetical mechanisms remain distinguishable. Students can reject the course critique through supported argument.
 
 ## Publication Checks
 

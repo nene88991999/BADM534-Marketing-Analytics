@@ -420,13 +420,13 @@ Measuring from before commitments gives a completed-project increment of 10, fro
 
 Source: ../03_Data_and_Code/Bad_Controls/README.md
 
-## Slide 35: Research Design and Dataset Selection
+## Slide 35: Design Opportunities Can Select the Question
 
-- Define the intervention, population, outcome, and horizon.
-- Retain canceled and pending proposals when the question concerns the pipeline.
-- Require an unexposed baseline and a defensible donor group.
+- Defend the question’s importance alongside design feasibility.
+- Ask how institutional access selects the available records.
+- Retain canceled and pending projects when the question concerns the pipeline.
 
-Recent operating records may omit the stages that generate the burden of interest. Selection can cause an internal-validity problem when the counterfactual is wrong and an external-validity problem when a valid selected-population effect is generalized. A stated reason for a time window does not establish either validity condition. New data and precise estimation can coexist with a fundamentally inadequate comparison.
+Recent operating records may omit the stages that generate the burden of interest. Selection can cause an internal-validity problem when the counterfactual is wrong and an external-validity problem when a valid selected-population effect is generalized. A stated reason for a time window does not establish either validity condition. New data and precise estimation can coexist with a fundamentally inadequate comparison. Original Mixtape §6.1.4 advises learning institutional assignment rules and building relationships to locate discontinuities. This can improve the chosen design. The further question concerns projects excluded by access and design availability. An access holder may expose billing records while withholding disputed obligations; this is a hypothetical selection mechanism, not a claim about a documented sponsor. A defensible baseline and donor group remain necessary for the proposed causal comparison. M9 §9.90.3; https://mixtape-1ed.netlify.app/06-regression_discontinuity.
 
 Source: ../01_Resources/44_Bad_Controls_and_Project_Exposure/README.md
 
@@ -522,13 +522,13 @@ The DiD checklist asks how the research question can be expressed as an average 
 
 Source: [Chapter review](../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md). M9 §9.89. [Remix §10.14](https://mixtape.scunning.com/10-complex_diff_in_diff).
 
-## Slide 44: An Inquiry Matched to the Unresolved Mechanism
+## Slide 44: Evidence That Could Defeat the Claim
 
-- Trace investment, recovery requests, approval, and billing.
-- Compare contracts and the relevant customer classes.
-- Retain evidence of guarantees and offsets.
+- Specify a rival account of the observed price pattern.
+- Seek records that favor the rival as well as the preferred account.
+- State what would require narrowing or withdrawing the claim.
 
-An institutional inquiry can proceed while a causal magnitude remains uncertain. The records must distinguish anticipated recovery from approved and collected amounts, and account for arrangements that protect households.
+An institutional inquiry can proceed while a causal magnitude remains uncertain. The records must distinguish anticipated recovery from approved and collected amounts, and account for arrangements that protect households. Trace investment, recovery requests, approval, billing, customer classes, guarantees, and offsets. Flat average prices could coexist with delayed recovery, offsetting demand changes, or burdens concentrated on a customer class. These are hypotheses requiring evidence. The Remix courtroom analogy assigns the researcher a prosecution role while also demanding falsification. A prosecutor’s directed brief creates a tension with inquiry that allows the question and preferred conclusion to change. Preserve the text’s actual safeguards and ask whether the researcher has sought the strongest rival account. M6 §6.59 and M9 §9.90.4; Cunningham, The Remix, §9.7, https://mixtape.scunning.com/09-difference_in_differences.
 
 Source: Marketing Analytics Lecture Notes. [M6 lecture notes](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
 

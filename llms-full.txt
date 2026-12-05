@@ -599,7 +599,8 @@ Generated from course.json and the source files identified below. This file cont
     "03_Data_and_Code/Data_Center_Power/DATA_DICTIONARY.md",
     "01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md",
     "01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md",
-    "03_Data_and_Code/Causal_Evidence_and_Unity/README.md"
+    "03_Data_and_Code/Causal_Evidence_and_Unity/README.md",
+    "07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -648,12 +649,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-12-05-causal-truth-unity-and-protection",
+    "revision": "2026-12-05-causal-methods-and-intellectual-authority",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 853,
+    "pages": 859,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -867,7 +868,7 @@ Generated from course.json and the source files identified below. This file cont
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "2026-12-05-causal-truth-unity-and-protection",
+    "revision": "2026-12-05-causal-methods-and-intellectual-authority",
     "context_subtitles": 67,
     "artwork_review": "05_Slides/assets/aesthetic_review.json",
     "artwork_reviewed_on": "2026-12-03"
@@ -913,7 +914,7 @@ Generated from course.json and the source files identified below. This file cont
     "markdown": "02_Syllabus/Marketing_Analytics_Syllabus.md",
     "pdf": "02_Syllabus/Marketing_Analytics_Syllabus.pdf",
     "term": "Spring 2027",
-    "updated_on": "2026-11-27",
+    "updated_on": "2026-12-05",
     "grading_status": "not released",
     "attendance_and_late_work_policy_status": "not released",
     "calendar_source": "https://senate.illinois.edu/academic_calendars/2026-2027ac.pdf",
@@ -954,12 +955,12 @@ Generated from course.json and the source files identified below. This file cont
     "resources": "01_Resources/15_Marketing_Dialectics/README.md",
     "catalog": "01_Resources/15_Marketing_Dialectics/catalog.json",
     "example": "03_Data_and_Code/Marketing_Dialectics/README.md",
-    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction; direct human claims, residual shareholder returns under fixed payments, and reasonable evidentiary principles for unequal burdens; virtual consumer records, functional selfhood, representation, and authorization; relational unity, truthmaking, construct comparability, and the target of meta-analysis",
+    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction; direct human claims, residual shareholder returns under fixed payments, and reasonable evidentiary principles for unequal burdens; virtual consumer records, functional selfhood, representation, and authorization; relational unity, truthmaking, construct comparability, and the target of meta-analysis; conceptual premises, interpretive inquiry, access-driven research agendas, prosecutorial persuasion, and the intellectual authority of causal methods",
     "source_records": 41,
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 280,
+    "pages": 284,
     "figures_count": 45,
     "updated_on": "2026-12-05",
     "glossary": "06_Lecture_Notes/Glossary.md",
@@ -1465,7 +1466,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-12-03-calibration-and-study-comparability",
+  "revision": "2026-12-05-causal-methods-and-intellectual-authority",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2250,26 +2251,34 @@ Generated from course.json and the source files identified below. This file cont
     "verification": "03_Data_and_Code/Identification_and_Protection/VERIFICATION.md",
     "practice": "07_Labs/Evidence_Standards/README.md",
     "sections": [
-      "M6 \u00a7\u00a76.52\u20136.55, 6.58",
-      "M9 \u00a7\u00a79.86, 9.89"
+      "M1 \u00a71.1.1",
+      "M2 \u00a72.1",
+      "M5 \u00a75.28.1",
+      "M6 \u00a7\u00a76.1.1, 6.52\u20136.55, 6.58\u20136.59",
+      "M9 \u00a7\u00a79.86, 9.89\u20139.90"
     ],
     "sessions": [
+      1,
+      2,
+      7,
+      9,
       10,
       14
     ],
-    "reading_entries": 15,
+    "reading_entries": 16,
     "new_local_source_files": 9,
     "original_programs": 2,
     "new_tikz_figures": 2,
     "new_slides": 8,
-    "scope": "Chapter-level critique of causal curricula with selected close reading, source counterevidence, Betti on unity, data artifacts, and contractualist reasons. Exact synthetic joint-outcome and common-witness examples. No empirical re-estimation or established societal effect of a textbook.",
+    "scope": "Chapter-level critique with selected close reading and source counterevidence. Philosophical scrutiny of conceptual premises, interpretation, research agendas, prosecutorial persuasion, explanatory unity, evidentiary burdens, and methodological authority. Exact synthetic joint-outcome and common-witness examples. No empirical re-estimation or established societal effect of a textbook.",
     "critical_review": "01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md",
     "chapter_review": "01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md",
     "review_scope": "01_Resources/55_Identification_and_Consumer_Protection/REVIEW_SCOPE.json",
     "review_verification": "01_Resources/55_Identification_and_Consumer_Protection/REVIEW_VERIFICATION.md",
     "joint_outcomes_example": "03_Data_and_Code/Causal_Evidence_and_Unity/README.md",
     "reviewed_online_pages": 32,
-    "retrieved_companion_files": 23
+    "retrieved_companion_files": 23,
+    "authority_exercise": "07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md"
   },
   "tobacco_advertising": {
     "status": "available",
@@ -2796,7 +2805,7 @@ Full code is printed in the [notes](06_Lecture_Notes/README.md) and saved with [
 
 ## Recurring Decisions
 
-- **Causal findings and empirical priorities:** M6 §6.58 distinguishes an average effect from individual harm; M9 §9.89 examines whether causal identification supplies an adequate organizing purpose for empirical work. The [critical reading](01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md) connects Betti on unity, data artifacts, and justification to affected people. Sessions 10 and 14 use the same examples and preserve opposing source evidence.
+- **Causal findings and intellectual authority:** M1 §1.1.1 and M2 §2.1 examine how questions and records are selected; M5 §5.28.1 defends the independent value of interpretation. M6 §§6.1.1 and 6.58–6.59 distinguish causal purposes, individual harm, and inquiry open to rival explanations. M9 §§9.89–9.90 examine truth, explanatory unity, and the authority claimed for causal methods. The [critical reading](01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md) and [argument exercise](07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) preserve source defenses and require conditions for revision. Sessions 1, 2, 7, 9, 10, and 14 integrate these questions.
 - **Household electricity costs:** measurement in M2, regression in M3, qualitative disclosures in M5, inverse power and project exposure in M6, communication in M8, and stakeholder justification in M9. The critique distinguishes weak detection from evidence of negligible harm.
 - **Pricing and consumer protection:** demand in M4, controls and pooling in M6, pricing systems in M8, and individual reasons, authority, and legal frameworks in M9.
 - **Subscription fees and retention:** lifetime value in M4 and Session 6 leads to the sunk-cost salience case in M9 §9.7 and Session 14. The worked comparison separates current benefits from pressure to justify a past payment.
@@ -2987,6 +2996,10 @@ For AI-assisted recommendations, identify the exact source passage or table, its
 
 Use the [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) and its [reading guide](08_Wiki/scanlon/GUIDE.md) for optional M9 practice. Separate exact excerpts, descriptive and causal claims, moral premises, and the conclusion about what ought to follow. Compare reasonable objections to a principle and a feasible alternative. Local keyword cues select passages for consideration; they establish no moral verdict. Imported LLM suggestions require contextual review even when quotations match. The app's optional prompt establishes no permission for AI use in a graded assignment.
 
+## Critique the Authority of a Method
+
+Use M9 §9.90, the [Mixtape source review](01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md), and the [argument exercise](07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md). Ask whether the method's technical merits justify the particular authority claimed over research priorities, interpretation, explanation, or action. Preserve the passage's scope and strongest defense; distinguish its actual claim from an extension being criticized. Test the course argument as critically as the source. Betti's critique of fact entities supplies no theorem against causal inference, and a hypothetical mechanism supplies no finding about a textbook's societal effects. Identify what evidence or argument would require revision.
+
 ---
 
 ## Source: 02_Syllabus/README.md
@@ -3018,6 +3031,8 @@ Update the meeting fields and release pointers in [course.json](../course.json),
 ## Topic and Case Selection
 
 The [teaching plan](TEACHING_PLAN.md) allocates cases within the confirmed meetings. The [course map](../COURSE_MAP.md) links all worked examples, readings, and optional practice, including subscription-fee salience, household electricity costs, pricing, and AI-assisted analysis.
+
+The syllabus also identifies critical examination of methodological authority as a learning objective. The [causal-methods exercise](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) connects this objective to source-based argument and reasonable disagreement.
 
 ---
 
@@ -3393,6 +3408,8 @@ The [DeepInfer guide](../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) s
 
 M6 §§6.32.1 and 6.33.4 add [conditional p-value calibration](../01_Resources/41_Statistical_Claims_and_Decisions/PVALUE_CALIBRATION.md) and [electricity-study comparability](../01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md), with complete Python and household-threshold calculations. M8 §8.31.2 and M9 §9.60.6 connect the comparisons to public claims and evidence synthesis.
 
+M1 §1.1.1, M2 §2.1, M5 §5.28.1, M6 §§6.1.1 and 6.59, and M9 §9.90 extend the critique to methodological authority. The arguments examine conceptual premises, interpretive inquiry, access-driven research agendas, prosecutorial persuasion, explanatory unity, and the personal burdens of evidentiary rules. The [optional exercise](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) requires a source passage, its strongest defense, a feasible alternative, and conditions for revision.
+
 ---
 
 ## Source: 06_Lecture_Notes/Preface.md
@@ -3408,6 +3425,8 @@ The emphasis on measurable outcomes can also influence which goals receive atten
 I place this judgment in the reasons people can offer one another (Scanlon, 1998, 2009). A marketing practice should be assessed through principles that those affected could not reasonably reject, considering the burdens and feasible alternatives from their respective positions. Commercial advantage and statistical precision supply some reasons for a decision. Consumers' interests, commitments, and authority over their own lives supply others. A defensible ethical position need not wait for every relevant consideration to acquire a numerical measure. It requires explicit premises, attention to objections, and scrutiny of the factual claims on which it rests.
 
 Standards of evidence also allocate consequences. Marketing has adopted influential methods from economics, including designs for causal identification. I question the further convention that a concern deserves attention only after it satisfies those methods. A demanding threshold can prevent mistaken intervention while leaving people exposed to serious harm, especially when available comparisons have little power. Credible indications of harm should give affected people a place in the inquiry and can justify detailed qualitative investigation before a precise causal estimate exists. Testimony, institutional records, and competing explanations deserve scrutiny on their evidential merits. The threshold for opening an investigation requires its own justification; it need not equal the threshold for asserting causation or imposing a remedy. I assess both errors, who bears them, and the available responses.
+
+I also question the intellectual authority granted to a causal curriculum when it becomes a general standard for empirical inquiry. A technically accomplished design earns authority over the comparison its assumptions support. It does not earn the authority to decide which questions matter, which experiences deserve representation, or whose objections can be dismissed. The critique of *Causal Inference: The Mixtape* in §9.90 examines that overreach through its treatment of qualitative inquiry, advice about institutional access, and prosecutorial metaphor (Cunningham, 2021; n.d.). Its substantive cautions remain part of the assessment. Acknowledging other traditions leaves the organization of intellectual attention open to criticism.
 
 The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the limits of allowing empirical observation to define the whole discussion. A behavioral model represents a person under recorded conditions. The person’s standing as a free and morally accountable agent raises further practical questions. I regard noumenal considerations as a reason to resist treating an empirical representation as an exhaustive account of the person; they do not supply hidden quantities for a future model to estimate. Marketing analytics can be technically accomplished while pursuing a purpose that remains morally objectionable. Responsible judgment therefore includes asking when analytical evidence advances the discussion and when the argument requires reasons that measurement alone cannot provide.
 
@@ -4225,6 +4244,10 @@ Session 9 includes conditional p-value calibration; Session 14 compares electric
 
 Sessions 10 and 14 connect causal findings to empirical priorities, joint outcomes, and justification. Session 10 closes with two synthetic populations whose identical average effect conceals different shares harmed. Session 14 connects evidence synthesis to a common witness and offers the Mixtape critique within its existing midpoint activity. The [chapter review](../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md) and [exact code](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md) preserve sources and calculations. Both meetings retain 45 slides and 170 minutes.
 
+## Causal Methods and Intellectual Authority
+
+Sessions 1, 2, 7, 9, 10, and 14 integrate the critique in M9 §9.90. The projected comparisons address who selects a question, what records represent, the independent value of interpretation, causal purposes, access-driven agendas, rival explanations, and the limits of technical authority. Session 14 offers the [source-based argument exercise](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) within the existing 25-minute activity. Presenter notes preserve the source's strongest defenses and distinguish source claims from course applications.
+
 ---
 
 ## Source: 05_Slides/AGENTS.md
@@ -4911,6 +4934,12 @@ The [DeepInfer source guide](../01_Resources/27_AI_Inference_Efficiency/DEEPINFE
 
 The [Mixtape review](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md) and [chapter map](../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md) connect source-specific criticism and counterevidence to M6 §6.58 and M9 §9.89. The philosophical application distinguishes truth, ontological unity, empirical causation, and reasonable rejection (Betti, 2015; Thomasson, 1999, 2003; Scanlon, 1998; Douglas, 2000). [Exact synthetic calculations](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md) establish the common-witness and joint-outcome examples. Sessions 10 and 14 and the evidence-standards practice use these materials. Source copies and private research notes remain outside publication; review scope is recorded with the public guide.
 
+## Causal Methods and Intellectual Authority
+
+M9 §9.90 develops seven objections to treating a causal curriculum as a governing framework for empirical inquiry. The objections are introduced through question selection in M1 §1.1.1, data meaning in M2 §2.1, interpretation in M5 §5.28.1, and the purposes and conduct of causal inquiry in M6 §§6.1.1 and 6.59. Sources include the original Mixtape introduction, regression-discontinuity advice, and synthetic-control introduction; the Remix scope statement, courtroom analogy, and DiD checklist; and the philosophical arguments on transport, unity, and reasonable rejection (Cartwright, 2010; Betti, 2015; Scanlon, 1998).
+
+Sessions 1, 2, 7, 9, 10, and 14 carry the arguments into projected content and presenter notes. The [25-minute exercise](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) makes the source's strongest defense and a reason to reject the course critique part of the response. The criticism of intellectual authority requires no claim about authorial motives or measured harm to readers.
+
 ---
 
 ## Source: 03_Data_and_Code/mHealth/recurring_examples/results/VISUALIZATION.md
@@ -5444,6 +5473,12 @@ Session 9 uses slide 12 for a conditional p-value calibration, retaining the tes
 
 Session 10 uses slides 43 and 45 for the scope of causal authority and the distinction between average effects and individual harm. Session 14 extends the pooling and claim-scope discussions on slides 10 and 13, the activity opening on slide 22, and the data-artifact discussion on slide 38. The Mixtape reading is an alternative within the existing 25-minute midpoint activity. The [critical review](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md), M6 §6.58, and M9 §9.89 supply the extended arguments. Both meetings retain 45 slides, 170 minutes, and the existing break.
 
+## Intellectual Authority and Causal Inquiry
+
+Session 1 slides 39–40 and Session 2 slide 42 examine the selection of questions and objects. Session 7 slide 32 examines the independent value of interpretive inquiry. Session 9 slide 3 introduces the purposes of causal work. Session 10 slides 35 and 44 address design opportunities, institutional access, and evidence that would defeat a preferred claim. Session 14 slides 13, 22, and 34 connect explanatory unity, moral burdens, and the limits of methodological authority. M9 §9.90 supplies the extended arguments.
+
+The [causal-methods worksheet](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) is an alternative within Session 14's existing midpoint activity. Its phases take 3, 7, 7, 5, and 3 minutes. Source counterevidence and a condition for rejecting the course critique are required parts of the discussion.
+
 ---
 
 ## Source: 02_Syllabus/TEACHING_PLAN.md
@@ -5524,6 +5559,12 @@ The [utility-call sequence](../05_Slides/C03_Utility_Calls_and_Household_Costs.m
 ## AI Benchmark Assumptions and Evaluation Records
 
 Within existing coverage, Session 1 connects runtime records to reproducibility, Session 7 preserves raw answers in generator–judge comparisons, and Session 11 compares benchmark assumptions and fixed-response service outcomes. The [source guide](../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) and [optional practice](../07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md) retain task denominators and scoring rules. Meeting dates, 170-minute allocations, and assessment status are unchanged.
+
+## Causal Methods and Intellectual Authority
+
+M1 §1.1.1, M2 §2.1, M5 §5.28.1, M6 §§6.1.1 and 6.59, and M9 §9.90 develop the philosophical critique of causal curricula. Sessions 1 and 2 examine the authority to select a question and define its object. Session 7 examines the independent value of interpretation. Sessions 9 and 10 distinguish attribution, explanation, and intervention, then examine how institutional access and the pursuit of a preferred conclusion shape inquiry. Session 14 asks whether technical expertise justifies authority over evidentiary rules and the burdens they impose.
+
+Use the [source review](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md) and the [25-minute alternative activity](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md). Students reconstruct the source's strongest defense and can reject the course critique through a supported argument. The activity uses the existing midpoint allocation.
 
 ---
 
@@ -5728,6 +5769,10 @@ The [December 31, 2024 stipulated order](https://www.ftc.gov/system/files/ftc_go
 
 M9 §9.18.5 distinguishes a model's prediction, its representation of customer reasons, authority to act for a person, and possible artificial moral standing. The [experiment](../03_Data_and_Code/Virtual_Twins/README.md) supports scrutiny of edited commitments without treating generated approval as consent. The argument uses the contractualist framework in M9 §§9.28–9.32 and the functional-self proposal (Yoshizawa and Kanai, 2026). It introduces no new legal proposition or course AI-use rule.
 
+## Methodological Authority and the Costs of Ignorance
+
+M9 §9.90 examines whether a method's technical merits justify authority over questions, forms of understanding, and rules for acting on documented burdens. The Scanlonian application compares personal objections to requiring a preferred causal design before investigation with objections to a feasible inquiry or safeguard. An institution must justify who bears the costs of unresolved evidence. This is a philosophical argument about an evidentiary principle; it does not attribute that principle verbatim to a textbook or establish legal powers. M1, M2, M5, and M6 introduce the conceptual and empirical premises, with an [optional argument exercise](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md).
+
 ---
 
 ## Source: 03_Data_and_Code/Earnings_Calls/README.md
@@ -5893,7 +5938,7 @@ Executed November 2, 2026 using the supplied snapshot. Four analysis programs an
 
 Marketing decisions require evidence about customer preferences, behavior, and responses to a firm's actions. The course applies measurement, visualization, regression, conjoint analysis, segmentation, lifetime value, text and network analysis, experiments, causal inference, prediction, and recommendation to product design, acquisition, retention, pricing, and budgets.
 
-Students use AI-assisted Python to specify questions, verify calculations, and interpret results. Marketing Dialectics applies Kantian, Confucian, and Scanlonian reasoning to agency, conflicts of interest, and regulation. Cases include subscription-fee salience, household electricity costs, pricing, and online engagement. Disciplinary history, the phenomena–noumena distinction, and Chicago price theory connect measurement to persons, obligations, and market justification. Students assess objectives, evidence, and the unequal consequences of false alarms and missed harm, distinguishing grounds for investigation from proof of causation.
+Students use AI-assisted Python to specify questions, verify calculations, and interpret results. Marketing Dialectics applies Kantian, Confucian, and Scanlonian reasoning to agency, conflicts of interest, and regulation. Cases include subscription-fee salience, household electricity costs, pricing, and online engagement. Disciplinary history, the phenomena–noumena distinction, and Chicago price theory connect measurement to persons, obligations, and market justification. Students examine the authority of causal methods, interpretive inquiry, and the unequal costs of uncertainty, distinguishing grounds for investigation from proof of causation.
 
 ## Learning Objectives
 
@@ -5903,7 +5948,7 @@ Students use AI-assisted Python to specify questions, verify calculations, and i
 - Apply marketing analytics methods; distinguish descriptive patterns, prediction, and causal effects; justify controls, populations, and observation windows.
 - Evaluate AI-assisted workflows through independent checks, statistical design, meaningful-effect bounds, and the costs of false positives and missed harm.
 - Justify recommendations using evidence, clear figures, customer consequences, and critical examination of ethical premises.
-- Reconstruct arguments; distinguish fit, identification, and valuation; justify investigation or protection under uncertainty; state reasons for revising a conclusion.
+- Critique methodological authority; distinguish fit, identification, interpretation, and justification; defend inquiry or protection under uncertainty; state reasons for revision.
 
 ## Class Format and Materials
 
@@ -10264,6 +10309,61 @@ This distinction matters before a result is overturned. Presenting a provisional
 Truth concerns whether the proposition holds; epistemic warrant concerns the reasons for accepting it. A true causal proposition can have revisable support. An estimate from another population or intervention can concern a different proposition, so disagreement across those estimates need not overturn the first. The relevant ex ante criticism examines whether the original assertion accurately represented its support and live alternatives. Later vindication does not excuse an initially overstated claim, and later revision does not by itself establish that an initially qualified judgment was irresponsible.
 
 The distinction between true statements and facts as additional entities makes it especially important to examine what the causal label is being asked to accomplish (Betti, 2015). A published estimate acquires no immunity to correction through that label. Institutions ought to preserve access to underlying records, permit rival explanations to be examined, and state conditions for revision. A consumer's evidence or objection should remain assessable when it challenges a prestigious causal result.
+
+
+## 9.90 Causal Methods and Unearned Intellectual Authority
+
+\noindent A consumer representative evaluating a research claim needs to know which authority the analysis has earned. A study may establish a credible intervention contrast while leaving the importance of its question, the meaning of its outcome, and the justification of its recommendation disputed. Treating its design as sufficient authority over those further judgments allows a methodological accomplishment to settle questions it has not answered.
+
+*Causal Inference: The Mixtape* offers a much stronger education in executing a research program than in examining whether that program deserves to organize our understanding of society (Cunningham, 2021; n.d.; [chapter review](../../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md)). Its technical sophistication supplies no philosophical entitlement to govern empirical inquiry. The criticism concerns the wider authority attached to identification, with a direct textual objection to how qualitative inquiry is characterized. Institutional expertise, sensitivity analysis, and acknowledgment of other traditions are substantive strengths. They leave the hierarchy of intellectual purposes open to challenge.
+
+### 9.90.1 Methodological Correctness Leaves Conceptual Premises Unsettled
+
+\noindent The first-edition introduction presents scientific methodologies as the foundations of scientific knowledge and condemns arranging evidence to obtain a desired answer (Cunningham, 2021, §1.3, [chapter](https://mixtape-1ed.netlify.app/01-introduction)). The condemnation is warranted. The positive account remains philosophically thin when procedural conscientiousness carries the burden of explaining why a conclusion deserves acceptance. A sound estimator applied to a defective representation can produce a carefully calculated answer about the wrong object.
+
+Consider an active-subscription field that includes people awaiting confirmation of cancellation. An intervention effect on that field does not settle whether people chose to continue. The definition of activity, the observation process, and the relation between recorded status and voluntary conduct require prior arguments. Estimation depends on these conceptual decisions without establishing their adequacy. The same problem arises when an electricity revenue-per-MWh measure is interpreted as the burden on a household. A method cannot confer authority on the conceptual choices that make its application possible.
+
+### 9.90.2 A Hierarchy of Methods Can Misjudge Forms of Understanding
+
+\noindent The original synthetic-control chapter introduces qualitative case studies through causal-effect questions and associates the absence of an explicit counterfactual with description and speculation (Cunningham, 2021, §10.1, [chapter](https://mixtape-1ed.netlify.app/10-synthetic_control)). This is an intellectually restrictive characterization. Historical and interpretive inquiry can examine the formation of institutions, the meaning of an obligation, and the reasons people give for accepting or contesting a practice. Its accomplishments need to be assessed against those purposes.
+
+A customer advocate who establishes how a contract assigns authority to dispute a charge has learned something consequential. An average effect of a disclosure does not replace that understanding. Judging the interpretation as an incomplete causal evaluation commits a category mistake. The strongest defense of the passage is its setting within a chapter about estimating intervention effects. That defense establishes a legitimate local purpose for the method. It supplies no general hierarchy in which other forms of understanding acquire value only as inputs to identification.
+
+### 9.90.3 Access and Design Opportunities Can Select the Agenda
+
+\noindent Advice to cultivate relationships with firms and government administrators offers a practical route to discontinuity designs, starting from a topic of interest (Cunningham, 2021, §6.1.4, [chapter](https://mixtape-1ed.netlify.app/06-regression_discontinuity)). The availability of records and assignment thresholds can consequently affect which questions become research projects. Institutions that control access can influence the outcomes observed and comparisons available even without directing the final coefficient.
+
+This selection can leave poorly recorded experiences and inconvenient institutional questions outside the professionally tractable agenda. The claim is a mechanism to examine, with no estimated prevalence attached to it. A technically credible project does not establish that the process selecting it served the people most affected. A philosophy of empirical inquiry must defend both the quality of the answer and the allocation of attention that made its question prominent.
+
+The revised DiD checklist asks researchers to express their question as an average treatment effect and justify that choice; its final step permits abandoning DiD (Cunningham, n.d., §10.14, [chapter](https://mixtape.scunning.com/10-complex_diff_in_diff)). Those instructions are coherent within a DiD project. Promoting them into a universal criterion of empirical importance requires an argument that the checklist does not supply. The question's worth survives independently of whether a convenient design exists.
+
+### 9.90.4 Persuasion and Inquiry Can Require Different Conduct
+
+\noindent The revised courtroom analogy distinguishes an assertion from its evidence and asks for policy uptake, falsifications, and mechanisms. It also assigns the researcher a prosecutorial role (Cunningham, n.d., §9.7, [chapter](https://mixtape.scunning.com/09-difference_in_differences)). This role encourages scrutiny because constructing a persuasive case for a designated conclusion differs from examining which conclusion the available evidence supports. Discovering that the preferred claim should be abandoned can be a successful research outcome.
+
+The source's demand for falsification is a substantial defense. It does not remove the tension in the metaphor. A study needs serious examination of rival accounts, including accounts that challenge its treatment, outcome, or institutional representation rather than merely another regression specification. Record evidence favorable to the rival and state what would change the original interpretation. Persuasive coherence and epistemic adequacy require separate assessment; the researcher remains accountable for the distinction.
+
+### 9.90.5 A Causal Label Cannot Supply Explanatory Unity
+
+\noindent A sequence from an estimated contrast to a causal interpretation, a mechanism, a general explanation, and a recommendation contains several inferences. Each requires support. Precision in the estimated contrast cannot discharge the later obligations. Even exact marginal outcomes can leave individual harms unidentified, as §6.58 shows. Several valid studies also need a common object and compatible conditions before their claims support a unified conclusion (§9.89.2).
+
+The distinction between a true statement and an additional fact entity sharpens scrutiny of the status granted to a result (Betti, 2015, chs. 2–3, [book](https://mitpress.mit.edu/9780262029216/against-facts/)). It does not refute causal inference or show that potential-outcome notation requires a compositional-fact ontology. Its methodological application is to demand an argument for every further relation attributed to a collection of results. Calling the collection causal supplies no missing connection. The unity of an explanation has to be demonstrated.
+
+### 9.90.6 Methodological Standards Can Allocate Moral Burdens
+
+\noindent A principle requiring a preferred causal design before investigating a documented burden can allocate the costs of unresolved attribution to the people already exposed. Those people may have serious reasons to reject the delay, especially when the institution controls relevant records. Others may reasonably object to an intrusive inquiry, an unfounded accusation, or a safeguard that threatens an essential service. Contractualist assessment compares those reasons against feasible alternatives (Scanlon, 1998, ch. 5, [excerpt](https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf)).
+
+The label rigorous supplies no moral justification for that allocation. Identify the evidence available, the personal burden, the cost of inquiry, and the proposed response. A request for billing records requires a different justification from a final sanction. Accurate attribution remains valuable because it can protect people from ineffective remedies and wrongful blame. The objection concerns giving one methodological standard exclusive authority over whether a concern receives attention.
+
+This principle is a course application that tests the authority granted to the framework. The cited passages establish methodological priorities and research advice. Evidence about institutional adoption and downstream decisions would be needed to show that the book caused this rule to operate. That distinction permits a forceful criticism of the rule without inventing its history.
+
+### 9.90.7 Acknowledgment of Alternatives Leaves the Hierarchy Open
+
+\noindent The revised account of causal traditions expressly limits its coverage and recognizes other approaches (Cunningham, n.d., ch. 2, [chapter](https://mixtape.scunning.com/02-which_causal_inference)). An objection that the book claims exhaustive coverage would therefore fail. Acknowledgment nevertheless supplies little justification for giving its selected methods governing authority. Repeated examples and exercises can center one achievement even when introductory prose recognizes others.
+
+Dialectical scrutiny allows an objection to alter the problem being investigated. An inquiry about increasing retention might become an inquiry about the authority to refuse, the meaning of an active-account record, or whether further persuasion should occur at all. Adding estimators while preserving the original objective does not address those objections. The framework must defend why its question and outcome deserve to organize the inquiry.
+
+The strongest authority earned by a causal design concerns the comparison its premises support. Decisions about research priorities, adequate social explanation, and the standing of affected people's objections require additional arguments. Giving the method authority over those decisions without supplying the arguments is an intellectual overreach.
 
 ---
 
@@ -16593,6 +16693,10 @@ Use the [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketi
 
 [Assess a Public Promise about Analytics](PUBLIC_ANALYTICS_CLAIMS.md) connects a public source, its missing premise, and an affected person’s reasons to a proposed channel decision. The 25-minute discussion preserves the source’s strongest qualification and a counterexample to the criticism.
 
+## Causal Methods and Intellectual Authority
+
+[Causal Methods and Intellectual Authority](CAUSAL_AUTHORITY.md) applies the strongest philosophical objections to specific Mixtape and Remix passages. The 25-minute alternative activity requires a source's strongest defense, a rival explanation, an affected person's objection, and a reason to revise or reject the course critique.
+
 ---
 
 ## Source: 01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md
@@ -16918,6 +17022,10 @@ Use [Evidence Standards and Reasonable Protection](../Evidence_Standards/README.
 ## Standalone Case Activity
 
 [Who Pays, and What Record Comes Next?](CASE_STUDY.md) provides the 25-minute midpoint exercise for the 45-slide utility-call sequence. It combines independent coding, a source comparison, a targeted records request, and a reasoned recommendation. The optional extension compares two executed passage-retrieval rules.
+
+## Interpretation and Causal Authority
+
+Read M5 §5.28.1 and M9 §9.90.2. State whether the question concerns meaning, institutional responsibility, a mechanism, or an intervention effect, then defend the evidence standard appropriate to that question. Use the [source-based argument exercise](../Philosophical_Arguments/CAUSAL_AUTHORITY.md) to assess the claim that a preferred causal design should organize all empirical work. Retain the strongest defense of the source and identify a reason to reject the proposed criticism.
 
 ---
 
@@ -19621,6 +19729,10 @@ python3 03_Data_and_Code/Heterogeneity_and_Consumer_Protection/harm_elasticity.p
 
 Use M9 §9.86.5 and the utility documents in M5 §5.27 to design an inquiry into a canceled data-center project's possible residential cost recovery. Identify the relevant project, tariff, decision dates, requested and approved charges, affected households, and alternative explanations. Preserve contrary cases and inaccessible records. Specify separately the evidence that warrants opening the inquiry, the evidence needed for causal attribution, and the reasons for any proposed interim response. Explain whose account would otherwise be absent from the record and what could change your conclusion.
 
+## The Authority to Set the Standard
+
+Read M9 §9.90.6 and use [Causal Methods and Intellectual Authority](../Philosophical_Arguments/CAUSAL_AUTHORITY.md). Identify the additional argument needed to turn a criterion for causal attribution into a rule governing investigation. Compare the strongest personal objections to waiting with objections to a feasible inquiry or safeguard. Defend the standard in terms of its consequences and reasons, preserving the distinction between an allegation, an investigation, and a remedy.
+
 ---
 
 ## Source: 03_Data_and_Code/Data_Production/artifact_results/README.md
@@ -20705,11 +20817,17 @@ Their application here asks who bears delayed protection, who controls evidence 
 
 ## Access, Versions, and Verification
 
-The [catalog](catalog.json) records 15 reading entries, including separate book chapters. Nine source files were retrieved into the ignored `local_sources/` folder; six entries reuse existing local readings. These entries are not 15 unique publications. Original copies and extracted text remain in Dropbox. Public files contain annotations, links, original figures, and synthetic teaching code.
+The [catalog](catalog.json) records 16 reading entries, including separate book chapters. Nine source files were retrieved into the ignored `local_sources/` folder; six entries reuse existing local readings, and one links to the inspected publisher text. Entries can refer to chapters of the same publication. Original copies and extracted text remain in Dropbox. Public files contain annotations, links, original figures, and synthetic teaching code.
 
 Inspection was selective: the catalog identifies passages, versions, hashes, and access. No reference software or empirical replication package was executed. The complete original calculation, independent checks, and output definitions are in the example folder. The data-center panel was not re-estimated.
 
 The December 5 review retrieved 32 pages across both book sites and 23 files from two official companion repositories. The chapter map covers every numbered chapter, with close reading of the listed passages. These corpus counts describe retrieved pages and files, not additional unique publications in the curated catalog. Public videos, all linked readings, and every technical derivation were outside the review. The discussion makes no claim to establish intent, reader conditioning, or net societal harm.
+
+## Causal Methods and Intellectual Authority
+
+M9 §9.90 develops the stronger critique of treating causal identification as a governing framework. Its seven arguments concern conceptual premises, the status of interpretation, access-driven agendas, prosecutorial persuasion, explanatory unity, evidentiary burdens, and the limits of acknowledged pluralism. The [critical review](MIXTAPE_REVIEW.md) distinguishes the source's actual teachings from additional claims about their authority. The [25-minute exercise](../../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) requires the strongest defense and a condition for rejecting the criticism. M1, M2, M5, and M6 introduce the corresponding questions within their substantive topics.
+
+Attribution, transport, and prediction under an implemented intervention require different supporting premises (Cartwright, 2010, §§4–5, [article](https://link.springer.com/article/10.1007/s11098-009-9450-2)). M6 §6.1.1 uses this distinction to examine the purposes of causal work; entry I16 records the source and inspection.
 
 ---
 
@@ -21527,6 +21645,8 @@ A comparison is defensible through an institutional argument. The possibility of
 
 The closing comparison can use [M6 §6.58](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md#658-average-effects-and-joint-counterfactual-outcomes): two populations share the same average effect while their shares harmed differ. Distinguish uncertainty about the average from non-identification of the joint counterfactual outcome. Use this question within the existing challenge period; the activity remains 25 minutes.
 
+M6 §6.59 adds a question for the existing challenge phase: which observation would favor a rival explanation or require withdrawal of the preferred claim? Compare delayed cost recovery, customer-class incidence, and protective contract provisions with the evidence actually available. Explain how inquiry can change its question as well as its estimate.
+
 ---
 
 ## Source: 05_Slides/activities/S11.md
@@ -21783,7 +21903,7 @@ Use [Assess a Public Promise about Analytics](../../07_Labs/Philosophical_Argume
 
 ## Causal Evidence as an Alternative
 
-Use the [Mixtape chapter review](../../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md) within the same five phases and 25 minutes. Choose the DiD checklist or courtroom analogy and read its qualification. Identify the strongest reason for the teaching, then assess a rule that would make an approved causal design a prerequisite for investigating a consumer burden. Compare the affected people's reasons with the burdens of a feasible alternative. Use the [common-witness and individual-harm examples](../../03_Data_and_Code/Causal_Evidence_and_Unity/README.md) to identify a claim that remains unresolved even if the causal estimate is correct. The task permits a reasoned defense of the source as well as a criticism.
+Use [Causal Methods and Intellectual Authority](../../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) and the [Mixtape chapter review](../../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md) within the same five phases and 25 minutes. M9 §9.90 develops the argument that technical competence supplies no authority to govern all empirical inquiry. Assess that argument against the source and its strongest defense. Choose the DiD checklist or courtroom analogy and read its qualification. Identify the strongest reason for the teaching, then assess a rule that would make an approved causal design a prerequisite for investigating a consumer burden. Compare the affected people's reasons with the burdens of a feasible alternative. Use the [common-witness and individual-harm examples](../../03_Data_and_Code/Causal_Evidence_and_Unity/README.md) to identify a claim that remains unresolved even if the causal estimate is correct. The task permits a reasoned defense of the source as well as a criticism.
 
 ---
 
@@ -28148,17 +28268,27 @@ A regulator deciding whether to investigate a household charge needs an account 
 
 The [chapter review](CHAPTER_REVIEW.md) records both the grounds for this criticism and the passages that constrain it. The [inspection record](REVIEW_SCOPE.json) distinguishes the archived first edition, the current *Remix*, and selected companion materials. The [worked example](../../03_Data_and_Code/Causal_Evidence_and_Unity/README.md) establishes two precise limits on combining causal or descriptive truths.
 
+## Intellectual Authority Requires a Further Argument
+
+The book does not establish a philosophical entitlement to govern empirical inquiry. Its technical sophistication supplies no such entitlement. It offers a stronger education in executing a research program than in examining whether that program deserves to organize our understanding of society. The strongest earned authority concerns what particular designs identify under specified conditions. Research priorities, adequate social explanation, and the standing of affected people's objections require further arguments.
+
+The first-edition claim that scientific methodologies ground scientific knowledge places substantial weight on procedural discipline (Cunningham, 2021, §1.3, [chapter](https://mixtape-1ed.netlify.app/01-introduction)). Condemning confirmation seeking is warranted. A philosophy of knowledge must also examine the conceptual choices that make a method applicable. A sound calculation can answer a defective question, use an inadequate representation, or omit the people whose burdens motivate the inquiry. A method cannot confer authority on those choices after the fact.
+
+The distinction is consequential for marketing. An identified effect on an active-subscription field can leave voluntary continuation unresolved when pending cancellation requests remain classified as active. An electricity price ratio can be precisely estimated while the household's obligation remains unmeasured. Neither concern is repaired by a better estimator of the same target. The philosophical weakness is the elevation of methodological achievement into authority over the objects and purposes of inquiry.
+
+The [seven-part argument in M9 §9.90](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#990-causal-methods-and-unearned-intellectual-authority) develops these objections with their strongest defenses. The [discussion exercise](../../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) requires a source passage, a counterpassage, a consequential objection, and a condition for revising the judgment.
+
 ## The Research Question Can Become Subordinate to the Design
 
 Finding a threshold, an instrument, or staggered adoption can reveal an informative comparison. It can also determine which substantive questions receive attention. Advice to develop relationships with administrators and firms whose rules create discontinuities illustrates this tension (Cunningham, 2021, §6.1.4, [chapter](https://mixtape-1ed.netlify.app/06-regression_discontinuity)). Institutional access and a usable cutoff make a question researchable; neither establishes its importance to those who bear the practice's costs. Where access holders choose which outcomes and records become available, an apparently neutral design agenda can inherit their priorities.
 
 The current DiD checklist makes the narrowing particularly visible. Its first step asks how the research question can be expressed as an average treatment effect, while its last step permits abandoning DiD (Cunningham, n.d., §10.14, [chapter](https://mixtape.scunning.com/10-complex_diff_in_diff)). This is sensible advice within a DiD project. As a general template for empirical economics, it privileges questions that fit that transformation. Whether a cancellation procedure gives a person an effective opportunity to refuse, whether a billing category conceals a disputed obligation, and whether institutional records accurately represent a relationship can merit inquiry before an average effect is the relevant object.
 
-Acknowledging other traditions does not settle this objection. The revised chapter on different traditions explicitly recognizes its selective scope, and the conclusion welcomes other routes into causal inference (Cunningham, n.d., [chapter 2](https://mixtape.scunning.com/02-which_causal_inference), [outro](https://mixtape.scunning.com/outro)). Such acknowledgments coexist with a sequence of worked examples, exercises, and achievement narratives that repeatedly returns to identifying effects. The question for a curriculum is how much intellectual and classroom authority each purpose receives. A disclaimer cannot by itself supply sustained practice in institutional description, conceptual criticism, interpretive inquiry, or justification to affected people.
+Acknowledging other traditions does not settle this objection. The revised chapter on different traditions explicitly recognizes its selective scope, and the conclusion welcomes other routes into causal inference (Cunningham, n.d., [chapter 2](https://mixtape.scunning.com/02-which_causal_inference), [outro](https://mixtape.scunning.com/outro)). Such acknowledgments coexist with a sequence of worked examples, exercises, and achievement narratives that repeatedly returns to identifying effects. The question for a curriculum is how much intellectual and classroom authority each purpose receives. Acknowledgment of alternatives supplies little justification for the hierarchy that remains. Dialectical engagement must permit an objection to alter the question, outcome, or objective itself. Sustained practice in institutional description, conceptual criticism, interpretive inquiry, and justification is necessary if those purposes are to receive comparable intellectual standing.
 
 ## A Hierarchy of Methods Can Become a Hierarchy of Questions
 
-The synthetic-control introduction contrasts qualitative case studies with quantitative comparative work, emphasizing the latter's explicit counterfactual comparison (Cunningham, 2021, §10.1, [chapter](https://mixtape-1ed.netlify.app/10-synthetic_control)). For estimating an intervention's effect, this distinction has force. Historical interpretation, reconstruction of an institution, and explanation of what an action means to participants can have other aims. Judging those inquiries primarily by whether they identify an effect risks treating their purposes as incomplete versions of the preferred task.
+The synthetic-control introduction contrasts qualitative case studies with quantitative comparative work, emphasizing the latter's explicit counterfactual comparison (Cunningham, 2021, §10.1, [chapter](https://mixtape-1ed.netlify.app/10-synthetic_control)). For estimating an intervention's effect, this distinction has force. Historical interpretation, reconstruction of an institution, and explanation of what an action means to participants can have other aims. Judging those inquiries primarily by whether they identify an effect treats their distinct purposes as incomplete versions of the preferred task. Applied as a general hierarchy, that is a category mistake. An interpretation of a disputed obligation succeeds through its evidence and reasoning; an intervention contrast need not answer the same question.
 
 The companion instruction to frame a study as an RCT similarly belongs to a course about causal studies. Its accompanying qualification recognizes that a question outside potential-outcome notation may simply be noncausal (Cunningham, n.d., *Causal Inference 1*, “Always frame your study as an RCT,” [source](https://github.com/Mixtape-Sessions/Causal-Inference-1/blob/bf24857f82254360d29b76aeff5c12d347b115ca/Slides/02-Unconfoundedness.tex)). The institutional danger arises when suitability for that notation becomes a requirement for an important empirical contribution. The cost is borne by questions and affected populations for which a clean contrast is scarce, even when the burdens themselves are well documented.
 
@@ -28172,7 +28302,7 @@ Credible identification can establish an average effect without identifying the 
 
 Descriptive reporting can therefore involve less overreach when it states the observed pattern and leaves attribution open. This comparative advantage concerns the claim actually made. Selective denominators, misleading categories, and reassurance from an average can make descriptive reporting harmful too. A well-supported causal comparison can reveal an otherwise concealed harm and prevent an ineffective remedy. The defensible principle is to match the authority of a conclusion to its warrant, then justify the action separately.
 
-The revised DiD courtroom analogy supplies a useful tension. It distinguishes a coefficient from supporting evidence and asks for program uptake, falsifications, event studies, and mechanisms. It also casts the researcher as a prosecutor persuading an audience of a causal claim (Cunningham, n.d., §9.7, [chapter](https://mixtape.scunning.com/09-difference_in_differences)). The first lesson strengthens scrutiny. The second can encourage a case-building posture if it displaces symmetric examination of rival explanations. A classroom should require the strongest alternative account, evidence favorable to it, and a stated condition for withdrawing the preferred claim. The analogy supplies grounds to examine this risk; it supplies no evidence of deliberate deception by the author.
+The revised DiD courtroom analogy supplies a useful tension. It distinguishes a coefficient from supporting evidence and asks for program uptake, falsifications, event studies, and mechanisms. It also casts the researcher as a prosecutor persuading an audience of a causal claim (Cunningham, n.d., §9.7, [chapter](https://mixtape.scunning.com/09-difference_in_differences)). The demand for supporting evidence strengthens scrutiny. Assigning the investigator a prosecutorial role is nevertheless philosophically troubling. Persuasion toward a designated conclusion can conflict with an inquiry in which abandoning the original claim counts as success. The source's falsification requirements are a substantial defense, while the role assignment remains open to criticism. A classroom should require the strongest alternative account, evidence favorable to it, and a stated condition for withdrawing the preferred claim. The analogy supplies grounds to examine this risk; it supplies no evidence of deliberate deception by the author.
 
 ## Revisable Results and the Authority of Truth
 
@@ -28222,7 +28352,7 @@ Empiricism includes approaches that recognize theoretical structure, uncertainty
 
 Consider a principle that permits an institution to disregard a documented consumer burden until a preferred causal design yields a sufficiently precise effect. A consumer facing a serious, continuing burden can object to the cost of delay, particularly when the institution controls access to the evidence. Other people can object to mistaken attribution, unnecessary restrictions, or loss of a valuable service. Contractualist assessment compares reasons for rejecting this principle with reasons for rejecting feasible alternatives, such as a proportionate inquiry, disclosure of records, or a reversible safeguard (Scanlon, 1998, ch. 5, [excerpt](https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf)).
 
-This comparison gives a forceful conditional criticism. When a credible serious burden continues, investigation is feasible, and the competing burdens are smaller, making protection depend exclusively on a preferred identification design can be reasonably rejected. The investigator's methodological convenience does not eliminate the consumer's claim. A positive average causal effect also leaves reasons against deception, exclusion, or impaired exit unanswered. Reasonable rejection is neither an automatic veto for every objection nor a rule that treats a firm's accounting loss as an individual's injury.
+This comparison gives a forceful conditional criticism. When a credible serious burden continues, investigation is feasible, and the competing burdens are smaller, making protection depend exclusively on a preferred identification design can be reasonably rejected. The investigator's methodological convenience does not eliminate the consumer's claim. A standard of rigor can allocate the costs of ignorance to the people already exposed; the label rigorous supplies no moral justification for that allocation. A positive average causal effect also leaves reasons against deception, exclusion, or impaired exit unanswered. Reasonable rejection is neither an automatic veto for every objection nor a rule that treats a firm's accounting loss as an individual's injury.
 
 The book need not explicitly endorse this institutional principle for a curriculum to guard against it. Its causal methods can help contest misleading reassurance, while its organizing framework can encourage institutions to demand the wrong kind of proof for a decision. The strongest teaching response preserves the methods and changes the required argument: students must defend the question's importance, the construction of its objects, the causal interpretation where relevant, the strongest rival explanation, and the proposed treatment of affected people.
 
@@ -28283,9 +28413,11 @@ The foundational slides distinguish causal inference from ordinary prediction an
 
 The inspected labs center replication, decomposition, estimation, and design diagnostics. Their technical purposes are legitimate. A broader course should add exercises that evaluate why the question deserves attention, how the outcome was created, which people lie outside the target, whether several claims concern one feasible policy, and what reasons support action. This recommendation concerns the inspected exercises; it makes no claim about every live workshop discussion, video, or other public statement associated with the author.
 
-## Criteria for a Defensible Criticism
+## Intellectual Authority and the Strongest Objections
 
 The text supports a criticism of narrowed curricular priorities and of overextending the authority of causal findings. It also supports defenses based on institutional understanding, explicit assumptions, modern methodological corrections, and acknowledged scope. Neither the review nor the synthetic examples establish intentional propaganda, psychological conditioning of readers, or the book's net causal effect on society. A forceful critique can identify the additional rule that would cause harm, the affected people, and the evidence needed to establish that the rule is actually operating.
+
+The [extended argument](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#990-causal-methods-and-unearned-intellectual-authority) challenges seven claims to authority: procedural correctness over conceptual adequacy; effect identification over interpretive understanding; design opportunity over research priority; prosecutorial persuasion over open inquiry; causal labels over explanatory unity; methodological thresholds over moral standing; and acknowledged pluralism over substantive engagement with alternatives. A successful method earns authority within its supported comparison. Extending that authority to these further questions requires arguments the method does not supply.
 
 ---
 
@@ -28327,6 +28459,58 @@ See [M6 §6.58](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experime
 ## Verification
 
 Execution and exact-count checks passed on December 5, 2026. An additional enumeration of every feasible binary joint table with these margins confirmed that the harm share ranges from 0 to .20 in increments of .01 for populations of 100. Enumeration of the eight binary screen patterns confirmed the intersection bounds at marginal passing shares of two thirds. These calculations establish the logical examples; they do not measure textbook effects or household electricity impacts.
+
+## Philosophical Interpretation
+
+M9 §9.90.5 connects these constructions to the authority claimed for causal results. The common-witness example establishes a logical gap; the joint-outcome example establishes non-identification under the specified information. Neither calculation measures the prevalence or social effects of a research practice. The [argument exercise](../../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) asks which further premises support a unified explanation or a justified action.
+
+---
+
+## Source: 07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md
+
+# Causal Methods and Intellectual Authority
+
+By Nathan Yang
+
+A household advocate must decide whether a causal estimate warrants reassurance about electricity affordability and whether an unresolved complaint merits investigation. This optional, ungraded activity examines the authority claimed for the estimate and the broader research framework. It fits the existing 25-minute midpoint discussion in Session 14.
+
+## Readings and Preparation
+
+Read [M9 §9.90](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#990-causal-methods-and-unearned-intellectual-authority), [M6 §6.59](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md#659-rival-explanations-and-the-researchers-role), and the [chapter review](../../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md). Select one source pair below. Retain the distinction between the original edition and the current *Remix*.
+
+| Claim to Examine | Source Passage | Strongest Defense to Consider |
+| --- | --- | --- |
+| Methodological correctness establishes scientific authority | [Original introduction, §1.3](https://mixtape-1ed.netlify.app/01-introduction) | The argument condemns confirmation seeking and also values institutional knowledge. |
+| Effect identification supplies a hierarchy for qualitative understanding | [Original synthetic control, §10.1](https://mixtape-1ed.netlify.app/10-synthetic_control) | The chapter addresses causal evaluation; that scope can justify its chosen comparison. |
+| Design opportunity should guide the research agenda | [Original RD, §6.1.4](https://mixtape-1ed.netlify.app/06-regression_discontinuity) | The advice begins with a topic of interest and makes useful research feasible. |
+| A prosecutorial role suits empirical inquiry | [Remix DiD, §9.7](https://mixtape.scunning.com/09-difference_in_differences) | The analogy distinguishes assertions from evidence and explicitly requires falsifications. |
+| Acknowledging alternatives establishes adequate pluralism | [Remix traditions, §2.2](https://mixtape.scunning.com/02-which_causal_inference) and [DiD checklist, §10.14](https://mixtape.scunning.com/10-complex_diff_in_diff) | The book disclaims exhaustive coverage and permits abandoning DiD. |
+
+The first column identifies a proposition to assess, including possible extensions of the source. Establish which part the source explicitly asserts before criticizing it. Do not attribute the strongest formulation to the author without a supporting passage.
+
+## The Decision and Initial Judgment: 3 Minutes
+
+Choose a passage. State the exact authority earned by its argument and the additional authority that would require justification. Apply the distinction to one question: whether to reassure households, obtain records, or adopt a temporary safeguard. Record an initial judgment about the passage and the proposed response.
+
+## Evidence and the Strongest Defense: 7 Minutes
+
+Read the surrounding source context and the counterpassage. Distinguish a technical error, a conceptual mismatch, a scope restriction, and a normative objection. Give the strongest defense in terms its proponent could accept. State whether that defense answers the objection or narrows it.
+
+Use one concrete mismatch: an active-account label interpreted as voluntary continuation, a utility-average price interpreted as household burden, or an average benefit interpreted as sufficient protection for every person. Explain how correct estimation can coexist with the mismatch. The exact [joint-outcome example](../../03_Data_and_Code/Causal_Evidence_and_Unity/README.md) supplies equal average effects with different shares harmed.
+
+## Rival Explanation and Feasible Alternative: 7 Minutes
+
+Construct an account that challenges the preferred interpretation. Identify evidence favorable to that account and a result that would require withdrawing or narrowing the original conclusion. A rival may challenge the treatment definition or institutional meaning rather than another coefficient specification.
+
+Compare a rule requiring a preferred causal design before investigation with a feasible records request or reversible response. Identify the person bearing delay, the strongest individual reason against the alternative, and the evidence needed to compare those burdens. Neither a technical label nor an average commercial gain completes this justification.
+
+## Objection and Response: 5 Minutes
+
+A second group defends the source and challenges the proposed institutional response. Determine whether the disagreement concerns evidence, the object being represented, the research objective, or permissible treatment of people. Explain whether the framework should change the question it asks. Students may reject the course's criticism if the source and argument support that conclusion.
+
+## Revised Judgment: 3 Minutes
+
+Produce one paragraph stating the source's actual claim, the strongest surviving objection, the defense considered, and the proposed response with its revision condition. Distinguish an objection to intellectual authority from an allegation of misconduct or an established causal effect on readers. Explain what understanding the analysis supplies and what further authority remains unearned.
 
 ---
 
@@ -29280,15 +29464,15 @@ Rights or Access: Link to the source; redistribution rights not established.; Pu
 
 Source URL: https://mixtape.scunning.com/
 
-Modules: M, 6
+Modules: M1, M2, M5, M6, M9
 
 Priority: Reference
 
 Focus: Applied causal inference and econometric research designs.
 
-Teaching Suggestion: Use selected examples to discuss difference-in-differences and observational designs.
+Teaching Suggestion: Compare causal identification with the further arguments needed to justify research priorities, interpretation, explanation, and action. Use M9 §9.90, the source review in resource collection 55, and the optional causal-authority exercise.
 
-Cautions: The current author site presents The Remix; references to the earlier Mixtape edition should be checked against the selected chapter.
+Cautions: Distinguish the original Mixtape from the current Remix. Preserve institutional, sensitivity, falsification, and scope qualifications when criticizing methodological authority. Source review is chapter-level with selected close reading; no societal effect of the book is estimated.
 
 Rights or Access: Link to the source; redistribution rights not established.; Public web resource; linked services may require an account or payment.
 
@@ -38878,19 +39062,19 @@ Rights or Access: paid
 
 ---
 
-### additional:mixtape-cunningham | Causal Inference: The Mixtape
+### additional:mixtape-cunningham | Causal Inference: The Mixtape and The Remix
 
 Source URL: https://mixtape.scunning.com/
 
-Modules: M6
+Modules: M1, M2, M5, M6, M9
 
 Priority: core
 
-Focus: A widely used, readable textbook on DAGs, potential outcomes, matching, IV, RDD, DiD and synthetic control. The free web edition runs alongside the print book.
+Focus: The first edition and revised online book teach DAGs, potential outcomes, matching, IV, RDD, DiD, and synthetic control. The current author website presents The Remix; the first edition is archived separately.
 
-Teaching Suggestion: Assign chapters as background reading per method, e.g. the DiD and synthetic control chapters before the pyfixest and pysyncon labs.
+Teaching Suggestion: Use selected design chapters alongside the philosophical review in resource collection 55 and M9 §9.90. Examine the authority claimed over research questions, interpretation, and action; preserve the strongest source defenses.
 
-Cautions: The online edition says its code is in R and Stata, not Python. Its datasets reach Python through the causaldata package (see the-effect entry). The Yale UP publisher and 2021 date come from the print ISBN (9780300251685) in search results; the web page itself doesn't state them. Companion page: https://www.scunning.com/mixtape. The author also runs 'Scott's Mixtape Substack' (https://causalinf.substack.com/), which describes itself as covering how AI agents are changing empirical research. I couldn't confirm individual AI posts there.
+Cautions: Distinguish the original edition at https://mixtape-1ed.netlify.app/ from The Remix at https://mixtape.scunning.com/. The chapter-level review and selected close readings are recorded in 55_Identification_and_Consumer_Protection/REVIEW_SCOPE.json. Public access does not establish permission to republish the source. Optional causal-authority practice is in 07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md.
 
 Rights or Access: open
 

@@ -79,3 +79,7 @@ For AI-assisted recommendations, identify the exact source passage or table, its
 ## Interactive Article Assessment
 
 Use the [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) and its [reading guide](08_Wiki/scanlon/GUIDE.md) for optional M9 practice. Separate exact excerpts, descriptive and causal claims, moral premises, and the conclusion about what ought to follow. Compare reasonable objections to a principle and a feasible alternative. Local keyword cues select passages for consideration; they establish no moral verdict. Imported LLM suggestions require contextual review even when quotations match. The app's optional prompt establishes no permission for AI use in a graded assignment.
+
+## Critique the Authority of a Method
+
+Use M9 §9.90, the [Mixtape source review](01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md), and the [argument exercise](07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md). Ask whether the method's technical merits justify the particular authority claimed over research priorities, interpretation, explanation, or action. Preserve the passage's scope and strongest defense; distinguish its actual claim from an extension being criticized. Test the course argument as critically as the source. Betti's critique of fact entities supplies no theorem against causal inference, and a hypothetical mechanism supplies no finding about a textbook's societal effects. Identify what evidence or argument would require revision.

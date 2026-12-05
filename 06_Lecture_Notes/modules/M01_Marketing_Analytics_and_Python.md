@@ -26,6 +26,14 @@ With contribution and contact cost held fixed, the first account's high baseline
 
 A recommendation also needs a reason why the action ought to be taken. A profitable renewal rule may impose an unwanted obligation on a customer or a burden on someone outside the customer table. Identify affected people, state the principle governing their treatment, and compare a feasible alternative. An estimate of what a company can achieve supplies evidence for that argument; the normative premise explains which means and consequences are justified.
 
+### 1.1.1 The Research Question Needs Its Own Justification
+
+\noindent A subscription service may supply detailed renewal records and a convenient cutoff for a discount. Those features make a causal comparison feasible. They do not establish that renewal is the most important question. Customers may instead need an explanation of disputed charges, an account of how cancellation requests are recorded, or a functioning way to refuse another payment. A research agenda organized around the available cutoff can neglect those concerns even when its estimate is credible.
+
+Advice to seek administrative rules and cultivate relationships with firms provides a practical route to an RD project (Cunningham, 2021, §6.1.4, [chapter](https://mixtape-1ed.netlify.app/06-regression_discontinuity)). The advice also makes access holders consequential to the choice of research questions. The inferential quality of the selected project and the substantive adequacy of the selection process require separate judgments. Technical success conditional on a question supplies no defense of why that question received priority.
+
+A defensible proposal therefore identifies the people affected, the unresolved issue, the available forms of evidence, and the reason for selecting its analytical target. State which questions survive even if the proposed effect is estimated exactly. The intellectual authority of a method extends only as far as its argument supports. M9 §9.90 develops this criticism of treating causal identification as a governing standard for inquiry.
+
 ## 1.2 The Unit of Observation Determines the Calculation
 
 A transaction system often stores one row per product line, while the marketing question concerns orders or customers. Suppose order O1 contains two product lines, O2 contains one, and O3 contains three. There are six rows, three orders, and perhaps only two customers. Counting rows as purchases would report six orders. Averaging customer attributes over product lines would give more weight to customers with larger baskets.

@@ -377,15 +377,15 @@ The later announcement proposes a USD 17.25 monthly increase at 1005 kWh, condit
 
 Source: M5 §5.27. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md Evergy, November 3, 2026, https://newsroom.evergy.com/2026-11-03-Evergy-files-Missouri-West-rate-request-focused-on-reliability-and-new-generation-investments
 
-## Slide 32: Qualitative Quality Depends on the Analytical Approach
+## Slide 32: Interpretation Has Independent Intellectual Value
 
-- State selection rules, prior expectations, and changes to the codebook.
-- Compare within cases; retain source locators and negative cases.
-- Use independent review for the shared coding frame and explain disagreements.
+- Meaning, authority, and obligation are substantive questions.
+- Judge an inquiry against its purpose and evidence.
+- Explain why a causal comparison is needed for the claim.
 
-This is directed content analysis with a codebook. Independent human coding has not yet been completed. Agreement would concern coding consistency, not the truth of a corporate statement. Reflexive thematic analysis makes different methodological commitments. Retain investigator interpretation and the limits of investor-facing documents. Hsieh and Shannon (2005), https://doi.org/10.1177/1049732305276687; O'Brien et al. (2014), https://doi.org/10.1097/ACM.0000000000000388; Gale et al. (2013), https://doi.org/10.1186/1471-2288-13-117; O'Connor and Joffe (2020), https://doi.org/10.1177/1609406919899220; Braun and Clarke (2021), https://doi.org/10.1080/14780887.2020.1769238.
+This is directed content analysis with a codebook. Independent human coding has not yet been completed. Agreement would concern coding consistency, not the truth of a corporate statement. Reflexive thematic analysis makes different methodological commitments. Retain investigator interpretation and the limits of investor-facing documents. Hsieh and Shannon (2005), https://doi.org/10.1177/1049732305276687; O'Brien et al. (2014), https://doi.org/10.1097/ACM.0000000000000388; Gale et al. (2013), https://doi.org/10.1186/1471-2288-13-117; O'Connor and Joffe (2020), https://doi.org/10.1177/1609406919899220; Braun and Clarke (2021), https://doi.org/10.1080/14780887.2020.1769238. The original Mixtape synthetic-control introduction evaluates qualitative cases through causal counterfactual comparison. Its strongest defense is the chapter’s focus on causal evaluation. Generalizing that criterion to interpretive inquiry makes a category mistake: explaining how an institution defines an obligation need not estimate an intervention effect. Retain the existing requirements for source selection, within-case comparison, negative cases, and disclosed interpretation. M5 §5.28.1 and M9 §9.90.2; Cunningham, 2021, §10.1, https://mixtape-1ed.netlify.app/10-synthetic_control.
 
-Source: M5 §5.27. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md (Hsieh and Shannon, 2005), https://doi.org/10.1177/1049732305276687; (O'Brien et al., 2014), https://doi.org/10.1097/ACM.0000000000000388; (Gale et al., 2013), https://doi.org/10.1186/1471-2288-13-117; (O'Connor and Joffe, 2020), https://doi.org/10.1177/1609406919899220; (Braun and Clarke, 2021), https://doi.org/10.1080/14780887.2020.1769238.
+Source: M5 §5.27. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md (Hsieh and Shannon, 2005), https://doi.org/10.1177/1049732305276687; (O'Brien et al., 2014), https://doi.org/10.1097/ACM.0000000000000388; (Gale et al., 2013), https://doi.org/10.1186/1471-2288-13-117; (O'Connor and Joffe, 2020), https://doi.org/10.1177/1609406919899220; (Braun and Clarke, 2021), https://doi.org/10.1080/14780887.2020.1769238. M5 §5.28.1; Cunningham (2021), §10.1, https://mixtape-1ed.netlify.app/10-synthetic_control.
 
 ## Slide 33: Citations and Supporting Evidence
 

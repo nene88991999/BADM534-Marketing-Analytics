@@ -55,9 +55,9 @@ Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
 - Eligible customers receive either an email or no email.
 - Measure purchases over a fixed response window.
-- The decision concerns contribution per assigned customer.
+- An effect informs the decision; its objective needs justification.
 
-Assignment remains the denominator even when some customers do not open the email. Conditioning on opening selects a post-assignment group.
+Assignment remains the denominator even when some customers do not open the email. Conditioning on opening selects a post-assignment group. The commercial estimand is contribution per assigned customer. Attribution, explanation, and prediction of a new intervention require distinct arguments. Accurate attribution alone supplies neither a worthy objective nor permission to pursue it. The design’s authority is conditional on its premises and confined to the comparison they support. M6 §6.1.1 and M9 §9.90.
 
 Source: M6, Section 6.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 

@@ -493,11 +493,11 @@ Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Note
 
 ## Slide 42: A Valid Field Can Represent the Wrong Object
 
-- A complete value can still measure the wrong outcome.
-- Household bills depend on charges and consumption.
-- Utility-average prices answer a different question.
+- A complete value can still represent the wrong outcome.
+- An active account can include a pending cancellation.
+- Identification does not settle what the record means.
 
-Schema validity confirms a data format. Construct validity concerns whether the measured object supports the substantive claim. An average price across a utility’s customers does not, by itself, bound a household’s total obligation or its distribution.
+Schema validity confirms a data format. Construct validity concerns whether the measured object supports the substantive claim. An average price across a utility’s customers does not, by itself, bound a household’s total obligation or its distribution. Similarly, the effect on an active-account field can leave voluntary continuation unresolved when cancellation requests remain pending. The criticism concerns the substantive interpretation of a valid estimate. Examine the institutional procedure producing each field and the persons excluded from it. M2 §2.1 and M9 §9.90.1.
 
 Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
 

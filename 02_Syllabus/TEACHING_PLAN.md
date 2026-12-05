@@ -74,3 +74,9 @@ The [utility-call sequence](../05_Slides/C03_Utility_Calls_and_Household_Costs.m
 ## AI Benchmark Assumptions and Evaluation Records
 
 Within existing coverage, Session 1 connects runtime records to reproducibility, Session 7 preserves raw answers in generator–judge comparisons, and Session 11 compares benchmark assumptions and fixed-response service outcomes. The [source guide](../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) and [optional practice](../07_Labs/Inference_Efficiency/EVALUATION_PROTOCOL.md) retain task denominators and scoring rules. Meeting dates, 170-minute allocations, and assessment status are unchanged.
+
+## Causal Methods and Intellectual Authority
+
+M1 §1.1.1, M2 §2.1, M5 §5.28.1, M6 §§6.1.1 and 6.59, and M9 §9.90 develop the philosophical critique of causal curricula. Sessions 1 and 2 examine the authority to select a question and define its object. Session 7 examines the independent value of interpretation. Sessions 9 and 10 distinguish attribution, explanation, and intervention, then examine how institutional access and the pursuit of a preferred conclusion shape inquiry. Session 14 asks whether technical expertise justifies authority over evidentiary rules and the burdens they impose.
+
+Use the [source review](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md) and the [25-minute alternative activity](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md). Students reconstruct the source's strongest defense and can reject the course critique through a supported argument. The activity uses the existing midpoint allocation.

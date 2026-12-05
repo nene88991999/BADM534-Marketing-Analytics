@@ -31,12 +31,12 @@ Priority: **core** = likely to assign or build on; **recommended** = strong supp
   DOI [10.1177/00222429221082977](https://doi.org/10.1177/00222429221082977)
   *Note:* Metadata confirmed through the Crossref record for the DOI. The SAGE landing page blocked automated fetching. I didn't find an open-access copy.
 
-- [core] **[Causal Inference: The Mixtape](https://mixtape.scunning.com/)** (2021). Cunningham, S. *Yale University Press (free online edition)*
+- [core] **[Causal Inference: The Mixtape and The Remix](https://mixtape.scunning.com/)**. Cunningham, S. *Yale University Press (2021 first edition); author website (The Remix)*
   `book` · `intermediate` · `access: open`
-  A widely used, readable textbook on DAGs, potential outcomes, matching, IV, RDD, DiD and synthetic control. The free web edition runs alongside the print book.
-  *Use in wiki:* Assign chapters as background reading per method, e.g. the DiD and synthetic control chapters before the pyfixest and pysyncon labs.
+  The first edition and revised online book teach DAGs, potential outcomes, matching, IV, RDD, DiD, and synthetic control. The current website presents The Remix; the [first edition](https://mixtape-1ed.netlify.app/) is archived separately.
+  *Use in wiki:* Pair selected design chapters with [the source-based philosophical review](../55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md), M9 §9.90, and the [causal-authority exercise](../../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md). Examine the authority claimed over research priorities, interpretation, and action, preserving the strongest source defenses.
   Tools: R, Stata
-  *Note:* The online edition says its code is in R and Stata, not Python. Its datasets reach Python through the causaldata package (see the-effect entry). The Yale UP publisher and 2021 date come from the print ISBN (9780300251685) in search results; the web page itself doesn't state them. Companion page: https://www.scunning.com/mixtape. The author also runs 'Scott's Mixtape Substack' (https://causalinf.substack.com/), which describes itself as covering how AI agents are changing empirical research. I couldn't confirm individual AI posts there.
+  *Note:* The [review scope](../55_Identification_and_Consumer_Protection/REVIEW_SCOPE.json) distinguishes chapter-level coverage from selected close reading. Public access does not establish permission to republish the source. Source claims and the course's philosophical applications remain distinct.
 
 - [core] **[Causal inference in economics and marketing](https://pmc.ncbi.nlm.nih.gov/articles/PMC4941501)** (2016). Varian, H. R. *Proceedings of the National Academy of Sciences 113(27), 7310-7315*
   `paper` · `intro` · `access: open`

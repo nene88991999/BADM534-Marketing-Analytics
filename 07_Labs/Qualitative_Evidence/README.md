@@ -42,3 +42,7 @@ Use [Evidence Standards and Reasonable Protection](../Evidence_Standards/README.
 ## Standalone Case Activity
 
 [Who Pays, and What Record Comes Next?](CASE_STUDY.md) provides the 25-minute midpoint exercise for the 45-slide utility-call sequence. It combines independent coding, a source comparison, a targeted records request, and a reasoned recommendation. The optional extension compares two executed passage-retrieval rules.
+
+## Interpretation and Causal Authority
+
+Read M5 §5.28.1 and M9 §9.90.2. State whether the question concerns meaning, institutional responsibility, a mechanism, or an intervention effect, then defend the evidence standard appropriate to that question. Use the [source-based argument exercise](../Philosophical_Arguments/CAUSAL_AUTHORITY.md) to assess the claim that a preferred causal design should organize all empirical work. Retain the strongest defense of the source and identify a reason to reject the proposed criticism.

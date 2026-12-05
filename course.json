@@ -590,7 +590,8 @@
     "03_Data_and_Code/Data_Center_Power/DATA_DICTIONARY.md",
     "01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md",
     "01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md",
-    "03_Data_and_Code/Causal_Evidence_and_Unity/README.md"
+    "03_Data_and_Code/Causal_Evidence_and_Unity/README.md",
+    "07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -639,12 +640,12 @@
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-12-05-causal-truth-unity-and-protection",
+    "revision": "2026-12-05-causal-methods-and-intellectual-authority",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 853,
+    "pages": 859,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -858,7 +859,7 @@
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "2026-12-05-causal-truth-unity-and-protection",
+    "revision": "2026-12-05-causal-methods-and-intellectual-authority",
     "context_subtitles": 67,
     "artwork_review": "05_Slides/assets/aesthetic_review.json",
     "artwork_reviewed_on": "2026-12-03"
@@ -904,7 +905,7 @@
     "markdown": "02_Syllabus/Marketing_Analytics_Syllabus.md",
     "pdf": "02_Syllabus/Marketing_Analytics_Syllabus.pdf",
     "term": "Spring 2027",
-    "updated_on": "2026-11-27",
+    "updated_on": "2026-12-05",
     "grading_status": "not released",
     "attendance_and_late_work_policy_status": "not released",
     "calendar_source": "https://senate.illinois.edu/academic_calendars/2026-2027ac.pdf",
@@ -945,12 +946,12 @@
     "resources": "01_Resources/15_Marketing_Dialectics/README.md",
     "catalog": "01_Resources/15_Marketing_Dialectics/catalog.json",
     "example": "03_Data_and_Code/Marketing_Dialectics/README.md",
-    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction; direct human claims, residual shareholder returns under fixed payments, and reasonable evidentiary principles for unequal burdens; virtual consumer records, functional selfhood, representation, and authorization; relational unity, truthmaking, construct comparability, and the target of meta-analysis",
+    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction; direct human claims, residual shareholder returns under fixed payments, and reasonable evidentiary principles for unequal burdens; virtual consumer records, functional selfhood, representation, and authorization; relational unity, truthmaking, construct comparability, and the target of meta-analysis; conceptual premises, interpretive inquiry, access-driven research agendas, prosecutorial persuasion, and the intellectual authority of causal methods",
     "source_records": 41,
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 280,
+    "pages": 284,
     "figures_count": 45,
     "updated_on": "2026-12-05",
     "glossary": "06_Lecture_Notes/Glossary.md",
@@ -1456,7 +1457,7 @@
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-12-03-calibration-and-study-comparability",
+  "revision": "2026-12-05-causal-methods-and-intellectual-authority",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2241,26 +2242,34 @@
     "verification": "03_Data_and_Code/Identification_and_Protection/VERIFICATION.md",
     "practice": "07_Labs/Evidence_Standards/README.md",
     "sections": [
-      "M6 §§6.52–6.55, 6.58",
-      "M9 §§9.86, 9.89"
+      "M1 §1.1.1",
+      "M2 §2.1",
+      "M5 §5.28.1",
+      "M6 §§6.1.1, 6.52–6.55, 6.58–6.59",
+      "M9 §§9.86, 9.89–9.90"
     ],
     "sessions": [
+      1,
+      2,
+      7,
+      9,
       10,
       14
     ],
-    "reading_entries": 15,
+    "reading_entries": 16,
     "new_local_source_files": 9,
     "original_programs": 2,
     "new_tikz_figures": 2,
     "new_slides": 8,
-    "scope": "Chapter-level critique of causal curricula with selected close reading, source counterevidence, Betti on unity, data artifacts, and contractualist reasons. Exact synthetic joint-outcome and common-witness examples. No empirical re-estimation or established societal effect of a textbook.",
+    "scope": "Chapter-level critique with selected close reading and source counterevidence. Philosophical scrutiny of conceptual premises, interpretation, research agendas, prosecutorial persuasion, explanatory unity, evidentiary burdens, and methodological authority. Exact synthetic joint-outcome and common-witness examples. No empirical re-estimation or established societal effect of a textbook.",
     "critical_review": "01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md",
     "chapter_review": "01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md",
     "review_scope": "01_Resources/55_Identification_and_Consumer_Protection/REVIEW_SCOPE.json",
     "review_verification": "01_Resources/55_Identification_and_Consumer_Protection/REVIEW_VERIFICATION.md",
     "joint_outcomes_example": "03_Data_and_Code/Causal_Evidence_and_Unity/README.md",
     "reviewed_online_pages": 32,
-    "retrieved_companion_files": 23
+    "retrieved_companion_files": 23,
+    "authority_exercise": "07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md"
   },
   "tobacco_advertising": {
     "status": "available",
