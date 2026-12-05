@@ -185,6 +185,8 @@ M4 §4.15 and M9 §§9.7.1–9.7.3 distinguish current membership benefits from 
 
 ## Identification and the Burden of Uncertainty
 
+M6 §6.58 and M9 §9.89 examine what causal findings establish about individual burdens, common policy requirements, and justified action. The [critical review](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md) connects the unity argument and data artifacts to reasonable rejection, retaining the source's methodological defenses. These are philosophical arguments and synthetic constructions; they introduce no new legal claim or measured effect on readers.
+
 M6 §§6.52–6.55 and M9 §9.86 distinguish standards for a causal assertion, a protective decision, and opening an investigation. The Mixtape crosswalk attributes methodological teachings to their edition and treats the additional rules for institutional action as separate premises. Original synthetic comparisons identify a conditional precision cost, sparse-control power loss, and a necessary case in which flexible comparisons recover harm concealed by pooling. The household exercise uses the source and negative-case procedures in M5 §5.27; it makes no new finding about the historical panel or legal authority to compel records. [Sources](../01_Resources/55_Identification_and_Consumer_Protection/README.md) | [Code](../03_Data_and_Code/Identification_and_Protection/README.md)
 
 ## Grubhub Fee Disclosure and Cancellation

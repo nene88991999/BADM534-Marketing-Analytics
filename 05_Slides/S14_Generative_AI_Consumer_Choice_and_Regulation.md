@@ -145,7 +145,7 @@ Comparability, statistical variation, and the target decision require distinct p
 
 [Editable TikZ](../06_Lecture_Notes/figures/M09_meta_analysis_comparability.tex)
 
-Transcendental dialectic concerns metaphysical cognition (Kant, 1781/1787). These marketing cases adapt the practice of examining premises; an ordinary empirical dispute is not a cosmological antinomy. The third antinomy does not imply that accurate purchase prediction proves lost agency. Critical examination may support, restrict, or reject a claim; no forced synthesis is required. The unity problem concerns relations and their terms; its application here is an analogy, not a statistical theorem (Betti, 2015, pp. 39–45, 50–51). The AI paper separates attitudinal and behavioral outcomes, uses a three-level model, and examines heterogeneity (Li, Lai, and Wang, 2026). It pools outcome types after failing to reject equal average effects. Nonrejection alone does not establish measurement equivalence. Ask students whether willingness to use an assistant before interaction and completed returns after interaction answer the same managerial question. Discuss separate summaries, explicit subgroups, or a defended model relating the outcomes. Source manuscripts and inspection scope are in the resource guide. The electricity studies in M6 §6.33.4 compare first entry, cumulative additions, and instrument-driven capacity. Their signs cannot be pooled without a common target and a defended mapping between interventions.
+Transcendental dialectic concerns metaphysical cognition (Kant, 1781/1787). These marketing cases adapt the practice of examining premises; an ordinary empirical dispute is not a cosmological antinomy. The third antinomy does not imply that accurate purchase prediction proves lost agency. Critical examination may support, restrict, or reject a claim; no forced synthesis is required. The unity problem concerns relations and their terms; its application here is an analogy, not a statistical theorem (Betti, 2015, pp. 39–45, 50–51). The AI paper separates attitudinal and behavioral outcomes, uses a three-level model, and examines heterogeneity (Li, Lai, and Wang, 2026). It pools outcome types after failing to reject equal average effects. Nonrejection alone does not establish measurement equivalence. Ask students whether willingness to use an assistant before interaction and completed returns after interaction answer the same managerial question. Discuss separate summaries, explicit subgroups, or a defended model relating the outcomes. Source manuscripts and inspection scope are in the resource guide. The electricity studies in M6 §6.33.4 compare first entry, cumulative additions, and instrument-driven capacity. Their signs cannot be pooled without a common target and a defended mapping between interventions. Separate truths can also concern different witnesses: each of three policies may meet two of three screens while none meets all three. A common-policy guarantee requires the conjunction on the same policy. This logical point is distinct from Betti’s metaphysical account. Defining a common object does not establish that it meets the conditions. The exact construction and its limits are in M9 §9.89.
 
 Source: M9 §9.60.6. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md | Li, Lai, and Wang (2026), https://doi.org/10.1177/00222429251355266 | Deeks et al. (2026), Cochrane Handbook, ch. 10.
 
@@ -174,17 +174,17 @@ Technical permission, company authority, customer authorization, and ethical jus
 
 Source: (Li et al., 2026, §§8–9). Original course applications: ../01_Resources/35_Agent_Workflow_Evaluation/README.md ../03_Data_and_Code/Agent_Workflows/README.md
 
-## Slide 13: Commercial Results and Customer Claims
+## Slide 13: What a Causal Effect Leaves Open
 
-Causal, measurement, and ethical questions have different premises.
+A valid average effect leaves mechanism, individual burden, and permission to be justified.
 
 **Figure description:** Separate paths connect a practice to commercial effects and customer outcomes. A judgment about the practice also requires an ethical principle.
 
 [Editable TikZ](../06_Lecture_Notes/figures/M09_claim_scope.tex)
 
-A randomized intervention can establish incremental purchases without establishing informed choice or customer benefit. The humanity formulation (Kant, 1785) supplies a distinct ethical question about treatment of persons.
+A randomized intervention can establish incremental purchases while leaving informed choice and customer benefit unresolved. Even exact binary outcome margins can support harm shares of zero or twenty percent with the same positive average effect, as M6 §6.58 shows. The unity problem motivates examination of how claims belong together; it provides no theorem against causal inference (Betti, 2015, chs. 2–3). A statement can be true without requiring a special fact entity over and above its constituents. The humanity formulation asks how persons are treated (Kant, 1785), while reasonable rejection considers their reasons against the governing principle and feasible alternatives (Scanlon, 1998, ch. 5).
 
-Source: Marketing Dialectics, §§9.1, 9.4. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+Source: M9 §9.89. [Causal evidence and empirical priorities](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md). [Exact synthetic examples](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md).
 
 ## Slide 14: Self-Interest Creates a Burden of Justification
 
@@ -288,13 +288,13 @@ Source: ../01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/README.md 
 
 ## Slide 22: A Scanlonian Assessment of an Article
 
-- Choose a public claim from the course’s electricity, pricing, or subscription cases. Assess the action or reassurance the article invites its audience to accept.
+- Choose an electricity, pricing, subscription, or causal-evidence claim. Identify the action or reassurance it supports.
 - Which proposed principle could an affected person reasonably reject?
 - Discuss in a small group and give one reason for your initial judgment.
 
-Choose a public claim from the course’s electricity, pricing, or subscription cases. Assess the action or reassurance the article invites its audience to accept.
+For the causal-evidence option, use the Mixtape DiD checklist or courtroom analogy alongside the strongest counterpassage. Assess a rule requiring a preferred causal design before investigating a documented burden. Compare personal reasons for rejecting that rule with the burdens of a feasible inquiry or safeguard. Students can defend or criticize the source. The activity uses the existing five phases and 25-minute allocation; this opening phase remains three minutes.
 
-Source: [Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32.
+Source: [Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32. [Mixtape chapter review](../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md).
 
 ## Slide 23: Evidence for the Comparison
 
@@ -476,7 +476,7 @@ Creation, evidential warrant, and justification require different premises.
 
 [Editable TikZ](../06_Lecture_Notes/figures/M09_artifact_justification.tex)
 
-The artifactual application asks who designed the record and what practices govern it (Thomasson, 2003, 2014). The analogy with fictional characters concerns creation and dependence, leaving actual people distinct from their representation (Thomasson, 1999). Accurate charges leave the causal and moral questions open. Ask who can contest a category and which feasible alternative addresses the person’s burden (Scanlon, 1998). A document used as evidence can be mistaken. Its evidential role differs from the philosophical role of a truthmaker, and the truthmaker role differs from the role of unifying a complex (M9 §9.60.5).
+The artifactual application asks who designed the record and what practices govern it (Thomasson, 2003, 2014). The analogy with fictional characters concerns creation and dependence, leaving actual people distinct from their representation (Thomasson, 1999). Accurate charges leave the causal and moral questions open. Ask who can contest a category and which feasible alternative addresses the person’s burden (Scanlon, 1998). A document used as evidence can be mistaken. Its evidential role differs from the philosophical role of a truthmaker, and the truthmaker role differs from the role of unifying a complex (M9 §9.60.5). Calling records artifacts identifies creation and dependence; it does not make their referents fictional or establish the truth of the recorded claims. The review attributes the artifactual theory of fictional characters without attributing the invention of the adjective itself (M9 §9.89.3).
 
 Source: M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 

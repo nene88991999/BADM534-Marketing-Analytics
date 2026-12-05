@@ -102,6 +102,8 @@
 
 **Collider.** A variable caused by two other variables in a causal structure. Conditioning on it can create an association between its causes, including a spurious path between treatment and outcome. [M3 §3.20](modules/M03_Regression.md#320-a-control-variable-needs-a-causal-role); [M3 §3.21](modules/M03_Regression.md#321-exact-examples-of-helpful-and-harmful-adjustment).
 
+**Common Witness.** One object that satisfies every requirement in a conjunction. A separate witness for each requirement need not supply a common witness. Three policies may each satisfy two of three screens while none satisfies all three. [M9 §9.89.2](modules/M09_Marketing_Dialectics.md#9892-separate-truths-and-a-common-witness).
+
 **Compatibility.** Consistency between a claim and the available evidence under stated assumptions. One compatible explanation does not establish that it is actual or that every other explanation has been excluded. [M9 §9.27.1](modules/M09_Marketing_Dialectics.md#9271-premises-consequences-and-counterexamples); [M9 §9.40.3](modules/M09_Marketing_Dialectics.md#9403-compatibility-identification-and-valuation).
 
 **Conceptual Engineering.** The deliberate assessment, revision, or creation of concepts for a purpose. Defining harm, admissible evidence, or success can redistribute which concerns receive attention before a statistical calculation begins. [M9 §9.56](modules/M09_Marketing_Dialectics.md#956-evidentiary-standards-as-conceptual-engineering).
@@ -317,6 +319,8 @@
 ## J
 
 **Join Cardinality.** The relationship between key occurrences in two tables, such as one-to-one or one-to-many. Unexpected many-to-many matches can duplicate records and change totals without producing a software error. [M1 §1.2](modules/M01_Marketing_Analytics_and_Python.md#12-the-unit-of-observation-determines-the-calculation); [M2 §2.2](modules/M02_Customer_Data_and_Visualization.md#22-build-a-customer-table-without-losing-customers).
+
+**Joint Counterfactual Distribution.** The distribution of the potential outcomes paired within a unit. Marginal outcome distributions can identify an average effect while leaving the share harmed unresolved. [M6 §6.58](modules/M06_Causal_Inference_and_Experiments.md#658-average-effects-and-joint-counterfactual-outcomes).
 
 **Justification.** Reasons adequate to support a belief, claim, or action. Empirical support for a response estimate and moral permission to use it answer different questions, each requiring premises suited to its conclusion. [M9 §9.3](modules/M09_Marketing_Dialectics.md#93-a-critical-examination-of-marketing-claims); [M9 §9.30](modules/M09_Marketing_Dialectics.md#930-what-a-company-ought-to-do).
 

@@ -1,0 +1,414 @@
+{
+  "reviewed_on": "2026-12-05",
+  "scope": "Chapter-level philosophical and pedagogical review of both online books; selected close reading, not a line-by-line technical audit.",
+  "coverage": {
+    "web_pages_retrieved": 32,
+    "companion_files_retrieved": 23,
+    "first_edition_numbered_chapters": 10,
+    "remix_numbered_chapters": 11
+  },
+  "inspection": "All numbered chapters included in the chapter map. Close reading centers on introductions, conclusions, identifying assumptions, interpretation, research advice, and explicitly cited passages. Companion repository descriptions, selected lab prompts, slide structure and selected frames were inspected.",
+  "exclusions": [
+    "No exhaustive review of every public video, live workshop, podcast, linked paper, or author publication.",
+    "No execution or verification of source replication packages or all technical exercises.",
+    "No causal measurement of readership effects, intent, indoctrination, or societal harm."
+  ],
+  "philosophy_scope": "Betti chapter 2 excerpts on pp. 39–45 and 48–51, publisher records, and the public Wieland–Betti article support the distinction between truth, unity, and causation. The review does not claim a complete close reading of Against Facts.",
+  "rights": "Source copies and private research notes are excluded from publication. Public artifacts contain original analysis, locators, links, and synthetic code.",
+  "web_sources": [
+    {
+      "edition": "mixtape",
+      "url": "https://mixtape-1ed.netlify.app/",
+      "final_url": "https://mixtape-1ed.netlify.app/",
+      "slug": "index",
+      "sha256": "95909f48bd748294e37ddfdad3d4045865003f62e9f7987ad56af2a41d641119"
+    },
+    {
+      "edition": "mixtape",
+      "url": "https://mixtape-1ed.netlify.app/01-introduction",
+      "final_url": "https://mixtape-1ed.netlify.app/01-introduction",
+      "slug": "01-introduction",
+      "sha256": "f2f1be704db0109997e396df29fcfb5885195a371e8a7d266b606815f6c1982f"
+    },
+    {
+      "edition": "mixtape",
+      "url": "https://mixtape-1ed.netlify.app/02-probability_and_regression",
+      "final_url": "https://mixtape-1ed.netlify.app/02-probability_and_regression",
+      "slug": "02-probability_and_regression",
+      "sha256": "e304d817ff6659a9e39517c28638e9ae5855e79b2901c67f6b7ff89304528f03"
+    },
+    {
+      "edition": "mixtape",
+      "url": "https://mixtape-1ed.netlify.app/03-directed_acyclical_graphs",
+      "final_url": "https://mixtape-1ed.netlify.app/03-directed_acyclical_graphs",
+      "slug": "03-directed_acyclical_graphs",
+      "sha256": "20a8f4c712498b9efb2c5162a455761db027b5f3a73e9b6a2a89d6bc82aa300c"
+    },
+    {
+      "edition": "mixtape",
+      "url": "https://mixtape-1ed.netlify.app/04-potential_outcomes",
+      "final_url": "https://mixtape-1ed.netlify.app/04-potential_outcomes",
+      "slug": "04-potential_outcomes",
+      "sha256": "c6adcc1ca314aefe79d726cb3d9c82e399f9f637fb4324fbf0abdafaca32e7b7"
+    },
+    {
+      "edition": "mixtape",
+      "url": "https://mixtape-1ed.netlify.app/05-matching_and_subclassification",
+      "final_url": "https://mixtape-1ed.netlify.app/05-matching_and_subclassification",
+      "slug": "05-matching_and_subclassification",
+      "sha256": "0737e812ac4d579922a7505a1fe1c204560b5b5c722a5916277f0526e3d55a5d"
+    },
+    {
+      "edition": "mixtape",
+      "url": "https://mixtape-1ed.netlify.app/06-regression_discontinuity",
+      "final_url": "https://mixtape-1ed.netlify.app/06-regression_discontinuity",
+      "slug": "06-regression_discontinuity",
+      "sha256": "8918f16f99010f41d556c7dcc7f95602336af5ae03ff6188461d67aa692ea273"
+    },
+    {
+      "edition": "mixtape",
+      "url": "https://mixtape-1ed.netlify.app/07-instrumental_variables",
+      "final_url": "https://mixtape-1ed.netlify.app/07-instrumental_variables",
+      "slug": "07-instrumental_variables",
+      "sha256": "d8ad622bbe7cc9f08fa1a815d03972a72edf33489216bf65fe8c00f6591faad1"
+    },
+    {
+      "edition": "mixtape",
+      "url": "https://mixtape-1ed.netlify.app/08-panel_data",
+      "final_url": "https://mixtape-1ed.netlify.app/08-panel_data",
+      "slug": "08-panel_data",
+      "sha256": "beb70ad2544f97862a340a47058e45d5cadbb8b0e36729c10a1628a4d8e90918"
+    },
+    {
+      "edition": "mixtape",
+      "url": "https://mixtape-1ed.netlify.app/09-difference_in_differences",
+      "final_url": "https://mixtape-1ed.netlify.app/09-difference_in_differences",
+      "slug": "09-difference_in_differences",
+      "sha256": "19c92f0d5568eb855c0aaa4da144a11e1a9d744cda14fab72c61ad7b70538fe9"
+    },
+    {
+      "edition": "mixtape",
+      "url": "https://mixtape-1ed.netlify.app/10-synthetic_control",
+      "final_url": "https://mixtape-1ed.netlify.app/10-synthetic_control",
+      "slug": "10-synthetic_control",
+      "sha256": "a005ea551e4c03242336caf0d2491d6f88770e99a886e31f69d80c62a5e08182"
+    },
+    {
+      "edition": "mixtape",
+      "url": "https://mixtape-1ed.netlify.app/acknowledgments",
+      "final_url": "https://mixtape-1ed.netlify.app/acknowledgments",
+      "slug": "acknowledgments",
+      "sha256": "6e7b2c26bef8c1e333ac7b664020354cdc4706a61ecac01f2317f67e61890713"
+    },
+    {
+      "edition": "mixtape",
+      "url": "https://mixtape-1ed.netlify.app/conclusion",
+      "final_url": "https://mixtape-1ed.netlify.app/conclusion",
+      "slug": "conclusion",
+      "sha256": "2f8708d2bf10111b2bb7d03576d931153db48fd56f090c237c771d3378a4f915"
+    },
+    {
+      "edition": "mixtape",
+      "url": "https://mixtape-1ed.netlify.app/errata",
+      "final_url": "https://mixtape-1ed.netlify.app/errata",
+      "slug": "errata",
+      "sha256": "c1824deacb8bac3fab5e444e575ab7075d5ef78e1825f19734d3ebdc13f15db9"
+    },
+    {
+      "edition": "mixtape",
+      "url": "https://mixtape-1ed.netlify.app/mixtape_sessions",
+      "final_url": "https://mixtape-1ed.netlify.app/mixtape_sessions",
+      "slug": "mixtape_sessions",
+      "sha256": "eb69464a6fd05476db0e22b15e0136a81d36eb1b7107f42ac5432e1934ae7049"
+    },
+    {
+      "edition": "mixtape",
+      "url": "https://mixtape-1ed.netlify.app/references",
+      "final_url": "https://mixtape-1ed.netlify.app/references",
+      "slug": "references",
+      "sha256": "e9bc6e5c9757292695c608cfa2e9298c04b10e813a3446b0110be6a8afc744e3"
+    },
+    {
+      "edition": "mixtape",
+      "url": "https://mixtape-1ed.netlify.app/teaching_tools",
+      "final_url": "https://mixtape-1ed.netlify.app/teaching_tools",
+      "slug": "teaching_tools",
+      "sha256": "f1aefb1415dd760f55b29a9f91d0f92527a96287ae1b2eb3d4d2ef874114a443"
+    },
+    {
+      "edition": "remix",
+      "url": "https://mixtape.scunning.com/",
+      "final_url": "https://mixtape.scunning.com/",
+      "slug": "index",
+      "sha256": "13324bdd2a1af06d9ba6b9201d83664ae305f427da500dfbe6c4d2e3b8461768"
+    },
+    {
+      "edition": "remix",
+      "url": "https://mixtape.scunning.com/01-introduction",
+      "final_url": "https://mixtape.scunning.com/01-introduction",
+      "slug": "01-introduction",
+      "sha256": "4801ae54934538beadfbc71f0daab0c65818cc24e31ed615675f509628f8c62d"
+    },
+    {
+      "edition": "remix",
+      "url": "https://mixtape.scunning.com/02-which_causal_inference",
+      "final_url": "https://mixtape.scunning.com/02-which_causal_inference",
+      "slug": "02-which_causal_inference",
+      "sha256": "ff62718401c803a694ef15c18e568683718ce0e9c82375b817eb27f33d9898ec"
+    },
+    {
+      "edition": "remix",
+      "url": "https://mixtape.scunning.com/03-potential_outcomes_and_randomization",
+      "final_url": "https://mixtape.scunning.com/03-potential_outcomes_and_randomization",
+      "slug": "03-potential_outcomes_and_randomization",
+      "sha256": "dde107f184a8724a76cf40468511c3e561a23ee736fb664effa42a71f2d7bab4"
+    },
+    {
+      "edition": "remix",
+      "url": "https://mixtape.scunning.com/04-directed_acyclical_graphs",
+      "final_url": "https://mixtape.scunning.com/04-directed_acyclical_graphs",
+      "slug": "04-directed_acyclical_graphs",
+      "sha256": "dd49ca31d8a292025f887f12b38aa658478bc12b5346f5fad96631199f307ac4"
+    },
+    {
+      "edition": "remix",
+      "url": "https://mixtape.scunning.com/05-causal_cross_sectional_designs",
+      "final_url": "https://mixtape.scunning.com/05-causal_cross_sectional_designs",
+      "slug": "05-causal_cross_sectional_designs",
+      "sha256": "b5225cf72afe1dae775b2d3afc140ffd6af1866cc481a25ad909e8707db06b79"
+    },
+    {
+      "edition": "remix",
+      "url": "https://mixtape.scunning.com/06-regression_discontinuity",
+      "final_url": "https://mixtape.scunning.com/06-regression_discontinuity",
+      "slug": "06-regression_discontinuity",
+      "sha256": "36d92fd2b47c3892365b6b92df5cd5aefebd6ca80a1fa62feaf4782a4a2f44d4"
+    },
+    {
+      "edition": "remix",
+      "url": "https://mixtape.scunning.com/07-instrumental_variables",
+      "final_url": "https://mixtape.scunning.com/07-instrumental_variables",
+      "slug": "07-instrumental_variables",
+      "sha256": "03decb8debfc195b06c1f068cab5b3197166ccbbcc547be6abd6a4646beb7c5e"
+    },
+    {
+      "edition": "remix",
+      "url": "https://mixtape.scunning.com/08-panel_data",
+      "final_url": "https://mixtape.scunning.com/08-panel_data",
+      "slug": "08-panel_data",
+      "sha256": "986460b3c16977e04ad7a19c441968f7377e574411287d3384bc7e0694d0eff5"
+    },
+    {
+      "edition": "remix",
+      "url": "https://mixtape.scunning.com/09-difference_in_differences",
+      "final_url": "https://mixtape.scunning.com/09-difference_in_differences",
+      "slug": "09-difference_in_differences",
+      "sha256": "6687a6be3538e85ec97589ead4149ff50e18fffceba1be0762a0f6a1b5ceaf6c"
+    },
+    {
+      "edition": "remix",
+      "url": "https://mixtape.scunning.com/10-complex_diff_in_diff",
+      "final_url": "https://mixtape.scunning.com/10-complex_diff_in_diff",
+      "slug": "10-complex_diff_in_diff",
+      "sha256": "fcf361e51ff1493508c0ce5100b4b9047224ba00c9947fdba89b92d29f10b48f"
+    },
+    {
+      "edition": "remix",
+      "url": "https://mixtape.scunning.com/11-synthetic_control",
+      "final_url": "https://mixtape.scunning.com/11-synthetic_control",
+      "slug": "11-synthetic_control",
+      "sha256": "01154167450b6a5823cfab9229f16693f01996276e4045797eeb025571c25a99"
+    },
+    {
+      "edition": "remix",
+      "url": "https://mixtape.scunning.com/acknowledgements",
+      "final_url": "https://mixtape.scunning.com/acknowledgements",
+      "slug": "acknowledgements",
+      "sha256": "160324c5495acf2dad8c202738bc856f3588a924fe1460a4cb974298a729247c"
+    },
+    {
+      "edition": "remix",
+      "url": "https://mixtape.scunning.com/outro",
+      "final_url": "https://mixtape.scunning.com/outro",
+      "slug": "outro",
+      "sha256": "c28efea31ef342e7a5780f0cae2c9a4c5a931a17dc21fe37abeedc2b7ca1700d"
+    },
+    {
+      "edition": "remix",
+      "url": "https://mixtape.scunning.com/references",
+      "final_url": "https://mixtape.scunning.com/references",
+      "slug": "references",
+      "sha256": "409e988ad39f995a174dee9a0461a6a2a9050a788320c0407ff26d7cbc2adf87"
+    }
+  ],
+  "companion_sources": [
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-1",
+      "commit": "bf24857f82254360d29b76aeff5c12d347b115ca",
+      "path": "Lab/DUI Recidivism/README.md",
+      "chars": 2004,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-1/blob/bf24857f82254360d29b76aeff5c12d347b115ca/Lab/DUI%20Recidivism/README.md"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-1",
+      "commit": "bf24857f82254360d29b76aeff5c12d347b115ca",
+      "path": "Lab/Doctor-Po/README.md",
+      "chars": 2314,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-1/blob/bf24857f82254360d29b76aeff5c12d347b115ca/Lab/Doctor-Po/README.md"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-1",
+      "commit": "bf24857f82254360d29b76aeff5c12d347b115ca",
+      "path": "Lab/IV/README.md",
+      "chars": 3244,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-1/blob/bf24857f82254360d29b76aeff5c12d347b115ca/Lab/IV/README.md"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-1",
+      "commit": "bf24857f82254360d29b76aeff5c12d347b115ca",
+      "path": "Lab/Lalonde/README.md",
+      "chars": 3294,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-1/blob/bf24857f82254360d29b76aeff5c12d347b115ca/Lab/Lalonde/README.md"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-1",
+      "commit": "bf24857f82254360d29b76aeff5c12d347b115ca",
+      "path": "Lab/Thornton/README.md",
+      "chars": 2643,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-1/blob/bf24857f82254360d29b76aeff5c12d347b115ca/Lab/Thornton/README.md"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-1",
+      "commit": "bf24857f82254360d29b76aeff5c12d347b115ca",
+      "path": "Lab/Titanic/README.md",
+      "chars": 4094,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-1/blob/bf24857f82254360d29b76aeff5c12d347b115ca/Lab/Titanic/README.md"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-1",
+      "commit": "bf24857f82254360d29b76aeff5c12d347b115ca",
+      "path": "README.md",
+      "chars": 5504,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-1/blob/bf24857f82254360d29b76aeff5c12d347b115ca/README.md"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-1",
+      "commit": "bf24857f82254360d29b76aeff5c12d347b115ca",
+      "path": "Slides/01-Foundations.tex",
+      "chars": 67068,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-1/blob/bf24857f82254360d29b76aeff5c12d347b115ca/Slides/01-Foundations.tex"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-1",
+      "commit": "bf24857f82254360d29b76aeff5c12d347b115ca",
+      "path": "Slides/02-Unconfoundedness.tex",
+      "chars": 174461,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-1/blob/bf24857f82254360d29b76aeff5c12d347b115ca/Slides/02-Unconfoundedness.tex"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-1",
+      "commit": "bf24857f82254360d29b76aeff5c12d347b115ca",
+      "path": "Slides/03-IV.tex",
+      "chars": 159365,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-1/blob/bf24857f82254360d29b76aeff5c12d347b115ca/Slides/03-IV.tex"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-1",
+      "commit": "bf24857f82254360d29b76aeff5c12d347b115ca",
+      "path": "Slides/04-RDD.tex",
+      "chars": 68735,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-1/blob/bf24857f82254360d29b76aeff5c12d347b115ca/Slides/04-RDD.tex"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-2",
+      "commit": "790f8bdd4f00d014eea3037747ed6597865b2206",
+      "path": "Lab/Baker/README.md",
+      "chars": 10969,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-2/blob/790f8bdd4f00d014eea3037747ed6597865b2206/Lab/Baker/README.md"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-2",
+      "commit": "790f8bdd4f00d014eea3037747ed6597865b2206",
+      "path": "Lab/Basic-DiD/README.md",
+      "chars": 13126,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-2/blob/790f8bdd4f00d014eea3037747ed6597865b2206/Lab/Basic-DiD/README.md"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-2",
+      "commit": "790f8bdd4f00d014eea3037747ed6597865b2206",
+      "path": "Lab/Cheng-Hoekstra/README.md",
+      "chars": 3253,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-2/blob/790f8bdd4f00d014eea3037747ed6597865b2206/Lab/Cheng-Hoekstra/README.md"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-2",
+      "commit": "790f8bdd4f00d014eea3037747ed6597865b2206",
+      "path": "Lab/Example-Code/README.md",
+      "chars": 13126,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-2/blob/790f8bdd4f00d014eea3037747ed6597865b2206/Lab/Example-Code/README.md"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-2",
+      "commit": "790f8bdd4f00d014eea3037747ed6597865b2206",
+      "path": "Lab/Kline-Moretti/README.md",
+      "chars": 18779,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-2/blob/790f8bdd4f00d014eea3037747ed6597865b2206/Lab/Kline-Moretti/README.md"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-2",
+      "commit": "790f8bdd4f00d014eea3037747ed6597865b2206",
+      "path": "Lab/Lalonde/README.md",
+      "chars": 4459,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-2/blob/790f8bdd4f00d014eea3037747ed6597865b2206/Lab/Lalonde/README.md"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-2",
+      "commit": "790f8bdd4f00d014eea3037747ed6597865b2206",
+      "path": "README.md",
+      "chars": 5660,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-2/blob/790f8bdd4f00d014eea3037747ed6597865b2206/README.md"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-2",
+      "commit": "790f8bdd4f00d014eea3037747ed6597865b2206",
+      "path": "Slides/Tex/01-CI2-2x2.tex",
+      "chars": 44357,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-2/blob/790f8bdd4f00d014eea3037747ed6597865b2206/Slides/Tex/01-CI2-2x2.tex"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-2",
+      "commit": "790f8bdd4f00d014eea3037747ed6597865b2206",
+      "path": "Slides/Tex/02-CI2-Violations.tex",
+      "chars": 55654,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-2/blob/790f8bdd4f00d014eea3037747ed6597865b2206/Slides/Tex/02-CI2-Violations.tex"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-2",
+      "commit": "790f8bdd4f00d014eea3037747ed6597865b2206",
+      "path": "Slides/Tex/03-CI2-GxT-Imputation.tex",
+      "chars": 33532,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-2/blob/790f8bdd4f00d014eea3037747ed6597865b2206/Slides/Tex/03-CI2-GxT-Imputation.tex"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-2",
+      "commit": "790f8bdd4f00d014eea3037747ed6597865b2206",
+      "path": "Slides/Tex/03-CI2-GxT.tex",
+      "chars": 91176,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-2/blob/790f8bdd4f00d014eea3037747ed6597865b2206/Slides/Tex/03-CI2-GxT.tex"
+    },
+    {
+      "repository": "Mixtape-Sessions/Causal-Inference-2",
+      "commit": "790f8bdd4f00d014eea3037747ed6597865b2206",
+      "path": "Slides/Tex/04-CI2-DxT.tex",
+      "chars": 52859,
+      "url": "https://github.com/Mixtape-Sessions/Causal-Inference-2/blob/790f8bdd4f00d014eea3037747ed6597865b2206/Slides/Tex/04-CI2-DxT.tex"
+    }
+  ],
+  "additional_public_source": {
+    "authors": "Jonathan Roth; Pedro H. C. Sant’Anna; Alyssa Bilinski; John Poe",
+    "year": 2023,
+    "title": "What’s trending in difference-in-differences? A synthesis of the recent econometrics literature",
+    "url": "https://www.jonathandroth.com/assets/files/DiD_Review_Paper.pdf",
+    "inspection": "Published pp. 2218–2220, introduction and practitioner recommendations; used for the possibility of reversed-sign TWFE interpretation, not a frequency of empirical reversals."
+  }
+}

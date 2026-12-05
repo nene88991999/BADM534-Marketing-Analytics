@@ -32,6 +32,8 @@ M9 §9.7 examines a recommendation to make prepaid subscription fees salient (Iy
 
 ## Measurement Traditions and Evidence for Protection
 
+M6 §6.58 distinguishes average effects from the joint distribution of individual counterfactual outcomes. M9 §9.89 develops a critique of causal curricula through truth, unity, data artifacts, and reasonable rejection. The [chapter review](../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md) preserves source-specific objections and counterevidence; the [exact calculations](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md) distinguish marginal truths from common-witness and harm claims.
+
 M6 §§6.52–6.55 separate identification, detection, and grounds for inquiry, with [complete synthetic Python](../03_Data_and_Code/Identification_and_Protection/README.md). M9 §9.86 evaluates causal teachings, reasonable protection, and a household-cost investigation. M6 §§6.33–6.34 develops inverse power (Andrews, 1989); §6.46 examines detection after heterogeneity adjustment. M8 §8.31.1 and M9 §§9.26, 9.83 assess the HBS reassurance and compare human burdens with residual shareholder returns. [Evidence standards practice](../07_Labs/Evidence_Standards/README.md) connects these calculations to reasons for investigation or protection. The [course map](../COURSE_MAP.md#recurring-decisions) supplies the other recurring case routes.
 
 ## Editing and Building

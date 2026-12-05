@@ -512,15 +512,15 @@ An institution can decline to assert a causal effect and still owe a reasonable 
 
 Source: (Manski, 2021; Douglas, 2000; Scanlon, 1998, chapter 5). Reading links: ../01_Resources/55_Identification_and_Consumer_Protection/README.md
 
-## Slide 43: A Methodological Teaching Can Become an Unjustified Rule
+## Slide 43: Causal Findings Remain Revisable
 
-- Correlation and causation differ: does that warrant dismissing testimony?
-- Credible comparisons matter: who disappears when support narrows?
-- A local effect has a defined population: whose burden lies outside it?
+- A causal label states the intended claim. Its warrant depends on evidence and assumptions.
+- New evidence can change the measurement, comparison, or causal interpretation.
+- Presenting a provisional estimate as settled truth can mislead before any later reversal.
 
-The first-edition Mixtape teaches distinctions relevant to causal assertions; the extra rules for refusing inquiry require their own premises (Cunningham, 2021, §§1.2–1.3, 9.6, chapters 6–7). Its institutional emphasis and the Remix discussion of efficient imputation also support more informative investigation. The criticism concerns treating a preferred causal design as the exclusive admission requirement for a complaint. Credible records can warrant inquiry while attribution remains unresolved. The full crosswalk connects six teachings to their potential institutional misuse.
+The DiD checklist asks how the research question can be expressed as an average treatment effect and permits abandoning DiD (Cunningham, n.d., §10.14). Within a DiD project this is useful discipline. Generalizing it into a standard of empirical worth requires an argument. The textbook also emphasizes institutional knowledge and design failures, which constrains the criticism. A causal label supplies no additional entity or warrant that binds a local contrast into a general explanation. The unity argument concerns ontological grounds, which differ from empirical causes (Betti, 2015, chs. 2–3). The course application asks which relations among intervention, outcome, population, mechanism, and decision are actually supported. The review identifies curricular and institutional risks; it does not measure an effect on readers. Truth concerns whether a proposition holds; epistemic warrant concerns the reasons for accepting it. An identification theorem is conditional, and a confidence interval ordinarily addresses sampling variation under its maintained assumptions. A claim can be overstated even if later vindicated; a qualified judgment can later be revised. Different findings across populations or periods may concern different propositions. M9 §9.89.5 develops this ex ante criticism.
 
-Source: First edition: https://mixtape-1ed.netlify.app/ ; Remix §10.12: https://mixtape.scunning.com/10-complex_diff_in_diff ; M9 §9.86. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+Source: [Chapter review](../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md). M9 §9.89. [Remix §10.14](https://mixtape.scunning.com/10-complex_diff_in_diff).
 
 ## Slide 44: An Inquiry Matched to the Unresolved Mechanism
 
@@ -532,12 +532,12 @@ An institutional inquiry can proceed while a causal magnitude remains uncertain.
 
 Source: Marketing Analytics Lecture Notes. [M6 lecture notes](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
 
-## Slide 45: Causal-Design Discussion
+## Slide 45: Same Average, Different Individual Harm
 
-- What would the treated group have experienced without the policy?
-- Which group or action lacks comparable support?
-- What institutional evidence strengthens the proposed comparison?
+- Synthetic populations: 100 people in each of two worlds. Success is binary.
+- Both worlds: 20% success without treatment, 40% with treatment. Average effect: +20 percentage points.
+- Share harmed: 0% in World A; 20% in World B. Exact marginal outcomes leave the pairing unresolved.
 
-A causal interpretation rests on the comparison and assumptions. A flexible estimator does not supply a missing assignment mechanism or recover outcomes outside support.
+In A, joint potential-outcome counts for (0,0), (0,1), (1,0), (1,1) are 60, 20, 0, 20. In B they are 40, 40, 20, 0. Both populations have identical marginal distributions and the same average effect. Only the pairing of potential outcomes within people changes. There is no sampling uncertainty in this construction. Under random assignment, observing one potential outcome per person identifies the margins under its conditions, while the harmed share remains between zero and twenty percent without additional restrictions. Greater power for the average does not close this gap. Ask which population and causal assumptions a study supports and which further claim about affected people its average leaves unresolved.
 
-Source: M6, Section 6.11, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
+Source: M6 §6.58. [Complete synthetic inputs, Python, and output tables](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md).

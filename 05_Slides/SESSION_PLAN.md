@@ -183,3 +183,7 @@ Session 1 records runtime and batch conditions with the model and scorer. Sessio
 ## Calibration and Study Comparability
 
 Session 9 uses slide 12 for a conditional p-value calibration, retaining the test-portfolio denominator in presenter notes and the linked module. Session 14 uses slide 30 for three electricity-study targets and adds the comparison to slide 10’s synthesis discussion. These changes use the existing evidence and interpretation blocks; activities, breaks, and the 170-minute total remain unchanged.
+
+## Causal Findings, Unity, and Empirical Priorities
+
+Session 10 uses slides 43 and 45 for the scope of causal authority and the distinction between average effects and individual harm. Session 14 extends the pooling and claim-scope discussions on slides 10 and 13, the activity opening on slide 22, and the data-artifact discussion on slide 38. The Mixtape reading is an alternative within the existing 25-minute midpoint activity. The [critical review](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md), M6 §6.58, and M9 §9.89 supply the extended arguments. Both meetings retain 45 slides, 170 minutes, and the existing break.

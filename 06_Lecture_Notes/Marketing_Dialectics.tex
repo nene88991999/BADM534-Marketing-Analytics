@@ -11,7 +11,7 @@
 \noindent{\color{IlliniOrange}\rule{\textwidth}{2pt}}\par
 \vspace{.7cm}
 {\large By Nathan Yang\par}
-{\large November 30, 2026\par}
+{\large December 5, 2026\par}
 \end{titlepage}
 \pagenumbering{roman}
 \hypersetup{pageanchor=true}
@@ -11376,6 +11376,250 @@ transparent cost recovery as a feasible alternative. The current early
 disclosures and observed fee waiver remain part of the assessment.
 Conversion gains alone leave the justification to the affected person
 unresolved.
+
+\Needspace{8\baselineskip}
+
+\hypertarget{M09-causal-truths-and-the-unity-of-an-explanation}{%
+\section{Causal Truths and the Unity of an
+Explanation}\label{M09-causal-truths-and-the-unity-of-an-explanation}}
+
+\noindent \noindent A regulator examining household electricity charges needs to
+determine what was charged, which obligations apply, what may have
+caused an increase, and which response can be justified. An average
+causal effect addresses part of this inquiry. A curriculum organized
+around identifying such effects can narrow the questions that receive
+attention, especially when the available design determines the research
+agenda. The
+\href{../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md}{chapter
+review of \emph{Causal Inference: The Mixtape}} examines this concern
+across the first edition, the current \emph{Remix}, and selected
+official teaching materials (Cunningham, 2021; n.d.).
+
+The text gives substantial counterevidence to a charge of naive
+empiricism. Its discussion of policing examines selection into
+administrative records, and its revised DAG chapter recommends
+institutional expertise, interviews, and site visits. Its DiD chapters
+distinguish evidence from proof and discuss failures of conventional
+estimators. The more substantial criticism concerns the authority of the
+framework: these virtues do not establish that every important empirical
+question should be formulated as an identifiable treatment effect. The
+revised DiD checklist asks for that formulation within a DiD project;
+generalizing it into a standard of empirical worth requires an
+additional argument (Cunningham, n.d., §10.14,
+\href{https://mixtape.scunning.com/10-complex_diff_in_diff}{chapter}).
+
+\hypertarget{M09-truth-does-not-automatically-add-an-entity}{%
+\subsection{Truth Does Not Automatically Add an
+Entity}\label{M09-truth-does-not-automatically-add-an-entity}}
+
+\noindent \noindent Calling a statement true and positing an entity called a fact
+are distinct commitments. Compositional facts have been proposed as
+special unities over and above their constituents; propositional facts
+have been inferred from expressions such as ``the fact that.'' Both
+proposals are challenged in \emph{Against Facts}, while reality and the
+possibility of speaking truly about it remain (Betti, 2015,
+\href{https://mitpress.mit.edu/9780262029216/against-facts/}{publisher}).
+The resulting criticism concerns the ontological work assigned to facts.
+It supplies no general rejection of empirical knowledge or causal
+relations.
+
+The unity problem asks what accounts for a relation actually relating
+its terms. Its dissolution can proceed by changing how relations are
+conceived. If a relation is already specific to its relata, a further
+entity introduced solely to bind them is unnecessary (Betti, 2015,
+chs.~2--3; Wieland and Betti, 2008, §§3--4,
+\href{https://research.vu.nl/ws/portalfiles/portal/2417549/wielandandbetti2008.pdf}{article}).
+The ontological ground of this unity differs from an empirical cause of
+a change. A truthmaker's proposed role also differs from the role of
+unifying constituents. These distinctions prevent a causal estimator, a
+piece of evidence, and a metaphysical ground from becoming
+interchangeable answers.
+
+For empirical work, the useful application is to examine every
+additional claim carried by the phrase ``causal fact.'' An identified
+effect on a recorded outcome need not establish a mechanism, an
+invariant market relationship, the same effect under another
+implementation, or a reason to adopt the policy. A collection of locally
+valid estimates gains none of these connections simply through its
+causal label. An explanation needs justified relationships among its
+objects and claims. This is an application of the philosophical
+argument, with the statistical warrants supplied separately.
+
+\hypertarget{M09-separate-truths-and-a-common-witness}{%
+\subsection{Separate Truths and a Common
+Witness}\label{M09-separate-truths-and-a-common-witness}}
+
+\noindent \noindent Suppose a firm requires a policy to offer clear prices,
+effective refusal, and refund access. Let \(P_j(x)\) mean that policy
+\(x\) meets requirement \(j\). Showing that each requirement is met by
+some policy establishes \(\forall j\,\exists x\,P_j(x)\). Deploying a
+policy that meets every requirement requires
+\(\exists x\,\forall j\,P_j(x)\). The first statement allows its witness
+to change across requirements, so it does not imply the second.
+
+The synthetic construction uses three equally weighted policies and
+stipulated binary screens. Its denominator is the same three policies in
+each column.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Policy & Clear Price & Effective Refusal & Refund Access & All Three \\
+\midrule
+
+A & Pass & Pass & Fail & Fail \\
+B & Pass & Fail & Pass & Fail \\
+C & Fail & Pass & Pass & Fail \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Each screen passes for two thirds of policies; the joint passing share
+is zero. All three statements about the marginal pass rates are true.
+The failure concerns the inference to a common eligible policy. The
+\href{../03_Data_and_Code/Causal_Evidence_and_Unity/README.md}{exact
+code and output tables}, also printed in M6 §6.58, verify the
+construction. The screens represent a selected commitment whose
+substantive justification remains open.
+
+For three events with passing shares \(s_1,s_2,s_3\) in one population,
+their joint share \(J\) satisfies
+
+\[
+\max(0,s_1+s_2+s_3-2)\leq J\leq\min(s_1,s_2,s_3).
+\]
+
+The intersection lies inside each event, giving the upper bound. The sum
+of failure shares bounds the probability of failing at least one screen,
+giving the lower bound. Two-thirds margins permit a joint share from
+zero to two thirds when no further dependence restrictions are imposed.
+A common denominator makes the bounds meaningful; it does not determine
+where within them the joint share lies.
+
+Many truths therefore create no obstacle by their sheer number. An
+existence claim becomes unsupported when it combines truths about
+different witnesses, populations, or conditions as though they described
+one object. The relata-specific approach motivates keeping each relation
+attached to the terms that give it meaning. In an empirical application,
+naming a common response process still leaves the compatibility and
+identification of its properties to be established. Equal numerical
+summaries can belong to different processes.
+
+\hypertarget{M09-description-causation-and-harm}{%
+\subsection{Description, Causation, and
+Harm}\label{M09-description-causation-and-harm}}
+
+\noindent \noindent Describing an observed burden without asserting its cause can
+avoid a substantial unwarranted commitment. A DiD interpretation adds a
+claim about what would have happened under a different treatment
+history. It earns that commitment through its design and assumptions.
+The further move from a local effect to mechanism, transport, or
+permission adds further premises. The prestige of a causal label cannot
+discharge those obligations.
+
+M6 §6.58 constructs two populations with identical success rates under
+each policy and the same positive average causal effect. The share
+harmed is zero in one population and twenty percent in the other. This
+remains unresolved even with exact marginal distributions. The example
+shows why causal validity and statistical precision can coexist with
+incomplete knowledge of personal burdens. Descriptive work can also
+mislead through selective categories or averages, while a supported
+causal comparison can reveal harm and guide an effective remedy. The
+relative danger depends on the claims and decisions made from the
+evidence.
+
+An electricity revenue-per-MWh variable further illustrates the
+distinction between a created record and its intended referent.
+Accounting categories, denominators, and access rules shape the data
+artifact. They do not settle whether an estimated effect measures a
+particular household's liability or hardship. Artifactual theories
+explain creation and dependence, including for fictional characters; the
+dataset application examines how recording practices make
+representations available (Thomasson, 1999, ch.~3; 2003,
+\href{https://doi.org/10.1111/j.1933-1592.2003.tb00309.x}{article}). The
+affected people retain interests and claims that exceed their recorded
+attributes.
+
+\hypertarget{M09-a-principle-that-affected-people-can-challenge}{%
+\subsection{A Principle That Affected People Can
+Challenge}\label{M09-a-principle-that-affected-people-can-challenge}}
+
+\noindent \noindent Consider a principle permitting dismissal of a documented
+consumer burden until an approved causal design delivers a precise
+estimate. A person facing a serious continuing burden can object to the
+delay, particularly when the institution controls the missing
+information. Other people can have substantial reasons against mistaken
+attribution or a disruptive remedy. A feasible inquiry, disclosure
+requirement, or reversible safeguard supplies an alternative against
+which these reasons can be compared (Scanlon, 1998, ch.~5,
+\href{https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf}{excerpt}).
+Consequences of error also bear on evidential judgment without licensing
+the alteration of inconvenient results (Douglas, 2000,
+\href{https://www.stephanieruphy.com/wp-content/uploads/2020/10/Douglas-2000.pdf}{article}).
+
+Where the threatened burden is credible and serious, inquiry is
+feasible, and its competing burdens are smaller, the exclusive
+causal-evidence requirement can be reasonably rejected. An institutional
+preference for a publishable design supplies no sufficient answer to the
+person bearing continued exposure. Conversely, accurate attribution can
+protect people against an unjust accusation or an ineffective response.
+The contractualist comparison requires the reasons of affected people on
+each side; it establishes neither an automatic veto nor the adequacy of
+an aggregate commercial gain.
+
+This argument identifies a potentially harmful institutional rule
+without attributing it automatically to every reader of a textbook.
+Establishing adoption and downstream harm requires evidence beyond a
+close reading. The educational obligation is nevertheless concrete:
+preserve competent causal analysis while requiring students to defend
+the question, measurement, common object, rival explanation, and
+proposed action. A critical curriculum should make each of those
+premises open to objection, including when a causal estimate is correct.
+
+\hypertarget{M09-revisable-findings-and-claims-to-truth}{%
+\subsection{Revisable Findings and Claims to
+Truth}\label{M09-revisable-findings-and-claims-to-truth}}
+
+\noindent \noindent A causal result can be communicated with more authority than
+its evidence warrants. Calling it causal specifies an intended
+counterfactual interpretation; the label itself contributes no evidence
+that the identifying conditions hold. An identification theorem supplies
+a conditional implication. Applying it requires a defensible account of
+measurement, treatment, selection, and the comparison. Sampling
+precision leaves uncertainty about those premises as a further question.
+
+This distinction matters before a result is overturned. Presenting a
+provisional estimate as established truth can already be seriously
+misleading because it suppresses live reasons for doubt. Later evidence
+may reveal a concurrent policy change, a selected sample, a coding
+error, or an interpretation inconsistent with heterogeneous effects.
+Modern DiD results show that a conventional TWFE coefficient can have
+the opposite sign from every individual effect under particular
+staggered-adoption configurations (Roth, Sant'Anna, Bilinski, and Poe,
+2023, pp.~2219--2220,
+\href{https://www.jonathandroth.com/assets/files/DiD_Review_Paper.pdf}{article}).
+This supplies a concrete limitation on causal interpretation, without
+establishing a frequency of reversals across the literature.
+
+Truth concerns whether the proposition holds; epistemic warrant concerns
+the reasons for accepting it. A true causal proposition can have
+revisable support. An estimate from another population or intervention
+can concern a different proposition, so disagreement across those
+estimates need not overturn the first. The relevant ex ante criticism
+examines whether the original assertion accurately represented its
+support and live alternatives. Later vindication does not excuse an
+initially overstated claim, and later revision does not by itself
+establish that an initially qualified judgment was irresponsible.
+
+The distinction between true statements and facts as additional entities
+makes it especially important to examine what the causal label is being
+asked to accomplish (Betti, 2015). A published estimate acquires no
+immunity to correction through that label. Institutions ought to
+preserve access to underlying records, permit rival explanations to be
+examined, and state conditions for revision. A consumer's evidence or
+objection should remain assessable when it challenges a prestigious
+causal result.
 \clearpage
 \begingroup
 \setcounter{figure}{0}
@@ -15131,6 +15375,14 @@ causes, including a spurious path between treatment and outcome.
 §3.21}.
 
 \Needspace{4\baselineskip}
+\noindent\textbf{Common Witness.} One object that satisfies every requirement in
+a conjunction. A separate witness for each requirement need not supply a
+common witness. Three policies may each satisfy two of three screens
+while none satisfies all three.
+\hyperref[M09-separate-truths-and-a-common-witness]{M9
+§9.89.2}.
+
+\Needspace{4\baselineskip}
 \noindent\textbf{Compatibility.} Consistency between a claim and the available
 evidence under stated assumptions. One compatible explanation does not
 establish that it is actual or that every other explanation has been
@@ -16116,6 +16368,14 @@ software error.
 §1.2};
 \href{Marketing_Analytics_Lecture_Notes.pdf\#M02-build-a-customer-table-without-losing-customers}{M2
 §2.2}.
+
+\Needspace{4\baselineskip}
+\noindent\textbf{Joint Counterfactual Distribution.} The distribution of the
+potential outcomes paired within a unit. Marginal outcome distributions
+can identify an average effect while leaving the share harmed
+unresolved.
+\href{Marketing_Analytics_Lecture_Notes.pdf\#M06-average-effects-and-joint-counterfactual-outcomes}{M6
+§6.58}.
 
 \Needspace{4\baselineskip}
 \noindent\textbf{Justification.} Reasons adequate to support a belief, claim, or

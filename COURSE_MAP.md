@@ -41,6 +41,7 @@ Full code is printed in the [notes](06_Lecture_Notes/README.md) and saved with [
 
 ## Recurring Decisions
 
+- **Causal findings and empirical priorities:** M6 §6.58 distinguishes an average effect from individual harm; M9 §9.89 examines whether causal identification supplies an adequate organizing purpose for empirical work. The [critical reading](01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md) connects Betti on unity, data artifacts, and justification to affected people. Sessions 10 and 14 use the same examples and preserve opposing source evidence.
 - **Household electricity costs:** measurement in M2, regression in M3, qualitative disclosures in M5, inverse power and project exposure in M6, communication in M8, and stakeholder justification in M9. The critique distinguishes weak detection from evidence of negligible harm.
 - **Pricing and consumer protection:** demand in M4, controls and pooling in M6, pricing systems in M8, and individual reasons, authority, and legal frameworks in M9.
 - **Subscription fees and retention:** lifetime value in M4 and Session 6 leads to the sunk-cost salience case in M9 §9.7 and Session 14. The worked comparison separates current benefits from pressure to justify a past payment.

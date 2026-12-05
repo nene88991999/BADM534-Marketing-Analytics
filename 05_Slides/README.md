@@ -87,3 +87,7 @@ Sessions 1, 7, and 11 connect versioned runtime records, preserved responses, be
 ## Calibration and Study Comparability
 
 Session 9 includes conditional p-value calibration; Session 14 compares electricity-study targets and public claims. The [source guides](../01_Resources/41_Statistical_Claims_and_Decisions/README.md#belief-calibration-and-comparability-across-studies) and M6 §§6.32.1 and 6.33.4 provide assumptions and complete calculations. Each session retains 45 slides and 170 minutes.
+
+## Causal Evidence and the Scope of Inquiry
+
+Sessions 10 and 14 connect causal findings to empirical priorities, joint outcomes, and justification. Session 10 closes with two synthetic populations whose identical average effect conceals different shares harmed. Session 14 connects evidence synthesis to a common witness and offers the Mixtape critique within its existing midpoint activity. The [chapter review](../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md) and [exact code](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md) preserve sources and calculations. Both meetings retain 45 slides and 170 minutes.

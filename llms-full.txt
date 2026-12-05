@@ -12,7 +12,7 @@ Generated from course.json and the source files identified below. This file cont
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-12-03",
+  "updated_on": "2026-12-05",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -596,12 +596,15 @@ Generated from course.json and the source files identified below. This file cont
     "01_Resources/41_Statistical_Claims_and_Decisions/INTERNAL_CONSISTENCY_ASSESSMENT.md",
     "03_Data_and_Code/Data_Center_Power/README.md",
     "03_Data_and_Code/Data_Center_Power/VERIFICATION.md",
-    "03_Data_and_Code/Data_Center_Power/DATA_DICTIONARY.md"
+    "03_Data_and_Code/Data_Center_Power/DATA_DICTIONARY.md",
+    "01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md",
+    "01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md",
+    "03_Data_and_Code/Causal_Evidence_and_Unity/README.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-12-03",
+    "updated_on": "2026-12-05",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -645,12 +648,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-12-02-ai-evaluation-protocols",
+    "revision": "2026-12-05-causal-truth-unity-and-protection",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 847,
+    "pages": 853,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -685,9 +688,9 @@ Generated from course.json and the source files identified below. This file cont
     "bad_control_examples": "03_Data_and_Code/Bad_Controls/README.md",
     "data_production_examples": "03_Data_and_Code/Data_Production/README.md",
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
-    "python_source_blocks": 161,
+    "python_source_blocks": 162,
     "glossary": "06_Lecture_Notes/Glossary.md",
-    "glossary_terms": 301,
+    "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
     "evidence_governance": "03_Data_and_Code/Evidence_Governance/README.md",
     "sunk_cost_salience": "03_Data_and_Code/Sunk_Cost_Salience/README.md",
@@ -816,7 +819,7 @@ Generated from course.json and the source files identified below. This file cont
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
   "lectures": {
     "status": "available",
-    "updated_on": "2026-12-03",
+    "updated_on": "2026-12-05",
     "index": "05_Slides/README.md",
     "combined_pdf": "05_Slides/Marketing_Analytics_Lectures.pdf",
     "session_plan": "05_Slides/SESSION_PLAN.md",
@@ -864,7 +867,7 @@ Generated from course.json and the source files identified below. This file cont
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "2026-12-03-confucian-aesthetic-assessment",
+    "revision": "2026-12-05-causal-truth-unity-and-protection",
     "context_subtitles": 67,
     "artwork_review": "05_Slides/assets/aesthetic_review.json",
     "artwork_reviewed_on": "2026-12-03"
@@ -956,11 +959,11 @@ Generated from course.json and the source files identified below. This file cont
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 276,
+    "pages": 280,
     "figures_count": 45,
-    "updated_on": "2026-12-02",
+    "updated_on": "2026-12-05",
     "glossary": "06_Lecture_Notes/Glossary.md",
-    "glossary_terms": 301,
+    "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters."
   },
   "ai_experimentation_pricing": {
@@ -2240,15 +2243,15 @@ Generated from course.json and the source files identified below. This file cont
     "scope": "Reported-table reconstruction with authored claim records, fictional human approval, and fictional decision history; diagnostic checking coverage, not estimated AI performance."
   },
   "identification_and_protection": {
-    "updated_on": "2026-11-28",
+    "updated_on": "2026-12-05",
     "guide": "01_Resources/55_Identification_and_Consumer_Protection/README.md",
     "catalog": "01_Resources/55_Identification_and_Consumer_Protection/catalog.json",
     "example": "03_Data_and_Code/Identification_and_Protection/README.md",
     "verification": "03_Data_and_Code/Identification_and_Protection/VERIFICATION.md",
     "practice": "07_Labs/Evidence_Standards/README.md",
     "sections": [
-      "M6 \u00a7\u00a76.52\u20136.55",
-      "M9 \u00a79.86"
+      "M6 \u00a7\u00a76.52\u20136.55, 6.58",
+      "M9 \u00a7\u00a79.86, 9.89"
     ],
     "sessions": [
       10,
@@ -2256,10 +2259,17 @@ Generated from course.json and the source files identified below. This file cont
     ],
     "reading_entries": 15,
     "new_local_source_files": 9,
-    "original_programs": 1,
+    "original_programs": 2,
     "new_tikz_figures": 2,
     "new_slides": 8,
-    "scope": "Exact synthetic group-time and TWFE comparisons, source-attributed teaching crosswalk, and philosophical justification for inquiry; no empirical re-estimation or established net societal effect of a textbook."
+    "scope": "Chapter-level critique of causal curricula with selected close reading, source counterevidence, Betti on unity, data artifacts, and contractualist reasons. Exact synthetic joint-outcome and common-witness examples. No empirical re-estimation or established societal effect of a textbook.",
+    "critical_review": "01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md",
+    "chapter_review": "01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md",
+    "review_scope": "01_Resources/55_Identification_and_Consumer_Protection/REVIEW_SCOPE.json",
+    "review_verification": "01_Resources/55_Identification_and_Consumer_Protection/REVIEW_VERIFICATION.md",
+    "joint_outcomes_example": "03_Data_and_Code/Causal_Evidence_and_Unity/README.md",
+    "reviewed_online_pages": 32,
+    "retrieved_companion_files": 23
   },
   "tobacco_advertising": {
     "status": "available",
@@ -2786,6 +2796,7 @@ Full code is printed in the [notes](06_Lecture_Notes/README.md) and saved with [
 
 ## Recurring Decisions
 
+- **Causal findings and empirical priorities:** M6 §6.58 distinguishes an average effect from individual harm; M9 §9.89 examines whether causal identification supplies an adequate organizing purpose for empirical work. The [critical reading](01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md) connects Betti on unity, data artifacts, and justification to affected people. Sessions 10 and 14 use the same examples and preserve opposing source evidence.
 - **Household electricity costs:** measurement in M2, regression in M3, qualitative disclosures in M5, inverse power and project exposure in M6, communication in M8, and stakeholder justification in M9. The critique distinguishes weak detection from evidence of negligible harm.
 - **Pricing and consumer protection:** demand in M4, controls and pooling in M6, pricing systems in M8, and individual reasons, authority, and legal frameworks in M9.
 - **Subscription fees and retention:** lifetime value in M4 and Session 6 leads to the sunk-cost salience case in M9 §9.7 and Session 14. The worked comparison separates current benefits from pressure to justify a past payment.
@@ -3031,6 +3042,8 @@ Course datasets, data dictionaries, scripts, notebook examples, and code snippet
 [Synthetic lecture examples](Lecture_Examples/README.md) provide hand-checkable calculations and small CSV files for all eight core modules. The [conceptual session decks](../05_Slides/README.md) link to complete programs here and in the notes. Candidate datasets are in the [resource library's dataset guide](../01_Resources/10_Datasets_and_Project_Resources/Dataset_Guide/README.md) and [additional dataset collection](../01_Resources/20_Datasets/README.md).
 
 The [mHealth food-log collection](mHealth/README.md) provides actual 2016 food entries and daily summaries with replacement user IDs, fixed ages, and perturbed weights. Its GitHub release contains the full compressed teaching files. The data dictionary, checksum-verified downloader, and agent guide are in the course folder. Read the transformation and sampling notes before analysis.
+
+The [causal evidence and unity example](Causal_Evidence_and_Unity/README.md) supplies exact constructions for M6 §6.58 and M9 §9.89. Separate protection screens can pass without a jointly eligible policy, and equal marginal potential-outcome distributions can conceal different shares harmed. Inputs, denominators, complete Python, output tables, and verification are retained together.
 
 ## Adding an Example
 
@@ -3306,6 +3319,8 @@ M9 §9.7 examines a recommendation to make prepaid subscription fees salient (Iy
 
 ## Measurement Traditions and Evidence for Protection
 
+M6 §6.58 distinguishes average effects from the joint distribution of individual counterfactual outcomes. M9 §9.89 develops a critique of causal curricula through truth, unity, data artifacts, and reasonable rejection. The [chapter review](../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md) preserves source-specific objections and counterevidence; the [exact calculations](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md) distinguish marginal truths from common-witness and harm claims.
+
 M6 §§6.52–6.55 separate identification, detection, and grounds for inquiry, with [complete synthetic Python](../03_Data_and_Code/Identification_and_Protection/README.md). M9 §9.86 evaluates causal teachings, reasonable protection, and a household-cost investigation. M6 §§6.33–6.34 develops inverse power (Andrews, 1989); §6.46 examines detection after heterogeneity adjustment. M8 §8.31.1 and M9 §§9.26, 9.83 assess the HBS reassurance and compare human burdens with residual shareholder returns. [Evidence standards practice](../07_Labs/Evidence_Standards/README.md) connects these calculations to reasons for investigation or protection. The [course map](../COURSE_MAP.md#recurring-decisions) supplies the other recurring case routes.
 
 ## Editing and Building
@@ -3503,6 +3518,8 @@ The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the l
 **Cohort.** A group defined by a common entry event or other fixed rule, such as customers who first subscribed in a particular month. Cohort comparisons require consistent follow-up horizons and denominators. [M2 §2.4](modules/M02_Customer_Data_and_Visualization.md#24-cohorts-retention-and-customer-age).
 
 **Collider.** A variable caused by two other variables in a causal structure. Conditioning on it can create an association between its causes, including a spurious path between treatment and outcome. [M3 §3.20](modules/M03_Regression.md#320-a-control-variable-needs-a-causal-role); [M3 §3.21](modules/M03_Regression.md#321-exact-examples-of-helpful-and-harmful-adjustment).
+
+**Common Witness.** One object that satisfies every requirement in a conjunction. A separate witness for each requirement need not supply a common witness. Three policies may each satisfy two of three screens while none satisfies all three. [M9 §9.89.2](modules/M09_Marketing_Dialectics.md#9892-separate-truths-and-a-common-witness).
 
 **Compatibility.** Consistency between a claim and the available evidence under stated assumptions. One compatible explanation does not establish that it is actual or that every other explanation has been excluded. [M9 §9.27.1](modules/M09_Marketing_Dialectics.md#9271-premises-consequences-and-counterexamples); [M9 §9.40.3](modules/M09_Marketing_Dialectics.md#9403-compatibility-identification-and-valuation).
 
@@ -3719,6 +3736,8 @@ The distinction between phenomena and noumena (Kant, 1781/1787) reinforces the l
 ## J
 
 **Join Cardinality.** The relationship between key occurrences in two tables, such as one-to-one or one-to-many. Unexpected many-to-many matches can duplicate records and change totals without producing a software error. [M1 §1.2](modules/M01_Marketing_Analytics_and_Python.md#12-the-unit-of-observation-determines-the-calculation); [M2 §2.2](modules/M02_Customer_Data_and_Visualization.md#22-build-a-customer-table-without-losing-customers).
+
+**Joint Counterfactual Distribution.** The distribution of the potential outcomes paired within a unit. Marginal outcome distributions can identify an average effect while leaving the share harmed unresolved. [M6 §6.58](modules/M06_Causal_Inference_and_Experiments.md#658-average-effects-and-joint-counterfactual-outcomes).
 
 **Justification.** Reasons adequate to support a belief, claim, or action. Empirical support for a response estimate and moral permission to use it answer different questions, each requiring premises suited to its conclusion. [M9 §9.3](modules/M09_Marketing_Dialectics.md#93-a-critical-examination-of-marketing-claims); [M9 §9.30](modules/M09_Marketing_Dialectics.md#930-what-a-company-ought-to-do).
 
@@ -4201,6 +4220,10 @@ Sessions 1, 7, and 11 connect versioned runtime records, preserved responses, be
 ## Calibration and Study Comparability
 
 Session 9 includes conditional p-value calibration; Session 14 compares electricity-study targets and public claims. The [source guides](../01_Resources/41_Statistical_Claims_and_Decisions/README.md#belief-calibration-and-comparability-across-studies) and M6 §§6.32.1 and 6.33.4 provide assumptions and complete calculations. Each session retains 45 slides and 170 minutes.
+
+## Causal Evidence and the Scope of Inquiry
+
+Sessions 10 and 14 connect causal findings to empirical priorities, joint outcomes, and justification. Session 10 closes with two synthetic populations whose identical average effect conceals different shares harmed. Session 14 connects evidence synthesis to a common witness and offers the Mixtape critique within its existing midpoint activity. The [chapter review](../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md) and [exact code](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md) preserve sources and calculations. Both meetings retain 45 slides and 170 minutes.
 
 ---
 
@@ -4884,6 +4907,10 @@ The [nine-source guide](../01_Resources/45_Data_Truth_and_Norms/07_Relations_and
 
 The [DeepInfer source guide](../01_Resources/27_AI_Inference_Efficiency/DEEPINFER.md) extends M7 §§7.31–7.32 with measured versus assumed quantities, task and repetition denominators, rescoring, runtime reproducibility, and structured-output validity. Ten pinned text files were verified against their Git blobs. The third original program scores 24 authored responses on four tasks and reproduces a fixed-step sensitivity calculation. Seven additional checks bring the inference-efficiency package to sixteen. Sessions 1, 7, and 11 integrate the material within existing allocations. The inspected upstream code and benchmarks were not executed.
 
+## Causal Curricula, Truth, and Unity
+
+The [Mixtape review](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md) and [chapter map](../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md) connect source-specific criticism and counterevidence to M6 §6.58 and M9 §9.89. The philosophical application distinguishes truth, ontological unity, empirical causation, and reasonable rejection (Betti, 2015; Thomasson, 1999, 2003; Scanlon, 1998; Douglas, 2000). [Exact synthetic calculations](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md) establish the common-witness and joint-outcome examples. Sessions 10 and 14 and the evidence-standards practice use these materials. Source copies and private research notes remain outside publication; review scope is recorded with the public guide.
+
 ---
 
 ## Source: 03_Data_and_Code/mHealth/recurring_examples/results/VISUALIZATION.md
@@ -5413,6 +5440,10 @@ Session 1 records runtime and batch conditions with the model and scorer. Sessio
 
 Session 9 uses slide 12 for a conditional p-value calibration, retaining the test-portfolio denominator in presenter notes and the linked module. Session 14 uses slide 30 for three electricity-study targets and adds the comparison to slide 10’s synthesis discussion. These changes use the existing evidence and interpretation blocks; activities, breaks, and the 170-minute total remain unchanged.
 
+## Causal Findings, Unity, and Empirical Priorities
+
+Session 10 uses slides 43 and 45 for the scope of causal authority and the distinction between average effects and individual harm. Session 14 extends the pooling and claim-scope discussions on slides 10 and 13, the activity opening on slide 22, and the data-artifact discussion on slide 38. The Mixtape reading is an alternative within the existing 25-minute midpoint activity. The [critical review](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md), M6 §6.58, and M9 §9.89 supply the extended arguments. Both meetings retain 45 slides, 170 minutes, and the existing break.
+
 ---
 
 ## Source: 02_Syllabus/TEACHING_PLAN.md
@@ -5684,6 +5715,8 @@ The [replication collection](../01_Resources/52_Research_Integrity_and_Replicati
 M4 §4.15 and M9 §§9.7.1–9.7.3 distinguish current membership benefits from pressure to justify a past payment. The case evaluates the managerial recommendation in (Iyengar, Park, and Yu, 2022, p. 1116), with a separate synthetic spending comparison. Sessions 6 and 14 connect lifetime value to Kantian respect, the member’s reasons for objection, and feasible messages supporting prospective judgment. This is an ethical assessment; it establishes no legal violation or observed welfare loss. [Source Review](../01_Resources/15_Marketing_Dialectics/10_Personalization_and_Consumer_Autonomy/README.md) | [Code and Outputs](../03_Data_and_Code/Sunk_Cost_Salience/README.md)
 
 ## Identification and the Burden of Uncertainty
+
+M6 §6.58 and M9 §9.89 examine what causal findings establish about individual burdens, common policy requirements, and justified action. The [critical review](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md) connects the unity argument and data artifacts to reasonable rejection, retaining the source's methodological defenses. These are philosophical arguments and synthetic constructions; they introduce no new legal claim or measured effect on readers.
 
 M6 §§6.52–6.55 and M9 §9.86 distinguish standards for a causal assertion, a protective decision, and opening an investigation. The Mixtape crosswalk attributes methodological teachings to their edition and treats the additional rules for institutional action as separate premises. Original synthetic comparisons identify a conditional precision cost, sparse-control power loss, and a necessary case in which flexible comparisons recover harm concealed by pooling. The household exercise uses the source and negative-case procedures in M5 §5.27; it makes no new finding about the historical panel or legal authority to compel records. [Sources](../01_Resources/55_Identification_and_Consumer_Protection/README.md) | [Code](../03_Data_and_Code/Identification_and_Protection/README.md)
 
@@ -10166,6 +10199,71 @@ The evidence supports scrutiny of the persuasive means and the seriousness of th
 ## 9.88 Fee Disclosure, Exit, and Reasonable Objections
 
 The [Grubhub case](../cases/Grubhub.md) connects historical allegations, an entered court order, current observations, and separate synthetic decisions. A Scanlonian argument asks whether a consumer can reasonably reject avoidable burdens on comparison and exit, given transparent cost recovery as a feasible alternative. The current early disclosures and observed fee waiver remain part of the assessment. Conversion gains alone leave the justification to the affected person unresolved.
+
+## 9.89 Causal Truths and the Unity of an Explanation
+
+\noindent A regulator examining household electricity charges needs to determine what was charged, which obligations apply, what may have caused an increase, and which response can be justified. An average causal effect addresses part of this inquiry. A curriculum organized around identifying such effects can narrow the questions that receive attention, especially when the available design determines the research agenda. The [chapter review of *Causal Inference: The Mixtape*](../../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md) examines this concern across the first edition, the current *Remix*, and selected official teaching materials (Cunningham, 2021; n.d.).
+
+The text gives substantial counterevidence to a charge of naive empiricism. Its discussion of policing examines selection into administrative records, and its revised DAG chapter recommends institutional expertise, interviews, and site visits. Its DiD chapters distinguish evidence from proof and discuss failures of conventional estimators. The more substantial criticism concerns the authority of the framework: these virtues do not establish that every important empirical question should be formulated as an identifiable treatment effect. The revised DiD checklist asks for that formulation within a DiD project; generalizing it into a standard of empirical worth requires an additional argument (Cunningham, n.d., §10.14, [chapter](https://mixtape.scunning.com/10-complex_diff_in_diff)).
+
+### 9.89.1 Truth Does Not Automatically Add an Entity
+
+\noindent Calling a statement true and positing an entity called a fact are distinct commitments. Compositional facts have been proposed as special unities over and above their constituents; propositional facts have been inferred from expressions such as “the fact that.” Both proposals are challenged in *Against Facts*, while reality and the possibility of speaking truly about it remain (Betti, 2015, [publisher](https://mitpress.mit.edu/9780262029216/against-facts/)). The resulting criticism concerns the ontological work assigned to facts. It supplies no general rejection of empirical knowledge or causal relations.
+
+The unity problem asks what accounts for a relation actually relating its terms. Its dissolution can proceed by changing how relations are conceived. If a relation is already specific to its relata, a further entity introduced solely to bind them is unnecessary (Betti, 2015, chs. 2–3; Wieland and Betti, 2008, §§3–4, [article](https://research.vu.nl/ws/portalfiles/portal/2417549/wielandandbetti2008.pdf)). The ontological ground of this unity differs from an empirical cause of a change. A truthmaker's proposed role also differs from the role of unifying constituents. These distinctions prevent a causal estimator, a piece of evidence, and a metaphysical ground from becoming interchangeable answers.
+
+For empirical work, the useful application is to examine every additional claim carried by the phrase “causal fact.” An identified effect on a recorded outcome need not establish a mechanism, an invariant market relationship, the same effect under another implementation, or a reason to adopt the policy. A collection of locally valid estimates gains none of these connections simply through its causal label. An explanation needs justified relationships among its objects and claims. This is an application of the philosophical argument, with the statistical warrants supplied separately.
+
+### 9.89.2 Separate Truths and a Common Witness
+
+\noindent Suppose a firm requires a policy to offer clear prices, effective refusal, and refund access. Let $P_j(x)$ mean that policy $x$ meets requirement $j$. Showing that each requirement is met by some policy establishes $\forall j\,\exists x\,P_j(x)$. Deploying a policy that meets every requirement requires $\exists x\,\forall j\,P_j(x)$. The first statement allows its witness to change across requirements, so it does not imply the second.
+
+The synthetic construction uses three equally weighted policies and stipulated binary screens. Its denominator is the same three policies in each column.
+
+| Policy | Clear Price | Effective Refusal | Refund Access | All Three |
+| --- | --- | --- | --- | --- |
+| A | Pass | Pass | Fail | Fail |
+| B | Pass | Fail | Pass | Fail |
+| C | Fail | Pass | Pass | Fail |
+
+Each screen passes for two thirds of policies; the joint passing share is zero. All three statements about the marginal pass rates are true. The failure concerns the inference to a common eligible policy. The [exact code and output tables](../../03_Data_and_Code/Causal_Evidence_and_Unity/README.md), also printed in M6 §6.58, verify the construction. The screens represent a selected commitment whose substantive justification remains open.
+
+For three events with passing shares $s_1,s_2,s_3$ in one population, their joint share $J$ satisfies
+
+$$
+\max(0,s_1+s_2+s_3-2)\leq J\leq\min(s_1,s_2,s_3).
+$$
+
+The intersection lies inside each event, giving the upper bound. The sum of failure shares bounds the probability of failing at least one screen, giving the lower bound. Two-thirds margins permit a joint share from zero to two thirds when no further dependence restrictions are imposed. A common denominator makes the bounds meaningful; it does not determine where within them the joint share lies.
+
+Many truths therefore create no obstacle by their sheer number. An existence claim becomes unsupported when it combines truths about different witnesses, populations, or conditions as though they described one object. The relata-specific approach motivates keeping each relation attached to the terms that give it meaning. In an empirical application, naming a common response process still leaves the compatibility and identification of its properties to be established. Equal numerical summaries can belong to different processes.
+
+### 9.89.3 Description, Causation, and Harm
+
+\noindent Describing an observed burden without asserting its cause can avoid a substantial unwarranted commitment. A DiD interpretation adds a claim about what would have happened under a different treatment history. It earns that commitment through its design and assumptions. The further move from a local effect to mechanism, transport, or permission adds further premises. The prestige of a causal label cannot discharge those obligations.
+
+M6 §6.58 constructs two populations with identical success rates under each policy and the same positive average causal effect. The share harmed is zero in one population and twenty percent in the other. This remains unresolved even with exact marginal distributions. The example shows why causal validity and statistical precision can coexist with incomplete knowledge of personal burdens. Descriptive work can also mislead through selective categories or averages, while a supported causal comparison can reveal harm and guide an effective remedy. The relative danger depends on the claims and decisions made from the evidence.
+
+An electricity revenue-per-MWh variable further illustrates the distinction between a created record and its intended referent. Accounting categories, denominators, and access rules shape the data artifact. They do not settle whether an estimated effect measures a particular household's liability or hardship. Artifactual theories explain creation and dependence, including for fictional characters; the dataset application examines how recording practices make representations available (Thomasson, 1999, ch. 3; 2003, [article](https://doi.org/10.1111/j.1933-1592.2003.tb00309.x)). The affected people retain interests and claims that exceed their recorded attributes.
+
+### 9.89.4 A Principle That Affected People Can Challenge
+
+\noindent Consider a principle permitting dismissal of a documented consumer burden until an approved causal design delivers a precise estimate. A person facing a serious continuing burden can object to the delay, particularly when the institution controls the missing information. Other people can have substantial reasons against mistaken attribution or a disruptive remedy. A feasible inquiry, disclosure requirement, or reversible safeguard supplies an alternative against which these reasons can be compared (Scanlon, 1998, ch. 5, [excerpt](https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf)). Consequences of error also bear on evidential judgment without licensing the alteration of inconvenient results (Douglas, 2000, [article](https://www.stephanieruphy.com/wp-content/uploads/2020/10/Douglas-2000.pdf)).
+
+Where the threatened burden is credible and serious, inquiry is feasible, and its competing burdens are smaller, the exclusive causal-evidence requirement can be reasonably rejected. An institutional preference for a publishable design supplies no sufficient answer to the person bearing continued exposure. Conversely, accurate attribution can protect people against an unjust accusation or an ineffective response. The contractualist comparison requires the reasons of affected people on each side; it establishes neither an automatic veto nor the adequacy of an aggregate commercial gain.
+
+This argument identifies a potentially harmful institutional rule without attributing it automatically to every reader of a textbook. Establishing adoption and downstream harm requires evidence beyond a close reading. The educational obligation is nevertheless concrete: preserve competent causal analysis while requiring students to defend the question, measurement, common object, rival explanation, and proposed action. A critical curriculum should make each of those premises open to objection, including when a causal estimate is correct.
+
+
+### 9.89.5 Revisable Findings and Claims to Truth
+
+\noindent A causal result can be communicated with more authority than its evidence warrants. Calling it causal specifies an intended counterfactual interpretation; the label itself contributes no evidence that the identifying conditions hold. An identification theorem supplies a conditional implication. Applying it requires a defensible account of measurement, treatment, selection, and the comparison. Sampling precision leaves uncertainty about those premises as a further question.
+
+This distinction matters before a result is overturned. Presenting a provisional estimate as established truth can already be seriously misleading because it suppresses live reasons for doubt. Later evidence may reveal a concurrent policy change, a selected sample, a coding error, or an interpretation inconsistent with heterogeneous effects. Modern DiD results show that a conventional TWFE coefficient can have the opposite sign from every individual effect under particular staggered-adoption configurations (Roth, Sant’Anna, Bilinski, and Poe, 2023, pp. 2219–2220, [article](https://www.jonathandroth.com/assets/files/DiD_Review_Paper.pdf)). This supplies a concrete limitation on causal interpretation, without establishing a frequency of reversals across the literature.
+
+Truth concerns whether the proposition holds; epistemic warrant concerns the reasons for accepting it. A true causal proposition can have revisable support. An estimate from another population or intervention can concern a different proposition, so disagreement across those estimates need not overturn the first. The relevant ex ante criticism examines whether the original assertion accurately represented its support and live alternatives. Later vindication does not excuse an initially overstated claim, and later revision does not by itself establish that an initially qualified judgment was irresponsible.
+
+The distinction between true statements and facts as additional entities makes it especially important to examine what the causal label is being asked to accomplish (Betti, 2015). A published estimate acquires no immunity to correction through that label. Institutions ought to preserve access to underlying records, permit rival explanations to be examined, and state conditions for revision. A consumer's evidence or objection should remain assessable when it challenges a prestigious causal result.
 
 ---
 
@@ -19388,6 +19486,8 @@ This is optional ungraded practice. An authority must decide whether to obtain r
 
 ## Preparation
 
+For the philosophical extension, read the [critique of causal curricula](../../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md) and its [chapter map](../../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md). Choose one source passage and its strongest counterpassage. Determine which objection concerns a technical error, which concerns the scope of the research question, and which concerns the subsequent decision rule. Then run the [joint-outcomes example](../../03_Data_and_Code/Causal_Evidence_and_Unity/README.md). Explain why identical average effects leave different personal burdens possible, and why three separate passes need not supply one eligible policy. Defend or reject the criticism using these distinctions rather than assuming a harmful effect on readers.
+
 Read M4 §4.30, M6 §§6.44–6.45, and M9 §§9.55–9.59 in the [lecture notes](../../06_Lecture_Notes/README.md). The [historical readings](../../01_Resources/46_Measurement_and_Disciplinary_History/README.md) and [evidence-standards readings](../../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md) include supporting and contrary arguments. The [complete program and calculation](../../03_Data_and_Code/Evidence_Standards/README.md) use only Python's standard library and synthetic inputs.
 
 ## Identification and the Cost of Waiting
@@ -20569,10 +20669,13 @@ A credible causal assertion and a justified protective response require differen
 
 ## Reading Route
 
+The [critical review of causal curricula](MIXTAPE_REVIEW.md) examines research priorities, causal authority, Betti's unity argument, created data, and reasonable rejection. The [chapter review](CHAPTER_REVIEW.md) covers both online editions and selected companion materials, retaining passages that challenge the criticism. The [scope record](REVIEW_SCOPE.json) specifies the inspected corpus and its limits. The [verification record](REVIEW_VERIFICATION.md) reports calculation, document, and publication checks.
+
 1. Read [M6 §§6.52–6.55](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md#652-identification-detection-and-the-cost-of-waiting) for identification, power, and the synthetic staggered-adoption comparison.
 2. Read [M9 §9.86](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#986-identification-as-a-condition-for-consumer-protection) for the teaching crosswalk, the Kantian and Scanlonian argument, and a qualitative household-cost inquiry.
 3. Run the [Python example](../../03_Data_and_Code/Identification_and_Protection/README.md), retaining both the constant-effect and delayed-harm cases.
 4. Complete the [practice](../../07_Labs/Evidence_Standards/README.md#identification-and-the-cost-of-waiting), including the defense of a specific interim response.
+5. Compare [joint requirements and joint counterfactual outcomes](../../03_Data_and_Code/Causal_Evidence_and_Unity/README.md), developed in M6 §6.58 and M9 §9.89. Explain why correct marginal claims leave these joint questions unresolved.
 
 ## Book and Edition
 
@@ -20605,6 +20708,8 @@ Their application here asks who bears delayed protection, who controls evidence 
 The [catalog](catalog.json) records 15 reading entries, including separate book chapters. Nine source files were retrieved into the ignored `local_sources/` folder; six entries reuse existing local readings. These entries are not 15 unique publications. Original copies and extracted text remain in Dropbox. Public files contain annotations, links, original figures, and synthetic teaching code.
 
 Inspection was selective: the catalog identifies passages, versions, hashes, and access. No reference software or empirical replication package was executed. The complete original calculation, independent checks, and output definitions are in the example folder. The data-center panel was not re-estimated.
+
+The December 5 review retrieved 32 pages across both book sites and 23 files from two official companion repositories. The chapter map covers every numbered chapter, with close reading of the listed passages. These corpus counts describe retrieved pages and files, not additional unique publications in the curated catalog. Public videos, all linked readings, and every technical derivation were outside the review. The discussion makes no claim to establish intent, reader conditioning, or net societal harm.
 
 ---
 
@@ -21418,6 +21523,10 @@ A comparison is defensible through an institutional argument. The possibility of
 - [McDonald's Ice-Cream Availability](../../03_Data_and_Code/McBroken/README.md)
 - [Discount Response Curves and Marketing Decisions](../../03_Data_and_Code/Dose_Response/README.md)
 
+## Joint Outcomes in the Closing Comparison
+
+The closing comparison can use [M6 §6.58](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md#658-average-effects-and-joint-counterfactual-outcomes): two populations share the same average effect while their shares harmed differ. Distinguish uncertainty about the average from non-identification of the joint counterfactual outcome. Use this question within the existing challenge period; the activity remains 25 minutes.
+
 ---
 
 ## Source: 05_Slides/activities/S11.md
@@ -21671,6 +21780,10 @@ Use [Constructing the Cost of Rigor](../../07_Labs/Philosophical_Arguments/COST_
 ## Public Analytics Claims as an Alternative
 
 Use [Assess a Public Promise about Analytics](../../07_Labs/Philosophical_Arguments/PUBLIC_ANALYTICS_CLAIMS.md) within the same five phases and 25 minutes. Select a source packet, preserve the speaker’s qualification, identify the missing comparison, and defend a conditional recommendation.
+
+## Causal Evidence as an Alternative
+
+Use the [Mixtape chapter review](../../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md) within the same five phases and 25 minutes. Choose the DiD checklist or courtroom analogy and read its qualification. Identify the strongest reason for the teaching, then assess a rule that would make an approved causal design a prerequisite for investigating a consumer burden. Compare the affected people's reasons with the burdens of a feasible alternative. Use the [common-witness and individual-harm examples](../../03_Data_and_Code/Causal_Evidence_and_Unity/README.md) to identify a claim that remains unresolved even if the causal estimate is correct. The task permits a reasoned defense of the source as well as a criticism.
 
 ---
 
@@ -27008,6 +27121,8 @@ A manager combining customer records or research findings needs to defend the re
 
 ## The Philosophical Question
 
+The [critique of causal curricula](../../55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md#facts-truth-and-the-unity-problem) applies this distinction to the authority attached to causal findings. The ontological ground of unity differs from an empirical cause. Rejecting facts as additional unifiers leaves causal relations and true causal propositions available. M9 §9.89 develops the common-witness problem, while [exact synthetic examples](../../../03_Data_and_Code/Causal_Evidence_and_Unity/README.md) separate valid marginal claims from joint guarantees. Specifying one object is necessary for that comparison; its properties still require evidence.
+
 The unity problem asks what makes a relation actually relate particular things. The existence of two objects and a relation, considered separately, seems insufficient to establish the corresponding relational complex. The distinction between a relation and a relating relation concerns the same relation in different roles. It does not introduce two species of relation (Betti, 2015, pp. 39–45, 50–51).
 
 The master argument on p. 51 challenges an ontological distinction between a complex and the sum of its constituents. It assumes that the distinction requires a ground, considers four locations for that ground, rejects them, and questions the initial distinction. The author expressly presents this as an argument about plausibility. Its assessment depends on the demand for a further ground, the completeness of the alternatives, and the reasons for rejecting each alternative. An unsuccessful explanation does not by itself establish that the relationship is absent.
@@ -28020,6 +28135,198 @@ The directory `results/consistency/` contains:
 | `summary.json` | Capacity contradiction, passing partition checks, star and donor results, repeated numerical pairs, reference translations, and sample-accounting scope. Exact decimal arithmetic is serialized as strings. |
 
 Compatibility means that at least one configuration within the specified rounding envelopes satisfies the checked restriction. It does not validate the underlying observations, unreported covariance matrix, sampling distribution, or causal interpretation.
+
+---
+
+## Source: 01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md
+
+# Causal Evidence, Explanatory Scope, and Consumer Protection
+
+A regulator deciding whether to investigate a household charge needs an account of the charge, the people exposed, the possible mechanism, and the consequences of delay. A causal estimate can inform that decision. Making an estimable treatment contrast the organizing purpose of the entire inquiry can instead exclude consequential questions about how the charge was constituted, whose interests the outcome measures, and which obligations already apply. The strongest criticism of a causal curriculum concerns that narrowing of inquiry and the authority subsequently attached to its results.
+
+*Causal Inference: The Mixtape* teaches useful distinctions between observed comparisons and causal effects. Its examples, research advice, and narrative of methodological progress also make design-based effect identification the center of empirical accomplishment (Cunningham, 2021; n.d.). A course that adopts this framework as its general conception of empirical work risks selecting questions for their design opportunities, treating other forms of understanding as preliminary inputs, and allowing an identified effect to stand in for an explanation or a justified decision. These are arguments about curricular priorities and foreseeable institutional uses. Establishing the book's effects on readers or its net social harm would require evidence about teaching, adoption, alternatives, and subsequent decisions.
+
+The [chapter review](CHAPTER_REVIEW.md) records both the grounds for this criticism and the passages that constrain it. The [inspection record](REVIEW_SCOPE.json) distinguishes the archived first edition, the current *Remix*, and selected companion materials. The [worked example](../../03_Data_and_Code/Causal_Evidence_and_Unity/README.md) establishes two precise limits on combining causal or descriptive truths.
+
+## The Research Question Can Become Subordinate to the Design
+
+Finding a threshold, an instrument, or staggered adoption can reveal an informative comparison. It can also determine which substantive questions receive attention. Advice to develop relationships with administrators and firms whose rules create discontinuities illustrates this tension (Cunningham, 2021, §6.1.4, [chapter](https://mixtape-1ed.netlify.app/06-regression_discontinuity)). Institutional access and a usable cutoff make a question researchable; neither establishes its importance to those who bear the practice's costs. Where access holders choose which outcomes and records become available, an apparently neutral design agenda can inherit their priorities.
+
+The current DiD checklist makes the narrowing particularly visible. Its first step asks how the research question can be expressed as an average treatment effect, while its last step permits abandoning DiD (Cunningham, n.d., §10.14, [chapter](https://mixtape.scunning.com/10-complex_diff_in_diff)). This is sensible advice within a DiD project. As a general template for empirical economics, it privileges questions that fit that transformation. Whether a cancellation procedure gives a person an effective opportunity to refuse, whether a billing category conceals a disputed obligation, and whether institutional records accurately represent a relationship can merit inquiry before an average effect is the relevant object.
+
+Acknowledging other traditions does not settle this objection. The revised chapter on different traditions explicitly recognizes its selective scope, and the conclusion welcomes other routes into causal inference (Cunningham, n.d., [chapter 2](https://mixtape.scunning.com/02-which_causal_inference), [outro](https://mixtape.scunning.com/outro)). Such acknowledgments coexist with a sequence of worked examples, exercises, and achievement narratives that repeatedly returns to identifying effects. The question for a curriculum is how much intellectual and classroom authority each purpose receives. A disclaimer cannot by itself supply sustained practice in institutional description, conceptual criticism, interpretive inquiry, or justification to affected people.
+
+## A Hierarchy of Methods Can Become a Hierarchy of Questions
+
+The synthetic-control introduction contrasts qualitative case studies with quantitative comparative work, emphasizing the latter's explicit counterfactual comparison (Cunningham, 2021, §10.1, [chapter](https://mixtape-1ed.netlify.app/10-synthetic_control)). For estimating an intervention's effect, this distinction has force. Historical interpretation, reconstruction of an institution, and explanation of what an action means to participants can have other aims. Judging those inquiries primarily by whether they identify an effect risks treating their purposes as incomplete versions of the preferred task.
+
+The companion instruction to frame a study as an RCT similarly belongs to a course about causal studies. Its accompanying qualification recognizes that a question outside potential-outcome notation may simply be noncausal (Cunningham, n.d., *Causal Inference 1*, “Always frame your study as an RCT,” [source](https://github.com/Mixtape-Sessions/Causal-Inference-1/blob/bf24857f82254360d29b76aeff5c12d347b115ca/Slides/02-Unconfoundedness.tex)). The institutional danger arises when suitability for that notation becomes a requirement for an important empirical contribution. The cost is borne by questions and affected populations for which a clean contrast is scarce, even when the burdens themselves are well documented.
+
+The book's repeated emphasis on institutional knowledge makes a crude charge of atheoretical empiricism untenable. Its police-force discussion examines selection into administrative records and explicitly criticizes atheoretical analysis (Cunningham, 2021, §3.1.7, [chapter](https://mixtape-1ed.netlify.app/03-directed_acyclical_graphs)). The revised DAG conclusion recommends interviews, site visits, and expert collaboration (Cunningham, n.d., §4.4, [chapter](https://mixtape.scunning.com/04-directed_acyclical_graphs)). A more exact objection concerns the role assigned to this knowledge: understanding institutions has independent value, including for deciding which objects, obligations, and questions deserve analysis. Its value extends beyond selecting controls or defending an assignment mechanism.
+
+## What a DiD Result Establishes
+
+Suppose a firm introduces a disclosure policy for one group and compares its before-to-after outcome change with an untreated group's change. The difference between those two changes is a descriptive contrast in the recorded outcomes. A causal interpretation additionally uses a specified treatment, outcome, target population, no anticipation, an appropriate interference restriction, and a defended counterfactual trend. Sampling uncertainty concerns estimation of that contrast. Identification concerns the connection between the contrast and the causal target.
+
+Credible identification can establish an average effect without identifying the mechanism, the distribution of individual effects, the effect of another implementation, or the principle that should govern adoption. These further questions require their own evidence and reasoning. The course example constructs two populations with identical untreated and treated success rates, .20 and .40, and the same average effect of .20. The share harmed is zero in one and .20 in the other. Even exact knowledge of both marginal outcome distributions leaves that joint counterfactual quantity unresolved. Greater power for the average effect does not resolve this non-identification.
+
+Descriptive reporting can therefore involve less overreach when it states the observed pattern and leaves attribution open. This comparative advantage concerns the claim actually made. Selective denominators, misleading categories, and reassurance from an average can make descriptive reporting harmful too. A well-supported causal comparison can reveal an otherwise concealed harm and prevent an ineffective remedy. The defensible principle is to match the authority of a conclusion to its warrant, then justify the action separately.
+
+The revised DiD courtroom analogy supplies a useful tension. It distinguishes a coefficient from supporting evidence and asks for program uptake, falsifications, event studies, and mechanisms. It also casts the researcher as a prosecutor persuading an audience of a causal claim (Cunningham, n.d., §9.7, [chapter](https://mixtape.scunning.com/09-difference_in_differences)). The first lesson strengthens scrutiny. The second can encourage a case-building posture if it displaces symmetric examination of rival explanations. A classroom should require the strongest alternative account, evidence favorable to it, and a stated condition for withdrawing the preferred claim. The analogy supplies grounds to examine this risk; it supplies no evidence of deliberate deception by the author.
+
+## Revisable Results and the Authority of Truth
+
+Presenting a causal estimate as settled truth can be seriously misleading at the time it is communicated. The label identifies the kind of claim being made. Its warrant depends on the evidence and the assumptions connecting that evidence to a counterfactual comparison. A valid identification theorem establishes what follows under its premises; it leaves their application to the actual setting to be defended. A narrow confidence interval ordinarily quantifies sampling uncertainty within a model. It does not certify the measurement, the absence of an omitted contemporaneous change, or the adequacy of the counterfactual trend.
+
+Later inquiry can expose a failure in these premises, correct coding or measurement, or show that an estimator answered a different question. Modern DiD work supplies a concrete example: under staggered timing and heterogeneous effects, a conventional TWFE coefficient can have the opposite sign from every individual effect. This result revises the causal interpretation that can be attached to a familiar calculation (Roth, Sant’Anna, Bilinski, and Poe, 2023, pp. 2219–2220, [article](https://www.jonathandroth.com/assets/files/DiD_Review_Paper.pdf)). It establishes a possibility and its conditions; it supplies no estimate of how frequently published causal findings are overturned.
+
+Truth concerns whether a proposition holds. Warrant concerns the reasons available for accepting it. A causal proposition can be true while the evidence for believing it remains revisable. Later estimates from another population, intervention, or period may also concern a different proposition, leaving the earlier one intact. An ex ante assessment therefore examines the support and communication available at the time. A claim can have been overstated even if later vindicated; a responsibly qualified inference can later be revised.
+
+The educational danger is giving a result the authority of established truth while suppressing the premises on which its acceptance depends. That elevation can discourage inquiry, discount testimony, and support action beyond the result's scope. A defensible report states the target, identifies which premises have empirical support and which remain maintained, presents sensitivity to consequential alternatives, and specifies what would warrant revision. The philosophical distinction between a true statement and an additional fact entity reinforces scrutiny of this elevation without implying that all causal statements are false (Betti, 2015).
+
+## Facts, Truth, and the Unity Problem
+
+A true statement about a relation does not automatically establish an additional entity called a fact. *Against Facts* challenges compositional facts as special unities over and above their constituents and propositional facts inferred from expressions such as “the fact that.” It preserves a reality about which people can speak truly (Betti, 2015, [book](https://mitpress.mit.edu/9780262029216/against-facts/)). Consequently, an objection to a fixation on “causal facts” must distinguish a causal proposition's truth from an ontological claim about what entities that truth requires.
+
+The unity problem asks what accounts for a relation actually relating its terms. The argument on pp. 39–51 separates this question from the role of a truthmaker. The proposed dissolution changes the account of relations: on the relata-specific approach, a relation's existence already involves its particular relata, so a further entity introduced solely to unify them is unnecessary (Betti, 2015, chs. 2–3; Wieland and Betti, 2008, §§3–4, [article](https://research.vu.nl/ws/portalfiles/portal/2417549/wielandandbetti2008.pdf)). The article expressly distinguishes the ontological ground of unity from an empirical cause. This distinction prevents the unity problem from becoming a general argument against empirical causation.
+
+Applied to empirical economics, the philosophical challenge is to defend what a causal claim adds to its specified relata, representation, and evidential premises. A coefficient, its statistical significance, and the phrase “causal fact” supply no extra warrant for treating the result as a portable building block of a general theory. Conversely, specifying the relation correctly does not establish it empirically. Definition, identification, evidence, and justification remain different tasks. This is a methodological application of the metaphysical argument, rather than a theorem about DiD derived from it.
+
+The criticism becomes strongest where a causal label performs several jobs at once. A local contrast may be presented as an explanation of a market, evidence of an invariant mechanism, and a reason to implement a policy. Each transition adds a claim. An account that already specifies and supports the relevant relationships needs no further “causal fact” to bind them together. An account that lacks the necessary relationships gains nothing by giving its collection that name. This conclusion leaves room for genuine causal knowledge while challenging the status conferred on isolated findings.
+
+## Many True Claims and a Common Object
+
+Several true claims can concern different people, policies, periods, or response processes. Suppose each of three customer-protection requirements is met by some policy. This establishes a witness for each requirement. A deployable policy meeting all three requires a common witness. Writing the requirements as predicates $P_j$ on policies $x$ makes the distinction explicit:
+
+$$
+\bigl[\forall j\,\exists x\;P_j(x)\bigr]
+\;\not\Rightarrow\;
+\bigl[\exists x\,\forall j\;P_j(x)\bigr].
+$$
+
+The left statement permits a different policy for each requirement. The right statement requires one policy to satisfy them together. In the synthetic example, three policies each pass two of three screens. Every screen has a two-thirds pass rate, while no policy passes all screens. This calculation illustrates a logical gap in an existence claim. It supplies no metaphysical proof about the nature of agency or facts.
+
+The mere abundance of truths creates no contradiction and does not itself make an existence proof harder. The difficulty arises from an inference that changes the object or conditioning while combining the truths. Causal synthesis encounters the same issue when one study estimates an effect for compliers, another for units near a threshold, and another for earlier adoption cohorts. Even if all estimates are valid for their targets, a claim about one population under one implementable policy needs a defended mapping among them. A random-effects meta-analysis represents variation among estimates; its statistical machinery alone does not establish that mapping.
+
+The relata-specific approach offers an analogy for keeping the relation attached to its terms. It does not imply that transport across settings is impossible, that a numerical effect belongs uniquely to one population, or that naming a common object proves compatibility. A common probability model, harmonized constructs, and explicit transport conditions can support synthesis. The [relations and synthesis guide](../45_Data_Truth_and_Norms/07_Relations_and_Unity/META_ANALYSIS.md) develops these requirements for marketing evidence.
+
+## Created Data and a Reality Beyond the Record
+
+A dataset's schema, category definitions, measurement procedures, access rules, and revision history are human products. Their creation helps determine which propositions the records can support. Artifactual accounts of fictional characters explain dependence on intentional creation and continuing practices; accounts of human kinds examine how mind dependence can coexist with realism (Thomasson, 1999, ch. 3; 2003, [article](https://doi.org/10.1111/j.1933-1592.2003.tb00309.x)). Applying this perspective to datasets makes their construction a subject of inquiry. It does not equate actual consumers with fictional characters, and it supplies no claim that the adjective “artifactual” originated with this theory.
+
+For example, an electricity revenue-per-MWh variable is created through accounting categories and aggregation. A household's charge, contractual liability, and difficulty paying concern different objects. A causal effect on the recorded ratio can be precisely estimated while the interpretation as household burden remains unsupported. More rows or a better DiD estimator cannot substitute for the missing measurement argument. Institutional rules may partly constitute a liability, while the discomfort of living without adequate heating does not depend on the analyst's label.
+
+Empiricism includes approaches that recognize theoretical structure, uncertainty, and a distinction between observable adequacy and belief about unobservables (van Fraassen, 1980, ch. 2; [reading guide](../48_Statistical_Virtues_and_Ontology/README.md)). The target of the present criticism is the claim that empirical estimates exhaust worthwhile understanding or justification. Consequences of error can also bear on scientific judgment without licensing alteration of inconvenient results (Douglas, 2000, [article](https://www.stephanieruphy.com/wp-content/uploads/2020/10/Douglas-2000.pdf)). Neither realism nor empiricism, taken as a broad label, settles which questions a course should prioritize.
+
+## Reasonable Rejection of a Causal-Evidence Requirement
+
+Consider a principle that permits an institution to disregard a documented consumer burden until a preferred causal design yields a sufficiently precise effect. A consumer facing a serious, continuing burden can object to the cost of delay, particularly when the institution controls access to the evidence. Other people can object to mistaken attribution, unnecessary restrictions, or loss of a valuable service. Contractualist assessment compares reasons for rejecting this principle with reasons for rejecting feasible alternatives, such as a proportionate inquiry, disclosure of records, or a reversible safeguard (Scanlon, 1998, ch. 5, [excerpt](https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf)).
+
+This comparison gives a forceful conditional criticism. When a credible serious burden continues, investigation is feasible, and the competing burdens are smaller, making protection depend exclusively on a preferred identification design can be reasonably rejected. The investigator's methodological convenience does not eliminate the consumer's claim. A positive average causal effect also leaves reasons against deception, exclusion, or impaired exit unanswered. Reasonable rejection is neither an automatic veto for every objection nor a rule that treats a firm's accounting loss as an individual's injury.
+
+The book need not explicitly endorse this institutional principle for a curriculum to guard against it. Its causal methods can help contest misleading reassurance, while its organizing framework can encourage institutions to demand the wrong kind of proof for a decision. The strongest teaching response preserves the methods and changes the required argument: students must defend the question's importance, the construction of its objects, the causal interpretation where relevant, the strongest rival explanation, and the proposed treatment of affected people.
+
+## A Dialectical Reading Exercise
+
+Choose one passage from the chapter review and reconstruct its claim charitably. Identify the problem the method solves, the premise that supports its authority, and the further institutional rule that would require justification. Present the strongest counterpassage from the same book before deciding whether the objection survives. Acknowledged limitations may defeat an allegation of error while leaving a criticism of curricular priorities intact.
+
+For the electricity case, retain three distinct outputs: a descriptive account of recorded charges and coverage; a causal claim with its population, exposure, comparison, and uncertainty; and a recommendation justified by affected people's reasons and feasible alternatives. A disputed causal conclusion should lead to a specified inquiry or qualified claim. A supported causal conclusion should still leave the measurement, transport, and moral premises available for challenge.
+
+---
+
+## Source: 01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md
+
+# Chapter Review: Scope, Evidence, and Further Claims
+
+The table covers every numbered chapter of the archived first edition and the current *Remix*, with their conclusions and selected official teaching materials. Locators identify passages inspected closely. This is a philosophical and pedagogical review, with a structural survey across the books; it is not a line-by-line verification of every proof, exercise, dataset, or implementation. The [argument](MIXTAPE_REVIEW.md) develops the substantive criticism. Version and retrieval details are in [REVIEW_SCOPE.json](REVIEW_SCOPE.json).
+
+## First Edition
+
+| Chapter and Inspected Locator | What the Text Supports | Further Question for a General Empirical Curriculum |
+| --- | --- | --- |
+| [1. Introduction](https://mixtape-1ed.netlify.app/01-introduction), §§1.1–1.4 | Theory and institutional knowledge matter; causal and observed relationships differ; desired answers should not determine evidence. | How do affected people's concerns legitimately determine questions, outcomes, and error costs without predetermining the answer? |
+| [2. Probability and Regression](https://mixtape-1ed.netlify.app/02-probability_and_regression), §§2.11–2.12, 2.15, 2.26–2.27 | Population models, conditional-mean assumptions, and sampling dependence matter. Fit supplies a different quantity from a causal effect. | What descriptive and predictive purposes remain valuable independently of treatment-effect identification? |
+| [3. DAGs](https://mixtape-1ed.netlify.app/03-directed_acyclical_graphs), §§3.1.1, 3.1.5, 3.1.7 | Prior knowledge and selection into administrative records are central; the policing example challenges atheoretical empiricism. | Which institutional and conceptual questions deserve attention beyond their role in conditioning and identification? |
+| [4. Potential Outcomes](https://mixtape-1ed.netlify.app/04-potential_outcomes), §§4.1.1–4.1.5 | Individual counterfactual outcomes are missing; average targets differ; interference and scaling can matter. | Which individual burdens and joint counterfactual quantities remain unidentified even when marginal distributions are known? |
+| [5. Matching](https://mixtape-1ed.netlify.app/05-matching_and_subclassification), §§5.1.2, 5.1.4, 5.4 | Ignorability and overlap are substantive requirements; observable balance leaves unobserved confounding unresolved. | What happens to the standing of people removed when overlap restrictions narrow the supported population? |
+| [6. RD](https://mixtape-1ed.netlify.app/06-regression_discontinuity), §§6.1.4, 6.2.2, 6.3, 6.6 | Administrative rules create design opportunities; continuity, manipulation, and substantive relevance require attention. | Does access to a threshold determine the research agenda? Under what conditions is randomized rationing fair to people with different needs? |
+| [7. IV](https://mixtape-1ed.netlify.app/07-instrumental_variables), §§7.2.2, 7.6, 7.9 | Exclusion relies on substantive reasoning; LATE can have limited policy relevance; institutional knowledge is indispensable. | Which additional premises support policy extrapolation? Does counting assumptions convey their strength or credibility? |
+| [8. Panel Data](https://mixtape-1ed.netlify.app/08-panel_data), §§8.1–8.2, 8.4 | Fixed effects address a particular time-invariant confounding structure, with reverse causality and time-varying confounding left consequential. | Which institutional changes are obscured when a convenient representation is carried across periods? |
+| [9. DiD](https://mixtape-1ed.netlify.app/09-difference_in_differences), §§9.4.1, 9.5.6–9.5.7, 9.6–9.7 | Pretrends do not prove the identifying assumption; composition, scale, and heterogeneous TWFE effects matter. | When does a design opportunity displace the original question? Who bears the burden of unresolved attribution? |
+| [10. Synthetic Control](https://mixtape-1ed.netlify.app/10-synthetic_control), §§10.1, 10.1.2, 10.1.5 | Counterfactual comparison improves effect analysis; algorithms retain specification choices. | Does judging qualitative cases by effect identification obscure interpretive or constitutive purposes? |
+| [Conclusion](https://mixtape-1ed.netlify.app/conclusion) | The selection of methods is incomplete; partial identification is an acknowledged omission. | What substantive classroom work makes pluralism effective beyond acknowledging omissions? |
+
+## Remix
+
+The current author site is an undated work under revision, inspected on December 5, 2026. Its additions materially affect the criticism. A critique of older TWFE instruction must not erase its explicit modern corrections.
+
+| Chapter and Inspected Locator | Contribution or Counterevidence | Remaining Issue |
+| --- | --- | --- |
+| [1. Introduction](https://mixtape.scunning.com/01-introduction) | Selected coverage and intended audiences are explicit. | Selection still determines the problems students repeatedly practice. |
+| [2. Which Causal Inference?](https://mixtape.scunning.com/02-which_causal_inference), §§2.2–2.6 | Recognizes other traditions and identifies the author's own commitments. | The account of intellectual lineages and achievement can confer authority on one approach without establishing its adequacy for all empirical purposes. |
+| [3. Potential Outcomes and Randomization](https://mixtape.scunning.com/03-potential_outcomes_and_randomization), §3.8 and the manipulation footnote | Calls potential outcomes a common language and clarifies a focus on manipulable interventions. | A common technical language can make questions outside its formulation less visible. |
+| [4. DAGs](https://mixtape.scunning.com/04-directed_acyclical_graphs), §4.4 | Recommends interviews, site visits, expertise, and institutional understanding. | Those practices can establish understanding whose value extends beyond an adjustment strategy. |
+| [5. Unconfoundedness](https://mixtape.scunning.com/05-causal_cross_sectional_designs), §5.11 | Requires target choice, warns against agnostic covariate selection, and recognizes specification dependence. | Choosing an estimand still requires substantive reasons for the population and outcome. |
+| [6. RD](https://mixtape.scunning.com/06-regression_discontinuity), §§6.7–6.8 | Presents visualization, manipulation and covariate checks, data demands, and acquisition opportunities. | A visible first stage establishes a treatment-probability jump; continuity of potential outcomes remains a separate premise. Visual clarity should not become evidence of negligible effects in weak data. |
+| [7. IV](https://mixtape.scunning.com/07-instrumental_variables), §7.9 | Explicitly acknowledges local relevance and the difficulty of the assumptions. | Local causal validity supplies limited authority for a universal policy claim. |
+| [8. Causal Panel Designs](https://mixtape.scunning.com/08-panel_data), “Do Not Use Fixed Effects For These Things” and “Concluding Remarks” | States the limits of within estimation and time-invariant confounding. | Stable labels and fixed effects do not by themselves establish stable institutions or measurement. |
+| [9. DiD](https://mixtape.scunning.com/09-difference_in_differences), §§9.7, 9.9 | Distinguishes estimates from evidence and asks for mechanisms, falsifications, and program uptake. | The prosecutorial analogy invites scrutiny of case building, symmetric inquiry, and withdrawal conditions. |
+| [10. Complex DiD](https://mixtape.scunning.com/10-complex_diff_in_diff), §§10.12, 10.14 | Develops imputation, modern estimators, design steps, and the option to abandon DiD. | Formulating the question as a proper average treatment effect is a scope choice, with costs if generalized into a requirement for empirical worth. |
+| [11. Synthetic Control](https://mixtape.scunning.com/11-synthetic_control), §11.6 and explanatory footnotes | Expands the available models and distinguishes pre-treatment optimization from other properties. | Better fit or a broader estimator menu does not establish mechanism, transport, or justification. |
+| [Outro](https://mixtape.scunning.com/outro) | Explicitly welcomes other training and traditions. | Curricular pluralism also requires time, exercises, and criteria of achievement for those alternatives. |
+
+## Companion Materials
+
+Two official repositories were inspected at fixed commits: [Causal Inference 1](https://github.com/Mixtape-Sessions/Causal-Inference-1/tree/bf24857f82254360d29b76aeff5c12d347b115ca) and [Causal Inference 2](https://github.com/Mixtape-Sessions/Causal-Inference-2/tree/790f8bdd4f00d014eea3037747ed6597865b2206). The retrieved corpus contains two repository READMEs, twelve lab READMEs, and nine TeX slide sources. Repository descriptions, selected lab prompts, slide structure, and selected relevant frames were inspected. Programs and assignments were not executed.
+
+The foundational slides distinguish causal inference from ordinary prediction and describe average effects as summaries. The unconfoundedness slides place practical wisdom alongside technical skill and delimit the potential-outcome requirement to causal studies. The DiD slides distinguish evidence from proof, emphasize the importance of power in pretrend checks, and discuss modern corrections. These statements are substantial defenses against the claim that the materials teach automatic causal certainty.
+
+The inspected labs center replication, decomposition, estimation, and design diagnostics. Their technical purposes are legitimate. A broader course should add exercises that evaluate why the question deserves attention, how the outcome was created, which people lie outside the target, whether several claims concern one feasible policy, and what reasons support action. This recommendation concerns the inspected exercises; it makes no claim about every live workshop discussion, video, or other public statement associated with the author.
+
+## Criteria for a Defensible Criticism
+
+The text supports a criticism of narrowed curricular priorities and of overextending the authority of causal findings. It also supports defenses based on institutional understanding, explicit assumptions, modern methodological corrections, and acknowledged scope. Neither the review nor the synthetic examples establish intentional propaganda, psychological conditioning of readers, or the book's net causal effect on society. A forceful critique can identify the additional rule that would cause harm, the affected people, and the evidence needed to establish that the rule is actually operating.
+
+---
+
+## Source: 03_Data_and_Code/Causal_Evidence_and_Unity/README.md
+
+# Causal Evidence and Joint Requirements
+
+A firm comparing policies needs to know whether one feasible policy meets all required protections. A regulator examining an average treatment effect may also need to know how many people the intervention harms. These two synthetic constructions show why separate valid summaries can leave those questions unresolved.
+
+## Inputs and Comparisons
+
+The first construction contains three equally weighted policies and three stipulated binary screens: clear prices, effective refusal, and refund access. A policy qualifies only when all screens pass. Each screen passes for two policies, while the joint passing set is empty. The denominator is three policies throughout. The screens illustrate a stated design commitment; their substantive adequacy requires a separate argument.
+
+The second construction contains two alternative populations of 100 people. Binary potential outcomes record success without and with a policy. Both populations have untreated success .20, treated success .40, and average effect .20. Their shares harmed are 0 and .20. These are exact population inputs, with no sampling error, estimation, fitted model, or claim to reproduce a published study. Random assignment with one observed outcome per person could identify the marginal distributions under its conditions; it would not reveal the pairing of both potential outcomes for each person.
+
+## Run and Outputs
+
+Python 3 and its standard library suffice. From this folder, run:
+
+```sh
+python3 causal_evidence_and_unity.py
+```
+
+| Output | Unit and Meaning |
+| --- | --- |
+| [policy_screens.csv](outputs/policy_screens.csv) | One row per synthetic policy, with binary screen outcomes and their conjunction. |
+| [joint_outcome_counts.csv](outputs/joint_outcome_counts.csv) | People in each joint potential-outcome cell, separately for each world. |
+| [outcome_summaries.csv](outputs/outcome_summaries.csv) | Marginal success shares, average effect, harm share, and benefit share in each world. |
+| [summary.json](outputs/summary.json) | Denominators, bounds, synthetic status, and scope. |
+
+The program expands the joint counts into individual pairs and independently calculates the margins, mean effect, harm share, and benefit share. It checks that the net benefit share equals the average effect. No random seed is needed because the examples enumerate exact counts.
+
+## Provenance and Interpretation
+
+These are original course illustrations. The common-witness distinction is elementary predicate logic. The probability bounds follow from intersections and complements. The philosophical connection is an application of the distinction between constituents and unity, with no inference that DiD is invalid or that causal relations do not exist (Betti, 2015, *Against Facts*, chs. 2–3, [publisher](https://mitpress.mit.edu/9780262029216/against-facts/)).
+
+See [M6 §6.58](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md#658-average-effects-and-joint-counterfactual-outcomes), [M9 §9.89](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#989-causal-truths-and-the-unity-of-an-explanation), and the [critical reading](../../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md). These public examples contain no private research notes or source manuscripts.
+
+## Verification
+
+Execution and exact-count checks passed on December 5, 2026. An additional enumeration of every feasible binary joint table with these margins confirmed that the harm share ranges from 0 to .20 in increments of .01 for populations of 100. Enumeration of the eight binary screen patterns confirmed the intersection bounds at marginal passing shares of two thirds. These calculations establish the logical examples; they do not measure textbook effects or household electricity impacts.
 
 ---
 

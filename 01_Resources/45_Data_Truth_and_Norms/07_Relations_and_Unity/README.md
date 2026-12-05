@@ -4,6 +4,8 @@ A manager combining customer records or research findings needs to defend the re
 
 ## The Philosophical Question
 
+The [critique of causal curricula](../../55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md#facts-truth-and-the-unity-problem) applies this distinction to the authority attached to causal findings. The ontological ground of unity differs from an empirical cause. Rejecting facts as additional unifiers leaves causal relations and true causal propositions available. M9 §9.89 develops the common-witness problem, while [exact synthetic examples](../../../03_Data_and_Code/Causal_Evidence_and_Unity/README.md) separate valid marginal claims from joint guarantees. Specifying one object is necessary for that comparison; its properties still require evidence.
+
 The unity problem asks what makes a relation actually relate particular things. The existence of two objects and a relation, considered separately, seems insufficient to establish the corresponding relational complex. The distinction between a relation and a relating relation concerns the same relation in different roles. It does not introduce two species of relation (Betti, 2015, pp. 39–45, 50–51).
 
 The master argument on p. 51 challenges an ontological distinction between a complex and the sum of its constituents. It assumes that the distinction requires a ground, considers four locations for that ground, rejects them, and questions the initial distinction. The author expressly presents this as an argument about plausibility. Its assessment depends on the demand for a further ground, the completeness of the alternatives, and the reasons for rejecting each alternative. An unsuccessful explanation does not by itself establish that the relationship is absent.

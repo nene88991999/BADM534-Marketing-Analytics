@@ -3563,3 +3563,109 @@ A national campaign date does not by itself identify a control population. Femal
 ## 6.57 Disclosure Timing and the Assigned Population
 
 The [Grubhub case](../cases/Grubhub.md) randomizes disclosure timing in a clearly labeled simulation while holding the economic offer fixed. Completion and understanding are measured for all assigned participants. Selecting purchasers can introduce bias through post-assignment behavior. The example retains both effects and their intervals, together with a prospective sample-size calculation for a meaningful difference.
+
+## 6.58 Average Effects and Joint Counterfactual Outcomes
+
+\noindent A firm considering a policy may need to know how many customers it harms as well as its average effect. Suppose success is a binary outcome for a target population, with potential outcomes $Y(0)$ without the policy and $Y(1)$ with it. Exact knowledge of both success rates identifies their difference. The share harmed depends on their joint distribution, because it counts customers whose success would change from one to zero.
+
+Consider two synthetic populations of 100 customers. Hold the marginal distributions fixed and change how the potential outcomes are paired within people. These are exact population constructions with no sampling error.
+
+| Potential Outcomes $(Y(0),Y(1))$ | World A: Customers | World B: Customers |
+| --- | ---: | ---: |
+| $(0,0)$ | 60 | 40 |
+| $(0,1)$ | 20 | 40 |
+| $(1,0)$ | 0 | 20 |
+| $(1,1)$ | 20 | 0 |
+| Total | 100 | 100 |
+
+Both worlds have untreated success .20 and treated success .40, giving an average effect of .20, or 20 percentage points. Nobody is harmed in A. Twenty percent are harmed in B, while forty percent benefit. Thus the same positive average effect supports different accounts of the personal burdens. Random assignment with one observed outcome per person can identify the marginal distributions under its conditions; the assignment does not reveal which untreated and treated outcomes belong to the same person.
+
+For binary outcomes, let $p_0=\Pr(Y(0)=1)$ and $p_1=\Pr(Y(1)=1)$. The harm event is the intersection of success without the policy and failure with it. The intersection bounds therefore give
+
+$$
+\max(0,p_0-p_1)\leq \Pr(Y(0)=1,Y(1)=0)
+\leq \min(p_0,1-p_1).
+$$
+
+The lower bound follows because at most $p_1$ of the untreated successes can also succeed under treatment. The upper bound follows because the harmed must belong to both the untreated-success and treated-failure groups. Here the range is 0 to .20, with both endpoints attained by the table. A monotone-response restriction would rule out individual harm, but that restriction contributes information beyond the two margins. Greater power for the average effect leaves this identification gap intact.
+
+The same distinction matters for DiD. The observed difference between group changes is descriptive. A causal interpretation uses the treatment definition, comparison, counterfactual trend, no anticipation, and the relevant interference restriction. Even a valid average causal interpretation leaves the joint individual outcome distribution and the justification of the policy as further questions. The [critical review](../../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md) examines how a curriculum can obscure these transitions when causal identification becomes its general standard of empirical achievement (Cunningham, 2021; n.d.).
+
+A causal estimate also remains revisable as evidence about its premises changes. The identification argument is conditional, and a confidence interval ordinarily reflects sampling uncertainty under maintained conditions. M9 §9.89.5 examines why presenting that result as settled truth can mislead before any later reversal occurs.
+
+### 6.58.1 Exact Calculations
+
+\noindent The program also compares three policies against three stipulated protection screens. Every screen passes for two policies, while no policy passes all three. This second construction concerns a conjunction of policy requirements. It uses no potential-outcome assumptions and does not assign moral adequacy to the screens themselves. M9 §9.89 connects the distinction to common witnesses and explanatory unity.
+
+Python source: [complete program](../../03_Data_and_Code/Causal_Evidence_and_Unity/causal_evidence_and_unity.py).
+
+```python
+"""Exact synthetic examples: separate screens and joint counterfactual outcomes."""
+from pathlib import Path
+import csv
+import json
+
+OUT = Path(__file__).resolve().parent / "outputs"
+
+
+def write_csv(name, rows):
+    with (OUT / name).open("w", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def main():
+    OUT.mkdir(exist_ok=True)
+    # These are stipulated screens on three policies, with equal policy weights.
+    policies = [
+        {"policy": "A", "clear_price": 1, "effective_refusal": 1, "refund_access": 0},
+        {"policy": "B", "clear_price": 1, "effective_refusal": 0, "refund_access": 1},
+        {"policy": "C", "clear_price": 0, "effective_refusal": 1, "refund_access": 1},
+    ]
+    screens = ("clear_price", "effective_refusal", "refund_access")
+    for row in policies:
+        row["joint_pass"] = int(all(row[key] for key in screens))
+    assert [sum(row[key] for row in policies) for key in screens] == [2, 2, 2]
+    assert sum(row["joint_pass"] for row in policies) == 0
+    write_csv("policy_screens.csv", policies)
+
+    # Joint potential-outcome counts in two synthetic populations of 100 people.
+    # Outcome 1 means success. Each person has one Y(0), Y(1) pair.
+    counts = {"A": {(0, 0): 60, (0, 1): 20, (1, 0): 0, (1, 1): 20},
+              "B": {(0, 0): 40, (0, 1): 40, (1, 0): 20, (1, 1): 0}}
+    cells, summaries = [], []
+    for world, distribution in counts.items():
+        people = [pair for pair, count in distribution.items() for _ in range(count)]
+        assert len(people) == 100
+        untreated = sum(y0 for y0, y1 in people)
+        treated = sum(y1 for y0, y1 in people)
+        harmed = sum(y1 < y0 for y0, y1 in people)
+        benefited = sum(y1 > y0 for y0, y1 in people)
+        assert (untreated, treated, treated - untreated) == (20, 40, 20)
+        assert benefited - harmed == treated - untreated
+        assert harmed == {"A": 0, "B": 20}[world]
+        for (y0, y1), count in distribution.items():
+            cells.append({"world": world, "y0": y0, "y1": y1, "people": count})
+        summaries.append({"world": world, "people": len(people),
+                          "untreated_success_share": untreated / 100,
+                          "treated_success_share": treated / 100,
+                          "average_effect": (treated - untreated) / 100,
+                          "harmed_share": harmed / 100,
+                          "benefited_share": benefited / 100})
+    write_csv("joint_outcome_counts.csv", cells)
+    write_csv("outcome_summaries.csv", summaries)
+    metadata = {"status": "Synthetic exact population constructions; no fitted model or sampling experiment.",
+                "policy_denominator": 3, "people_per_world": 100,
+                "binary_harm_bounds": [max(0, .20 - .40), min(.20, 1 - .40)],
+                "joint_screen_share_bounds": [0, 2 / 3],
+                "scope": "Marginal truth does not identify a joint event or establish a common witness."}
+    (OUT / "summary.json").write_text(json.dumps(metadata, indent=2) + "\n")
+    print("Each screen: 2/3 policies; all screens: 0/3 policies.")
+    print("Both worlds: success .20 without treatment, .40 with treatment; ATE .20.")
+    print("Harmed share: 0 in A, .20 in B. All exact-count checks passed.")
+
+
+if __name__ == "__main__":
+    main()
+```

@@ -4,10 +4,13 @@ A credible causal assertion and a justified protective response require differen
 
 ## Reading Route
 
+The [critical review of causal curricula](MIXTAPE_REVIEW.md) examines research priorities, causal authority, Betti's unity argument, created data, and reasonable rejection. The [chapter review](CHAPTER_REVIEW.md) covers both online editions and selected companion materials, retaining passages that challenge the criticism. The [scope record](REVIEW_SCOPE.json) specifies the inspected corpus and its limits. The [verification record](REVIEW_VERIFICATION.md) reports calculation, document, and publication checks.
+
 1. Read [M6 §§6.52–6.55](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md#652-identification-detection-and-the-cost-of-waiting) for identification, power, and the synthetic staggered-adoption comparison.
 2. Read [M9 §9.86](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#986-identification-as-a-condition-for-consumer-protection) for the teaching crosswalk, the Kantian and Scanlonian argument, and a qualitative household-cost inquiry.
 3. Run the [Python example](../../03_Data_and_Code/Identification_and_Protection/README.md), retaining both the constant-effect and delayed-harm cases.
 4. Complete the [practice](../../07_Labs/Evidence_Standards/README.md#identification-and-the-cost-of-waiting), including the defense of a specific interim response.
+5. Compare [joint requirements and joint counterfactual outcomes](../../03_Data_and_Code/Causal_Evidence_and_Unity/README.md), developed in M6 §6.58 and M9 §9.89. Explain why correct marginal claims leave these joint questions unresolved.
 
 ## Book and Edition
 
@@ -40,3 +43,5 @@ Their application here asks who bears delayed protection, who controls evidence 
 The [catalog](catalog.json) records 15 reading entries, including separate book chapters. Nine source files were retrieved into the ignored `local_sources/` folder; six entries reuse existing local readings. These entries are not 15 unique publications. Original copies and extracted text remain in Dropbox. Public files contain annotations, links, original figures, and synthetic teaching code.
 
 Inspection was selective: the catalog identifies passages, versions, hashes, and access. No reference software or empirical replication package was executed. The complete original calculation, independent checks, and output definitions are in the example folder. The data-center panel was not re-estimated.
+
+The December 5 review retrieved 32 pages across both book sites and 23 files from two official companion repositories. The chapter map covers every numbered chapter, with close reading of the listed passages. These corpus counts describe retrieved pages and files, not additional unique publications in the curated catalog. Public videos, all linked readings, and every technical derivation were outside the review. The discussion makes no claim to establish intent, reader conditioning, or net societal harm.

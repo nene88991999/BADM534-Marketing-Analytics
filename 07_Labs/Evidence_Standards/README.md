@@ -6,6 +6,8 @@ This is optional ungraded practice. An authority must decide whether to obtain r
 
 ## Preparation
 
+For the philosophical extension, read the [critique of causal curricula](../../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md) and its [chapter map](../../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md). Choose one source passage and its strongest counterpassage. Determine which objection concerns a technical error, which concerns the scope of the research question, and which concerns the subsequent decision rule. Then run the [joint-outcomes example](../../03_Data_and_Code/Causal_Evidence_and_Unity/README.md). Explain why identical average effects leave different personal burdens possible, and why three separate passes need not supply one eligible policy. Defend or reject the criticism using these distinctions rather than assuming a harmful effect on readers.
+
 Read M4 §4.30, M6 §§6.44–6.45, and M9 §§9.55–9.59 in the [lecture notes](../../06_Lecture_Notes/README.md). The [historical readings](../../01_Resources/46_Measurement_and_Disciplinary_History/README.md) and [evidence-standards readings](../../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md) include supporting and contrary arguments. The [complete program and calculation](../../03_Data_and_Code/Evidence_Standards/README.md) use only Python's standard library and synthetic inputs.
 
 ## Identification and the Cost of Waiting

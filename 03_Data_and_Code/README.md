@@ -6,6 +6,8 @@ Course datasets, data dictionaries, scripts, notebook examples, and code snippet
 
 The [mHealth food-log collection](mHealth/README.md) provides actual 2016 food entries and daily summaries with replacement user IDs, fixed ages, and perturbed weights. Its GitHub release contains the full compressed teaching files. The data dictionary, checksum-verified downloader, and agent guide are in the course folder. Read the transformation and sampling notes before analysis.
 
+The [causal evidence and unity example](Causal_Evidence_and_Unity/README.md) supplies exact constructions for M6 §6.58 and M9 §9.89. Separate protection screens can pass without a jointly eligible policy, and equal marginal potential-outcome distributions can conceal different shares harmed. Inputs, denominators, complete Python, output tables, and verification are retained together.
+
 ## Adding an Example
 
 Use a descriptive module prefix, such as `M02_Customer_Summary`, and include a README explaining the marketing question, files, dependencies, run command, expected output, and a simple check of the result. Record whether the example has been executed successfully.
