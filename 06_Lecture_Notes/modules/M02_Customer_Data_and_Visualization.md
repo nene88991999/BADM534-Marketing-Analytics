@@ -14,6 +14,14 @@ Returns require a substantive rule. Gross sales, net sales after returns, and co
 
 An apparently precise causal question can inherit a defective measurement choice. Suppose a cancellation policy changes the share of accounts labeled active. That label may include customers awaiting confirmation of a valid request. Identifying an effect on recorded activity would leave voluntary continuation unresolved. The account roster, definition of activity, and treatment of pending requests are conceptual and institutional choices with consequences for the claim. Correct estimation cannot authorize those choices after the fact. The artifact perspective in §9.60 and the critique in §9.90.1 require an argument connecting the recorded outcome to the person, relationship, or burden invoked by the conclusion.
 
+### 2.1.1 Treatment Versions and Constructed Variables
+
+\noindent A retailer deciding whether to introduce recommendations must specify the service it would implement. A binary field labeled recommendation can combine personalized rankings, sponsored placements, and reminders based on a customer's prior request. Those versions can change purchases and autonomy through different mechanisms. Recording them under one treatment label does not establish that setting the label to one describes a unique intervention.
+
+A potential outcome for the coarse treatment requires a defended interpretation. One possibility is that the versions produce the same relevant outcome for each customer. Another is a specified policy that assigns versions with stated probabilities, in which case the outcome concerns that assignment policy. A change in the version mix changes the policy being evaluated. The customer population, assignment rule, outcome, and time horizon therefore belong in the treatment definition. These distinctions connect variable abstraction to consistency conditions across causal frameworks (Ibeling and Icard, 2023, §1.3, [paper](https://proceedings.neurips.cc/paper_files/paper/2023/file/fd83f4e0dcaf1c64ea15bbb1695bb40f-Paper-Conference.pdf)).
+
+The fact that a field was created through human choices gives those choices an explanatory role. It does not make every interpretation equally defensible. A useful data dictionary records the versions merged, the reason for merging them, and the intervention the resulting variable represents. Customer objections can reveal a consequential difference between versions even when a commercial summary records both as recommendation exposure.
+
 ## 2.2 Build a Customer Table Without Losing Customers
 
 Begin with a customer roster that defines eligibility. Aggregate eligible transactions to customer-period totals, then left-join those totals to the roster. A customer with no transactions can receive zero sales if the transaction system fully captures activity during the observation period. Zero should not replace a value that is missing because the customer was unobserved or the data feed failed.

@@ -2487,6 +2487,37 @@ artifact perspective in §9.60 and the critique in §9.90.1 require an
 argument connecting the recorded outcome to the person, relationship, or
 burden invoked by the conclusion.
 
+\hypertarget{M02-treatment-versions-and-constructed-variables}{%
+\subsection{Treatment Versions and Constructed
+Variables}\label{M02-treatment-versions-and-constructed-variables}}
+
+\noindent \noindent A retailer deciding whether to introduce recommendations must
+specify the service it would implement. A binary field labeled
+recommendation can combine personalized rankings, sponsored placements,
+and reminders based on a customer's prior request. Those versions can
+change purchases and autonomy through different mechanisms. Recording
+them under one treatment label does not establish that setting the label
+to one describes a unique intervention.
+
+A potential outcome for the coarse treatment requires a defended
+interpretation. One possibility is that the versions produce the same
+relevant outcome for each customer. Another is a specified policy that
+assigns versions with stated probabilities, in which case the outcome
+concerns that assignment policy. A change in the version mix changes the
+policy being evaluated. The customer population, assignment rule,
+outcome, and time horizon therefore belong in the treatment definition.
+These distinctions connect variable abstraction to consistency
+conditions across causal frameworks (Ibeling and Icard, 2023, §1.3,
+\href{https://proceedings.neurips.cc/paper_files/paper/2023/file/fd83f4e0dcaf1c64ea15bbb1695bb40f-Paper-Conference.pdf}{paper}).
+
+The fact that a field was created through human choices gives those
+choices an explanatory role. It does not make every interpretation
+equally defensible. A useful data dictionary records the versions
+merged, the reason for merging them, and the intervention the resulting
+variable represents. Customer objections can reveal a consequential
+difference between versions even when a commercial summary records both
+as recommendation exposure.
+
 \hypertarget{M02-build-a-customer-table-without-losing-customers}{%
 \section{Build a Customer Table Without Losing
 Customers}\label{M02-build-a-customer-table-without-losing-customers}}
@@ -22596,6 +22627,224 @@ if __name__ == "__main__":
     main()
 \end{Verbatim}
 
+\hypertarget{M06-all-hard-interventions-can-leave-individual-harm-unresolved}{%
+\subsection{All Hard Interventions Can Leave Individual Harm
+Unresolved}\label{M06-all-hard-interventions-can-leave-individual-harm-unresolved}}
+
+\noindent \noindent A service manager considering a new policy may care about
+customers whose problems would be resolved under the existing service
+and remain unresolved under the new one. Consider an equally weighted
+synthetic population. Let \(X=1\) denote the new policy, \(X=0\) the
+existing service, and \(Y=1\) successful resolution within 30 days.
+Success is stipulated to benefit the customer. Two independent fair
+binary latent variables, \(U_X\) and \(U_Y\), determine assignment and
+response. Their four combinations have probability one quarter each. The
+comparison uses exact population laws, with no sampling uncertainty.
+
+Two alternative structural models specify the response to a fixed
+policy:
+
+\[
+X=U_X,\qquad
+Y=\begin{cases}
+U_Y & \text{in Model A},\\
+X\mathbin{\oplus}U_Y & \text{in Model B}.
+\end{cases}
+\]
+
+The symbol \(\oplus\) denotes exclusive OR. In Model A, the policy
+leaves each person's outcome unchanged. In Model B, the new policy
+reverses that outcome. A counterfactual comparison holds the person's
+latent state fixed and evaluates both policy settings. This is an
+adaptation of the fair-noise construction used to distinguish
+intervention information from counterfactual information (Bareinboim et
+al., 2022, Example 27.6; Emadi, 2026, version 2,
+\href{../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md}{reading
+and source links}).
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Exact Population Quantity & Model A & Model B \\
+\midrule
+
+Success under existing service & 1/2 & 1/2 \\
+Success under new policy & 1/2 & 1/2 \\
+Average effect & 0 & 0 \\
+Share helped, \(Y(0)=0,Y(1)=1\) & 0 & 1/2 \\
+Share harmed, \(Y(0)=1,Y(1)=0\) & 0 & 1/2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The models agree on the complete joint distribution of \((X,Y)\) under
+every hard intervention on these two variables. There are nine settings:
+each variable can follow its equation or be fixed to zero or one. The
+setting with neither fixed is observation. Fixing \(Y\) is a formal
+operation and need not correspond to an available service action.
+Nevertheless, even this expanded information cannot distinguish the
+models. Their joint counterfactual distributions differ: Model A places
+half the population in each of \((0,0)\) and \((1,1)\); Model B places
+half in each of \((0,1)\) and \((1,0)\).
+
+The bounds in §6.58 give a harmed share between zero and one half.
+Mixtures of the two response mechanisms preserve the intervention
+distributions and attain intermediate harmed shares. The pure models
+attain the bounds. These weights describe alternative populations; they
+assign no prior probability to the two models. Recruiting more
+independent customers under the same interventions cannot reveal which
+joint response distribution holds. Stable repeated-person measurements
+could supply different information, provided time, learning, and
+carryover are addressed.
+
+An additional restriction can resolve the example. If the new policy
+never turns a success into a failure, then \(Y(1)\geq Y(0)\) for
+everyone. Combined with the exact zero average effect, this monotonicity
+condition implies a zero effect for everyone. Randomization alone
+supplies no such restriction. The general probability bounds and the
+role of monotonicity are developed in (Tian and Pearl, 2000, §3,
+\href{https://escholarship.org/content/qt44s6x4c7/qt44s6x4c7.pdf}{paper}).
+Both models here have full observational support. Model B violates
+faithfulness because a causal dependence leaves no association;
+independently justified graph knowledge or faithfulness can exclude it.
+Those restrictions are absent from this comparison.
+
+\FloatBarrier
+\Needspace{8\baselineskip}
+Python source:
+\href{../03_Data_and_Code/Causal_Evidence_and_Unity/hard_interventions.py}{hard\_interventions.py}.
+
+\begin{Verbatim}[breaklines,breakanywhere,fontsize=\small]
+"""Exact synthetic intervention equivalence and different individual harms.
+
+Adapted from the fair-noise construction in Bareinboim et al. (2022)
+and Emadi (2026, arXiv:2605.02177v2). No empirical data or simulation.
+"""
+import csv
+import json
+from collections import Counter
+from fractions import Fraction
+from itertools import product
+from pathlib import Path
+
+OUTPUT = Path(__file__).resolve().parent / "outputs"
+STATES = list(product((0, 1), repeat=2))
+SETTINGS = list(product((None, 0, 1), repeat=2))
+MASS = Fraction(1, 4)
+
+
+def response(world, x, uy):
+    return uy if world == "A" else x ^ uy
+
+
+def joint_law(world, fixed_x=None, fixed_y=None):
+    law = Counter({state: Fraction(0) for state in STATES})
+    for ux, uy in STATES:
+        x = ux if fixed_x is None else fixed_x
+        y = response(world, x, uy) if fixed_y is None else fixed_y
+        law[x, y] += MASS
+    return law
+
+
+def counterfactual_law(world):
+    law = Counter({state: Fraction(0) for state in STATES})
+    for ux, uy in STATES:
+        law[response(world, 0, uy), response(world, 1, uy)] += MASS
+    return law
+
+
+def write_csv(name, rows):
+    with (OUTPUT / name).open("w", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def main():
+    OUTPUT.mkdir(exist_ok=True)
+    intervention_rows, counterfactual_rows, summaries = [], [], []
+    for fixed_x, fixed_y in SETTINGS:
+        laws = {w: joint_law(w, fixed_x, fixed_y) for w in ("A", "B")}
+        assert laws["A"] == laws["B"]
+        for world, law in laws.items():
+            assert sum(law.values()) == 1
+            for (x, y), probability in sorted(law.items()):
+                intervention_rows.append(dict(
+                    world=world,
+                    fixed_x="natural" if fixed_x is None else fixed_x,
+                    fixed_y="natural" if fixed_y is None else fixed_y,
+                    x=x, y=y, probability=str(probability)))
+    for world in ("A", "B"):
+        law = counterfactual_law(world)
+        for (y0, y1), probability in sorted(law.items()):
+            counterfactual_rows.append(dict(
+                world=world, y0=y0, y1=y1, probability=str(probability)))
+        p0 = sum(p * y0 for (y0, y1), p in law.items())
+        p1 = sum(p * y1 for (y0, y1), p in law.items())
+        assert p0 == p1 == Fraction(1, 2)
+        assert law[0, 1] - law[1, 0] == p1 - p0
+        summaries.append(dict(world=world, success_without=str(p0),
+                              success_with=str(p1), average_effect=str(p1-p0),
+                              harmed=str(law[1, 0]), helped=str(law[0, 1])))
+    assert counterfactual_law("A")[1, 0] == 0
+    assert counterfactual_law("B")[1, 0] == Fraction(1, 2)
+    write_csv("hard_intervention_laws.csv", intervention_rows)
+    write_csv("hard_intervention_counterfactuals.csv", counterfactual_rows)
+    write_csv("hard_intervention_summaries.csv", summaries)
+    metadata = dict(
+        synthetic=True, calculation="Exact rational enumeration",
+        latent_states=4, mass_per_latent_state="1/4",
+        hard_intervention_settings=9, full_joint_laws_equal=True,
+        harm_bounds=["0", "1/2"], sampling_uncertainty=False,
+        source="Emadi (2026), arXiv:2605.02177v2; Bareinboim et al. (2022)",
+        scope="Hard interventions on X and Y; shared latent state across worlds.")
+    (OUTPUT / "hard_intervention_summary.json").write_text(
+        json.dumps(metadata, indent=2) + "\n")
+    print(json.dumps(summaries, indent=2))
+
+
+if __name__ == "__main__":
+    main()
+\end{Verbatim}
+
+\hypertarget{M06-information-requirements-and-the-authority-of-a-result}{%
+\subsection{Information Requirements and the Authority of a
+Result}\label{M06-information-requirements-and-the-authority-of-a-result}}
+
+\noindent \noindent A manager maximizing expected successful resolutions would see
+the same mean comparison in both models. A manager evaluating severe
+personal losses needs additional information about individual impacts
+and an argument about how those impacts enter the decision.
+Distributional concerns, feasible compensation, and the availability of
+alternative policies determine whether an average is sufficient for a
+specified welfare criterion (Heckman, Smith, and Clements, 1997,
+pp.~487--492,
+\href{https://hceconomics.uchicago.edu/sites/default/files/pdf/events/Heckman-Clements-Smith_REStud_v64-4_1997.pdf}{paper}).
+The average effect remains identified in this construction. Its validity
+supplies no answer to the different question about the share harmed.
+
+The causal description gap measures additional algorithmic information
+needed to specify collections of causal answers given lower-level
+answers (Emadi, 2026). The mathematical setting uses computable acyclic
+structural models, finite independent disturbances, rational
+probabilities, and hard interventions on endogenous variables.
+Conditional description length is uncomputable and concerns bits of
+specification. It supplies no conversion into sample size, statistical
+power, or language-model computing requirements. A large gap for an
+entire collection of queries also leaves open whether a selected scalar
+target is easily identified.
+
+Additional substantive knowledge can remove an information gap. In an
+acyclic model with a known causal graph, independent local disturbances,
+and full observational support, the observational distribution
+identifies hard-intervention distributions through the truncated
+factorization. These conditions explain what supports the identification
+result. The hierarchy classifies information needed for specified
+questions; it supplies no ranking of the value of descriptive,
+interpretive, and causal research. M9 §9.91 examines the further reasons
+required to act on an identified effect.
+
 \hypertarget{M06-rival-explanations-and-the-researchers-role}{%
 \section{Rival Explanations and the Researcher's
 Role}\label{M06-rival-explanations-and-the-researchers-role}}
@@ -29285,6 +29534,53 @@ The improved Brier score measures predictive performance for completion.
 A separate outcome and a defended objective are needed before increased
 completion can support a claim about informed choice or consumer
 benefit.
+
+\hypertarget{M07-causal-reasoning-and-benchmark-validity}{%
+\section{Causal Reasoning and Benchmark
+Validity}\label{M07-causal-reasoning-and-benchmark-validity}}
+
+\noindent \noindent A retailer using an AI assistant to recommend a policy needs
+to know whether it reasons from the relevant evidence and whether the
+supplied representation describes the business. Those requirements
+differ from selecting the correct label on a generated question. CLadder
+evaluates answers to causal questions constructed with specified graphs
+and probability information (Jin et al., 2023,
+\href{https://proceedings.neurips.cc/paper_files/paper/2023/file/631bb9434d718ea309af82566347d607-Paper-Conference.pdf}{paper}).
+Such inputs can supply information absent from observational records
+alone. Successful reasoning within a supplied model leaves the model's
+applicability to customers to be established.
+
+A subsequent benchmark analysis reports that superficial predictors can
+achieve substantial accuracy and that removing important causal
+information sometimes produces relatively small changes in
+language-model accuracy (Clarke et al., 2026, §§2--4,
+\href{https://arxiv.org/abs/2610.38100v1}{version 1}). These findings
+warrant scrutiny of what the score measures. The availability of a
+shortcut does not establish that every evaluated model used it. Nor does
+performance on a synthetic question establish that the assistant has
+identified a causal effect in a retailer's population.
+
+A useful evaluation changes the information required for the answer
+while controlling incidental wording. Construct matched questions in
+which a relevant graph edge or probability changes the correct response.
+Check that the new reference answer follows from the changed inputs.
+Pair these with irrelevant wording changes that should leave the answer
+fixed. Evaluate performance within query types, preserve
+repeated-question dependence, and compare with simple predictors based
+on the retained surface features. A prompt ablation may leave
+informative clues, so unconditional chance accuracy need not be the
+appropriate baseline. It may also make the question undefined, requiring
+a different reference judgment.
+
+The information separations in §6.58 concern a stipulated information
+set. They do not establish that a model given a causal graph,
+experimental results, or a description of a mechanism received only
+observational data. An evaluation should therefore report the
+information supplied, the inference required, the answer's sensitivity
+to relevant changes, and the evidence supporting use of that
+representation for the managerial decision. The
+\href{../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md}{reading
+guide} records the inspected sources and their limits.
 
 \hypertarget{M08-m8.-current-topics-and-integrated-marketing-decisions}{%
 \chapter{Current Topics and Integrated Marketing
@@ -44268,6 +44564,65 @@ adequate social explanation, and the standing of affected people's
 objections require additional arguments. Giving the method authority
 over those decisions without supplying the arguments is an intellectual
 overreach.
+
+\Needspace{8\baselineskip}
+
+\hypertarget{M09-individual-harm-and-reasons-for-action}{%
+\section{Individual Harm and Reasons for
+Action}\label{M09-individual-harm-and-reasons-for-action}}
+
+\noindent \noindent A firm introducing a service policy must justify the rule to
+the people who bear its consequences. An exact average effect can inform
+that justification while leaving personal burdens unresolved. In the
+synthetic comparison in §6.58.2, success within 30 days has probability
+one half under either policy in both models. One model changes no
+person's outcome; the other helps one half and harms one half. Every
+hard-intervention distribution on the recorded policy and outcome
+agrees. The difference concerns the joint outcomes for the same person
+across policies.
+
+A claim that the zero average establishes an absence of harm is false in
+this construction. A claim that a precise causal result settles the
+acceptability of rollout also requires premises beyond identification.
+Those premises concern the outcome's importance, who bears the risk, the
+alternatives available, and the principle governing action. Treating
+methodological correctness as sufficient authority suppresses questions
+that the calculation itself leaves open. The criticism applies even when
+the average effect has been established without error.
+
+Reasonable rejection compares the reasons affected persons have against
+a governing principle and feasible alternatives (Scanlon, 1998, ch.~5,
+\href{https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf}{excerpt}).
+A person facing a serious loss may have an objection that an unchanged
+population average fails to address. A person denied access to a
+beneficial service may also have a serious objection to indefinite
+delay. The two mathematically compatible models have no assigned
+probabilities here. They therefore provide neither a quantified personal
+risk nor a complete ranking of rollout, delay, and monitored access. A
+defensible policy argument states which further evidence or assumptions
+support that ranking and who bears the cost of being wrong.
+
+An expected-outcome objective can make the shared marginal distributions
+sufficient for its narrow comparison. Giving that objective moral
+authority requires a separate defense. Distributional criteria and
+compensation possibilities have long mattered to the interpretation of
+programme averages (Heckman, Smith, and Clements, 1997, pp.~487--492,
+\href{https://hceconomics.uchicago.edu/sites/default/files/pdf/events/Heckman-Clements-Smith_REStud_v64-4_1997.pdf}{paper}).
+The construction consequently supports a precise objection to the
+unrestricted authority of causal results. It supplies no reason to
+discard a correctly identified effect or to accept a descriptive claim
+without scrutiny.
+
+The unity argument raises a related question about how supported claims
+belong together (Betti, 2015, chs.~2--3). Separate outcome margins need
+a joint specification before they describe individual effects. This is a
+methodological connection: statistical non-identification establishes no
+ontological conclusion about facts or relations. The causal hierarchy
+itself helps articulate the missing information (Bareinboim et al.,
+2022; Emadi, 2026,
+\href{../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md}{sources}).
+Its limits can therefore support criticism of overextended causal
+authority without discrediting causal reasoning as a whole.
 \clearpage
 \begingroup
 \setcounter{figure}{0}

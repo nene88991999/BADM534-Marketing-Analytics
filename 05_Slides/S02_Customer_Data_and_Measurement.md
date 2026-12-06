@@ -19,6 +19,7 @@ Session 02. M2. 170 minutes.
 - [Cancellation Records and Customer Evidence](../03_Data_and_Code/Ontology_and_Evidence/README.md)
 - [Data Production and Access](../03_Data_and_Code/Data_Production/README.md)
 - [Earnings Calls: Pricing Communication](../03_Data_and_Code/Earnings_Calls/README.md)
+- [Causal Information and Individual Harm](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)
 
 [Midpoint activity: A Cancellation Rate with an Honest Denominator](activities/S02.md)
 
@@ -494,12 +495,12 @@ Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Note
 ## Slide 42: A Valid Field Can Represent the Wrong Object
 
 - A complete value can still represent the wrong outcome.
-- An active account can include a pending cancellation.
-- Identification does not settle what the record means.
+- One treatment label can merge different service policies.
+- Specify the versions and the intervention the field represents.
 
-Schema validity confirms a data format. Construct validity concerns whether the measured object supports the substantive claim. An average price across a utility’s customers does not, by itself, bound a household’s total obligation or its distribution. Similarly, the effect on an active-account field can leave voluntary continuation unresolved when cancellation requests remain pending. The criticism concerns the substantive interpretation of a valid estimate. Examine the institutional procedure producing each field and the persons excluded from it. M2 §2.1 and M9 §9.90.1.
+Schema validity confirms a data format. Construct validity concerns whether the measured object supports the substantive claim. An average price across a utility’s customers does not, by itself, bound a household’s total obligation or its distribution. Similarly, the effect on an active-account field can leave voluntary continuation unresolved when cancellation requests remain pending. The criticism concerns the substantive interpretation of a valid estimate. Examine the institutional procedure producing each field and the persons excluded from it. M2 §2.1 and M9 §9.90.1. A recommendation field may merge sponsored placement and a customer-requested reminder. A coarse treatment needs either outcome equivalence across versions or a specified rule assigning them. A new version mix changes the policy target. M2 §2.1.1 applies the abstraction discussion in Ibeling and Icard (2023, §1.3).
 
-Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md) [Treatment abstractions](https://proceedings.neurips.cc/paper_files/paper/2023/file/fd83f4e0dcaf1c64ea15bbb1695bb40f-Paper-Conference.pdf).
 
 ## Slide 43: Responsibility for a Definition
 

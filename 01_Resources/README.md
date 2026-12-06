@@ -230,3 +230,7 @@ The [DeepInfer guide](27_AI_Inference_Efficiency/DEEPINFER.md), catalog record I
 ## Calibration and Study Comparability
 
 [Conditional belief calibration](41_Statistical_Claims_and_Decisions/PVALUE_CALIBRATION.md) and [electricity-study comparability](41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md) connect p-values, source estimands, functional forms, and household burdens. The source records are in that folder’s catalog; original course calculations accompany M6 §§6.32.1 and 6.33.4.
+
+## Causal Information and Individual Harm
+
+[Collection 55](55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md) adds the causal description gap and six related primary readings. M2, M6, M7, and M9 examine treatment versions, unresolved individual harm, benchmark validity, and the justification of action. The same guide is indexed as CDG01 in the curated catalog and `causal-description-and-individual-harm` in the additional catalog; these are overlapping entries.

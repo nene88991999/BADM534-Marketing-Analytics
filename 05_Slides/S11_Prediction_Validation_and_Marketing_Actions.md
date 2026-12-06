@@ -24,6 +24,7 @@ Session 11. M7. 170 minutes.
 - [Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)
 - [Induction, Nuance, and Consumer Protection](../01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md#repetition-induction-and-a-reason-to-investigate)
 - [Nike, Zodiac, and Predictive Scope](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md)
+- [Causal Information and Individual Harm](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)
 
 [Midpoint activity: A Forecast Threshold and the People It Misses](activities/S11.md)
 
@@ -539,7 +540,7 @@ The four component tests change ownership, a store memory, software ability, or 
 
 Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).
 
-## Slide 43: Stable Answers Can Ignore the Record
+## Slide 43: Stable Answers Can Ignore Relevant Information
 
 Virtual-customer tests: copy or delete fictional histories, then check whether the model uses the changed record.
 
@@ -549,9 +550,9 @@ Recorded model outputs on fiction: stability and control accuracy answer differe
 
 [Editable TikZ](../06_Lecture_Notes/figures/M07_twin_stability.tex)
 
-A constant answer rule can preserve every response across copies and deleted histories. Answer-order counterbalancing exposes whether the semantic choice changes when the same label refers to a different action. The output tables retain free-generation format failures and the separate forced-choice experiment. These finite computations estimate no consumer-population quantity.
+A constant answer rule can preserve every response across copies and deleted histories. Answer-order counterbalancing exposes whether the semantic choice changes when the same label refers to a different action. The output tables retain free-generation format failures and the separate forced-choice experiment. These finite computations estimate no consumer-population quantity. Causal benchmarks raise a related question about information use. CLadder supplies graphs and probability information (Jin et al., 2023). A subsequent analysis reports shortcut predictors and limited sensitivity to some information ablations (Clarke et al., 2026). These are separate published findings; the fictional-history figure does not reproduce those experiments. Compare matched questions where causal inputs change the correct answer, and irrelevant edits where it remains fixed. Retained surface features can predict labels, so chance accuracy after deletion need not be the right baseline. Shortcut availability alone does not prove a particular model used it. M7 §7.52.
 
-Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).
+Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md). [Causal benchmark readings](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md).
 
 ## Slide 44: Nike: Forecasts and a Changed Marketplace
 

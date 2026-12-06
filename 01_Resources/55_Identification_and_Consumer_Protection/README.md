@@ -40,7 +40,7 @@ Their application here asks who bears delayed protection, who controls evidence 
 
 ## Access, Versions, and Verification
 
-The [catalog](catalog.json) records 16 reading entries, including separate book chapters. Nine source files were retrieved into the ignored `local_sources/` folder; six entries reuse existing local readings, and one links to the inspected publisher text. Entries can refer to chapters of the same publication. Original copies and extracted text remain in Dropbox. Public files contain annotations, links, original figures, and synthetic teaching code.
+The [catalog](catalog.json) records 23 reading entries, including separate book chapters. The initial 16 entries comprise nine source files retrieved into the ignored `local_sources/` folder; six entries reuse existing local readings, and one links to the inspected publisher text. Seven further entries link the causal-description paper and related primary work, with inspection scopes recorded separately. Entries can refer to chapters of the same publication. Original copies and extracted text remain in Dropbox. Public files contain annotations, links, original figures, and synthetic teaching code.
 
 Inspection was selective: the catalog identifies passages, versions, hashes, and access. No reference software or empirical replication package was executed. The complete original calculation, independent checks, and output definitions are in the example folder. The data-center panel was not re-estimated.
 
@@ -51,3 +51,7 @@ The December 5 review retrieved 32 pages across both book sites and 23 files fro
 M9 §9.90 develops the stronger critique of treating causal identification as a governing framework. Its seven arguments concern conceptual premises, the status of interpretation, access-driven agendas, prosecutorial persuasion, explanatory unity, evidentiary burdens, and the limits of acknowledged pluralism. The [critical review](MIXTAPE_REVIEW.md) distinguishes the source's actual teachings from additional claims about their authority. The [25-minute exercise](../../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) requires the strongest defense and a condition for rejecting the criticism. M1, M2, M5, and M6 introduce the corresponding questions within their substantive topics.
 
 Attribution, transport, and prediction under an implemented intervention require different supporting premises (Cartwright, 2010, §§4–5, [article](https://link.springer.com/article/10.1007/s11098-009-9450-2)). M6 §6.1.1 uses this distinction to examine the purposes of causal work; entry I16 records the source and inspection.
+
+## Causal Information and Individual Harm
+
+The [causal information guide](CAUSAL_DESCRIPTION_GAP.md) connects seven readings to M2 §2.1.1, M6 §§6.58.2–6.58.3, M7 §7.52, and M9 §9.91. An exact synthetic calculation holds every hard-intervention distribution fixed while the harmed share changes from zero to one half. The [25-minute exercise](../../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md) asks which additional assumptions resolve the difference and which reasons justify a service policy. Description complexity, statistical power, benchmark performance, and moral justification retain their distinct meanings.

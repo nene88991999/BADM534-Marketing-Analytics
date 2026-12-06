@@ -1,0 +1,15 @@
+{
+  "synthetic": true,
+  "calculation": "Exact rational enumeration",
+  "latent_states": 4,
+  "mass_per_latent_state": "1/4",
+  "hard_intervention_settings": 9,
+  "full_joint_laws_equal": true,
+  "harm_bounds": [
+    "0",
+    "1/2"
+  ],
+  "sampling_uncertainty": false,
+  "source": "Emadi (2026), arXiv:2605.02177v2; Bareinboim et al. (2022)",
+  "scope": "Hard interventions on X and Y; shared latent state across worlds."
+}

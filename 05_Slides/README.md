@@ -95,3 +95,7 @@ Sessions 10 and 14 connect causal findings to empirical priorities, joint outcom
 ## Causal Methods and Intellectual Authority
 
 Sessions 1, 2, 7, 9, 10, and 14 integrate the critique in M9 §9.90. The projected comparisons address who selects a question, what records represent, the independent value of interpretation, causal purposes, access-driven agendas, rival explanations, and the limits of technical authority. Session 14 offers the [source-based argument exercise](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) within the existing 25-minute activity. Presenter notes preserve the source's strongest defenses and distinguish source claims from course applications.
+
+## Causal Information and Individual Harm
+
+Sessions 2, 10, 11, and 14 connect treatment versions, exact intervention equivalence, benchmark validity, and reasons for action. Session 10's final comparison retains a zero average effect in both models while individual harm differs. The [reading guide](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md) and [optional 25-minute practice](../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md) extend the existing sequence. Each deck remains 45 slides and each meeting remains 170 minutes.

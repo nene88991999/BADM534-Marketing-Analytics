@@ -3679,6 +3679,139 @@ if __name__ == "__main__":
 ```
 
 
+### 6.58.2 All Hard Interventions Can Leave Individual Harm Unresolved
+
+\noindent A service manager considering a new policy may care about customers whose problems would be resolved under the existing service and remain unresolved under the new one. Consider an equally weighted synthetic population. Let $X=1$ denote the new policy, $X=0$ the existing service, and $Y=1$ successful resolution within 30 days. Success is stipulated to benefit the customer. Two independent fair binary latent variables, $U_X$ and $U_Y$, determine assignment and response. Their four combinations have probability one quarter each. The comparison uses exact population laws, with no sampling uncertainty.
+
+Two alternative structural models specify the response to a fixed policy:
+
+$$
+X=U_X,\qquad
+Y=\begin{cases}
+U_Y & \text{in Model A},\\
+X\mathbin{\oplus}U_Y & \text{in Model B}.
+\end{cases}
+$$
+
+The symbol $\oplus$ denotes exclusive OR. In Model A, the policy leaves each person's outcome unchanged. In Model B, the new policy reverses that outcome. A counterfactual comparison holds the person's latent state fixed and evaluates both policy settings. This is an adaptation of the fair-noise construction used to distinguish intervention information from counterfactual information (Bareinboim et al., 2022, Example 27.6; Emadi, 2026, version 2, [reading and source links](../../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)).
+
+| Exact Population Quantity | Model A | Model B |
+| --- | ---: | ---: |
+| Success under existing service | 1/2 | 1/2 |
+| Success under new policy | 1/2 | 1/2 |
+| Average effect | 0 | 0 |
+| Share helped, $Y(0)=0,Y(1)=1$ | 0 | 1/2 |
+| Share harmed, $Y(0)=1,Y(1)=0$ | 0 | 1/2 |
+
+The models agree on the complete joint distribution of $(X,Y)$ under every hard intervention on these two variables. There are nine settings: each variable can follow its equation or be fixed to zero or one. The setting with neither fixed is observation. Fixing $Y$ is a formal operation and need not correspond to an available service action. Nevertheless, even this expanded information cannot distinguish the models. Their joint counterfactual distributions differ: Model A places half the population in each of $(0,0)$ and $(1,1)$; Model B places half in each of $(0,1)$ and $(1,0)$.
+
+The bounds in §6.58 give a harmed share between zero and one half. Mixtures of the two response mechanisms preserve the intervention distributions and attain intermediate harmed shares. The pure models attain the bounds. These weights describe alternative populations; they assign no prior probability to the two models. Recruiting more independent customers under the same interventions cannot reveal which joint response distribution holds. Stable repeated-person measurements could supply different information, provided time, learning, and carryover are addressed.
+
+An additional restriction can resolve the example. If the new policy never turns a success into a failure, then $Y(1)\geq Y(0)$ for everyone. Combined with the exact zero average effect, this monotonicity condition implies a zero effect for everyone. Randomization alone supplies no such restriction. The general probability bounds and the role of monotonicity are developed in (Tian and Pearl, 2000, §3, [paper](https://escholarship.org/content/qt44s6x4c7/qt44s6x4c7.pdf)). Both models here have full observational support. Model B violates faithfulness because a causal dependence leaves no association; independently justified graph knowledge or faithfulness can exclude it. Those restrictions are absent from this comparison.
+
+Python source: [hard_interventions.py](../../03_Data_and_Code/Causal_Evidence_and_Unity/hard_interventions.py).
+
+```python
+"""Exact synthetic intervention equivalence and different individual harms.
+
+Adapted from the fair-noise construction in Bareinboim et al. (2022)
+and Emadi (2026, arXiv:2605.02177v2). No empirical data or simulation.
+"""
+import csv
+import json
+from collections import Counter
+from fractions import Fraction
+from itertools import product
+from pathlib import Path
+
+OUTPUT = Path(__file__).resolve().parent / "outputs"
+STATES = list(product((0, 1), repeat=2))
+SETTINGS = list(product((None, 0, 1), repeat=2))
+MASS = Fraction(1, 4)
+
+
+def response(world, x, uy):
+    return uy if world == "A" else x ^ uy
+
+
+def joint_law(world, fixed_x=None, fixed_y=None):
+    law = Counter({state: Fraction(0) for state in STATES})
+    for ux, uy in STATES:
+        x = ux if fixed_x is None else fixed_x
+        y = response(world, x, uy) if fixed_y is None else fixed_y
+        law[x, y] += MASS
+    return law
+
+
+def counterfactual_law(world):
+    law = Counter({state: Fraction(0) for state in STATES})
+    for ux, uy in STATES:
+        law[response(world, 0, uy), response(world, 1, uy)] += MASS
+    return law
+
+
+def write_csv(name, rows):
+    with (OUTPUT / name).open("w", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def main():
+    OUTPUT.mkdir(exist_ok=True)
+    intervention_rows, counterfactual_rows, summaries = [], [], []
+    for fixed_x, fixed_y in SETTINGS:
+        laws = {w: joint_law(w, fixed_x, fixed_y) for w in ("A", "B")}
+        assert laws["A"] == laws["B"]
+        for world, law in laws.items():
+            assert sum(law.values()) == 1
+            for (x, y), probability in sorted(law.items()):
+                intervention_rows.append(dict(
+                    world=world,
+                    fixed_x="natural" if fixed_x is None else fixed_x,
+                    fixed_y="natural" if fixed_y is None else fixed_y,
+                    x=x, y=y, probability=str(probability)))
+    for world in ("A", "B"):
+        law = counterfactual_law(world)
+        for (y0, y1), probability in sorted(law.items()):
+            counterfactual_rows.append(dict(
+                world=world, y0=y0, y1=y1, probability=str(probability)))
+        p0 = sum(p * y0 for (y0, y1), p in law.items())
+        p1 = sum(p * y1 for (y0, y1), p in law.items())
+        assert p0 == p1 == Fraction(1, 2)
+        assert law[0, 1] - law[1, 0] == p1 - p0
+        summaries.append(dict(world=world, success_without=str(p0),
+                              success_with=str(p1), average_effect=str(p1-p0),
+                              harmed=str(law[1, 0]), helped=str(law[0, 1])))
+    assert counterfactual_law("A")[1, 0] == 0
+    assert counterfactual_law("B")[1, 0] == Fraction(1, 2)
+    write_csv("hard_intervention_laws.csv", intervention_rows)
+    write_csv("hard_intervention_counterfactuals.csv", counterfactual_rows)
+    write_csv("hard_intervention_summaries.csv", summaries)
+    metadata = dict(
+        synthetic=True, calculation="Exact rational enumeration",
+        latent_states=4, mass_per_latent_state="1/4",
+        hard_intervention_settings=9, full_joint_laws_equal=True,
+        harm_bounds=["0", "1/2"], sampling_uncertainty=False,
+        source="Emadi (2026), arXiv:2605.02177v2; Bareinboim et al. (2022)",
+        scope="Hard interventions on X and Y; shared latent state across worlds.")
+    (OUTPUT / "hard_intervention_summary.json").write_text(
+        json.dumps(metadata, indent=2) + "\n")
+    print(json.dumps(summaries, indent=2))
+
+
+if __name__ == "__main__":
+    main()
+```
+
+### 6.58.3 Information Requirements and the Authority of a Result
+
+\noindent A manager maximizing expected successful resolutions would see the same mean comparison in both models. A manager evaluating severe personal losses needs additional information about individual impacts and an argument about how those impacts enter the decision. Distributional concerns, feasible compensation, and the availability of alternative policies determine whether an average is sufficient for a specified welfare criterion (Heckman, Smith, and Clements, 1997, pp. 487–492, [paper](https://hceconomics.uchicago.edu/sites/default/files/pdf/events/Heckman-Clements-Smith_REStud_v64-4_1997.pdf)). The average effect remains identified in this construction. Its validity supplies no answer to the different question about the share harmed.
+
+The causal description gap measures additional algorithmic information needed to specify collections of causal answers given lower-level answers (Emadi, 2026). The mathematical setting uses computable acyclic structural models, finite independent disturbances, rational probabilities, and hard interventions on endogenous variables. Conditional description length is uncomputable and concerns bits of specification. It supplies no conversion into sample size, statistical power, or language-model computing requirements. A large gap for an entire collection of queries also leaves open whether a selected scalar target is easily identified.
+
+Additional substantive knowledge can remove an information gap. In an acyclic model with a known causal graph, independent local disturbances, and full observational support, the observational distribution identifies hard-intervention distributions through the truncated factorization. These conditions explain what supports the identification result. The hierarchy classifies information needed for specified questions; it supplies no ranking of the value of descriptive, interpretive, and causal research. M9 §9.91 examines the further reasons required to act on an identified effect.
+
 ## 6.59 Rival Explanations and the Researcher's Role
 
 \noindent A regulator considering an electricity-cost claim needs an assessment that could change its conclusion when the evidence changes. The investigation should examine competing accounts of investment, recovery, demand growth, and offsets. A preferred causal explanation must remain vulnerable to evidence against its treatment definition, comparison group, timing, and interpretation.

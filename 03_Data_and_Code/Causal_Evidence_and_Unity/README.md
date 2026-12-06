@@ -1,6 +1,6 @@
 # Causal Evidence and Joint Requirements
 
-A firm comparing policies needs to know whether one feasible policy meets all required protections. A regulator examining an average treatment effect may also need to know how many people the intervention harms. These two synthetic constructions show why separate valid summaries can leave those questions unresolved.
+A firm comparing policies needs to know whether one feasible policy meets all required protections. A regulator examining an average treatment effect may also need to know how many people the intervention harms. The synthetic constructions compare separate protection screens, marginal potential outcomes, and complete hard-intervention laws. They show why valid summaries can leave joint questions unresolved.
 
 ## Inputs and Comparisons
 
@@ -38,3 +38,20 @@ Execution and exact-count checks passed on December 5, 2026. An additional enume
 ## Philosophical Interpretation
 
 M9 §9.90.5 connects these constructions to the authority claimed for causal results. The common-witness example establishes a logical gap; the joint-outcome example establishes non-identification under the specified information. Neither calculation measures the prevalence or social effects of a research practice. The [argument exercise](../../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) asks which further premises support a unified explanation or a justified action.
+
+## All Hard Interventions and Individual Harm
+
+A third construction compares a new service policy with existing service for equally weighted eligible customers. Success means resolution within 30 days. Two independent fair binary latent variables determine assignment and response; the four latent states each have mass one quarter. Model A leaves every person's outcome unchanged. Model B reverses it. Both models have success probability one half under each policy and average effect zero. Their harmed shares are zero and one half.
+
+Run `python3 hard_interventions.py` from this folder using Python 3 and its standard library. No installation, data download, seed, or fitted model is required. Run `python3 verify_hard_interventions.py` to compare the saved results with analytic probabilities and independently enumerate feasible joint count tables. The program enumerates the complete joint distribution of policy and outcome under nine settings: each variable can follow its equation or be fixed to zero or one. Fixing an outcome is a mathematical intervention and need not be a feasible service action. All probabilities are exact fractions.
+
+| Output | Unit and Meaning |
+| --- | --- |
+| [hard_intervention_laws.csv](outputs/hard_intervention_laws.csv) | 72 rows: two models, nine hard-intervention settings, four joint cells. `natural` means the equation remains active. |
+| [hard_intervention_counterfactuals.csv](outputs/hard_intervention_counterfactuals.csv) | Eight rows: four potential-outcome cells for each model, holding latent state fixed across policies. |
+| [hard_intervention_summaries.csv](outputs/hard_intervention_summaries.csv) | Two rows: success margins, average effect, helped share, and harmed share. |
+| [hard_intervention_summary.json](outputs/hard_intervention_summary.json) | Synthetic status, latent weights, intervention scope, and exact harmed-share bounds. |
+
+This example adapts the fair-noise construction in (Bareinboim et al., 2022, Example 27.6) and (Emadi, 2026, version 2). The [source guide](../../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md) records primary links and assumptions. Model B has full observational support and violates faithfulness. Neither minimal-graph knowledge nor faithfulness is imposed. Mixtures of the mechanisms preserve all intervention laws and attain intermediate harmed shares between zero and one half. The two pure models attain the endpoints. Compatibility of the models assigns neither a probability.
+
+The complete program is printed in [M6 §6.58.2](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md#6582-all-hard-interventions-can-leave-individual-harm-unresolved). [Verification](VERIFICATION.md) records execution and independent checks. The [optional practice](../../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md) connects the unresolved information to a defended policy rule.

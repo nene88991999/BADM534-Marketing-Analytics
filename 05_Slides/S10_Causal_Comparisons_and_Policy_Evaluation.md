@@ -20,6 +20,8 @@ Session 10. M6. 170 minutes.
 - [Identification, Detection, and Consumer Protection](../03_Data_and_Code/Identification_and_Protection/README.md)
 - [McDonald's Ice-Cream Availability](../03_Data_and_Code/McBroken/README.md)
 - [Discount Response Curves and Marketing Decisions](../03_Data_and_Code/Dose_Response/README.md)
+- [Causal Information and Individual Harm](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)
+- [Optional Counterfactual Harm Exercise](../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md)
 
 [Midpoint activity: A Control Group Exposed Before Opening](activities/S10.md)
 
@@ -532,12 +534,17 @@ An institutional inquiry can proceed while a causal magnitude remains uncertain.
 
 Source: Marketing Analytics Lecture Notes. [M6 lecture notes](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)
 
-## Slide 45: Same Average, Different Individual Harm
+## Slide 45: Same Interventions, Different Individual Harm
 
-- Synthetic populations: 100 people in each of two worlds. Success is binary.
-- Both worlds: 20% success without treatment, 40% with treatment. Average effect: +20 percentage points.
-- Share harmed: 0% in World A; 20% in World B. Exact marginal outcomes leave the pairing unresolved.
+| Exact Population Quantity | A | B |
+| --- | --- | --- |
+| Success: existing service | 50% | 50% |
+| Success: new policy | 50% | 50% |
+| Average effect | 0 | 0 |
+| Share harmed | 0% | 50% |
 
-In A, joint potential-outcome counts for (0,0), (0,1), (1,0), (1,1) are 60, 20, 0, 20. In B they are 40, 40, 20, 0. Both populations have identical marginal distributions and the same average effect. Only the pairing of potential outcomes within people changes. There is no sampling uncertainty in this construction. Under random assignment, observing one potential outcome per person identifies the margins under its conditions, while the harmed share remains between zero and twenty percent without additional restrictions. Greater power for the average does not close this gap. Ask which population and causal assumptions a study supports and which further claim about affected people its average leaves unresolved.
+Synthetic, equally weighted customers; success is resolution within 30 days.
 
-Source: M6 §6.58. [Complete synthetic inputs, Python, and output tables](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md).
+Two independent fair binary latent variables determine assignment and response. A leaves every response unchanged; B reverses it. All nine hard-intervention settings on policy and outcome give identical full joint distributions. Each variable is natural or fixed to zero or one. Fixing the outcome is a formal operation, not necessarily an available service action. The models differ in joint potential outcomes, with zero sampling uncertainty. Additional independent customers under the same interventions cannot reveal the pairing. Monotonicity plus the exact zero average would exclude B, but randomization does not establish monotonicity. B is unfaithful despite full support; no independently known minimal graph or faithfulness is assumed. The models have no assigned prior probabilities. The earlier positive-average example remains in M6 §6.58. Adapted from Bareinboim et al. (2022, Example 27.6) and Emadi (2026, version 2).
+
+Source: M6 §§6.58.2–6.58.3. [Sources and assumptions](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md). [Exact Python and tables](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md).

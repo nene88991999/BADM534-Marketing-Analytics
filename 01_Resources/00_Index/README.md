@@ -1,6 +1,6 @@
 # Marketing Analytics Resource Library: Master Index
 
-726 catalogued resources across 14 folders · built 2026-11-27.
+735 catalog entries · updated 2026-12-05. Entries include individual sources and collection guides; the two course catalogs overlap.
 
 The catalog groups resources by the eight core modules (M1–M8), AI-assisted coding (folders 10–12), datasets, open textbooks, and interactive publishing. Marketing Dialectics and subsequent source reviews are linked from the course resource guide.
 
@@ -208,3 +208,7 @@ Each pair identifies an alias and its retained catalog record. The retained reco
 - `google-lifetime-value-ziln-2` → `google-lifetime-value-ziln`
 - `orduz-marketing-notebooks` → `orduz-website-projects-marketing-notebooks`
 - `gcp-marketing-analytics-jumpstart` → `google-marketing-analytics-jumpstart`
+
+## Causal Information and Individual Harm
+
+The [course guide](../55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md) connects seven primary readings to exact intervention comparisons, treatment definitions, benchmark validity, and reasons for action. Its additional-catalog ID is `causal-description-and-individual-harm`, overlapping curated entry CDG01 and collection 55 entries I17–I23.

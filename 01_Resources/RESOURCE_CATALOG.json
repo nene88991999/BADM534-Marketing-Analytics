@@ -4066,6 +4066,29 @@
         "45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md",
         "45_Data_Truth_and_Norms/07_Relations_and_Unity/META_ANALYSIS.md"
       ]
+    },
+    {
+      "id": "CDG01",
+      "category": "55_Identification_and_Consumer_Protection",
+      "title": "Causal Information and Individual Harm",
+      "url": "https://arxiv.org/abs/2605.02177v2",
+      "owner": "Original course guide with attributed readings",
+      "priority": "Optional",
+      "kind": "Identification, counterfactual harm, and benchmark validity",
+      "modules": [
+        "M2",
+        "M6",
+        "M7",
+        "M9"
+      ],
+      "focus": "Treatment versions, complete intervention equivalence, individual harm, and reasons for action.",
+      "teaching_use": "Compare exact intervention laws and joint potential outcomes; assess the information used by an AI benchmark.",
+      "cautions": "Description bits are not statistical power; compatible models have no assigned prior; information hierarchies do not rank the worth of inquiry.",
+      "rights": "Source links and original annotations; retrieved originals remain local.",
+      "reviewed_on": "2026-12-05",
+      "local_files": [
+        "55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md"
+      ]
     }
   ],
   "scope": "Curated resource library covering the sample syllabus and AI-assisted coding. Sources are material for later lesson design, not validated assignments."

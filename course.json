@@ -591,7 +591,10 @@
     "01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md",
     "01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md",
     "03_Data_and_Code/Causal_Evidence_and_Unity/README.md",
-    "07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md"
+    "07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md",
+    "01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md",
+    "03_Data_and_Code/Causal_Evidence_and_Unity/VERIFICATION.md",
+    "07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -640,12 +643,12 @@
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-12-05-causal-methods-and-intellectual-authority",
+    "revision": "2026-12-05-causal-description-and-individual-harm",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 859,
+    "pages": 867,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -680,7 +683,7 @@
     "bad_control_examples": "03_Data_and_Code/Bad_Controls/README.md",
     "data_production_examples": "03_Data_and_Code/Data_Production/README.md",
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
-    "python_source_blocks": 162,
+    "python_source_blocks": 163,
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
@@ -859,7 +862,7 @@
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "2026-12-05-causal-methods-and-intellectual-authority",
+    "revision": "2026-12-05-causal-description-and-individual-harm",
     "context_subtitles": 67,
     "artwork_review": "05_Slides/assets/aesthetic_review.json",
     "artwork_reviewed_on": "2026-12-03"
@@ -946,12 +949,12 @@
     "resources": "01_Resources/15_Marketing_Dialectics/README.md",
     "catalog": "01_Resources/15_Marketing_Dialectics/catalog.json",
     "example": "03_Data_and_Code/Marketing_Dialectics/README.md",
-    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction; direct human claims, residual shareholder returns under fixed payments, and reasonable evidentiary principles for unequal burdens; virtual consumer records, functional selfhood, representation, and authorization; relational unity, truthmaking, construct comparability, and the target of meta-analysis; conceptual premises, interpretive inquiry, access-driven research agendas, prosecutorial persuasion, and the intellectual authority of causal methods",
+    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction; direct human claims, residual shareholder returns under fixed payments, and reasonable evidentiary principles for unequal burdens; virtual consumer records, functional selfhood, representation, and authorization; relational unity, truthmaking, construct comparability, and the target of meta-analysis; conceptual premises, interpretive inquiry, access-driven research agendas, prosecutorial persuasion, and the intellectual authority of causal methods; individual counterfactual harm, exact intervention equivalence, and reasons for action",
     "source_records": 41,
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 284,
+    "pages": 285,
     "figures_count": 45,
     "updated_on": "2026-12-05",
     "glossary": "06_Lecture_Notes/Glossary.md",
@@ -2246,7 +2249,11 @@
       "M2 §2.1",
       "M5 §5.28.1",
       "M6 §§6.1.1, 6.52–6.55, 6.58–6.59",
-      "M9 §§9.86, 9.89–9.90"
+      "M9 §§9.86, 9.89–9.90",
+      "M2 §2.1.1",
+      "M6 §§6.58.2–6.58.3",
+      "M7 §7.52",
+      "M9 §9.91"
     ],
     "sessions": [
       1,
@@ -2254,9 +2261,10 @@
       7,
       9,
       10,
+      11,
       14
     ],
-    "reading_entries": 16,
+    "reading_entries": 23,
     "new_local_source_files": 9,
     "original_programs": 2,
     "new_tikz_figures": 2,
@@ -2491,5 +2499,28 @@
     ],
     "figure": "06_Lecture_Notes/figures/M09_public_analytics_claims.tex",
     "scope": "Purposive collection with qualifications and counterexamples; no prevalence estimate, identified Zodiac effect, or measured consumer injury from Nike’s reversal."
+  },
+  "causal_description_gap": {
+    "updated_on": "2026-12-05",
+    "source": "https://arxiv.org/abs/2605.02177v2",
+    "guide": "01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md",
+    "example": "03_Data_and_Code/Causal_Evidence_and_Unity/hard_interventions.py",
+    "verification": "03_Data_and_Code/Causal_Evidence_and_Unity/VERIFICATION.md",
+    "practice": "07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md",
+    "sections": [
+      "M2 §2.1.1",
+      "M6 §§6.58.2–6.58.3",
+      "M7 §7.52",
+      "M9 §9.91"
+    ],
+    "sessions": [
+      2,
+      10,
+      11,
+      14
+    ],
+    "reading_entries": 7,
+    "catalog_entries": "Collection 55, I17–I23; curated CDG01; additional causal-description-and-individual-harm",
+    "scope": "Exact synthetic intervention equivalence; no empirical reanalysis or benchmark replication; description complexity distinct from power."
   }
 }

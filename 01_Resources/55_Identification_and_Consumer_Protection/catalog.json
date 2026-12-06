@@ -290,5 +290,115 @@
       "M9"
     ],
     "rights": "Public annotation and source link; no source file included."
+  },
+  {
+    "id": "I17",
+    "authors": "Seyed Morteza Emadi",
+    "year": 2026,
+    "title": "The Causal Description Gap: Information-Theoretic Separations Across Pearl’s Hierarchy",
+    "url": "https://arxiv.org/abs/2605.02177v2",
+    "inspection_scope": "Version 2, October 17, 2026; complete 26-page manuscript, appendices A–E.",
+    "access": "Primary full text inspected; public source link",
+    "checked_on": "2026-12-05",
+    "modules": [
+      "M6",
+      "M7",
+      "M9"
+    ],
+    "rights": "Public annotation and source link; no source file included.",
+    "companion": "CAUSAL_DESCRIPTION_GAP.md"
+  },
+  {
+    "id": "I18",
+    "authors": "Elias Bareinboim; Juan D. Correa; Duligur Ibeling; Thomas Icard",
+    "year": 2022,
+    "title": "On Pearl’s Hierarchy and the Foundations of Causal Inference",
+    "url": "https://ftp.cs.ucla.edu/pub/stat_ser/bareinboim-etal-ch27-acm-2021.pdf",
+    "inspection_scope": "Author PDF with 2021 imprint; 2022 book chapter. Hierarchy definitions, Theorem 27.1, Example 27.6, and graphical identification.",
+    "access": "Primary full text inspected; public source link",
+    "checked_on": "2026-12-05",
+    "modules": [
+      "M6",
+      "M9"
+    ],
+    "rights": "Public annotation and source link; no source file included.",
+    "companion": "CAUSAL_DESCRIPTION_GAP.md"
+  },
+  {
+    "id": "I19",
+    "authors": "James J. Heckman; Jeffrey Smith; Nancy Clements",
+    "year": 1997,
+    "title": "Making the Most Out of Programme Evaluations and Social Experiments: Accounting for Heterogeneity in Programme Impacts",
+    "url": "https://hceconomics.uchicago.edu/sites/default/files/pdf/events/Heckman-Clements-Smith_REStud_v64-4_1997.pdf",
+    "inspection_scope": "Review of Economic Studies 64:487–535. Visually inspected journal pp. 487–492; no empirical reanalysis.",
+    "access": "Primary full text inspected; public source link",
+    "checked_on": "2026-12-05",
+    "modules": [
+      "M6",
+      "M9"
+    ],
+    "rights": "Public annotation and source link; no source file included.",
+    "companion": "CAUSAL_DESCRIPTION_GAP.md"
+  },
+  {
+    "id": "I20",
+    "authors": "Jin Tian; Judea Pearl",
+    "year": 2000,
+    "title": "Probabilities of Causation: Bounds and Identification",
+    "url": "https://escholarship.org/content/qt44s6x4c7/qt44s6x4c7.pdf",
+    "inspection_scope": "Nine-page conference version; §3 on probability bounds, exogeneity, and monotonicity.",
+    "access": "Primary full text inspected; public source link",
+    "checked_on": "2026-12-05",
+    "modules": [
+      "M6"
+    ],
+    "rights": "Public annotation and source link; no source file included.",
+    "companion": "CAUSAL_DESCRIPTION_GAP.md"
+  },
+  {
+    "id": "I21",
+    "authors": "Duligur Ibeling; Thomas Icard",
+    "year": 2023,
+    "title": "Comparing Causal Frameworks: Potential Outcomes, Structural Models, Graphs, and Abstractions",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/fd83f4e0dcaf1c64ea15bbb1695bb40f-Paper-Conference.pdf",
+    "inspection_scope": "NeurIPS 2023; introduction, §1.3, and Theorem 1.",
+    "access": "Primary full text inspected; public source link",
+    "checked_on": "2026-12-05",
+    "modules": [
+      "M2",
+      "M6"
+    ],
+    "rights": "Public annotation and source link; no source file included.",
+    "companion": "CAUSAL_DESCRIPTION_GAP.md"
+  },
+  {
+    "id": "I22",
+    "authors": "Zhijing Jin and coauthors",
+    "year": 2023,
+    "title": "CLadder: Assessing Causal Reasoning in Language Models",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/631bb9434d718ea309af82566347d607-Paper-Conference.pdf",
+    "inspection_scope": "NeurIPS 2023; benchmark construction, supplied graphs and probability information. No benchmark execution.",
+    "access": "Primary full text inspected; public source link",
+    "checked_on": "2026-12-05",
+    "modules": [
+      "M7"
+    ],
+    "rights": "Public annotation and source link; no source file included.",
+    "companion": "CAUSAL_DESCRIPTION_GAP.md"
+  },
+  {
+    "id": "I23",
+    "authors": "Justin Clarke; Isha Karn; Patrick Murray; KJ Hill; David Jensen",
+    "year": 2026,
+    "title": "Evaluating Causal Reasoning in LLMs: A Case Study in the Challenges of Procedural Generation",
+    "url": "https://arxiv.org/abs/2610.38100v1",
+    "inspection_scope": "Version 1, October 28, 2026; §§2–4. No replication code executed.",
+    "access": "Primary full text inspected; public source link",
+    "checked_on": "2026-12-05",
+    "modules": [
+      "M7"
+    ],
+    "rights": "Public annotation and source link; no source file included.",
+    "companion": "CAUSAL_DESCRIPTION_GAP.md"
   }
 ]

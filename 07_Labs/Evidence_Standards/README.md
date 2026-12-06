@@ -144,3 +144,7 @@ Use M9 §9.86.5 and the utility documents in M5 §5.27 to design an inquiry into
 ## The Authority to Set the Standard
 
 Read M9 §9.90.6 and use [Causal Methods and Intellectual Authority](../Philosophical_Arguments/CAUSAL_AUTHORITY.md). Identify the additional argument needed to turn a criterion for causal attribution into a rule governing investigation. Compare the strongest personal objections to waiting with objections to a feasible inquiry or safeguard. Defend the standard in terms of its consequences and reasons, preserving the distinction between an allegation, an investigation, and a remedy.
+
+## Exact Effects and Individual Harm
+
+The [25-minute counterfactual exercise](COUNTERFACTUAL_HARM.md) compares two models with identical full hard-intervention distributions and different shares harmed. It separates sampling uncertainty from unresolved joint outcomes, assesses an additional monotonicity assumption, and asks for a policy justified to affected customers. The exercise is optional and ungraded.

@@ -21,3 +21,7 @@ The seven-part critique in M9 §9.90 is integrated into M1, M2, M5, and M6, the 
 ## Publication Checks
 
 Changed Markdown file links resolve locally. `git diff --check` passed. Private collaboration files, local source copies, and render previews remain excluded from publication. The course context is regenerated from the maintained public sources with `python3 scripts/build_llm_context.py`.
+
+## Subsequent Causal Information Extension
+
+The [causal information extension](CAUSAL_DESCRIPTION_GAP.md) adds exact hard-intervention comparisons and related readings. The subsequent full notes and Marketing Dialectics builds contain 867 and 285 PDF pages. The [extension verification](../../03_Data_and_Code/Causal_Evidence_and_Unity/VERIFICATION.md) records its numerical, layout, and publication checks; the earlier review counts above describe the preceding release.

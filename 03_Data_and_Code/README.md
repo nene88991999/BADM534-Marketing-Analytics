@@ -243,3 +243,7 @@ The [conditional calibration and study-transformation programs](Statistical_Infe
 ## Data-Center Power and Interpretation
 
 The [data-center power analysis](Data_Center_Power/README.md) reconstructs 50 published coefficient–SE pairs and 83 donor diagnostics. Thirteen numerical tables, four figures, and 16 independent checks support the [detailed assessment](../01_Resources/41_Statistical_Claims_and_Decisions/DEEPER_POWER_ASSESSMENT.md). Calculations distinguish detection, harm exclusion, equivalence, subgroup contrasts, donor concentration, and conditional sensitivity to precision and bias. Exact synthetic examples verify the identification restrictions imposed by post-entry fixed effects. No underlying utility-panel replication is claimed.
+
+## Complete Intervention Laws and Individual Harm
+
+[Exact hard-intervention enumeration](Causal_Evidence_and_Unity/README.md#all-hard-interventions-and-individual-harm) compares all nine settings for a binary policy and outcome. The models have the same full intervention laws and zero average effect, with harmed shares of zero and one half. Exact fractions, output definitions, source attribution, and independent checks accompany M6 §6.58.2.

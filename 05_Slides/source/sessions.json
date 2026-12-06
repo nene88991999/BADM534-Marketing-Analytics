@@ -1105,11 +1105,11 @@
         "title": "A Valid Field Can Represent the Wrong Object",
         "bullets": [
           "A complete value can still represent the wrong outcome.",
-          "An active account can include a pending cancellation.",
-          "Identification does not settle what the record means."
+          "One treatment label can merge different service policies.",
+          "Specify the versions and the intervention the field represents."
         ],
-        "notes": "Schema validity confirms a data format. Construct validity concerns whether the measured object supports the substantive claim. An average price across a utility’s customers does not, by itself, bound a household’s total obligation or its distribution. Similarly, the effect on an active-account field can leave voluntary continuation unresolved when cancellation requests remain pending. The criticism concerns the substantive interpretation of a valid estimate. Examine the institutional procedure producing each field and the persons excluded from it. M2 §2.1 and M9 §9.90.1.",
-        "source": "Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)"
+        "notes": "Schema validity confirms a data format. Construct validity concerns whether the measured object supports the substantive claim. An average price across a utility’s customers does not, by itself, bound a household’s total obligation or its distribution. Similarly, the effect on an active-account field can leave voluntary continuation unresolved when cancellation requests remain pending. The criticism concerns the substantive interpretation of a valid estimate. Examine the institutional procedure producing each field and the persons excluded from it. M2 §2.1 and M9 §9.90.1. A recommendation field may merge sponsored placement and a customer-requested reminder. A coarse treatment needs either outcome equivalence across versions or a specified rule assigning them. A new version mix changes the policy target. M2 §2.1.1 applies the abstraction discussion in Ibeling and Icard (2023, §1.3).",
+        "source": "Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md) [Treatment abstractions](https://proceedings.neurips.cc/paper_files/paper/2023/file/fd83f4e0dcaf1c64ea15bbb1695bb40f-Paper-Conference.pdf)."
       },
       {
         "kind": "bullets",
@@ -1149,7 +1149,8 @@
       "[M2. Customer Data, Measurement, and Visualization](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)",
       "[Cancellation Records and Customer Evidence](../03_Data_and_Code/Ontology_and_Evidence/README.md)",
       "[Data Production and Access](../03_Data_and_Code/Data_Production/README.md)",
-      "[Earnings Calls: Pricing Communication](../03_Data_and_Code/Earnings_Calls/README.md)"
+      "[Earnings Calls: Pricing Communication](../03_Data_and_Code/Earnings_Calls/README.md)",
+      "[Causal Information and Individual Harm](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)"
     ],
     "practice": "Build roster-first summaries; assess missing text, zero-match calls, and selected denominators in the earnings-call case. Compare identical synthetic public releases with opposite population effects.",
     "application": "Compare restaurant coverage and conference-call disclosure using explicitly observed populations.",
@@ -6040,7 +6041,8 @@
           "Presenting a provisional estimate as settled truth can mislead before any later reversal."
         ],
         "notes": "The DiD checklist asks how the research question can be expressed as an average treatment effect and permits abandoning DiD (Cunningham, n.d., §10.14). Within a DiD project this is useful discipline. Generalizing it into a standard of empirical worth requires an argument. The textbook also emphasizes institutional knowledge and design failures, which constrains the criticism. A causal label supplies no additional entity or warrant that binds a local contrast into a general explanation. The unity argument concerns ontological grounds, which differ from empirical causes (Betti, 2015, chs. 2–3). The course application asks which relations among intervention, outcome, population, mechanism, and decision are actually supported. The review identifies curricular and institutional risks; it does not measure an effect on readers. Truth concerns whether a proposition holds; epistemic warrant concerns the reasons for accepting it. An identification theorem is conditional, and a confidence interval ordinarily addresses sampling variation under its maintained assumptions. A claim can be overstated even if later vindicated; a qualified judgment can later be revised. Different findings across populations or periods may concern different propositions. M9 §9.89.5 develops this ex ante criticism.",
-        "source": "[Chapter review](../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md). M9 §9.89. [Remix §10.14](https://mixtape.scunning.com/10-complex_diff_in_diff)."
+        "source": "[Chapter review](../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md). M9 §9.89. [Remix §10.14](https://mixtape.scunning.com/10-complex_diff_in_diff).",
+        "presenter_notes": "A DiD checklist can usefully discipline a DiD project without establishing a universal standard of empirical worth (Cunningham, n.d., §10.14). Preserve the textbook’s attention to institutions and design failures. A causal label supplies no further warrant connecting a local contrast to a general explanation. Betti’s ontological question differs from an empirical causal question; the course connection is an analogy. Truth concerns whether a proposition holds; warrant concerns reasons to accept it. Identification is conditional, and confidence intervals usually describe sampling uncertainty under maintained assumptions. A claim can be overstated even if later vindicated. A qualified judgment can later be revised. Findings across different populations may concern different propositions. These arguments identify risks without measuring reader effects."
       },
       {
         "kind": "bullets",
@@ -6054,15 +6056,39 @@
         "source": "Marketing Analytics Lecture Notes. [M6 lecture notes](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)"
       },
       {
-        "kind": "bullets",
-        "title": "Same Average, Different Individual Harm",
-        "bullets": [
-          "Synthetic populations: 100 people in each of two worlds. Success is binary.",
-          "Both worlds: 20% success without treatment, 40% with treatment. Average effect: +20 percentage points.",
-          "Share harmed: 0% in World A; 20% in World B. Exact marginal outcomes leave the pairing unresolved."
+        "kind": "table",
+        "title": "Same Interventions, Different Individual Harm",
+        "headers": [
+          "Exact Population Quantity",
+          "A",
+          "B"
         ],
-        "notes": "In A, joint potential-outcome counts for (0,0), (0,1), (1,0), (1,1) are 60, 20, 0, 20. In B they are 40, 40, 20, 0. Both populations have identical marginal distributions and the same average effect. Only the pairing of potential outcomes within people changes. There is no sampling uncertainty in this construction. Under random assignment, observing one potential outcome per person identifies the margins under its conditions, while the harmed share remains between zero and twenty percent without additional restrictions. Greater power for the average does not close this gap. Ask which population and causal assumptions a study supports and which further claim about affected people its average leaves unresolved.",
-        "source": "M6 §6.58. [Complete synthetic inputs, Python, and output tables](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md)."
+        "rows": [
+          [
+            "Success: existing service",
+            "50%",
+            "50%"
+          ],
+          [
+            "Success: new policy",
+            "50%",
+            "50%"
+          ],
+          [
+            "Average effect",
+            "0",
+            "0"
+          ],
+          [
+            "Share harmed",
+            "0%",
+            "50%"
+          ]
+        ],
+        "caption": "Synthetic, equally weighted customers; success is resolution within 30 days.",
+        "notes": "Two independent fair binary latent variables determine assignment and response. A leaves every response unchanged; B reverses it. All nine hard-intervention settings on policy and outcome give identical full joint distributions. Each variable is natural or fixed to zero or one. Fixing the outcome is a formal operation, not necessarily an available service action. The models differ in joint potential outcomes, with zero sampling uncertainty. Additional independent customers under the same interventions cannot reveal the pairing. Monotonicity plus the exact zero average would exclude B, but randomization does not establish monotonicity. B is unfaithful despite full support; no independently known minimal graph or faithfulness is assumed. The models have no assigned prior probabilities. The earlier positive-average example remains in M6 §6.58. Adapted from Bareinboim et al. (2022, Example 27.6) and Emadi (2026, version 2).",
+        "source": "M6 §§6.58.2–6.58.3. [Sources and assumptions](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md). [Exact Python and tables](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md).",
+        "presenter_notes": "Two independent fair latent variables determine assignment and response. A leaves every response unchanged; B reverses it. All nine hard-intervention settings on policy and outcome give identical joint distributions. Each variable is natural or fixed to zero or one. Fixing the outcome need not be a feasible service action. Individual harm differs despite exact probabilities. More independent customers under these interventions cannot reveal the pairing. Monotonicity plus zero average effect excludes B; randomization alone does not supply monotonicity. B violates faithfulness despite full support. No minimal graph or faithfulness is assumed, and the models have no assigned prior. The positive-average example remains in §6.58. Adapted from Bareinboim et al. (2022) and Emadi (2026)."
       }
     ],
     "links": [
@@ -6070,7 +6096,9 @@
       "[Bad Controls and Project Exposure](../03_Data_and_Code/Bad_Controls/README.md)",
       "[Identification, Detection, and Consumer Protection](../03_Data_and_Code/Identification_and_Protection/README.md)",
       "[McDonald's Ice-Cream Availability](../03_Data_and_Code/McBroken/README.md)",
-      "[Discount Response Curves and Marketing Decisions](../03_Data_and_Code/Dose_Response/README.md)"
+      "[Discount Response Curves and Marketing Decisions](../03_Data_and_Code/Dose_Response/README.md)",
+      "[Causal Information and Individual Harm](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)",
+      "[Optional Counterfactual Harm Exercise](../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md)"
     ],
     "practice": "Compute policy values and diagnose a deliberately unsupported recommendation action.",
     "application": "Compare policy values and discount support; select the staggered-adoption comparison for power, target weights, and evidence for inquiry. Connect phantom-project exposure to household records and counterfactuals.",
@@ -6670,12 +6698,12 @@
       },
       {
         "kind": "figure",
-        "title": "Stable Answers Can Ignore the Record",
+        "title": "Stable Answers Can Ignore Relevant Information",
         "figure": "../06_Lecture_Notes/figures/M07_twin_stability.tex",
         "caption": "Recorded model outputs on fiction: stability and control accuracy answer different questions.",
         "description": "Three model sizes are compared on agreement after copying, rewriting, and removing history, alongside arithmetic-control accuracy. Each agreement pools 24 matched behavior probes; arithmetic uses 168 prompts.",
-        "notes": "A constant answer rule can preserve every response across copies and deleted histories. Answer-order counterbalancing exposes whether the semantic choice changes when the same label refers to a different action. The output tables retain free-generation format failures and the separate forced-choice experiment. These finite computations estimate no consumer-population quantity.",
-        "source": "(Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).",
+        "notes": "A constant answer rule can preserve every response across copies and deleted histories. Answer-order counterbalancing exposes whether the semantic choice changes when the same label refers to a different action. The output tables retain free-generation format failures and the separate forced-choice experiment. These finite computations estimate no consumer-population quantity. Causal benchmarks raise a related question about information use. CLadder supplies graphs and probability information (Jin et al., 2023). A subsequent analysis reports shortcut predictors and limited sensitivity to some information ablations (Clarke et al., 2026). These are separate published findings; the fictional-history figure does not reproduce those experiments. Compare matched questions where causal inputs change the correct answer, and irrelevant edits where it remains fixed. Retained surface features can predict labels, so chance accuracy after deletion need not be the right baseline. Shortcut availability alone does not prove a particular model used it. M7 §7.52.",
+        "source": "(Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md). [Causal benchmark readings](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md).",
         "figure_height": 0.62,
         "context": "Virtual-customer tests: copy or delete fictional histories, then check whether the model uses the changed record."
       },
@@ -6729,7 +6757,8 @@
       "[Representation Quality and Customer Decisions](../03_Data_and_Code/Representation_Evaluation/README.md)",
       "[Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)",
       "[Induction, Nuance, and Consumer Protection](../01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md#repetition-induction-and-a-reason-to-investigate)",
-      "[Nike, Zodiac, and Predictive Scope](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md)"
+      "[Nike, Zodiac, and Predictive Scope](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md)",
+      "[Causal Information and Individual Harm](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)"
     ],
     "practice": "Construct demand intervals and complaint-label sets, then evaluate omitted auxiliary bias separately from sampling variance.",
     "application": "Use twenty minutes for anomaly diagnosis and ten minutes for forecast and grader comparisons. Trace graph-label use within the validation block and preserve every evaluation denominator. Distinguish numerical convergence, a supported prediction, and reasons for acting under uncertainty. Use Nike’s channel reversal to examine whether a decision changes the conditions behind a forecast.",
@@ -8155,7 +8184,8 @@
         "caption": "Comparability, statistical variation, and the target decision require distinct premises.",
         "description": "Three stages connect comparable claims, statistical synthesis, and the decision population. Each stage identifies a different argument required for a pooled estimate to inform a managerial choice.",
         "notes": "Transcendental dialectic concerns metaphysical cognition (Kant, 1781/1787). These marketing cases adapt the practice of examining premises; an ordinary empirical dispute is not a cosmological antinomy. The third antinomy does not imply that accurate purchase prediction proves lost agency. Critical examination may support, restrict, or reject a claim; no forced synthesis is required. The unity problem concerns relations and their terms; its application here is an analogy, not a statistical theorem (Betti, 2015, pp. 39–45, 50–51). The AI paper separates attitudinal and behavioral outcomes, uses a three-level model, and examines heterogeneity (Li, Lai, and Wang, 2026). It pools outcome types after failing to reject equal average effects. Nonrejection alone does not establish measurement equivalence. Ask students whether willingness to use an assistant before interaction and completed returns after interaction answer the same managerial question. Discuss separate summaries, explicit subgroups, or a defended model relating the outcomes. Source manuscripts and inspection scope are in the resource guide. The electricity studies in M6 §6.33.4 compare first entry, cumulative additions, and instrument-driven capacity. Their signs cannot be pooled without a common target and a defended mapping between interventions. Separate truths can also concern different witnesses: each of three policies may meet two of three screens while none meets all three. A common-policy guarantee requires the conjunction on the same policy. This logical point is distinct from Betti’s metaphysical account. Defining a common object does not establish that it meets the conditions. The exact construction and its limits are in M9 §9.89.",
-        "source": "M9 §9.60.6. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md | Li, Lai, and Wang (2026), https://doi.org/10.1177/00222429251355266 | Deeks et al. (2026), Cochrane Handbook, ch. 10."
+        "source": "M9 §9.60.6. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md | Li, Lai, and Wang (2026), https://doi.org/10.1177/00222429251355266 | Deeks et al. (2026), Cochrane Handbook, ch. 10.",
+        "presenter_notes": "Pooling requires a common target and comparable outcomes. The AI meta-analysis separates attitudes and behavior, models heterogeneity, and pools after nonrejection of equal means (Li, Lai, and Wang, 2026). Nonrejection alone cannot establish measurement equivalence. Compare willingness before interaction with completed returns after interaction. Electricity studies concern entry, additions, or instrument-driven capacity; their signs require a defended mapping before synthesis. Separate screening statements can also hold for different policies while no policy meets every requirement. This logical distinction is separate from the metaphysical unity problem (Betti, 2015). The Kantian application examines premises; an ordinary empirical dispute is no cosmological antinomy. Criticism can support, restrict, or reject a claim without forced synthesis."
       },
       {
         "kind": "figure",
@@ -8184,10 +8214,11 @@
         "kind": "figure",
         "title": "What a Causal Effect Leaves Open",
         "figure": "../06_Lecture_Notes/figures/M09_claim_scope.tex",
-        "caption": "Identification leaves explanatory unity, individual burden, and permission to be justified.",
+        "caption": "An exact average can leave individual harm and permission unresolved.",
         "description": "Separate paths connect a practice to commercial effects and customer outcomes. A judgment about the practice also requires an ethical principle.",
-        "notes": "A randomized intervention can establish incremental purchases while leaving informed choice and customer benefit unresolved. Even exact binary outcome margins can support harm shares of zero or twenty percent with the same positive average effect, as M6 §6.58 shows. The unity problem motivates examination of how claims belong together; it provides no theorem against causal inference (Betti, 2015, chs. 2–3). A statement can be true without requiring a special fact entity over and above its constituents. The humanity formulation asks how persons are treated (Kant, 1785), while reasonable rejection considers their reasons against the governing principle and feasible alternatives (Scanlon, 1998, ch. 5). Several supported local claims need common objects and compatible conditions before they support a unified explanation. Causal notation does not itself commit a researcher to the compositional-fact ontology criticized in Against Facts. The connection to Betti is a methodological analogy. A correct identification theorem also leaves its applicability and the interpretation of its variables to be defended. M9 §9.90.5.",
-        "source": "M9 §9.89. [Causal evidence and empirical priorities](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md). [Exact synthetic examples](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md)."
+        "notes": "A randomized intervention can establish incremental purchases while leaving informed choice and customer benefit unresolved. Even exact binary outcome margins can support harm shares of zero or twenty percent with the same positive average effect, as M6 §6.58 shows. The unity problem motivates examination of how claims belong together; it provides no theorem against causal inference (Betti, 2015, chs. 2–3). A statement can be true without requiring a special fact entity over and above its constituents. The humanity formulation asks how persons are treated (Kant, 1785), while reasonable rejection considers their reasons against the governing principle and feasible alternatives (Scanlon, 1998, ch. 5). Several supported local claims need common objects and compatible conditions before they support a unified explanation. Causal notation does not itself commit a researcher to the compositional-fact ontology criticized in Against Facts. The connection to Betti is a methodological analogy. A correct identification theorem also leaves its applicability and the interpretation of its variables to be defended. M9 §9.90.5. The stronger example in M6 §6.58.2 preserves every hard-intervention law, with zero average effect and harmed shares of zero or one half. M9 §9.91 asks how a rule can be justified to people facing harm and people denied benefits by delay. A compatible model has no assigned probability. Neither a possible harm nor an identified average alone ranks feasible policies. This is a course application of Scanlon, rather than a moral conclusion proved by the causal-description theorem.",
+        "source": "M9 §9.89. [Causal evidence and empirical priorities](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md). [Exact synthetic examples](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md). M9 §9.91. [Counterfactual practice](../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md).",
+        "presenter_notes": "Identification leaves the target, explanatory connection, and rule for action to be defended. M6 §6.58 retains the positive-average example; §6.58.2 strengthens it: every hard-intervention law agrees, while the average is zero and harmed shares are zero or one half. Compatibility assigns neither model a probability. Ask whose reasons could defeat rollout or indefinite delay (Scanlon, 1998, ch. 5). A supported effect answers a specified comparison; it does not authorize any objective. The connection to Betti concerns how claims belong together. Statistical non-identification proves no metaphysical nonexistence, and causal notation implies no commitment to compositional facts. M9 §9.91 develops the policy argument."
       },
       {
         "kind": "figure",
@@ -8377,7 +8408,8 @@
           "Transformed capacity, 2015–2024: state IV conditional on residential demand."
         ],
         "notes": "Rana, Kaps, and Netessine (2026), Table 2, reports a capacity slope of 0.261 (SE 0.158), in USD/MWh per exposure percentage point. Meeks, Pless, Qi, and Wang (2026), Tables 2–3, reports residential log-price ATT 0.021 (0.008), and 0.052 (0.014) for investor-owned treated utilities. Watten, Bistline, and Blanford (2026), Table 2, reports IHS-capacity coefficient −0.035 with Anderson–Rubin interval [−0.121, −0.014]. Its displayed functional form implies about −2.40% for doubling large positive capacity, with residential demand fixed; the paper’s 3.5% wording requires correction. Compare the estimands and identification conditions before treating the signs as contradictory. M6 §6.33.4 gives the transformations and a hypothetical USD 2 monthly burden at different usage levels. A statement that a test failed to detect an effect differs from a bound excluding an economically meaningful harm. Public prominence raises the practical consequences of that inferential change. The electricity case compares the reported uncertainty with the HBS coverage’s reassurance, preserving the distinction between the empirical result and its public interpretation. In the electricity case, new 2026 disclosures raise questions about future costs and allocations beyond the 2020–2025 historical window. They do not overturn that coefficient by themselves. PSEG's February 2025 residential-bill statement concerns wholesale capacity and procurement, which is a separate channel from construction cost recovery. M6 §6.36 develops the causal comparison.",
-        "source": "M6 §6.33.4 and M8 §8.31.2. ../01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md"
+        "source": "M6 §6.33.4 and M8 §8.31.2. ../01_Resources/41_Statistical_Claims_and_Decisions/STUDY_COMPARISON.md",
+        "presenter_notes": "The studies target different interventions and units: capacity exposure in USD/MWh, first-entry effects on log residential prices, and instrument-driven IHS capacity. The latter functional form implies about −2.40% for doubling large positive capacity, holding residential demand fixed; its reported 3.5% interpretation requires correction. M6 §6.33.4 retains the coefficients, intervals, transformations, and assumptions. Compare those before interpreting differing signs. Nonrejection supplies no bound excluding meaningful harm. New disclosures raise questions about costs beyond the 2020–2025 window without themselves overturning its estimate. PSEG’s February 2025 statement concerns wholesale capacity and procurement, a separate channel from construction cost recovery. Compare the uncertainty with the reassurance offered in public coverage."
       },
       {
         "kind": "figure",
@@ -8388,7 +8420,8 @@
         "description": "One repeated feeding history branches to continued care and preparation for slaughter. The branches imply different future treatment. A separate box identifies evidence about purpose, arrangements, and other birds as potentially distinguishing the accounts. This is a conceptual comparison with no estimated probabilities.",
         "notes": "Daily feeding leads a chicken to expect food from the person who eventually kills it (Russell, 1912, chapter VI, On Induction). The feeding history leaves continued care and preparation for slaughter consistent with observation. Evidence about purpose, arrangements, or other birds could distinguish these processes. A richer model can fit the same history while leaving that distinction unresolved. The nuance trap arises when additions merely accommodate observations without disciplining the explanation (Healy, 2017). In the pricing construction, distinct taste and restriction components preserve the same likelihood; in the electricity case, future obligations require institutional records. These are related limits of inference, with different formal structures. A rule advertising safety whenever a test fails to reject rewards insensitive measurement. Kantian respect concerns the household’s ability to assess the offered reasons; Confucian trustworthiness requires descriptions that match evidence and correction when they fail. Self-interest motivates scrutiny without establishing deliberate deception. A proportionate inquiry can be justified before a liability claim is established.",
         "source": "(Russell, 1912), [On Induction](https://en.wikisource.org/wiki/The_Problems_of_Philosophy/Chapter_6); (Healy, 2017, pp. 120–123), [article](https://doi.org/10.1177/0735275117709046); M9 §9.67.6. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md",
-        "context": "On Induction: daily feeding ends in slaughter for the chicken (Russell, 1912, ch. VI)."
+        "context": "On Induction: daily feeding ends in slaughter for the chicken (Russell, 1912, ch. VI).",
+        "presenter_notes": "Repeated feeding leads the chicken to expect food from the person who kills it (Russell, 1912). The history is compatible with continued care and preparation for slaughter; evidence about purpose or other birds could distinguish them. More detail can merely accommodate the same observations (Healy, 2017). Pricing decompositions and future electricity obligations raise related inference questions with different formal structures. Advertising safety whenever a test fails to reject rewards insensitive measurement. Kantian respect concerns the household’s ability to assess reasons. Confucian trustworthiness requires descriptions that match evidence and correction when they fail. Private interests warrant scrutiny without proving deception. Inquiry can be justified before liability is established."
       },
       {
         "kind": "bullets",
@@ -8422,7 +8455,8 @@
         "description": "Three boxes distinguish forecast performance, strategic benefit, and permissible action. Each has its own required comparison. A separate box shows that adoption and prestige can increase confidence while leaving the comparisons unresolved. The arrows are inferences to justify, not estimated causal effects.",
         "notes": "Identify the exact bridge asserted in a public article. Independent forecast performance requires a specified evaluation; a proposed intervention needs evidence about changed behavior; moral justification addresses affected people’s reasons. A favorable example or university affiliation cannot supply all three. The source collection separates faculty statements from editorial language and company promotion, and retains explicit counterexamples to blanket criticism. Rigor has instrumental value when it helps answer the decision’s question. Treating sophistication as sufficient authority for an unexamined objective is the error under scrutiny. Connect this distinction to the cost of rigor by asking why favorable commercial claims and concerns about harm receive their respective evidentiary requirements. M9 §9.90 applies the same problem to the intellectual authority of causal curricula. A well-executed design cannot establish that effect identification should govern all empirical inquiry. Examine conceptual premises, the standing of interpretation, access-driven agendas, prosecutorial persuasion, explanatory unity, and the allocation of uncertainty. The source’s scope disclaimer and warnings about assumptions constrain the criticism; they leave the proposed hierarchy open to argument. Preserve legitimate authority over a supported comparison while requiring reasons for broader authority.",
         "source": "[Public claims and source register](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md); M9 §§9.67.8–9.67.9; (Scanlon, 1998, chapter 5). M9 §9.90; [Mixtape critical review](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md).",
-        "context": "Technical expertise, research priorities, and the authority to recommend action."
+        "context": "Technical expertise, research priorities, and the authority to recommend action.",
+        "presenter_notes": "Distinguish a forecast evaluation, evidence about a proposed intervention, and moral justification to affected people. A university affiliation or favorable example supplies none automatically. Rigor has value through the question it helps answer. Scrutinize an unexamined objective and unequal evidentiary demands for commercial benefits and consumer harms. M9 §9.90 extends this criticism to causal curricula: conceptual premises, interpretive inquiry, access-driven agendas, prosecutorial persuasion, unity, and uncertainty allocation remain open to argument. Preserve the source’s warnings about assumptions and its scope disclaimer. Legitimate authority over a supported comparison leaves broader governing authority to be justified."
       },
       {
         "kind": "bullets",
@@ -8552,7 +8586,9 @@
       "[Induction, Nuance, and Consumer Protection](../01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md#repetition-induction-and-a-reason-to-investigate)",
       "[Nike, Zodiac, and Predictive Scope](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md)",
       "[Conceptual Engineering and the Cost of Rigor](../07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md)",
-      "[Public Promises about Analytics](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md)"
+      "[Public Promises about Analytics](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md)",
+      "[Causal Information and Individual Harm](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)",
+      "[Optional Counterfactual Harm Exercise](../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md)"
     ],
     "practice": "Defend a recommendation using factual and normative premises, an affected person's strongest objection, and a feasible alternative. Extended numerical and philosophical cases are optional practice.",
     "application": "Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy. Distinguish numerical convergence, a supported prediction, and reasons for acting under uncertainty. Use Nike’s channel reversal to examine whether a decision changes the conditions behind a forecast. Develop the cost of rigor through a definition, feasible comparison, and counterexample. Examine public analytics endorsements and the evidence required by a channel recommendation.",

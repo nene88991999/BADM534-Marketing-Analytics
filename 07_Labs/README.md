@@ -48,3 +48,7 @@ The [replication and deliberation activity](Tobacco_Advertising/README.md) conne
 ## Virtual Twins and Customer Reasons
 
 [Optional ungraded practice](Virtual_Twins/README.md) reproduces component and continuity tests on fictional records, examines format and answer-order failures, and develops a Scanlonian argument about simulated approval. The 25-minute activity fits Session 12's existing midpoint slot.
+
+## Exact Effects and Individual Harm
+
+[Counterfactual harm](Evidence_Standards/COUNTERFACTUAL_HARM.md) is optional, ungraded 25-minute practice for M6 §6.58 and M9 §9.91. Students compare exact intervention laws, examine monotonicity, and defend a rule for service-policy decisions. It can replace a scheduled discussion when selected by the instructor; it adds no course meeting or assessment requirement.

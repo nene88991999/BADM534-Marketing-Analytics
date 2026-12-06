@@ -74,7 +74,8 @@ def frame_tex(s):
         elif kind=='image':
             body+='\\centering\n\\includegraphics[width=.94\\textwidth,height=.68\\textheight,keepaspectratio]{'+s['image_path']+'}\\par\\medskip\n{\\small '+esc(s['caption'])+'\\par}\n'
         else: raise ValueError(kind)
-    note = esc(s.get('notes',''))
+    # Keep full explanations in companions; allow a concise presenter panel.
+    note = esc(s.get('presenter_notes', s.get('notes','')))
     if s.get('source'):
         note += '\n\n'+source_tex(s['source'])
     if note: body+='\\note{'+note+'}\n'

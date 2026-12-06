@@ -28,6 +28,8 @@ Session 14. M8, M9. 170 minutes.
 - [Nike, Zodiac, and Predictive Scope](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md)
 - [Conceptual Engineering and the Cost of Rigor](../07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md)
 - [Public Promises about Analytics](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md)
+- [Causal Information and Individual Harm](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)
+- [Optional Counterfactual Harm Exercise](../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md)
 
 [Midpoint activity: A Scanlonian Assessment of an Article](activities/S14.md)
 
@@ -176,15 +178,15 @@ Source: (Li et al., 2026, §§8–9). Original course applications: ../01_Resour
 
 ## Slide 13: What a Causal Effect Leaves Open
 
-Identification leaves explanatory unity, individual burden, and permission to be justified.
+An exact average can leave individual harm and permission unresolved.
 
 **Figure description:** Separate paths connect a practice to commercial effects and customer outcomes. A judgment about the practice also requires an ethical principle.
 
 [Editable TikZ](../06_Lecture_Notes/figures/M09_claim_scope.tex)
 
-A randomized intervention can establish incremental purchases while leaving informed choice and customer benefit unresolved. Even exact binary outcome margins can support harm shares of zero or twenty percent with the same positive average effect, as M6 §6.58 shows. The unity problem motivates examination of how claims belong together; it provides no theorem against causal inference (Betti, 2015, chs. 2–3). A statement can be true without requiring a special fact entity over and above its constituents. The humanity formulation asks how persons are treated (Kant, 1785), while reasonable rejection considers their reasons against the governing principle and feasible alternatives (Scanlon, 1998, ch. 5). Several supported local claims need common objects and compatible conditions before they support a unified explanation. Causal notation does not itself commit a researcher to the compositional-fact ontology criticized in Against Facts. The connection to Betti is a methodological analogy. A correct identification theorem also leaves its applicability and the interpretation of its variables to be defended. M9 §9.90.5.
+A randomized intervention can establish incremental purchases while leaving informed choice and customer benefit unresolved. Even exact binary outcome margins can support harm shares of zero or twenty percent with the same positive average effect, as M6 §6.58 shows. The unity problem motivates examination of how claims belong together; it provides no theorem against causal inference (Betti, 2015, chs. 2–3). A statement can be true without requiring a special fact entity over and above its constituents. The humanity formulation asks how persons are treated (Kant, 1785), while reasonable rejection considers their reasons against the governing principle and feasible alternatives (Scanlon, 1998, ch. 5). Several supported local claims need common objects and compatible conditions before they support a unified explanation. Causal notation does not itself commit a researcher to the compositional-fact ontology criticized in Against Facts. The connection to Betti is a methodological analogy. A correct identification theorem also leaves its applicability and the interpretation of its variables to be defended. M9 §9.90.5. The stronger example in M6 §6.58.2 preserves every hard-intervention law, with zero average effect and harmed shares of zero or one half. M9 §9.91 asks how a rule can be justified to people facing harm and people denied benefits by delay. A compatible model has no assigned probability. Neither a possible harm nor an identified average alone ranks feasible policies. This is a course application of Scanlon, rather than a moral conclusion proved by the causal-description theorem.
 
-Source: M9 §9.89. [Causal evidence and empirical priorities](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md). [Exact synthetic examples](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md).
+Source: M9 §9.89. [Causal evidence and empirical priorities](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md). [Exact synthetic examples](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md). M9 §9.91. [Counterfactual practice](../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md).
 
 ## Slide 14: Self-Interest Creates a Burden of Justification
 

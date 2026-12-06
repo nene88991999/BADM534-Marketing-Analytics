@@ -614,7 +614,7 @@ Synthetic scalar diagnostic. Passing means failing to reject zero at the two-sid
 \item Presenting a provisional estimate as settled truth can mislead before any later reversal.
 \end{slidebullets}
 \vfill
-\note{The DiD checklist asks how the research question can be expressed as an average treatment effect and permits abandoning DiD (Cunningham, n.d., §10.14). Within a DiD project this is useful discipline. Generalizing it into a standard of empirical worth requires an argument. The textbook also emphasizes institutional knowledge and design failures, which constrains the criticism. A causal label supplies no additional entity or warrant that binds a local contrast into a general explanation. The unity argument concerns ontological grounds, which differ from empirical causes (Betti, 2015, chs. 2–3). The course application asks which relations among intervention, outcome, population, mechanism, and decision are actually supported. The review identifies curricular and institutional risks; it does not measure an effect on readers. Truth concerns whether a proposition holds; epistemic warrant concerns the reasons for accepting it. An identification theorem is conditional, and a confidence interval ordinarily addresses sampling variation under its maintained assumptions. A claim can be overstated even if later vindicated; a qualified judgment can later be revised. Different findings across populations or periods may concern different propositions. M9 §9.89.5 develops this ex ante criticism.
+\note{A DiD checklist can usefully discipline a DiD project without establishing a universal standard of empirical worth (Cunningham, n.d., §10.14). Preserve the textbook’s attention to institutions and design failures. A causal label supplies no further warrant connecting a local contrast to a general explanation. Betti’s ontological question differs from an empirical causal question; the course connection is an analogy. Truth concerns whether a proposition holds; warrant concerns reasons to accept it. Identification is conditional, and confidence intervals usually describe sampling uncertainty under maintained assumptions. A claim can be overstated even if later vindicated. A qualified judgment can later be revised. Findings across different populations may concern different propositions. These arguments identify risks without measuring reader effects.
 
 \href{../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md}{Chapter review}. M9 §9.89. \href{https://mixtape.scunning.com/10-complex_diff_in_diff}{Remix §10.14}.}
 \end{frame}
@@ -631,17 +631,25 @@ Synthetic scalar diagnostic. Passing means failing to reject zero at the two-sid
 
 Marketing Analytics Lecture Notes. \href{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md}{M6 lecture notes}}
 \end{frame}
-\begin{frame}{Same Average, Different Individual Harm}
+\begin{frame}{Same Interventions, Different Individual Harm}
 \usebeamercolor[fg]{normal text}
 \vfill
-\begin{slidebullets}
-\item Synthetic populations: 100 people in each of two worlds. Success is binary.
-\item Both worlds: 20\% success without treatment, 40\% with treatment. Average effect: +20 percentage points.
-\item Share harmed: 0\% in World A; 20\% in World B. Exact marginal outcomes leave the pairing unresolved.
-\end{slidebullets}
+\centering
+{\small\begin{tabular}{lrr}
+\toprule
+Exact Population Quantity & A & B \\
+\midrule
+Success: existing service & 50\% & 50\% \\
+Success: new policy & 50\% & 50\% \\
+Average effect & 0 & 0 \\
+Share harmed & 0\% & 50\% \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+Synthetic, equally weighted customers; success is resolution within 30 days.
 \vfill
-\note{In A, joint potential-outcome counts for (0,0), (0,1), (1,0), (1,1) are 60, 20, 0, 20. In B they are 40, 40, 20, 0. Both populations have identical marginal distributions and the same average effect. Only the pairing of potential outcomes within people changes. There is no sampling uncertainty in this construction. Under random assignment, observing one potential outcome per person identifies the margins under its conditions, while the harmed share remains between zero and twenty percent without additional restrictions. Greater power for the average does not close this gap. Ask which population and causal assumptions a study supports and which further claim about affected people its average leaves unresolved.
+\note{Two independent fair latent variables determine assignment and response. A leaves every response unchanged; B reverses it. All nine hard-intervention settings on policy and outcome give identical joint distributions. Each variable is natural or fixed to zero or one. Fixing the outcome need not be a feasible service action. Individual harm differs despite exact probabilities. More independent customers under these interventions cannot reveal the pairing. Monotonicity plus zero average effect excludes B; randomization alone does not supply monotonicity. B violates faithfulness despite full support. No minimal graph or faithfulness is assumed, and the models have no assigned prior. The positive-average example remains in §6.58. Adapted from Bareinboim et al. (2022) and Emadi (2026).
 
-M6 §6.58. \href{../03_Data_and_Code/Causal_Evidence_and_Unity/README.md}{Complete synthetic inputs, Python, and output tables}.}
+M6 §§6.58.2–6.58.3. \href{../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md}{Sources and assumptions}. \href{../03_Data_and_Code/Causal_Evidence_and_Unity/README.md}{Exact Python and tables}.}
 \end{frame}
 \end{document}
