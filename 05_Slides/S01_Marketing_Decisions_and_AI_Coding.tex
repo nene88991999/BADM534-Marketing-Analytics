@@ -1,6 +1,6 @@
 \input{theme.tex}
 \title{Marketing Analytics}
-\subtitle{Marketing Decisions and AI-Assisted Coding}
+\subtitle{Marketing Decisions, Dialectics, and AI-Assisted Coding}
 \author{By Nathan Yang}
 \date{Session 01}
 \begin{document}
@@ -62,58 +62,64 @@ M1, Section 1.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mod
 
 Marketing Analytics Lecture Notes, corresponding module.}
 \end{frame}
-\begin{frame}{Incremental Contribution}
-\usebeamercolor[fg]{normal text}
-\noindent For account $i$, compare renewal under an offer and no offer.
-\medskip
-\[
-\Delta\pi_i=m_i\{p_i(1)-p_i(0)\}-c_i
-\]
-\medskip
-\noindent Contribution $m_i$ and contact cost $c_i$ are dollars per account over the stated horizon.
-\note{The formula assumes that the offer cost can be summarized by c and that contribution already deducts relevant variable costs. A discount paid on every treated purchase requires an additional cost term.
-
-M1, Section 1.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
-\end{frame}
-\begin{frame}{Response and Incremental Value}
+\begin{frame}{Marketing Dialectics}
 \usebeamercolor[fg]{normal text}
 \centering
 \begingroup
+\fontsize{11}{13.2}\selectfont
+\def\small{\fontsize{10}{12}\selectfont}
+\def\footnotesize{\fontsize{9}{11}\selectfont}
+\def\scriptsize{\fontsize{8}{9.5}\selectfont}
+\hyphenpenalty=10000
 \begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M01_response_vs_value.tex}
+\input{../06_Lecture_Notes/figures/M09_argument_revision.tex}
 \end{adjustbox}
 \endgroup
 \par\medskip
-{\small Synthetic accounts. Contribution is 100 dollars and contact cost is 3 dollars.\par}
-\note{In this hypothetical comparison, A rises from 0.90 to 0.91 and B from 0.40 to 0.50. A has the higher response probability, but B gains more from the intervention because the untreated probability is much lower. The ranking therefore depends on whether the decision concerns response or incremental value.
+{\small A counterexample preserves the premises while challenging the inference.\par}
+\note{A marketing recommendation moves from evidence to a claim about what a firm should do. Identify the factual and normative premises connecting those steps. Develop the strongest objection and assess the reply under the same standards. Revision can support acceptance, a narrower claim, redesign, rejection, or suspended judgment. A compromise is not an automatic outcome. The course applies this critical discipline to commercial decisions while distinguishing it from the particular transcendental arguments in Kant (1781/1787).
 
-M1, Section 1.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
+M9 §§9.1–9.4; M1 §1.20. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
 \end{frame}
-\begin{frame}{The Observation Unit}
+\begin{frame}{Which Ends Deserve Pursuit?}
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
-\item A product line, order, customer, and customer-month are different units.
-\item The key identifies one row at the intended level.
-\item Aggregation changes the weights used in an average.
+\item Who selected the objective, and with what authority?
+\item Which people bear its burdens or lose a choice?
+\item Which reasons matter even when they are difficult to quantify?
+\item An accurate algorithm can advance an objectionable end.
 \end{slidebullets}
 \vfill
-\note{A customer with five order lines receives five times the weight of a customer with one line in a line-level mean. Define whether the managerial comparison concerns orders or equally weighted customers.
+\note{Empirical analysis informs consequences and feasibility, while philosophical reasoning supplies the premises about ends, authority, and obligations. The limit of theoretical knowledge to objects of possible experience (Kant, 1781/1787) means that an empirical model does not exhaust the person represented. This limit differs from a missing variable that remains open to investigation. Practical respect has its own justification in the Groundwork (Kant, 1785), developed alongside these distinctions in M9 §9.41.
 
-M1, Section 1.2, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
+M1 §1.20 and M9 §9.41. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
 \end{frame}
-\begin{frame}{Functions and Data Contracts}
+\begin{frame}{Factual and Normative Premises}
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
-\item Inputs have names, types, units, and allowed missing values.
-\item A function returns a defined output and an exception report.
-\item Returns, canceled orders, and duplicate lines need explicit rules.
+\item A renewal record shows continued payment.
+\item A customer-benefit claim needs evidence about the person’s purpose and ability to leave.
+\item A recommendation needs reasons for the principle governing the practice.
 \end{slidebullets}
 \vfill
-\note{A numeric-looking string requires conversion before arithmetic. A negative quantity may be a legitimate return. A rule should preserve a trace from the original record to its inclusion or exclusion.
+\note{Use the renewal decision to distinguish recorded behavior, interpretation, and a recommendation. The factual branch asks what happened and what alternatives are feasible. The normative branch asks why the proposed treatment is justified. A profitable offer can help a customer pursue an informed goal, while a profitable barrier can obstruct a settled refusal. Examine which description the evidence supports.
 
-M1, Section 1.3, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
+M9 §§9.1, 9.3–9.4, 9.30. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
+\end{frame}
+\begin{frame}{Arguments Across Representations}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Keep the same question, definitions, assumptions, and conclusion.
+\item Compare prose, equations, an editable diagram, and executable code.
+\item Predict a result, explain it independently, and test a counterexample.
+\end{slidebullets}
+\vfill
+\note{An easier explanation remains responsible for the conditions that make its conclusion valid. Students choose a representation, return to the original argument, and explain where a changed assumption would change the result. Transfer to a new setting supplies a separate learning outcome.
+
+M1, Section 1.21, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
 \end{frame}
 \begin{frame}{A Request and a Completed Action}
 \usebeamercolor[fg]{normal text}
@@ -350,9 +356,10 @@ M1, Section 1.5, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mod
 \item Can the total be correct while revenue is assigned to the wrong customer?
 \item Which check would expose that error?
 \item What result would justify accepting the output?
+\item Which further premise would connect accurate revenue to customer benefit?
 \end{slidebullets}
 \vfill
-\note{Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+\note{Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined. An accurate total answers a measurement question. Ask what additional evidence and normative premise would justify a customer-facing policy.
 
 \href{activities/S01.md}{Midpoint activity}. \href{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}{M1 lecture notes}}
 \end{frame}
@@ -505,37 +512,31 @@ Course agent guide and ETHICS\_AND\_REGULATION.md, M1.}
 
 M1 §1.20. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
 \end{frame}
-\begin{frame}{Arguments and Reasons for Revision}
-\usebeamercolor[fg]{normal text}
-\centering
-\begingroup
-\fontsize{11}{13.2}\selectfont
-\def\small{\fontsize{10}{12}\selectfont}
-\def\footnotesize{\fontsize{9}{11}\selectfont}
-\def\scriptsize{\fontsize{8}{9.5}\selectfont}
-\hyphenpenalty=10000
-\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
-\input{../06_Lecture_Notes/figures/M09_argument_revision.tex}
-\end{adjustbox}
-\endgroup
-\par\medskip
-{\small A counterexample preserves the premises while challenging the inference.\par}
-\note{Use the same sequence on an AI-generated recommendation and on its criticism. Check each proposed counterexample against the actual premise. Label an invented scenario hypothetical. The final step names evidence or reasons that would change the conclusion. The longer argument record is optional practice, subject to applicable AI rules.
-
-M1 §1.20. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
-\end{frame}
-\begin{frame}{Arguments Across Representations}
+\begin{frame}{The Observation Unit}
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
-\item Keep the same question, definitions, assumptions, and conclusion.
-\item Compare prose, equations, an editable diagram, and executable code.
-\item Predict a result, explain it independently, and test a counterexample.
+\item A product line, order, customer, and customer-month are different units.
+\item The key identifies one row at the intended level.
+\item Aggregation changes the weights used in an average.
 \end{slidebullets}
 \vfill
-\note{An easier explanation remains responsible for the conditions that make its conclusion valid. Students choose a representation, return to the original argument, and explain where a changed assumption would change the result. Transfer to a new setting supplies a separate learning outcome.
+\note{A customer with five order lines receives five times the weight of a customer with one line in a line-level mean. Define whether the managerial comparison concerns orders or equally weighted customers.
 
-M1, Section 1.21, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
+M1, Section 1.2, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
+\end{frame}
+\begin{frame}{Functions and Data Contracts}
+\usebeamercolor[fg]{normal text}
+\vfill
+\begin{slidebullets}
+\item Inputs have names, types, units, and allowed missing values.
+\item A function returns a defined output and an exception report.
+\item Returns, canceled orders, and duplicate lines need explicit rules.
+\end{slidebullets}
+\vfill
+\note{A numeric-looking string requires conversion before arithmetic. A negative quantity may be a legitimate return. A rule should preserve a trace from the original record to its inclusion or exclusion.
+
+M1, Section 1.3, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
 \end{frame}
 \begin{frame}{Measurement and Disciplinary Authority}
 \usebeamercolor[fg]{normal text}
@@ -582,33 +583,32 @@ M1, Section 1.21, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mo
 
 M1, Section 1.25. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md;} (JustinTSmith, 2026). \url{https://github.com/JustinTSmith/Agent-Epistemic-Engine/tree/ae6ad9296c5a85b787978b121d76408197d5c3da}}
 \end{frame}
-\begin{frame}{Which Ends Deserve Pursuit?}
+\begin{frame}{Incremental Contribution}
 \usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item Who selected the objective, and with what authority?
-\item Which people bear its burdens or lose a choice?
-\item Which reasons matter even when they are difficult to quantify?
-\item An accurate algorithm can advance an objectionable end.
-\end{slidebullets}
-\vfill
-\note{Empirical analysis informs consequences and feasibility, while philosophical reasoning supplies the premises about ends, authority, and obligations. The limit of theoretical knowledge to objects of possible experience (Kant, 1781/1787) means that an empirical model does not exhaust the person represented. This limit differs from a missing variable that remains open to investigation. Practical respect has its own justification in the Groundwork (Kant, 1785), developed alongside these distinctions in M9 §9.41.
+\noindent For account $i$, compare renewal under an offer and no offer.
+\medskip
+\[
+\Delta\pi_i=m_i\{p_i(1)-p_i(0)\}-c_i
+\]
+\medskip
+\noindent Contribution $m_i$ and contact cost $c_i$ are dollars per account over the stated horizon.
+\note{The formula assumes that the offer cost can be summarized by c and that contribution already deducts relevant variable costs. A discount paid on every treated purchase requires an additional cost term.
 
-M1 §1.20 and M9 §9.41. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
+M1, Section 1.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
 \end{frame}
-\begin{frame}{Who Chooses the Objective?}
+\begin{frame}{Response and Incremental Value}
 \usebeamercolor[fg]{normal text}
-\vfill
-\begin{slidebullets}
-\item The sponsor rewards one outcome; consumers may value another.
-\item Identify the duty governing the analyst’s judgment.
-\item Examine outcomes and alternatives before estimating effects.
-\item Give affected people a way to challenge the recommendation.
-\end{slidebullets}
-\vfill
-\note{A seller and buyer can have opposing interests. A conflict of interest arises when an incentive threatens judgment owed under a responsibility. An analyst who is rewarded for favorable findings while responsible for accurate evaluation faces such a pressure. A correct calculation can still answer a question chosen to omit consumer burdens. Ask who funds measurement, chooses the horizon, and can require a redesign.
+\centering
+\begingroup
+\begin{adjustbox}{max width=0.98\textwidth,max totalheight=0.65\textheight}
+\input{../06_Lecture_Notes/figures/M01_response_vs_value.tex}
+\end{adjustbox}
+\endgroup
+\par\medskip
+{\small Synthetic accounts. Contribution is 100 dollars and contact cost is 3 dollars.\par}
+\note{In this hypothetical comparison, A rises from 0.90 to 0.91 and B from 0.40 to 0.50. A has the higher response probability, but B gains more from the intervention because the untreated probability is much lower. The ranking therefore depends on whether the decision concerns response or incremental value.
 
-M1 §1.22 and M9 §9.45. \url{../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md}}
+M1, Section 1.1, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md}}
 \end{frame}
 \begin{frame}{A Useful Revision Condition}
 \usebeamercolor[fg]{normal text}

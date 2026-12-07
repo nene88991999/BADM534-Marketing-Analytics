@@ -18,6 +18,10 @@ Marketing Analytics connects a managerial decision to evidence, implementation, 
 
 ## Notes and Learning Workflow
 
+Marketing Dialectics begins in Session 1 on January 20 and receives substantial foundational coverage in Session 2 on January 27. Students examine claims, factual and normative premises, customer agency, role responsibilities, and reasonable rejection before applying later analytical methods. Session 14 develops advanced applications to AI, public claims, and regulation. Module identifiers organize the reference notes; M9 is part of the opening teaching sequence.
+
+Begin with [M9 §§9.1–9.4](06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#91-when-a-commercial-result-becomes-a-claim-about-customers), [§9.11](06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#911-confucian-perspectives-on-marketing-conduct), and [§9.30](06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#930-what-a-company-ought-to-do) alongside M1 and the opening M2 material. These sections support the first two sessions’ argument and cancellation activities.
+
 Read the [Preface](06_Lecture_Notes/Preface.md), then the relevant [module notes](06_Lecture_Notes/README.md). The two PDF volumes include linked contents, editable TikZ figures, complete Python, and an alphabetized [glossary](06_Lecture_Notes/Glossary.md).
 
 Each [session deck](05_Slides/README.md) contains 45 conceptual slides. The [midpoint activity](05_Slides/activities/README.md) connects the class discussion to evidence and a reasoned decision; the notes and example folders supply the full calculation.

@@ -1,10 +1,11 @@
 [
   {
     "number": 1,
-    "title": "Marketing Decisions and AI-Assisted Coding",
+    "title": "Marketing Decisions, Dialectics, and AI-Assisted Coding",
     "stem": "S01_Marketing_Decisions_and_AI_Coding",
-    "module": "M1",
+    "module": "M1, M9",
     "objectives": [
+      "Examine a marketing claim through its premises, strongest objection, and reasons for revision.",
       "Specify the decision, observation unit, information, and outcome horizon.",
       "Implement Python and verify results through identities and counterexamples.",
       "Trace recommendations through sources, premises, and reasons for revision.",
@@ -54,44 +55,47 @@
         "figure_height": 0.68
       },
       {
-        "kind": "equation",
-        "title": "Incremental Contribution",
-        "intro": "For account $i$, compare renewal under an offer and no offer.",
-        "equation": "\\Delta\\pi_i=m_i\\{p_i(1)-p_i(0)\\}-c_i",
-        "interpretation": "Contribution $m_i$ and contact cost $c_i$ are dollars per account over the stated horizon.",
-        "notes": "The formula assumes that the offer cost can be summarized by c and that contribution already deducts relevant variable costs. A discount paid on every treated purchase requires an additional cost term.",
-        "source": "M1, Section 1.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md"
-      },
-      {
         "kind": "figure",
-        "title": "Response and Incremental Value",
-        "figure": "../06_Lecture_Notes/figures/M01_response_vs_value.tex",
-        "caption": "Synthetic accounts. Contribution is 100 dollars and contact cost is 3 dollars.",
-        "description": "Account A has treated renewal probability 0.91 and incremental contribution -2 dollars. Account B has probability 0.50 and contribution 7 dollars.",
-        "notes": "In this hypothetical comparison, A rises from 0.90 to 0.91 and B from 0.40 to 0.50. A has the higher response probability, but B gains more from the intervention because the untreated probability is much lower. The ranking therefore depends on whether the decision concerns response or incremental value.",
-        "source": "M1, Section 1.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md"
+        "title": "Marketing Dialectics",
+        "figure": "../06_Lecture_Notes/figures/M09_argument_revision.tex",
+        "caption": "A counterexample preserves the premises while challenging the inference.",
+        "description": "Five boxes connect claim definition, premises, a counterexample, assessment of the missing premise, and a revised conclusion. A dashed arrow returns to the claim.",
+        "notes": "A marketing recommendation moves from evidence to a claim about what a firm should do. Identify the factual and normative premises connecting those steps. Develop the strongest objection and assess the reply under the same standards. Revision can support acceptance, a narrower claim, redesign, rejection, or suspended judgment. A compromise is not an automatic outcome. The course applies this critical discipline to commercial decisions while distinguishing it from the particular transcendental arguments in Kant (1781/1787).",
+        "source": "M9 §§9.1–9.4; M1 §1.20. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
       },
       {
         "kind": "bullets",
-        "title": "The Observation Unit",
+        "title": "Which Ends Deserve Pursuit?",
         "bullets": [
-          "A product line, order, customer, and customer-month are different units.",
-          "The key identifies one row at the intended level.",
-          "Aggregation changes the weights used in an average."
+          "Who selected the objective, and with what authority?",
+          "Which people bear its burdens or lose a choice?",
+          "Which reasons matter even when they are difficult to quantify?",
+          "An accurate algorithm can advance an objectionable end."
         ],
-        "notes": "A customer with five order lines receives five times the weight of a customer with one line in a line-level mean. Define whether the managerial comparison concerns orders or equally weighted customers.",
-        "source": "M1, Section 1.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md"
+        "notes": "Empirical analysis informs consequences and feasibility, while philosophical reasoning supplies the premises about ends, authority, and obligations. The limit of theoretical knowledge to objects of possible experience (Kant, 1781/1787) means that an empirical model does not exhaust the person represented. This limit differs from a missing variable that remains open to investigation. Practical respect has its own justification in the Groundwork (Kant, 1785), developed alongside these distinctions in M9 §9.41.",
+        "source": "M1 §1.20 and M9 §9.41. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
       },
       {
         "kind": "bullets",
-        "title": "Functions and Data Contracts",
+        "title": "Factual and Normative Premises",
         "bullets": [
-          "Inputs have names, types, units, and allowed missing values.",
-          "A function returns a defined output and an exception report.",
-          "Returns, canceled orders, and duplicate lines need explicit rules."
+          "A renewal record shows continued payment.",
+          "A customer-benefit claim needs evidence about the person’s purpose and ability to leave.",
+          "A recommendation needs reasons for the principle governing the practice."
         ],
-        "notes": "A numeric-looking string requires conversion before arithmetic. A negative quantity may be a legitimate return. A rule should preserve a trace from the original record to its inclusion or exclusion.",
-        "source": "M1, Section 1.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md"
+        "notes": "Use the renewal decision to distinguish recorded behavior, interpretation, and a recommendation. The factual branch asks what happened and what alternatives are feasible. The normative branch asks why the proposed treatment is justified. A profitable offer can help a customer pursue an informed goal, while a profitable barrier can obstruct a settled refusal. Examine which description the evidence supports.",
+        "source": "M9 §§9.1, 9.3–9.4, 9.30. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+      },
+      {
+        "kind": "bullets",
+        "title": "Arguments Across Representations",
+        "bullets": [
+          "Keep the same question, definitions, assumptions, and conclusion.",
+          "Compare prose, equations, an editable diagram, and executable code.",
+          "Predict a result, explain it independently, and test a counterexample."
+        ],
+        "notes": "An easier explanation remains responsible for the conditions that make its conclusion valid. Students choose a representation, return to the original argument, and explain where a changed assumption would change the result. Transfer to a new setting supplies a separate learning outcome.",
+        "source": "M1, Section 1.21, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md"
       },
       {
         "kind": "bullets",
@@ -293,9 +297,10 @@
         "bullets": [
           "Can the total be correct while revenue is assigned to the wrong customer?",
           "Which check would expose that error?",
-          "What result would justify accepting the output?"
+          "What result would justify accepting the output?",
+          "Which further premise would connect accurate revenue to customer benefit?"
         ],
-        "notes": "Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.",
+        "notes": "Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined. An accurate total answers a measurement question. Ask what additional evidence and normative premise would justify a customer-facing policy.",
         "source": "[Midpoint activity](activities/S01.md). [M1 lecture notes](../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md)",
         "activity_phase": 4,
         "activity_minutes": 6
@@ -421,24 +426,26 @@
         "source": "M1 §1.20. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md"
       },
       {
-        "kind": "figure",
-        "title": "Arguments and Reasons for Revision",
-        "figure": "../06_Lecture_Notes/figures/M09_argument_revision.tex",
-        "caption": "A counterexample preserves the premises while challenging the inference.",
-        "description": "Five boxes connect claim definition, premises, a counterexample, assessment of the missing premise, and a revised conclusion. A dashed arrow returns to the claim.",
-        "notes": "Use the same sequence on an AI-generated recommendation and on its criticism. Check each proposed counterexample against the actual premise. Label an invented scenario hypothetical. The final step names evidence or reasons that would change the conclusion. The longer argument record is optional practice, subject to applicable AI rules.",
-        "source": "M1 §1.20. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md"
+        "kind": "bullets",
+        "title": "The Observation Unit",
+        "bullets": [
+          "A product line, order, customer, and customer-month are different units.",
+          "The key identifies one row at the intended level.",
+          "Aggregation changes the weights used in an average."
+        ],
+        "notes": "A customer with five order lines receives five times the weight of a customer with one line in a line-level mean. Define whether the managerial comparison concerns orders or equally weighted customers.",
+        "source": "M1, Section 1.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md"
       },
       {
         "kind": "bullets",
-        "title": "Arguments Across Representations",
+        "title": "Functions and Data Contracts",
         "bullets": [
-          "Keep the same question, definitions, assumptions, and conclusion.",
-          "Compare prose, equations, an editable diagram, and executable code.",
-          "Predict a result, explain it independently, and test a counterexample."
+          "Inputs have names, types, units, and allowed missing values.",
+          "A function returns a defined output and an exception report.",
+          "Returns, canceled orders, and duplicate lines need explicit rules."
         ],
-        "notes": "An easier explanation remains responsible for the conditions that make its conclusion valid. Students choose a representation, return to the original argument, and explain where a changed assumption would change the result. Transfer to a new setting supplies a separate learning outcome.",
-        "source": "M1, Section 1.21, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md"
+        "notes": "A numeric-looking string requires conversion before arithmetic. A negative quantity may be a legitimate return. A rule should preserve a trace from the original record to its inclusion or exclusion.",
+        "source": "M1, Section 1.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md"
       },
       {
         "kind": "bullets",
@@ -472,28 +479,22 @@
         "source": "M1, Section 1.25. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md; (JustinTSmith, 2026). https://github.com/JustinTSmith/Agent-Epistemic-Engine/tree/ae6ad9296c5a85b787978b121d76408197d5c3da"
       },
       {
-        "kind": "bullets",
-        "title": "Which Ends Deserve Pursuit?",
-        "bullets": [
-          "Who selected the objective, and with what authority?",
-          "Which people bear its burdens or lose a choice?",
-          "Which reasons matter even when they are difficult to quantify?",
-          "An accurate algorithm can advance an objectionable end."
-        ],
-        "notes": "Empirical analysis informs consequences and feasibility, while philosophical reasoning supplies the premises about ends, authority, and obligations. The limit of theoretical knowledge to objects of possible experience (Kant, 1781/1787) means that an empirical model does not exhaust the person represented. This limit differs from a missing variable that remains open to investigation. Practical respect has its own justification in the Groundwork (Kant, 1785), developed alongside these distinctions in M9 §9.41.",
-        "source": "M1 §1.20 and M9 §9.41. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+        "kind": "equation",
+        "title": "Incremental Contribution",
+        "intro": "For account $i$, compare renewal under an offer and no offer.",
+        "equation": "\\Delta\\pi_i=m_i\\{p_i(1)-p_i(0)\\}-c_i",
+        "interpretation": "Contribution $m_i$ and contact cost $c_i$ are dollars per account over the stated horizon.",
+        "notes": "The formula assumes that the offer cost can be summarized by c and that contribution already deducts relevant variable costs. A discount paid on every treated purchase requires an additional cost term.",
+        "source": "M1, Section 1.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md"
       },
       {
-        "kind": "bullets",
-        "title": "Who Chooses the Objective?",
-        "bullets": [
-          "The sponsor rewards one outcome; consumers may value another.",
-          "Identify the duty governing the analyst’s judgment.",
-          "Examine outcomes and alternatives before estimating effects.",
-          "Give affected people a way to challenge the recommendation."
-        ],
-        "notes": "A seller and buyer can have opposing interests. A conflict of interest arises when an incentive threatens judgment owed under a responsibility. An analyst who is rewarded for favorable findings while responsible for accurate evaluation faces such a pressure. A correct calculation can still answer a question chosen to omit consumer burdens. Ask who funds measurement, chooses the horizon, and can require a redesign.",
-        "source": "M1 §1.22 and M9 §9.45. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+        "kind": "figure",
+        "title": "Response and Incremental Value",
+        "figure": "../06_Lecture_Notes/figures/M01_response_vs_value.tex",
+        "caption": "Synthetic accounts. Contribution is 100 dollars and contact cost is 3 dollars.",
+        "description": "Account A has treated renewal probability 0.91 and incremental contribution -2 dollars. Account B has probability 0.50 and contribution 7 dollars.",
+        "notes": "In this hypothetical comparison, A rises from 0.90 to 0.91 and B from 0.40 to 0.50. A has the higher response probability, but B gains more from the intervention because the untreated probability is much lower. The ranking therefore depends on whether the decision concerns response or incremental value.",
+        "source": "M1, Section 1.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md"
       },
       {
         "kind": "bullets",
@@ -520,13 +521,14 @@
     ],
     "links": [
       "[M1. Marketing Decisions, Data, and AI-Assisted Python](../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md)",
+      "[Marketing Dialectics: Foundations](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#91-when-a-commercial-result-becomes-a-claim-about-customers)",
       "[Synthetic Lecture Examples](../03_Data_and_Code/Lecture_Examples/README.md)",
       "[Food-Log Variables](../03_Data_and_Code/mHealth/DATA_DICTIONARY.md)",
       "[AI Workflow Evaluation](../03_Data_and_Code/Agent_Workflows/README.md)",
       "[Evidence, Claims, and Decisions](../03_Data_and_Code/Evidence_Governance/README.md)"
     ],
-    "practice": "Implement and assess order aggregation, then distinguish code errors from missing observations.",
-    "application": "Compare persona and row weights, trace a recommendation to its inputs, and specify the evidence needed for a coupon decision.",
+    "practice": "Verify order aggregation and identify the additional premises needed for a recommendation about customers.",
+    "application": "Apply dialectical inquiry to a renewal decision, then verify customer records and distinguish response from incremental value.",
     "activity": {
       "title": "A Revenue Total That Survives Review",
       "start_minute": 75,
@@ -546,7 +548,7 @@
           1,
           7
         ],
-        "focus": "Decision and conceptual comparison"
+        "focus": "Renewal decision and the structure of dialectical inquiry"
       },
       {
         "minutes": [
@@ -557,7 +559,7 @@
           8,
           16
         ],
-        "focus": "Mechanism and evidence"
+        "focus": "Customer reasons, evidence, and AI-assisted verification"
       },
       {
         "minutes": [
@@ -612,20 +614,20 @@
           37,
           45
         ],
-        "focus": "Justification, challenge, and decision"
+        "focus": "Incremental value, observation units, and a justified decision"
       }
     ]
   },
   {
     "number": 2,
-    "title": "Customer Data and Measurement",
+    "title": "Marketing Dialectics and Customer Evidence",
     "stem": "S02_Customer_Data_and_Measurement",
-    "module": "M2",
+    "module": "M2, M9",
     "objectives": [
-      "Define populations, denominators, cutoffs, and administrative events.",
-      "Distinguish missing values, zeros, unmatched records, and changing coverage.",
-      "Trace recording and access rules from events to released claims.",
-      "Preserve corrections and assess reliability independently of reproducible arithmetic."
+      "Distinguish a recorded outcome, a customer-benefit claim, and a justified action.",
+      "Apply Kantian respect, Confucian role responsibilities, and Scanlonian reasonable rejection to a customer practice.",
+      "Define populations, observation windows, missing states, and the limits of source evidence.",
+      "Defend and revise a cancellation policy through evidence, objections, and feasible alternatives."
     ],
     "slides": [
       {
@@ -690,77 +692,78 @@
       },
       {
         "kind": "bullets",
-        "title": "Repeated Totals",
+        "title": "A Claim About Customer Benefit",
         "bullets": [
-          "An item row can contain a copied daily total.",
-          "Five copies of 1,132.79 sum to 5,663.95.",
-          "The item-calorie sum on that example day is 1,132.7852."
+          "A hypothetical subscription manager calls continued payment evidence of satisfaction.",
+          "A customer may value the service or face difficulty leaving.",
+          "Examine the premise connecting the record to the customer’s judgment."
         ],
-        "notes": "The five-fold inflation follows from repeated measurement fields, not a nutritional mechanism. One daily value can be retained after checking agreement within the user-day. Small rounding differences do not justify ignoring larger discrepancies.",
-        "source": "M1, Section 1.8, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md"
-      },
-      {
-        "kind": "bullets",
-        "title": "Structural Errors and Review Flags",
-        "bullets": [
-          "A duplicate daily key violates a one-row-per-day contract.",
-          "Equal item descriptions can represent repeated servings.",
-          "An extreme value warrants review under a stated rule."
-        ],
-        "notes": "Timestamp and meal identifiers are absent from the selected equality fields in the mHealth assessment. Dropping all equal records would impose a particular event definition. Preserve source values and add explicit flags.",
-        "source": "M1, Section 1.8.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md"
-      },
-      {
-        "kind": "bullets",
-        "title": "Cohorts and Customer Age",
-        "bullets": [
-          "Group customers by a defined entry period.",
-          "Compare the same time since entry.",
-          "Mark later outcomes as unobserved when the horizon has not elapsed."
-        ],
-        "notes": "A recent cohort has no twelve-month outcome yet. Treating that cell as zero creates false attrition. The event defining entry must also remain stable across cohorts.",
-        "source": "M2, Section 2.4, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md"
+        "notes": "This hypothetical interpretation problem leaves competing explanations open. Specify evidence about intention, terms, requests, and effective exit. Marketing dialectics asks what licenses the inference and what reasons justify the proposed action.",
+        "source": "M9 §§9.1–9.5. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
       },
       {
         "kind": "figure",
-        "title": "Retention Has a Triangular Support",
-        "figure": "../06_Lecture_Notes/figures/M02_cohort_triangle.tex",
-        "caption": "Synthetic cohort structure. Blank cells have no elapsed follow-up.",
-        "description": "Older cohorts have more observable follow-up periods. The upper-age cells for recent cohorts remain unobserved because those cohorts have not reached those ages.",
-        "notes": "Calendar time, tenure, and acquisition cohort are different dimensions. A comparison at fixed tenure avoids giving newer customers shorter opportunities to remain active.",
-        "source": "M2, Section 2.4, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md"
-      },
-      {
-        "kind": "bullets",
-        "title": "McBroken as a Measurement Case",
-        "bullets": [
-          "The records describe ice-cream ordering availability.",
-          "A missing snapshot has an unknown status.",
-          "Restaurant coverage and status recognition can change over time."
-        ],
-        "notes": "Order unavailability can reflect conditions besides a verified mechanical breakdown. A parser must distinguish known available, known unavailable, and unrecognized states. The source assessment and data dictionary define those categories.",
-        "source": "M2, Section 2.16, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md"
+        "title": "Evidence and Reasons for Action",
+        "figure": "../06_Lecture_Notes/figures/M09_argument_premises.tex",
+        "figure_height": 0.72,
+        "caption": "A recommendation depends on factual premises and a defended principle.",
+        "description": "Factual and normative premises enter an application of a principle and an ought conclusion. A challenge returns to the premises for revision. The cancellation case is hypothetical.",
+        "notes": "Under the hypothetical premises, a valid withdrawal and feasible secure exit support prompt cancellation when combined with a defended obligation to respect withdrawal. Evidence establishes neither the normative premise nor its application by itself. Invite a challenge to the factual claim of feasibility and to the proposed principle.",
+        "source": "M9 §9.30.3. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
       },
       {
         "kind": "figure",
-        "title": "Coverage Changes the Percentage",
-        "figure": "../06_Lecture_Notes/figures/M02_mcbroken_coverage.tex",
-        "caption": "McBroken comparisons preserve the observed-store denominator.",
-        "description": "The figure separates changing national coverage from comparisons on common observed support. Missing dates and unrecognized statuses do not become observed availability.",
-        "notes": "A change in the set of included restaurants can change the national share without a within-restaurant change. Common-support comparisons answer a narrower population question.",
-        "source": "M2, Section 2.16.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md"
+        "title": "An Objection Can Change the Question",
+        "figure": "../06_Lecture_Notes/figures/M09_shared_premise.tex",
+        "caption": "Competing conclusions can depend on the same unsupported premise.",
+        "description": "Two opposed claims share an assumption about observed behavior. Criticism of that assumption redirects inquiry toward the customer’s purposes and ability to choose.",
+        "notes": "In this marketing analogy, both an enthusiastic and a hostile interpretation can assume that observed behavior fully represents a customer’s ends. Examine that shared premise before choosing a side. Kant’s transcendental dialectic concerns the limits of theoretical reason; a disputed business metric is not itself a transcendental antinomy.",
+        "source": "M9 §§9.2.2–9.3. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md",
+        "context": "Recommendation systems: compare claims about clicks with customers’ considered goals."
       },
       {
         "kind": "bullets",
-        "title": "Identity Across Files",
+        "title": "Respect for Persons",
         "bullets": [
-          "A restaurant address is a candidate key that requires checks.",
-          "Standardizing spelling can repair formatting differences.",
-          "Overaggressive matching can merge separate locations.",
-          "A location match leaves ownership and responsibility to be established."
+          "State the practice’s circumstances, action, and purpose.",
+          "Examine what customers understand and whether they can refuse or revise a choice.",
+          "Justify treatment of customers as people with ends of their own."
         ],
-        "notes": "Track duplicates before and after normalization. Location identity and status measurement are separate tasks. A unique normalized string does not alone prove a unique physical establishment. Define the relation claimed alongside the matching rule. An exact address match does not identify a legal owner or operator without additional evidence (M2 §2.33.3).",
-        "source": "M2 §§2.16.2 and 2.33.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md"
+        "notes": "The humanity formulation concerns treating persons as ends and never merely as means (Kant, 1785, 4:429). Mutually useful exchange can respect both parties. Concealed terms or an obstructed refusal require a different assessment. The maxim should describe the actual practice accurately. Observed clicks do not supply a complete measure of autonomy.",
+        "source": "M9 §9.4; Kant (1785), 4:421–429. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+      },
+      {
+        "kind": "bullets",
+        "title": "Roles, Trust, and Truthful Challenge",
+        "bullets": [
+          "What responsibilities follow from calling a team customer care?",
+          "Do its incentives support the service it promises?",
+          "Can an employee raise evidence that challenges a profitable practice?"
+        ],
+        "notes": "The course’s Confucian application examines role responsibilities, trustworthiness, and truthful challenge through Analects 2.22, 13.3, 13.23, and 14.22. It asks whether names, incentives, and conduct support a relationship worthy of trust. Explain why a proposed role responsibility is justified and how those affected can question it. These arguments have a different foundation from Kantian autonomy.",
+        "source": "M9 §9.11. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+      },
+      {
+        "kind": "figure",
+        "title": "Reasons for Rejecting a Principle",
+        "figure": "../06_Lecture_Notes/figures/M09_reasonable_rejection.tex",
+        "figure_height": 0.7,
+        "caption": "Compare affected positions and feasible alternatives; answer the strongest objection.",
+        "description": "Two columns compare mandatory retention with prompt secure exit. Each considers customer reasons alongside security and service interests. A surviving objection leads to revision of the alternative.",
+        "notes": "Reasonable rejection is a judgment about reasons under principles of general regulation (Scanlon, 1998). It is not a vote or an automatic veto. In this hypothetical case, optional offers preserve persuasion without imposing it as a condition of exit. The comparison assumes necessary protections can be supplied at reasonable cost. A surviving objection requires revising the alternative or the conclusion.",
+        "source": "M9 §§9.30–9.32; selected readings on reasons and stakeholder obligations. ../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md",
+        "context": "Subscription cancellation: compare mandatory retention talks with optional offers after a valid exit request (Scanlon, 1998)."
+      },
+      {
+        "kind": "bullets",
+        "title": "A Serious Reply and a Feasible Alternative",
+        "bullets": [
+          "Consider fraud prevention, account continuity, and service costs.",
+          "Compare mandatory persuasion with secure exit and an optional offer.",
+          "Revise the judgment if a consequential premise fails."
+        ],
+        "notes": "Reasonable rejection requires comparing reasons under feasible principles (Scanlon, 1998). A customer’s objection deserves an argument, and a security justification needs evidence connecting the burden to protection. Preserve the strongest relevant interests on both sides. Neither an aggregate profit total nor an unsupported accusation settles the judgment.",
+        "source": "M9 §§9.30–9.32. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
       },
       {
         "kind": "figure",
@@ -828,14 +831,14 @@
       },
       {
         "kind": "bullets",
-        "title": "AI Review of a Parser",
+        "title": "A Conflict Needs a Responsibility",
         "bullets": [
-          "Supply the allowed statuses and a tiny labeled example.",
-          "Require an explicit unknown category for new statuses.",
-          "Compare parsed totals with an independently calculated source total."
+          "Identify the duty or public commitment at issue.",
+          "Connect a commercial interest to the judgment it could distort.",
+          "Examine the strongest reply and the evidence needed to decide."
         ],
-        "notes": "A program that treats every unrecognized status as available can create artificial improvements. A counterexample containing a new status tests this failure directly.",
-        "source": "M2, Section 2.16.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md"
+        "notes": "A project using retailer calls or public lobbying disclosures can trace a documented position to a commercial interest and an alleged responsibility. Opposed interests alone do not establish a conflict of interest. Public spending and language counts do not establish customer harm or improper influence. A source-based argument identifies the responsibility and assesses the mechanism threatening it. The project guide supplies research routes and source distinctions.",
+        "source": "M9 §9.45; [Final project description](../04_Assignments/Final_Project/README.md)."
       },
       {
         "kind": "bullets",
@@ -861,27 +864,27 @@
       },
       {
         "kind": "bullets",
-        "title": "A Cancellation Rate with an Honest Denominator",
+        "title": "Cancellation, Evidence, and Reasons",
         "bullets": [
-          "A subscription manager wants to report successful cancellation. The file contains requests, completed actions, pending requests, and accounts whose observation window is incomplete.",
-          "Which accounts belong in the cancellation-rate denominator, and which outcomes remain unknown?",
-          "Discuss in a small group and give one reason for your initial judgment."
+          "A hypothetical manager treats continued payment after an exit request as customer satisfaction.",
+          "Use the synthetic cancellation records to assess that inference.",
+          "Defend a policy for verified requests and unresolved cases."
         ],
-        "notes": "A subscription manager wants to report successful cancellation. The file contains requests, completed actions, pending requests, and accounts whose observation window is incomplete.",
-        "source": "[Midpoint activity](activities/S02.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)",
+        "notes": "The source example has four subscriptions and two valid requests. One request has an accepted cancellation and one needs review at the January 31 cutoff. The manager’s satisfaction claim is a hypothetical claim for discussion. The records alone do not establish why any customer remains subscribed.",
+        "source": "[Midpoint activity](activities/S02.md). M2 §2.25 and M9 §§9.1–9.4, 9.11, 9.30. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md",
         "activity_phase": 1,
         "activity_minutes": 3
       },
       {
         "kind": "bullets",
-        "title": "Evidence for the Comparison",
+        "title": "Evidence and Proposed Principles",
         "bullets": [
-          "A request date differs from a completed cancellation date.",
-          "Pending status is observed uncertainty.",
-          "An incomplete window supplies no completed outcome."
+          "Distinguish a request, a completed action, and an unknown state.",
+          "For policy comparison, assume a valid request and feasible secure exit.",
+          "Compare required persuasion with an optional retention offer."
         ],
-        "notes": "Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.",
-        "source": "[Midpoint activity](activities/S02.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)",
+        "notes": "Separate the synthetic source records from the stipulated conditions of the policy comparison. Feasible secure exit is an assumption for the ethical argument. Evidence about its cost or security could require revising that premise.",
+        "source": "[Midpoint activity](activities/S02.md). M2 §2.25 and M9 §§9.1–9.4, 9.11, 9.30. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md",
         "activity_phase": 2,
         "activity_minutes": 5
       },
@@ -889,12 +892,12 @@
         "kind": "bullets",
         "title": "A Defensible Group Response",
         "bullets": [
-          "Define the event and eligible starting population.",
-          "Specify how pending and incomplete cases enter the report.",
-          "Write a claim supported by the proposed rate."
+          "State a claim the records support and its population.",
+          "Defend a principle using customer and provider reasons.",
+          "Recommend an action and identify its strongest objection."
         ],
-        "notes": "Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.",
-        "source": "[Midpoint activity](activities/S02.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)",
+        "notes": "Use the request roster to explain whose experience enters the rate. State a normative premise openly. A Kantian, Confucian, or Scanlonian argument should explain its particular philosophical grounds and how they support the recommendation.",
+        "source": "[Midpoint activity](activities/S02.md). M2 §2.25 and M9 §§9.1–9.4, 9.11, 9.30. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md",
         "activity_phase": 3,
         "activity_minutes": 7
       },
@@ -902,25 +905,25 @@
         "kind": "bullets",
         "title": "The Strongest Challenge",
         "bullets": [
-          "What happens if pending requests are dropped?",
-          "Could processing delays differ by customer group?",
-          "Which additional record would resolve the ambiguity?"
+          "Could missing confirmation reflect a recording problem?",
+          "Which security need would justify the proposed burden?",
+          "What evidence or reason would change your recommendation?"
         ],
-        "notes": "Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.",
-        "source": "[Midpoint activity](activities/S02.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)",
+        "notes": "Examine the accusation and the business justification under the same evidentiary standard. Unknown status supports follow-up. It does not independently demonstrate obstruction or consent. Compare legitimate safeguards with the specific retention burden.",
+        "source": "[Midpoint activity](activities/S02.md). M2 §2.25 and M9 §§9.1–9.4, 9.11, 9.30. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md",
         "activity_phase": 4,
         "activity_minutes": 6
       },
       {
         "kind": "bullets",
-        "title": "Reasons for the Revised Decision",
+        "title": "A Revised Policy and Its Reasons",
         "bullets": [
-          "Keep the request roster and observation window explicit.",
-          "Report unresolved cases alongside completed outcomes.",
-          "A completion rate alone leaves the burden of delay unresolved."
+          "Report completed and unresolved requests separately.",
+          "Distinguish customer intent from continued billing.",
+          "Defend the feasible alternative and preserve a condition for revision."
         ],
-        "notes": "The denominator determines whose experience counts. Pending requests require follow-up or a clearly defined observation horizon. The report should separate operational completion from customers’ time, continued payments, and ability to leave.",
-        "source": "[Midpoint activity](activities/S02.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)",
+        "notes": "Under the hypothetical assumptions of a valid request and feasible secure exit, students may defend prompt cancellation with an optional offer. They must state why the principle is justified and answer the strongest objection. Assess each conclusion by its supporting premises and reasons.",
+        "source": "[Midpoint activity](activities/S02.md). M2 §2.25 and M9 §§9.1–9.4, 9.11, 9.30. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md",
         "activity_phase": 5,
         "activity_minutes": 4
       },
@@ -1080,14 +1083,14 @@
       },
       {
         "kind": "bullets",
-        "title": "Records and Corrections",
+        "title": "An Investigation That Can Change Its Conclusion",
         "bullets": [
-          "Keep source, calculation, claim, and decision records separate.",
-          "A correction identifies the earlier decision and the reason for change.",
-          "A checksum identifies bytes; the claim still needs support."
+          "Trace a retailer statement or lobbying position to its source.",
+          "Identify the customer burden and the responsibility being claimed.",
+          "Retain contrary evidence and assess a feasible alternative."
         ],
-        "notes": "The original program creates a fictional decision, rejects an overwrite through exclusive file creation, and retains a superseding decision. This demonstrates preservation within that function. Deployment permissions are needed to prevent other writers from bypassing it. An accepted decision is an institutional artifact whose existence does not establish the truth of its contents.",
-        "source": "M2, Section 2.36. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md; M9, Section 9.85, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md; original teaching example: ../03_Data_and_Code/Evidence_Governance/README.md"
+        "notes": "Students can begin a dialectical project before advanced estimation. A source register, a defensible interpretation, and an argument open to criticism are substantive progress. Later text, regression, and causal modules can refine claims when their assumptions and data fit the question. The initial suspicion remains a proposition to investigate.",
+        "source": "[Final project description](../04_Assignments/Final_Project/README.md). M9 §§9.3, 9.45. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
       },
       {
         "kind": "bullets",
@@ -1135,27 +1138,29 @@
       },
       {
         "kind": "bullets",
-        "title": "Measurement Discussion",
+        "title": "Defend a Customer Policy",
         "bullets": [
-          "Could recorded activity rise because low-activity users disappear?",
-          "Would deleting unmatched days change the target population?",
-          "What evidence would establish a mechanical failure?"
+          "Which inference survives assessment of the records?",
+          "Which principle survives the strongest objection?",
+          "What further inquiry or action do those reasons support?"
         ],
-        "notes": "Conditioning on observed users can raise activity among those remaining. An inner join changes the observed food-log population. A verified failure diagnosis requires information beyond online ordering availability.",
-        "source": "M2, Section 2.16, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md"
+        "notes": "Ask each group to distinguish uncertainty about an empirical premise from disagreement about a principle. A decision can narrow a claim, request evidence, redesign a process, or permit a practice under stated conditions. Preserve the reasons for revising it.",
+        "source": "M9 §§9.12, 9.30. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
       }
     ],
     "links": [
+      "[Marketing Dialectics: Claims, Respect, Roles, and Reasons](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md)",
       "[M2. Customer Data, Measurement, and Visualization](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)",
       "[Cancellation Records and Customer Evidence](../03_Data_and_Code/Ontology_and_Evidence/README.md)",
       "[Data Production and Access](../03_Data_and_Code/Data_Production/README.md)",
       "[Earnings Calls: Pricing Communication](../03_Data_and_Code/Earnings_Calls/README.md)",
-      "[Causal Information and Individual Harm](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)"
+      "[Causal Information and Individual Harm](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)",
+      "[Final Project: Dialectical Investigations](../04_Assignments/Final_Project/README.md)"
     ],
-    "practice": "Build roster-first summaries; assess missing text, zero-match calls, and selected denominators in the earnings-call case. Compare identical synthetic public releases with opposite population effects.",
-    "application": "Compare restaurant coverage and conference-call disclosure using explicitly observed populations.",
+    "practice": "Construct a cancellation argument from source records, a normative premise, a strong objection, and a feasible alternative.",
+    "application": "Apply Kantian respect, Confucian role responsibilities, and Scanlonian reasonable rejection to customer evidence, then frame an investigation using retailer calls or lobbying disclosures.",
     "activity": {
-      "title": "A Cancellation Rate with an Honest Denominator",
+      "title": "Cancellation, Evidence, and Reasons",
       "start_minute": 75,
       "end_minute": 100,
       "first_slide": 22,
@@ -1173,7 +1178,7 @@
           1,
           7
         ],
-        "focus": "Decision and conceptual comparison"
+        "focus": "Customer behavior, records, and the claim at issue"
       },
       {
         "minutes": [
@@ -1184,7 +1189,7 @@
           8,
           16
         ],
-        "focus": "Mechanism and evidence"
+        "focus": "Dialectical foundations, respect, roles, and reasonable rejection"
       },
       {
         "minutes": [
@@ -1195,7 +1200,7 @@
           17,
           21
         ],
-        "focus": "Interpretation and competing explanations"
+        "focus": "Cancellation evidence, source coverage, and responsibilities"
       },
       {
         "minutes": [
@@ -1206,7 +1211,7 @@
           22,
           26
         ],
-        "focus": "A Cancellation Rate with an Honest Denominator"
+        "focus": "Cancellation, Evidence, and Reasons"
       },
       {
         "minutes": [
@@ -1228,7 +1233,7 @@
           28,
           36
         ],
-        "focus": "Application and substantive consequences"
+        "focus": "Data artifacts, hidden states, and customer harm"
       },
       {
         "minutes": [
@@ -1239,7 +1244,7 @@
           37,
           45
         ],
-        "focus": "Justification, challenge, and decision"
+        "focus": "Project inquiry, strongest objections, and reasons for revision"
       }
     ]
   },
@@ -8087,7 +8092,7 @@
     "stem": "S14_Generative_AI_Consumer_Choice_and_Regulation",
     "module": "M8, M9",
     "objectives": [
-      "Connect an empirical claim to its factual and normative premises.",
+      "Apply the dialectical foundations from Sessions 1–2 to advanced cases in AI, public claims, and regulation.",
       "Apply Kantian and Scanlonian reasoning to individual burdens and feasible alternatives.",
       "Assess public reassurance, confidential evidence, and responsibility for correction.",
       "Distinguish moral justification from the elements and scope of a legal claim.",
@@ -8591,7 +8596,7 @@
       "[Optional Counterfactual Harm Exercise](../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md)"
     ],
     "practice": "Defend a recommendation using factual and normative premises, an affected person's strongest objection, and a feasible alternative. Extended numerical and philosophical cases are optional practice.",
-    "application": "Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy. Distinguish numerical convergence, a supported prediction, and reasons for acting under uncertainty. Use Nike’s channel reversal to examine whether a decision changes the conditions behind a forecast. Develop the cost of rigor through a definition, feasible comparison, and counterexample. Examine public analytics endorsements and the evidence required by a channel recommendation.",
+    "application": "Build on the dialectical foundations from Sessions 1–2. Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy. Distinguish numerical convergence, a supported prediction, and reasons for acting under uncertainty. Use Nike’s channel reversal to examine whether a decision changes the conditions behind a forecast. Develop the cost of rigor through a definition, feasible comparison, and counterexample. Examine public analytics endorsements and the evidence required by a channel recommendation. Assess the construct, heterogeneity, and target population behind an AI-acceptance meta-analysis. Individual burdens and reasons for action despite an exact average.",
     "activity": {
       "title": "A Scanlonian Assessment of an Article",
       "start_minute": 75,
@@ -8611,7 +8616,7 @@
           1,
           7
         ],
-        "focus": "Decision and conceptual comparison"
+        "focus": "Advanced application: subscription growth and AI workflow quality"
       },
       {
         "minutes": [

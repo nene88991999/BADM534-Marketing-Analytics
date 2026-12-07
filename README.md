@@ -8,6 +8,8 @@ The course provides lecture notes, 15 conceptual session decks of 45 slides each
 
 [Scanlonian Scrutiny](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) provides interactive article assessment on GitHub Pages. The [electricity lesson](08_Wiki/pilot/README.md) remains a local pilot, and the broader wiki remains pending. Reading recommendations and practice guides establish no assigned work.
 
+Marketing Dialectics begins in the first meeting and receives foundational coverage in the second. Later methods and project work draw on these standards for claims, objections, customer reasons, and revision.
+
 ## Start Here
 
 - **Students:** read the [Student and LLM Guide](LLM_GUIDE.md), then the [Course Map](COURSE_MAP.md).

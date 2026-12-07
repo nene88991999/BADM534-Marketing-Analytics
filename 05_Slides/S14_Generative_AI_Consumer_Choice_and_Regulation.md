@@ -8,7 +8,7 @@ Session 14. M8, M9. 170 minutes.
 
 ## Learning Objectives
 
-- Connect an empirical claim to its factual and normative premises.
+- Apply the dialectical foundations from Sessions 1–2 to advanced cases in AI, public claims, and regulation.
 - Apply Kantian and Scanlonian reasoning to individual burdens and feasible alternatives.
 - Assess public reassurance, confidential evidence, and responsibility for correction.
 - Distinguish moral justification from the elements and scope of a legal claim.
@@ -37,7 +37,7 @@ Session 14. M8, M9. 170 minutes.
 
 | Elapsed Minutes | Slides | Focus |
 | --- | --- | --- |
-| 0–20 | 1–7 | Decision and conceptual comparison |
+| 0–20 | 1–7 | Advanced application: subscription growth and AI workflow quality |
 | 20–55 | 8–16 | Mechanism and evidence |
 | 55–75 | 17–21 | Interpretation and competing explanations |
 | 75–100 | 22–26 | A Scanlonian Assessment of an Article |

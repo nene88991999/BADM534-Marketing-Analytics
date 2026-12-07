@@ -24,10 +24,12 @@ The midpoint activity allocates 3 minutes to the decision, 5 to evidence, 7 to g
 
 ## Sessions and Midpoint Activities
 
+Marketing Dialectics begins in Session 1 on January 20 and receives substantial foundational coverage in Session 2 on January 27. Students examine claims, factual and normative premises, customer agency, role responsibilities, and reasonable rejection before applying later analytical methods. Session 14 develops advanced applications to AI, public claims, and regulation.
+
 | Meeting | Date | Module | Conceptual Focus | Midpoint Activity |
 | --- | --- | --- | --- | --- |
-| 01 | 2027-01-20 | M1 | [Marketing Decisions and AI-Assisted Coding](S01_Marketing_Decisions_and_AI_Coding.md) | [A Revenue Total That Survives Review](activities/S01.md) |
-| 02 | 2027-01-27 | M2 | [Customer Data and Measurement](S02_Customer_Data_and_Measurement.md) | [A Cancellation Rate with an Honest Denominator](activities/S02.md) |
+| 01 | 2027-01-20 | M1, M9 | [Marketing Decisions, Dialectics, and AI-Assisted Coding](S01_Marketing_Decisions_and_AI_Coding.md) | [A Revenue Total That Survives Review](activities/S01.md) |
+| 02 | 2027-01-27 | M2, M9 | [Marketing Dialectics and Customer Evidence](S02_Customer_Data_and_Measurement.md) | [Cancellation, Evidence, and Reasons](activities/S02.md) |
 | 03 | 2027-02-03 | M2 | [Visualization and Data Quality](S03_Visualization_and_Data_Quality.md) | [A Nutrition Chart with a Defensible Comparison](activities/S03.md) |
 | 04 | 2027-02-10 | M3 | [Regression and Marketing Interpretation](S04_Regression_and_Marketing_Interpretation.md) | [Which Variables Belong in the Comparison?](activities/S04.md) |
 | 05 | 2027-02-17 | M4 | [Conjoint and Product Design](S05_Conjoint_and_Product_Design.md) | [A Launch That Customers Can Decline](activities/S05.md) |
@@ -44,17 +46,19 @@ The midpoint activity allocates 3 minutes to the decision, 5 to evidence, 7 to g
 
 ## Decisions and Comparisons
 
-### Session 01: Marketing Decisions and AI-Assisted Coding
+### Session 01: Marketing Decisions, Dialectics, and AI-Assisted Coding
 
-Specify a renewal decision, distinguish response from incremental value, and verify a customer table before accepting an AI-assisted recommendation.
+Introduce dialectical inquiry through a renewal decision. Distinguish evidence from the premises supporting a recommendation, examine customer reasons and authority, and verify an AI-assisted customer table. Compare response with incremental value after specifying the decision.
 
 [M1. Marketing Decisions, Data, and AI-Assisted Python](../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md) | [Synthetic Lecture Examples](../03_Data_and_Code/Lecture_Examples/README.md)
 
-### Session 02: Customer Data and Measurement
+### Session 02: Marketing Dialectics and Customer Evidence
 
-Define cancellation, eligibility, and observation windows. Trace how collection and release rules change the evidence available about customers.
+Develop Kantian respect, Confucian role responsibilities, and Scanlonian reasonable rejection through a cancellation case. Distinguish records, interpretation, and justification, then examine source coverage and data production. Use retailer calls and lobbying disclosures to frame a project inquiry.
 
 [M2. Customer Data, Measurement, and Visualization](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md) | [Cancellation Records and Customer Evidence](../03_Data_and_Code/Ontology_and_Evidence/README.md)
+
+For Sessions 1–2, use [M9 §§9.1–9.4](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#91-when-a-commercial-result-becomes-a-claim-about-customers) for claims and respect, [§9.11](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#911-confucian-perspectives-on-marketing-conduct) for role responsibilities, and [§9.30](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#930-what-a-company-ought-to-do) for reasonable rejection and feasible alternatives. M2 retains the extended examples on repeated totals, cohorts, retention, and record identity.
 
 ### Session 03: Visualization and Data Quality
 
@@ -124,7 +128,7 @@ Compare marginal returns under a shared budget and examine recommendation feedba
 
 ### Session 14: Generative AI, Consumer Choice, and Regulation
 
-Reconstruct factual and normative premises, compare individual burdens, and assess reasonable rejection. Apply the argument to public reassurance, pricing, and research access.
+Apply the dialectical foundations from Sessions 1–2 to public reassurance, pricing, research access, and regulation. Reconstruct difficult factual and normative premises, compare individual burdens, and assess reasonable rejection.
 
 [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md) | [M8. Current Topics and Integrated Marketing Decisions](../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md)
 

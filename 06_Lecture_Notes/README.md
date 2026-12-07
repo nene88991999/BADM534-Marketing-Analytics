@@ -12,6 +12,8 @@ The [relations and unity guide](../01_Resources/45_Data_Truth_and_Norms/07_Relat
 
 ## Modules and Syllabus Coverage
 
+Marketing Dialectics begins in Session 1 on January 20 and receives substantial foundational coverage in Session 2 on January 27. Students examine claims, factual and normative premises, customer agency, role responsibilities, and reasonable rejection before applying later analytical methods. Session 14 develops advanced applications to AI, public claims, and regulation. Module numbering identifies reference chapters rather than the order of first classroom use. The opening reading route is M9 §§9.1–9.4, §9.11, and §9.30 alongside M1 and the first M2 examples.
+
 | Module | Notes and Core Coverage | Cases and Figures |
 | --- | --- | --- |
 | M1 | [Marketing Decisions, Data, and AI-Assisted Python](modules/M01_Marketing_Analytics_and_Python.md): analytical questions, observation units, joins, Python objects and functions, reproducibility, verification | Renewal response versus incremental value; duplicate-key joins; order value; coupon-campaign specification |

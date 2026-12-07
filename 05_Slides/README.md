@@ -6,14 +6,14 @@ By Nathan Yang
 
 Fifteen decks provide 45 slides per 170-minute meeting, for 675 slides in total. Each session develops a managerial decision through conceptual explanations, editable TikZ figures, worked comparisons, and a 25-minute midpoint activity. Complete calculations and runnable Python remain in the linked notes and data folders.
 
-The [Spring 2027 syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) supplies confirmed logistics. Sessions 8 and 15 are evidence and presentation workshops; graded presentation requirements remain pending. There are no guest speakers.
+The [Spring 2027 syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) supplies confirmed logistics. Sessions 8 and 15 are evidence and presentation workshops; presentation weights appear in the syllabus, while detailed presentation specifications remain pending. There are no guest speakers.
 
 ## Session Decks
 
 | Session | Topic | PDF | Companion | LaTeX | Activity |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Marketing Decisions and AI-Assisted Coding | [Slides](S01_Marketing_Decisions_and_AI_Coding.pdf) | [Notes](S01_Marketing_Decisions_and_AI_Coding.md) | [Source](S01_Marketing_Decisions_and_AI_Coding.tex) | [Worksheet](activities/S01.md) |
-| 02 | Customer Data and Measurement | [Slides](S02_Customer_Data_and_Measurement.pdf) | [Notes](S02_Customer_Data_and_Measurement.md) | [Source](S02_Customer_Data_and_Measurement.tex) | [Worksheet](activities/S02.md) |
+| 01 | Marketing Decisions, Dialectics, and AI-Assisted Coding | [Slides](S01_Marketing_Decisions_and_AI_Coding.pdf) | [Notes](S01_Marketing_Decisions_and_AI_Coding.md) | [Source](S01_Marketing_Decisions_and_AI_Coding.tex) | [Worksheet](activities/S01.md) |
+| 02 | Marketing Dialectics and Customer Evidence | [Slides](S02_Customer_Data_and_Measurement.pdf) | [Notes](S02_Customer_Data_and_Measurement.md) | [Source](S02_Customer_Data_and_Measurement.tex) | [Worksheet](activities/S02.md) |
 | 03 | Visualization and Data Quality | [Slides](S03_Visualization_and_Data_Quality.pdf) | [Notes](S03_Visualization_and_Data_Quality.md) | [Source](S03_Visualization_and_Data_Quality.tex) | [Worksheet](activities/S03.md) |
 | 04 | Regression and Marketing Interpretation | [Slides](S04_Regression_and_Marketing_Interpretation.pdf) | [Notes](S04_Regression_and_Marketing_Interpretation.md) | [Source](S04_Regression_and_Marketing_Interpretation.tex) | [Worksheet](activities/S04.md) |
 | 05 | Conjoint and Product Design | [Slides](S05_Conjoint_and_Product_Design.pdf) | [Notes](S05_Conjoint_and_Product_Design.md) | [Source](S05_Conjoint_and_Product_Design.tex) | [Worksheet](activities/S05.md) |
@@ -29,6 +29,8 @@ The [Spring 2027 syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) suppl
 | 15 | Integrated Decisions and Final Presentations | [Slides](S15_Integrated_Decisions_and_Final_Presentations.pdf) | [Notes](S15_Integrated_Decisions_and_Final_Presentations.md) | [Source](S15_Integrated_Decisions_and_Final_Presentations.tex) | [Worksheet](activities/S15.md) |
 
 ## Class Discussion and Reproduction
+
+Marketing Dialectics begins in Session 1 on January 20 and receives substantial foundational coverage in Session 2 on January 27. Students examine claims, factual and normative premises, customer agency, role responsibilities, and reasonable rejection before applying later analytical methods. Session 14 develops advanced applications to AI, public claims, and regulation.
 
 Slides 22–26 support the midpoint activity at minutes 75–100. Students identify the decision, assess the supplied evidence, develop a comparison, consider the strongest objection, and defend or revise their conclusion. A ten-minute break follows. The [session plan](SESSION_PLAN.md) provides the complete meeting rhythm.
 
@@ -78,7 +80,7 @@ Session 14 connects public endorsements to Nike’s reassessment on slide 32 and
 
 ## Research Synthesis and Relational Claims
 
-Session 2 distinguishes a location match from ownership and responsibility. Session 14 connects the unity problem to the premises behind pooling research findings, using AI acceptance as a marketing example. [M9 §§9.60.4–9.60.6](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9604-relations-and-the-unity-problem) and the [reading guide](../01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md) provide the philosophical debate, statistical interpretation, and source scope.
+The M2 reference notes distinguish a location match from ownership and responsibility. Session 2 introduces the responsibility needed to assess a conflict of interest. Session 14 connects the unity problem to the premises behind pooling research findings, using AI acceptance as a marketing example. [M9 §§9.60.4–9.60.6](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9604-relations-and-the-unity-problem) and the [reading guide](../01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md) provide the philosophical debate, statistical interpretation, and source scope.
 
 ## AI Evaluation Procedures
 

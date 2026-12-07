@@ -8,6 +8,8 @@ Follow the course [writing guide](../WRITING_STYLE.md) in projected text, captio
 
 The released Spring 2027 plan has 15 meetings of 170 minutes. Each deck contains 40–50 slides; the current collection has 45 per meeting. Sessions 8 and 15 support evidence and presentation workshops. There are no guest speakers. The syllabus establishes grading weights and LLM access and course-context preparation expectations. Detailed presentation specifications, assessment deadlines and rubrics, and assessment-specific AI permissions remain pending.
 
+Introduce Marketing Dialectics in Session 1 and develop its foundations in Session 2. Session 14 applies those foundations to advanced cases. Keep M9 as its stable reference-module identifier.
+
 Use projected slides for concepts, mechanisms, comparisons, and interpretation. Link complete calculations and runnable Python in the notes and example folders. Every meeting needs a substantive midpoint discussion or activity. The current activities occupy slides 22–26 and minutes 75–100, followed by a ten-minute break. Preserve the 170-minute total and synchronize the source, worksheet, companion, and session plan when changing the sequence.
 
 Begin with the managerial decision, then the information, comparison, method, and consequence. Keep claims consistent across projected text, presenter notes, Markdown companions, code, and the full module notes. Define populations, denominators, units, horizons, and synthetic inputs. Keep consequential assumptions beside the result.

@@ -1,41 +1,43 @@
-# Customer Data and Measurement
+# Marketing Dialectics and Customer Evidence
 
 By Nathan Yang
 
-Session 02. M2. 170 minutes.
+Session 02. M2, M9. 170 minutes.
 
 [PDF](S02_Customer_Data_and_Measurement.pdf) | [LaTeX](S02_Customer_Data_and_Measurement.tex) | [Session Plan](SESSION_PLAN.md)
 
 ## Learning Objectives
 
-- Define populations, denominators, cutoffs, and administrative events.
-- Distinguish missing values, zeros, unmatched records, and changing coverage.
-- Trace recording and access rules from events to released claims.
-- Preserve corrections and assess reliability independently of reproducible arithmetic.
+- Distinguish a recorded outcome, a customer-benefit claim, and a justified action.
+- Apply Kantian respect, Confucian role responsibilities, and Scanlonian reasonable rejection to a customer practice.
+- Define populations, observation windows, missing states, and the limits of source evidence.
+- Defend and revise a cancellation policy through evidence, objections, and feasible alternatives.
 
 ## Related Materials
 
+- [Marketing Dialectics: Claims, Respect, Roles, and Reasons](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md)
 - [M2. Customer Data, Measurement, and Visualization](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
 - [Cancellation Records and Customer Evidence](../03_Data_and_Code/Ontology_and_Evidence/README.md)
 - [Data Production and Access](../03_Data_and_Code/Data_Production/README.md)
 - [Earnings Calls: Pricing Communication](../03_Data_and_Code/Earnings_Calls/README.md)
 - [Causal Information and Individual Harm](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)
+- [Final Project: Dialectical Investigations](../04_Assignments/Final_Project/README.md)
 
-[Midpoint activity: A Cancellation Rate with an Honest Denominator](activities/S02.md)
+[Midpoint activity: Cancellation, Evidence, and Reasons](activities/S02.md)
 
 ## Meeting Rhythm
 
 | Elapsed Minutes | Slides | Focus |
 | --- | --- | --- |
-| 0–20 | 1–7 | Decision and conceptual comparison |
-| 20–55 | 8–16 | Mechanism and evidence |
-| 55–75 | 17–21 | Interpretation and competing explanations |
-| 75–100 | 22–26 | A Cancellation Rate with an Honest Denominator |
+| 0–20 | 1–7 | Customer behavior, records, and the claim at issue |
+| 20–55 | 8–16 | Dialectical foundations, respect, roles, and reasonable rejection |
+| 55–75 | 17–21 | Cancellation evidence, source coverage, and responsibilities |
+| 75–100 | 22–26 | Cancellation, Evidence, and Reasons |
 | 100–110 | 27–27 | Break |
-| 110–140 | 28–36 | Application and substantive consequences |
-| 140–170 | 37–45 | Justification, challenge, and decision |
+| 110–140 | 28–36 | Data artifacts, hidden states, and customer harm |
+| 140–170 | 37–45 | Project inquiry, strongest objections, and reasons for revision |
 
-## Slide 1: Customer Data and Measurement
+## Slide 1: Marketing Dialectics and Customer Evidence
 
 Marketing Analytics. By Nathan Yang.
 
@@ -110,80 +112,85 @@ A missing record supports a zero only when the recording system covers the relev
 
 Source: Marketing Analytics Lecture Notes, corresponding module.
 
-## Slide 8: Repeated Totals
+## Slide 8: A Claim About Customer Benefit
 
-- An item row can contain a copied daily total.
-- Five copies of 1,132.79 sum to 5,663.95.
-- The item-calorie sum on that example day is 1,132.7852.
+- A hypothetical subscription manager calls continued payment evidence of satisfaction.
+- A customer may value the service or face difficulty leaving.
+- Examine the premise connecting the record to the customer’s judgment.
 
-The five-fold inflation follows from repeated measurement fields, not a nutritional mechanism. One daily value can be retained after checking agreement within the user-day. Small rounding differences do not justify ignoring larger discrepancies.
+This hypothetical interpretation problem leaves competing explanations open. Specify evidence about intention, terms, requests, and effective exit. Marketing dialectics asks what licenses the inference and what reasons justify the proposed action.
 
-Source: M1, Section 1.8, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
+Source: M9 §§9.1–9.5. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 9: Structural Errors and Review Flags
+## Slide 9: Evidence and Reasons for Action
 
-- A duplicate daily key violates a one-row-per-day contract.
-- Equal item descriptions can represent repeated servings.
-- An extreme value warrants review under a stated rule.
+A recommendation depends on factual premises and a defended principle.
 
-Timestamp and meal identifiers are absent from the selected equality fields in the mHealth assessment. Dropping all equal records would impose a particular event definition. Preserve source values and add explicit flags.
+**Figure description:** Factual and normative premises enter an application of a principle and an ought conclusion. A challenge returns to the premises for revision. The cancellation case is hypothetical.
 
-Source: M1, Section 1.8.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
+[Editable TikZ](../06_Lecture_Notes/figures/M09_argument_premises.tex)
 
-## Slide 10: Cohorts and Customer Age
+Under the hypothetical premises, a valid withdrawal and feasible secure exit support prompt cancellation when combined with a defended obligation to respect withdrawal. Evidence establishes neither the normative premise nor its application by itself. Invite a challenge to the factual claim of feasibility and to the proposed principle.
 
-- Group customers by a defined entry period.
-- Compare the same time since entry.
-- Mark later outcomes as unobserved when the horizon has not elapsed.
+Source: M9 §9.30.3. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-A recent cohort has no twelve-month outcome yet. Treating that cell as zero creates false attrition. The event defining entry must also remain stable across cohorts.
+## Slide 10: An Objection Can Change the Question
 
-Source: M2, Section 2.4, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
+Recommendation systems: compare claims about clicks with customers’ considered goals.
 
-## Slide 11: Retention Has a Triangular Support
+Competing conclusions can depend on the same unsupported premise.
 
-Synthetic cohort structure. Blank cells have no elapsed follow-up.
+**Figure description:** Two opposed claims share an assumption about observed behavior. Criticism of that assumption redirects inquiry toward the customer’s purposes and ability to choose.
 
-**Figure description:** Older cohorts have more observable follow-up periods. The upper-age cells for recent cohorts remain unobserved because those cohorts have not reached those ages.
+[Editable TikZ](../06_Lecture_Notes/figures/M09_shared_premise.tex)
 
-[Editable TikZ](../06_Lecture_Notes/figures/M02_cohort_triangle.tex)
+In this marketing analogy, both an enthusiastic and a hostile interpretation can assume that observed behavior fully represents a customer’s ends. Examine that shared premise before choosing a side. Kant’s transcendental dialectic concerns the limits of theoretical reason; a disputed business metric is not itself a transcendental antinomy.
 
-Calendar time, tenure, and acquisition cohort are different dimensions. A comparison at fixed tenure avoids giving newer customers shorter opportunities to remain active.
+Source: M9 §§9.2.2–9.3. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-Source: M2, Section 2.4, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
+## Slide 11: Respect for Persons
 
-## Slide 12: McBroken as a Measurement Case
+- State the practice’s circumstances, action, and purpose.
+- Examine what customers understand and whether they can refuse or revise a choice.
+- Justify treatment of customers as people with ends of their own.
 
-- The records describe ice-cream ordering availability.
-- A missing snapshot has an unknown status.
-- Restaurant coverage and status recognition can change over time.
+The humanity formulation concerns treating persons as ends and never merely as means (Kant, 1785, 4:429). Mutually useful exchange can respect both parties. Concealed terms or an obstructed refusal require a different assessment. The maxim should describe the actual practice accurately. Observed clicks do not supply a complete measure of autonomy.
 
-Order unavailability can reflect conditions besides a verified mechanical breakdown. A parser must distinguish known available, known unavailable, and unrecognized states. The source assessment and data dictionary define those categories.
+Source: M9 §9.4; Kant (1785), 4:421–429. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-Source: M2, Section 2.16, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
+## Slide 12: Roles, Trust, and Truthful Challenge
 
-## Slide 13: Coverage Changes the Percentage
+- What responsibilities follow from calling a team customer care?
+- Do its incentives support the service it promises?
+- Can an employee raise evidence that challenges a profitable practice?
 
-McBroken comparisons preserve the observed-store denominator.
+The course’s Confucian application examines role responsibilities, trustworthiness, and truthful challenge through Analects 2.22, 13.3, 13.23, and 14.22. It asks whether names, incentives, and conduct support a relationship worthy of trust. Explain why a proposed role responsibility is justified and how those affected can question it. These arguments have a different foundation from Kantian autonomy.
 
-**Figure description:** The figure separates changing national coverage from comparisons on common observed support. Missing dates and unrecognized statuses do not become observed availability.
+Source: M9 §9.11. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-[Editable TikZ](../06_Lecture_Notes/figures/M02_mcbroken_coverage.tex)
+## Slide 13: Reasons for Rejecting a Principle
 
-A change in the set of included restaurants can change the national share without a within-restaurant change. Common-support comparisons answer a narrower population question.
+Subscription cancellation: compare mandatory retention talks with optional offers after a valid exit request (Scanlon, 1998).
 
-Source: M2, Section 2.16.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
+Compare affected positions and feasible alternatives; answer the strongest objection.
 
-## Slide 14: Identity Across Files
+**Figure description:** Two columns compare mandatory retention with prompt secure exit. Each considers customer reasons alongside security and service interests. A surviving objection leads to revision of the alternative.
 
-- A restaurant address is a candidate key that requires checks.
-- Standardizing spelling can repair formatting differences.
-- Overaggressive matching can merge separate locations.
-- A location match leaves ownership and responsibility to be established.
+[Editable TikZ](../06_Lecture_Notes/figures/M09_reasonable_rejection.tex)
 
-Track duplicates before and after normalization. Location identity and status measurement are separate tasks. A unique normalized string does not alone prove a unique physical establishment. Define the relation claimed alongside the matching rule. An exact address match does not identify a legal owner or operator without additional evidence (M2 §2.33.3).
+Reasonable rejection is a judgment about reasons under principles of general regulation (Scanlon, 1998). It is not a vote or an automatic veto. In this hypothetical case, optional offers preserve persuasion without imposing it as a condition of exit. The comparison assumes necessary protections can be supplied at reasonable cost. A surviving objection requires revising the alternative or the conclusion.
 
-Source: M2 §§2.16.2 and 2.33.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
+Source: M9 §§9.30–9.32; selected readings on reasons and stakeholder obligations. ../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md
+
+## Slide 14: A Serious Reply and a Feasible Alternative
+
+- Consider fraud prevention, account continuity, and service costs.
+- Compare mandatory persuasion with secure exit and an optional offer.
+- Revise the judgment if a consequential premise fails.
+
+Reasonable rejection requires comparing reasons under feasible principles (Scanlon, 1998). A customer’s objection deserves an argument, and a security justification needs evidence connecting the burden to protection. Preserve the strongest relevant interests on both sides. Neither an aggregate profit total nor an unsupported accusation settles the judgment.
+
+Source: M9 §§9.30–9.32. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
 ## Slide 15: Cancellation Evidence and the Review Queue
 
@@ -236,15 +243,15 @@ Start with the call table and aggregate match occurrences before joining. The co
 
 Source: M2, Section 2.19, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 19: AI Review of a Parser
+## Slide 19: A Conflict Needs a Responsibility
 
-- Supply the allowed statuses and a tiny labeled example.
-- Require an explicit unknown category for new statuses.
-- Compare parsed totals with an independently calculated source total.
+- Identify the duty or public commitment at issue.
+- Connect a commercial interest to the judgment it could distort.
+- Examine the strongest reply and the evidence needed to decide.
 
-A program that treats every unrecognized status as available can create artificial improvements. A counterexample containing a new status tests this failure directly.
+A project using retailer calls or public lobbying disclosures can trace a documented position to a commercial interest and an alleged responsibility. Opposed interests alone do not establish a conflict of interest. Public spending and language counts do not establish customer harm or improper influence. A source-based argument identifies the responsibility and assesses the mechanism threatening it. The project guide supplies research routes and source distinctions.
 
-Source: M2, Section 2.16.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
+Source: M9 §9.45; [Final project description](../04_Assignments/Final_Project/README.md).
 
 ## Slide 20: A Data Dictionary for Decisions
 
@@ -266,55 +273,55 @@ Combining datasets can change what can be inferred even when each file omits nam
 
 Source: ETHICS_AND_REGULATION.md, M2.
 
-## Slide 22: A Cancellation Rate with an Honest Denominator
+## Slide 22: Cancellation, Evidence, and Reasons
 
-- A subscription manager wants to report successful cancellation. The file contains requests, completed actions, pending requests, and accounts whose observation window is incomplete.
-- Which accounts belong in the cancellation-rate denominator, and which outcomes remain unknown?
-- Discuss in a small group and give one reason for your initial judgment.
+- A hypothetical manager treats continued payment after an exit request as customer satisfaction.
+- Use the synthetic cancellation records to assess that inference.
+- Defend a policy for verified requests and unresolved cases.
 
-A subscription manager wants to report successful cancellation. The file contains requests, completed actions, pending requests, and accounts whose observation window is incomplete.
+The source example has four subscriptions and two valid requests. One request has an accepted cancellation and one needs review at the January 31 cutoff. The manager’s satisfaction claim is a hypothetical claim for discussion. The records alone do not establish why any customer remains subscribed.
 
-Source: [Midpoint activity](activities/S02.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+Source: [Midpoint activity](activities/S02.md). M2 §2.25 and M9 §§9.1–9.4, 9.11, 9.30. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 23: Evidence for the Comparison
+## Slide 23: Evidence and Proposed Principles
 
-- A request date differs from a completed cancellation date.
-- Pending status is observed uncertainty.
-- An incomplete window supplies no completed outcome.
+- Distinguish a request, a completed action, and an unknown state.
+- For policy comparison, assume a valid request and feasible secure exit.
+- Compare required persuasion with an optional retention offer.
 
-Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct.
+Separate the synthetic source records from the stipulated conditions of the policy comparison. Feasible secure exit is an assumption for the ethical argument. Evidence about its cost or security could require revising that premise.
 
-Source: [Midpoint activity](activities/S02.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+Source: [Midpoint activity](activities/S02.md). M2 §2.25 and M9 §§9.1–9.4, 9.11, 9.30. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
 ## Slide 24: A Defensible Group Response
 
-- Define the event and eligible starting population.
-- Specify how pending and incomplete cases enter the report.
-- Write a claim supported by the proposed rate.
+- State a claim the records support and its population.
+- Defend a principle using customer and provider reasons.
+- Recommend an action and identify its strongest objection.
 
-Develop one connected response: the decision, its supporting comparison, and the consequence of the chosen assumption. A diagram can expose the link that needs evidence.
+Use the request roster to explain whose experience enters the rate. State a normative premise openly. A Kantian, Confucian, or Scanlonian argument should explain its particular philosophical grounds and how they support the recommendation.
 
-Source: [Midpoint activity](activities/S02.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+Source: [Midpoint activity](activities/S02.md). M2 §2.25 and M9 §§9.1–9.4, 9.11, 9.30. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
 ## Slide 25: The Strongest Challenge
 
-- What happens if pending requests are dropped?
-- Could processing delays differ by customer group?
-- Which additional record would resolve the ambiguity?
+- Could missing confirmation reflect a recording problem?
+- Which security need would justify the proposed burden?
+- What evidence or reason would change your recommendation?
 
-Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+Examine the accusation and the business justification under the same evidentiary standard. Unknown status supports follow-up. It does not independently demonstrate obstruction or consent. Compare legitimate safeguards with the specific retention burden.
 
-Source: [Midpoint activity](activities/S02.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+Source: [Midpoint activity](activities/S02.md). M2 §2.25 and M9 §§9.1–9.4, 9.11, 9.30. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 26: Reasons for the Revised Decision
+## Slide 26: A Revised Policy and Its Reasons
 
-- Keep the request roster and observation window explicit.
-- Report unresolved cases alongside completed outcomes.
-- A completion rate alone leaves the burden of delay unresolved.
+- Report completed and unresolved requests separately.
+- Distinguish customer intent from continued billing.
+- Defend the feasible alternative and preserve a condition for revision.
 
-The denominator determines whose experience counts. Pending requests require follow-up or a clearly defined observation horizon. The report should separate operational completion from customers’ time, continued payments, and ability to leave.
+Under the hypothetical assumptions of a valid request and feasible secure exit, students may defend prompt cancellation with an optional offer. They must state why the principle is justified and answer the strongest objection. Assess each conclusion by its supporting premises and reasons.
 
-Source: [Midpoint activity](activities/S02.md). [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+Source: [Midpoint activity](activities/S02.md). M2 §2.25 and M9 §§9.1–9.4, 9.11, 9.30. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
 ## Slide 27: Access to the Record
 
@@ -472,15 +479,15 @@ The candidate rule requires all four Cambria minus Calibri offsets to be between
 
 Source: M2 §2.35; M9 §9.84. ../03_Data_and_Code/Research_Integrity/README.md
 
-## Slide 40: Records and Corrections
+## Slide 40: An Investigation That Can Change Its Conclusion
 
-- Keep source, calculation, claim, and decision records separate.
-- A correction identifies the earlier decision and the reason for change.
-- A checksum identifies bytes; the claim still needs support.
+- Trace a retailer statement or lobbying position to its source.
+- Identify the customer burden and the responsibility being claimed.
+- Retain contrary evidence and assess a feasible alternative.
 
-The original program creates a fictional decision, rejects an overwrite through exclusive file creation, and retains a superseding decision. This demonstrates preservation within that function. Deployment permissions are needed to prevent other writers from bypassing it. An accepted decision is an institutional artifact whose existence does not establish the truth of its contents.
+Students can begin a dialectical project before advanced estimation. A source register, a defensible interpretation, and an argument open to criticism are substantive progress. Later text, regression, and causal modules can refine claims when their assumptions and data fit the question. The initial suspicion remains a proposition to investigate.
 
-Source: M2, Section 2.36. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md; M9, Section 9.85, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md; original teaching example: ../03_Data_and_Code/Evidence_Governance/README.md
+Source: [Final project description](../04_Assignments/Final_Project/README.md). M9 §§9.3, 9.45. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
 ## Slide 41: The Event and the Recording Date
 
@@ -522,12 +529,12 @@ Combining unresolved cases with successes mechanically improves a completion rat
 
 Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
 
-## Slide 45: Measurement Discussion
+## Slide 45: Defend a Customer Policy
 
-- Could recorded activity rise because low-activity users disappear?
-- Would deleting unmatched days change the target population?
-- What evidence would establish a mechanical failure?
+- Which inference survives assessment of the records?
+- Which principle survives the strongest objection?
+- What further inquiry or action do those reasons support?
 
-Conditioning on observed users can raise activity among those remaining. An inner join changes the observed food-log population. A verified failure diagnosis requires information beyond online ordering availability.
+Ask each group to distinguish uncertainty about an empirical premise from disagreement about a principle. A decision can narrow a claim, request evidence, redesign a process, or permit a practice under stated conditions. Preserve the reasons for revising it.
 
-Source: M2, Section 2.16, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
+Source: M9 §§9.12, 9.30. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md

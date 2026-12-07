@@ -16,7 +16,7 @@
 
 Marketing decisions require evidence about customer preferences, behavior, and responses to a firm's actions. The course applies measurement, visualization, regression, conjoint analysis, segmentation, lifetime value, text and network analysis, experiments, causal inference, prediction, and recommendation to product design, acquisition, retention, pricing, and budgets.
 
-Students use AI-assisted Python to specify questions, verify calculations, and interpret results. Marketing Dialectics applies Kantian, Confucian, and Scanlonian reasoning to agency, conflicts of interest, and regulation. Cases include subscription-fee salience, household electricity costs, pricing, and online engagement. Disciplinary history, the phenomena–noumena distinction, and Chicago price theory connect measurement to persons, obligations, and market justification. Students examine the authority of causal methods, interpretive inquiry, and the unequal costs of uncertainty, distinguishing grounds for investigation from proof of causation.
+Students use AI-assisted Python to specify questions, verify calculations, and interpret results. Marketing Dialectics begins in the first two meetings, developing Kantian, Confucian, and Scanlonian reasoning about agency, interests, and regulation. Cases include subscription-fee salience, household electricity costs, pricing, and online engagement. Disciplinary history, the phenomena–noumena distinction, and Chicago price theory connect measurement to persons, obligations, and market justification. Students examine the authority of causal methods, interpretive inquiry, and the unequal costs of uncertainty, distinguishing grounds for investigation from proof of causation.
 
 ## Learning Objectives
 
@@ -87,8 +87,8 @@ All meetings are on Wednesdays, 15:30-18:20, in Wohlers Hall, Room 243.
 
 | Meeting | Date | Topics |
 | --- | --- | --- |
-| 1 | January 20 | M1: Marketing decisions, measurement traditions, and AI-assisted Python |
-| 2 | January 27 | M2: Data production, missingness, cancellation evidence, and earnings-call coverage |
+| 1 | January 20 | M1, M9: Marketing decisions, dialectical inquiry, and AI-assisted Python |
+| 2 | January 27 | M2, M9: Marketing Dialectics foundations, customer evidence, and cancellation practices |
 | 3 | February 3 | M2: Visualization, geographic usage, and nutrition-informed assessment |
 | 4 | February 10 | M3: Regression, causal controls, geographic associations, and interpretation |
 | 5 | February 17 | M4: Conjoint, heterogeneous demand, concept screening, and research budgets |
@@ -101,7 +101,7 @@ All meetings are on Wednesdays, 15:30-18:20, in Wohlers Hall, Room 243.
 | 11 | April 7 | M7: Prediction, representation quality, training mixtures, and service outcomes |
 | 12 | April 14 | M7: Recommendation systems and customer goals |
 | 13 | April 21 | M8: Adaptive recommendations and marketing budgets |
-| 14 | April 28 | M8, M9: Generative AI, Marketing Dialectics, evidentiary standards, and regulation |
+| 14 | April 28 | M8, M9: Advanced dialectical applications, generative AI, public claims, and regulation |
 | 15 | May 5 | M1-M8: Integrated decisions and final discussion/presentations |
 
 ## Holidays and Breaks

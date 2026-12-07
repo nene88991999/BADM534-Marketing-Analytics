@@ -26,6 +26,8 @@ Update the meeting fields and release pointers in [course.json](../course.json),
 
 ## Topic and Case Selection
 
+Marketing Dialectics begins in Session 1 on January 20 and receives substantial foundational coverage in Session 2 on January 27. Students examine claims, factual and normative premises, customer agency, role responsibilities, and reasonable rejection before applying later analytical methods. Session 14 develops advanced applications to AI, public claims, and regulation.
+
 The [teaching plan](TEACHING_PLAN.md) allocates cases within the confirmed meetings. The [course map](../COURSE_MAP.md) links all worked examples, readings, and optional practice, including subscription-fee salience, household electricity costs, pricing, and AI-assisted analysis.
 
 The syllabus also identifies critical examination of methodological authority as a learning objective. The [causal-methods exercise](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) connects this objective to source-based argument and reasonable disagreement.

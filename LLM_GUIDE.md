@@ -12,6 +12,8 @@ The public repository supplies the common source basis for everyone's course con
 
 If the assistant cannot open GitHub or accept the complete portable context, download and supply the current syllabus, course.json, COURSE_MAP.md, this guide, and the relevant module or assignment files. The portable context contains navigation and annotations; linked readings and complete lecture notes may need to be supplied separately. Ask the assistant to flag anything it did not read. Choose an approved service before uploading nonpublic materials. Each assessment's instructions govern AI use in submitted work.
 
+Marketing Dialectics belongs in the initial course summary. Sessions 1–2 introduce M9 §§9.1–9.4, §9.11, and §9.30 alongside M1 and M2; Session 14 develops advanced applications. Preserve this teaching order when planning study or project work.
+
 ### Build a Shared Course Context
 
 > Use the public Marketing Analytics repository at https://github.com/nene88991999/BADM534-Marketing-Analytics. Read the current syllabus, course.json, COURSE_MAP.md, AGENTS.md, and LLM_GUIDE.md; use llms.txt and llms-full.txt to locate relevant materials. Distill the course into a reusable context summary covering its objectives, module map, core definitions, evidence and ethical-reasoning standards, grading breakdown, project expectations, and unresolved policies. Cite file paths and headings. State the revision or retrieval date and list unread or omitted files. Distinguish requirements from optional activities. Before each new task, identify the additional source files needed and ask me to provide any you cannot access. Preserve this summary for reuse with those sources in later conversations.

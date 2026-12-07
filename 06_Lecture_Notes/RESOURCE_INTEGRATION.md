@@ -130,7 +130,7 @@ The [Queen and Zou snapshot and six related papers](../01_Resources/14_LLM_Evide
 
 ## Marketing Dialectics
 
-M9 links Kantian dialectic and ethics with institutional scrutiny of private interests (Hume, 1741; Smith, 1776) and Confucian accounts of righteousness, trust, roles, and cultivation. The [41-entry library](../01_Resources/15_Marketing_Dialectics/README.md) separates original texts, adaptations, scholarly interpretation, research, and institutional cases. The new [renewal example](../03_Data_and_Code/Marketing_Dialectics/README.md) has complete source in §9.5; six diagrams clarify claims, premises, denominators, goals, scope, and burdens of justification. Session 14 and the syllabus include the chapter within existing meeting time.
+M9 links Kantian dialectic and ethics with institutional scrutiny of private interests (Hume, 1741; Smith, 1776) and Confucian accounts of righteousness, trust, roles, and cultivation. The [41-entry library](../01_Resources/15_Marketing_Dialectics/README.md) separates original texts, adaptations, scholarly interpretation, research, and institutional cases. The new [renewal example](../03_Data_and_Code/Marketing_Dialectics/README.md) has complete source in §9.5; six diagrams clarify claims, premises, denominators, goals, scope, and burdens of justification. Sessions 1–2 introduce the chapter’s foundations through claims, customer evidence, and reasons for action. Session 14 develops advanced applications within existing meeting time.
 
 ## AI Experimentation, Pricing, and Ethical Judgment
 

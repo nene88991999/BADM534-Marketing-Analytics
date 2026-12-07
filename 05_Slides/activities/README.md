@@ -5,7 +5,7 @@ Each 25-minute activity begins at minute 75 of its 170-minute session. The five 
 | Session | Activity |
 | --- | --- |
 | 01 | [A Revenue Total That Survives Review](S01.md) |
-| 02 | [A Cancellation Rate with an Honest Denominator](S02.md) |
+| 02 | [Cancellation, Evidence, and Reasons](S02.md) |
 | 03 | [A Nutrition Chart with a Defensible Comparison](S03.md) |
 | 04 | [Which Variables Belong in the Comparison?](S04.md) |
 | 05 | [A Launch That Customers Can Decline](S05.md) |

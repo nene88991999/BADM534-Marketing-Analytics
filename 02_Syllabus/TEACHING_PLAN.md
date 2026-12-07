@@ -18,17 +18,20 @@ Students should also be able to distinguish firm outcomes from customer value, i
 
 ## Topic Sequence
 
+Marketing Dialectics begins in Session 1 on January 20 and receives substantial foundational coverage in Session 2 on January 27. Students examine claims, factual and normative premises, customer agency, role responsibilities, and reasonable rejection before applying later analytical methods. Session 14 develops advanced applications to AI, public claims, and regulation.
+
 | Meetings | Module | Topics |
 | --- | --- | --- |
-| 1 | M1 | Marketing questions, Python, data contracts, and AI-assisted coding |
-| 2–3 | M2 | Customer measurement, cleaning, nutrition-informed restrictions, visualization, and coverage |
+| 1 | M1, M9 | Marketing questions, dialectical inquiry, customer reasons, and AI-assisted coding |
+| 2 | M2, M9 | Dialectical foundations, customer evidence, respect, role responsibilities, and reasonable rejection |
+| 3 | M2 | Data quality, nutrition-informed restrictions, visualization, and coverage |
 | 4 | M3 | Regression, interactions, interpretation, uncertainty, and claim support |
 | 5–6 | M4 | Conjoint, product design, concept screening, segmentation, lifetime value, and customer choice |
 | 7 | M5 | Text, sentiment, social media, networks, and review provenance |
 | 8 | M1–M5 | Project-evidence and midterm presentation meeting |
 | 9–10 | M6 | Experiments, causal comparisons, policy evaluation, and customer outcomes |
 | 11–12 | M7 | Prediction, validation, targeting, recommendation, and access |
-| 13–14 | M8, M9 | Adaptive systems, marketing budgets, generative AI, Marketing Dialectics, retention, and regulation |
+| 13–14 | M8, M9 | Adaptive systems, marketing budgets, generative AI, advanced dialectical applications, retention, and regulation |
 | 15 | M1–M8 | Integrated-decision and final presentation meeting |
 
 ## Cases and Applied Work
@@ -51,7 +54,7 @@ Sessions 5 and 14 connect willingness to pay, rational addiction, compensation, 
 
 ## Ethics and Material Selection
 
-Ethics recurs within the methods. The [integration guide](../06_Lecture_Notes/ETHICS_AND_REGULATION.md) connects representation, claims, pricing, experimentation, and regulation. Session 14 develops factual and normative premises, individual burdens, feasible alternatives, and reasons for rejection. Its midpoint activity applies the [local Scanlonian scrutiny app](../08_Wiki/scanlon/README.md) to an article; the later discussion connects the assessment to public claims, confidential evidence, and responsibility for correction.
+Ethics recurs within the methods. The [integration guide](../06_Lecture_Notes/ETHICS_AND_REGULATION.md) connects representation, claims, pricing, experimentation, and regulation. Sessions 1–2 establish factual and normative premises, individual burdens, feasible alternatives, and reasons for rejection. Session 14 applies them to advanced cases. Its midpoint activity applies the [local Scanlonian scrutiny app](../08_Wiki/scanlon/README.md) to an article; the later discussion connects the assessment to public claims, confidential evidence, and responsibility for correction.
 
 Update [session sources](../05_Slides/source/sessions.json), notes, and planning documents together when coverage changes. Legal propositions require primary sources, jurisdiction, coverage, status, and effective dates. Reading recommendations and optional labs establish no grading or AI-use rule.
 

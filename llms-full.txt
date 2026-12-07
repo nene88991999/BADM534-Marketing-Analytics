@@ -22,7 +22,7 @@ Generated from course.json and the source files identified below. This file cont
       15
     ],
     "presentation_meetings_status": "midterm and final presentations graded; detailed presentation specifications pending",
-    "ethics_and_regulation": "integrated across M1\u2013M8, with M9 Marketing Dialectics developed throughout Session 14 and recurring cases"
+    "ethics_and_regulation": "M9 Marketing Dialectics introduced in Session 1 and developed in Session 2; integrated throughout M1\u2013M8, with advanced applications in Session 14"
   },
   "current_syllabus": "02_Syllabus/Marketing_Analytics_Syllabus.md",
   "current_schedule": "05_Slides/SESSION_PLAN.md",
@@ -824,7 +824,7 @@ Generated from course.json and the source files identified below. This file cont
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
   "lectures": {
     "status": "available",
-    "updated_on": "2026-12-05",
+    "updated_on": "2026-12-06",
     "index": "05_Slides/README.md",
     "combined_pdf": "05_Slides/Marketing_Analytics_Lectures.pdf",
     "session_plan": "05_Slides/SESSION_PLAN.md",
@@ -837,7 +837,7 @@ Generated from course.json and the source files identified below. This file cont
     "art_direction": "05_Slides/ART_DIRECTION.md",
     "artwork_provenance": "05_Slides/assets/PROVENANCE.md",
     "calendar_status": "available; Spring 2027 dates verified against the official academic calendar and course listing",
-    "presentation_requirements_status": "not released",
+    "presentation_requirements_status": "weights released; detailed presentation specifications pending",
     "slides_per_meeting": 45,
     "midpoint_activity_minutes": 25,
     "midpoint_activity_start_minute": 75,
@@ -872,8 +872,8 @@ Generated from course.json and the source files identified below. This file cont
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "2026-12-05-causal-description-and-individual-harm",
-    "context_subtitles": 67,
+    "revision": "2026-12-06-early-marketing-dialectics",
+    "context_subtitles": 70,
     "artwork_review": "05_Slides/assets/aesthetic_review.json",
     "artwork_reviewed_on": "2026-12-03"
   },
@@ -2593,6 +2593,18 @@ Generated from course.json and the source files identified below. This file cont
     "path": "04_Assignments/Final_Project/README.md",
     "updated_on": "2026-12-06",
     "status": "description and suggested topics available; deadlines, detailed rubrics, collaboration, submission specifications, and assessment-specific AI permissions pending"
+  },
+  "early_dialectics": {
+    "introductory_session": 1,
+    "foundation_session": 2,
+    "advanced_application_session": 14,
+    "module": "M9",
+    "reading_sections": [
+      "9.1\u20139.4",
+      "9.11",
+      "9.30"
+    ],
+    "reading_path": "06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
   }
 }
 ```
@@ -2610,6 +2622,8 @@ Marketing decisions, AI-assisted coding, and philosophical reasoning about evide
 The course provides lecture notes, 15 conceptual session decks of 45 slides each, and a midpoint activity for every meeting. The [Spring 2027 syllabus](02_Syllabus/Marketing_Analytics_Syllabus.md) and dated meeting plan are available. The syllabus includes the grading breakdown, LLM access expectations, and the final project description. Detailed assessment instructions and remaining policies will be announced separately.
 
 [Scanlonian Scrutiny](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) provides interactive article assessment on GitHub Pages. The [electricity lesson](08_Wiki/pilot/README.md) remains a local pilot, and the broader wiki remains pending. Reading recommendations and practice guides establish no assigned work.
+
+Marketing Dialectics begins in the first meeting and receives foundational coverage in the second. Later methods and project work draw on these standards for claims, objections, customer reasons, and revision.
 
 ## Start Here
 
@@ -2775,6 +2789,8 @@ Help students understand and apply marketing analytics, including AI-assisted co
 
 The syllabus and Spring 2027 meeting calendar provide confirmed logistics, dates, course coverage, grading weights, LLM access and course-context preparation expectations, and the final project description. Detailed assignment briefs and rubrics, deadlines, attendance scoring, late-work rules, and assessment-specific AI permissions remain pending. Read `course.json` for the current release pointers; null means absent. Proposed activities in resource guides are planning suggestions.
 
+Teach Marketing Dialectics from Session 1, with substantial foundations in Session 2 and advanced applications in Session 14. Keep M9 as its stable reference-module identifier.
+
 Plan the syllabus and schedule with no guest speakers. Allocate topic coverage to instructor-led sessions and course activities; do not carry forward guest-speaker slots from the predecessor's syllabus.
 
 ## Read in This Order
@@ -2874,6 +2890,10 @@ Marketing Analytics connects a managerial decision to evidence, implementation, 
 | M9 | Which practices ought a firm to pursue? | Kantian critique, reasonable rejection, stakeholder reasons, data artifacts, and research responsibility | [Marketing Dialectics](01_Resources/15_Marketing_Dialectics/README.md) | Defend premises, test counterexamples, and compare feasible principles. |
 
 ## Notes and Learning Workflow
+
+Marketing Dialectics begins in Session 1 on January 20 and receives substantial foundational coverage in Session 2 on January 27. Students examine claims, factual and normative premises, customer agency, role responsibilities, and reasonable rejection before applying later analytical methods. Session 14 develops advanced applications to AI, public claims, and regulation. Module identifiers organize the reference notes; M9 is part of the opening teaching sequence.
+
+Begin with [M9 §§9.1–9.4](06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#91-when-a-commercial-result-becomes-a-claim-about-customers), [§9.11](06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#911-confucian-perspectives-on-marketing-conduct), and [§9.30](06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#930-what-a-company-ought-to-do) alongside M1 and the opening M2 material. These sections support the first two sessions’ argument and cancellation activities.
 
 Read the [Preface](06_Lecture_Notes/Preface.md), then the relevant [module notes](06_Lecture_Notes/README.md). The two PDF volumes include linked contents, editable TikZ figures, complete Python, and an alphabetized [glossary](06_Lecture_Notes/Glossary.md).
 
@@ -3022,6 +3042,8 @@ The public repository supplies the common source basis for everyone's course con
 
 If the assistant cannot open GitHub or accept the complete portable context, download and supply the current syllabus, course.json, COURSE_MAP.md, this guide, and the relevant module or assignment files. The portable context contains navigation and annotations; linked readings and complete lecture notes may need to be supplied separately. Ask the assistant to flag anything it did not read. Choose an approved service before uploading nonpublic materials. Each assessment's instructions govern AI use in submitted work.
 
+Marketing Dialectics belongs in the initial course summary. Sessions 1–2 introduce M9 §§9.1–9.4, §9.11, and §9.30 alongside M1 and M2; Session 14 develops advanced applications. Preserve this teaching order when planning study or project work.
+
 ### Build a Shared Course Context
 
 > Use the public Marketing Analytics repository at https://github.com/nene88991999/BADM534-Marketing-Analytics. Read the current syllabus, course.json, COURSE_MAP.md, AGENTS.md, and LLM_GUIDE.md; use llms.txt and llms-full.txt to locate relevant materials. Distill the course into a reusable context summary covering its objectives, module map, core definitions, evidence and ethical-reasoning standards, grading breakdown, project expectations, and unresolved policies. Cite file paths and headings. State the revision or retrieval date and list unread or omitted files. Distinguish requirements from optional activities. Before each new task, identify the additional source files needed and ask me to provide any you cannot access. Preserve this summary for reuse with those sources in later conversations.
@@ -3134,6 +3156,8 @@ Update the meeting fields and release pointers in [course.json](../course.json),
 
 ## Topic and Case Selection
 
+Marketing Dialectics begins in Session 1 on January 20 and receives substantial foundational coverage in Session 2 on January 27. Students examine claims, factual and normative premises, customer agency, role responsibilities, and reasonable rejection before applying later analytical methods. Session 14 develops advanced applications to AI, public claims, and regulation.
+
 The [teaching plan](TEACHING_PLAN.md) allocates cases within the confirmed meetings. The [course map](../COURSE_MAP.md) links all worked examples, readings, and optional practice, including subscription-fee salience, household electricity costs, pricing, and AI-assisted analysis.
 
 The syllabus also identifies critical examination of methodological authority as a learning objective. The [causal-methods exercise](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) connects this objective to source-based argument and reasonable disagreement.
@@ -3185,6 +3209,8 @@ These project components total 135 of the course's 200 points. The midterm deliv
 The final report should connect the question and source evidence to the methods, findings, uncertainty, and recommendation. Include readable figures or tables, source references, and reproducible code or a documented qualitative coding procedure. Explain the strongest objection to the recommendation and what evidence or reasoning would change it. Distinguish factual findings, assumptions, and the normative premises supporting a judgment about what should be done.
 
 ## Dialectical Inquiry
+
+Sessions 1–2 introduce the reasoning used in these projects. Begin with M9 §§9.1–9.4, §9.11, and §9.30, then develop a source register and an initial argument as the project takes shape. Later methods can refine the empirical claims.
 
 Begin with a disputed practice and reconstruct the strongest justification offered for it. Identify the factual and normative premises, the people who bear its burdens, and a feasible alternative. Develop the strongest objection, then assess a serious reply. Revise the claim where the evidence or reasoning requires it. A disagreement can remain unresolved when a consequential premise is unsettled.
 
@@ -3504,6 +3530,8 @@ The [45-slide session decks](../05_Slides/README.md) develop the conceptual comp
 The [relations and unity guide](../01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md) supports M2 §2.33.3, M6 §6.43, and M9 §§9.60.4–9.60.6. The comparison of marketing meta-analyses examines the construct, dependence, heterogeneity, and decision target behind a pooled result.
 
 ## Modules and Syllabus Coverage
+
+Marketing Dialectics begins in Session 1 on January 20 and receives substantial foundational coverage in Session 2 on January 27. Students examine claims, factual and normative premises, customer agency, role responsibilities, and reasonable rejection before applying later analytical methods. Session 14 develops advanced applications to AI, public claims, and regulation. Module numbering identifies reference chapters rather than the order of first classroom use. The opening reading route is M9 §§9.1–9.4, §9.11, and §9.30 alongside M1 and the first M2 examples.
 
 | Module | Notes and Core Coverage | Cases and Figures |
 | --- | --- | --- |
@@ -4353,14 +4381,14 @@ By Nathan Yang
 
 Fifteen decks provide 45 slides per 170-minute meeting, for 675 slides in total. Each session develops a managerial decision through conceptual explanations, editable TikZ figures, worked comparisons, and a 25-minute midpoint activity. Complete calculations and runnable Python remain in the linked notes and data folders.
 
-The [Spring 2027 syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) supplies confirmed logistics. Sessions 8 and 15 are evidence and presentation workshops; graded presentation requirements remain pending. There are no guest speakers.
+The [Spring 2027 syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) supplies confirmed logistics. Sessions 8 and 15 are evidence and presentation workshops; presentation weights appear in the syllabus, while detailed presentation specifications remain pending. There are no guest speakers.
 
 ## Session Decks
 
 | Session | Topic | PDF | Companion | LaTeX | Activity |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Marketing Decisions and AI-Assisted Coding | [Slides](S01_Marketing_Decisions_and_AI_Coding.pdf) | [Notes](S01_Marketing_Decisions_and_AI_Coding.md) | [Source](S01_Marketing_Decisions_and_AI_Coding.tex) | [Worksheet](activities/S01.md) |
-| 02 | Customer Data and Measurement | [Slides](S02_Customer_Data_and_Measurement.pdf) | [Notes](S02_Customer_Data_and_Measurement.md) | [Source](S02_Customer_Data_and_Measurement.tex) | [Worksheet](activities/S02.md) |
+| 01 | Marketing Decisions, Dialectics, and AI-Assisted Coding | [Slides](S01_Marketing_Decisions_and_AI_Coding.pdf) | [Notes](S01_Marketing_Decisions_and_AI_Coding.md) | [Source](S01_Marketing_Decisions_and_AI_Coding.tex) | [Worksheet](activities/S01.md) |
+| 02 | Marketing Dialectics and Customer Evidence | [Slides](S02_Customer_Data_and_Measurement.pdf) | [Notes](S02_Customer_Data_and_Measurement.md) | [Source](S02_Customer_Data_and_Measurement.tex) | [Worksheet](activities/S02.md) |
 | 03 | Visualization and Data Quality | [Slides](S03_Visualization_and_Data_Quality.pdf) | [Notes](S03_Visualization_and_Data_Quality.md) | [Source](S03_Visualization_and_Data_Quality.tex) | [Worksheet](activities/S03.md) |
 | 04 | Regression and Marketing Interpretation | [Slides](S04_Regression_and_Marketing_Interpretation.pdf) | [Notes](S04_Regression_and_Marketing_Interpretation.md) | [Source](S04_Regression_and_Marketing_Interpretation.tex) | [Worksheet](activities/S04.md) |
 | 05 | Conjoint and Product Design | [Slides](S05_Conjoint_and_Product_Design.pdf) | [Notes](S05_Conjoint_and_Product_Design.md) | [Source](S05_Conjoint_and_Product_Design.tex) | [Worksheet](activities/S05.md) |
@@ -4376,6 +4404,8 @@ The [Spring 2027 syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) suppl
 | 15 | Integrated Decisions and Final Presentations | [Slides](S15_Integrated_Decisions_and_Final_Presentations.pdf) | [Notes](S15_Integrated_Decisions_and_Final_Presentations.md) | [Source](S15_Integrated_Decisions_and_Final_Presentations.tex) | [Worksheet](activities/S15.md) |
 
 ## Class Discussion and Reproduction
+
+Marketing Dialectics begins in Session 1 on January 20 and receives substantial foundational coverage in Session 2 on January 27. Students examine claims, factual and normative premises, customer agency, role responsibilities, and reasonable rejection before applying later analytical methods. Session 14 develops advanced applications to AI, public claims, and regulation.
 
 Slides 22–26 support the midpoint activity at minutes 75–100. Students identify the decision, assess the supplied evidence, develop a comparison, consider the strongest objection, and defend or revise their conclusion. A ten-minute break follows. The [session plan](SESSION_PLAN.md) provides the complete meeting rhythm.
 
@@ -4425,7 +4455,7 @@ Session 14 connects public endorsements to Nike’s reassessment on slide 32 and
 
 ## Research Synthesis and Relational Claims
 
-Session 2 distinguishes a location match from ownership and responsibility. Session 14 connects the unity problem to the premises behind pooling research findings, using AI acceptance as a marketing example. [M9 §§9.60.4–9.60.6](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9604-relations-and-the-unity-problem) and the [reading guide](../01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md) provide the philosophical debate, statistical interpretation, and source scope.
+The M2 reference notes distinguish a location match from ownership and responsibility. Session 2 introduces the responsibility needed to assess a conflict of interest. Session 14 connects the unity problem to the premises behind pooling research findings, using AI acceptance as a marketing example. [M9 §§9.60.4–9.60.6](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9604-relations-and-the-unity-problem) and the [reading guide](../01_Resources/45_Data_Truth_and_Norms/07_Relations_and_Unity/README.md) provide the philosophical debate, statistical interpretation, and source scope.
 
 ## AI Evaluation Procedures
 
@@ -4460,6 +4490,8 @@ Read the root `AGENTS.md`, `course.json`, the session plan, and the relevant mod
 Follow the course [writing guide](../WRITING_STYLE.md) in projected text, captions, and presenter notes. State the comparison directly on the slide and develop the explanatory reasoning in the notes. Preserve consequential conditions without repeating generic qualifications.
 
 The released Spring 2027 plan has 15 meetings of 170 minutes. Each deck contains 40–50 slides; the current collection has 45 per meeting. Sessions 8 and 15 support evidence and presentation workshops. There are no guest speakers. The syllabus establishes grading weights and LLM access and course-context preparation expectations. Detailed presentation specifications, assessment deadlines and rubrics, and assessment-specific AI permissions remain pending.
+
+Introduce Marketing Dialectics in Session 1 and develop its foundations in Session 2. Session 14 applies those foundations to advanced cases. Keep M9 as its stable reference-module identifier.
 
 Use projected slides for concepts, mechanisms, comparisons, and interpretation. Link complete calculations and runnable Python in the notes and example folders. Every meeting needs a substantive midpoint discussion or activity. The current activities occupy slides 22–26 and minutes 75–100, followed by a ten-minute break. Preserve the 170-minute total and synchronize the source, worksheet, companion, and session plan when changing the sequence.
 
@@ -4921,7 +4953,7 @@ The [Queen and Zou snapshot and six related papers](../01_Resources/14_LLM_Evide
 
 ## Marketing Dialectics
 
-M9 links Kantian dialectic and ethics with institutional scrutiny of private interests (Hume, 1741; Smith, 1776) and Confucian accounts of righteousness, trust, roles, and cultivation. The [41-entry library](../01_Resources/15_Marketing_Dialectics/README.md) separates original texts, adaptations, scholarly interpretation, research, and institutional cases. The new [renewal example](../03_Data_and_Code/Marketing_Dialectics/README.md) has complete source in §9.5; six diagrams clarify claims, premises, denominators, goals, scope, and burdens of justification. Session 14 and the syllabus include the chapter within existing meeting time.
+M9 links Kantian dialectic and ethics with institutional scrutiny of private interests (Hume, 1741; Smith, 1776) and Confucian accounts of righteousness, trust, roles, and cultivation. The [41-entry library](../01_Resources/15_Marketing_Dialectics/README.md) separates original texts, adaptations, scholarly interpretation, research, and institutional cases. The new [renewal example](../03_Data_and_Code/Marketing_Dialectics/README.md) has complete source in §9.5; six diagrams clarify claims, premises, denominators, goals, scope, and burdens of justification. Sessions 1–2 introduce the chapter’s foundations through claims, customer evidence, and reasons for action. Session 14 develops advanced applications within existing meeting time.
 
 ## AI Experimentation, Pricing, and Ethical Judgment
 
@@ -5512,10 +5544,12 @@ The midpoint activity allocates 3 minutes to the decision, 5 to evidence, 7 to g
 
 ## Sessions and Midpoint Activities
 
+Marketing Dialectics begins in Session 1 on January 20 and receives substantial foundational coverage in Session 2 on January 27. Students examine claims, factual and normative premises, customer agency, role responsibilities, and reasonable rejection before applying later analytical methods. Session 14 develops advanced applications to AI, public claims, and regulation.
+
 | Meeting | Date | Module | Conceptual Focus | Midpoint Activity |
 | --- | --- | --- | --- | --- |
-| 01 | 2027-01-20 | M1 | [Marketing Decisions and AI-Assisted Coding](S01_Marketing_Decisions_and_AI_Coding.md) | [A Revenue Total That Survives Review](activities/S01.md) |
-| 02 | 2027-01-27 | M2 | [Customer Data and Measurement](S02_Customer_Data_and_Measurement.md) | [A Cancellation Rate with an Honest Denominator](activities/S02.md) |
+| 01 | 2027-01-20 | M1, M9 | [Marketing Decisions, Dialectics, and AI-Assisted Coding](S01_Marketing_Decisions_and_AI_Coding.md) | [A Revenue Total That Survives Review](activities/S01.md) |
+| 02 | 2027-01-27 | M2, M9 | [Marketing Dialectics and Customer Evidence](S02_Customer_Data_and_Measurement.md) | [Cancellation, Evidence, and Reasons](activities/S02.md) |
 | 03 | 2027-02-03 | M2 | [Visualization and Data Quality](S03_Visualization_and_Data_Quality.md) | [A Nutrition Chart with a Defensible Comparison](activities/S03.md) |
 | 04 | 2027-02-10 | M3 | [Regression and Marketing Interpretation](S04_Regression_and_Marketing_Interpretation.md) | [Which Variables Belong in the Comparison?](activities/S04.md) |
 | 05 | 2027-02-17 | M4 | [Conjoint and Product Design](S05_Conjoint_and_Product_Design.md) | [A Launch That Customers Can Decline](activities/S05.md) |
@@ -5532,17 +5566,19 @@ The midpoint activity allocates 3 minutes to the decision, 5 to evidence, 7 to g
 
 ## Decisions and Comparisons
 
-### Session 01: Marketing Decisions and AI-Assisted Coding
+### Session 01: Marketing Decisions, Dialectics, and AI-Assisted Coding
 
-Specify a renewal decision, distinguish response from incremental value, and verify a customer table before accepting an AI-assisted recommendation.
+Introduce dialectical inquiry through a renewal decision. Distinguish evidence from the premises supporting a recommendation, examine customer reasons and authority, and verify an AI-assisted customer table. Compare response with incremental value after specifying the decision.
 
 [M1. Marketing Decisions, Data, and AI-Assisted Python](../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md) | [Synthetic Lecture Examples](../03_Data_and_Code/Lecture_Examples/README.md)
 
-### Session 02: Customer Data and Measurement
+### Session 02: Marketing Dialectics and Customer Evidence
 
-Define cancellation, eligibility, and observation windows. Trace how collection and release rules change the evidence available about customers.
+Develop Kantian respect, Confucian role responsibilities, and Scanlonian reasonable rejection through a cancellation case. Distinguish records, interpretation, and justification, then examine source coverage and data production. Use retailer calls and lobbying disclosures to frame a project inquiry.
 
 [M2. Customer Data, Measurement, and Visualization](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md) | [Cancellation Records and Customer Evidence](../03_Data_and_Code/Ontology_and_Evidence/README.md)
+
+For Sessions 1–2, use [M9 §§9.1–9.4](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#91-when-a-commercial-result-becomes-a-claim-about-customers) for claims and respect, [§9.11](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#911-confucian-perspectives-on-marketing-conduct) for role responsibilities, and [§9.30](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#930-what-a-company-ought-to-do) for reasonable rejection and feasible alternatives. M2 retains the extended examples on repeated totals, cohorts, retention, and record identity.
 
 ### Session 03: Visualization and Data Quality
 
@@ -5612,7 +5648,7 @@ Compare marginal returns under a shared budget and examine recommendation feedba
 
 ### Session 14: Generative AI, Consumer Choice, and Regulation
 
-Reconstruct factual and normative premises, compare individual burdens, and assess reasonable rejection. Apply the argument to public reassurance, pricing, and research access.
+Apply the dialectical foundations from Sessions 1–2 to public reassurance, pricing, research access, and regulation. Reconstruct difficult factual and normative premises, compare individual burdens, and assess reasonable rejection.
 
 [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md) | [M8. Current Topics and Integrated Marketing Decisions](../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md)
 
@@ -5710,17 +5746,20 @@ Students should also be able to distinguish firm outcomes from customer value, i
 
 ## Topic Sequence
 
+Marketing Dialectics begins in Session 1 on January 20 and receives substantial foundational coverage in Session 2 on January 27. Students examine claims, factual and normative premises, customer agency, role responsibilities, and reasonable rejection before applying later analytical methods. Session 14 develops advanced applications to AI, public claims, and regulation.
+
 | Meetings | Module | Topics |
 | --- | --- | --- |
-| 1 | M1 | Marketing questions, Python, data contracts, and AI-assisted coding |
-| 2–3 | M2 | Customer measurement, cleaning, nutrition-informed restrictions, visualization, and coverage |
+| 1 | M1, M9 | Marketing questions, dialectical inquiry, customer reasons, and AI-assisted coding |
+| 2 | M2, M9 | Dialectical foundations, customer evidence, respect, role responsibilities, and reasonable rejection |
+| 3 | M2 | Data quality, nutrition-informed restrictions, visualization, and coverage |
 | 4 | M3 | Regression, interactions, interpretation, uncertainty, and claim support |
 | 5–6 | M4 | Conjoint, product design, concept screening, segmentation, lifetime value, and customer choice |
 | 7 | M5 | Text, sentiment, social media, networks, and review provenance |
 | 8 | M1–M5 | Project-evidence and midterm presentation meeting |
 | 9–10 | M6 | Experiments, causal comparisons, policy evaluation, and customer outcomes |
 | 11–12 | M7 | Prediction, validation, targeting, recommendation, and access |
-| 13–14 | M8, M9 | Adaptive systems, marketing budgets, generative AI, Marketing Dialectics, retention, and regulation |
+| 13–14 | M8, M9 | Adaptive systems, marketing budgets, generative AI, advanced dialectical applications, retention, and regulation |
 | 15 | M1–M8 | Integrated-decision and final presentation meeting |
 
 ## Cases and Applied Work
@@ -5743,7 +5782,7 @@ Sessions 5 and 14 connect willingness to pay, rational addiction, compensation, 
 
 ## Ethics and Material Selection
 
-Ethics recurs within the methods. The [integration guide](../06_Lecture_Notes/ETHICS_AND_REGULATION.md) connects representation, claims, pricing, experimentation, and regulation. Session 14 develops factual and normative premises, individual burdens, feasible alternatives, and reasons for rejection. Its midpoint activity applies the [local Scanlonian scrutiny app](../08_Wiki/scanlon/README.md) to an article; the later discussion connects the assessment to public claims, confidential evidence, and responsibility for correction.
+Ethics recurs within the methods. The [integration guide](../06_Lecture_Notes/ETHICS_AND_REGULATION.md) connects representation, claims, pricing, experimentation, and regulation. Sessions 1–2 establish factual and normative premises, individual burdens, feasible alternatives, and reasons for rejection. Session 14 applies them to advanced cases. Its midpoint activity applies the [local Scanlonian scrutiny app](../08_Wiki/scanlon/README.md) to an article; the later discussion connects the assessment to public claims, confidential evidence, and responsibility for correction.
 
 Update [session sources](../05_Slides/source/sessions.json), notes, and planning documents together when coverage changes. Legal propositions require primary sources, jurisdiction, coverage, status, and effective dates. Reading recommendations and optional labs establish no grading or AI-use rule.
 
@@ -5782,6 +5821,8 @@ Use the [source review](../01_Resources/55_Identification_and_Consumer_Protectio
 Marketing decisions affect customers' information, access, time, money, and ability to choose. A commercial metric captures only some of these consequences. Evaluate the action, the customer outcome, and the relevant legal obligation separately, then explain how each affects the decision.
 
 ## Connections Across the Course
+
+Marketing Dialectics begins in Session 1 on January 20 and receives substantial foundational coverage in Session 2 on January 27. Students examine claims, factual and normative premises, customer agency, role responsibilities, and reasonable rejection before applying later analytical methods. Session 14 develops advanced applications to AI, public claims, and regulation. The opening reading route is M9 §§9.1–9.4, §9.11, and §9.30.
 
 | Module | Decision and Analytical Question | Notes | Sessions |
 | --- | --- | --- | --- |
@@ -6146,7 +6187,7 @@ Executed November 2, 2026 using the supplied snapshot. Four analysis programs an
 
 Marketing decisions require evidence about customer preferences, behavior, and responses to a firm's actions. The course applies measurement, visualization, regression, conjoint analysis, segmentation, lifetime value, text and network analysis, experiments, causal inference, prediction, and recommendation to product design, acquisition, retention, pricing, and budgets.
 
-Students use AI-assisted Python to specify questions, verify calculations, and interpret results. Marketing Dialectics applies Kantian, Confucian, and Scanlonian reasoning to agency, conflicts of interest, and regulation. Cases include subscription-fee salience, household electricity costs, pricing, and online engagement. Disciplinary history, the phenomena–noumena distinction, and Chicago price theory connect measurement to persons, obligations, and market justification. Students examine the authority of causal methods, interpretive inquiry, and the unequal costs of uncertainty, distinguishing grounds for investigation from proof of causation.
+Students use AI-assisted Python to specify questions, verify calculations, and interpret results. Marketing Dialectics begins in the first two meetings, developing Kantian, Confucian, and Scanlonian reasoning about agency, interests, and regulation. Cases include subscription-fee salience, household electricity costs, pricing, and online engagement. Disciplinary history, the phenomena–noumena distinction, and Chicago price theory connect measurement to persons, obligations, and market justification. Students examine the authority of causal methods, interpretive inquiry, and the unequal costs of uncertainty, distinguishing grounds for investigation from proof of causation.
 
 ## Learning Objectives
 
@@ -6217,8 +6258,8 @@ All meetings are on Wednesdays, 15:30-18:20, in Wohlers Hall, Room 243.
 
 | Meeting | Date | Topics |
 | --- | --- | --- |
-| 1 | January 20 | M1: Marketing decisions, measurement traditions, and AI-assisted Python |
-| 2 | January 27 | M2: Data production, missingness, cancellation evidence, and earnings-call coverage |
+| 1 | January 20 | M1, M9: Marketing decisions, dialectical inquiry, and AI-assisted Python |
+| 2 | January 27 | M2, M9: Marketing Dialectics foundations, customer evidence, and cancellation practices |
 | 3 | February 3 | M2: Visualization, geographic usage, and nutrition-informed assessment |
 | 4 | February 10 | M3: Regression, causal controls, geographic associations, and interpretation |
 | 5 | February 17 | M4: Conjoint, heterogeneous demand, concept screening, and research budgets |
@@ -6231,7 +6272,7 @@ All meetings are on Wednesdays, 15:30-18:20, in Wohlers Hall, Room 243.
 | 11 | April 7 | M7: Prediction, representation quality, training mixtures, and service outcomes |
 | 12 | April 14 | M7: Recommendation systems and customer goals |
 | 13 | April 21 | M8: Adaptive recommendations and marketing budgets |
-| 14 | April 28 | M8, M9: Generative AI, Marketing Dialectics, evidentiary standards, and regulation |
+| 14 | April 28 | M8, M9: Advanced dialectical applications, generative AI, public claims, and regulation |
 | 15 | May 5 | M1-M8: Integrated decisions and final discussion/presentations |
 
 ## Holidays and Breaks
@@ -21312,7 +21353,7 @@ Each 25-minute activity begins at minute 75 of its 170-minute session. The five 
 | Session | Activity |
 | --- | --- |
 | 01 | [A Revenue Total That Survives Review](S01.md) |
-| 02 | [A Cancellation Rate with an Honest Denominator](S02.md) |
+| 02 | [Cancellation, Evidence, and Reasons](S02.md) |
 | 03 | [A Nutrition Chart with a Defensible Comparison](S03.md) |
 | 04 | [Which Variables Belong in the Comparison?](S04.md) |
 | 05 | [A Launch That Customers Can Decline](S05.md) |
@@ -21374,10 +21415,11 @@ Would you accept the segment totals? Name the first check you would require.
 - Can the total be correct while revenue is assigned to the wrong customer?
 - Which check would expose that error?
 - What result would justify accepting the output?
+- Which further premise would connect accurate revenue to customer benefit?
 
 ## Interpretation
 
-Agreement with an aggregate is only one verification condition. Different assignment errors can cancel in a total. A robust test preserves the intended key, records unmatched accounts, and independently checks both amounts and their allocation.
+Agreement with an aggregate is only one verification condition. Different assignment errors can cancel in a total. A robust test preserves the intended key, records unmatched accounts, and independently checks both amounts and their allocation. A recommendation about customers also needs evidence about their purposes and a defended principle governing the action.
 
 ## Time Allocation
 
@@ -21403,7 +21445,7 @@ Agreement with an aggregate is only one verification condition. Different assign
 
 ## Source: 05_Slides/activities/S02.md
 
-# A Cancellation Rate with an Honest Denominator
+# Cancellation, Evidence, and Reasons
 
 By Nathan Yang
 
@@ -21411,50 +21453,52 @@ Session 02. 25 minutes, beginning 75 minutes into the meeting.
 
 ## Decision
 
-A subscription manager wants to report successful cancellation. The file contains requests, completed actions, pending requests, and accounts whose observation window is incomplete.
-
-Which accounts belong in the cancellation-rate denominator, and which outcomes remain unknown?
+A hypothetical subscription manager treats continued payment after an exit request as evidence of customer satisfaction. Assess that inference, then defend a policy for verified requests and unresolved cases. Compare the reasons for requiring a retention conversation with those for secure exit and an optional offer.
 
 ## Evidence
 
-- A request date differs from a completed cancellation date.
-- Pending status is observed uncertainty.
-- An incomplete window supplies no completed outcome.
+Use the synthetic January 31 records in the [cancellation example](../../03_Data_and_Code/Ontology_and_Evidence/README.md). There are four subscriptions and two valid requests. One request has an accepted cancellation; the other needs review. A request, a completed action, and an unknown state represent different evidence. The records alone leave the customer's reasons for continued subscription unresolved.
+
+For the policy comparison, assume a valid cancellation request and a feasible secure exit at reasonable operating cost. These are stipulated conditions for the argument. The source records do not independently establish the cost or security of that alternative.
 
 ## Group Response
 
-- Define the event and eligible starting population.
-- Specify how pending and incomplete cases enter the report.
-- Write a claim supported by the proposed rate.
+- State a claim the records support, including its denominator and observation window.
+- Identify the missing premise in the manager's satisfaction claim.
+- Defend a principle using the customer's and provider's reasons, then recommend an action.
+
+Use one philosophical argument carefully. Kantian respect asks whether the practice treats the customer as a person with ends of their own. A Confucian argument examines the responsibilities and trust associated with customer care. Scanlonian reasonable rejection compares affected people's reasons under feasible principles. Explain how the chosen principle supports the recommendation.
 
 ## Challenge
 
-- What happens if pending requests are dropped?
-- Could processing delays differ by customer group?
-- Which additional record would resolve the ambiguity?
+- Could missing confirmation reflect a recording problem?
+- Which security need would justify the proposed burden, and could a less burdensome procedure address it?
+- What evidence or reason would change your recommendation?
 
 ## Interpretation
 
-The denominator determines whose experience counts. Pending requests require follow-up or a clearly defined observation horizon. The report should separate operational completion from customers’ time, continued payments, and ability to leave.
+Report completed and unresolved requests separately, and distinguish customer intent from continued billing. Under the stipulated valid-request and feasible-secure-exit conditions, a group can defend prompt cancellation with an optional offer. State why that principle is justified and answer the strongest objection. An alternative conclusion needs a supported premise or reason. The discussion rewards reasoned revision, including revision of the initial suspicion.
 
 ## Time Allocation
 
 | Minutes | Work |
 | --- | --- |
-| 0–3 | Initial judgment |
-| 3–8 | Evidence and premises |
-| 8–15 | Group response |
-| 15–21 | Challenge and comparison |
+| 0–3 | Initial judgment about the claim and decision |
+| 3–8 | Evidence, missing premises, and proposed principles |
+| 8–15 | Group argument and recommendation |
+| 15–21 | Strongest objection and feasible alternative |
 | 21–25 | Revision and discussion |
 
 ## Related Materials
 
 [Session companion](../S02_Customer_Data_and_Measurement.md)
 
-- [M2. Customer Data, Measurement, and Visualization](../../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
-- [Cancellation Records and Customer Evidence](../../03_Data_and_Code/Ontology_and_Evidence/README.md)
-- [Data Production and Access](../../03_Data_and_Code/Data_Production/README.md)
-- [Earnings Calls: Pricing Communication](../../03_Data_and_Code/Earnings_Calls/README.md)
+- [M9: Marketing Dialectics](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md): §§9.1–9.4, §9.11, and §9.30.
+- [M2: Customer Data, Measurement, and Visualization](../../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md): §2.25 and the extended measurement examples.
+- [Cancellation Records and Customer Evidence](../../03_Data_and_Code/Ontology_and_Evidence/README.md).
+- [Data Production and Access](../../03_Data_and_Code/Data_Production/README.md).
+- [Earnings Calls: Pricing Communication](../../03_Data_and_Code/Earnings_Calls/README.md).
+- [Final Project: Dialectical Investigations](../../04_Assignments/Final_Project/README.md).
 
 ---
 

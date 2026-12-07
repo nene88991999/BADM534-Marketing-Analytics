@@ -28,6 +28,8 @@ The final report should connect the question and source evidence to the methods,
 
 ## Dialectical Inquiry
 
+Sessions 1–2 introduce the reasoning used in these projects. Begin with M9 §§9.1–9.4, §9.11, and §9.30, then develop a source register and an initial argument as the project takes shape. Later methods can refine the empirical claims.
+
 Begin with a disputed practice and reconstruct the strongest justification offered for it. Identify the factual and normative premises, the people who bear its burdens, and a feasible alternative. Develop the strongest objection, then assess a serious reply. Revise the claim where the evidence or reasoning requires it. A disagreement can remain unresolved when a consequential premise is unsettled.
 
 For a Scanlonian analysis, explain the reasons that particular affected people could offer against a principle permitting the practice and against a feasible alternative. Commercial gains and aggregate benefits belong in the analysis alongside the distribution of burdens and the strength of individual objections. Kantian questions can concern consent, authority, and whose ends the practice serves. Confucian questions can concern role obligations, trust, and conduct within commercial relationships. Use the [Marketing Dialectics notes](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md) and their cited sources to develop the chosen argument.

@@ -13,22 +13,22 @@
   "sessions": [
     {
       "session": 1,
-      "title": "Marketing Decisions and AI-Assisted Coding",
-      "modules": "M1",
+      "title": "Marketing Decisions, Dialectics, and AI-Assisted Coding",
+      "modules": "M1, M9",
       "duration_minutes": 170,
       "type": "conceptual instruction and applied discussion",
       "slides": 45,
       "companion": "S01_Marketing_Decisions_and_AI_Coding.md",
       "pdf": "S01_Marketing_Decisions_and_AI_Coding.pdf",
       "python_activity": "The linked notes and example folders provide complete Python for reproducing the session comparisons.",
-      "application": "Specify a renewal decision, distinguish response from incremental value, and verify a customer table before accepting an AI-assisted recommendation.",
-      "ethics": "Data minimization, authorized processing, and verifiable AI code",
+      "application": "Apply dialectical inquiry to a renewal decision, then verify customer records and distinguish response from incremental value.",
+      "ethics": "Dialectical inquiry, factual and normative premises, customer reasons, and responsible AI-assisted coding",
       "timing": [
         {
           "start_minute": 0,
           "end_minute": 20,
           "minutes": 20,
-          "activity": "Decision and conceptual comparison",
+          "activity": "Renewal decision and the structure of dialectical inquiry",
           "slides": [
             1,
             7
@@ -38,7 +38,7 @@
           "start_minute": 20,
           "end_minute": 55,
           "minutes": 35,
-          "activity": "Mechanism and evidence",
+          "activity": "Customer reasons, evidence, and AI-assisted verification",
           "slides": [
             8,
             16
@@ -88,7 +88,7 @@
           "start_minute": 140,
           "end_minute": 170,
           "minutes": 30,
-          "activity": "Justification, challenge, and decision",
+          "activity": "Incremental value, observation units, and a justified decision",
           "slides": [
             37,
             45
@@ -111,26 +111,27 @@
         "worksheet": "activities/S01.md"
       },
       "deepinfer_coverage": "Runtime and batch conditions in versioned evidence.",
-      "causal_authority_coverage": "Slides 39–40: technical authority, question selection, and defended objects; M1 §1.1.1 and M9 §9.90."
+      "causal_authority_coverage": "Slides 39–40: technical authority, question selection, and defended objects; M1 §1.1.1 and M9 §9.90.",
+      "dialectics_coverage": "Foundations: M9 §§9.1–9.4, §9.11, and §9.30; claims, premises, respect, role responsibilities, and reasons for rejection."
     },
     {
       "session": 2,
-      "title": "Customer Data and Measurement",
-      "modules": "M2",
+      "title": "Marketing Dialectics and Customer Evidence",
+      "modules": "M2, M9",
       "duration_minutes": 170,
       "type": "conceptual instruction and applied discussion",
       "slides": 45,
       "companion": "S02_Customer_Data_and_Measurement.md",
       "pdf": "S02_Customer_Data_and_Measurement.pdf",
       "python_activity": "The linked notes and example folders provide complete Python for reproducing the session comparisons.",
-      "application": "Define cancellation, eligibility, and observation windows. Trace how collection and release rules change the evidence available about customers. Treatment versions and the intervention represented by a coarse field.",
-      "ethics": "Missingness, sample exclusions, and customer representation; responsibility for source evidence and correction",
+      "application": "Apply Kantian respect, Confucian role responsibilities, and Scanlonian reasonable rejection to customer evidence, then frame an investigation using retailer calls or lobbying disclosures.",
+      "ethics": "Kantian respect, Confucian role responsibilities, Scanlonian reasonable rejection, and customer evidence",
       "timing": [
         {
           "start_minute": 0,
           "end_minute": 20,
           "minutes": 20,
-          "activity": "Decision and conceptual comparison",
+          "activity": "Customer behavior, records, and the claim at issue",
           "slides": [
             1,
             7
@@ -140,7 +141,7 @@
           "start_minute": 20,
           "end_minute": 55,
           "minutes": 35,
-          "activity": "Mechanism and evidence",
+          "activity": "Dialectical foundations, respect, roles, and reasonable rejection",
           "slides": [
             8,
             16
@@ -150,7 +151,7 @@
           "start_minute": 55,
           "end_minute": 75,
           "minutes": 20,
-          "activity": "Interpretation and competing explanations",
+          "activity": "Cancellation evidence, source coverage, and responsibilities",
           "slides": [
             17,
             21
@@ -160,7 +161,7 @@
           "start_minute": 75,
           "end_minute": 100,
           "minutes": 25,
-          "activity": "A Cancellation Rate with an Honest Denominator",
+          "activity": "Cancellation, Evidence, and Reasons",
           "slides": [
             22,
             26
@@ -180,7 +181,7 @@
           "start_minute": 110,
           "end_minute": 140,
           "minutes": 30,
-          "activity": "Application and substantive consequences",
+          "activity": "Data artifacts, hidden states, and customer harm",
           "slides": [
             28,
             36
@@ -190,7 +191,7 @@
           "start_minute": 140,
           "end_minute": 170,
           "minutes": 30,
-          "activity": "Justification, challenge, and decision",
+          "activity": "Project inquiry, strongest objections, and reasons for revision",
           "slides": [
             37,
             45
@@ -201,9 +202,9 @@
       "digital_usage_minutes": 8,
       "ai_augmented_learning_coverage": "Use minutes 148–155 for a prediction and bill calculation; extend percentages in optional practice.",
       "evidence_standards_coverage": "Use five minutes of measurement discussion for the interest, its representation, and the action standard.",
-      "artifact_coverage": "Use minutes 155–170 for dataset origin, identity, and the synthetic retention/request comparison; full code and selective-release extensions remain optional practice.",
+      "artifact_coverage": "Use the post-break application block, minutes 110–140, for dataset origin, identity, and the synthetic retention/request comparison; full code and selective-release extensions remain optional practice.",
       "midpoint_activity": {
-        "title": "A Cancellation Rate with an Honest Denominator",
+        "title": "Cancellation, Evidence, and Reasons",
         "start_minute": 75,
         "end_minute": 100,
         "first_slide": 22,
@@ -211,7 +212,8 @@
         "duration_minutes": 25,
         "worksheet": "activities/S02.md"
       },
-      "causal_authority_coverage": "Slide 42: correct estimation and the conceptual meaning of recorded outcomes; M2 §2.1 and M9 §9.90.1."
+      "causal_authority_coverage": "Slide 42: correct estimation and the conceptual meaning of recorded outcomes; M2 §2.1 and M9 §9.90.1.",
+      "dialectics_coverage": "Foundations: M9 §§9.1–9.4, §9.11, and §9.30; claims, premises, respect, role responsibilities, and reasons for rejection."
     },
     {
       "session": 3,
@@ -1337,14 +1339,14 @@
       "companion": "S14_Generative_AI_Consumer_Choice_and_Regulation.md",
       "pdf": "S14_Generative_AI_Consumer_Choice_and_Regulation.pdf",
       "python_activity": "The linked notes and example folders provide complete Python for reproducing the session comparisons.",
-      "application": "Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy. Distinguish numerical convergence, a supported prediction, and reasons for acting under uncertainty. Use Nike’s channel reversal to examine whether a decision changes the conditions behind a forecast. Develop the cost of rigor through a definition, feasible comparison, and counterexample. Examine public analytics endorsements and the evidence required by a channel recommendation. Assess the construct, heterogeneity, and target population behind an AI-acceptance meta-analysis. Individual burdens and reasons for action despite an exact average.",
+      "application": "Build on the dialectical foundations from Sessions 1–2. Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy. Distinguish numerical convergence, a supported prediction, and reasons for acting under uncertainty. Use Nike’s channel reversal to examine whether a decision changes the conditions behind a forecast. Develop the cost of rigor through a definition, feasible comparison, and counterexample. Examine public analytics endorsements and the evidence required by a channel recommendation. Assess the construct, heterogeneity, and target population behind an AI-acceptance meta-analysis. Individual burdens and reasons for action despite an exact average.",
       "ethics": "Kantian and Confucian conduct; Scanlonian reasons and reasonable rejection; stakeholder standing, public voice, and truthful claims. Pricing authority, antitrust evidence, and access to critical replication. Measurement quality, worthy objectives, and reasonableness across pricing and data-center claims. Whether research under an NDA ought to exist, separating conduct, publication, and public reliance. Responsibility for source evidence and correction; personal burdens and residual profit.",
       "timing": [
         {
           "start_minute": 0,
           "end_minute": 20,
           "minutes": 20,
-          "activity": "Decision and conceptual comparison",
+          "activity": "Advanced application: subscription growth and AI workflow quality",
           "slides": [
             1,
             7
@@ -1499,7 +1501,8 @@
       "public_analytics_coverage": "Slides 32 and 34; publicity can be selected within the existing 25-minute midpoint discussion. No change to 45 slides or 170 minutes.",
       "calibration_and_comparability_coverage": "M6 §§6.32.1 and 6.33.4; S09 slide 12 and S14 slides 10 and 30 within existing blocks. Full calculations and extended source comparison are optional practice.",
       "causal_evidence_extension": "M9 §9.89: Betti on unity, common witnesses, data artifacts, and reasonable rejection. The Mixtape reading is an alternative within the existing 25-minute activity.",
-      "causal_authority_coverage": "Slides 13, 22, and 34: explanatory unity and intellectual authority; M9 §9.90. The source-based argument worksheet is an alternative within the existing 25-minute midpoint activity."
+      "causal_authority_coverage": "Slides 13, 22, and 34: explanatory unity and intellectual authority; M9 §9.90. The source-based argument worksheet is an alternative within the existing 25-minute midpoint activity.",
+      "dialectics_coverage": "Advanced applications of the foundations introduced in Sessions 1–2."
     },
     {
       "session": 15,

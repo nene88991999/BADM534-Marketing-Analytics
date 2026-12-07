@@ -1,13 +1,14 @@
-# Marketing Decisions and AI-Assisted Coding
+# Marketing Decisions, Dialectics, and AI-Assisted Coding
 
 By Nathan Yang
 
-Session 01. M1. 170 minutes.
+Session 01. M1, M9. 170 minutes.
 
 [PDF](S01_Marketing_Decisions_and_AI_Coding.pdf) | [LaTeX](S01_Marketing_Decisions_and_AI_Coding.tex) | [Session Plan](SESSION_PLAN.md)
 
 ## Learning Objectives
 
+- Examine a marketing claim through its premises, strongest objection, and reasons for revision.
 - Specify the decision, observation unit, information, and outcome horizon.
 - Implement Python and verify results through identities and counterexamples.
 - Trace recommendations through sources, premises, and reasons for revision.
@@ -16,6 +17,7 @@ Session 01. M1. 170 minutes.
 ## Related Materials
 
 - [M1. Marketing Decisions, Data, and AI-Assisted Python](../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md)
+- [Marketing Dialectics: Foundations](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#91-when-a-commercial-result-becomes-a-claim-about-customers)
 - [Synthetic Lecture Examples](../03_Data_and_Code/Lecture_Examples/README.md)
 - [Food-Log Variables](../03_Data_and_Code/mHealth/DATA_DICTIONARY.md)
 - [AI Workflow Evaluation](../03_Data_and_Code/Agent_Workflows/README.md)
@@ -27,15 +29,15 @@ Session 01. M1. 170 minutes.
 
 | Elapsed Minutes | Slides | Focus |
 | --- | --- | --- |
-| 0–20 | 1–7 | Decision and conceptual comparison |
-| 20–55 | 8–16 | Mechanism and evidence |
+| 0–20 | 1–7 | Renewal decision and the structure of dialectical inquiry |
+| 20–55 | 8–16 | Customer reasons, evidence, and AI-assisted verification |
 | 55–75 | 17–21 | Interpretation and competing explanations |
 | 75–100 | 22–26 | A Revenue Total That Survives Review |
 | 100–110 | 27–27 | Break |
 | 110–140 | 28–36 | Application and substantive consequences |
-| 140–170 | 37–45 | Justification, challenge, and decision |
+| 140–170 | 37–45 | Incremental value, observation units, and a justified decision |
 
-## Slide 1: Marketing Decisions and AI-Assisted Coding
+## Slide 1: Marketing Decisions, Dialectics, and AI-Assisted Coding
 
 Marketing Analytics. By Nathan Yang.
 
@@ -84,51 +86,48 @@ Inventory depends on demand under the conditions expected at deployment. Targeti
 
 Source: Marketing Analytics Lecture Notes, corresponding module.
 
-## Slide 6: Incremental Contribution
+## Slide 6: Marketing Dialectics
 
-For account $i$, compare renewal under an offer and no offer.
+A counterexample preserves the premises while challenging the inference.
 
-$$
-\Delta\pi_i=m_i\{p_i(1)-p_i(0)\}-c_i
-$$
+**Figure description:** Five boxes connect claim definition, premises, a counterexample, assessment of the missing premise, and a revised conclusion. A dashed arrow returns to the claim.
 
-Contribution $m_i$ and contact cost $c_i$ are dollars per account over the stated horizon.
+[Editable TikZ](../06_Lecture_Notes/figures/M09_argument_revision.tex)
 
-The formula assumes that the offer cost can be summarized by c and that contribution already deducts relevant variable costs. A discount paid on every treated purchase requires an additional cost term.
+A marketing recommendation moves from evidence to a claim about what a firm should do. Identify the factual and normative premises connecting those steps. Develop the strongest objection and assess the reply under the same standards. Revision can support acceptance, a narrower claim, redesign, rejection, or suspended judgment. A compromise is not an automatic outcome. The course applies this critical discipline to commercial decisions while distinguishing it from the particular transcendental arguments in Kant (1781/1787).
 
-Source: M1, Section 1.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
+Source: M9 §§9.1–9.4; M1 §1.20. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 7: Response and Incremental Value
+## Slide 7: Which Ends Deserve Pursuit?
 
-Synthetic accounts. Contribution is 100 dollars and contact cost is 3 dollars.
+- Who selected the objective, and with what authority?
+- Which people bear its burdens or lose a choice?
+- Which reasons matter even when they are difficult to quantify?
+- An accurate algorithm can advance an objectionable end.
 
-**Figure description:** Account A has treated renewal probability 0.91 and incremental contribution -2 dollars. Account B has probability 0.50 and contribution 7 dollars.
+Empirical analysis informs consequences and feasibility, while philosophical reasoning supplies the premises about ends, authority, and obligations. The limit of theoretical knowledge to objects of possible experience (Kant, 1781/1787) means that an empirical model does not exhaust the person represented. This limit differs from a missing variable that remains open to investigation. Practical respect has its own justification in the Groundwork (Kant, 1785), developed alongside these distinctions in M9 §9.41.
 
-[Editable TikZ](../06_Lecture_Notes/figures/M01_response_vs_value.tex)
+Source: M1 §1.20 and M9 §9.41. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-In this hypothetical comparison, A rises from 0.90 to 0.91 and B from 0.40 to 0.50. A has the higher response probability, but B gains more from the intervention because the untreated probability is much lower. The ranking therefore depends on whether the decision concerns response or incremental value.
+## Slide 8: Factual and Normative Premises
 
-Source: M1, Section 1.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
+- A renewal record shows continued payment.
+- A customer-benefit claim needs evidence about the person’s purpose and ability to leave.
+- A recommendation needs reasons for the principle governing the practice.
 
-## Slide 8: The Observation Unit
+Use the renewal decision to distinguish recorded behavior, interpretation, and a recommendation. The factual branch asks what happened and what alternatives are feasible. The normative branch asks why the proposed treatment is justified. A profitable offer can help a customer pursue an informed goal, while a profitable barrier can obstruct a settled refusal. Examine which description the evidence supports.
 
-- A product line, order, customer, and customer-month are different units.
-- The key identifies one row at the intended level.
-- Aggregation changes the weights used in an average.
+Source: M9 §§9.1, 9.3–9.4, 9.30. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-A customer with five order lines receives five times the weight of a customer with one line in a line-level mean. Define whether the managerial comparison concerns orders or equally weighted customers.
+## Slide 9: Arguments Across Representations
 
-Source: M1, Section 1.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
+- Keep the same question, definitions, assumptions, and conclusion.
+- Compare prose, equations, an editable diagram, and executable code.
+- Predict a result, explain it independently, and test a counterexample.
 
-## Slide 9: Functions and Data Contracts
+An easier explanation remains responsible for the conditions that make its conclusion valid. Students choose a representation, return to the original argument, and explain where a changed assumption would change the result. Transfer to a new setting supplies a separate learning outcome.
 
-- Inputs have names, types, units, and allowed missing values.
-- A function returns a defined output and an exception report.
-- Returns, canceled orders, and duplicate lines need explicit rules.
-
-A numeric-looking string requires conversion before arithmetic. A negative quantity may be a legitimate return. A rule should preserve a trace from the original record to its inclusion or exclusion.
-
-Source: M1, Section 1.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
+Source: M1, Section 1.21, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
 ## Slide 10: A Request and a Completed Action
 
@@ -305,8 +304,9 @@ Source: [Midpoint activity](activities/S01.md). [M1 lecture notes](../06_Lecture
 - Can the total be correct while revenue is assigned to the wrong customer?
 - Which check would expose that error?
 - What result would justify accepting the output?
+- Which further premise would connect accurate revenue to customer benefit?
 
-Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined.
+Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined. An accurate total answers a measurement question. Ask what additional evidence and normative premise would justify a customer-facing policy.
 
 Source: [Midpoint activity](activities/S01.md). [M1 lecture notes](../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md)
 
@@ -430,27 +430,25 @@ An accurate purchase forecast can leave customer burdens and permission unresolv
 
 Source: M1 §1.20. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 37: Arguments and Reasons for Revision
+## Slide 37: The Observation Unit
 
-A counterexample preserves the premises while challenging the inference.
+- A product line, order, customer, and customer-month are different units.
+- The key identifies one row at the intended level.
+- Aggregation changes the weights used in an average.
 
-**Figure description:** Five boxes connect claim definition, premises, a counterexample, assessment of the missing premise, and a revised conclusion. A dashed arrow returns to the claim.
+A customer with five order lines receives five times the weight of a customer with one line in a line-level mean. Define whether the managerial comparison concerns orders or equally weighted customers.
 
-[Editable TikZ](../06_Lecture_Notes/figures/M09_argument_revision.tex)
+Source: M1, Section 1.2, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-Use the same sequence on an AI-generated recommendation and on its criticism. Check each proposed counterexample against the actual premise. Label an invented scenario hypothetical. The final step names evidence or reasons that would change the conclusion. The longer argument record is optional practice, subject to applicable AI rules.
+## Slide 38: Functions and Data Contracts
 
-Source: M1 §1.20. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
+- Inputs have names, types, units, and allowed missing values.
+- A function returns a defined output and an exception report.
+- Returns, canceled orders, and duplicate lines need explicit rules.
 
-## Slide 38: Arguments Across Representations
+A numeric-looking string requires conversion before arithmetic. A negative quantity may be a legitimate return. A rule should preserve a trace from the original record to its inclusion or exclusion.
 
-- Keep the same question, definitions, assumptions, and conclusion.
-- Compare prose, equations, an editable diagram, and executable code.
-- Predict a result, explain it independently, and test a counterexample.
-
-An easier explanation remains responsible for the conditions that make its conclusion valid. Students choose a representation, return to the original argument, and explain where a changed assumption would change the result. Transfer to a new setting supplies a separate learning outcome.
-
-Source: M1, Section 1.21, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
+Source: M1, Section 1.3, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
 ## Slide 39: Measurement and Disciplinary Authority
 
@@ -484,27 +482,31 @@ Preserve the passage or table, its version, the calculation, the claim, and the 
 
 Source: M1, Section 1.25. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md; (JustinTSmith, 2026). https://github.com/JustinTSmith/Agent-Epistemic-Engine/tree/ae6ad9296c5a85b787978b121d76408197d5c3da
 
-## Slide 42: Which Ends Deserve Pursuit?
+## Slide 42: Incremental Contribution
 
-- Who selected the objective, and with what authority?
-- Which people bear its burdens or lose a choice?
-- Which reasons matter even when they are difficult to quantify?
-- An accurate algorithm can advance an objectionable end.
+For account $i$, compare renewal under an offer and no offer.
 
-Empirical analysis informs consequences and feasibility, while philosophical reasoning supplies the premises about ends, authority, and obligations. The limit of theoretical knowledge to objects of possible experience (Kant, 1781/1787) means that an empirical model does not exhaust the person represented. This limit differs from a missing variable that remains open to investigation. Practical respect has its own justification in the Groundwork (Kant, 1785), developed alongside these distinctions in M9 §9.41.
+$$
+\Delta\pi_i=m_i\{p_i(1)-p_i(0)\}-c_i
+$$
 
-Source: M1 §1.20 and M9 §9.41. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+Contribution $m_i$ and contact cost $c_i$ are dollars per account over the stated horizon.
 
-## Slide 43: Who Chooses the Objective?
+The formula assumes that the offer cost can be summarized by c and that contribution already deducts relevant variable costs. A discount paid on every treated purchase requires an additional cost term.
 
-- The sponsor rewards one outcome; consumers may value another.
-- Identify the duty governing the analyst’s judgment.
-- Examine outcomes and alternatives before estimating effects.
-- Give affected people a way to challenge the recommendation.
+Source: M1, Section 1.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-A seller and buyer can have opposing interests. A conflict of interest arises when an incentive threatens judgment owed under a responsibility. An analyst who is rewarded for favorable findings while responsible for accurate evaluation faces such a pressure. A correct calculation can still answer a question chosen to omit consumer burdens. Ask who funds measurement, chooses the horizon, and can require a redesign.
+## Slide 43: Response and Incremental Value
 
-Source: M1 §1.22 and M9 §9.45. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+Synthetic accounts. Contribution is 100 dollars and contact cost is 3 dollars.
+
+**Figure description:** Account A has treated renewal probability 0.91 and incremental contribution -2 dollars. Account B has probability 0.50 and contribution 7 dollars.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M01_response_vs_value.tex)
+
+In this hypothetical comparison, A rises from 0.90 to 0.91 and B from 0.40 to 0.50. A has the higher response probability, but B gains more from the intervention because the untreated probability is much lower. The ranking therefore depends on whether the decision concerns response or incremental value.
+
+Source: M1, Section 1.1, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
 ## Slide 44: A Useful Revision Condition
 

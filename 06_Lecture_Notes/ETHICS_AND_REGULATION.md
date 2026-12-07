@@ -4,6 +4,8 @@ Marketing decisions affect customers' information, access, time, money, and abil
 
 ## Connections Across the Course
 
+Marketing Dialectics begins in Session 1 on January 20 and receives substantial foundational coverage in Session 2 on January 27. Students examine claims, factual and normative premises, customer agency, role responsibilities, and reasonable rejection before applying later analytical methods. Session 14 develops advanced applications to AI, public claims, and regulation. The opening reading route is M9 §§9.1–9.4, §9.11, and §9.30.
+
 | Module | Decision and Analytical Question | Notes | Sessions |
 | --- | --- | --- | --- |
 | M1 | Which customer fields are needed, and where may an AI coding tool process them? | [1.11: Customer Data and the Coding Environment](modules/M01_Marketing_Analytics_and_Python.md#111-customer-data-and-the-coding-environment) | 1 |

@@ -8,6 +8,8 @@ Help students understand and apply marketing analytics, including AI-assisted co
 
 The syllabus and Spring 2027 meeting calendar provide confirmed logistics, dates, course coverage, grading weights, LLM access and course-context preparation expectations, and the final project description. Detailed assignment briefs and rubrics, deadlines, attendance scoring, late-work rules, and assessment-specific AI permissions remain pending. Read `course.json` for the current release pointers; null means absent. Proposed activities in resource guides are planning suggestions.
 
+Teach Marketing Dialectics from Session 1, with substantial foundations in Session 2 and advanced applications in Session 14. Keep M9 as its stable reference-module identifier.
+
 Plan the syllabus and schedule with no guest speakers. Allocate topic coverage to instructor-led sessions and course activities; do not carry forward guest-speaker slots from the predecessor's syllabus.
 
 ## Read in This Order
