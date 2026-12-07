@@ -2,11 +2,19 @@
 
 ## Get the Right Context
 
+Students are expected to have access to an LLM and to ask it to distill the [public course repository](https://github.com/nene88991999/BADM534-Marketing-Analytics) into a reusable course-context summary. No particular vendor or paid subscription is required. Contact the instructor about access difficulties.
+
 Start with [the course map](COURSE_MAP.md). For a particular task, provide your assistant the root [agent guide](AGENTS.md), [course manifest](course.json), the current syllabus, your assignment brief, and the relevant notes or data dictionary. Supply the actual data only when permitted and needed.
 
 For a broad overview, use [llms-full.txt](llms-full.txt). It contains navigation and resource summaries. Read the linked source for details, equations, examples, and qualifications. The full file is generated from repository sources; do not edit it directly.
 
-A private repository URL works only with tools authorized to read that repository. Downloading selected Markdown files gives you a portable alternative. Choose an approved service before uploading nonpublic materials. No paid assistant or particular vendor has been selected for this course.
+The public repository supplies the common source basis for everyone's course context. Ask the assistant to identify the files it actually read, list omissions, and cite paths and headings. Verify its summary against the current sources, save it, and reuse it with the task-specific materials in later conversations. Refresh it when the syllabus or relevant materials change, retaining the repository revision or retrieval date. Different models may produce different summaries and have different context limits.
+
+If the assistant cannot open GitHub or accept the complete portable context, download and supply the current syllabus, course.json, COURSE_MAP.md, this guide, and the relevant module or assignment files. The portable context contains navigation and annotations; linked readings and complete lecture notes may need to be supplied separately. Ask the assistant to flag anything it did not read. Choose an approved service before uploading nonpublic materials. Each assessment's instructions govern AI use in submitted work.
+
+### Build a Shared Course Context
+
+> Use the public Marketing Analytics repository at https://github.com/nene88991999/BADM534-Marketing-Analytics. Read the current syllabus, course.json, COURSE_MAP.md, AGENTS.md, and LLM_GUIDE.md; use llms.txt and llms-full.txt to locate relevant materials. Distill the course into a reusable context summary covering its objectives, module map, core definitions, evidence and ethical-reasoning standards, grading breakdown, project expectations, and unresolved policies. Cite file paths and headings. State the revision or retrieval date and list unread or omitted files. Distinguish requirements from optional activities. Before each new task, identify the additional source files needed and ask me to provide any you cannot access. Preserve this summary for reuse with those sources in later conversations.
 
 ## Useful Prompts
 

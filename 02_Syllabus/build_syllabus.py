@@ -1,4 +1,4 @@
-"""Render the Markdown syllabus to a two-page Illinois-color PDF.
+"""Render the Markdown syllabus to an Illinois-color PDF.
 
 Requires reportlab. Run from any folder with Python; no network access is used.
 Markdown remains the source of prose and tables. Relative PDF links point to GitHub.
@@ -68,7 +68,12 @@ def main():
                 cells=[c.strip() for c in lines[i].strip().strip('|').split('|')]
                 if not all(re.fullmatch(r':?-+:?',c) for c in cells):rows.append(cells)
                 i+=1
-            widths=[118,394] if len(rows[0])==2 else [60,78,374]
+            if len(rows[0]) == 2:
+                widths = [118, 394]
+            elif rows[0] == ['Component', 'Points', 'Weight']:
+                widths = [330, 110, 72]
+            else:
+                widths = [60, 78, 374]
             table=Table([[para(c,'Cell') for c in row] for row in rows],colWidths=widths,
                         hAlign='LEFT',repeatRows=1)
             commands=[('BACKGROUND',(0,0),(-1,0),colors.HexColor('#EEF1F5')),

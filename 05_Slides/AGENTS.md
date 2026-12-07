@@ -6,7 +6,7 @@ Read the root `AGENTS.md`, `course.json`, the session plan, and the relevant mod
 
 Follow the course [writing guide](../WRITING_STYLE.md) in projected text, captions, and presenter notes. State the comparison directly on the slide and develop the explanatory reasoning in the notes. Preserve consequential conditions without repeating generic qualifications.
 
-The released Spring 2027 plan has 15 meetings of 170 minutes. Each deck contains 40–50 slides; the current collection has 45 per meeting. Sessions 8 and 15 support evidence and presentation workshops. There are no guest speakers. Graded presentation requirements, weights, deadlines, and course-wide AI policy remain pending.
+The released Spring 2027 plan has 15 meetings of 170 minutes. Each deck contains 40–50 slides; the current collection has 45 per meeting. Sessions 8 and 15 support evidence and presentation workshops. There are no guest speakers. The syllabus establishes grading weights and LLM access and course-context preparation expectations. Detailed presentation specifications, assessment deadlines and rubrics, and assessment-specific AI permissions remain pending.
 
 Use projected slides for concepts, mechanisms, comparisons, and interpretation. Link complete calculations and runnable Python in the notes and example folders. Every meeting needs a substantive midpoint discussion or activity. The current activities occupy slides 22–26 and minutes 75–100, followed by a ten-minute break. Preserve the 170-minute total and synchronize the source, worksheet, companion, and session plan when changing the sequence.
 

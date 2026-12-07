@@ -8,7 +8,7 @@ The Spring 2027 course meets Wednesdays, 15:30-18:20, in Wohlers Hall, Room 243,
 
 Every meeting includes a 25-minute activity at minutes 75–100, followed by a ten-minute break. Students examine evidence, develop a comparison, answer an objection, and defend or revise a decision. The [session plan](../05_Slides/SESSION_PLAN.md) allocates all 170 minutes and links each worksheet. Complete calculations and Python remain available in the lecture notes and example folders.
 
-The calendar dates are verified against the official university calendar and course listing. Graded presentation requirements, assessment weights, deadlines, attendance and late-work rules, and course-wide AI rules remain to be set. The current syllabus and schedule are linked in [course.json](../course.json).
+The calendar dates are verified against the official university calendar and course listing. The syllabus establishes grading weights, LLM access and course-context preparation expectations, and the final project description. Detailed presentation specifications, assignment deadlines and rubrics, attendance scoring, late-work rules, and assessment-specific AI permissions remain to be set. The current syllabus and schedule are linked in [course.json](../course.json).
 
 ## Learning Objectives
 
@@ -25,11 +25,11 @@ Students should also be able to distinguish firm outcomes from customer value, i
 | 4 | M3 | Regression, interactions, interpretation, uncertainty, and claim support |
 | 5–6 | M4 | Conjoint, product design, concept screening, segmentation, lifetime value, and customer choice |
 | 7 | M5 | Text, sentiment, social media, networks, and review provenance |
-| 8 | M1–M5 | Provisional project-evidence and presentation meeting |
+| 8 | M1–M5 | Project-evidence and midterm presentation meeting |
 | 9–10 | M6 | Experiments, causal comparisons, policy evaluation, and customer outcomes |
 | 11–12 | M7 | Prediction, validation, targeting, recommendation, and access |
 | 13–14 | M8, M9 | Adaptive systems, marketing budgets, generative AI, Marketing Dialectics, retention, and regulation |
-| 15 | M1–M8 | Provisional integrated-decision and presentation meeting |
+| 15 | M1–M8 | Integrated-decision and final presentation meeting |
 
 ## Cases and Applied Work
 

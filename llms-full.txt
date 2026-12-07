@@ -12,7 +12,7 @@ Generated from course.json and the source files identified below. This file cont
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-12-05",
+  "updated_on": "2026-12-06",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -21,7 +21,7 @@ Generated from course.json and the source files identified below. This file cont
       8,
       15
     ],
-    "presentation_meetings_status": "provisional; no assessment requirements released",
+    "presentation_meetings_status": "midterm and final presentations graded; detailed presentation specifications pending",
     "ethics_and_regulation": "integrated across M1\u2013M8, with M9 Marketing Dialectics developed throughout Session 14 and recurring cases"
   },
   "current_syllabus": "02_Syllabus/Marketing_Analytics_Syllabus.md",
@@ -221,6 +221,7 @@ Generated from course.json and the source files identified below. This file cont
     "LLM_GUIDE.md",
     "02_Syllabus/README.md",
     "04_Assignments/README.md",
+    "04_Assignments/Final_Project/README.md",
     "03_Data_and_Code/README.md",
     "06_Lecture_Notes/README.md",
     "06_Lecture_Notes/Preface.md",
@@ -913,15 +914,71 @@ Generated from course.json and the source files identified below. This file cont
     ]
   },
   "syllabus": {
-    "status": "logistics, course outline, and dates available; assessment rules pending",
+    "status": "logistics, dates, grading breakdown, LLM context expectations, and project description available; detailed assessment instructions and remaining policies pending",
     "markdown": "02_Syllabus/Marketing_Analytics_Syllabus.md",
     "pdf": "02_Syllabus/Marketing_Analytics_Syllabus.pdf",
     "term": "Spring 2027",
-    "updated_on": "2026-12-05",
-    "grading_status": "not released",
-    "attendance_and_late_work_policy_status": "not released",
+    "updated_on": "2026-12-06",
+    "grading_status": "released",
+    "attendance_and_late_work_policy_status": "attendance points allocated; scoring and late-work rules not released",
     "calendar_source": "https://senate.illinois.edu/academic_calendars/2026-2027ac.pdf",
-    "course_listing_source": "https://courses.illinois.edu/schedule/2027/spring/BADM/534"
+    "course_listing_source": "https://courses.illinois.edu/schedule/2027/spring/BADM/534",
+    "grading": {
+      "total_points": 200,
+      "components": [
+        {
+          "component": "Three individual assignments: two coding assignments and one essay",
+          "count": 3,
+          "points_each": 10,
+          "points": 30,
+          "weight_percent": 15
+        },
+        {
+          "component": "Initial project plan outline",
+          "points": 10,
+          "weight_percent": 5
+        },
+        {
+          "component": "Project progress checkpoints",
+          "count": 4,
+          "points_each": 10,
+          "points": 40,
+          "weight_percent": 20
+        },
+        {
+          "component": "Midterm project presentation",
+          "points": 15,
+          "weight_percent": 7.5
+        },
+        {
+          "component": "Final project report",
+          "points": 40,
+          "weight_percent": 20
+        },
+        {
+          "component": "Final project presentation",
+          "points": 30,
+          "weight_percent": 15
+        },
+        {
+          "component": "Class engagement",
+          "points": 35,
+          "weight_percent": 17.5,
+          "breakdown": {
+            "five_in_class_coding_activities": 25,
+            "attendance": 5,
+            "discussion_participation": 5
+          }
+        }
+      ]
+    },
+    "llm_access": {
+      "expected": true,
+      "particular_vendor_or_paid_subscription_required": false,
+      "course_preparation": "Distill the public GitHub materials into reusable course context; verify sources, preserve omissions, and refresh the summary as materials change.",
+      "guide": "LLM_GUIDE.md",
+      "assessment_specific_ai_permissions": "not released"
+    }
   },
   "calendar_ical": "02_Syllabus/Marketing_Analytics_Spring_2027.ics",
   "consumer_agency_research": {
@@ -2531,6 +2588,11 @@ Generated from course.json and the source files identified below. This file cont
     "reading_entries": 7,
     "catalog_entries": "Collection 55, I17\u2013I23; curated CDG01; additional causal-description-and-individual-harm",
     "scope": "Exact synthetic intervention equivalence; no empirical reanalysis or benchmark replication; description complexity distinct from power."
+  },
+  "project_description": {
+    "path": "04_Assignments/Final_Project/README.md",
+    "updated_on": "2026-12-06",
+    "status": "description and suggested topics available; deadlines, detailed rubrics, collaboration, submission specifications, and assessment-specific AI permissions pending"
   }
 }
 ```
@@ -2545,7 +2607,7 @@ By Nathan Yang
 
 Marketing decisions, AI-assisted coding, and philosophical reasoning about evidence, purposes, and obligations.
 
-The course provides lecture notes, 15 conceptual session decks of 45 slides each, and a midpoint activity for every meeting. The [Spring 2027 syllabus](02_Syllabus/Marketing_Analytics_Syllabus.md) and dated meeting plan are available. Assignments, grading rules, and assessment policies remain pending.
+The course provides lecture notes, 15 conceptual session decks of 45 slides each, and a midpoint activity for every meeting. The [Spring 2027 syllabus](02_Syllabus/Marketing_Analytics_Syllabus.md) and dated meeting plan are available. The syllabus includes the grading breakdown, LLM access expectations, and the final project description. Detailed assessment instructions and remaining policies will be announced separately.
 
 [Scanlonian Scrutiny](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) provides interactive article assessment on GitHub Pages. The [electricity lesson](08_Wiki/pilot/README.md) remains a local pilot, and the broader wiki remains pending. Reading recommendations and practice guides establish no assigned work.
 
@@ -2575,7 +2637,7 @@ The course provides lecture notes, 15 conceptual session decks of 45 slides each
 
 ## Working with an LLM
 
-Give the assistant `AGENTS.md`, `course.json`, the relevant module guide, and the specific syllabus or assignment file. Ask it to cite repository paths and source URLs, identify missing information, and explain analytical choices. Private GitHub links require authorized access; when a tool cannot access them, download the selected Markdown files and provide those files directly.
+Students are expected to have LLM access and ask the assistant to distill this public repository into reusable course context. Follow the shared prompt in the [Student and LLM Guide](LLM_GUIDE.md), verify the summary, and refresh it as materials change. Supply the current syllabus, `AGENTS.md`, `course.json`, and relevant module or project files. Ask for source paths, omissions, and explanations of analytical choices. When a tool cannot read GitHub directly, download and supply the selected files.
 
 `llms.txt` is a navigation convention. It does not grant access or guarantee that a service reads the repository. `llms-full.txt` supports tools that accept one plain-text attachment.
 
@@ -2711,7 +2773,7 @@ Use **Marketing Analytics** as the course title. Omit the course code from lectu
 
 Help students understand and apply marketing analytics, including AI-assisted coding. Start with the managerial decision, the available information, the analytical question, and the interpretation of the result.
 
-The syllabus and Spring 2027 meeting calendar provide confirmed logistics, dates, and course coverage. Graded assignments, grading weights, attendance and late-work rules, and course-wide AI policy remain pending. Read `course.json` for the current release pointers; null means absent. Proposed activities in resource guides are planning suggestions.
+The syllabus and Spring 2027 meeting calendar provide confirmed logistics, dates, course coverage, grading weights, LLM access and course-context preparation expectations, and the final project description. Detailed assignment briefs and rubrics, deadlines, attendance scoring, late-work rules, and assessment-specific AI permissions remain pending. Read `course.json` for the current release pointers; null means absent. Proposed activities in resource guides are planning suggestions.
 
 Plan the syllabus and schedule with no guest speakers. Allocate topic coverage to instructor-led sessions and course activities; do not carry forward guest-speaker slots from the predecessor's syllabus.
 
@@ -2950,11 +3012,19 @@ M6 §§6.32.1 and 6.33.4 connect [belief calibration and study comparability](01
 
 ## Get the Right Context
 
+Students are expected to have access to an LLM and to ask it to distill the [public course repository](https://github.com/nene88991999/BADM534-Marketing-Analytics) into a reusable course-context summary. No particular vendor or paid subscription is required. Contact the instructor about access difficulties.
+
 Start with [the course map](COURSE_MAP.md). For a particular task, provide your assistant the root [agent guide](AGENTS.md), [course manifest](course.json), the current syllabus, your assignment brief, and the relevant notes or data dictionary. Supply the actual data only when permitted and needed.
 
 For a broad overview, use [llms-full.txt](llms-full.txt). It contains navigation and resource summaries. Read the linked source for details, equations, examples, and qualifications. The full file is generated from repository sources; do not edit it directly.
 
-A private repository URL works only with tools authorized to read that repository. Downloading selected Markdown files gives you a portable alternative. Choose an approved service before uploading nonpublic materials. No paid assistant or particular vendor has been selected for this course.
+The public repository supplies the common source basis for everyone's course context. Ask the assistant to identify the files it actually read, list omissions, and cite paths and headings. Verify its summary against the current sources, save it, and reuse it with the task-specific materials in later conversations. Refresh it when the syllabus or relevant materials change, retaining the repository revision or retrieval date. Different models may produce different summaries and have different context limits.
+
+If the assistant cannot open GitHub or accept the complete portable context, download and supply the current syllabus, course.json, COURSE_MAP.md, this guide, and the relevant module or assignment files. The portable context contains navigation and annotations; linked readings and complete lecture notes may need to be supplied separately. Ask the assistant to flag anything it did not read. Choose an approved service before uploading nonpublic materials. Each assessment's instructions govern AI use in submitted work.
+
+### Build a Shared Course Context
+
+> Use the public Marketing Analytics repository at https://github.com/nene88991999/BADM534-Marketing-Analytics. Read the current syllabus, course.json, COURSE_MAP.md, AGENTS.md, and LLM_GUIDE.md; use llms.txt and llms-full.txt to locate relevant materials. Distill the course into a reusable context summary covering its objectives, module map, core definitions, evidence and ethical-reasoning standards, grading breakdown, project expectations, and unresolved policies. Cite file paths and headings. State the revision or retrieval date and list unread or omitted files. Distinguish requirements from optional activities. Before each new task, identify the additional source files needed and ask me to provide any you cannot access. Preserve this summary for reuse with those sources in later conversations.
 
 ## Useful Prompts
 
@@ -3052,11 +3122,13 @@ Regenerate the file with `python build_calendar.py` after changing meeting dates
 
 ## Assessment Status
 
-The syllabus supplies confirmed logistics, learning objectives, course coverage, materials, and dates. Grading components and weights, assignment deadlines, graded presentation requirements, attendance and late-work rules, and assessment-specific AI permissions have not been established. The historical syllabus does not establish those requirements for this offering.
+The syllabus supplies confirmed logistics, learning objectives, course coverage, dates, and a 200-point grading breakdown. Four project progress checkpoints receive 40 points, the midterm presentation receives 15, and class engagement receives 35. The final project report and presentation receive 40 and 30 points. The [project description](../04_Assignments/Final_Project/README.md) includes suggested analytical and dialectical topics, including retailer conference calls and public lobbying data.
+
+Students are expected to have LLM access and to distill the public GitHub materials into reusable course context, following the [Student and LLM Guide](../LLM_GUIDE.md). Assignment deadlines, collaboration arrangements, submission specifications, detailed rubrics, attendance scoring, late-work rules, and assessment-specific AI permissions remain pending. The historical syllabus is a reference; current requirements are stated in the released syllabus.
 
 ## Editing and Reproduction
 
-Edit `Marketing_Analytics_Syllabus.md`, then run `python build_syllabus.py` with ReportLab installed. The PDF uses the same Markdown prose and tables, embedded fonts, and Illinois colors. Relative links in the PDF resolve to the public GitHub repository. Visually inspect both pages after rebuilding.
+Edit `Marketing_Analytics_Syllabus.md`, then run `python build_syllabus.py` with ReportLab installed. The PDF uses the same Markdown prose and tables, embedded fonts, and Illinois colors. Relative links in the PDF resolve to the public GitHub repository. Visually inspect every page after rebuilding.
 
 Update the meeting fields and release pointers in [course.json](../course.json), the [structured session plan](../05_Slides/session_plan.json), and the [teaching plan](TEACHING_PLAN.md) when logistics or dates change. Regenerate the portable LLM context from reviewed sources. The original sample syllabus and templates remain in the instructor's Dropbox folder.
 
@@ -3072,11 +3144,94 @@ The syllabus also identifies critical examination of methodological authority as
 
 # Assignments
 
-**Status: no assignments released.** Example activities in the resource library are planning suggestions.
+The [syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md#grading-breakdown) establishes a 200-point grading breakdown. The [final project description](Final_Project/README.md) covers the project question, report and presentations, four progress checkpoints, and suggested analytical and dialectical topics. Each checkpoint is worth 10 points and shows visible completed work. The midterm deliverable is a presentation.
 
-Create one folder for each assignment with a complete Markdown brief, rubric, starter files, and links to required data. State the version, release/due dates with timezone, submission format, collaboration rules, AI-use policy, disclosure requirements, and grading criteria. Keep answer keys outside the student repository.
+Detailed briefs and rubrics, deadlines, submission specifications, collaboration rules, attendance scoring, late-work rules, and assessment-specific AI permissions remain pending. The LLM access and course-context preparation expectations appear in the syllabus and [Student and LLM Guide](../LLM_GUIDE.md). Example activities in the resource library remain optional unless assigned separately.
 
-Add released assignments to `released_assignments` in [course.json](../course.json). Do not infer assessment rules from the historical syllabus or a template.
+For each complete assignment release, include a Markdown brief, rubric, starter files, and links to required data. State the version, release/due dates with timezone, submission format, collaboration rules, AI-use policy, disclosure requirements, and grading criteria. Keep answer keys outside the student repository.
+
+Add complete released assignments to `released_assignments` in [course.json](../course.json). The `project_description` pointer identifies the available overview while operational assessment instructions remain pending. Do not infer additional rules from the historical syllabus or a template.
+
+---
+
+## Source: 04_Assignments/Final_Project/README.md
+
+# Final Project: Marketing Decisions, Evidence, and Justification
+
+**BADM 534 | Marketing Analytics | Spring 2027**
+
+Investigate a marketing decision or practice whose consequences matter to customers, firms, or the public. Define the question before selecting a method. A project can examine customer behavior, compare feasible policies, investigate a potentially unethical practice, or assess the authority of an influential empirical claim. Its contribution is a supported answer and a reasoned recommendation.
+
+The [syllabus](../../02_Syllabus/Marketing_Analytics_Syllabus.md#grading-breakdown) establishes the grading allocation. This description supplies the project scope and suggested topics. Deadlines, collaboration arrangements, submission specifications, detailed rubrics, and assessment-specific AI permissions will be announced separately. Suggested topics and stages do not establish submission dates.
+
+## Project Question and Evidence
+
+Identify who makes the decision, which actions are feasible, who experiences their consequences, and what information is available at that time. Choose a manageable population, period, and set of sources. Explain how records were produced, what the sample covers, and how missing observations or selective disclosure affect interpretation. Preserve source dates, versions, units, and definitions.
+
+Use methods that answer the question. Descriptive analysis, prediction, qualitative source analysis, and dialectical reasoning can each support a strong project. A causal claim needs an explicit estimand and a defensible account of identification. A statistically significant result is not a project objective. A supported finding that challenges the initial hypothesis, or establishes a consequential limit on what can be inferred, is valuable.
+
+## Deliverables and Progress
+
+| Component | Points | Purpose |
+| --- | --- | --- |
+| Initial project plan outline | 10 | State the decision, question, prospective evidence, and feasible analytical approach. |
+| Four project progress checkpoints | 40, 10 each | Show completed work, checks, changes, and the next substantive step. |
+| Midterm project presentation | 15 | Explain the question, evidence assembled, preliminary analysis, and remaining decisions. |
+| Final project report | 40 | Develop the evidence, analysis, interpretation, and justified recommendation. |
+| Final project presentation | 30 | Explain the decision and defend the findings and reasoning. |
+
+These project components total 135 of the course's 200 points. The midterm deliverable is a presentation. Each checkpoint should show a concrete artifact and explain the progress it represents. One possible sequence is a source register and data dictionary; a checked descriptive analysis or coded document sample; a substantive comparison with competing explanations; and revised figures, interpretations, and an argument responding to criticism. Qualitative and dialectical projects can show progress through annotated passages, coding decisions, evidence matrices, and revised arguments.
+
+The final report should connect the question and source evidence to the methods, findings, uncertainty, and recommendation. Include readable figures or tables, source references, and reproducible code or a documented qualitative coding procedure. Explain the strongest objection to the recommendation and what evidence or reasoning would change it. Distinguish factual findings, assumptions, and the normative premises supporting a judgment about what should be done.
+
+## Dialectical Inquiry
+
+Begin with a disputed practice and reconstruct the strongest justification offered for it. Identify the factual and normative premises, the people who bear its burdens, and a feasible alternative. Develop the strongest objection, then assess a serious reply. Revise the claim where the evidence or reasoning requires it. A disagreement can remain unresolved when a consequential premise is unsettled.
+
+For a Scanlonian analysis, explain the reasons that particular affected people could offer against a principle permitting the practice and against a feasible alternative. Commercial gains and aggregate benefits belong in the analysis alongside the distribution of burdens and the strength of individual objections. Kantian questions can concern consent, authority, and whose ends the practice serves. Confucian questions can concern role obligations, trust, and conduct within commercial relationships. Use the [Marketing Dialectics notes](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md) and their cited sources to develop the chosen argument.
+
+The [argument record](../../07_Labs/Philosophical_Arguments/ARGUMENT_RECORD.md) provides a structure for premises, counterexamples, replies, and revision. Assess arguments by their evidence and reasoning. Agreement with an instructor's preferred conclusion is not an assessment objective.
+
+## Suggested Dialectical Projects
+
+### Retailer Practices in Conference Calls
+
+Investigate whether a retailer's descriptions of pricing, fees, cancellation, personalization, or customer targeting reveal a practice that warrants ethical scrutiny. Start with a defined set of firms, calls, dates, and search terms. Preserve calls with no matches and distinguish unavailable text from an observed absence. Read passages in context, including who is speaking, the question being answered, and whether the statement concerns a proposal, a capability, or an implemented practice.
+
+The [earnings-call example](../../03_Data_and_Code/Earnings_Calls/README.md) supplies public metadata, counts, source URLs, course-authored paraphrases, and runnable analysis. Full transcripts are not included in that public export. Students needing original passages should consult accessible source transcripts and record their provenance and access conditions.
+
+Compare relevant statements with customer terms, price disclosures, company clarifications, public complaints, or regulatory records where available. Record what each source establishes and retain evidence that challenges the initial concern. A dictionary match identifies language for review; implementation, customer harm, and an ethical conclusion each need their own supporting argument. A complaint records an allegation whose evidentiary status should remain clear.
+
+Construct an evidence matrix linking the statement, business justification, affected customer's reasons, corroboration, strongest reply, and feasible alternative. For example, examine whether a defense based on customer convenience survives evidence about cancellation barriers, or whether a pricing practice respects customers' ability to understand and refuse the terms. Such questions guide investigation without presupposing misconduct by a named firm.
+
+### Conflicts of Interest in Public Lobbying Data
+
+Examine whether a retailer's or platform's policy advocacy conflicts with a duty, public commitment, or role responsibility. Specify the responsibility first, the commercial interest that could interfere with it, and the evidence connecting the two. A difference between public rhetoric and documented advocacy can motivate inquiry; the argument must establish why that difference matters for the responsibility at issue.
+
+For a US federal project, begin with the official [LDA registrations and quarterly activity search](https://lda.gov/filings/public/filing/search/) and [registrant and client identifier lookup](https://lda.gov/registrants/public/registrant-client/lookup/). These sources support a defined sample of disclosed clients, registrants, reporting periods, amounts, and issue descriptions. The [LDA API documentation](https://lda.gov/api/) provides an additional retrieval route. Source links checked December 6, 2026. Other jurisdictions require their own disclosure sources and definitions.
+
+Resolve firm and affiliate names, distinguish clients from lobbying registrants, and document amendments and duplicate records before calculating totals. Preserve the scope of a reported amount; allocating a filing's total to a particular issue requires additional evidence. Obtain a firm's actual policy position from a documented statement, submission, or other attributable source when the issue description alone leaves it unclear. Attribute a trade association's position to an individual member only with supporting evidence.
+
+Compare advocacy with dated customer-facing commitments and the strongest business justification. Identify the people affected by the proposed policy and evaluate the reasons for alternative rules. Useful outputs include a firm-issue timeline, an entity-matching table, and an argument connecting a specific duty, interest, and proposed safeguard. Spending levels alone do not establish improper influence, a legal violation, or a causal effect on policy. If campaign finance is relevant, use the [FEC's separate data sources](https://www.fec.gov/data/browse-data/) and retain the distinctions among contributions, independent expenditures, and lobbying records.
+
+### Customer Agency and Commercial Objectives
+
+Examine a recommendation, subscription, or engagement practice where the customer's stated goal may conflict with the firm's objective. Compare the existing practice with a feasible design that supports informed refusal, cancellation, a spending boundary, or a stopping point. Assess what behavioral evidence establishes about customer choice and which further premises support a claim about welfare or consent. The [conflicts-of-interest example](../../03_Data_and_Code/Conflicts_of_Interest/README.md) offers explicitly synthetic policy comparisons; an application to a real firm needs evidence about that firm's practice.
+
+### Methodological Authority and Public Claims
+
+Select an influential empirical claim about marketing or a customer-facing policy. Reconstruct its sample, estimand, assumptions, uncertainty, and proposed action. Compare the strongest defense of the claim with a substantive alternative explanation and the consequences of mistaken reassurance or mistaken intervention. Use the [causal-authority exercise](../../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) or [household-cost disclosures](../../03_Data_and_Code/Utility_Cost_Recovery/README.md) as starting points. Explain which conclusion survives criticism and what action remains justified under uncertainty.
+
+## Further Marketing Analytics Ideas
+
+- **Customer segmentation and retention:** compare usage patterns or needs, assess whether segments remain stable across samples, and justify a service decision. The [mHealth examples](../../03_Data_and_Code/mHealth/README.md) provide starting materials; interpret unobserved behavior according to the recording process.
+- **Retail access and service design:** compare customers' access to stores or services, examine how geographic definitions change the comparison, and evaluate a feasible service alternative. Begin with [retail accessibility](../../03_Data_and_Code/Retail_Accessibility/README.md).
+- **Pricing communication and customer understanding:** compare displayed charges, contractual terms, and a customer's decision. Assess whether the chosen measure captures the burden at issue and whether clearer communication resolves the objection. The [Grubhub case](../../03_Data_and_Code/Grubhub/README.md) distinguishes legal records, examples, and empirical evidence.
+- **AI representations of customers:** evaluate what a customer model predicts, whose goals it encodes, and the authority to use it in a recommendation. The [virtual-twins example](../../03_Data_and_Code/Virtual_Twins/README.md) offers controlled illustrations whose synthetic status should be preserved.
+
+## LLMs and Reproduction
+
+Use the [Student and LLM Guide](../../LLM_GUIDE.md) to establish shared course context. Assessment-specific instructions will govern AI use in submitted work. When using a permitted assistant, preserve source passages and calculations needed to check its output, verify citations and numerical claims, and describe material assistance accurately. Keep source evidence separate from generated interpretations. Reproduction should make the path from the inputs to the conclusion inspectable.
 
 ---
 
@@ -4304,7 +4459,7 @@ Read the root `AGENTS.md`, `course.json`, the session plan, and the relevant mod
 
 Follow the course [writing guide](../WRITING_STYLE.md) in projected text, captions, and presenter notes. State the comparison directly on the slide and develop the explanatory reasoning in the notes. Preserve consequential conditions without repeating generic qualifications.
 
-The released Spring 2027 plan has 15 meetings of 170 minutes. Each deck contains 40–50 slides; the current collection has 45 per meeting. Sessions 8 and 15 support evidence and presentation workshops. There are no guest speakers. Graded presentation requirements, weights, deadlines, and course-wide AI policy remain pending.
+The released Spring 2027 plan has 15 meetings of 170 minutes. Each deck contains 40–50 slides; the current collection has 45 per meeting. Sessions 8 and 15 support evidence and presentation workshops. There are no guest speakers. The syllabus establishes grading weights and LLM access and course-context preparation expectations. Detailed presentation specifications, assessment deadlines and rubrics, and assessment-specific AI permissions remain pending.
 
 Use projected slides for concepts, mechanisms, comparisons, and interpretation. Link complete calculations and runnable Python in the notes and example folders. Every meeting needs a substantive midpoint discussion or activity. The current activities occupy slides 22–26 and minutes 75–100, followed by a ten-minute break. Preserve the 170-minute total and synchronize the source, worksheet, companion, and session plan when changing the sequence.
 
@@ -5339,7 +5494,7 @@ By Nathan Yang
 
 The course meets on 15 Wednesdays from January 20 through May 5, 2027, excluding March 17 for spring break. Each meeting runs from 15:30 to 18:20 in Wohlers Hall, Room 243. The [syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) records confirmed logistics and course requirements. There are no guest speakers.
 
-Each deck contains 45 slides, including the cover and two artistic illustrations. Projected material develops concepts, mechanisms, and interpretation. The linked lecture notes and example folders contain the complete calculations, Python programs, and extended cases. Sessions 8 and 15 support evidence and presentation workshops; graded presentation requirements remain pending.
+Each deck contains 45 slides, including the cover and two artistic illustrations. Projected material develops concepts, mechanisms, and interpretation. The linked lecture notes and example folders contain the complete calculations, Python programs, and extended cases. Sessions 8 and 15 support evidence and presentation workshops; the syllabus establishes presentation weights, while detailed presentation specifications remain pending.
 
 ## Meeting Rhythm
 
@@ -5545,7 +5700,7 @@ The Spring 2027 course meets Wednesdays, 15:30-18:20, in Wohlers Hall, Room 243,
 
 Every meeting includes a 25-minute activity at minutes 75–100, followed by a ten-minute break. Students examine evidence, develop a comparison, answer an objection, and defend or revise a decision. The [session plan](../05_Slides/SESSION_PLAN.md) allocates all 170 minutes and links each worksheet. Complete calculations and Python remain available in the lecture notes and example folders.
 
-The calendar dates are verified against the official university calendar and course listing. Graded presentation requirements, assessment weights, deadlines, attendance and late-work rules, and course-wide AI rules remain to be set. The current syllabus and schedule are linked in [course.json](../course.json).
+The calendar dates are verified against the official university calendar and course listing. The syllabus establishes grading weights, LLM access and course-context preparation expectations, and the final project description. Detailed presentation specifications, assignment deadlines and rubrics, attendance scoring, late-work rules, and assessment-specific AI permissions remain to be set. The current syllabus and schedule are linked in [course.json](../course.json).
 
 ## Learning Objectives
 
@@ -5562,11 +5717,11 @@ Students should also be able to distinguish firm outcomes from customer value, i
 | 4 | M3 | Regression, interactions, interpretation, uncertainty, and claim support |
 | 5–6 | M4 | Conjoint, product design, concept screening, segmentation, lifetime value, and customer choice |
 | 7 | M5 | Text, sentiment, social media, networks, and review provenance |
-| 8 | M1–M5 | Provisional project-evidence and presentation meeting |
+| 8 | M1–M5 | Project-evidence and midterm presentation meeting |
 | 9–10 | M6 | Experiments, causal comparisons, policy evaluation, and customer outcomes |
 | 11–12 | M7 | Prediction, validation, targeting, recommendation, and access |
 | 13–14 | M8, M9 | Adaptive systems, marketing budgets, generative AI, Marketing Dialectics, retention, and regulation |
-| 15 | M1–M8 | Provisional integrated-decision and presentation meeting |
+| 15 | M1–M8 | Integrated-decision and final presentation meeting |
 
 ## Cases and Applied Work
 
@@ -5985,6 +6140,7 @@ Executed November 2, 2026 using the supplied snapshot. Four analysis programs an
 | Class Meetings | Wednesdays, 15:30-18:20 (3:30-6:20 p.m.) |
 | Location | Wohlers Hall, Room 243 |
 | Meeting Dates | January 20-May 5, 2027; no class March 17 |
+| Public GitHub | [BADM534-Marketing-Analytics](https://github.com/nene88991999/BADM534-Marketing-Analytics) |
 
 ## Course Description
 
@@ -6006,7 +6162,52 @@ Students use AI-assisted Python to specify questions, verify calculations, and i
 
 Each 170-minute meeting combines conceptual explanations, visual comparisons, worked examples, and a 25-minute midpoint discussion or activity. Students predict results, assess evidence, and defend or revise conclusions. Each deck contains 45 slides. The 15 meetings include two project discussion and presentation sessions whose requirements will be specified separately.
 
+---
+
+## LLM Access and Course Context
+
 The [course repository](https://github.com/nene88991999/BADM534-Marketing-Analytics) provides downloadable [lecture notes](../06_Lecture_Notes/README.md), [slides and activity worksheets](../05_Slides/README.md), and [data with complete runnable Python](../03_Data_and_Code/README.md). Markdown companions support search and LLM use. Resource recommendations provide background; assigned readings will be identified separately.
+
+Students are expected to have access to an LLM and to ask it to distill the public GitHub materials into a reusable course-context summary. Begin with the syllabus, course manifest, course map, and [Student and LLM Guide](../LLM_GUIDE.md). Save and refresh the summary, then supply it with the relevant readings in subsequent conversations. This gives everyone a common source basis for their course context. No particular vendor or paid subscription is required. The guide provides a shared prompt and instructions for supplying files the assistant cannot access.
+
+## Grading Breakdown
+
+Course grades are based on 200 points.
+
+| Component | Points | Weight |
+| --- | --- | --- |
+| Three individual assignments: two coding assignments and one essay | 30 (10 each) | 15% |
+| Initial project plan outline | 10 | 5% |
+| Four project progress checkpoints | 40 (10 each) | 20% |
+| Midterm project presentation | 15 | 7.5% |
+| Final project report | 40 | 20% |
+| Final project presentation | 30 | 15% |
+| Class engagement | 35 | 17.5% |
+| **Total** | **200** | **100%** |
+
+Class engagement comprises five in-class coding activities worth 5 points each, attendance worth 5 points, and discussion participation worth 5 points. The midterm deliverable is a presentation. Four progress checkpoints document completed project work, the checks performed, changes since the preceding stage, and the next substantive step. Each checkpoint should show a concrete artifact, such as a data dictionary, coded source passages, working analysis, or a figure with an interpretation.
+
+## Course Policies
+
+Attendance scoring, late-work rules, assignment deadlines, presentation specifications, and assessment-specific AI permissions will be announced separately. The LLM access and course-context preparation expectations above apply to course preparation; each assessment's instructions govern AI use in submitted work. Contact Nathan Yang at [ncyang@illinois.edu](mailto:ncyang@illinois.edu) for questions, access difficulties, or office hours.
+
+---
+
+## Final Project
+
+Investigate a marketing decision or practice using evidence and methods appropriate to the question. Define the decision maker, affected customers, feasible alternatives, and the information available. Document data provenance and sample coverage, produce reproducible analysis, assess uncertainty and competing explanations, and justify a recommendation. Descriptive analysis, prediction, qualitative inquiry, and dialectical examination can each support a strong project. Causal claims require a defensible identification argument.
+
+The final report should connect the question and source evidence to the analysis, findings, customer consequences, strongest objection, and conditions for revising the recommendation. Include source references, clearly labeled figures or tables, and reproducible code or a documented qualitative coding procedure. The presentation should explain the decision and defend the evidence and reasoning. Assessment emphasizes the quality of the inquiry and justification; a supported finding that challenges the initial hypothesis is valuable.
+
+## Suggested Project Ideas
+
+- **Retailer practices in conference calls:** investigate pricing, fees, cancellation barriers, or targeting. Compare executives' statements with other evidence, the retailer's strongest justification, customers' objections, and feasible alternatives.
+- **Conflicts of interest in public lobbying data:** connect disclosed clients, issues, spending, and positions to a firm's duties or public commitments. Examine who bears the consequences and what evidence supports a conflict or a competing explanation.
+- **Customer segmentation and retention:** identify differences in customer needs or usage, assess group stability, and evaluate a proposed service or retention decision.
+- **Recommendation systems and customer agency:** compare recommendations against customers' stated goals; examine whose objectives prevail and whether customers can refuse or revise them.
+- **Evidence and methodological authority:** assess an influential marketing or policy claim, reconstruct its premises and uncertainty, and defend what action or further investigation the evidence warrants.
+
+The [project description and topic guide](../04_Assignments/Final_Project/README.md) develops these ideas, including further dialectical projects and starting materials. Topics are suggestions. Deadlines, collaboration arrangements, submission specifications, detailed rubrics, and assessment-specific AI permissions will be announced separately.
 
 ---
 
@@ -6038,10 +6239,6 @@ All meetings are on Wednesdays, 15:30-18:20, in Wohlers Hall, Room 243.
 Spring break runs from March 13 at 1:00 p.m. through March 22 at 7:00 a.m.; there is no class on March 17. Martin Luther King Jr. Day falls on Monday, January 18, before the first meeting. Regular instruction ends May 5, followed by reading day on May 6. No regular course meetings are scheduled during the May 7-13 final examination period. Any final examination arrangements will be specified separately.
 
 The dates follow the [Illinois Senate 2026-2027 academic calendar](https://senate.illinois.edu/academic_calendars/2026-2027ac.pdf) and the [Spring 2027 course listing](https://courses.illinois.edu/schedule/2027/spring/BADM/534).
-
-## Assessments and Course Policies
-
-Assessment components, grading weights, submission deadlines, presentation requirements, attendance and late-work rules, and assessment-specific AI permissions are to be announced. Contact Nathan Yang at [ncyang@illinois.edu](mailto:ncyang@illinois.edu) for questions or to arrange office hours.
 
 ---
 

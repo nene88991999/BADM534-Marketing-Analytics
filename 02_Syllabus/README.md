@@ -14,11 +14,13 @@ Regenerate the file with `python build_calendar.py` after changing meeting dates
 
 ## Assessment Status
 
-The syllabus supplies confirmed logistics, learning objectives, course coverage, materials, and dates. Grading components and weights, assignment deadlines, graded presentation requirements, attendance and late-work rules, and assessment-specific AI permissions have not been established. The historical syllabus does not establish those requirements for this offering.
+The syllabus supplies confirmed logistics, learning objectives, course coverage, dates, and a 200-point grading breakdown. Four project progress checkpoints receive 40 points, the midterm presentation receives 15, and class engagement receives 35. The final project report and presentation receive 40 and 30 points. The [project description](../04_Assignments/Final_Project/README.md) includes suggested analytical and dialectical topics, including retailer conference calls and public lobbying data.
+
+Students are expected to have LLM access and to distill the public GitHub materials into reusable course context, following the [Student and LLM Guide](../LLM_GUIDE.md). Assignment deadlines, collaboration arrangements, submission specifications, detailed rubrics, attendance scoring, late-work rules, and assessment-specific AI permissions remain pending. The historical syllabus is a reference; current requirements are stated in the released syllabus.
 
 ## Editing and Reproduction
 
-Edit `Marketing_Analytics_Syllabus.md`, then run `python build_syllabus.py` with ReportLab installed. The PDF uses the same Markdown prose and tables, embedded fonts, and Illinois colors. Relative links in the PDF resolve to the public GitHub repository. Visually inspect both pages after rebuilding.
+Edit `Marketing_Analytics_Syllabus.md`, then run `python build_syllabus.py` with ReportLab installed. The PDF uses the same Markdown prose and tables, embedded fonts, and Illinois colors. Relative links in the PDF resolve to the public GitHub repository. Visually inspect every page after rebuilding.
 
 Update the meeting fields and release pointers in [course.json](../course.json), the [structured session plan](../05_Slides/session_plan.json), and the [teaching plan](TEACHING_PLAN.md) when logistics or dates change. Regenerate the portable LLM context from reviewed sources. The original sample syllabus and templates remain in the instructor's Dropbox folder.
 

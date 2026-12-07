@@ -4,7 +4,7 @@ By Nathan Yang
 
 Marketing decisions, AI-assisted coding, and philosophical reasoning about evidence, purposes, and obligations.
 
-The course provides lecture notes, 15 conceptual session decks of 45 slides each, and a midpoint activity for every meeting. The [Spring 2027 syllabus](02_Syllabus/Marketing_Analytics_Syllabus.md) and dated meeting plan are available. Assignments, grading rules, and assessment policies remain pending.
+The course provides lecture notes, 15 conceptual session decks of 45 slides each, and a midpoint activity for every meeting. The [Spring 2027 syllabus](02_Syllabus/Marketing_Analytics_Syllabus.md) and dated meeting plan are available. The syllabus includes the grading breakdown, LLM access expectations, and the final project description. Detailed assessment instructions and remaining policies will be announced separately.
 
 [Scanlonian Scrutiny](https://nene88991999.github.io/BADM534-Marketing-Analytics/scanlon/) provides interactive article assessment on GitHub Pages. The [electricity lesson](08_Wiki/pilot/README.md) remains a local pilot, and the broader wiki remains pending. Reading recommendations and practice guides establish no assigned work.
 
@@ -34,7 +34,7 @@ The course provides lecture notes, 15 conceptual session decks of 45 slides each
 
 ## Working with an LLM
 
-Give the assistant `AGENTS.md`, `course.json`, the relevant module guide, and the specific syllabus or assignment file. Ask it to cite repository paths and source URLs, identify missing information, and explain analytical choices. Private GitHub links require authorized access; when a tool cannot access them, download the selected Markdown files and provide those files directly.
+Students are expected to have LLM access and ask the assistant to distill this public repository into reusable course context. Follow the shared prompt in the [Student and LLM Guide](LLM_GUIDE.md), verify the summary, and refresh it as materials change. Supply the current syllabus, `AGENTS.md`, `course.json`, and relevant module or project files. Ask for source paths, omissions, and explanations of analytical choices. When a tool cannot read GitHub directly, download and supply the selected files.
 
 `llms.txt` is a navigation convention. It does not grant access or guarantee that a service reads the repository. `llms-full.txt` supports tools that accept one plain-text attachment.
 

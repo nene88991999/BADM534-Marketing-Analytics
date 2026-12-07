@@ -3,7 +3,7 @@
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-12-05",
+  "updated_on": "2026-12-06",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -12,7 +12,7 @@
       8,
       15
     ],
-    "presentation_meetings_status": "provisional; no assessment requirements released",
+    "presentation_meetings_status": "midterm and final presentations graded; detailed presentation specifications pending",
     "ethics_and_regulation": "integrated across M1–M8, with M9 Marketing Dialectics developed throughout Session 14 and recurring cases"
   },
   "current_syllabus": "02_Syllabus/Marketing_Analytics_Syllabus.md",
@@ -212,6 +212,7 @@
     "LLM_GUIDE.md",
     "02_Syllabus/README.md",
     "04_Assignments/README.md",
+    "04_Assignments/Final_Project/README.md",
     "03_Data_and_Code/README.md",
     "06_Lecture_Notes/README.md",
     "06_Lecture_Notes/Preface.md",
@@ -904,15 +905,71 @@
     ]
   },
   "syllabus": {
-    "status": "logistics, course outline, and dates available; assessment rules pending",
+    "status": "logistics, dates, grading breakdown, LLM context expectations, and project description available; detailed assessment instructions and remaining policies pending",
     "markdown": "02_Syllabus/Marketing_Analytics_Syllabus.md",
     "pdf": "02_Syllabus/Marketing_Analytics_Syllabus.pdf",
     "term": "Spring 2027",
-    "updated_on": "2026-12-05",
-    "grading_status": "not released",
-    "attendance_and_late_work_policy_status": "not released",
+    "updated_on": "2026-12-06",
+    "grading_status": "released",
+    "attendance_and_late_work_policy_status": "attendance points allocated; scoring and late-work rules not released",
     "calendar_source": "https://senate.illinois.edu/academic_calendars/2026-2027ac.pdf",
-    "course_listing_source": "https://courses.illinois.edu/schedule/2027/spring/BADM/534"
+    "course_listing_source": "https://courses.illinois.edu/schedule/2027/spring/BADM/534",
+    "grading": {
+      "total_points": 200,
+      "components": [
+        {
+          "component": "Three individual assignments: two coding assignments and one essay",
+          "count": 3,
+          "points_each": 10,
+          "points": 30,
+          "weight_percent": 15
+        },
+        {
+          "component": "Initial project plan outline",
+          "points": 10,
+          "weight_percent": 5
+        },
+        {
+          "component": "Project progress checkpoints",
+          "count": 4,
+          "points_each": 10,
+          "points": 40,
+          "weight_percent": 20
+        },
+        {
+          "component": "Midterm project presentation",
+          "points": 15,
+          "weight_percent": 7.5
+        },
+        {
+          "component": "Final project report",
+          "points": 40,
+          "weight_percent": 20
+        },
+        {
+          "component": "Final project presentation",
+          "points": 30,
+          "weight_percent": 15
+        },
+        {
+          "component": "Class engagement",
+          "points": 35,
+          "weight_percent": 17.5,
+          "breakdown": {
+            "five_in_class_coding_activities": 25,
+            "attendance": 5,
+            "discussion_participation": 5
+          }
+        }
+      ]
+    },
+    "llm_access": {
+      "expected": true,
+      "particular_vendor_or_paid_subscription_required": false,
+      "course_preparation": "Distill the public GitHub materials into reusable course context; verify sources, preserve omissions, and refresh the summary as materials change.",
+      "guide": "LLM_GUIDE.md",
+      "assessment_specific_ai_permissions": "not released"
+    }
   },
   "calendar_ical": "02_Syllabus/Marketing_Analytics_Spring_2027.ics",
   "consumer_agency_research": {
@@ -2522,5 +2579,10 @@
     "reading_entries": 7,
     "catalog_entries": "Collection 55, I17–I23; curated CDG01; additional causal-description-and-individual-harm",
     "scope": "Exact synthetic intervention equivalence; no empirical reanalysis or benchmark replication; description complexity distinct from power."
+  },
+  "project_description": {
+    "path": "04_Assignments/Final_Project/README.md",
+    "updated_on": "2026-12-06",
+    "status": "description and suggested topics available; deadlines, detailed rubrics, collaboration, submission specifications, and assessment-specific AI permissions pending"
   }
 }

@@ -6,7 +6,7 @@ By Nathan Yang
 
 The course meets on 15 Wednesdays from January 20 through May 5, 2027, excluding March 17 for spring break. Each meeting runs from 15:30 to 18:20 in Wohlers Hall, Room 243. The [syllabus](../02_Syllabus/Marketing_Analytics_Syllabus.md) records confirmed logistics and course requirements. There are no guest speakers.
 
-Each deck contains 45 slides, including the cover and two artistic illustrations. Projected material develops concepts, mechanisms, and interpretation. The linked lecture notes and example folders contain the complete calculations, Python programs, and extended cases. Sessions 8 and 15 support evidence and presentation workshops; graded presentation requirements remain pending.
+Each deck contains 45 slides, including the cover and two artistic illustrations. Projected material develops concepts, mechanisms, and interpretation. The linked lecture notes and example folders contain the complete calculations, Python programs, and extended cases. Sessions 8 and 15 support evidence and presentation workshops; the syllabus establishes presentation weights, while detailed presentation specifications remain pending.
 
 ## Meeting Rhythm
 

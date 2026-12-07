@@ -6,7 +6,7 @@ Use **Marketing Analytics** as the course title. Omit the course code from lectu
 
 Help students understand and apply marketing analytics, including AI-assisted coding. Start with the managerial decision, the available information, the analytical question, and the interpretation of the result.
 
-The syllabus and Spring 2027 meeting calendar provide confirmed logistics, dates, and course coverage. Graded assignments, grading weights, attendance and late-work rules, and course-wide AI policy remain pending. Read `course.json` for the current release pointers; null means absent. Proposed activities in resource guides are planning suggestions.
+The syllabus and Spring 2027 meeting calendar provide confirmed logistics, dates, course coverage, grading weights, LLM access and course-context preparation expectations, and the final project description. Detailed assignment briefs and rubrics, deadlines, attendance scoring, late-work rules, and assessment-specific AI permissions remain pending. Read `course.json` for the current release pointers; null means absent. Proposed activities in resource guides are planning suggestions.
 
 Plan the syllabus and schedule with no guest speakers. Allocate topic coverage to instructor-led sessions and course activities; do not carry forward guest-speaker slots from the predecessor's syllabus.
 
