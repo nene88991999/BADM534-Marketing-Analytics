@@ -141,7 +141,7 @@ def main():
 \noindent{\color{IlliniOrange}\rule{\textwidth}{2pt}}\par
 \vspace{.7cm}
 {\large By Nathan Yang\par}
-{\large December 5, 2026\par}
+{\large December 7, 2026\par}
 \end{titlepage}
 \pagenumbering{roman}
 \hypersetup{pageanchor=true}
@@ -189,7 +189,7 @@ def main():
 \noindent{\color{IlliniOrange}\rule{\textwidth}{2pt}}\par
 \vspace{.7cm}
 {\large By Nathan Yang\par}
-{\large December 5, 2026\par}
+{\large December 7, 2026\par}
 \end{titlepage}
 \pagenumbering{roman}
 \hypersetup{pageanchor=true}
@@ -208,7 +208,7 @@ def main():
     run([args.tectonic,'--keep-logs','--outdir',build,standalone])
     shutil.copy2(build/'Marketing_Dialectics.pdf',ROOT/'Marketing_Dialectics.pdf')
     for (stem, title, prefix, figure_prefix, case_date), case_fragment in zip(cases, case_fragments):
-        case_intro = standalone_intro.replace('December 5, 2026', case_date).replace('Marketing Dialectics', title).replace(
+        case_intro = standalone_intro.replace('December 7, 2026', case_date).replace('Marketing Dialectics', title).replace(
             r'\setcounter{chapter}{8}', '')
         case_tex = ROOT/f'{stem}_Case.tex'
         content = case_intro + case_fragment + '\n\\end{document}\n'

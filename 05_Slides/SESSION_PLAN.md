@@ -201,3 +201,7 @@ The [causal-methods worksheet](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORI
 ## Causal Information and Individual Harm
 
 Session 2, slide 42, adds treatment versions to the interpretation of a valid data field. Session 10, slide 45, compares models with identical complete hard-intervention distributions, zero average effects, and harmed shares of zero and one half. Session 11, slide 43, connects stability tests to information use in causal benchmarks. Session 14, slide 13, connects the unresolved individual burdens to reasons for action. The [25-minute exercise](../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md) is an optional discussion alternative. It leaves the scheduled midpoint activity and timing unchanged unless the instructor selects that alternative. All 15 meetings retain 45 slides and 170 minutes.
+
+## Methodological Form and Documentary Evidence
+
+Use [Presentation, Records, and a Decision](../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md) for eight minutes of Session 1's closing 30-minute block, alongside slide 41. Return to the assignment account on Session 2, slide 37. Session 14, slide 34, connects the case to the authority of methods; the case is an alternative source pair within the existing 25-minute activity. M6 §6.1.1 and M9 §9.90.8 provide the extended argument and sources. The invented retailer numbers and the published Italian case concern different settings.

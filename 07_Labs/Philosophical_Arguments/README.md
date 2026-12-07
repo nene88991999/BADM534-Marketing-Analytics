@@ -185,3 +185,7 @@ Use the [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketi
 ## Causal Methods and Intellectual Authority
 
 [Causal Methods and Intellectual Authority](CAUSAL_AUTHORITY.md) applies the strongest philosophical objections to specific Mixtape and Remix passages. The 25-minute alternative activity requires a source's strongest defense, a rival explanation, an affected person's objection, and a reason to revise or reject the course critique.
+
+## Presentation and Documentary Evidence
+
+The [eight-minute exercise](FORM_AND_EVIDENCE.md) compares an explicitly invented retailer retention table with a published challenge to another study's documentary premises. Students check what each exhibit establishes, request missing evidence, and defend an action. Use it in Session 1's closing discussion, return to the records question in Session 2, and develop its philosophical argument through [causal authority](CAUSAL_AUTHORITY.md) in Session 14.

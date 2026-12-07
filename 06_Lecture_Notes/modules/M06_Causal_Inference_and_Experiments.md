@@ -24,6 +24,8 @@ A credible causal result is therefore an intellectual contribution whose signifi
 
 The distinction matters before a result is revised. An identification theorem states what follows under its premises. Evidence must support applying those premises to the actual setting, and the report must preserve live alternatives. Calling the result causal supplies no additional certificate of truth. A positive average effect also supplies no complete principle for imposing the policy. The authority earned by identification remains bounded by the argument establishing it.
 
+The assignment account itself requires documentary support. Eligibility rules, implementation dates, and participant records connect a statistical comparison to the intervention that occurred. A published archival challenge and retraction illustrate why those premises need assessment independently of a successful calculation (Cantoni, 2026; American Economic Review, 2026; [case and sources](../../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md)). In the electricity case, the analogous tasks concern project exposure, utility coverage, and what the outcome records measure. This comparison establishes no allegation about the provenance of the electricity-study data.
+
 ## 6.2 Why the Treated-Untreated Difference Can Be Biased
 
 The observed difference between treated and untreated customers can be decomposed as

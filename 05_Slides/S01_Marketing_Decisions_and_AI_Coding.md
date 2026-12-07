@@ -22,6 +22,8 @@ Session 01. M1, M9. 170 minutes.
 - [Food-Log Variables](../03_Data_and_Code/mHealth/DATA_DICTIONARY.md)
 - [AI Workflow Evaluation](../03_Data_and_Code/Agent_Workflows/README.md)
 - [Evidence, Claims, and Decisions](../03_Data_and_Code/Evidence_Governance/README.md)
+- [Methodological Form and Documentary Evidence](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md)
+- [Presentation, Records, and a Decision](../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md)
 
 [Midpoint activity: A Revenue Total That Survives Review](activities/S01.md)
 
@@ -470,17 +472,21 @@ A recorded subscription can be measured perfectly while voluntary continuation r
 
 Source: ../01_Resources/48_Statistical_Virtues_and_Ontology/README.md
 
-## Slide 41: Sources, Claims, and Decisions
+## Slide 41: What Does This Table Establish?
 
-A source reference, a supported claim, and a justified decision require different checks.
+Invented retailer output. No customer sample or fitted model.
 
-**Figure description:** Source records lead to analytical claims through evidential support and to decisions through reasons. A correction preserves the earlier record and identifies what changed.
+| 90-Day Retention | Displayed Value |
+| --- | --- |
+| Claimed effect | +8.00 percentage points |
+| Standard error | 2.00 percentage points |
+| Nominal 95% interval | +4.08 to +11.92 points |
 
-[Editable TikZ](../06_Lecture_Notes/figures/M01_evidence_records.tex)
+Correct interval arithmetic supplies no evidence about actual customers.
 
-Preserve the passage or table, its version, the calculation, the claim, and the decision. A checksum establishes which bytes were used. The analyst must still assess whether the sentence follows from the evidence and whether the action can be justified to affected people. Human authority to approve a decision does not establish its empirical premise.
+Every number is invented directly for this exercise. The nominal interval is eight plus or minus 1.96 times two. No model was fitted and no LLM was queried. Compare this display with Exhibit B in the linked worksheet: a published comment reports no archival support for the claimed geographical restriction and participation scale of a separate Italian management study (Cantoni, 2026). The journal lists that study as retracted. The exhibits concern different settings. Spend eight minutes within the closing discussion identifying what each establishes, the next records to request, and a condition for revising a decision. Common reporting standards aid inspection and causal designs can prevent wrong attribution. Neither exhibit supplies an empirical estimate for this retailer. M1 §1.25 retains the source-to-decision diagram and its distinct evidential obligations.
 
-Source: M1, Section 1.25. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md; (JustinTSmith, 2026). https://github.com/JustinTSmith/Agent-Epistemic-Engine/tree/ae6ad9296c5a85b787978b121d76408197d5c3da
+Source: [Exercise and source record](../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md); M9 §9.90.8.
 
 ## Slide 42: Incremental Contribution
 

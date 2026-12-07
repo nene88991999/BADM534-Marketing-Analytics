@@ -470,13 +470,31 @@
         "source": "../01_Resources/48_Statistical_Virtues_and_Ontology/README.md"
       },
       {
-        "kind": "figure",
-        "title": "Sources, Claims, and Decisions",
-        "figure": "../06_Lecture_Notes/figures/M01_evidence_records.tex",
-        "caption": "A source reference, a supported claim, and a justified decision require different checks.",
-        "description": "Source records lead to analytical claims through evidential support and to decisions through reasons. A correction preserves the earlier record and identifies what changed.",
-        "notes": "Preserve the passage or table, its version, the calculation, the claim, and the decision. A checksum establishes which bytes were used. The analyst must still assess whether the sentence follows from the evidence and whether the action can be justified to affected people. Human authority to approve a decision does not establish its empirical premise.",
-        "source": "M1, Section 1.25. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md; (JustinTSmith, 2026). https://github.com/JustinTSmith/Agent-Epistemic-Engine/tree/ae6ad9296c5a85b787978b121d76408197d5c3da"
+        "kind": "table",
+        "title": "What Does This Table Establish?",
+        "context": "Invented retailer output. No customer sample or fitted model.",
+        "headers": [
+          "90-Day Retention",
+          "Displayed Value"
+        ],
+        "rows": [
+          [
+            "Claimed effect",
+            "+8.00 percentage points"
+          ],
+          [
+            "Standard error",
+            "2.00 percentage points"
+          ],
+          [
+            "Nominal 95% interval",
+            "+4.08 to +11.92 points"
+          ]
+        ],
+        "caption": "Correct interval arithmetic supplies no evidence about actual customers.",
+        "notes": "Every number is invented directly for this exercise. The nominal interval is eight plus or minus 1.96 times two. No model was fitted and no LLM was queried. Compare this display with Exhibit B in the linked worksheet: a published comment reports no archival support for the claimed geographical restriction and participation scale of a separate Italian management study (Cantoni, 2026). The journal lists that study as retracted. The exhibits concern different settings. Spend eight minutes within the closing discussion identifying what each establishes, the next records to request, and a condition for revising a decision. Common reporting standards aid inspection and causal designs can prevent wrong attribution. Neither exhibit supplies an empirical estimate for this retailer. M1 §1.25 retains the source-to-decision diagram and its distinct evidential obligations.",
+        "presenter_notes": "All entries are invented. Verify 8 ± 1.96 × 2. Compare the separate Italian case in worksheet Exhibit B: the published comment challenges the documentary premises; the journal lists a retraction. Ask what each exhibit establishes and which assignment and outcome records the retailer needs. Keep the two settings separate. Use 2 minutes for judgment, 3 for paired challenge, and 3 for a decision. Defend the useful role of causal methods after checking records.",
+        "source": "[Exercise and source record](../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md); M9 §9.90.8."
       },
       {
         "kind": "equation",
@@ -525,7 +543,9 @@
       "[Synthetic Lecture Examples](../03_Data_and_Code/Lecture_Examples/README.md)",
       "[Food-Log Variables](../03_Data_and_Code/mHealth/DATA_DICTIONARY.md)",
       "[AI Workflow Evaluation](../03_Data_and_Code/Agent_Workflows/README.md)",
-      "[Evidence, Claims, and Decisions](../03_Data_and_Code/Evidence_Governance/README.md)"
+      "[Evidence, Claims, and Decisions](../03_Data_and_Code/Evidence_Governance/README.md)",
+      "[Methodological Form and Documentary Evidence](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md)",
+      "[Presentation, Records, and a Decision](../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md)"
     ],
     "practice": "Verify order aggregation and identify the additional premises needed for a recommendation about customers.",
     "application": "Apply dialectical inquiry to a renewal decision, then verify customer records and distinguish response from incremental value.",
@@ -1052,11 +1072,12 @@
         "title": "A Reproducible Result Can Have Unreliable Inputs",
         "bullets": [
           "Preserve the source, codebook, versions, and formatting.",
-          "Reconcile recorded quantities before estimating an effect.",
+          "Verify quantities and the documented assignment process.",
           "Inspect the relation between the artifact and its claimed events."
         ],
-        "notes": "The public insurance workbook is a challenged artifact from a retracted study. Its 13,488 policy rows do not establish actual customer behavior. The exercise independently examines selected descriptive patterns and supplies complete Python.",
-        "source": "M2 §2.35; M9 §9.84. ../03_Data_and_Code/Research_Integrity/README.md"
+        "notes": "The public insurance workbook is a challenged artifact from a retracted study. Its 13,488 policy rows do not establish actual customer behavior. The exercise independently examines selected descriptive patterns and supplies complete Python. A separate published comment on Italian management training reports no support for its claimed geographical restriction and participation scale (Cantoni, 2026, abstract). The AER lists a retraction. These are challenges to the documentary premises of a design, distinct from the insurance-workbook patterns. Return to the Session 1 exercise: reproduction, source verification, causal interpretation, and justification require separate evidence. The published record does not establish individual intent. M9 §9.90.8.",
+        "source": "M2 §2.35; M9 §9.84. ../03_Data_and_Code/Research_Integrity/README.md [Documentary case and inspection scope](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md).",
+        "presenter_notes": "The insurance workbook is a challenged artifact from a retracted study. Contrast a separate Italian training case: the published archival comment reports no support for claimed program restrictions and participation scale; the journal lists a retraction. Verify the assignment history as well as calculations. Keep these settings distinct and make no attribution of individual intent. M9 §9.90.8."
       },
       {
         "kind": "figure",
@@ -1155,7 +1176,8 @@
       "[Data Production and Access](../03_Data_and_Code/Data_Production/README.md)",
       "[Earnings Calls: Pricing Communication](../03_Data_and_Code/Earnings_Calls/README.md)",
       "[Causal Information and Individual Harm](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)",
-      "[Final Project: Dialectical Investigations](../04_Assignments/Final_Project/README.md)"
+      "[Final Project: Dialectical Investigations](../04_Assignments/Final_Project/README.md)",
+      "[Methodological Form and Documentary Evidence](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md)"
     ],
     "practice": "Construct a cancellation argument from source records, a normative premise, a strong objection, and a feasible alternative.",
     "application": "Apply Kantian respect, Confucian role responsibilities, and Scanlonian reasonable rejection to customer evidence, then frame an investigation using retailer calls or lobbying disclosures.",
@@ -8456,12 +8478,12 @@
         "title": "Identification Does Not Confer Governing Authority",
         "figure": "../06_Lecture_Notes/figures/M09_public_analytics_claims.tex",
         "figure_height": 0.68,
-        "caption": "The question, the explanation, and permission to act each require a defended argument.",
+        "caption": "Documentary support, a worthwhile question, and permission to act require defended arguments.",
         "description": "Three boxes distinguish forecast performance, strategic benefit, and permissible action. Each has its own required comparison. A separate box shows that adoption and prestige can increase confidence while leaving the comparisons unresolved. The arrows are inferences to justify, not estimated causal effects.",
-        "notes": "Identify the exact bridge asserted in a public article. Independent forecast performance requires a specified evaluation; a proposed intervention needs evidence about changed behavior; moral justification addresses affected people’s reasons. A favorable example or university affiliation cannot supply all three. The source collection separates faculty statements from editorial language and company promotion, and retains explicit counterexamples to blanket criticism. Rigor has instrumental value when it helps answer the decision’s question. Treating sophistication as sufficient authority for an unexamined objective is the error under scrutiny. Connect this distinction to the cost of rigor by asking why favorable commercial claims and concerns about harm receive their respective evidentiary requirements. M9 §9.90 applies the same problem to the intellectual authority of causal curricula. A well-executed design cannot establish that effect identification should govern all empirical inquiry. Examine conceptual premises, the standing of interpretation, access-driven agendas, prosecutorial persuasion, explanatory unity, and the allocation of uncertainty. The source’s scope disclaimer and warnings about assumptions constrain the criticism; they leave the proposed hierarchy open to argument. Preserve legitimate authority over a supported comparison while requiring reasons for broader authority.",
-        "source": "[Public claims and source register](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md); M9 §§9.67.8–9.67.9; (Scanlon, 1998, chapter 5). M9 §9.90; [Mixtape critical review](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md).",
+        "notes": "Identify the exact bridge asserted in a public article. Independent forecast performance requires a specified evaluation; a proposed intervention needs evidence about changed behavior; moral justification addresses affected people’s reasons. A favorable example or university affiliation cannot supply all three. The source collection separates faculty statements from editorial language and company promotion, and retains explicit counterexamples to blanket criticism. Rigor has instrumental value when it helps answer the decision’s question. Treating sophistication as sufficient authority for an unexamined objective is the error under scrutiny. Connect this distinction to the cost of rigor by asking why favorable commercial claims and concerns about harm receive their respective evidentiary requirements. M9 §9.90 applies the same problem to the intellectual authority of causal curricula. A well-executed design cannot establish that effect identification should govern all empirical inquiry. Examine conceptual premises, the standing of interpretation, access-driven agendas, prosecutorial persuasion, explanatory unity, and the allocation of uncertainty. The source’s scope disclaimer and warnings about assumptions constrain the criticism; they leave the proposed hierarchy open to argument. Preserve legitimate authority over a supported comparison while requiring reasons for broader authority. The archival case in §9.90.8 challenges the institutional premises supporting a comparison. Pair it with the methodological-form essay and defend common reporting standards as aids to correction. The fact of retraction does not establish a discipline-wide causal effect of methods. Ask which descriptive question deserves inquiry and who bears delay under a demand for further causal evidence. A records request, reversible safeguard, and sanction impose different burdens.",
+        "source": "[Public claims and source register](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md); M9 §§9.67.8–9.67.9; (Scanlon, 1998, chapter 5). M9 §9.90; [Mixtape critical review](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md). [Methodological form and evidence](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md).",
         "context": "Technical expertise, research priorities, and the authority to recommend action.",
-        "presenter_notes": "Distinguish a forecast evaluation, evidence about a proposed intervention, and moral justification to affected people. A university affiliation or favorable example supplies none automatically. Rigor has value through the question it helps answer. Scrutinize an unexamined objective and unequal evidentiary demands for commercial benefits and consumer harms. M9 §9.90 extends this criticism to causal curricula: conceptual premises, interpretive inquiry, access-driven agendas, prosecutorial persuasion, unity, and uncertainty allocation remain open to argument. Preserve the source’s warnings about assumptions and its scope disclaimer. Legitimate authority over a supported comparison leaves broader governing authority to be justified."
+        "presenter_notes": "Technical success supplies authority over a supported comparison. Its documentary premises, the importance of its question, and the reasons for action need further support. Use M9 §9.90.8: the published archival challenge concerns the assignment account; a retraction does not establish that methods cause misconduct. Defend standardized reporting and causal methods, then identify their limits. Compare the reasons against a records request, reversible safeguard, and sanction. Which descriptive inquiry remains worthwhile?"
       },
       {
         "kind": "bullets",
@@ -8593,7 +8615,8 @@
       "[Conceptual Engineering and the Cost of Rigor](../07_Labs/Philosophical_Arguments/COST_OF_RIGOR.md)",
       "[Public Promises about Analytics](../01_Resources/58_Abstraction_Institutions_and_Explanation/PUBLIC_ANALYTICS_CLAIMS.md)",
       "[Causal Information and Individual Harm](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)",
-      "[Optional Counterfactual Harm Exercise](../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md)"
+      "[Optional Counterfactual Harm Exercise](../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md)",
+      "[Methodological Form and Documentary Evidence](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md)"
     ],
     "practice": "Defend a recommendation using factual and normative premises, an affected person's strongest objection, and a feasible alternative. Extended numerical and philosophical cases are optional practice.",
     "application": "Build on the dialectical foundations from Sessions 1–2. Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy. Distinguish numerical convergence, a supported prediction, and reasons for acting under uncertainty. Use Nike’s channel reversal to examine whether a decision changes the conditions behind a forecast. Develop the cost of rigor through a definition, feasible comparison, and counterexample. Examine public analytics endorsements and the evidence required by a channel recommendation. Assess the construct, heterogeneity, and target population behind an AI-acceptance meta-analysis. Individual burdens and reasons for action despite an exact average.",

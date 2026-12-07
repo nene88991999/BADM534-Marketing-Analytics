@@ -40,7 +40,7 @@ Their application here asks who bears delayed protection, who controls evidence 
 
 ## Access, Versions, and Verification
 
-The [catalog](catalog.json) records 23 reading entries, including separate book chapters. The initial 16 entries comprise nine source files retrieved into the ignored `local_sources/` folder; six entries reuse existing local readings, and one links to the inspected publisher text. Seven further entries link the causal-description paper and related primary work, with inspection scopes recorded separately. Entries can refer to chapters of the same publication. Original copies and extracted text remain in Dropbox. Public files contain annotations, links, original figures, and synthetic teaching code.
+The [catalog](catalog.json) records 26 reading entries, including separate book chapters. The initial 16 entries comprise nine source files retrieved into the ignored `local_sources/` folder; six entries reuse existing local readings, and one links to the inspected publisher text. Seven further entries link the causal-description paper and related primary work, with inspection scopes recorded separately. Three entries record the methodological-form essay, the published archival comment, and the official retraction landing page. Entries can refer to chapters of the same publication. Original copies and extracted text remain in Dropbox. Public files contain annotations, links, original figures, and synthetic teaching code.
 
 Inspection was selective: the catalog identifies passages, versions, hashes, and access. No reference software or empirical replication package was executed. The complete original calculation, independent checks, and output definitions are in the example folder. The data-center panel was not re-estimated.
 
@@ -55,3 +55,7 @@ Attribution, transport, and prediction under an implemented intervention require
 ## Causal Information and Individual Harm
 
 The [causal information guide](CAUSAL_DESCRIPTION_GAP.md) connects seven readings to M2 §2.1.1, M6 §§6.58.2–6.58.3, M7 §7.52, and M9 §9.91. An exact synthetic calculation holds every hard-intervention distribution fixed while the harmed share changes from zero to one half. The [25-minute exercise](../../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md) asks which additional assumptions resolve the difference and which reasons justify a service policy. Description complexity, statistical power, benchmark performance, and moral justification retain their distinct meanings.
+
+## Methodological Form and Documentary Evidence
+
+The [source guide](METHODOLOGICAL_FORM_AND_EVIDENCE.md) connects a published archival challenge to M6 §6.1.1 and M9 §9.90.8. It distinguishes computational reproduction, documentary support, identification, and justification. Entries I24–I26 identify the essay and official publication records, with full-text access limits stated. The [eight-minute exercise](../../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md) compares an explicitly invented retailer table with a separate published historical case. It preserves the strongest defense of causal methods and asks which descriptive inquiry remains worthwhile.

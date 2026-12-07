@@ -41,3 +41,9 @@ A second group defends the source and challenges the proposed institutional resp
 ## Revised Judgment: 3 Minutes
 
 Produce one paragraph stating the source's actual claim, the strongest surviving objection, the defense considered, and the proposed response with its revision condition. Distinguish an objection to intellectual authority from an allegation of misconduct or an established causal effect on readers. Explain what understanding the analysis supplies and what further authority remains unearned.
+
+## Alternative Source Pair: Methodological Form and Evidence
+
+Use the essay and official publication records in the [source guide](../../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md), together with the exhibits in [Presentation, Records, and a Decision](FORM_AND_EVIDENCE.md). Keep the same 25-minute allocation. Assess the claim that recognizable rigor can acquire authority beyond its evidence. The strongest defense is that common reporting standards support correction and causal designs prevent incorrect attribution.
+
+Distinguish the published archival challenge from a technical diagnostic and from a claim about an entire discipline. Explain what evidence would be needed to establish that professional incentives select research questions. Use Betti's unity argument as an analogy about connections to justify, and compare persons' reasons for a records request, a reversible safeguard, and a sanction. Neither the invented table nor the retraction establishes an effect of the retailer's program.

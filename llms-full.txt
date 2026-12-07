@@ -12,7 +12,7 @@ Generated from course.json and the source files identified below. This file cont
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-12-06",
+  "updated_on": "2026-12-07",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -604,12 +604,14 @@ Generated from course.json and the source files identified below. This file cont
     "07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md",
     "01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md",
     "03_Data_and_Code/Causal_Evidence_and_Unity/VERIFICATION.md",
-    "07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md"
+    "07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md",
+    "01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md",
+    "07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-12-05",
+    "updated_on": "2026-12-07",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -653,12 +655,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-12-05-causal-description-and-individual-harm",
+    "revision": "2026-12-07-methodological-form-and-documentary-evidence",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 867,
+    "pages": 868,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -824,7 +826,7 @@ Generated from course.json and the source files identified below. This file cont
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
   "lectures": {
     "status": "available",
-    "updated_on": "2026-12-06",
+    "updated_on": "2026-12-07",
     "index": "05_Slides/README.md",
     "combined_pdf": "05_Slides/Marketing_Analytics_Lectures.pdf",
     "session_plan": "05_Slides/SESSION_PLAN.md",
@@ -872,8 +874,8 @@ Generated from course.json and the source files identified below. This file cont
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "2026-12-06-early-marketing-dialectics",
-    "context_subtitles": 70,
+    "revision": "2026-12-07-methodological-form-and-documentary-evidence",
+    "context_subtitles": 71,
     "artwork_review": "05_Slides/assets/aesthetic_review.json",
     "artwork_reviewed_on": "2026-12-03"
   },
@@ -1020,12 +1022,13 @@ Generated from course.json and the source files identified below. This file cont
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 285,
+    "pages": 286,
     "figures_count": 45,
-    "updated_on": "2026-12-05",
+    "updated_on": "2026-12-07",
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
-    "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters."
+    "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
+    "revision": "2026-12-07-methodological-form-and-documentary-evidence"
   },
   "ai_experimentation_pricing": {
     "resources": "01_Resources/16_AI_Experimentation_and_Pricing/README.md",
@@ -2304,7 +2307,7 @@ Generated from course.json and the source files identified below. This file cont
     "scope": "Reported-table reconstruction with authored claim records, fictional human approval, and fictional decision history; diagnostic checking coverage, not estimated AI performance."
   },
   "identification_and_protection": {
-    "updated_on": "2026-12-05",
+    "updated_on": "2026-12-07",
     "guide": "01_Resources/55_Identification_and_Consumer_Protection/README.md",
     "catalog": "01_Resources/55_Identification_and_Consumer_Protection/catalog.json",
     "example": "03_Data_and_Code/Identification_and_Protection/README.md",
@@ -2319,7 +2322,8 @@ Generated from course.json and the source files identified below. This file cont
       "M2 \u00a72.1.1",
       "M6 \u00a7\u00a76.58.2\u20136.58.3",
       "M7 \u00a77.52",
-      "M9 \u00a79.91"
+      "M9 \u00a79.91",
+      "M9 \u00a79.90.8"
     ],
     "sessions": [
       1,
@@ -2330,7 +2334,7 @@ Generated from course.json and the source files identified below. This file cont
       11,
       14
     ],
-    "reading_entries": 23,
+    "reading_entries": 26,
     "new_local_source_files": 9,
     "original_programs": 2,
     "new_tikz_figures": 2,
@@ -2343,7 +2347,9 @@ Generated from course.json and the source files identified below. This file cont
     "joint_outcomes_example": "03_Data_and_Code/Causal_Evidence_and_Unity/README.md",
     "reviewed_online_pages": 32,
     "retrieved_companion_files": 23,
-    "authority_exercise": "07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md"
+    "authority_exercise": "07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md",
+    "documentary_evidence_guide": "01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md",
+    "documentary_evidence_exercise": "07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md"
   },
   "tobacco_advertising": {
     "status": "available",
@@ -3024,6 +3030,10 @@ The [AI benchmark and evaluation guide](01_Resources/27_AI_Inference_Efficiency/
 
 M6 §§6.32.1 and 6.33.4 connect [belief calibration and study comparability](01_Resources/41_Statistical_Claims_and_Decisions/README.md#belief-calibration-and-comparability-across-studies) to Sessions 9 and 14, M8 §8.31.2, M9 §9.60.6, and [optional practice](07_Labs/Statistical_Inference/README.md#calibrate-evidence-and-compare-electricity-studies).
 
+## Documentary Premises and Methodological Form
+
+Sessions 1–2 use the [eight-minute evidence comparison](07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md), with an explicitly invented retailer table and a separate published historical case. M6 §6.1.1 and M9 §9.90.8 examine documentary premises, research priorities, explanatory connections, and reasons for action. Session 14 returns to the argument through the [source guide](01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md) and the existing causal-authority discussion.
+
 ---
 
 ## Source: LLM_GUIDE.md
@@ -3632,6 +3642,10 @@ M1 §1.1.1, M2 §2.1, M5 §5.28.1, M6 §§6.1.1 and 6.59, and M9 §9.90 extend t
 ## Causal Information and Individual Harm
 
 M2 §2.1.1 examines treatment versions. M6 §§6.58.2–6.58.3 compares complete hard-intervention laws and unresolved individual harm, with full runnable Python. M7 §7.52 assesses the information used in causal benchmarks. M9 §9.91 connects identified effects to reasons for action. The [source guide](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md), [exact example](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md#all-hard-interventions-and-individual-harm), and [optional practice](../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md) preserve assumptions and inspection scopes.
+
+## Documentary Premises and Evidential Authority
+
+M6 §6.1.1 and M9 §9.90.8 connect identification to the documentary support for assignment rules. The [source guide](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md) distinguishes the essay's argument, the official comment and retraction records, and philosophical course applications. The [short exercise](../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md) separates an invented retailer display from a published historical case.
 
 ---
 
@@ -4476,6 +4490,10 @@ Sessions 1, 2, 7, 9, 10, and 14 integrate the critique in M9 §9.90. The project
 ## Causal Information and Individual Harm
 
 Sessions 2, 10, 11, and 14 connect treatment versions, exact intervention equivalence, benchmark validity, and reasons for action. Session 10's final comparison retains a zero average effect in both models while individual harm differs. The [reading guide](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md) and [optional 25-minute practice](../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md) extend the existing sequence. Each deck remains 45 slides and each meeting remains 170 minutes.
+
+## Methodological Form and Documentary Evidence
+
+Session 1, slide 41, uses a labeled invented retention table and the [eight-minute exercise](../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md) within the existing closing discussion. Session 2, slide 37, returns to documentary premises; Session 14, slide 34, connects them to research priorities and reasons for action. The [source guide](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md) separates the published comment, retraction status, essay, and course applications. The sequence retains 45 slides and 170 minutes per meeting.
 
 ---
 
@@ -5722,6 +5740,10 @@ The [causal-methods worksheet](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORI
 
 Session 2, slide 42, adds treatment versions to the interpretation of a valid data field. Session 10, slide 45, compares models with identical complete hard-intervention distributions, zero average effects, and harmed shares of zero and one half. Session 11, slide 43, connects stability tests to information use in causal benchmarks. Session 14, slide 13, connects the unresolved individual burdens to reasons for action. The [25-minute exercise](../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md) is an optional discussion alternative. It leaves the scheduled midpoint activity and timing unchanged unless the instructor selects that alternative. All 15 meetings retain 45 slides and 170 minutes.
 
+## Methodological Form and Documentary Evidence
+
+Use [Presentation, Records, and a Decision](../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md) for eight minutes of Session 1's closing 30-minute block, alongside slide 41. Return to the assignment account on Session 2, slide 37. Session 14, slide 34, connects the case to the authority of methods; the case is an alternative source pair within the existing 25-minute activity. M6 §6.1.1 and M9 §9.90.8 provide the extended argument and sources. The invented retailer numbers and the published Italian case concern different settings.
+
 ---
 
 ## Source: 02_Syllabus/TEACHING_PLAN.md
@@ -5811,6 +5833,10 @@ Within existing coverage, Session 1 connects runtime records to reproducibility,
 M1 §1.1.1, M2 §2.1, M5 §5.28.1, M6 §§6.1.1 and 6.59, and M9 §9.90 develop the philosophical critique of causal curricula. Sessions 1 and 2 examine the authority to select a question and define its object. Session 7 examines the independent value of interpretation. Sessions 9 and 10 distinguish attribution, explanation, and intervention, then examine how institutional access and the pursuit of a preferred conclusion shape inquiry. Session 14 asks whether technical expertise justifies authority over evidentiary rules and the burdens they impose.
 
 Use the [source review](../01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md) and the [25-minute alternative activity](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md). Students reconstruct the source's strongest defense and can reject the course critique through a supported argument. The activity uses the existing midpoint allocation.
+
+## Documentary Premises and Methodological Form
+
+Use the [eight-minute evidence comparison](../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md) within Session 1's closing discussion. Session 2 returns to the source history and Session 14 examines the strongest defense of methodological standards. The [reading guide](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md) links the essay to official publication records, distinguishes the historical and synthetic exhibits, and preserves the separate requirements for a records request and a sanction. This is optional practice within existing meeting allocations.
 
 ---
 
@@ -10654,6 +10680,22 @@ This principle is a course application that tests the authority granted to the f
 Dialectical scrutiny allows an objection to alter the problem being investigated. An inquiry about increasing retention might become an inquiry about the authority to refuse, the meaning of an active-account record, or whether further persuasion should occur at all. Adding estimators while preserving the original objective does not address those objections. The framework must defend why its question and outcome deserve to organize the inquiry.
 
 The strongest authority earned by a causal design concerns the comparison its premises support. Decisions about research priorities, adequate social explanation, and the standing of affected people's objections require additional arguments. Giving the method authority over those decisions without supplying the arguments is an intellectual overreach.
+
+### 9.90.8 Methodological Form and Documentary Premises
+
+\noindent A manager considering a training program needs to know whether the reported participants, eligibility rules, and implementation dates correspond to the program that occurred. A calculation can be reproduced exactly while its account of those events remains unsupported. Identification rests on that institutional account. An estimator's mathematical properties cannot authenticate it.
+
+The published challenge to a study of management training in postwar Italy reports finding no evidence supporting the claimed restriction to five provinces or participation scale, and states that records identifying participating firms and individuals could not be located (Cantoni, 2026, [abstract](https://www.aeaweb.org/articles?id=10.1257/aer.20250473)). The journal published a retraction in December 2026 (American Economic Review, 2026, [notice](https://www.aeaweb.org/articles?id=10.1257/aer.2026notice)). The challenge concerns the documentary premises supporting the proposed comparison. Its implications extend beyond choosing a different regression specification. The published record supports scrutiny of those premises without establishing an individual's intent.
+
+Familiar academic presentation can encourage confidence before the underlying records have been assessed. A critical essay connects that possibility to the priority assigned to effect identification and the choice of questions around available designs (Ansell, 2026, [essay](https://benansell.substack.com/p/simulating-the-social-sciences)). The resulting methodological objection concerns the authority assigned to a recognizable form of accomplishment. A useful causal comparison can protect a manager from attributing preexisting customer differences to an intervention. It leaves the importance of the question and the adequacy of the institutional representation to be defended.
+
+Consider the choice between studying an available promotion threshold and documenting how a retailer handles cancellation requests. A threshold may permit a credible local causal comparison. The cancellation inquiry may reveal how customers encounter recurring charges, which records disappear, and who can challenge an account status. Each inquiry needs defensible observations and interpretations. The availability of an identification strategy supplies no general ranking of their intellectual or practical worth. An institutional preference for such strategies could select the agenda; establishing that mechanism's prevalence and consequences would require further evidence.
+
+An LLM can generate a convincing regression display without observing a customer. The [synthetic exercise](../../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md) supplies an invented retention estimate of eight percentage points, a displayed standard error of two points, and a nominal interval from 4.08 to 11.92 points. The interval follows the stated arithmetic. The display supplies no empirical evidence about retention. Reproducing its calculation cannot turn the invented entries into observations or support a recommendation to deploy a program.
+
+The criticism must also withstand scrutiny. Standardized definitions, code, and reporting can support comparison and correction. Observed balance and similar pretreatment paths nevertheless leave counterfactual premises unresolved; low-power pretrend tests and conditioning on their results can undermine inference (Roth, 2022, §§II–III, [paper](https://www.jonathandroth.com/assets/files/roth_pretrends_testing.pdf)). A retraction does not establish that causal methods produce misconduct. The appropriate response retains the evidential value of each practice and challenges any further authority claimed without support.
+
+The unity analogy in §9.90.5 asks which premises connect records, calculations, a causal contrast, and a recommendation. Those connections require evidence and reasons; Betti's metaphysical argument supplies no direct refutation of causal inference. The contractualist question in §9.90.6 concerns the burdens imposed by an evidential rule. Requiring a preferred design before investigating documented cancellation problems can leave customers bearing continued charges while the firm controls the records. A final sanction creates different risks from a records request or a reversible safeguard. A justified threshold must address affected persons' reasons in relation to the particular response. Technical prestige supplies no substitute for that justification.
 
 ## 9.91 Individual Harm and Reasons for Action
 
@@ -17003,6 +17045,10 @@ Use the [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketi
 
 [Causal Methods and Intellectual Authority](CAUSAL_AUTHORITY.md) applies the strongest philosophical objections to specific Mixtape and Remix passages. The 25-minute alternative activity requires a source's strongest defense, a rival explanation, an affected person's objection, and a reason to revise or reject the course critique.
 
+## Presentation and Documentary Evidence
+
+The [eight-minute exercise](FORM_AND_EVIDENCE.md) compares an explicitly invented retailer retention table with a published challenge to another study's documentary premises. Students check what each exhibit establishes, request missing evidence, and defend an action. Use it in Session 1's closing discussion, return to the records question in Session 2, and develop its philosophical argument through [causal authority](CAUSAL_AUTHORITY.md) in Session 14.
+
 ---
 
 ## Source: 01_Resources/41_Statistical_Claims_and_Decisions/PUBLIC_COMMUNICATION_AND_PUBLICATION.md
@@ -21127,7 +21173,7 @@ Their application here asks who bears delayed protection, who controls evidence 
 
 ## Access, Versions, and Verification
 
-The [catalog](catalog.json) records 23 reading entries, including separate book chapters. The initial 16 entries comprise nine source files retrieved into the ignored `local_sources/` folder; six entries reuse existing local readings, and one links to the inspected publisher text. Seven further entries link the causal-description paper and related primary work, with inspection scopes recorded separately. Entries can refer to chapters of the same publication. Original copies and extracted text remain in Dropbox. Public files contain annotations, links, original figures, and synthetic teaching code.
+The [catalog](catalog.json) records 26 reading entries, including separate book chapters. The initial 16 entries comprise nine source files retrieved into the ignored `local_sources/` folder; six entries reuse existing local readings, and one links to the inspected publisher text. Seven further entries link the causal-description paper and related primary work, with inspection scopes recorded separately. Three entries record the methodological-form essay, the published archival comment, and the official retraction landing page. Entries can refer to chapters of the same publication. Original copies and extracted text remain in Dropbox. Public files contain annotations, links, original figures, and synthetic teaching code.
 
 Inspection was selective: the catalog identifies passages, versions, hashes, and access. No reference software or empirical replication package was executed. The complete original calculation, independent checks, and output definitions are in the example folder. The data-center panel was not re-estimated.
 
@@ -21142,6 +21188,10 @@ Attribution, transport, and prediction under an implemented intervention require
 ## Causal Information and Individual Harm
 
 The [causal information guide](CAUSAL_DESCRIPTION_GAP.md) connects seven readings to M2 §2.1.1, M6 §§6.58.2–6.58.3, M7 §7.52, and M9 §9.91. An exact synthetic calculation holds every hard-intervention distribution fixed while the harmed share changes from zero to one half. The [25-minute exercise](../../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md) asks which additional assumptions resolve the difference and which reasons justify a service policy. Description complexity, statistical power, benchmark performance, and moral justification retain their distinct meanings.
+
+## Methodological Form and Documentary Evidence
+
+The [source guide](METHODOLOGICAL_FORM_AND_EVIDENCE.md) connects a published archival challenge to M6 §6.1.1 and M9 §9.90.8. It distinguishes computational reproduction, documentary support, identification, and justification. Entries I24–I26 identify the essay and official publication records, with full-text access limits stated. The [eight-minute exercise](../../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md) compares an explicitly invented retailer table with a separate published historical case. It preserves the strongest defense of causal methods and asks which descriptive inquiry remains worthwhile.
 
 ---
 
@@ -28388,6 +28438,10 @@ Rana, Vishrut, Christian Kaps, and Serguei Netessine (2026). *The Cost of Intell
 
 Tadepalli, Karthik (2026). *Uncovering research errors with AI audits*. December 2. [Blog](https://blog.karthiktadepalli.com/p/giorcelli-li). Used for the approach of checking arithmetic feasibility, statistical reporting, repeated outputs, and replication provenance. Findings about the data-center paper are original calculations from its retained PDF.
 
+## Documentary Premises and Assignment History
+
+The [methodological-form case](../55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md) adds a separate evidential question: do the source records support the institutional account on which identification depends? Its published historical case concerns the 2019 Italian management-transfer study, distinct from the Giorcelli–Li discussion above. For the electricity paper, apply the question to exposure dates, participating utilities, and the relation between revenue per MWh and household burden. A reproducible regression and consistent table totals would leave these interpretation conditions to be assessed. The comparison establishes no allegation that the electricity-study data were fabricated.
+
 ---
 
 ## Source: 03_Data_and_Code/Data_Center_Power/README.md
@@ -28846,6 +28900,12 @@ A second group defends the source and challenges the proposed institutional resp
 
 Produce one paragraph stating the source's actual claim, the strongest surviving objection, the defense considered, and the proposed response with its revision condition. Distinguish an objection to intellectual authority from an allegation of misconduct or an established causal effect on readers. Explain what understanding the analysis supplies and what further authority remains unearned.
 
+## Alternative Source Pair: Methodological Form and Evidence
+
+Use the essay and official publication records in the [source guide](../../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md), together with the exhibits in [Presentation, Records, and a Decision](FORM_AND_EVIDENCE.md). Keep the same 25-minute allocation. Assess the claim that recognizable rigor can acquire authority beyond its evidence. The strongest defense is that common reporting standards support correction and causal designs prevent incorrect attribution.
+
+Distinguish the published archival challenge from a technical diagnostic and from a claim about an entire discipline. Explain what evidence would be needed to establish that professional incentives select research questions. Use Betti's unity argument as an analogy about connections to justify, and compare persons' reasons for a records request, a reversible safeguard, and a sanction. Neither the invented table nor the retraction establishes an effect of the retailer's program.
+
 ---
 
 ## Source: 01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md
@@ -28977,6 +29037,109 @@ Present a recommendation, its empirical premises, its normative premise, the str
 Both success margins are one half and both average effects are zero. Model A helps and harms nobody. Model B helps one half and harms one half. The harmed-share bounds are zero and one half. Monotonicity combined with zero average effect implies that everyone has zero effect in this binary setup. The program verifies equality of all nine hard-intervention laws using exact fractions. These are mathematical checks for the exercise; they provide no observed harm rate in an actual service population.
 
 The construction is adapted from [(Bareinboim et al., 2022)](https://ftp.cs.ucla.edu/pub/stat_ser/bareinboim-etal-ch27-acm-2021.pdf) and [(Emadi, 2026, version 2)](https://arxiv.org/abs/2605.02177v2). The discussion of reasons applies [(Scanlon, 1998, ch. 5)](https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf). The [reading guide](../../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md) states the source scopes and limits.
+
+---
+
+## Source: 01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md
+
+# Methodological Form and Evidential Authority
+
+By Nathan Yang
+
+A manager deciding whether to adopt a training program needs evidence that the reported intervention, participants, and assignment process correspond to events that occurred. A reproducible calculation establishes how specified inputs produce an output. Supporting the interpretation also requires assessing the history and meaning of those inputs. Familiar tables and sophisticated estimators can encourage confidence while leaving that assessment incomplete.
+
+## The Published Case
+
+The study of management and technology transfers in postwar Italy claimed that a program restricted participation to five provinces and sent 1,275 managers to the United States (Giorcelli, 2019, as described in Cantoni, 2026). The published comment reports finding no evidence for those claims in the secondary literature and consulted archives, describes a substantially smaller program without the alleged geographical restriction, and states that records identifying participating firms and individuals could not be located (Cantoni, 2026, [abstract](https://www.aeaweb.org/articles?id=10.1257/aer.20250473)). The journal published a [retraction](https://www.aeaweb.org/articles?id=10.1257/aer.2026notice) in December 2026 (American Economic Review, 2026).
+
+These findings challenge the documentary premises of the proposed comparison. They are distinct from a disagreement about the estimator. The source record here establishes the published comment's claims and the journal's retraction status. It does not independently reconstruct the Italian archives or establish an individual's intent. The case concerns the 2019 paper; the separate Giorcelli–Li discussion used in the electricity-case [internal consistency assessment](../41_Statistical_Claims_and_Decisions/INTERNAL_CONSISTENCY_ASSESSMENT.md) concerns another study.
+
+## Form, Research Priorities, and Description
+
+Recognizable presentation can become a shortcut for assessing research. The essay *Performing the Social Sciences* criticizes the authority attached to academic form, the preference for identifying intervention effects, and the selection of questions around unusual assignment opportunities. Its deliberately invented LLM regression table illustrates how readily a familiar presentation can be produced without observations (Ansell, 2026, [essay](https://benansell.substack.com/p/simulating-the-social-sciences)).
+
+The course application asks what understanding a proposed investigation would supply. Establishing how cancellation procedures allocate authority, documenting variation in fees, or tracing disclosed lobbying relationships can answer consequential questions. A research agenda organized around convenient designs can overlook those questions. This is a possible selection mechanism to investigate; the retraction supplies no estimate of its prevalence or effects across a discipline.
+
+Standardization also has benefits. Common definitions, accessible code, and comparable reporting can make errors easier to detect. Causal methods can prevent a manager from attributing existing customer differences to an intervention. These defenses justify particular practices through the information they supply. Giving the same practices authority over all worthwhile questions requires an additional argument.
+
+## What Each Check Establishes
+
+| Question | Evidence Needed | Consequence for the Claim |
+| --- | --- | --- |
+| Does the output follow from the supplied inputs? | Code, environment, transformations, and independent calculation | Supports computational reproduction. |
+| Do those inputs represent the claimed events? | Traceable records, collection procedures, dates, definitions, and reconciliation | Supports the stated population and institutional history. |
+| Does the comparison identify the specified effect? | A defended assignment account and assumptions about counterfactual outcomes | Supports a causal interpretation within its scope. |
+| Does the result warrant the proposed action? | Relevant outcomes, feasible alternatives, affected persons' reasons, and error costs | Supports a decision under explicit empirical and normative premises. |
+
+These obligations can be examined iteratively. Passing one does not establish the others. A checksum identifies a file's bytes; its relation to an actual customer or program still requires evidence. A well-supported descriptive account can therefore expose a defect that a more elaborate regression leaves untouched.
+
+## Technical Qualifications
+
+Observed covariate balance does not establish that treatment assignment was random or that unmeasured differences are irrelevant. For DiD, parallel trends concerns the comparison groups' untreated potential outcomes over the relevant periods. Similar observed pretreatment paths provide diagnostic evidence whose informativeness depends on precision and the setting. A passed pretrend test may have low power, and conditioning on passing can distort estimation and interval coverage (Roth, 2022, §§II–III, [paper](https://www.jonathandroth.com/assets/files/roth_pretrends_testing.pdf)).
+
+A useful criticism of design-driven inquiry preserves these distinctions. DiD need not require a literally random policy, and administrative thresholds can be ordinary institutional features. The substantive questions are whether the design's premises hold, which comparison it identifies, and whether that comparison answers the decision. A single retraction cannot establish that a method produces misconduct.
+
+## Unity and Reasons for Action
+
+The distinction between constituents and their unity motivates a methodological analogy: authentic records, accurate calculations, a causal contrast, an explanation, and a recommendation need supported connections (Betti, 2015, chs. 2–3; [course discussion](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9905-a-causal-label-cannot-supply-explanatory-unity)). This application adds no claim that Betti's metaphysical argument refutes causal inference. The analyst must identify the premise supporting each further inference.
+
+A contractualist application asks who bears the cost of an evidential rule. Suppose customers report recurring charges after verified cancellation requests while a provider demands a preferred causal design before investigating. Compare that rule with a feasible records request or a reversible safeguard. Customers have reasons to object to continuing charges; other people have reasons to object to an unsupported sanction or disruption of service. The appropriate threshold depends on the proposed response and the strongest individual reasons against its alternatives (Scanlon, 1998, ch. 5; M9 §9.90.6). This is a course application, separate from the essay's claims.
+
+## Teaching Route and Source Scope
+
+Use the [eight-minute comparison](../../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md) in Session 1's closing discussion and return to documentary premises in Session 2. Session 14 uses the same distinction in the existing [causal-authority activity](../../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md). M6 §6.1.1 and M9 §9.90.8 connect it to identification and research priorities. The electricity case applies the checks to exposure dates, utility records, and household-burden interpretations; it supplies no inference that electricity-study data were fabricated.
+
+Sources checked December 7, 2026: the full essay; the official comment's abstract and bibliographic record; the official retraction landing page; and the methodological paper's abstract, with §§II–III already covered in catalog entry I10. The comment and retraction PDFs were not available through the retrieval route used here. No archival replication or forensic font analysis was performed. The [catalog](catalog.json) records these distinct inspection scopes. Source texts remain outside the published repository; this guide supplies original commentary and links.
+
+---
+
+## Source: 07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md
+
+# Presentation, Records, and a Decision
+
+By Nathan Yang
+
+This optional, ungraded eight-minute discussion fits within Session 1's closing 30 minutes. Session 2 returns to the documentary question. It adds no assessment or meeting time. Use the [source guide](../../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md) and M9 §9.90.8.
+
+## The Manager's Decision
+
+A retailer is considering a training program intended to improve 90-day customer retention. The manager has a polished table and a separate published case about the evidential foundations of another training study. Decide what can be concluded about the retailer's program and which evidence to request before deployment.
+
+### Exhibit A: Invented Retailer Output
+
+**Synthetic teaching display. The entries were invented directly. No customer sample was collected, no model was fitted, and no empirical treatment effect was estimated.** The nominal interval only applies the arithmetic estimate plus or minus 1.96 times the displayed standard error.
+
+| Outcome | Displayed Estimate | Displayed Standard Error | Nominal 95% Interval |
+| --- | ---: | ---: | ---: |
+| 90-day retention | +8.00 percentage points | 2.00 percentage points | +4.08 to +11.92 percentage points |
+
+The display contains no observed treatment assignments, source records, or evidence about customer benefits. Its numerical plausibility supplies no information about the retailer's actual program. An LLM can produce a similarly plausible display; no model was queried to construct this table.
+
+### Exhibit B: A Published Documentary Challenge
+
+The published comment on a different study, concerning postwar Italian management training, reports finding no evidence supporting the claimed five-province restriction or participation scale and reports that participant records could not be located (Cantoni, 2026, [abstract](https://www.aeaweb.org/articles?id=10.1257/aer.20250473)). The AER lists the study as retracted in its December 2026 issue ([notice](https://www.aeaweb.org/articles?id=10.1257/aer.2026notice)).
+
+This is evidence about the published challenge and the study's status. It supplies a reason to examine documentary premises. It estimates no effect of the retailer's program, and the abstract alone does not let the class independently reproduce the archival investigation.
+
+## Individual Judgment: 2 Minutes
+
+State what each exhibit establishes. Check the interval arithmetic. Identify the missing records that would connect the retailer's reported comparison to actual stores and customers. Keep the invented retailer result separate from the Italian historical case.
+
+## Paired Challenge: 3 Minutes
+
+Specify records for program eligibility, assignment, implementation dates, participant identities, and retention measurement. Explain how one discrepancy could change the comparison. Then defend the strongest role for a causal design: how could it prevent an incorrect attribution after those records have been assessed?
+
+Choose a descriptive inquiry worth pursuing even if an intervention effect remains unidentified. For example, document how customers encounter cancellation barriers. State the population, collection procedure, and meaning of the observation. Descriptive work also requires defensible records and interpretations.
+
+## Decision and Reasons: 3 Minutes
+
+Write three sentences: the supported conclusion, the next evidence request, and a condition that would change the proposed action. Distinguish a request for records from a final sanction. Compare the costs of delay for affected customers with the costs of an erroneous intervention for others. A generated stakeholder persona can suggest a hypothetical objection; actual testimony requires an actual source.
+
+## Discussion Guidance
+
+The interval calculation is correct as arithmetic. Exhibit A provides no empirical evidence for deployment. Exhibit B documents a published challenge and retraction of another study. Neither exhibit supports attributing misconduct to a person or rejecting every causal method. A defensible response identifies the missing documentary and counterfactual premises while preserving an independently worthwhile descriptive question.
+
+For the advanced [25-minute activity](CAUSAL_AUTHORITY.md), reconstruct the strongest defense of common reporting standards and causal identification. Assess whether each defense warrants authority over research priorities, and compare reasons for different evidential thresholds across proposed actions. The conclusion can change the inquiry's objective as well as its method.
 
 ---
 

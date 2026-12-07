@@ -113,3 +113,7 @@ M1 §1.1.1, M2 §2.1, M5 §5.28.1, M6 §§6.1.1 and 6.59, and M9 §9.90 extend t
 ## Causal Information and Individual Harm
 
 M2 §2.1.1 examines treatment versions. M6 §§6.58.2–6.58.3 compares complete hard-intervention laws and unresolved individual harm, with full runnable Python. M7 §7.52 assesses the information used in causal benchmarks. M9 §9.91 connects identified effects to reasons for action. The [source guide](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md), [exact example](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md#all-hard-interventions-and-individual-harm), and [optional practice](../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md) preserve assumptions and inspection scopes.
+
+## Documentary Premises and Evidential Authority
+
+M6 §6.1.1 and M9 §9.90.8 connect identification to the documentary support for assignment rules. The [source guide](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md) distinguishes the essay's argument, the official comment and retraction records, and philosophical course applications. The [short exercise](../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md) separates an invented retailer display from a published historical case.

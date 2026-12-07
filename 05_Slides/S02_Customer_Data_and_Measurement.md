@@ -22,6 +22,7 @@ Session 02. M2, M9. 170 minutes.
 - [Earnings Calls: Pricing Communication](../03_Data_and_Code/Earnings_Calls/README.md)
 - [Causal Information and Individual Harm](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)
 - [Final Project: Dialectical Investigations](../04_Assignments/Final_Project/README.md)
+- [Methodological Form and Documentary Evidence](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md)
 
 [Midpoint activity: Cancellation, Evidence, and Reasons](activities/S02.md)
 
@@ -448,12 +449,12 @@ Source: ../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md
 ## Slide 37: A Reproducible Result Can Have Unreliable Inputs
 
 - Preserve the source, codebook, versions, and formatting.
-- Reconcile recorded quantities before estimating an effect.
+- Verify quantities and the documented assignment process.
 - Inspect the relation between the artifact and its claimed events.
 
-The public insurance workbook is a challenged artifact from a retracted study. Its 13,488 policy rows do not establish actual customer behavior. The exercise independently examines selected descriptive patterns and supplies complete Python.
+The public insurance workbook is a challenged artifact from a retracted study. Its 13,488 policy rows do not establish actual customer behavior. The exercise independently examines selected descriptive patterns and supplies complete Python. A separate published comment on Italian management training reports no support for its claimed geographical restriction and participation scale (Cantoni, 2026, abstract). The AER lists a retraction. These are challenges to the documentary premises of a design, distinct from the insurance-workbook patterns. Return to the Session 1 exercise: reproduction, source verification, causal interpretation, and justification require separate evidence. The published record does not establish individual intent. M9 §9.90.8.
 
-Source: M2 §2.35; M9 §9.84. ../03_Data_and_Code/Research_Integrity/README.md
+Source: M2 §2.35; M9 §9.84. ../03_Data_and_Code/Research_Integrity/README.md [Documentary case and inspection scope](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md).
 
 ## Slide 38: Rounding and the History of a Record
 

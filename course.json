@@ -3,7 +3,7 @@
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-12-06",
+  "updated_on": "2026-12-07",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -595,12 +595,14 @@
     "07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md",
     "01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md",
     "03_Data_and_Code/Causal_Evidence_and_Unity/VERIFICATION.md",
-    "07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md"
+    "07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md",
+    "01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md",
+    "07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-12-05",
+    "updated_on": "2026-12-07",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -644,12 +646,12 @@
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-12-05-causal-description-and-individual-harm",
+    "revision": "2026-12-07-methodological-form-and-documentary-evidence",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 867,
+    "pages": 868,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -815,7 +817,7 @@
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
   "lectures": {
     "status": "available",
-    "updated_on": "2026-12-06",
+    "updated_on": "2026-12-07",
     "index": "05_Slides/README.md",
     "combined_pdf": "05_Slides/Marketing_Analytics_Lectures.pdf",
     "session_plan": "05_Slides/SESSION_PLAN.md",
@@ -863,8 +865,8 @@
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "2026-12-06-early-marketing-dialectics",
-    "context_subtitles": 70,
+    "revision": "2026-12-07-methodological-form-and-documentary-evidence",
+    "context_subtitles": 71,
     "artwork_review": "05_Slides/assets/aesthetic_review.json",
     "artwork_reviewed_on": "2026-12-03"
   },
@@ -1011,12 +1013,13 @@
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 285,
+    "pages": 286,
     "figures_count": 45,
-    "updated_on": "2026-12-05",
+    "updated_on": "2026-12-07",
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
-    "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters."
+    "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
+    "revision": "2026-12-07-methodological-form-and-documentary-evidence"
   },
   "ai_experimentation_pricing": {
     "resources": "01_Resources/16_AI_Experimentation_and_Pricing/README.md",
@@ -2295,7 +2298,7 @@
     "scope": "Reported-table reconstruction with authored claim records, fictional human approval, and fictional decision history; diagnostic checking coverage, not estimated AI performance."
   },
   "identification_and_protection": {
-    "updated_on": "2026-12-05",
+    "updated_on": "2026-12-07",
     "guide": "01_Resources/55_Identification_and_Consumer_Protection/README.md",
     "catalog": "01_Resources/55_Identification_and_Consumer_Protection/catalog.json",
     "example": "03_Data_and_Code/Identification_and_Protection/README.md",
@@ -2310,7 +2313,8 @@
       "M2 §2.1.1",
       "M6 §§6.58.2–6.58.3",
       "M7 §7.52",
-      "M9 §9.91"
+      "M9 §9.91",
+      "M9 §9.90.8"
     ],
     "sessions": [
       1,
@@ -2321,7 +2325,7 @@
       11,
       14
     ],
-    "reading_entries": 23,
+    "reading_entries": 26,
     "new_local_source_files": 9,
     "original_programs": 2,
     "new_tikz_figures": 2,
@@ -2334,7 +2338,9 @@
     "joint_outcomes_example": "03_Data_and_Code/Causal_Evidence_and_Unity/README.md",
     "reviewed_online_pages": 32,
     "retrieved_companion_files": 23,
-    "authority_exercise": "07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md"
+    "authority_exercise": "07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md",
+    "documentary_evidence_guide": "01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md",
+    "documentary_evidence_exercise": "07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md"
   },
   "tobacco_advertising": {
     "status": "available",

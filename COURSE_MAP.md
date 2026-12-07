@@ -150,3 +150,7 @@ The [AI benchmark and evaluation guide](01_Resources/27_AI_Inference_Efficiency/
 ## Calibration and Study Comparability
 
 M6 §§6.32.1 and 6.33.4 connect [belief calibration and study comparability](01_Resources/41_Statistical_Claims_and_Decisions/README.md#belief-calibration-and-comparability-across-studies) to Sessions 9 and 14, M8 §8.31.2, M9 §9.60.6, and [optional practice](07_Labs/Statistical_Inference/README.md#calibrate-evidence-and-compare-electricity-studies).
+
+## Documentary Premises and Methodological Form
+
+Sessions 1–2 use the [eight-minute evidence comparison](07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md), with an explicitly invented retailer table and a separate published historical case. M6 §6.1.1 and M9 §9.90.8 examine documentary premises, research priorities, explanatory connections, and reasons for action. Session 14 returns to the argument through the [source guide](01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md) and the existing causal-authority discussion.

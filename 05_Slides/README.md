@@ -101,3 +101,7 @@ Sessions 1, 2, 7, 9, 10, and 14 integrate the critique in M9 §9.90. The project
 ## Causal Information and Individual Harm
 
 Sessions 2, 10, 11, and 14 connect treatment versions, exact intervention equivalence, benchmark validity, and reasons for action. Session 10's final comparison retains a zero average effect in both models while individual harm differs. The [reading guide](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md) and [optional 25-minute practice](../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md) extend the existing sequence. Each deck remains 45 slides and each meeting remains 170 minutes.
+
+## Methodological Form and Documentary Evidence
+
+Session 1, slide 41, uses a labeled invented retention table and the [eight-minute exercise](../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md) within the existing closing discussion. Session 2, slide 37, returns to documentary premises; Session 14, slide 34, connects them to research priorities and reasons for action. The [source guide](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md) separates the published comment, retraction status, essay, and course applications. The sequence retains 45 slides and 170 minutes per meeting.
