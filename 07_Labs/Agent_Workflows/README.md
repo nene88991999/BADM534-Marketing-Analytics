@@ -66,3 +66,7 @@ Extend the synthetic A/B/C tests with an additional boundary date and a repeated
 Run `decision_costs.py` and reconcile the seven-dollar break-even loss in M8 §8.30. At ten dollars per undetected error, calculate the expected cost difference over 1,000 tasks. Increase the checked workflow's review time to one minute and recompute the threshold. Explain how the comparison changes if the remaining errors differ in severity across workflows. All inputs are hypothetical.
 
 For optional live practice, use the [three-workflow protocol](../../03_Data_and_Code/Agent_Workflows/EXPERIMENT_PROTOCOL.md#separate-comparison-of-three-coding-workflows). Keep the verification instruction common and use synthetic practice records with the model. Evaluate frozen programs locally on mHealth. Describe the evidence required before calling an observed difference a reliable improvement across business tasks.
+
+## Allocate Decision Rights
+
+[Who May Act in a Retention Campaign?](DECISION_RIGHTS.md) separates drafting, recommendation, customer contact, and account changes. Use the six-minute introductory version in Session 1 or the 25-minute alternative in Session 14. The hypothetical case compares automation with manual review and asks who defines the objective, authorizes each action, and can stop execution. No customer data or external model call is required.

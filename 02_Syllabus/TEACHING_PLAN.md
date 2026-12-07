@@ -87,3 +87,9 @@ Use the [source review](../01_Resources/55_Identification_and_Consumer_Protectio
 ## Documentary Premises and Methodological Form
 
 Use the [eight-minute evidence comparison](../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md) within Session 1's closing discussion. Session 2 returns to the source history and Session 14 examines the strongest defense of methodological standards. The [reading guide](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md) links the essay to official publication records, distinguishes the historical and synthetic exhibits, and preserves the separate requirements for a records request and a sanction. This is optional practice within existing meeting allocations.
+
+## AI Decision Rights and Customer Authorization
+
+Session 1 uses a six-minute [retention-campaign discussion](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md#six-minute-introduction) at slide 34 within the existing 110–140-minute application period. Students distinguish framing, acting, and learning, then compare permission to draft with authorization to contact a customer or change an account. Session 14 introduces the ambiguity-and-risk matrix at slide 4 and develops its philosophical assessment at slide 12. The [extended worksheet](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md#extended-comparison-25-minutes) is an alternative for its existing midpoint activity. All meetings retain 45 slides and 170 minutes.
+
+M1 §1.25.1, M8 §8.30.2, and M9 §§9.20.1–9.20.4 distinguish task performance, decision authority, and the justification of the objective. The [source guide](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md) preserves the limits of the inspected research.

@@ -49,9 +49,55 @@
       "rights": "No repository license identified; linked, not republished.",
       "teaching_use": "Discover systems and distinguish catalog validation from performance evaluation.",
       "upstream_execution": false
+    },
+    {
+      "id": "AW03",
+      "title": "A framework for determining when AI can make decisions",
+      "authors": [
+        "Beth Stackpole"
+      ],
+      "date": "2026-09-22",
+      "url": "https://mitsloan.mit.edu/ideas-made-to-matter/a-framework-determining-when-ai-can-make-decisions",
+      "publication": "MIT Sloan Ideas Made to Matter",
+      "modules": [
+        "M1",
+        "M8",
+        "M9"
+      ],
+      "reviewed_on": "2026-12-07",
+      "inspection_scope": "Full public article. Company examples and reported time saving remain attributed to this account.",
+      "teaching_use": "Decision categories, framing/acting/learning, named accountability, and assessment of reported productivity.",
+      "rights": "Linked and summarized; no source text or image republished.",
+      "local_file": null
+    },
+    {
+      "id": "AW04",
+      "title": "Designing Decision Rights for AI",
+      "authors": [
+        "Ina M. Sebastian",
+        "Peter Weill",
+        "Thomas Haskamp",
+        "Jan vom Brocke"
+      ],
+      "date": "2026-06-18",
+      "url": "https://dspace.mit.edu/entities/publication/1cb6f137-2ce5-4424-9860-8e67c7b17741",
+      "persistent_url": "https://dspace.mit.edu/handle/1721.1/175016",
+      "publication": "MIT CISR Research Briefing XXVI(6), June 2026",
+      "modules": [
+        "M1",
+        "M8",
+        "M9"
+      ],
+      "reviewed_on": "2026-12-07",
+      "inspection_scope": "Official abstract, author metadata, issue date, and license. PDF retrieval failed; full methods, figure, and interview sample were not inspected.",
+      "teaching_use": "Original framework attribution; ambiguity/risk and allocation across framing, acting, and learning. Philosophical applications are course extensions.",
+      "rights": "Repository lists CC BY-NC 4.0; linked only, no PDF or figure republished.",
+      "local_file": null
     }
   ],
   "review": "SOURCE_REVIEW.md",
   "case_design": "CASE_DESIGN.md",
-  "manifest": "manifest.json"
+  "manifest": "manifest.json",
+  "updated_on": "2026-12-07",
+  "decision_rights_guide": "DECISION_RIGHTS.md"
 }

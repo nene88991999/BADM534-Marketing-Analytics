@@ -154,3 +154,7 @@ M6 §§6.32.1 and 6.33.4 connect [belief calibration and study comparability](01
 ## Documentary Premises and Methodological Form
 
 Sessions 1–2 use the [eight-minute evidence comparison](07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md), with an explicitly invented retailer table and a separate published historical case. M6 §6.1.1 and M9 §9.90.8 examine documentary premises, research priorities, explanatory connections, and reasons for action. Session 14 returns to the argument through the [source guide](01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md) and the existing causal-authority discussion.
+
+## AI Decision Rights and Customer Authorization
+
+[Decision Rights, Customer Authorization, and AI](01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md) connects M1 §1.25.1, M8 §8.30.2, and M9 §§9.20.1–9.20.4 with Sessions 1 and 14. The [retention-campaign worksheet](07_Labs/Agent_Workflows/DECISION_RIGHTS.md) allocates authority across selection, drafting, recommendation, contact, and account changes. Students compare feasible automation with manual processing and assess the strongest individual objections. The six-minute introduction and 25-minute alternative use existing meeting allocations.

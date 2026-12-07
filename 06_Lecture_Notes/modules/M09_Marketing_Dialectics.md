@@ -743,6 +743,41 @@ Confucian attention to the rectification of names connects the service's stated 
 
 The surveyed governance mechanisms [(Li et al., 2026)](../../01_Resources/35_Agent_Workflow_Evaluation/README.md), §9, can preserve permission scope, action records, and accountability. The philosophical application asks the further question of whether the objective and means are justified. Evaluate cancellation completion against the customer's expressed request, report imposed obstacles and unresolved cases, and examine the reasons offered for them. A system's technical success is evidence about its execution; the customer's agency remains an independent object of judgment.
 
+### 9.20.1 Framing, Acting, and Learning
+
+\noindent A retention campaign involves choices about whom to contact, what to offer, and whether an account should change. Assigning an AI agent responsibility for the campaign leaves the authority over these separate actions unresolved. A decision-rights framework distinguishes framing the problem, acting on it, and learning from outcomes. It classifies decisions by ambiguity and risk, with human participation adjusted across those activities (Sebastian et al., 2026, [abstract](https://dspace.mit.edu/entities/publication/1cb6f137-2ce5-4424-9860-8e67c7b17741)).
+
+| Decision Type | Ambiguity | Risk | Approach to Participation |
+| --- | --- | --- | --- |
+| Routine | Low | Low | Automate within established limits. |
+| Consequential | Low | High | Manage execution and exceptions closely. |
+| Exploratory | High | Low | Permit bounded experimentation. |
+| Strategic | High | High | Retain strong human leadership. |
+
+The public account retains human oversight across all four categories (Stackpole, 2026, [article](https://mitsloan.mit.edu/ideas-made-to-matter/a-framework-determining-when-ai-can-make-decisions)). The classification helps a manager ask where discretion and consequences enter. Framing includes choosing the objective and the meaning of success. Acting should distinguish a private recommendation from authorization and execution. Learning can revise rules and therefore change the actions available to the agent. Each stage needs an identified source of authority.
+
+### 9.20.2 Whose Burden Determines Risk?
+
+\noindent Suppose a subscription retailer measures success by active accounts after 30 days and counts pending cancellation requests as active. The rule can make the classification task precise while rewarding delayed completion of a customer's request. Evaluating the agent's execution against that rule would assess compliance with the specification. The justification for the specification depends on the customer's purpose, the firm's reasons, and feasible alternatives. Agreement about an operational definition leaves that practical question open.
+
+The briefing explicitly recognizes that decisions allocate consequences to people (Sebastian et al., 2026, abstract). Applying that insight requires identifying whose burden determines the risk category. A small expected financial loss to the firm can accompany a serious burden for a customer. A repeated inconvenience can also accumulate for the same person. Compare the strongest individual reasons against a proposed rule and its alternatives, including the burdens of delayed service or expensive manual review (Scanlon, 1998, ch. 5). This contractualist application supplies an argument about permissible treatment that the managerial classification leaves to the decision maker.
+
+Successful execution can itself create a reason to reject a rule. An agent might reliably present a retention obstacle whenever a customer seeks to leave. Reducing its execution errors would make that obstacle more consistent. The relevant alternative could be prompt automated cancellation with a separate offer that the customer is free to decline. A customer who knowingly delegates a task can have strong reasons against repeated manual approval. Ethical assessment therefore concerns the terms and consequences of the delegation as well as the performance of the system.
+
+### 9.20.3 Effective Supervision and Persistent Consequences
+
+\noindent A named supervisor needs access to the relevant evidence and the ability to change what happens. A daily summary received after an account change permits retrospective correction. A binding approval requirement before the change supplies a different form of control. Assess whether the reviewer has enough time, relevant expertise, and authority to stop execution. Also examine whether compensation for retained accounts creates pressure to disregard a customer's refusal. A nominally accountable person may otherwise lack the means or independence to discharge the responsibility.
+
+Reversal has an object and a time. A firm may restore an account balance while information already disclosed remains outside its control. Time spent contesting the action also remains spent. Identify the consequences that can be repaired and those that persist, then compare how the proposed arrangement distributes them. This examination can change the risk classification even when the underlying prediction has the same accuracy.
+
+Evidence for one permission scope need not support another. An agent that drafts acceptable messages has not thereby been evaluated on recipient selection, delivery, or account modification. Enlarging its permissions changes the relevant outcomes and opportunities for intervention. Reassessment should follow a change in the objective, population, tools, or available actions, with responsibility for that reassessment assigned before the change occurs.
+
+### 9.20.4 A Retention Campaign with Defended Permissions
+
+\noindent Consider a hypothetical retailer choosing among manual approval for every action, bounded automation, and broad delegation under an active-account objective. One customer has requested cancellation and declined retention contact. Another has requested renewal options. Separate the permission to use approved records for a draft from permission to send an offer or change either account. For each action, state the instruction it implements and the evidence that would require intervention.
+
+The strongest defense of automation is that it can implement an authorized request consistently and promptly while reducing burdensome review. That defense depends on the particular request and controls. A delay caused by unnecessary human approval belongs in the comparison alongside the consequences of a mistaken automated action. The [campaign worksheet](../../07_Labs/Agent_Workflows/DECISION_RIGHTS.md) asks for an allocation across selection, message generation, offer recommendation, contact, and account changes. The resulting recommendation must explain whose purposes it serves, how objections reach someone able to respond, and what would change the judgment.
+
 ## 9.21 Model Agreement and Independent Reasons
 
 \noindent A marketing team asks several models which customers should receive a retention offer. All recommend targeting customers who appear unlikely to leave. Agreement can make the proposal seem well supported, yet the systems may share training examples, category definitions, and objectives. Assessing the recommendation requires identifying which evidence each system contributes and which parts of the agreement arise from their common construction.

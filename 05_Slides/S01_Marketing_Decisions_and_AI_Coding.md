@@ -24,6 +24,8 @@ Session 01. M1, M9. 170 minutes.
 - [Evidence, Claims, and Decisions](../03_Data_and_Code/Evidence_Governance/README.md)
 - [Methodological Form and Documentary Evidence](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md)
 - [Presentation, Records, and a Decision](../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md)
+- [AI Decision Rights: Sources and Scope](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md)
+- [Who May Act in a Retention Campaign?](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md)
 
 [Midpoint activity: A Revenue Total That Survives Review](activities/S01.md)
 
@@ -400,16 +402,18 @@ The program recomputes four saved tables and stops if a table is missing or diff
 
 Source: M1, Section 1.15. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
 
-## Slide 34: A Campaign Specification
+## Slide 34: Authority Across a Campaign
 
-- Define the eligible customers and contact date.
-- State the contribution horizon and relevant costs.
-- Identify the evidence needed for the untreated outcome.
-- Choose a numerical check that would reveal a wrong denominator.
+Hypothetical subscription-retention campaign
 
-The specification should state one feasible action and the comparison that supports it. A randomized pilot may be the next useful step when incremental response is unresolved.
+- Frame: define eligible customers and a justified outcome.
+- Act: separate drafts, recommendations, and account changes.
+- Learn: review outcomes and decide who may revise rules.
+- Name who can stop execution before a consequential change.
 
-Source: M1, Section 1.4, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md
+A campaign specification identifies eligible customers, contact date, contribution horizon, costs, evidence for the untreated outcome, and a check that could reveal a wrong denominator. A randomized pilot may help resolve incremental response. It also needs an allocation of decision rights. In the hypothetical case, one customer has requested cancellation and declined further contact, while another has requested renewal options. Permission to draft a message leaves sending and account modification to be authorized separately. Use six minutes within the existing application period: two to distinguish actions and authorizations, two to compare accurate execution with customer purposes, and two to defend an arrangement and a revision condition. Automation may serve the customer by completing an authorized request promptly. The framework separates framing, acting, and learning; the course application assesses whose instruction and reasons govern each stage.
+
+Source: M1 §§1.4 and 1.25.1; M9 §§9.20.1–9.20.4. [Source guide](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md). [Campaign worksheet](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md). (Sebastian et al., 2026, abstract).
 
 ## Slide 35: Customer Data in an AI Workflow
 

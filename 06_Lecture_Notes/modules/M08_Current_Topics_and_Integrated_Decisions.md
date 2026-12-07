@@ -1286,6 +1286,12 @@ if __name__ == "__main__":
     main()
 ```
 
+### 8.30.2 Review Authority and Changing Permissions
+
+\noindent A workflow's review cost depends on what the reviewer can inspect and change. An employee who receives a daily summary after customer accounts have changed performs a different task from a reviewer who can withhold approval before execution. Record the information available at review, the response time, the authority to stop the action, and the correction that remains possible. Compare completion, errors, review effort, and customer burdens across feasible arrangements. Faster processing alone leaves the quality and consequences of the completed work unresolved.
+
+The decision-rights framework distinguishes framing, acting, and learning (Sebastian et al., 2026, [abstract](https://dspace.mit.edu/entities/publication/1cb6f137-2ce5-4424-9860-8e67c7b17741)). Applying that distinction requires a separate decision when an agent gains permission to send messages or change accounts. Success at drafting supplies evidence about drafting under its evaluated conditions. Expanded authority changes the task and the consequences to be evaluated. The monetary comparison in §8.30 can inform review spending while M9 §§9.20.1–9.20.4 examines whether the objective and delegation are justified. The [source guide](../../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md) distinguishes a reported company time saving from an identified productivity or customer-welfare effect.
+
 ## 8.31 HBS Reassurance and Misleading Research Communication
 
 \noindent Residents deciding whether to support an infrastructure project need evidence about the costs they may bear. A university that assures them that particular developers have caused no consumer cost increase assumes responsibility for substantiating that assertion. The HBS coverage makes that categorical claim, although the underlying subgroup estimate leaves positive effects unresolved. The resulting reassurance is statistically unsupported and misleading. The error concerns what the evidence establishes, and can be demonstrated without first determining the true price effect.

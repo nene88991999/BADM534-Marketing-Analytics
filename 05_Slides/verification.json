@@ -2,12 +2,12 @@
   "verified_on": "2026-12-07",
   "artifacts": {
     "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": {
-      "pages": 868,
-      "sha256": "af33ab577e4df0fc2b77b9d5aec4afb5777f29c2668b57dbf93984e545c6a466"
+      "pages": 871,
+      "sha256": "c8a5f784fee56d9071e41a40c3642f9fc3953f8e78a82dee0e3860a2e06d6549"
     },
     "06_Lecture_Notes/Marketing_Dialectics.pdf": {
-      "pages": 286,
-      "sha256": "bb66512650c231f42dcf0cfef20f71d7d7165e0683815b033df795217d4f6444"
+      "pages": 289,
+      "sha256": "dd12d9bc7adfd8e7256ae4fc1f5b8a70942187cbd2859c914d8479fdc71d23f5"
     },
     "02_Syllabus/Marketing_Analytics_Syllabus.pdf": {
       "pages": 4,
@@ -15,11 +15,11 @@
     },
     "05_Slides/Marketing_Analytics_Lectures.pdf": {
       "pages": 675,
-      "sha256": "c5e8d31a63be462d73efebc3ec97c1e43a48964df7105218403280faa750a6df"
+      "sha256": "e66c3acf5861424f307587f00cbff30aafccc697d02e761024397ad897088838"
     },
     "05_Slides/S01_Marketing_Decisions_and_AI_Coding.pdf": {
       "pages": 45,
-      "sha256": "e74a7fe51964e4ff48dd496420cd8e107ed30ce843d7dc1016c03e64014948d4"
+      "sha256": "f3a1062cb281af5b749df6f46a670978ebebcc0e3c65f059104acb71f3d80478"
     },
     "05_Slides/S02_Customer_Data_and_Measurement.pdf": {
       "pages": 45,
@@ -71,7 +71,7 @@
     },
     "05_Slides/S14_Generative_AI_Consumer_Choice_and_Regulation.pdf": {
       "pages": 45,
-      "sha256": "6050c1af7e69564b0e62b349abbe729b89f00112f4d734a9f883ee8175ccce41"
+      "sha256": "8036a1b356150699a6833d09f024628bbab971bd6582d1364216d220dcb66aab"
     },
     "05_Slides/S15_Integrated_Decisions_and_Final_Presentations.pdf": {
       "pages": 45,
@@ -129,72 +129,78 @@
     "distinct_artworks": 37,
     "scheduled_session_artworks": 30,
     "case_artworks": 7,
-    "distinct_tikz_sources": 164,
-    "local_links_checked": 1029,
-    "markdown_local_links_checked": 761,
+    "distinct_tikz_sources": 165,
+    "local_links_checked": 1044,
+    "markdown_local_links_checked": 744,
     "missing_links": [],
-    "synthetic_interval_arithmetic": "verified with Decimal",
-    "catalog_entries": 26,
-    "context_paths_checked": 393,
+    "scope": "Modified/new Markdown prose, excluding code fences.",
     "combined_pages_text_matches_individual_decks": 675,
-    "context_subtitles": 71,
+    "context_paths_checked": 395,
+    "context_subtitles": 73,
+    "agent_workflow_catalog_entries": 4,
+    "embedded_python_blocks_unchanged": true,
     "visual_review": {
       "note_pdf_pages": [
-        1,
-        13,
-        297,
-        298,
-        299,
-        777,
-        778,
-        779,
-        780
+        54,
+        55,
+        56,
+        583,
+        584,
+        585,
+        622,
+        623,
+        624,
+        625,
+        626
       ],
       "dialectics_pdf_pages": [
-        1,
-        4,
-        195,
-        196,
-        197,
-        198
+        40,
+        41,
+        42,
+        43,
+        44
       ],
       "session_pdf_pages": {
         "S01": [
-          40,
-          41,
-          42
-        ],
-        "S02": [
-          36,
-          37,
-          38
-        ],
-        "S14": [
           33,
           34,
           35
+        ],
+        "S14": [
+          3,
+          4,
+          5,
+          11,
+          12,
+          13,
+          21,
+          22,
+          23
         ]
       },
       "presenter_pdf_pages": {
         "S01": [
-          41
-        ],
-        "S02": [
-          37
+          34
         ],
         "S14": [
-          34
+          4,
+          12,
+          22
         ]
       },
       "original_and_updated_slide_comparisons": {
-        "S01": 41,
-        "S02": 37,
-        "S14": 34
+        "S01": [
+          34
+        ],
+        "S14": [
+          4,
+          12
+        ]
       },
-      "finding": "Changed pages, neighboring pages, covers, and relevant contents pages were rendered and inspected. Text and table fit the existing designs without observed clipping. Presenter notes were also inspected."
+      "finding": "Changed pages and adjacent pages were rendered and inspected. The new matrix, text, table, and presenter notes fit the existing designs without observed clipping. Existing illustrations and common templates were preserved."
     }
   },
-  "execution_scope": "Added documentary evidence and methodological authority material to M6, M9, Sessions 1, 2, and 14, source guidance, and optional practice. Compiled all session decks and both lecture-note volumes. Retained the original PDFs for the twelve unchanged sessions after comparing their extracted text with the rebuild. Recompiled the final Session 1 display and presenter versions of the three changed decks; rebuilt the combined PDF. Checked 675 combined pages against individual-deck text, session structure, local links, context inclusion, synthetic interval arithmetic, and the rendered pages listed above. No empirical panel, downloaded source program, or external LLM API was run. Other numerical examples and the released syllabus were unchanged.",
+  "execution_scope": "Updated M1, M8, M9, Sessions 1 and 14, source guidance, and optional practice. Compiled the two affected session decks, their presenter versions, and both lecture-note volumes. Retained the thirteen unchanged session PDFs and rebuilt the combined PDF. Verified all 675 combined pages against individual-deck text, session structure, modified Markdown links, context inclusion, and rendered pages listed above. The new matrix is an editable conceptual diagram; the campaign is hypothetical. No empirical analysis, external model call, or downloaded source program was run. Embedded Python examples and the released syllabus are unchanged.",
   "reorganization_and_terminology_checks": {
     "slide_folder": "05_Slides",
     "student_slide_pages_visually_rechecked": 12,
@@ -381,7 +387,7 @@
     },
     "execution_scope": "Three original synthetic examples cover observational discount responses, randomized store-level partial pooling, and imposed revenue/profit/complaint objectives. Seven independent tests and saved-output reconciliation passed. Conditional interval coverage was evaluated across 200 samples; the intervals omit nuisance uncertainty and smoothing bias. All new figures and slides were visually reviewed. After shortening two cross-references, the final module endings and four contents pages were rechecked. Historical checks in other fields concern earlier revisions."
   },
-  "latest_revision": "2026-12-07-methodological-form-and-documentary-evidence",
+  "latest_revision": "2026-12-07-ai-decision-rights-and-customer-authorization",
   "retail_accessibility_checks_2026_11_18": {
     "verified_on": "2026-11-18",
     "artifacts": {
@@ -4508,5 +4514,233 @@
     "case_scope": "Giorcelli (2019) documentary case is separate from the Giorcelli–Li consistency example and the electricity study. No claim about individual intent or electricity-study fabrication.",
     "philosophical_scope": "Betti supplies a methodological analogy; contractualist applications are course extensions. Strong defenses of causal designs and common standards are included.",
     "grading_or_calendar_changes": false
+  },
+  "previous_top_level_verification_before_ai_decision_rights": {
+    "verified_on": "2026-12-07",
+    "artifacts": {
+      "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": {
+        "pages": 868,
+        "sha256": "af33ab577e4df0fc2b77b9d5aec4afb5777f29c2668b57dbf93984e545c6a466"
+      },
+      "06_Lecture_Notes/Marketing_Dialectics.pdf": {
+        "pages": 286,
+        "sha256": "bb66512650c231f42dcf0cfef20f71d7d7165e0683815b033df795217d4f6444"
+      },
+      "02_Syllabus/Marketing_Analytics_Syllabus.pdf": {
+        "pages": 4,
+        "sha256": "e8105c43ab0fb844346bf6f4a1274313ecfcc9df382d832b4d3a2e550b7f046c"
+      },
+      "05_Slides/Marketing_Analytics_Lectures.pdf": {
+        "pages": 675,
+        "sha256": "c5e8d31a63be462d73efebc3ec97c1e43a48964df7105218403280faa750a6df"
+      },
+      "05_Slides/S01_Marketing_Decisions_and_AI_Coding.pdf": {
+        "pages": 45,
+        "sha256": "e74a7fe51964e4ff48dd496420cd8e107ed30ce843d7dc1016c03e64014948d4"
+      },
+      "05_Slides/S02_Customer_Data_and_Measurement.pdf": {
+        "pages": 45,
+        "sha256": "82632882acded103f69c8e64a65c566dc033edb2e806ca7f6166c6566b6c5ae4"
+      },
+      "05_Slides/S03_Visualization_and_Data_Quality.pdf": {
+        "pages": 45,
+        "sha256": "f7cf4e78f077e42b3571b1b8fc66f9a5ba4cdc10234244e121ef3ab34f8605a1"
+      },
+      "05_Slides/S04_Regression_and_Marketing_Interpretation.pdf": {
+        "pages": 45,
+        "sha256": "4c1981bac2e72547535f8547045ed58e2b7c1abae7067ceccf3941e419e26c57"
+      },
+      "05_Slides/S05_Conjoint_and_Product_Design.pdf": {
+        "pages": 45,
+        "sha256": "935623cc6a39ffb20545a50ea06f2142d46d8bd9d97f74715901213ada1704d6"
+      },
+      "05_Slides/S06_Segmentation_and_Customer_Lifetime_Value.pdf": {
+        "pages": 45,
+        "sha256": "5f0056609bb7badb684fd3bf741265bd6de761effb195cb89a36e466cbb96968"
+      },
+      "05_Slides/S07_Text_Social_Media_and_Networks.pdf": {
+        "pages": 45,
+        "sha256": "c64fc7d21d1b25370ae3aff548cbaaa829ce542ebadf3d9654d6474651b2a049"
+      },
+      "05_Slides/S08_Project_Evidence_and_Midterm_Presentations.pdf": {
+        "pages": 45,
+        "sha256": "7b979e020f577c3bfd21c4e4196b19a9bb51f52fc0a74bc9c2f98a126f5be9a9"
+      },
+      "05_Slides/S09_Experiments_and_Incremental_Value.pdf": {
+        "pages": 45,
+        "sha256": "7994fde2b80130f44ebc12e41278b4bebc399afc5310bbf123da8bb441f411cc"
+      },
+      "05_Slides/S10_Causal_Comparisons_and_Policy_Evaluation.pdf": {
+        "pages": 45,
+        "sha256": "84e60be9eb71098b55b15d4c058c9c0067c59e3a641bd47d6d760e5afb8e8fe2"
+      },
+      "05_Slides/S11_Prediction_Validation_and_Marketing_Actions.pdf": {
+        "pages": 45,
+        "sha256": "c5912d95d35b847439b01003ca3b18887c0e02a3b5573ee4409c74bdf4a8a2c3"
+      },
+      "05_Slides/S12_Recommendation_Systems_and_Customer_Goals.pdf": {
+        "pages": 45,
+        "sha256": "2dbbf4b3f8c79f3151d0106c38440b9cd566acd656d6ec2269dfc941dec57c9d"
+      },
+      "05_Slides/S13_Adaptive_Recommendations_and_Marketing_Budgets.pdf": {
+        "pages": 45,
+        "sha256": "2e668b296963d1a1c572ef6dd711eae3d44327201d9493682e413e8d690890b2"
+      },
+      "05_Slides/S14_Generative_AI_Consumer_Choice_and_Regulation.pdf": {
+        "pages": 45,
+        "sha256": "6050c1af7e69564b0e62b349abbe729b89f00112f4d734a9f883ee8175ccce41"
+      },
+      "05_Slides/S15_Integrated_Decisions_and_Final_Presentations.pdf": {
+        "pages": 45,
+        "sha256": "c9ed43457beca486303ed3404148c7d07f53021ba3911f856657c7d0ee29d8f9"
+      },
+      "06_Lecture_Notes/Tobacco_Advertising_Case.pdf": {
+        "pages": 30,
+        "sha256": "f439c17ee928698d06214dd705df2f5342d3234c1fe67da0ad1dba3fa6a284f1"
+      },
+      "05_Slides/C01_Tobacco_Advertising.pdf": {
+        "pages": 45,
+        "sha256": "9a56ca61333949e2b40c5d4fbcbf26324ed8dd01680c98e310d0d7891fee2c4b"
+      },
+      "06_Lecture_Notes/Grubhub_Case.pdf": {
+        "pages": 21,
+        "sha256": "9b768e7ee84a59ff23d7e5101c738d25175feac8a9a9a88fb8d5cde21f6de4b9"
+      },
+      "05_Slides/C02_Grubhub.pdf": {
+        "pages": 45,
+        "sha256": "ca6cf8899a85647066aa30e3e8bc4ee3043bd6b4b785da9d1f5b8904910c6f37"
+      },
+      "05_Slides/C03_Utility_Calls_and_Household_Costs.pdf": {
+        "pages": 45,
+        "sha256": "498268988ef87813635bb431f9eef4d63c851d2f4f9f7c057303c18536311a52"
+      },
+      "06_Lecture_Notes/Utility_Calls_and_Household_Costs_Case.pdf": {
+        "pages": 17,
+        "sha256": "2c6d904898edbf951f1447826a9d6eed5cbcdd17972256d56d01e74936447679"
+      }
+    },
+    "checks": {
+      "sessions": 15,
+      "slides": 675,
+      "slides_per_session": [
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "minutes_per_session": 170,
+      "midpoint_activities": 15,
+      "distinct_artworks": 37,
+      "scheduled_session_artworks": 30,
+      "case_artworks": 7,
+      "distinct_tikz_sources": 164,
+      "local_links_checked": 1029,
+      "markdown_local_links_checked": 761,
+      "missing_links": [],
+      "synthetic_interval_arithmetic": "verified with Decimal",
+      "catalog_entries": 26,
+      "context_paths_checked": 393,
+      "combined_pages_text_matches_individual_decks": 675,
+      "context_subtitles": 71,
+      "visual_review": {
+        "note_pdf_pages": [
+          1,
+          13,
+          297,
+          298,
+          299,
+          777,
+          778,
+          779,
+          780
+        ],
+        "dialectics_pdf_pages": [
+          1,
+          4,
+          195,
+          196,
+          197,
+          198
+        ],
+        "session_pdf_pages": {
+          "S01": [
+            40,
+            41,
+            42
+          ],
+          "S02": [
+            36,
+            37,
+            38
+          ],
+          "S14": [
+            33,
+            34,
+            35
+          ]
+        },
+        "presenter_pdf_pages": {
+          "S01": [
+            41
+          ],
+          "S02": [
+            37
+          ],
+          "S14": [
+            34
+          ]
+        },
+        "original_and_updated_slide_comparisons": {
+          "S01": 41,
+          "S02": 37,
+          "S14": 34
+        },
+        "finding": "Changed pages, neighboring pages, covers, and relevant contents pages were rendered and inspected. Text and table fit the existing designs without observed clipping. Presenter notes were also inspected."
+      }
+    },
+    "execution_scope": "Added documentary evidence and methodological authority material to M6, M9, Sessions 1, 2, and 14, source guidance, and optional practice. Compiled all session decks and both lecture-note volumes. Retained the original PDFs for the twelve unchanged sessions after comparing their extracted text with the rebuild. Recompiled the final Session 1 display and presenter versions of the three changed decks; rebuilt the combined PDF. Checked 675 combined pages against individual-deck text, session structure, local links, context inclusion, synthetic interval arithmetic, and the rendered pages listed above. No empirical panel, downloaded source program, or external LLM API was run. Other numerical examples and the released syllabus were unchanged.",
+    "latest_revision": "2026-12-07-methodological-form-and-documentary-evidence"
+  },
+  "ai_decision_rights_checks_2026_12_07": {
+    "source_guide": "01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md",
+    "worksheet": "07_Labs/Agent_Workflows/DECISION_RIGHTS.md",
+    "figure": "05_Slides/figures/ai_decision_rights_matrix.tex",
+    "source_inspection": {
+      "AW03": "Full MIT Sloan article",
+      "AW04": "Official briefing abstract, bibliographic metadata, and license; full PDF unavailable"
+    },
+    "source_documents_or_images_republished": false,
+    "framework_and_course_extensions_distinguished": true,
+    "example_status": "Hypothetical subscription-retention campaign; no customer data or fitted model",
+    "session_1_minutes": 6,
+    "session_1_phases_minutes": [
+      2,
+      2,
+      2
+    ],
+    "session_14_alternative_minutes": 25,
+    "session_14_phases_minutes": [
+      3,
+      5,
+      7,
+      6,
+      4
+    ],
+    "new_grade_deadline_or_ai_permission": false,
+    "session_slide_counts_preserved": true,
+    "source_context_paths_present": true,
+    "build_errors": 0,
+    "overfull_boxes": 0
   }
 }

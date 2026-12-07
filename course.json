@@ -597,7 +597,9 @@
     "03_Data_and_Code/Causal_Evidence_and_Unity/VERIFICATION.md",
     "07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md",
     "01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md",
-    "07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md"
+    "07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md",
+    "01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md",
+    "07_Labs/Agent_Workflows/DECISION_RIGHTS.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -646,12 +648,12 @@
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-12-07-methodological-form-and-documentary-evidence",
+    "revision": "2026-12-07-ai-decision-rights-and-customer-authorization",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 868,
+    "pages": 871,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -865,8 +867,8 @@
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "2026-12-07-methodological-form-and-documentary-evidence",
-    "context_subtitles": 71,
+    "revision": "2026-12-07-ai-decision-rights-and-customer-authorization",
+    "context_subtitles": 73,
     "artwork_review": "05_Slides/assets/aesthetic_review.json",
     "artwork_reviewed_on": "2026-12-03"
   },
@@ -1013,13 +1015,13 @@
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 286,
+    "pages": 289,
     "figures_count": 45,
     "updated_on": "2026-12-07",
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
-    "revision": "2026-12-07-methodological-form-and-documentary-evidence"
+    "revision": "2026-12-07-ai-decision-rights-and-customer-authorization"
   },
   "ai_experimentation_pricing": {
     "resources": "01_Resources/16_AI_Experimentation_and_Pricing/README.md",
@@ -1520,7 +1522,7 @@
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-12-05-causal-methods-and-intellectual-authority",
+  "revision": "2026-12-07-ai-decision-rights-and-customer-authorization",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -1553,7 +1555,18 @@
     "model_calls": 0,
     "upstream_execution": false,
     "four_cell_experiment_executed": false,
-    "scope": "Observed mHealth logging reference for 358 prior-period users, invented checker cases, hypothetical costs, and an optional controlled model-comparison protocol."
+    "scope": "Observed mHealth logging reference for 358 prior-period users, invented checker cases, hypothetical costs, and an optional controlled model-comparison protocol.",
+    "updated_on": "2026-12-07",
+    "reading_entries": 4,
+    "decision_rights_guide": "01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md",
+    "decision_rights_exercise": "07_Labs/Agent_Workflows/DECISION_RIGHTS.md",
+    "decision_rights_sections": [
+      "M1 §1.25.1",
+      "M8 §8.30.2",
+      "M9 §§9.20.1–9.20.4"
+    ],
+    "decision_rights_source_scope": "Full MIT Sloan article and official MIT CISR abstract/bibliographic record; briefing PDF unavailable.",
+    "decision_rights_figure": "05_Slides/figures/ai_decision_rights_matrix.tex"
   },
   "representation_alignment": {
     "resources": "01_Resources/36_Representation_Alignment/README.md",

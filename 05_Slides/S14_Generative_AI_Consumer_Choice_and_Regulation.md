@@ -31,6 +31,8 @@ Session 14. M8, M9. 170 minutes.
 - [Causal Information and Individual Harm](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)
 - [Optional Counterfactual Harm Exercise](../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md)
 - [Methodological Form and Documentary Evidence](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md)
+- [AI Decision Rights: Sources and Scope](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md)
+- [Who May Act in a Retention Campaign?](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md)
 
 [Midpoint activity: A Scanlonian Assessment of an Article](activities/S14.md)
 
@@ -72,15 +74,19 @@ The commercial outcome does not identify the consumer mechanism. A useful assess
 
 Source: M8, Section 8.13, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md
 
-## Slide 4: AI Workflow Quality
+## Slide 4: Risk and Ambiguity Shape AI Participation
 
-- Measure the completed analysis and its validity.
-- Include generation, review, and repair time.
-- Use comparable tasks and independent quality criteria.
+Decision categories (Sebastian et al., 2026; Stackpole, 2026)
 
-A time comparison can favor a tool because it abandons difficult tasks or reduces quality. The outcome definition should account for completion and validity before comparing speed.
+Allocate framing, acting, and learning separately, with human oversight.
 
-Source: M8, Section 8.6, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md
+**Figure description:** A conceptual two-by-two matrix has risk increasing from low on the left to high on the right and ambiguity increasing from low at the bottom to high at the top. Routine decisions occupy the lower left, consequential decisions the lower right, exploratory decisions the upper left, and strategic decisions the upper right. The cells suggest automation within established limits, management of execution and exceptions, bounded experimentation, and strong human leadership respectively. These qualitative categories supply no numerical safety thresholds.
+
+[Editable TikZ](figures/ai_decision_rights_matrix.tex)
+
+The matrix allocates participation according to ambiguity and risk. Framing chooses the objective and success criteria; acting covers recommendations through execution; learning can change future rules. The public account retains human oversight across all categories. The course application asks whose burden determines risk and which objective makes the task appear unambiguous. An agent's correct execution may still frustrate a customer's expressed purpose. Evaluate completed analyses for validity and include generation, review, and repair time. The article's reported 60% reduction in segmentation time is a company illustration with insufficient comparison detail to identify a causal productivity or customer-welfare effect. A time comparison can favor a workflow that abandons difficult tasks or reduces quality, so retain completion and validity in the outcome definition.
+
+Source: (Sebastian et al., 2026, abstract; Stackpole, 2026). Original conceptual adaptation from the [source guide](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md). M9 §§9.20.1–9.20.4; M8 §8.30.2.
 
 ## Slide 5: Review Time is Part of Production
 
@@ -173,9 +179,9 @@ Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins]
 - The agent follows the firm’s rule.
 - Assess the customer’s authorization and the justification for the condition.
 
-Technical permission, company authority, customer authorization, and ethical justification concern different relationships. A valid execution record establishes what happened under the rule. Kantian respect for persons asks whether the means respect the customer’s purposes and reasons. Confucian rectification of names connects the stated service role with its conduct. A higher renewal rate leaves the legitimacy of an imposed exit obstacle unresolved. M9 §9.20 develops the argument. A generated retention response after removing a recorded objection supplies another instance: company permission to edit the model does not establish customer authorization to continue charging. M9 §9.18.5 develops the virtual-twin comparison.
+Technical permission, company authority, customer authorization, and ethical justification concern different relationships. A valid execution record establishes what happened under the rule. Kantian respect for persons asks whether the means respect the customer’s purposes and reasons. Confucian rectification of names connects the stated service role with its conduct. A higher renewal rate leaves the legitimacy of an imposed exit obstacle unresolved. M9 §9.20 develops the argument. A generated retention response after removing a recorded objection supplies another instance: company permission to edit the model does not establish customer authorization to continue charging. M9 §9.18.5 develops the virtual-twin comparison. Apply the decision-rights framework by separating framing, acting, and learning. Ask whose burden determines risk, whether the active-account objective rewards delayed cancellation, whether the reviewer can intervene before action, and what consequences persist after reversal. The strongest defense of automation concerns prompt and reliable completion of an authorized request; compare that arrangement with delays imposed by manual approval. In the campaign worksheet, a supervisor receives a daily summary after execution and has a retention bonus. Both the timing of control and the incentive require justification.
 
-Source: (Li et al., 2026, §§8–9). Original course applications: ../01_Resources/35_Agent_Workflow_Evaluation/README.md ../03_Data_and_Code/Agent_Workflows/README.md
+Source: (Li et al., 2026, §§8–9). Original course applications: ../01_Resources/35_Agent_Workflow_Evaluation/README.md ../03_Data_and_Code/Agent_Workflows/README.md [Decision-rights source guide](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md).
 
 ## Slide 13: What a Causal Effect Leaves Open
 
@@ -291,13 +297,13 @@ Source: ../01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/README.md 
 
 ## Slide 22: A Scanlonian Assessment of an Article
 
-- Choose an electricity, pricing, subscription, or causal-method claim. Identify the action or standard it supports.
+- Choose a claim about AI decision rights, causal methods, or another course case and the action it supports.
 - Which proposed principle could an affected person reasonably reject?
 - Discuss in a small group and give one reason for your initial judgment.
 
-For the causal-method option, use the Causal Methods and Intellectual Authority worksheet. Select one source passage, reconstruct its strongest defense, and examine whether a method’s technical merits justify authority over research priorities, interpretation, or investigation. Assess a rule requiring a preferred causal design before investigating a documented burden. This rule is a course application, not a quoted Mixtape policy. Compare personal reasons for rejecting it with the burdens of a feasible inquiry or safeguard. Students may defend or criticize the source and reject the course argument. The five phases remain 3, 7, 7, 5, and 3 minutes; this opening phase is three minutes.
+For the causal-method option, use the Causal Methods and Intellectual Authority worksheet. Select one source passage, reconstruct its strongest defense, and examine whether a method’s technical merits justify authority over research priorities, interpretation, or investigation. Assess a rule requiring a preferred causal design before investigating a documented burden. This rule is a course application, not a quoted Mixtape policy. Compare personal reasons for rejecting it with the burdens of a feasible inquiry or safeguard. Students may defend or criticize the source and reject the course argument. The five phases remain 3, 5, 7, 6, and 4 minutes; this opening phase is three minutes. For the AI decision-rights option, use the retention-campaign worksheet. Compare manual approval, bounded automation, and broad delegation under the stipulated active-account objective. Allocate permissions to individual actions, compare affected persons’ reasons, and specify who can intervene before execution. The alternative occupies the same 25 minutes.
 
-Source: [Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32. [Mixtape chapter review](../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md). [Causal methods and intellectual authority](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md); M9 §9.90.
+Source: [Midpoint activity](activities/S14.md). [Campaign worksheet](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md). [Causal-authority worksheet](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md). M9 §§9.20 and 9.30–9.32.
 
 ## Slide 23: Evidence for the Comparison
 

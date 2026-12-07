@@ -13,3 +13,9 @@ Li and coauthors' [Agent Harness Engineering: A Survey](LiXiaoZhangLiuEtAl_Worki
 - [Catalog](catalog.json) and [manifest](manifest.json): versioned source information.
 
 The paper's figures include a seven-layer taxonomy and a five-stage evaluation cycle. The course adaptation uses original editable TikZ diagrams for the factorial design and the difference between matching an aggregate and assigning values to the correct customers. This Markdown guide summarizes selected arguments; it is not a complete transcription of the 71-page survey.
+
+## Decision Rights and Customer Authorization
+
+The [decision-rights guide](DECISION_RIGHTS.md) connects a managerial framework for framing, acting, and learning with the authority needed to draft, send, and execute a retention offer. It identifies the published source scope and distinguishes the reported company time saving from an identified productivity effect. M1 §1.25.1, M8 §8.30.2, and M9 §§9.20.1–9.20.4 develop the course application.
+
+Use the [campaign worksheet](../../07_Labs/Agent_Workflows/DECISION_RIGHTS.md) for a six-minute introduction in Session 1 or a 25-minute alternative midpoint case in Session 14. Students assess customer authorization, the supervisor's ability to intervene, persistent consequences, and the strongest defense of feasible automation. AW03 and AW04 are linked readings in this folder's catalog; the existing manifest describes the downloaded survey only.

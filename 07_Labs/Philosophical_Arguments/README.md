@@ -189,3 +189,7 @@ Use the [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketi
 ## Presentation and Documentary Evidence
 
 The [eight-minute exercise](FORM_AND_EVIDENCE.md) compares an explicitly invented retailer retention table with a published challenge to another study's documentary premises. Students check what each exhibit establishes, request missing evidence, and defend an action. Use it in Session 1's closing discussion, return to the records question in Session 2, and develop its philosophical argument through [causal authority](CAUSAL_AUTHORITY.md) in Session 14.
+
+## AI Decision Rights and Reasonable Rejection
+
+The [retention-campaign exercise](../Agent_Workflows/DECISION_RIGHTS.md) compares the strongest individual objections to manual approval, bounded automation, and broad delegation. Assess whose burdens determine risk, whether accurate execution serves a justified objective, and whether oversight permits timely intervention. M9 §§9.20.1–9.20.4 connects the managerial framework to customer authorization and contractualist reasoning.

@@ -1213,6 +1213,12 @@ Consider a communication about household electricity costs. A utility-price coef
 **AI-assisted practice.** Ask an assistant to return the proposed sentence, its exact supporting passage or table, the calculation, the outcome and population, and a condition that would require revision. Independently inspect each consequential link. Preserve a correction as a new decision so that later users can identify which earlier recommendation depended on the rejected interpretation.
 
 
+### 1.25.1 Authority Across an AI Workflow
+
+\noindent A subscription manager may ask an assistant to draft a renewal offer without authorizing it to contact customers or change their accounts. Separating framing, acting, and learning clarifies who defines the objective, approves an action, and revises the process after observing outcomes (Sebastian et al., 2026, [abstract](https://dspace.mit.edu/entities/publication/1cb6f137-2ce5-4424-9860-8e67c7b17741)). A campaign specification should identify the eligible customers and contact date, the outcome horizon and relevant costs, and the comparison supporting the recommendation. It also needs a defensible allocation of authority over what follows.
+
+Suppose a customer has asked to cancel and declined further contact. The firm's ability to send an offer supplies no evidence that the customer requested one. A workflow can generate correct code while acting on an unjustified objective. State which actions may occur, who may authorize them, and who can stop execution before a consequential change. The [six-minute campaign discussion](../../07_Labs/Agent_Workflows/DECISION_RIGHTS.md#six-minute-introduction) compares those permissions with the customer's instructions. M9 §§9.20.1–9.20.4 develops the reasons for delegating an action and the objections that could defeat that justification.
+
 ## 1.26 Reproducing Historical Advertising Evidence
 
 A historical advertisement, a transcribed company table, and a mortality rate require different checks. Preserve the image and its catalog record, retain the table’s observation unit, and compare an extracted value with the printed source before fitting a model. The [tobacco case](../cases/Tobacco_Advertising.md#complete-python-pipeline) implements an offline pipeline with frozen source hashes, explicit transcriptions, and independent numerical checks.

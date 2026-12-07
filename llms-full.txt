@@ -606,7 +606,9 @@ Generated from course.json and the source files identified below. This file cont
     "03_Data_and_Code/Causal_Evidence_and_Unity/VERIFICATION.md",
     "07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md",
     "01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md",
-    "07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md"
+    "07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md",
+    "01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md",
+    "07_Labs/Agent_Workflows/DECISION_RIGHTS.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -655,12 +657,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-12-07-methodological-form-and-documentary-evidence",
+    "revision": "2026-12-07-ai-decision-rights-and-customer-authorization",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 868,
+    "pages": 871,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -874,8 +876,8 @@ Generated from course.json and the source files identified below. This file cont
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "2026-12-07-methodological-form-and-documentary-evidence",
-    "context_subtitles": 71,
+    "revision": "2026-12-07-ai-decision-rights-and-customer-authorization",
+    "context_subtitles": 73,
     "artwork_review": "05_Slides/assets/aesthetic_review.json",
     "artwork_reviewed_on": "2026-12-03"
   },
@@ -1022,13 +1024,13 @@ Generated from course.json and the source files identified below. This file cont
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 286,
+    "pages": 289,
     "figures_count": 45,
     "updated_on": "2026-12-07",
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
-    "revision": "2026-12-07-methodological-form-and-documentary-evidence"
+    "revision": "2026-12-07-ai-decision-rights-and-customer-authorization"
   },
   "ai_experimentation_pricing": {
     "resources": "01_Resources/16_AI_Experimentation_and_Pricing/README.md",
@@ -1529,7 +1531,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-12-05-causal-methods-and-intellectual-authority",
+  "revision": "2026-12-07-ai-decision-rights-and-customer-authorization",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -1562,7 +1564,18 @@ Generated from course.json and the source files identified below. This file cont
     "model_calls": 0,
     "upstream_execution": false,
     "four_cell_experiment_executed": false,
-    "scope": "Observed mHealth logging reference for 358 prior-period users, invented checker cases, hypothetical costs, and an optional controlled model-comparison protocol."
+    "scope": "Observed mHealth logging reference for 358 prior-period users, invented checker cases, hypothetical costs, and an optional controlled model-comparison protocol.",
+    "updated_on": "2026-12-07",
+    "reading_entries": 4,
+    "decision_rights_guide": "01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md",
+    "decision_rights_exercise": "07_Labs/Agent_Workflows/DECISION_RIGHTS.md",
+    "decision_rights_sections": [
+      "M1 \u00a71.25.1",
+      "M8 \u00a78.30.2",
+      "M9 \u00a7\u00a79.20.1\u20139.20.4"
+    ],
+    "decision_rights_source_scope": "Full MIT Sloan article and official MIT CISR abstract/bibliographic record; briefing PDF unavailable.",
+    "decision_rights_figure": "05_Slides/figures/ai_decision_rights_matrix.tex"
   },
   "representation_alignment": {
     "resources": "01_Resources/36_Representation_Alignment/README.md",
@@ -3034,6 +3047,10 @@ M6 §§6.32.1 and 6.33.4 connect [belief calibration and study comparability](01
 
 Sessions 1–2 use the [eight-minute evidence comparison](07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md), with an explicitly invented retailer table and a separate published historical case. M6 §6.1.1 and M9 §9.90.8 examine documentary premises, research priorities, explanatory connections, and reasons for action. Session 14 returns to the argument through the [source guide](01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md) and the existing causal-authority discussion.
 
+## AI Decision Rights and Customer Authorization
+
+[Decision Rights, Customer Authorization, and AI](01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md) connects M1 §1.25.1, M8 §8.30.2, and M9 §§9.20.1–9.20.4 with Sessions 1 and 14. The [retention-campaign worksheet](07_Labs/Agent_Workflows/DECISION_RIGHTS.md) allocates authority across selection, drafting, recommendation, contact, and account changes. Students compare feasible automation with manual processing and assess the strongest individual objections. The six-minute introduction and 25-minute alternative use existing meeting allocations.
+
 ---
 
 ## Source: LLM_GUIDE.md
@@ -3646,6 +3663,10 @@ M2 §2.1.1 examines treatment versions. M6 §§6.58.2–6.58.3 compares complete
 ## Documentary Premises and Evidential Authority
 
 M6 §6.1.1 and M9 §9.90.8 connect identification to the documentary support for assignment rules. The [source guide](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md) distinguishes the essay's argument, the official comment and retraction records, and philosophical course applications. The [short exercise](../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md) separates an invented retailer display from a published historical case.
+
+## AI Decision Rights and Customer Authorization
+
+M1 §1.25.1 introduces authority across an AI workflow. M8 §8.30.2 connects review costs with effective intervention and changing permissions. M9 §§9.20.1–9.20.4 develops the ambiguity-and-risk framework, individual burdens, justified objectives, supervision, and persistent consequences. The [source guide](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md) records full article and abstract-only briefing inspection; the [campaign exercise](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md) is hypothetical and ungraded.
 
 ---
 
@@ -4494,6 +4515,12 @@ Sessions 2, 10, 11, and 14 connect treatment versions, exact intervention equiva
 ## Methodological Form and Documentary Evidence
 
 Session 1, slide 41, uses a labeled invented retention table and the [eight-minute exercise](../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md) within the existing closing discussion. Session 2, slide 37, returns to documentary premises; Session 14, slide 34, connects them to research priorities and reasons for action. The [source guide](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md) separates the published comment, retraction status, essay, and course applications. The sequence retains 45 slides and 170 minutes per meeting.
+
+## AI Decision Rights and Customer Authorization
+
+Session 1 uses a six-minute [retention-campaign discussion](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md#six-minute-introduction) at slide 34 within the existing 110–140-minute application period. Students distinguish framing, acting, and learning, then compare permission to draft with authorization to contact a customer or change an account. Session 14 introduces the ambiguity-and-risk matrix at slide 4 and develops its philosophical assessment at slide 12. The [extended worksheet](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md#extended-comparison-25-minutes) is an alternative for its existing midpoint activity. All meetings retain 45 slides and 170 minutes.
+
+M1 §1.25.1, M8 §8.30.2, and M9 §§9.20.1–9.20.4 distinguish task performance, decision authority, and the justification of the objective. The [source guide](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md) preserves the limits of the inspected research.
 
 ---
 
@@ -5744,6 +5771,12 @@ Session 2, slide 42, adds treatment versions to the interpretation of a valid da
 
 Use [Presentation, Records, and a Decision](../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md) for eight minutes of Session 1's closing 30-minute block, alongside slide 41. Return to the assignment account on Session 2, slide 37. Session 14, slide 34, connects the case to the authority of methods; the case is an alternative source pair within the existing 25-minute activity. M6 §6.1.1 and M9 §9.90.8 provide the extended argument and sources. The invented retailer numbers and the published Italian case concern different settings.
 
+## AI Decision Rights and Customer Authorization
+
+Session 1 uses a six-minute [retention-campaign discussion](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md#six-minute-introduction) at slide 34 within the existing 110–140-minute application period. Students distinguish framing, acting, and learning, then compare permission to draft with authorization to contact a customer or change an account. Session 14 introduces the ambiguity-and-risk matrix at slide 4 and develops its philosophical assessment at slide 12. The [extended worksheet](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md#extended-comparison-25-minutes) is an alternative for its existing midpoint activity. All meetings retain 45 slides and 170 minutes.
+
+M1 §1.25.1, M8 §8.30.2, and M9 §§9.20.1–9.20.4 distinguish task performance, decision authority, and the justification of the objective. The [source guide](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md) preserves the limits of the inspected research.
+
 ---
 
 ## Source: 02_Syllabus/TEACHING_PLAN.md
@@ -5837,6 +5870,12 @@ Use the [source review](../01_Resources/55_Identification_and_Consumer_Protectio
 ## Documentary Premises and Methodological Form
 
 Use the [eight-minute evidence comparison](../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md) within Session 1's closing discussion. Session 2 returns to the source history and Session 14 examines the strongest defense of methodological standards. The [reading guide](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md) links the essay to official publication records, distinguishes the historical and synthetic exhibits, and preserves the separate requirements for a records request and a sanction. This is optional practice within existing meeting allocations.
+
+## AI Decision Rights and Customer Authorization
+
+Session 1 uses a six-minute [retention-campaign discussion](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md#six-minute-introduction) at slide 34 within the existing 110–140-minute application period. Students distinguish framing, acting, and learning, then compare permission to draft with authorization to contact a customer or change an account. Session 14 introduces the ambiguity-and-risk matrix at slide 4 and develops its philosophical assessment at slide 12. The [extended worksheet](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md#extended-comparison-25-minutes) is an alternative for its existing midpoint activity. All meetings retain 45 slides and 170 minutes.
+
+M1 §1.25.1, M8 §8.30.2, and M9 §§9.20.1–9.20.4 distinguish task performance, decision authority, and the justification of the objective. The [source guide](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md) preserves the limits of the inspected research.
 
 ---
 
@@ -7675,6 +7714,41 @@ The Kantian analysis in §§9.3 and 9.16 asks whether the maxim governing the pr
 Confucian attention to the rectification of names connects the service's stated role with its conduct. A cancellation service should be assessed by whether it carries out the relevant responsibility to the customer. Remonstrance gives employees a reason to challenge a commercially successful rule when it conflicts with that responsibility. In the agent setting, an escalation route can preserve a record of the conflict and permit correction. Its existence alone does not establish that objections are heard or customers obtain the requested outcome.
 
 The surveyed governance mechanisms [(Li et al., 2026)](../../01_Resources/35_Agent_Workflow_Evaluation/README.md), §9, can preserve permission scope, action records, and accountability. The philosophical application asks the further question of whether the objective and means are justified. Evaluate cancellation completion against the customer's expressed request, report imposed obstacles and unresolved cases, and examine the reasons offered for them. A system's technical success is evidence about its execution; the customer's agency remains an independent object of judgment.
+
+### 9.20.1 Framing, Acting, and Learning
+
+\noindent A retention campaign involves choices about whom to contact, what to offer, and whether an account should change. Assigning an AI agent responsibility for the campaign leaves the authority over these separate actions unresolved. A decision-rights framework distinguishes framing the problem, acting on it, and learning from outcomes. It classifies decisions by ambiguity and risk, with human participation adjusted across those activities (Sebastian et al., 2026, [abstract](https://dspace.mit.edu/entities/publication/1cb6f137-2ce5-4424-9860-8e67c7b17741)).
+
+| Decision Type | Ambiguity | Risk | Approach to Participation |
+| --- | --- | --- | --- |
+| Routine | Low | Low | Automate within established limits. |
+| Consequential | Low | High | Manage execution and exceptions closely. |
+| Exploratory | High | Low | Permit bounded experimentation. |
+| Strategic | High | High | Retain strong human leadership. |
+
+The public account retains human oversight across all four categories (Stackpole, 2026, [article](https://mitsloan.mit.edu/ideas-made-to-matter/a-framework-determining-when-ai-can-make-decisions)). The classification helps a manager ask where discretion and consequences enter. Framing includes choosing the objective and the meaning of success. Acting should distinguish a private recommendation from authorization and execution. Learning can revise rules and therefore change the actions available to the agent. Each stage needs an identified source of authority.
+
+### 9.20.2 Whose Burden Determines Risk?
+
+\noindent Suppose a subscription retailer measures success by active accounts after 30 days and counts pending cancellation requests as active. The rule can make the classification task precise while rewarding delayed completion of a customer's request. Evaluating the agent's execution against that rule would assess compliance with the specification. The justification for the specification depends on the customer's purpose, the firm's reasons, and feasible alternatives. Agreement about an operational definition leaves that practical question open.
+
+The briefing explicitly recognizes that decisions allocate consequences to people (Sebastian et al., 2026, abstract). Applying that insight requires identifying whose burden determines the risk category. A small expected financial loss to the firm can accompany a serious burden for a customer. A repeated inconvenience can also accumulate for the same person. Compare the strongest individual reasons against a proposed rule and its alternatives, including the burdens of delayed service or expensive manual review (Scanlon, 1998, ch. 5). This contractualist application supplies an argument about permissible treatment that the managerial classification leaves to the decision maker.
+
+Successful execution can itself create a reason to reject a rule. An agent might reliably present a retention obstacle whenever a customer seeks to leave. Reducing its execution errors would make that obstacle more consistent. The relevant alternative could be prompt automated cancellation with a separate offer that the customer is free to decline. A customer who knowingly delegates a task can have strong reasons against repeated manual approval. Ethical assessment therefore concerns the terms and consequences of the delegation as well as the performance of the system.
+
+### 9.20.3 Effective Supervision and Persistent Consequences
+
+\noindent A named supervisor needs access to the relevant evidence and the ability to change what happens. A daily summary received after an account change permits retrospective correction. A binding approval requirement before the change supplies a different form of control. Assess whether the reviewer has enough time, relevant expertise, and authority to stop execution. Also examine whether compensation for retained accounts creates pressure to disregard a customer's refusal. A nominally accountable person may otherwise lack the means or independence to discharge the responsibility.
+
+Reversal has an object and a time. A firm may restore an account balance while information already disclosed remains outside its control. Time spent contesting the action also remains spent. Identify the consequences that can be repaired and those that persist, then compare how the proposed arrangement distributes them. This examination can change the risk classification even when the underlying prediction has the same accuracy.
+
+Evidence for one permission scope need not support another. An agent that drafts acceptable messages has not thereby been evaluated on recipient selection, delivery, or account modification. Enlarging its permissions changes the relevant outcomes and opportunities for intervention. Reassessment should follow a change in the objective, population, tools, or available actions, with responsibility for that reassessment assigned before the change occurs.
+
+### 9.20.4 A Retention Campaign with Defended Permissions
+
+\noindent Consider a hypothetical retailer choosing among manual approval for every action, bounded automation, and broad delegation under an active-account objective. One customer has requested cancellation and declined retention contact. Another has requested renewal options. Separate the permission to use approved records for a draft from permission to send an offer or change either account. For each action, state the instruction it implements and the evidence that would require intervention.
+
+The strongest defense of automation is that it can implement an authorized request consistently and promptly while reducing burdensome review. That defense depends on the particular request and controls. A delay caused by unnecessary human approval belongs in the comparison alongside the consequences of a mistaken automated action. The [campaign worksheet](../../07_Labs/Agent_Workflows/DECISION_RIGHTS.md) asks for an allocation across selection, message generation, offer recommendation, contact, and account changes. The resulting recommendation must explain whose purposes it serves, how objections reach someone able to respond, and what would change the judgment.
 
 ## 9.21 Model Agreement and Independent Reasons
 
@@ -14871,6 +14945,12 @@ Li and coauthors' [Agent Harness Engineering: A Survey](LiXiaoZhangLiuEtAl_Worki
 
 The paper's figures include a seven-layer taxonomy and a five-stage evaluation cycle. The course adaptation uses original editable TikZ diagrams for the factorial design and the difference between matching an aggregate and assigning values to the correct customers. This Markdown guide summarizes selected arguments; it is not a complete transcription of the 71-page survey.
 
+## Decision Rights and Customer Authorization
+
+The [decision-rights guide](DECISION_RIGHTS.md) connects a managerial framework for framing, acting, and learning with the authority needed to draft, send, and execute a retention offer. It identifies the published source scope and distinguishes the reported company time saving from an identified productivity effect. M1 §1.25.1, M8 §8.30.2, and M9 §§9.20.1–9.20.4 develop the course application.
+
+Use the [campaign worksheet](../../07_Labs/Agent_Workflows/DECISION_RIGHTS.md) for a six-minute introduction in Session 1 or a 25-minute alternative midpoint case in Session 14. Students assess customer authorization, the supervisor's ability to intervene, persistent consequences, and the strongest defense of feasible automation. AW03 and AW04 are linked readings in this folder's catalog; the existing manifest describes the downloaded survey only.
+
 ---
 
 ## Source: 01_Resources/35_Agent_Workflow_Evaluation/SOURCE_REVIEW.md
@@ -15224,6 +15304,10 @@ Extend the synthetic A/B/C tests with an additional boundary date and a repeated
 Run `decision_costs.py` and reconcile the seven-dollar break-even loss in M8 §8.30. At ten dollars per undetected error, calculate the expected cost difference over 1,000 tasks. Increase the checked workflow's review time to one minute and recompute the threshold. Explain how the comparison changes if the remaining errors differ in severity across workflows. All inputs are hypothetical.
 
 For optional live practice, use the [three-workflow protocol](../../03_Data_and_Code/Agent_Workflows/EXPERIMENT_PROTOCOL.md#separate-comparison-of-three-coding-workflows). Keep the verification instruction common and use synthetic practice records with the model. Evaluate frozen programs locally on mHealth. Describe the evidence required before calling an observed difference a reliable improvement across business tasks.
+
+## Allocate Decision Rights
+
+[Who May Act in a Retention Campaign?](DECISION_RIGHTS.md) separates drafting, recommendation, customer contact, and account changes. Use the six-minute introductory version in Session 1 or the 25-minute alternative in Session 14. The hypothetical case compares automation with manual review and asks who defines the objective, authorizes each action, and can stop execution. No customer data or external model call is required.
 
 ---
 
@@ -17048,6 +17132,10 @@ Use the [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketi
 ## Presentation and Documentary Evidence
 
 The [eight-minute exercise](FORM_AND_EVIDENCE.md) compares an explicitly invented retailer retention table with a published challenge to another study's documentary premises. Students check what each exhibit establishes, request missing evidence, and defend an action. Use it in Session 1's closing discussion, return to the records question in Session 2, and develop its philosophical argument through [causal authority](CAUSAL_AUTHORITY.md) in Session 14.
+
+## AI Decision Rights and Reasonable Rejection
+
+The [retention-campaign exercise](../Agent_Workflows/DECISION_RIGHTS.md) compares the strongest individual objections to manual approval, bounded automation, and broad delegation. Assess whose burdens determine risk, whether accurate execution serves a justified objective, and whether oversight permits timely intervention. M9 §§9.20.1–9.20.4 connects the managerial framework to customer authorization and contractualist reasoning.
 
 ---
 
@@ -22271,6 +22359,10 @@ Use [Assess a Public Promise about Analytics](../../07_Labs/Philosophical_Argume
 ## Causal Evidence as an Alternative
 
 Use [Causal Methods and Intellectual Authority](../../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) and the [Mixtape chapter review](../../01_Resources/55_Identification_and_Consumer_Protection/CHAPTER_REVIEW.md) within the same five phases and 25 minutes. M9 §9.90 develops the argument that technical competence supplies no authority to govern all empirical inquiry. Assess that argument against the source and its strongest defense. Choose the DiD checklist or courtroom analogy and read its qualification. Identify the strongest reason for the teaching, then assess a rule that would make an approved causal design a prerequisite for investigating a consumer burden. Compare the affected people's reasons with the burdens of a feasible alternative. Use the [common-witness and individual-harm examples](../../03_Data_and_Code/Causal_Evidence_and_Unity/README.md) to identify a claim that remains unresolved even if the causal estimate is correct. The task permits a reasoned defense of the source as well as a criticism.
+
+## AI Decision Rights as an Alternative
+
+Use [Who May Act in a Retention Campaign?](../../07_Labs/Agent_Workflows/DECISION_RIGHTS.md) within the same five phases and 25 minutes. Read the source guide's distinction between the public article and briefing abstract. In the hypothetical case, compare manual approval, bounded automation, and broad delegation. Assign authority separately over customer selection, drafting, recommendation, contact, and account changes. Defend the objective and the strongest individual reasons against its alternatives, then specify a reviewer who has the information and authority to stop execution. An allocation can favor automation when it completes an authorized customer request promptly.
 
 ---
 
@@ -29140,6 +29232,97 @@ Write three sentences: the supported conclusion, the next evidence request, and 
 The interval calculation is correct as arithmetic. Exhibit A provides no empirical evidence for deployment. Exhibit B documents a published challenge and retraction of another study. Neither exhibit supports attributing misconduct to a person or rejecting every causal method. A defensible response identifies the missing documentary and counterfactual premises while preserving an independently worthwhile descriptive question.
 
 For the advanced [25-minute activity](CAUSAL_AUTHORITY.md), reconstruct the strongest defense of common reporting standards and causal identification. Assess whether each defense warrants authority over research priorities, and compare reasons for different evidential thresholds across proposed actions. The conclusion can change the inquiry's objective as well as its method.
+
+---
+
+## Source: 01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md
+
+# Decision Rights, Customer Authorization, and AI
+
+By Nathan Yang
+
+A subscription manager must decide which parts of a retention campaign an AI agent may perform. Selecting records, drafting an offer, contacting a customer, and changing an account create different consequences. Defining authority for each action makes it possible to evaluate the workflow and the reasons for its objective separately.
+
+## The Framework and Its Evidence
+
+The AI Decision Matrix distinguishes ambiguity and risk, then allocates participation across framing, acting, and learning (Sebastian et al., 2026, [research briefing abstract](https://dspace.mit.edu/entities/publication/1cb6f137-2ce5-4424-9860-8e67c7b17741)). Framing defines the problem and success criteria. Acting encompasses evidence gathering through execution. Learning concerns outcomes, accountability, and revision. The four categories are routine, consequential, exploratory, and strategic. The public account retains human oversight across them (Stackpole, 2026, [article](https://mitsloan.mit.edu/ideas-made-to-matter/a-framework-determining-when-ai-can-make-decisions)).
+
+The article describes an interview-informed framework and company illustrations. It reports a 60% reduction in segmentation time at One New Zealand. The article supplies insufficient information about the timing comparison, task selection, review effort, uncertainty, and customer outcomes to identify a causal productivity effect or a welfare gain. Use that figure as a reported company illustration. The framework's categories organize questions without supplying numerical thresholds for safe delegation.
+
+## Course Application
+
+[M9 §§9.20.1–9.20.4](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9201-framing-acting-and-learning) develops the matrix and five questions about its application. Identify whose burden determines the risk classification, whether successful execution could frustrate a person's purpose, which objective makes a decision appear unambiguous, whether a supervisor can actually intervene, and what consequences persist after reversal. These philosophical applications extend the published framework. The briefing's abstract explicitly recognizes who bears consequences, so criticism should examine how that recognition governs an actual allocation of authority.
+
+The cancellation example gives these questions a common object. A campaign can accurately predict which customers will continue paying while its procedures impede a requested exit. Compare the strongest individual reasons against that practice and against feasible alternatives, including timely automated completion of an authorized request. Requiring a human signature on every action can itself impose delay and burden. A defensible judgment evaluates the actual permissions, outcomes, and opportunities for challenge.
+
+Use the [retention-campaign worksheet](../../07_Labs/Agent_Workflows/DECISION_RIGHTS.md) for a six-minute introduction in Session 1 or a 25-minute alternative midpoint activity in Session 14. [M1 §1.25.1](../../06_Lecture_Notes/modules/M01_Marketing_Analytics_and_Python.md#1251-authority-across-an-ai-workflow) introduces the distinction between a generated recommendation and an authorized action. [M8 §8.30.2](../../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md#8302-review-authority-and-changing-permissions) connects supervision to review costs and changing permissions.
+
+## Sources and Inspection Scope
+
+- Sebastian, Ina M., Peter Weill, Thomas Haskamp, and Jan vom Brocke. 2026. *Designing Decision Rights for AI*. MIT CISR Research Briefing XXVI(6), June. MIT's repository dates the item June 18 and lists CC BY-NC 4.0. Catalog entry AW04 records abstract and bibliographic inspection only.
+- Stackpole, Beth. 2026. *A framework for determining when AI can make decisions*. MIT Sloan, September 22. Catalog entry AW03 records full article inspection.
+
+Sources checked December 7, 2026. The briefing PDF could not be retrieved. Its detailed methods, matrix figure, and interview sample were not independently inspected. The article's executive count should therefore remain attributed to the article rather than be treated as a verified primary sample description. No source document or image is republished. The course supplies original prose, an editable conceptual diagram, and a hypothetical classroom case. No company records or AI service were used to produce the exercise. The [catalog](catalog.json) preserves source-specific access and rights information.
+
+---
+
+## Source: 07_Labs/Agent_Workflows/DECISION_RIGHTS.md
+
+# Who May Act in a Retention Campaign?
+
+By Nathan Yang
+
+Optional, ungraded practice. The six-minute introduction fits within Session 1's existing application period. The extended version can replace the Session 14 midpoint case within its existing 25 minutes. It establishes no additional assessment or AI-use permission.
+
+## The Decision and Available Information
+
+**Hypothetical classroom case.** A subscription retailer considers an AI agent for a renewal campaign. The agent can select customers from approved records, draft a message, recommend an offer, send communications, and change account status. Management proposes maximizing the number of active subscriptions after 30 days. The available specification counts an account as active while a cancellation request awaits completion. No customer dataset, fitted model, or measured campaign result accompanies the case.
+
+One customer has requested cancellation and declined further retention contact. A second customer has asked to receive renewal options. A supervisor sees a daily summary after the agent acts. A system administrator can change permissions and stop execution. The supervisor's bonus depends on retained accounts. These are stipulated features of the exercise, not claims about a real company.
+
+Compare three feasible arrangements: human approval for every action; bounded automation under a justified objective and explicit permissions; and broad automation under the proposed active-account objective. Consider the delay and workload of each arrangement as well as its effects on customers.
+
+## Six-Minute Introduction
+
+1. **Two minutes:** distinguish drafting a renewal offer from sending it or changing an account. State whose authorization each action requires in the case.
+2. **Two minutes:** give one example of accurate execution that could frustrate a customer's purpose. Identify a permission that would prevent it and a circumstance in which automation would serve the customer.
+3. **Two minutes:** defend one allocation of authority. Name the person who can stop execution and one observation or objection that would require revision.
+
+## Extended Comparison: 25 Minutes
+
+| Minutes | Task | Required Reasoning |
+| --- | --- | --- |
+| 0–3 | Initial judgment | Choose an arrangement and state the objective it would pursue. |
+| 3–8 | Evidence and premises | Separate stipulated facts from missing evidence. Classify ambiguity and risk for each action and each affected person. |
+| 8–15 | Group response | Complete the allocation below and justify permissions before execution. |
+| 15–21 | Challenge and comparison | Give the strongest objection to the arrangement and the strongest defense of a feasible alternative. |
+| 21–25 | Revision and discussion | State a conditional recommendation and a reason to suspend or revise it. |
+
+## Allocate Authority Across the Campaign
+
+Complete the last column with a proposed actor, permission, and condition for intervention. Management's authorization and a customer's authorization concern different relationships.
+
+| Campaign Step | Question to Resolve | Proposed Authority and Intervention |
+| --- | --- | --- |
+| Select a segment | Which records may be used, and does a recorded refusal exclude contact? | Complete in discussion. |
+| Generate a message | Which claims require source support, and what may remain a private draft? | Complete in discussion. |
+| Recommend an offer | Who determines eligible terms, and what evidence supports the recommendation? | Complete in discussion. |
+| Contact the customer | What permits this message to this recipient now? | Complete in discussion. |
+| Change account status | What customer instruction permits the change, and how is completion verified? | Complete in discussion. |
+
+Before allocating these actions, assign responsibility for framing the objective. Afterward, assign responsibility for learning from outcomes. State who may change the eligibility rule or success measure. A model update that performs well on an existing test supplies evidence about that test; expanded permissions require assessment of the newly available actions.
+
+## Strongest Objection and Revision
+
+Compare a customer's reasons against unwanted contact or a delayed cancellation with the reasons against burdensome manual processing. Specify how the supervisor would obtain the evidence and authority needed to intervene before an account change. Discuss whether the bonus creates pressure to disregard a recorded refusal and whether another reviewer could address that pressure.
+
+Identify a consequence that remains after a transaction is reversed, such as disclosed information or time already lost. Explain how repeated individually small burdens could affect the same person. Avoid treating a lower average monetary cost as a complete answer to an objection about authority or treatment.
+
+A strong response can favor automation when it completes an authorized request promptly and reliably. It can reject the proposed active-account objective when that objective counts obstructed cancellations as success. Defend the conclusion through a general principle and the strongest individual reasons against its alternatives (Scanlon, 1998, ch. 5). Distinguish this course application from the AI Decision Matrix's managerial classification.
+
+## Reading and Source Scope
+
+Use [M9 §§9.20.1–9.20.4](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9201-framing-acting-and-learning) and the [source guide](../../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md). The guide distinguishes the full MIT Sloan article from the briefing abstract. This conceptual exercise requires no uploads, live messages, account changes, or external model calls. A generated stakeholder response is a hypothetical argument to assess; it supplies no testimony from an actual customer.
 
 ---
 

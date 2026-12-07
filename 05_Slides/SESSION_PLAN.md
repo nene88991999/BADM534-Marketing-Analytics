@@ -205,3 +205,9 @@ Session 2, slide 42, adds treatment versions to the interpretation of a valid da
 ## Methodological Form and Documentary Evidence
 
 Use [Presentation, Records, and a Decision](../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md) for eight minutes of Session 1's closing 30-minute block, alongside slide 41. Return to the assignment account on Session 2, slide 37. Session 14, slide 34, connects the case to the authority of methods; the case is an alternative source pair within the existing 25-minute activity. M6 §6.1.1 and M9 §9.90.8 provide the extended argument and sources. The invented retailer numbers and the published Italian case concern different settings.
+
+## AI Decision Rights and Customer Authorization
+
+Session 1 uses a six-minute [retention-campaign discussion](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md#six-minute-introduction) at slide 34 within the existing 110–140-minute application period. Students distinguish framing, acting, and learning, then compare permission to draft with authorization to contact a customer or change an account. Session 14 introduces the ambiguity-and-risk matrix at slide 4 and develops its philosophical assessment at slide 12. The [extended worksheet](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md#extended-comparison-25-minutes) is an alternative for its existing midpoint activity. All meetings retain 45 slides and 170 minutes.
+
+M1 §1.25.1, M8 §8.30.2, and M9 §§9.20.1–9.20.4 distinguish task performance, decision authority, and the justification of the objective. The [source guide](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md) preserves the limits of the inspected research.

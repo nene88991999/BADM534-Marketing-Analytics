@@ -117,3 +117,7 @@ M2 §2.1.1 examines treatment versions. M6 §§6.58.2–6.58.3 compares complete
 ## Documentary Premises and Evidential Authority
 
 M6 §6.1.1 and M9 §9.90.8 connect identification to the documentary support for assignment rules. The [source guide](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md) distinguishes the essay's argument, the official comment and retraction records, and philosophical course applications. The [short exercise](../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md) separates an invented retailer display from a published historical case.
+
+## AI Decision Rights and Customer Authorization
+
+M1 §1.25.1 introduces authority across an AI workflow. M8 §8.30.2 connects review costs with effective intervention and changing permissions. M9 §§9.20.1–9.20.4 develops the ambiguity-and-risk framework, individual burdens, justified objectives, supervision, and persistent consequences. The [source guide](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md) records full article and abstract-only briefing inspection; the [campaign exercise](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md) is hypothetical and ungraded.
