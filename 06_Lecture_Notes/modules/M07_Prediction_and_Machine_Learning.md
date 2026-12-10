@@ -2797,7 +2797,7 @@ Including the feature in the bias dictionary restores a correctly specified join
 
 \noindent The paper's retrospective cases select response and bias features at a 1% significance threshold. In Table 1, Panel B, the chosen primary features are the intercept, female indicator, college degree, Democrat indicator, and Republican indicator. The bias dictionary contains the first four plus income. The Republican bias has a reported p-value of 0.034 and is excluded. Holding the primary model fixed and adding that indicator to the bias dictionary makes every primary feature confounded. Theorem 2 then implies zero auxiliary value under the expanded model. This is a sensitivity implication of the reported feature sets, not an empirical re-estimation. A change to the threshold in both regressions would also change the primary model.
 
-A p-value above the chosen cutoff does not establish a zero bias coefficient. Domain knowledge can motivate a restriction, while a separate human sample can assess its accuracy for the intended contrasts. Reserve respondents and concepts from prompt development, feature selection, and final evaluation when the deployment question concerns new customers or products. Repeated ratings by a respondent or repeated generations for a persona need a dependence analysis before they count as independent information. The paper's guarantees assume independent observations and leave correlated sources as an extension.
+A p-value above the chosen cutoff does not establish a zero bias coefficient. Treating that exclusion as known transfers uncertainty about the bias model into an apparently precise allocation recommendation. The mathematical guarantee remains conditional on the imposed restriction, and empirical credibility requires evidence for that restriction. Domain knowledge can motivate a restriction, while a separate human sample can assess its accuracy for the intended contrasts. Reserve respondents and concepts from prompt development, feature selection, and final evaluation when the deployment question concerns new customers or products. Repeated ratings by a respondent or repeated generations for a persona need a dependence analysis before they count as independent information. The paper's guarantees assume independent observations and leave correlated sources as an extension.
 
 The reported tea and digital-twin calibrations imply approximately 74% and 32% lower asymptotic sampling costs when the auxiliary response costs 1% of a primary response. Their estimation-error comparisons simulate data from fitted models. These results describe conditional research budgets. They do not measure realized prospective savings or establish the absence of omitted bias in new populations [(Jasin et al., 2026, §§3, 6, and 8)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298).
 
@@ -2873,6 +2873,146 @@ if __name__ == "__main__":
     parser.add_argument("--output", type=Path, default=ROOT / "results")
     run(parser.parse_args().output)
 ```
+
+### 7.37.4 Human Calibration and a Fixed Budget
+
+\noindent A manager can use human responses to estimate the errors in model predictions. For a population mean, prediction-powered inference combines an independent prediction average with the average human-minus-prediction residual from a paired sample. In the basic setup, the predictor is fixed independently of inference data, and both samples represent the same population [(Angelopoulos et al., 2023)](https://arxiv.org/abs/2301.09633). A large prediction sample leaves uncertainty in the human residual correction.
+
+For a correction weight $a$, the mean estimator is
+
+$$
+\widehat\mu(a)=\overline Y_n+a(\overline F_N-\overline F_n).
+$$
+
+Here $Y$ is a human outcome, $F$ is its model prediction, $n$ is the paired human sample size, and $N$ is the size of the independent prediction sample. Unit correction sets $a=1$. The prediction mean shift cancels because both prediction averages have the same expectation. Its variance is $\operatorname{Var}(Y-F)/n+\operatorname{Var}(F)/N$. Poorly informative predictions can make this variance larger than the variance of the human mean.
+
+Power tuning estimates how much weight predictions deserve, with asymptotic efficiency guarantees under the specified conditions [(Angelopoulos et al., 2024)](https://arxiv.org/abs/2311.01453). Finite-sample analysis establishes settings where estimating that adjustment raises error relative to human-only estimation [(Mani et al., 2026)](https://proceedings.mlr.press/v306/mani26b.html). Correction, uncertainty about the correction, and the cost of obtaining human responses each affect the comparison.
+
+Consider a separate invented mean-estimation problem with a 300-unit budget. A human response with its prediction costs one unit; an additional prediction costs 0.01. Let $\mu$ be the population mean rating, in points.
+
+\begin{assumption}[Calibration Population and Independent Samples]
+\label{ass:auxiliary-calibration}
+Let $X$ and $\varepsilon$ be independent standard normal variables. Human ratings satisfy $Y=\mu+\rho X+\sqrt{1-\rho^2}\varepsilon$, with $|\rho|<1$, and fixed model predictions satisfy $F=\mu+0.5+X$. Inference pairs, pilot pairs, and additional prediction observations are independent draws from this population. Model construction uses none of those observations. Costs are constant, and setup costs are zero.
+\end{assumption}
+
+Both variances are one and the correlation is $\rho$. Human-only estimation uses 300 responses. Naive pooling and unit correction each buy 290 pairs and 1,000 additional predictions. A separate pilot-weighted estimator buys 20 pilot pairs, 270 inference pairs, and 1,000 predictions. These are specified allocations at a common cost. The unbounded normal outcome is a stylized continuous rating.
+
+The pilot-weighted estimator regresses the pilot's human outcomes on predictions, with an intercept, and multiplies the estimated slope by $k=N/(n+N)$. Under Assumption \ref{ass:auxiliary-calibration}, the slope is unbiased for $\rho$ and has variance $(1-\rho^2)/(m-3)$ for a pilot of size $m>3$. The resulting weight has mean $k\rho$ and variance $k^2(1-\rho^2)/(m-3)$. Independence permits exact integration over that weight's uncertainty. The unconditional estimator variance equals
+
+$$
+\frac{1-2\rho E[\widehat a]+E[\widehat a^2]}{n}+\frac{E[\widehat a^2]}{N}.
+$$
+
+| Estimator | MSE at Correlation 0.1 | MSE at Correlation 0.8 | Cost |
+|---|---:|---:|---:|
+| Human Only | 0.003333 | 0.003333 | 300 |
+| Naive Pool | 0.151007 | 0.151007 | 300 |
+| Unit Correction | 0.007207 | 0.002379 | 300 |
+| Pilot-Weighted Correction | 0.003844 | 0.001899 | 300 |
+
+MSE is in squared rating points. With weak correlation, both corrections remove the mean bias but lose precision relative to the human-only comparison. With stronger correlation, both reduce MSE. This original pilot construction illustrates the cost of estimating a correction; it is distinct from PPI++ and from the three-coefficient allocation in Section 4.24.
+
+A further sensitivity shifts the paired samples' human mean by 0.2 while holding the prediction distribution fixed. Both corrections then retain bias 0.2 for the original population mean, as does human-only estimation. Their MSE rises by 0.04. This imposed selective-observation model changes the representative-sampling condition in Assumption \ref{ass:auxiliary-calibration}. Human correction requires a credible account of who supplies the observed outcomes.
+
+Human responses also have competing uses in training, correction, and evaluation. Survey experiments favor reserving substantial human evidence for correction in their studied settings [(Krsteski et al., 2026)](https://aclanthology.org/2026.acl-long.498.pdf). Reusing training observations for inference can understate uncertainty, and selective observation can bias corrected and human-only estimates [(Song et al., 2026)](https://hdsr.mitpress.mit.edu/pub/dwrc1xcp/release/2). Report the corrected quantity and its population. Separate evidence is needed for generated individual answers, follow-up questions, and the authority to act on a person's behalf.
+
+### 7.37.5 Python Calibration Budget Comparison
+
+\noindent The program calculates exact bias, variance, and MSE for the invented population. It writes a 16-row comparison and a scope record. No response data, model service, random simulation, or empirical replication enters the calculation. The [calibration guide](../../03_Data_and_Code/Auxiliary_Data/CALIBRATION.md) gives the estimators, cost accounting, and interpretation. Run from the repository root:
+
+```bash
+python3 03_Data_and_Code/Auxiliary_Data/calibration_budget.py
+```
+
+Python source: [calibration_budget.py](../../03_Data_and_Code/Auxiliary_Data/calibration_budget.py)
+
+```python
+"""Exact moments for an invented human-calibration budget comparison.
+
+Independent normal samples; no observed responses, simulation, or model calls.
+The pilot-weighted estimator is an original teaching construction, not a
+replication of PPI++ or of the auxiliary-bias paper.
+"""
+import csv
+import json
+from pathlib import Path
+
+
+def compare(rho, human_shift=0.0, prediction_shift=0.5,
+            budget=300, predictions=1000, prediction_cost=0.01, pilot=20):
+    """Y = mu + rho*X + sqrt(1-rho**2)*epsilon; F = mu + b + X.
+
+    Var(Y)=Var(F)=1. The inference and pilot samples may have an imposed
+    shift in Y's mean, holding F's distribution fixed. The target population
+    has no shift. One human response with its prediction costs one unit.
+    An additional prediction costs prediction_cost units.
+    """
+    if not -1 <= rho <= 1 or pilot <= 3 or predictions <= 0:
+        raise ValueError("Require |rho| <= 1, pilot > 3, and predictions > 0")
+    remaining = budget - predictions * prediction_cost
+    if remaining != int(remaining) or remaining <= pilot:
+        raise ValueError("The budget must leave integer human counts above pilot")
+    if budget != int(budget) or prediction_cost < 0:
+        raise ValueError("Require an integer human-only budget and nonnegative cost")
+    n = int(remaining)
+    rows = []
+
+    def record(method, humans, pilot_count, extra, bias, variance):
+        rows.append(dict(method=method, rho=rho, human_shift=human_shift,
+                         prediction_shift=prediction_shift, humans=humans,
+                         pilot=pilot_count, predictions=extra,
+                         cost=humans + pilot_count + prediction_cost * extra,
+                         bias=bias, variance=variance, mse=variance + bias**2))
+
+    record("human_only", int(budget), 0, 0, human_shift, 1 / budget)
+    # Pool independent human outcomes and additional predictions as observations.
+    pooled_bias = (n * human_shift + predictions * prediction_shift) / (n + predictions)
+    record("naive_pool", n, 0, predictions, pooled_bias, 1 / (n + predictions))
+    # Average predictions plus an independent average human-minus-prediction residual.
+    record("unit_correction", n, 0, predictions, human_shift,
+           2 * (1 - rho) / n + 1 / predictions)
+    n -= pilot
+    # Estimate the slope from m independent paired observations, with an intercept.
+    # Under the normal model, Var(slope)=(1-rho**2)/(m-3).
+    k = predictions / (n + predictions)
+    expected_weight = k * rho
+    weight_variance = k**2 * (1 - rho**2) / (pilot - 3)
+    expected_weight_squared = expected_weight**2 + weight_variance
+    variance = ((1 - 2 * rho * expected_weight + expected_weight_squared) / n
+                + expected_weight_squared / predictions)
+    record("pilot_weighted_correction", n, pilot, predictions, human_shift, variance)
+    return rows
+
+
+def main():
+    output = Path(__file__).resolve().parent / "results"
+    output.mkdir(exist_ok=True)
+    rows = []
+    for rho, shift in [(0.0, 0.0), (0.1, 0.0), (0.8, 0.0), (0.8, 0.2)]:
+        rows.extend(compare(rho, shift))
+    with (output / "calibration_budget.csv").open("w", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
+        writer.writeheader()
+        writer.writerows(rows)
+    (output / "calibration_scope.json").write_text(json.dumps({
+        "data": "invented Gaussian population; exact unconditional moments",
+        "target": "population mean of Y, in rating points",
+        "loss": "mean squared error in squared rating points",
+        "cost": "300 normalized units; human-prediction pair 1, extra prediction 0.01",
+        "pilot_estimator": "independent OLS slope with intercept; no clipping",
+        "selection_sensitivity": "human Y mean shifts 0.2, F distribution held fixed",
+        "rows": len(rows), "model_calls": 0, "empirical_replication": False,
+        "interval_coverage_evaluated": False
+    }, indent=2) + "\n")
+    for row in rows:
+        print(f"rho={row['rho']:.1f}, shift={row['human_shift']:.1f}: "
+              f"{row['method']}: MSE={row['mse']:.6f}, cost={row['cost']:.2f}")
+
+
+if __name__ == "__main__":
+    main()
+```
+
 
 ## 7.38 Network Compression, Label Purity, and Predictive Evidence
 

@@ -25,6 +25,7 @@ Session 11. M7. 170 minutes.
 - [Induction, Nuance, and Consumer Protection](../01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md#repetition-induction-and-a-reason-to-investigate)
 - [Nike, Zodiac, and Predictive Scope](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md)
 - [Causal Information and Individual Harm](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)
+- [Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)
 
 [Midpoint activity: A Forecast Threshold and the People It Misses](activities/S11.md)
 
@@ -530,15 +531,15 @@ Source: M7 §§7.29–7.30. ../03_Data_and_Code/Anomaly_Diagnosis/README.md
 
 Virtual-customer tests: edit a fictional record’s ownership, memory, ability, or goal and compare responses.
 
-Hold the model and task fixed; compare action, report, and control outcomes.
+Matched fictional records test model dependence. Population validity needs human evidence.
 
 **Figure description:** A record intervention branches into action choices, matched and unrelated controls, and a separately elicited report. The final interpretation preserves coverage and answer-order checks.
 
 [Editable TikZ](../06_Lecture_Notes/figures/M07_twin_interventions.tex)
 
-The four component tests change ownership, a store memory, software ability, or a subscription goal. Each uses eight counterbalanced presentations. Choices and reports are separate model calls. A change can show dependence on the supplied record while leaving generic instruction following and human validity unresolved.
+The four component tests change ownership, a store memory, software ability, or a subscription goal. Each uses eight counterbalanced presentations. Choices and reports are separate model calls. A change can show dependence on the supplied record while leaving generic instruction following and human validity unresolved. Paired human outcomes can correct a specified prediction mean under representative sampling and independent inference data (Angelopoulos et al., 2023). Correcting the population mean leaves generated individual answers and follow-up questions requiring separate evaluation (Krsteski et al., 2026). M7 Sections 7.37.4–7.37.5 price an independent correction pilot. With weak correlation its uncertainty can erase the gain, and selective human observation can retain bias.
 
-Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).
+Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md). [Calibration and assumptions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md).
 
 ## Slide 43: Stable Answers Can Ignore Relevant Information
 

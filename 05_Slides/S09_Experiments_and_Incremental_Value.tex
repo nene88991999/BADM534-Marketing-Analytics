@@ -399,12 +399,12 @@ M6 §6.35. \url{../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments
 \begin{slidebullets}
 \item Known features and variances determine information at each profile.
 \item A fixed allocation attains the leading minimum cost at high accuracy in the linear model.
-\item Unknown bias structure or revenue earned during learning changes the design problem.
+\item Learning unknown bias or correction weights consumes human evidence.
 \end{slidebullets}
 \vfill
-\note{Theorem 1 concerns worst-case coefficient MSE under the stated linear Gaussian model, with known response and bias dictionaries and constant source costs. It does not rule out lower-order finite-accuracy differences. Nonlinear response models can make information depend on unknown coefficients. The paper separately treats pilot estimation of noise variances while preserving known feature dictionaries. Compare this target with adaptive campaign profit and causal effects on purchases; M6 Section 6.28 supplies the interpretation.
+\note{Theorem 1 concerns worst-case coefficient MSE under the stated linear Gaussian model, with known response and bias dictionaries and constant source costs. It does not rule out lower-order finite-accuracy differences. Nonlinear response models can make information depend on unknown coefficients. The paper separately treats pilot estimation of noise variances while preserving known feature dictionaries. Compare this target with adaptive campaign profit and causal effects on purchases; M6 Section 6.28 supplies the interpretation. A finite-sample prediction-powered mean-estimation result can favor human-only estimation even when tuning has an asymptotic efficiency guarantee (Mani et al., 2026). This concerns a different estimator and information structure. M7 Section 7.37.4 gives a separate exact pilot-cost example. Revenue earned during learning also changes the objective.
 
-(Jasin et al., 2026). \url{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298}}
+(Jasin et al., 2026). \url{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298} \href{https://proceedings.mlr.press/v306/mani26b.html}{Finite-sample qualification}.}
 \end{frame}
 \begin{frame}{Implementation Checks}
 \usebeamercolor[fg]{normal text}

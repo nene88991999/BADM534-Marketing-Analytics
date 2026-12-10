@@ -1,7 +1,7 @@
 {
   "namespace": "auxiliary-bias",
   "reviewed_on": "2026-11-23",
-  "status": "Available in M3, M4, M6, M7, Sessions 4, 5, 9, and 11, and optional ungraded practice.",
+  "status": "Available in M3, M4, M6, M7, M9, Sessions 4, 5, 9, 11, and 14, and optional ungraded practice.",
   "resources": [
     {
       "id": "AB01",
@@ -25,7 +25,8 @@
         "M3",
         "M4",
         "M6",
-        "M7"
+        "M7",
+        "M9"
       ],
       "focus": "Identification of primary response coefficients using a known auxiliary-bias dictionary; optimal sampling cost and bias geometry.",
       "teaching_use": "Four-profile product design, sensitivity to omitted bias features, and cost at a common MSE target.",
@@ -38,9 +39,152 @@
       "case_design": "CASE_DESIGN.md",
       "original_calculations": "source_checks.py",
       "verification": "source_checks.json"
+    },
+    {
+      "id": "AB02",
+      "title": "Prediction-Powered Inference",
+      "authors": [
+        "Anastasios N. Angelopoulos",
+        "Stephen Bates",
+        "Clara Fannjiang",
+        "Michael I. Jordan",
+        "Tijana Zrnic"
+      ],
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2301.09633",
+      "publication": "Science",
+      "reading_scope": "Sections 1.1-1.4; mean correction, assumptions, and earlier statistical connections.",
+      "review": "CALIBRATION_AND_ASSUMPTIONS.md",
+      "modules": [
+        "M3",
+        "M4",
+        "M6",
+        "M7"
+      ],
+      "rights": "Linked source; no third-party text or PDF redistributed.",
+      "upstream_code_execution": false,
+      "empirical_replication": false
+    },
+    {
+      "id": "AB03",
+      "title": "PPI++: Efficient Prediction-Powered Inference",
+      "authors": [
+        "Anastasios N. Angelopoulos",
+        "John C. Duchi",
+        "Tijana Zrnic"
+      ],
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2311.01453",
+      "publication": "March 2024 version",
+      "reading_scope": "Introduction, assumptions, and power tuning.",
+      "review": "CALIBRATION_AND_ASSUMPTIONS.md",
+      "modules": [
+        "M3",
+        "M4",
+        "M6",
+        "M7"
+      ],
+      "rights": "Linked source; no third-party text or PDF redistributed.",
+      "upstream_code_execution": false,
+      "empirical_replication": false
+    },
+    {
+      "id": "AB04",
+      "title": "No Free Lunch: Non-Asymptotic Analysis of Prediction-Powered Inference",
+      "authors": [
+        "Pranav Mani",
+        "Peng Xu",
+        "Zachary Chase Lipton",
+        "Michael Oberst"
+      ],
+      "year": 2026,
+      "url": "https://proceedings.mlr.press/v306/mani26b.html",
+      "publication": "ICML / PMLR",
+      "reading_scope": "Published abstract only; finite-sample qualification. No proof verification.",
+      "review": "CALIBRATION_AND_ASSUMPTIONS.md",
+      "modules": [
+        "M3",
+        "M4",
+        "M6",
+        "M7"
+      ],
+      "rights": "Linked source; no third-party text or PDF redistributed.",
+      "upstream_code_execution": false,
+      "empirical_replication": false
+    },
+    {
+      "id": "AB05",
+      "title": "Large Language Models for Market Research: A Data-Augmentation Approach",
+      "authors": [
+        "Mengxin Wang",
+        "Dennis J. Zhang",
+        "Heng Zhang"
+      ],
+      "year": 2026,
+      "url": "https://doi.org/10.1287/mksc.2025.0009",
+      "publication": "Marketing Science",
+      "reading_scope": "Publisher abstract only; conjoint correction application.",
+      "review": "CALIBRATION_AND_ASSUMPTIONS.md",
+      "modules": [
+        "M3",
+        "M4",
+        "M6",
+        "M7"
+      ],
+      "rights": "Linked source; no third-party text or PDF redistributed.",
+      "upstream_code_execution": false,
+      "empirical_replication": false
+    },
+    {
+      "id": "AB06",
+      "title": "Valid Survey Simulations with Limited Human Data: The Roles of Prompting, Fine-Tuning, and Rectification",
+      "authors": [
+        "Stefan Krsteski",
+        "Giuseppe Russo",
+        "Serina Chang",
+        "Robert West",
+        "Kristina Gligorić"
+      ],
+      "year": 2026,
+      "url": "https://aclanthology.org/2026.acl-long.498.pdf",
+      "publication": "ACL",
+      "reading_scope": "Published abstract and introduction; accessible preprint introduction and method overview.",
+      "review": "CALIBRATION_AND_ASSUMPTIONS.md",
+      "modules": [
+        "M7",
+        "M9"
+      ],
+      "rights": "Linked source; no third-party text or PDF redistributed.",
+      "upstream_code_execution": false,
+      "empirical_replication": false
+    },
+    {
+      "id": "AB07",
+      "title": "Demystifying Prediction-Powered Inference",
+      "authors": [
+        "Yilin Song",
+        "Dan M. Kluger",
+        "Harsh Parikh",
+        "Tian Gu"
+      ],
+      "year": 2026,
+      "url": "https://hdsr.mitpress.mit.edu/pub/dwrc1xcp/release/2",
+      "publication": "Harvard Data Science Review",
+      "reading_scope": "Abstract and introduction; conditions and reported illustrative failures.",
+      "review": "CALIBRATION_AND_ASSUMPTIONS.md",
+      "modules": [
+        "M3",
+        "M4",
+        "M6",
+        "M7"
+      ],
+      "rights": "Linked source; no third-party text or PDF redistributed.",
+      "upstream_code_execution": false,
+      "empirical_replication": false
     }
   ],
   "implemented_on": "2026-11-23",
   "course_examples": "../../03_Data_and_Code/Auxiliary_Data/README.md",
-  "course_verification": "../../03_Data_and_Code/Auxiliary_Data/VERIFICATION.md"
+  "course_verification": "../../03_Data_and_Code/Auxiliary_Data/VERIFICATION.md",
+  "updated_on": "2026-12-07"
 }

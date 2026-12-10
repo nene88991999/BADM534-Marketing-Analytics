@@ -121,3 +121,7 @@ M6 §6.1.1 and M9 §9.90.8 connect identification to the documentary support for
 ## AI Decision Rights and Customer Authorization
 
 M1 §1.25.1 introduces authority across an AI workflow. M8 §8.30.2 connects review costs with effective intervention and changing permissions. M9 §§9.20.1–9.20.4 develops the ambiguity-and-risk framework, individual burdens, justified objectives, supervision, and persistent consequences. The [source guide](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md) records full article and abstract-only briefing inspection; the [campaign exercise](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md) is hypothetical and ungraded.
+
+## Bias Restrictions and Human Calibration
+
+M3 §3.16, M4 §4.24, M6 §6.28, and M7 §7.37 distinguish conditional guarantees from evidence supporting the bias model. M7 §§7.37.4–7.37.5 contain an exact fixed-budget calibration comparison and complete Python. M9 §9.18.6 examines the authority to use corrected estimates to represent customers. The [source guide](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md) and [optional lab](../07_Labs/Auxiliary_Data/README.md) connect the statistical and dialectical questions.

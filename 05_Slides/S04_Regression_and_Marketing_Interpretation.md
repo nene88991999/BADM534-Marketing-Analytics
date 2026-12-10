@@ -19,6 +19,7 @@ Session 04. M3. 170 minutes.
 - [Bad Controls and Project Exposure](../03_Data_and_Code/Bad_Controls/README.md)
 - [Digital Usage and Customer Access](../03_Data_and_Code/Digital_Usage/README.md)
 - [Human and Synthetic Evidence for Product Design](../03_Data_and_Code/Auxiliary_Data/README.md)
+- [Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)
 
 [Midpoint activity: Which Variables Belong in the Comparison?](activities/S04.md)
 
@@ -349,13 +350,13 @@ The FTC advertising-substantiation policy requires a reasonable basis for object
 
 Source: FTC Policy Statement Regarding Advertising Substantiation. https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation
 
-## Slide 30: Response Coefficients and Source Bias
+## Slide 30: Bias Restrictions Supply Information
 
-- A synthetic price comparison combines customer response with price bias.
-- A feature comparison survives when bias stays fixed across feature levels.
-- Primary observations separate the response from the confounded bias.
+- A synthetic price contrast combines customer response with source bias.
+- A feature contrast identifies preference when feature bias is excluded.
+- An insignificant bias estimate does not establish that exclusion.
 
-The four-profile model uses response features (1, feature, price) and auxiliary bias features (1, price). Unknown unrestricted price bias can offset a change in the primary price coefficient. Repetition reduces variance without resolving that confounding. M4 Section 4.24 supplies the full invented example and Python. This coefficient-identification result does not itself establish a causal purchasing effect.
+The four-profile model uses response features (1, feature, price) and auxiliary bias features (1, price). Unknown unrestricted price bias can offset a change in the primary price coefficient. Repetition reduces variance without resolving that confounding. M4 Section 4.24 supplies the full invented example and Python. This coefficient-identification result does not itself establish a causal purchasing effect. The empirical support for the exclusion is a separate claim from identification conditional on it. Hold the primary target fixed when enlarging the bias dictionary. M7 Section 7.37.2 gives the Table 1 sensitivity with the omitted Republican indicator.
 
 Source: (Jasin et al., 2026). https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298
 

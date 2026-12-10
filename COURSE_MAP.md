@@ -50,7 +50,7 @@ Full code is printed in the [notes](06_Lecture_Notes/README.md) and saved with [
 - **Household electricity costs:** measurement in M2, regression in M3, qualitative disclosures in M5, inverse power and project exposure in M6, communication in M8, and stakeholder justification in M9. The critique distinguishes weak detection from evidence of negligible harm.
 - **Pricing and consumer protection:** demand in M4, controls and pooling in M6, pricing systems in M8, and individual reasons, authority, and legal frameworks in M9.
 - **Subscription fees and retention:** lifetime value in M4 and Session 6 leads to the sunk-cost salience case in M9 §9.7 and Session 14. The worked comparison separates current benefits from pressure to justify a past payment.
-- **AI-generated evidence:** source selection, text representation, workflow checks, model updates, and correction recur across M1–M9.
+- **AI-generated evidence:** source selection, text representation, workflow checks, model updates, and correction recur across M1–M9. The [auxiliary-data comparison](01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md) connects empirical support for bias restrictions to finite human-calibration budgets and the authority to represent customers.
 - **Data as artifacts:** recording rules in M2 lead to evidence access, confidentiality, responsibility, and maxims in M9 §§9.51–9.65.
 
 ## Worked Examples and Practice
@@ -65,7 +65,7 @@ Each example guide identifies inputs, provenance, dependencies, commands, output
 | [AI Workflow Evaluation](03_Data_and_Code/Agent_Workflows/README.md) | M1, M6, M7, M8 | [Practice](07_Labs/Agent_Workflows/README.md) |
 | [Analytical Arguments and Counterexamples](03_Data_and_Code/Analytical_Arguments/README.md) | M4, M6 | [Practice](07_Labs/Philosophical_Arguments/README.md) |
 | [Anomaly Detection and Retail Diagnosis](03_Data_and_Code/Anomaly_Diagnosis/README.md) | M7 | [Practice](07_Labs/Anomaly_Diagnosis/README.md) |
-| [Human and Synthetic Evidence for Product Design](03_Data_and_Code/Auxiliary_Data/README.md) | M4, M7 | [Practice](07_Labs/Auxiliary_Data/README.md) |
+| [Human and Synthetic Evidence for Product Design](03_Data_and_Code/Auxiliary_Data/README.md) | M3, M4, M6, M7, M9 | [Practice](07_Labs/Auxiliary_Data/README.md) |
 | [Bad Controls and Project Exposure](03_Data_and_Code/Bad_Controls/README.md) | M3, M6 | [Practice](07_Labs/Bad_Controls/README.md) |
 | [Clustering Optimization and Customer Segments](03_Data_and_Code/Clustering_Optimization/README.md) | M4 | [Practice](07_Labs/Clustering_Optimization/README.md) |
 | [Conflicts of Interest and Engagement Objectives](03_Data_and_Code/Conflicts_of_Interest/README.md) | M9 | [Practice](07_Labs/Conflicts_of_Interest/README.md) |

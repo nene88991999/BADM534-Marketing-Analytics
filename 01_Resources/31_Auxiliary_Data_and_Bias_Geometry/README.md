@@ -2,7 +2,7 @@
 
 A product manager can buy additional human survey responses or generate inexpensive synthetic responses. The useful comparison is the cost of estimating the product attributes that matter for the decision at a specified accuracy. Synthetic responses contribute when their bias can be separated from at least some of those attributes.
 
-Jasin, Lin, and Zhang's [Bias Geometry and the Value of Auxiliary Data](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298) supplies a useful explanation of this distinction. Its linear model allows unrestricted bias coefficients within a specified set of bias features. A synthetic respondent can overstate overall interest and distort price sensitivity while preserving the comparison between product features at a fixed price. Human observations remain necessary for the confounded coefficients.
+The relationship between response and bias features determines which contrasts remain informative [(Jasin et al., 2026)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298). Its linear model allows unrestricted bias coefficients within a specified set of bias features. A synthetic respondent can overstate overall interest and distort price sensitivity while preserving the comparison between product features at a fixed price. Human observations remain necessary for the confounded coefficients.
 
 ## Connections to Marketing Analytics
 
@@ -13,7 +13,7 @@ Jasin, Lin, and Zhang's [Bias Geometry and the Value of Auxiliary Data](https://
 | M6 | Explain why a fixed experimental design can be efficient when information is known in advance. | [Causal inference and experiments](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md) |
 | M7 | Evaluate the assumed bias features, respondent dependence, and stability on fresh human observations. | [Synthetic panel validation, §7.36](../../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md) |
 
-M4 §4.24 and M7 §7.37 contain the implemented example and complete Python, with connections in M3 §3.16 and M6 §6.28. [Two executed course programs](../../03_Data_and_Code/Auxiliary_Data/README.md), six independent checks, three TikZ figures, and nine slides across Sessions 4, 5, 9, and 11 support the discussion. The [case design](CASE_DESIGN.md) maps the example to [optional ungraded practice](../../07_Labs/Auxiliary_Data/README.md). The [source review](SOURCE_REVIEW.md) distinguishes the formal result and retrospective calibrations from the course calculations.
+M4 §4.24 and M7 §7.37 contain the implemented example and complete Python, with connections in M3 §3.16 and M6 §6.28. [Three executed course programs](../../03_Data_and_Code/Auxiliary_Data/README.md), ten checks, and three TikZ figures support the discussion. Sessions 4, 5, 9, 11, and 14 connect identifying restrictions, research cost, finite-sample calibration, and customer representation. The [case design](CASE_DESIGN.md) maps the example to [optional ungraded practice](../../07_Labs/Auxiliary_Data/README.md). The [source review](SOURCE_REVIEW.md) distinguishes the formal result and retrospective calibrations from the course calculations.
 
 ## Evidence and Interpretation
 
@@ -32,3 +32,7 @@ The program regenerates [source_checks.json](source_checks.json). It calculates 
 ## Source and Access
 
 The [catalog](catalog.json) records the working-paper version, stable source URL, file hash, and reading scope. The PDF is retained in the instructor's excluded Dropbox materials. The public repository contains original explanations and calculations with a source link. SSRN marks the paper as all rights reserved. The namespace for this folder's catalog is `auxiliary-bias`.
+
+## Calibration and Empirical Justification
+
+The [related reading guide](CALIBRATION_AND_ASSUMPTIONS.md) distinguishes a conditional theorem from evidence supporting its bias restrictions. M7 §§7.37.4–7.37.5 and the [calibration calculation](../../03_Data_and_Code/Auxiliary_Data/CALIBRATION.md) compare human-only estimation, naive pooling, and corrections at a fixed budget. M9 §9.18.6 examines the additional premises needed to use a corrected estimate as a reason for action. The [optional lab](../../07_Labs/Auxiliary_Data/README.md) includes a finite-sample comparison and a dialectical assessment.

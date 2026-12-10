@@ -180,7 +180,8 @@ The [implemented examples](../03_Data_and_Code/Synthetic_Consumers/README.md) in
 
 ## Auxiliary Data and Bias Geometry
 
-[Jasin, Lin, and Zhang's working paper](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/SOURCE_REVIEW.md) supports M3 §3.16, M4 §4.24, M6 §6.28, and M7 §7.37. [Two original programs](../03_Data_and_Code/Auxiliary_Data/README.md) calculate means, optimal continuous precision, rounded allocations, and analytic MSE under an omitted bias feature. Six checks independently construct joint-regression normal equations, compare the allocation with a feasible numerical search, and assess the expanded bias dictionary. Three TikZ figures and nine slides across Sessions 4, 5, 9, and 11 retain the fixed coefficient loss and source assumptions. The paper's retrospective savings remain attributed and separate from the invented example; author code and survey microdata were not executed.
+[Auxiliary-data theory and calibration](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md) supports M3 §3.16, M4 §4.24, M6 §6.28, M7 §7.37, and M9 §9.18.6. Three original programs calculate the four-profile allocation, omitted-bias MSE, and a separate fixed-budget mean-calibration comparison. Ten checks cover the original normal-equation benchmarks and the calibration estimator's boundaries and invariances. Three existing TikZ figures and material in Sessions 4, 5, 9, 11, and 14 connect identifying restrictions, finite-sample cost, and customer representation. The linked catalog records seven sources and distinguishes detailed review from abstract-level review. No author code or survey microdata was executed.
+
 
 ## Graph Coarsening and Information Restrictions
 

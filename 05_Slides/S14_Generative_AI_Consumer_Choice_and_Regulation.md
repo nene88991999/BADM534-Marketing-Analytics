@@ -33,6 +33,7 @@ Session 14. M8, M9. 170 minutes.
 - [Methodological Form and Documentary Evidence](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md)
 - [AI Decision Rights: Sources and Scope](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md)
 - [Who May Act in a Retention Campaign?](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md)
+- [Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)
 
 [Midpoint activity: A Scanlonian Assessment of an Article](activities/S14.md)
 
@@ -162,15 +163,15 @@ Source: M9 §9.60.6. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md | L
 
 Virtual customers: a model of a person’s choices raises separate questions about representation and permission.
 
-A functional description leaves identity, authority, and moral justification open.
+A corrected population estimate leaves customer authorization as a separate question.
 
 **Figure description:** Four panels distinguish prediction, preservation of reasons, authority to act for the human, and possible interests of the artificial system.
 
 [Editable TikZ](../06_Lecture_Notes/figures/M09_twin_representation.tex)
 
-The proposed criterion of functional identity is a definition about contents and causal roles. It does not establish numerical identity with a represented person. A Scanlonian argument asks whether the editing principle can be justified to the person whose objection is excluded. Possible artificial welfare requires an additional argument.
+The proposed criterion of functional identity is a definition about contents and causal roles. It does not establish numerical identity with a represented person. A Scanlonian argument asks whether the editing principle can be justified to the person whose objection is excluded. Possible artificial welfare requires an additional argument. A corrected mean concerns a specified quantity under sampling and modeling conditions. It supplies no authorization from a represented person. M9 Section 9.18.6 asks whether a principle permitting the firm to omit plausible customer objections and rely on favorable synthetic answers could be justified to the affected person. State what human evidence and customer objection would change the action.
 
-Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).
+Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md). [Human calibration and representation](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md).
 
 ## Slide 12: Authority and the Customer’s Requested Outcome
 

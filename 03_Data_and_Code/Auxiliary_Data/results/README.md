@@ -7,3 +7,7 @@
 [Bias sensitivity](bias_sensitivity.csv) holds the source ratio fixed while multiplying both counts. An omitted auxiliary feature coefficient of 0.3 gives squared bias of 0.066122, which persists as sampling variance falls. The [summary](bias_summary.json) distinguishes this estimator from the expanded bias model that admits all primary features.
 
 Generate these files with `allocate_responses.py` and `bias_sensitivity.py` in the parent folder. Figure inputs are these saved tables. [Definitions](../DATA_DICTIONARY.md) and [verification](../VERIFICATION.md) state scope and commands.
+
+## Calibration Budget Results
+
+[calibration_budget.csv](calibration_budget.csv) contains 16 exact-moment comparisons under the invented population in [CALIBRATION.md](../CALIBRATION.md). [calibration_scope.json](calibration_scope.json) records the sampling setup and scope. All methods spend 300 units. Correlation changes the usefulness of correction, and the imposed human-sample shift raises the MSE of human-only and corrected estimates by 0.04. These outputs contain no observed or simulated respondent records.

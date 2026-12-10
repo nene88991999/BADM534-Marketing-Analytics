@@ -67,3 +67,7 @@ For Marketing Dialectics, the associated question is who supplies evidence about
 The review covers the main text, §§1–8, Algorithms and Theorems cited above, Table 1, and Figures 1–3. Pages 20–21 and 24–25 were visually inspected to verify geometry, formulas, and empirical labels. The full appendix was extracted for reference; its proofs were not independently verified. No replication repository was identified in the inspected PDF or SSRN record. No author code or survey microdata was executed.
 
 [source_checks.py](source_checks.py) contains original calculations for the rounded cost ratios and the closed-form example, together with the synthetic sensitivity calculations described in [CASE_DESIGN.md](CASE_DESIGN.md). The PDF's hash and access record are in [catalog.json](catalog.json).
+
+## Related Methods and Empirical Support
+
+The [calibration guide](CALIBRATION_AND_ASSUMPTIONS.md) compares known bias dictionaries with correction from paired human outcomes. It records the reading scope for each related source and separates theoretical guarantees, empirical support for identifying restrictions, and authority to represent customers. The [additional course calculation](../../03_Data_and_Code/Auxiliary_Data/CALIBRATION.md) evaluates an original pilot-weighted estimator under an invented normal model; it does not reproduce PPI++ or the source paper.

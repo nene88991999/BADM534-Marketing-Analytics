@@ -1,0 +1,12 @@
+{
+  "data": "invented Gaussian population; exact unconditional moments",
+  "target": "population mean of Y, in rating points",
+  "loss": "mean squared error in squared rating points",
+  "cost": "300 normalized units; human-prediction pair 1, extra prediction 0.01",
+  "pilot_estimator": "independent OLS slope with intercept; no clipping",
+  "selection_sensitivity": "human Y mean shifts 0.2, F distribution held fixed",
+  "rows": 16,
+  "model_calls": 0,
+  "empirical_replication": false,
+  "interval_coverage_evaluated": false
+}

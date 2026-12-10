@@ -22,3 +22,6 @@
 # Preserve CSV-writer output bytes and recorded result checksums.
 /03_Data_and_Code/Statistical_Inference/results/logic_cost_ratios.csv -text whitespace=cr-at-eol
 /03_Data_and_Code/Statistical_Inference/results/logic_extrapolation.csv -text whitespace=cr-at-eol
+
+# Preserve exact CSV-writer bytes for the calibration example.
+/03_Data_and_Code/Auxiliary_Data/results/calibration_budget.csv -text whitespace=cr-at-eol

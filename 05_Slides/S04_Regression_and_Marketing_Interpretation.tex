@@ -381,16 +381,16 @@ M3, Section 3.12, Marketing Analytics Lecture Notes. \url{../06_Lecture_Notes/mo
 
 FTC Policy Statement Regarding Advertising Substantiation. \url{https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation}}
 \end{frame}
-\begin{frame}{Response Coefficients and Source Bias}
+\begin{frame}{Bias Restrictions Supply Information}
 \usebeamercolor[fg]{normal text}
 \vfill
 \begin{slidebullets}
-\item A synthetic price comparison combines customer response with price bias.
-\item A feature comparison survives when bias stays fixed across feature levels.
-\item Primary observations separate the response from the confounded bias.
+\item A synthetic price contrast combines customer response with source bias.
+\item A feature contrast identifies preference when feature bias is excluded.
+\item An insignificant bias estimate does not establish that exclusion.
 \end{slidebullets}
 \vfill
-\note{The four-profile model uses response features (1, feature, price) and auxiliary bias features (1, price). Unknown unrestricted price bias can offset a change in the primary price coefficient. Repetition reduces variance without resolving that confounding. M4 Section 4.24 supplies the full invented example and Python. This coefficient-identification result does not itself establish a causal purchasing effect.
+\note{The four-profile model uses response features (1, feature, price) and auxiliary bias features (1, price). Unknown unrestricted price bias can offset a change in the primary price coefficient. Repetition reduces variance without resolving that confounding. M4 Section 4.24 supplies the full invented example and Python. This coefficient-identification result does not itself establish a causal purchasing effect. The empirical support for the exclusion is a separate claim from identification conditional on it. Hold the primary target fixed when enlarging the bias dictionary. M7 Section 7.37.2 gives the Table 1 sensitivity with the omitted Republican indicator.
 
 (Jasin et al., 2026). \url{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298}}
 \end{frame}

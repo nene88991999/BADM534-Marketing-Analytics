@@ -1,6 +1,6 @@
 {
-  "updated_on": "2026-11-23",
-  "data_type": "Original analytic four-profile model with invented means, variances, costs, and bias coefficients.",
+  "updated_on": "2026-12-07",
+  "data_type": "Original analytic four-profile model and a separate invented Gaussian mean-calibration population.",
   "primary_source": {
     "title": "Bias Geometry and the Value of Auxiliary Data",
     "authors": [
@@ -12,13 +12,13 @@
     "revision_date": "2026-11-22",
     "public_source_pdf": false
   },
-  "observation_unit": "One response at one profile from one source; four balanced profiles within each source.",
-  "calculation_type": "Exact analytic moments, continuous allocation, and per-profile integer rounding.",
+  "observation_unit": "Four-profile model: one response at one profile from one source. Calibration model: one paired human outcome and fixed prediction, or one additional independent prediction.",
+  "calculation_type": "Exact analytic moments, continuous allocation, per-profile integer rounding, and unconditional integration over an independent pilot slope.",
   "empirical_replication": false,
   "author_code_executed": false,
   "model_calls": 0,
-  "analysis_programs_executed": 2,
-  "independent_checks_passed": 6,
+  "analysis_programs_executed": 3,
+  "independent_checks_passed": 10,
   "verification": "VERIFICATION.md",
   "files": {
     "03_Data_and_Code/Auxiliary_Data/AGENTS.md": {
@@ -26,16 +26,16 @@
       "sha256": "72e73f3f14ee7ffc87b8f023bc2dcf759174cab374664d28cd5b1088ac82f301"
     },
     "03_Data_and_Code/Auxiliary_Data/DATA_DICTIONARY.md": {
-      "bytes": 3869,
-      "sha256": "aaff8c82c69da107081254d243ba416580cdfd001e1b069919938dec3342d0b3"
+      "bytes": 4712,
+      "sha256": "38498695d002902b31f5225c35a25fdfceed6eb1ce9e78c97d636b4a3d9026bb"
     },
     "03_Data_and_Code/Auxiliary_Data/README.md": {
-      "bytes": 4009,
-      "sha256": "1127c7a35d473d153dc5e098be805c337911595498d64f011c497099beee2b51"
+      "bytes": 4844,
+      "sha256": "7816a700d715375ff3c2cc0932dc1447dfa75d15e251436dbebddb7078688f4b"
     },
     "03_Data_and_Code/Auxiliary_Data/VERIFICATION.md": {
-      "bytes": 3680,
-      "sha256": "a9409ea10e586da63d29390832f00a7cc6a2c8c32e82b9a80d9d1f7441bfd711"
+      "bytes": 6855,
+      "sha256": "1572151e3ffa528e9efd0a134b3336175c31d442b6d87061567cff6f993c0e23"
     },
     "03_Data_and_Code/Auxiliary_Data/allocate_responses.py": {
       "bytes": 4371,
@@ -54,8 +54,8 @@
       "sha256": "6cc20a33b2e34905cc0dc6a7457382b5c5d238a2d191c1e14cf50bc69aee4fb6"
     },
     "03_Data_and_Code/Auxiliary_Data/results/README.md": {
-      "bytes": 1155,
-      "sha256": "3c467882d48319f5f93c4122a7e1083d3ac57e62abfbba60e8b7ec00e72f4420"
+      "bytes": 1673,
+      "sha256": "49f2a5f8eda9aa2e6479939d8968865e7dd8f0f7146e4db77da4f09d61c694f2"
     },
     "03_Data_and_Code/Auxiliary_Data/results/allocation.json": {
       "bytes": 600,
@@ -106,8 +106,39 @@
       "sha256": "8b7f80cfdd8e4fe7b4436f036820e23b33932a8748964c48349de85fef8b2a74"
     },
     "07_Labs/Auxiliary_Data/README.md": {
-      "bytes": 3080,
-      "sha256": "7b6abf6c672679d7b3a05a89b35644d33a0c7250f838eb6cd7478ed9ecb23621"
+      "bytes": 5434,
+      "sha256": "7da7d954413e4cdbb3d683ae5d68462600e140656023b2a7222ca4d992612802"
+    },
+    "03_Data_and_Code/Auxiliary_Data/CALIBRATION.md": {
+      "bytes": 5194,
+      "sha256": "4645dbbee4f50b1b57663f4ce48c752e4cfa507799f1b013f48eee167a45e290"
+    },
+    "03_Data_and_Code/Auxiliary_Data/calibration_budget.py": {
+      "bytes": 4185,
+      "sha256": "88e38a895b972d8db57c64712028ac4e63d334d96de2d0e9083f0c05b9883c2e"
+    },
+    "03_Data_and_Code/Auxiliary_Data/test_calibration.py": {
+      "bytes": 1570,
+      "sha256": "0d9cf540af16a22a207c1cd733f34b57bfeb04a14491a275576e34cd1addbd2b"
+    },
+    "03_Data_and_Code/Auxiliary_Data/results/calibration_budget.csv": {
+      "bytes": 1622,
+      "sha256": "4f82cd27d6e0234dd882aebdb7a7f19b57884424564ce405a233981225171e30"
+    },
+    "03_Data_and_Code/Auxiliary_Data/results/calibration_scope.json": {
+      "bytes": 530,
+      "sha256": "e45ddf969536dc00fd65a7fc9a235d14cb61ce4f1c63a5dc25e4630824cdde77"
     }
+  },
+  "calibration": {
+    "guide": "CALIBRATION.md",
+    "program": "calibration_budget.py",
+    "target": "population mean of Y in rating points",
+    "budget": 300,
+    "pilot_pairs": 20,
+    "extra_predictions": 1000,
+    "saved_rows": 16,
+    "interval_coverage_evaluated": false,
+    "estimator": "Original independent-pilot construction; not an implementation of PPI++."
   }
 }

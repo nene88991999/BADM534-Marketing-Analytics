@@ -599,7 +599,9 @@
     "01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md",
     "07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md",
     "01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md",
-    "07_Labs/Agent_Workflows/DECISION_RIGHTS.md"
+    "07_Labs/Agent_Workflows/DECISION_RIGHTS.md",
+    "01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md",
+    "03_Data_and_Code/Auxiliary_Data/CALIBRATION.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -648,12 +650,12 @@
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-12-07-ai-decision-rights-and-customer-authorization",
+    "revision": "2026-12-07-bias-restrictions-and-human-calibration",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 871,
+    "pages": 875,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -688,7 +690,7 @@
     "bad_control_examples": "03_Data_and_Code/Bad_Controls/README.md",
     "data_production_examples": "03_Data_and_Code/Data_Production/README.md",
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
-    "python_source_blocks": 163,
+    "python_source_blocks": 164,
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
@@ -1350,20 +1352,21 @@
     "reviewed_on": "2026-11-23",
     "ssrn_id": "7734298",
     "paper_revision_date": "2026-11-22",
-    "status": "Available in M3, M4, M6, M7, Sessions 4, 5, 9, and 11, and optional ungraded practice.",
+    "status": "Available in M3, M4, M6, M7, M9, Sessions 4, 5, 9, 11, and 14, and optional ungraded practice.",
     "primary_modules": [
       "M4",
       "M7"
     ],
     "related_modules": [
       "M3",
-      "M6"
+      "M6",
+      "M9"
     ],
     "source_pdf_published": false,
     "author_code_executed": false,
     "empirical_replication": false,
     "model_calls": 0,
-    "verification_scope": "Rounded published cost ratios, exact toy-design ranks, closed-form allocation versus an independent numerical search, rounding, and omitted-bias MSE.",
+    "verification_scope": "Rounded published cost ratios, exact toy-design ranks, closed-form allocation versus an independent numerical search, rounding, and omitted-bias MSE. Exact mean-calibration moments, prediction-shift invariance, perfect-prediction boundary, fixed budgets, and human-sample selection sensitivity.",
     "implemented_on": "2026-11-23",
     "examples": "03_Data_and_Code/Auxiliary_Data/README.md",
     "lab": "07_Labs/Auxiliary_Data/README.md",
@@ -1373,13 +1376,16 @@
       "M3 §3.16",
       "M4 §4.24",
       "M6 §6.28",
-      "M7 §7.37"
+      "M7 §7.37",
+      "M7 §§7.37.4–7.37.5",
+      "M9 §9.18.6"
     ],
     "sessions": [
       4,
       5,
       9,
-      11
+      11,
+      14
     ],
     "discussion_minutes": {
       "4": 10,
@@ -1387,10 +1393,14 @@
       "9": 10,
       "11": 10
     },
-    "original_programs_executed": 2,
-    "independent_course_checks_passed": 6,
+    "original_programs_executed": 3,
+    "independent_course_checks_passed": 10,
     "original_figures": 3,
-    "scope": "Original analytic four-profile linear model with invented parameters; sampling cost, normal-equation checks, and omitted-bias sensitivity. No human observations, model calls, or empirical replication."
+    "scope": "Original analytic four-profile model and a separate invented Gaussian mean-calibration example. Exact bias, variance, and MSE; finite pilot cost and human-sample selection sensitivity. No human observations, model calls, interval-coverage evaluation, or empirical replication.",
+    "updated_on": "2026-12-07",
+    "related_readings": "01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md",
+    "calibration_example": "03_Data_and_Code/Auxiliary_Data/CALIBRATION.md",
+    "reading_entries": 7
   },
   "graph_coarsening": {
     "resources": "01_Resources/32_Graph_Coarsening/README.md",

@@ -10,7 +10,7 @@ The [in-class worksheets](../05_Slides/activities/README.md) provide shorter dis
 | [Evidence Selection and AI Grader Evaluation](AI_Evidence_and_Evaluation/README.md) | Select evidence and evaluate AI graders. |
 | [AI Workflow Evaluation](Agent_Workflows/README.md) | Check logging counts, constructed errors, and workflow costs. |
 | [Anomaly Detection and Retail Diagnosis](Anomaly_Diagnosis/README.md) | Distinguish alerts, symptoms, and incident causes. |
-| [Human and Synthetic Research Budgets](Auxiliary_Data/README.md) | Allocate research spending and validate source bias. |
+| [Human and Synthetic Research Budgets](Auxiliary_Data/README.md) | Assess bias restrictions, price human calibration, and justify customer representation. |
 | [Bad Controls and Thoughtful Research Design](Bad_Controls/README.md) | Justify controls, project exposure, and sample windows. |
 | [Clustering Optimization and Interpretation](Clustering_Optimization/README.md) | Check weighted centroids, labels, and final scoring. |
 | [Engagement, Judgment, and Conflicts of Interest](Conflicts_of_Interest/README.md) | Identify duties, commercial incentives, and stopping authority. |

@@ -1318,6 +1318,8 @@ Set both error variances to 1, primary cost to 1, auxiliary cost to 0.01, and th
 
 The mixed design uses 54 primary and 324 auxiliary responses at each profile. Its 23.68% cost saving retains the same accuracy requirement. The rounded construction satisfies the target; it need not be the exact optimum over finite integer allocations. Model development, validation, and monitoring costs require separate entries in an operational research budget.
 
+The budget recommendation rests on the exclusion of feature bias. That exclusion makes synthetic responses informative about the premium feature even before any auxiliary responses are collected. Its empirical support therefore belongs beside the saving. A sensitivity analysis should retain the same primary target while expanding the bias patterns the estimator permits. Human-calibrated conjoint estimation supplies a related approach to source discrepancies, under its own sampling and model conditions [(Wang et al., 2026)](https://doi.org/10.1287/mksc.2025.0009). A valid correction of a mean or coefficient requires further evidence before a manager uses it to represent individual preferences or authorize a customer-facing action.
+
 ### 4.24.4 Python Allocation and Profile Comparisons
 
 \noindent The [parameter file](../../03_Data_and_Code/Auxiliary_Data/data/parameters.json) supplies the invented coefficients, variances, source costs, and accuracy target. The program computes profile means, converts optimal precision into balanced integer counts, and saves the allocation and cost curve. A zero cost ratio appears only as the limiting point of the saved curve. No response records are simulated or sent to an external model. Run from the repository root:

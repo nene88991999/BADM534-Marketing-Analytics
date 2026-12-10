@@ -2,12 +2,12 @@
   "verified_on": "2026-12-07",
   "artifacts": {
     "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": {
-      "pages": 871,
-      "sha256": "c8a5f784fee56d9071e41a40c3642f9fc3953f8e78a82dee0e3860a2e06d6549"
+      "pages": 875,
+      "sha256": "0bf7baabe449923048d9ef9b4040b7fdcfd2ef5882b79378bfd8a572f79e62c5"
     },
     "06_Lecture_Notes/Marketing_Dialectics.pdf": {
       "pages": 289,
-      "sha256": "dd12d9bc7adfd8e7256ae4fc1f5b8a70942187cbd2859c914d8479fdc71d23f5"
+      "sha256": "11c2f9ff38945b09910226d84d5e900f8232992f47588aed701f70ade54d9a64"
     },
     "02_Syllabus/Marketing_Analytics_Syllabus.pdf": {
       "pages": 4,
@@ -15,7 +15,7 @@
     },
     "05_Slides/Marketing_Analytics_Lectures.pdf": {
       "pages": 675,
-      "sha256": "e66c3acf5861424f307587f00cbff30aafccc697d02e761024397ad897088838"
+      "sha256": "e93e19fab9fe9c84f2ec92fa9bf751091373174f326dccad3a246664c7e5e140"
     },
     "05_Slides/S01_Marketing_Decisions_and_AI_Coding.pdf": {
       "pages": 45,
@@ -31,11 +31,11 @@
     },
     "05_Slides/S04_Regression_and_Marketing_Interpretation.pdf": {
       "pages": 45,
-      "sha256": "4c1981bac2e72547535f8547045ed58e2b7c1abae7067ceccf3941e419e26c57"
+      "sha256": "bbcd172d85a0e2ad94bb417f9732bddb608a8a68929e84e6253b1466f9572020"
     },
     "05_Slides/S05_Conjoint_and_Product_Design.pdf": {
       "pages": 45,
-      "sha256": "935623cc6a39ffb20545a50ea06f2142d46d8bd9d97f74715901213ada1704d6"
+      "sha256": "6fbbd9a0b9a2b5a700150927d460a7397097579ccd569c2eb871dbda1d50d7da"
     },
     "05_Slides/S06_Segmentation_and_Customer_Lifetime_Value.pdf": {
       "pages": 45,
@@ -51,7 +51,7 @@
     },
     "05_Slides/S09_Experiments_and_Incremental_Value.pdf": {
       "pages": 45,
-      "sha256": "7994fde2b80130f44ebc12e41278b4bebc399afc5310bbf123da8bb441f411cc"
+      "sha256": "90c5b797568b6ebd9de3bf8340406c92c5eeeba16f785b48762ed96651b144af"
     },
     "05_Slides/S10_Causal_Comparisons_and_Policy_Evaluation.pdf": {
       "pages": 45,
@@ -59,7 +59,7 @@
     },
     "05_Slides/S11_Prediction_Validation_and_Marketing_Actions.pdf": {
       "pages": 45,
-      "sha256": "c5912d95d35b847439b01003ca3b18887c0e02a3b5573ee4409c74bdf4a8a2c3"
+      "sha256": "8f45c8ecdb21c29f11ceb8a44ebe1219e75144b716eaeedafa65c91bb5763abd"
     },
     "05_Slides/S12_Recommendation_Systems_and_Customer_Goals.pdf": {
       "pages": 45,
@@ -71,7 +71,7 @@
     },
     "05_Slides/S14_Generative_AI_Consumer_Choice_and_Regulation.pdf": {
       "pages": 45,
-      "sha256": "8036a1b356150699a6833d09f024628bbab971bd6582d1364216d220dcb66aab"
+      "sha256": "a9fc50038e2b5c45da0ed11d85475b53beac803d81c8a360d7641d9c83ad3c0b"
     },
     "05_Slides/S15_Integrated_Decisions_and_Final_Presentations.pdf": {
       "pages": 45,
@@ -130,77 +130,64 @@
     "scheduled_session_artworks": 30,
     "case_artworks": 7,
     "distinct_tikz_sources": 165,
-    "local_links_checked": 1044,
-    "markdown_local_links_checked": 744,
-    "missing_links": [],
-    "scope": "Modified/new Markdown prose, excluding code fences.",
+    "local_links_checked": 1055,
     "combined_pages_text_matches_individual_decks": 675,
-    "context_paths_checked": 395,
-    "context_subtitles": 73,
-    "agent_workflow_catalog_entries": 4,
-    "embedded_python_blocks_unchanged": true,
+    "matching_python_source_blocks": 164,
+    "auxiliary_example_checks_passed": 10,
     "visual_review": {
       "note_pdf_pages": [
-        54,
-        55,
-        56,
-        583,
-        584,
-        585,
-        622,
-        623,
+        151,
+        152,
+        153,
+        207,
+        208,
+        209,
+        336,
+        337,
+        338,
+        505,
+        506,
+        507,
+        508,
+        509,
+        510,
+        511,
+        512,
         624,
         625,
         626
       ],
       "dialectics_pdf_pages": [
-        40,
-        41,
-        42,
-        43,
-        44
+        38,
+        39,
+        40
       ],
       "session_pdf_pages": {
-        "S01": [
-          33,
-          34,
-          35
+        "S04": [
+          30
+        ],
+        "S05": [
+          31
+        ],
+        "S09": [
+          29
+        ],
+        "S11": [
+          42
         ],
         "S14": [
-          3,
-          4,
-          5,
-          11,
-          12,
-          13,
-          21,
-          22,
-          23
+          11
         ]
       },
-      "presenter_pdf_pages": {
-        "S01": [
-          34
-        ],
-        "S14": [
-          4,
-          12,
-          22
-        ]
-      },
-      "original_and_updated_slide_comparisons": {
-        "S01": [
-          34
-        ],
-        "S14": [
-          4,
-          12
-        ]
-      },
-      "finding": "Changed pages and adjacent pages were rendered and inspected. The new matrix, text, table, and presenter notes fit the existing designs without observed clipping. Existing illustrations and common templates were preserved."
-    }
+      "original_and_updated_slide_comparisons": true,
+      "finding": "Reviewed changed note and slide pages and nearby note page breaks. Equations, tables, code, and figures fit the existing layouts without observed clipping."
+    },
+    "markdown_local_links_checked": 1223,
+    "missing_links": [],
+    "context_paths_checked": 397,
+    "auxiliary_manifest_entries_verified": 27
   },
-  "execution_scope": "Updated M1, M8, M9, Sessions 1 and 14, source guidance, and optional practice. Compiled the two affected session decks, their presenter versions, and both lecture-note volumes. Retained the thirteen unchanged session PDFs and rebuilt the combined PDF. Verified all 675 combined pages against individual-deck text, session structure, modified Markdown links, context inclusion, and rendered pages listed above. The new matrix is an editable conceptual diagram; the campaign is hypothetical. No empirical analysis, external model call, or downloaded source program was run. Embedded Python examples and the released syllabus are unchanged.",
+  "execution_scope": "Updated M3, M4, M6, M7, M9, five session decks, related readings, and optional practice. Executed three original analytic programs and ten checks. Built notes and all fifteen decks; retained the ten unchanged session PDFs and reassembled the combined deck. Verified combined-deck text and inspected the listed rendered pages. No new artwork, external model calls, human data collection, downloaded author-code execution, or empirical replication. The separate mean-calibration construction does not implement PPI++.",
   "reorganization_and_terminology_checks": {
     "slide_folder": "05_Slides",
     "student_slide_pages_visually_rechecked": 12,
@@ -387,7 +374,7 @@
     },
     "execution_scope": "Three original synthetic examples cover observational discount responses, randomized store-level partial pooling, and imposed revenue/profit/complaint objectives. Seven independent tests and saved-output reconciliation passed. Conditional interval coverage was evaluated across 200 samples; the intervals omit nuisance uncertainty and smoothing bias. All new figures and slides were visually reviewed. After shortening two cross-references, the final module endings and four contents pages were rechecked. Historical checks in other fields concern earlier revisions."
   },
-  "latest_revision": "2026-12-07-ai-decision-rights-and-customer-authorization",
+  "latest_revision": "2026-12-07-bias-restrictions-and-human-calibration",
   "retail_accessibility_checks_2026_11_18": {
     "verified_on": "2026-11-18",
     "artifacts": {
@@ -4742,5 +4729,127 @@
     "source_context_paths_present": true,
     "build_errors": 0,
     "overfull_boxes": 0
+  },
+  "previous_top_level_verification_before_auxiliary_calibration": {
+    "verified_on": "2026-12-07",
+    "latest_revision": "2026-12-07-ai-decision-rights-and-customer-authorization",
+    "checks": {
+      "sessions": 15,
+      "slides": 675,
+      "slides_per_session": [
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "minutes_per_session": 170,
+      "midpoint_activities": 15,
+      "distinct_artworks": 37,
+      "scheduled_session_artworks": 30,
+      "case_artworks": 7,
+      "distinct_tikz_sources": 165,
+      "local_links_checked": 1044,
+      "markdown_local_links_checked": 744,
+      "missing_links": [],
+      "scope": "Modified/new Markdown prose, excluding code fences.",
+      "combined_pages_text_matches_individual_decks": 675,
+      "context_paths_checked": 395,
+      "context_subtitles": 73,
+      "agent_workflow_catalog_entries": 4,
+      "embedded_python_blocks_unchanged": true,
+      "visual_review": {
+        "note_pdf_pages": [
+          54,
+          55,
+          56,
+          583,
+          584,
+          585,
+          622,
+          623,
+          624,
+          625,
+          626
+        ],
+        "dialectics_pdf_pages": [
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "session_pdf_pages": {
+          "S01": [
+            33,
+            34,
+            35
+          ],
+          "S14": [
+            3,
+            4,
+            5,
+            11,
+            12,
+            13,
+            21,
+            22,
+            23
+          ]
+        },
+        "presenter_pdf_pages": {
+          "S01": [
+            34
+          ],
+          "S14": [
+            4,
+            12,
+            22
+          ]
+        },
+        "original_and_updated_slide_comparisons": {
+          "S01": [
+            34
+          ],
+          "S14": [
+            4,
+            12
+          ]
+        },
+        "finding": "Changed pages and adjacent pages were rendered and inspected. The new matrix, text, table, and presenter notes fit the existing designs without observed clipping. Existing illustrations and common templates were preserved."
+      }
+    },
+    "execution_scope": "Updated M1, M8, M9, Sessions 1 and 14, source guidance, and optional practice. Compiled the two affected session decks, their presenter versions, and both lecture-note volumes. Retained the thirteen unchanged session PDFs and rebuilt the combined PDF. Verified all 675 combined pages against individual-deck text, session structure, modified Markdown links, context inclusion, and rendered pages listed above. The new matrix is an editable conceptual diagram; the campaign is hypothetical. No empirical analysis, external model call, or downloaded source program was run. Embedded Python examples and the released syllabus are unchanged."
+  },
+  "auxiliary_calibration_checks_2026_12_07": {
+    "source_guide": "01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md",
+    "example": "03_Data_and_Code/Auxiliary_Data/CALIBRATION.md",
+    "verification": "03_Data_and_Code/Auxiliary_Data/VERIFICATION.md",
+    "manifest": "03_Data_and_Code/Auxiliary_Data/manifest.json",
+    "source_entries": 7,
+    "sources_with_abstract_only_review": [
+      "AB04",
+      "AB05"
+    ],
+    "known_bias_restriction_and_empirical_support_distinguished": true,
+    "exact_unconditional_pilot_moments": true,
+    "fixed_budget": 300,
+    "interval_coverage_evaluated": false,
+    "empirical_replication": false,
+    "model_calls": 0,
+    "new_grade_deadline_or_ai_permission": false,
+    "build_errors": 0,
+    "overfull_boxes": 0,
+    "build_warnings": "Existing underfull-box and package warnings remain."
   }
 }

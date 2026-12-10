@@ -20,6 +20,7 @@ Session 05. M4. 170 minutes.
 - [Human and Synthetic Evidence for Product Design](../03_Data_and_Code/Auxiliary_Data/README.md)
 - [Prices, Budgets, and Justification](../03_Data_and_Code/Price_Theory_and_Justification/README.md)
 - [Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)
+- [Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)
 
 [Midpoint activity: A Launch That Customers Can Decline](activities/S05.md)
 
@@ -377,9 +378,9 @@ Source: (Jasin et al., 2026). https://papers.ssrn.com/sol3/papers.cfm?abstract_i
 | Primary Only | 300 | 0 | 300.00 | 0.010000 |
 | Mixed Sources | 216 | 1,296 | 228.96 | 0.009921 |
 
-Imposed costs: 1 and 0.01 per response. Rounded allocations save 23.68% at the same 0.01 MSE target.
+Invented costs: 1 and 0.01. The 23.68% saving assumes zero auxiliary feature bias.
 
-With both source variances set to one, the mixed allocation places 54 primary and 324 auxiliary observations at each profile. The asymptotic calculation saves 24.29 percent; rounding each source-profile count upward yields the feasible allocation in the table, which need not be the exact integer optimum. A complete budget also includes setup, human validation, and monitoring costs. Reproduce the allocation with allocate_responses.py in the Auxiliary_Data example.
+With both source variances set to one, the mixed allocation places 54 primary and 324 auxiliary observations at each profile. The asymptotic calculation saves 24.29 percent; rounding each source-profile count upward yields the feasible allocation in the table, which need not be the exact integer optimum. A complete budget also includes setup, human validation, and monitoring costs. Reproduce the allocation with allocate_responses.py in the Auxiliary_Data example. The identifying exclusion is consequential. More synthetic responses cannot test it by themselves. The separate M7 Section 7.37.4 comparison spends 300 units on human-only, pooled, or corrected mean estimation. At correlation 0.1 its independent-pilot correction has MSE 0.003844 versus 0.003333 for human-only estimation; at correlation 0.8 it has MSE 0.001899. These are exact invented moments for a different estimand, with the pilot explicitly charged.
 
 Source: (Jasin et al., 2026). https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298
 

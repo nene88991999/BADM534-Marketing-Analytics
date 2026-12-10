@@ -7767,6 +7767,17 @@ omitted bias feature. Coefficient recovery under the stated response
 model supplies a statistical comparison. A causal interpretation still
 requires the relevant assignment and population conditions.
 
+The empirical justification of the bias restriction determines whether
+this source comparison is useful. A feature excluded after an
+insignificant regression coefficient remains an uncertain restriction.
+Conditional identification and evidence supporting that restriction are
+separate claims. Report the identifying exclusion, explain why it is
+credible for the intended population, and examine how the conclusion
+changes when the excluded error is admitted. An alternative uses paired
+human responses to estimate prediction errors, with sampling conditions
+that make the correction representative of the target population
+\href{https://arxiv.org/abs/2301.09633}{(Angelopoulos et al., 2023)}.
+
 \hypertarget{M03-area-income-digital-usage-and-the-comparison-defined-by-controls}{%
 \section{Area Income, Digital Usage, and the Comparison Defined by
 Controls}\label{M03-area-income-digital-usage-and-the-comparison-defined-by-controls}}
@@ -10941,6 +10952,18 @@ The rounded construction satisfies the target; it need not be the exact
 optimum over finite integer allocations. Model development, validation,
 and monitoring costs require separate entries in an operational research
 budget.
+
+The budget recommendation rests on the exclusion of feature bias. That
+exclusion makes synthetic responses informative about the premium
+feature even before any auxiliary responses are collected. Its empirical
+support therefore belongs beside the saving. A sensitivity analysis
+should retain the same primary target while expanding the bias patterns
+the estimator permits. Human-calibrated conjoint estimation supplies a
+related approach to source discrepancies, under its own sampling and
+model conditions \href{https://doi.org/10.1287/mksc.2025.0009}{(Wang et
+al., 2026)}. A valid correction of a mean or coefficient requires
+further evidence before a manager uses it to represent individual
+preferences or authorize a customer-facing action.
 
 \hypertarget{M04-python-allocation-and-profile-comparisons}{%
 \subsection{Python Allocation and Profile
@@ -18183,6 +18206,16 @@ fixed-design calculation, and
 \href{M07_Prediction_and_Machine_Learning.md}{Section 7.37} shows what
 happens when its bias restriction fails. Synthetic ratings alone do not
 establish an intervention's causal effect on human purchasing.
+
+Learning a correction also consumes human observations. An asymptotic
+comparison can leave a material finite-sample cost when the weight on
+auxiliary predictions must be estimated. Exact analysis of
+prediction-powered mean estimation establishes cases where tuning
+performs worse than using human labels alone
+\href{https://proceedings.mlr.press/v306/mani26b.html}{(Mani et al.,
+2026)}. That finding concerns a different estimator and sampling setup
+from the fixed-feature allocation theorem. Section 7.37.4 prices a
+separate pilot explicitly and holds total research expenditure fixed.
 
 \hypertarget{M06-factorial-comparisons-of-coding-workflows}{%
 \section{Factorial Comparisons of Coding
@@ -27930,7 +27963,11 @@ reported feature sets, not an empirical re-estimation. A change to the
 threshold in both regressions would also change the primary model.
 
 A p-value above the chosen cutoff does not establish a zero bias
-coefficient. Domain knowledge can motivate a restriction, while a
+coefficient. Treating that exclusion as known transfers uncertainty
+about the bias model into an apparently precise allocation
+recommendation. The mathematical guarantee remains conditional on the
+imposed restriction, and empirical credibility requires evidence for
+that restriction. Domain knowledge can motivate a restriction, while a
 separate human sample can assess its accuracy for the intended
 contrasts. Reserve respondents and concepts from prompt development,
 feature selection, and final evaluation when the deployment question
@@ -28030,6 +28067,224 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=ROOT / "results")
     run(parser.parse_args().output)
+\end{Verbatim}
+
+\hypertarget{M07-human-calibration-and-a-fixed-budget}{%
+\subsection{Human Calibration and a Fixed
+Budget}\label{M07-human-calibration-and-a-fixed-budget}}
+
+\noindent \noindent A manager can use human responses to estimate the errors in
+model predictions. For a population mean, prediction-powered inference
+combines an independent prediction average with the average
+human-minus-prediction residual from a paired sample. In the basic
+setup, the predictor is fixed independently of inference data, and both
+samples represent the same population
+\href{https://arxiv.org/abs/2301.09633}{(Angelopoulos et al., 2023)}. A
+large prediction sample leaves uncertainty in the human residual
+correction.
+
+For a correction weight \(a\), the mean estimator is
+
+\[
+\widehat\mu(a)=\overline Y_n+a(\overline F_N-\overline F_n).
+\]
+
+Here \(Y\) is a human outcome, \(F\) is its model prediction, \(n\) is
+the paired human sample size, and \(N\) is the size of the independent
+prediction sample. Unit correction sets \(a=1\). The prediction mean
+shift cancels because both prediction averages have the same
+expectation. Its variance is
+\(\operatorname{Var}(Y-F)/n+\operatorname{Var}(F)/N\). Poorly
+informative predictions can make this variance larger than the variance
+of the human mean.
+
+Power tuning estimates how much weight predictions deserve, with
+asymptotic efficiency guarantees under the specified conditions
+\href{https://arxiv.org/abs/2311.01453}{(Angelopoulos et al., 2024)}.
+Finite-sample analysis establishes settings where estimating that
+adjustment raises error relative to human-only estimation
+\href{https://proceedings.mlr.press/v306/mani26b.html}{(Mani et al.,
+2026)}. Correction, uncertainty about the correction, and the cost of
+obtaining human responses each affect the comparison.
+
+Consider a separate invented mean-estimation problem with a 300-unit
+budget. A human response with its prediction costs one unit; an
+additional prediction costs 0.01. Let \(\mu\) be the population mean
+rating, in points.
+
+\begin{assumption}[Calibration Population and Independent Samples]
+\label{ass:auxiliary-calibration}
+Let $X$ and $\varepsilon$ be independent standard normal variables. Human ratings satisfy $Y=\mu+\rho X+\sqrt{1-\rho^2}\varepsilon$, with $|\rho|<1$, and fixed model predictions satisfy $F=\mu+0.5+X$. Inference pairs, pilot pairs, and additional prediction observations are independent draws from this population. Model construction uses none of those observations. Costs are constant, and setup costs are zero.
+\end{assumption}
+
+Both variances are one and the correlation is \(\rho\). Human-only
+estimation uses 300 responses. Naive pooling and unit correction each
+buy 290 pairs and 1,000 additional predictions. A separate
+pilot-weighted estimator buys 20 pilot pairs, 270 inference pairs, and
+1,000 predictions. These are specified allocations at a common cost. The
+unbounded normal outcome is a stylized continuous rating.
+
+The pilot-weighted estimator regresses the pilot's human outcomes on
+predictions, with an intercept, and multiplies the estimated slope by
+\(k=N/(n+N)\). Under Assumption \ref{ass:auxiliary-calibration}, the
+slope is unbiased for \(\rho\) and has variance \((1-\rho^2)/(m-3)\) for
+a pilot of size \(m>3\). The resulting weight has mean \(k\rho\) and
+variance \(k^2(1-\rho^2)/(m-3)\). Independence permits exact integration
+over that weight's uncertainty. The unconditional estimator variance
+equals
+
+\[
+\frac{1-2\rho E[\widehat a]+E[\widehat a^2]}{n}+\frac{E[\widehat a^2]}{N}.
+\]
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Estimator & MSE at Correlation 0.1 & MSE at Correlation 0.8 & Cost \\
+\midrule
+
+Human Only & 0.003333 & 0.003333 & 300 \\
+Naive Pool & 0.151007 & 0.151007 & 300 \\
+Unit Correction & 0.007207 & 0.002379 & 300 \\
+Pilot-Weighted Correction & 0.003844 & 0.001899 & 300 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+MSE is in squared rating points. With weak correlation, both corrections
+remove the mean bias but lose precision relative to the human-only
+comparison. With stronger correlation, both reduce MSE. This original
+pilot construction illustrates the cost of estimating a correction; it
+is distinct from PPI++ and from the three-coefficient allocation in
+Section 4.24.
+
+A further sensitivity shifts the paired samples' human mean by 0.2 while
+holding the prediction distribution fixed. Both corrections then retain
+bias 0.2 for the original population mean, as does human-only
+estimation. Their MSE rises by 0.04. This imposed selective-observation
+model changes the representative-sampling condition in Assumption
+\ref{ass:auxiliary-calibration}. Human correction requires a credible
+account of who supplies the observed outcomes.
+
+Human responses also have competing uses in training, correction, and
+evaluation. Survey experiments favor reserving substantial human
+evidence for correction in their studied settings
+\href{https://aclanthology.org/2026.acl-long.498.pdf}{(Krsteski et al.,
+2026)}. Reusing training observations for inference can understate
+uncertainty, and selective observation can bias corrected and human-only
+estimates
+\href{https://hdsr.mitpress.mit.edu/pub/dwrc1xcp/release/2}{(Song et
+al., 2026)}. Report the corrected quantity and its population. Separate
+evidence is needed for generated individual answers, follow-up
+questions, and the authority to act on a person's behalf.
+
+\hypertarget{M07-python-calibration-budget-comparison}{%
+\subsection{Python Calibration Budget
+Comparison}\label{M07-python-calibration-budget-comparison}}
+
+\noindent \noindent The program calculates exact bias, variance, and MSE for the
+invented population. It writes a 16-row comparison and a scope record.
+No response data, model service, random simulation, or empirical
+replication enters the calculation. The
+\href{../03_Data_and_Code/Auxiliary_Data/CALIBRATION.md}{calibration
+guide} gives the estimators, cost accounting, and interpretation. Run
+from the repository root:
+
+\begin{Verbatim}[breaklines,breakanywhere,fontsize=\small]
+python3 03_Data_and_Code/Auxiliary_Data/calibration_budget.py
+\end{Verbatim}
+
+\FloatBarrier
+\Needspace{8\baselineskip}
+Python source:
+\href{../03_Data_and_Code/Auxiliary_Data/calibration_budget.py}{calibration\_budget.py}
+
+\begin{Verbatim}[breaklines,breakanywhere,fontsize=\small]
+"""Exact moments for an invented human-calibration budget comparison.
+
+Independent normal samples; no observed responses, simulation, or model calls.
+The pilot-weighted estimator is an original teaching construction, not a
+replication of PPI++ or of the auxiliary-bias paper.
+"""
+import csv
+import json
+from pathlib import Path
+
+
+def compare(rho, human_shift=0.0, prediction_shift=0.5,
+            budget=300, predictions=1000, prediction_cost=0.01, pilot=20):
+    """Y = mu + rho*X + sqrt(1-rho**2)*epsilon; F = mu + b + X.
+
+    Var(Y)=Var(F)=1. The inference and pilot samples may have an imposed
+    shift in Y's mean, holding F's distribution fixed. The target population
+    has no shift. One human response with its prediction costs one unit.
+    An additional prediction costs prediction_cost units.
+    """
+    if not -1 <= rho <= 1 or pilot <= 3 or predictions <= 0:
+        raise ValueError("Require |rho| <= 1, pilot > 3, and predictions > 0")
+    remaining = budget - predictions * prediction_cost
+    if remaining != int(remaining) or remaining <= pilot:
+        raise ValueError("The budget must leave integer human counts above pilot")
+    if budget != int(budget) or prediction_cost < 0:
+        raise ValueError("Require an integer human-only budget and nonnegative cost")
+    n = int(remaining)
+    rows = []
+
+    def record(method, humans, pilot_count, extra, bias, variance):
+        rows.append(dict(method=method, rho=rho, human_shift=human_shift,
+                         prediction_shift=prediction_shift, humans=humans,
+                         pilot=pilot_count, predictions=extra,
+                         cost=humans + pilot_count + prediction_cost * extra,
+                         bias=bias, variance=variance, mse=variance + bias**2))
+
+    record("human_only", int(budget), 0, 0, human_shift, 1 / budget)
+    # Pool independent human outcomes and additional predictions as observations.
+    pooled_bias = (n * human_shift + predictions * prediction_shift) / (n + predictions)
+    record("naive_pool", n, 0, predictions, pooled_bias, 1 / (n + predictions))
+    # Average predictions plus an independent average human-minus-prediction residual.
+    record("unit_correction", n, 0, predictions, human_shift,
+           2 * (1 - rho) / n + 1 / predictions)
+    n -= pilot
+    # Estimate the slope from m independent paired observations, with an intercept.
+    # Under the normal model, Var(slope)=(1-rho**2)/(m-3).
+    k = predictions / (n + predictions)
+    expected_weight = k * rho
+    weight_variance = k**2 * (1 - rho**2) / (pilot - 3)
+    expected_weight_squared = expected_weight**2 + weight_variance
+    variance = ((1 - 2 * rho * expected_weight + expected_weight_squared) / n
+                + expected_weight_squared / predictions)
+    record("pilot_weighted_correction", n, pilot, predictions, human_shift, variance)
+    return rows
+
+
+def main():
+    output = Path(__file__).resolve().parent / "results"
+    output.mkdir(exist_ok=True)
+    rows = []
+    for rho, shift in [(0.0, 0.0), (0.1, 0.0), (0.8, 0.0), (0.8, 0.2)]:
+        rows.extend(compare(rho, shift))
+    with (output / "calibration_budget.csv").open("w", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
+        writer.writeheader()
+        writer.writerows(rows)
+    (output / "calibration_scope.json").write_text(json.dumps({
+        "data": "invented Gaussian population; exact unconditional moments",
+        "target": "population mean of Y, in rating points",
+        "loss": "mean squared error in squared rating points",
+        "cost": "300 normalized units; human-prediction pair 1, extra prediction 0.01",
+        "pilot_estimator": "independent OLS slope with intercept; no clipping",
+        "selection_sensitivity": "human Y mean shifts 0.2, F distribution held fixed",
+        "rows": len(rows), "model_calls": 0, "empirical_replication": False,
+        "interval_coverage_evaluated": False
+    }, indent=2) + "\n")
+    for row in rows:
+        print(f"rho={row['rho']:.1f}, shift={row['human_shift']:.1f}: "
+              f"{row['method']}: MSE={row['mse']:.6f}, cost={row['cost']:.2f}")
+
+
+if __name__ == "__main__":
+    main()
 \end{Verbatim}
 
 \hypertarget{M07-network-compression-label-purity-and-predictive-evidence}{%
@@ -34799,6 +35054,48 @@ two records yield identical predictions. The course tests use authored
 fictional histories. Their results support conclusions about those model
 computations, while the person's standing and the justification of the
 firm's conduct remain distinct objects of argument.
+
+\hypertarget{M09-corrected-estimates-and-customer-reasons}{%
+\subsection{Corrected Estimates and Customer
+Reasons}\label{M09-corrected-estimates-and-customer-reasons}}
+
+\noindent \noindent A firm may defend replacing customer research with synthetic
+responses by citing a precise corrected estimate. The justification
+first depends on the quantity estimated and the evidence that the
+correction applies to the intended population. Restricting the possible
+errors can make an auxiliary source informative. If a statistical screen
+supplies that restriction, the firm must explain why the excluded error
+is implausible for the decision at hand. Section 7.37 holds the primary
+target fixed and shows how admitting one excluded bias feature can
+eliminate auxiliary value under the specified worst-case criterion.
+
+Correction can improve a population estimate while leaving generated
+individual answers unreliable. This distinction matters when the firm
+uses synthetic answers to claim that customers welcome a policy or
+accept a burden. The survey-simulation literature explicitly confines
+its correction to the estimated quantity
+\href{https://aclanthology.org/2026.acl-long.498.pdf}{(Krsteski et al.,
+2026)}. Statistical accuracy, adequate representation of customer
+interests, and authority to implement the policy require separate
+supporting premises.
+
+A Scanlonian assessment considers a principle permitting a firm to omit
+plausible objections from its customer model and use the resulting
+favorable prediction to justify a decision. The affected person has
+reasons to demand an accurate account of their circumstances and an
+opportunity to contest the proposed treatment. Research savings
+contribute to the firm's case, while the customer's reasons concern the
+burdens imposed and the means of correction (Scanlon, 1998; Sections
+9.28--9.32). This is an application of contractualist reasoning to the
+research practice. The statistical theorem supplies no permission to
+replace a person's authorization with predicted acceptance.
+
+A defensible recommendation identifies the actual human evidence, the
+restrictions imposed on possible errors, and a feasible route for
+affected customers to challenge the inference. The firm should state
+which new observation or objection would lead it to revise the action. A
+prediction about behavior can inform deliberation while leaving
+authority over the person's choices with that person.
 
 \Needspace{8\baselineskip}
 

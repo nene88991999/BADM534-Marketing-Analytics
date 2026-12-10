@@ -2203,13 +2203,13 @@
       },
       {
         "kind": "bullets",
-        "title": "Response Coefficients and Source Bias",
+        "title": "Bias Restrictions Supply Information",
         "bullets": [
-          "A synthetic price comparison combines customer response with price bias.",
-          "A feature comparison survives when bias stays fixed across feature levels.",
-          "Primary observations separate the response from the confounded bias."
+          "A synthetic price contrast combines customer response with source bias.",
+          "A feature contrast identifies preference when feature bias is excluded.",
+          "An insignificant bias estimate does not establish that exclusion."
         ],
-        "notes": "The four-profile model uses response features (1, feature, price) and auxiliary bias features (1, price). Unknown unrestricted price bias can offset a change in the primary price coefficient. Repetition reduces variance without resolving that confounding. M4 Section 4.24 supplies the full invented example and Python. This coefficient-identification result does not itself establish a causal purchasing effect.",
+        "notes": "The four-profile model uses response features (1, feature, price) and auxiliary bias features (1, price). Unknown unrestricted price bias can offset a change in the primary price coefficient. Repetition reduces variance without resolving that confounding. M4 Section 4.24 supplies the full invented example and Python. This coefficient-identification result does not itself establish a causal purchasing effect. The empirical support for the exclusion is a separate claim from identification conditional on it. Hold the primary target fixed when enlarging the bias dictionary. M7 Section 7.37.2 gives the Table 1 sensitivity with the omitted Republican indicator.",
         "source": "(Jasin et al., 2026). https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298"
       },
       {
@@ -2402,7 +2402,8 @@
       "[M3. Regression, Interpretation, and Marketing Decisions](../06_Lecture_Notes/modules/M03_Regression.md)",
       "[Bad Controls and Project Exposure](../03_Data_and_Code/Bad_Controls/README.md)",
       "[Digital Usage and Customer Access](../03_Data_and_Code/Digital_Usage/README.md)",
-      "[Human and Synthetic Evidence for Product Design](../03_Data_and_Code/Auxiliary_Data/README.md)"
+      "[Human and Synthetic Evidence for Product Design](../03_Data_and_Code/Auxiliary_Data/README.md)",
+      "[Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)"
     ],
     "practice": "Reproduce OLS and assess exact-day matching, specification, and uncertainty. Use the optional statistical-claims and data-center case exercises.",
     "application": "Separate customer response from source bias, then interpret price coefficients when managers observe demand before setting price.",
@@ -2887,8 +2888,8 @@
             "0.009921"
           ]
         ],
-        "caption": "Imposed costs: 1 and 0.01 per response. Rounded allocations save 23.68% at the same 0.01 MSE target.",
-        "notes": "With both source variances set to one, the mixed allocation places 54 primary and 324 auxiliary observations at each profile. The asymptotic calculation saves 24.29 percent; rounding each source-profile count upward yields the feasible allocation in the table, which need not be the exact integer optimum. A complete budget also includes setup, human validation, and monitoring costs. Reproduce the allocation with allocate_responses.py in the Auxiliary_Data example.",
+        "caption": "Invented costs: 1 and 0.01. The 23.68% saving assumes zero auxiliary feature bias.",
+        "notes": "With both source variances set to one, the mixed allocation places 54 primary and 324 auxiliary observations at each profile. The asymptotic calculation saves 24.29 percent; rounding each source-profile count upward yields the feasible allocation in the table, which need not be the exact integer optimum. A complete budget also includes setup, human validation, and monitoring costs. Reproduce the allocation with allocate_responses.py in the Auxiliary_Data example. The identifying exclusion is consequential. More synthetic responses cannot test it by themselves. The separate M7 Section 7.37.4 comparison spends 300 units on human-only, pooled, or corrected mean estimation. At correlation 0.1 its independent-pilot correction has MSE 0.003844 versus 0.003333 for human-only estimation; at correlation 0.8 it has MSE 0.001899. These are exact invented moments for a different estimand, with the pilot explicitly charged.",
         "source": "(Jasin et al., 2026). https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298"
       },
       {
@@ -3045,7 +3046,8 @@
       "[Synthetic Consumers and Product Screening](../03_Data_and_Code/Synthetic_Consumers/README.md)",
       "[Human and Synthetic Evidence for Product Design](../03_Data_and_Code/Auxiliary_Data/README.md)",
       "[Prices, Budgets, and Justification](../03_Data_and_Code/Price_Theory_and_Justification/README.md)",
-      "[Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)"
+      "[Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)",
+      "[Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)"
     ],
     "practice": "Calculate choice probabilities and compare human and synthetic sampling costs at a common accuracy target.",
     "application": "Use 20 minutes for synthetic concept screening and human validation, followed by 10 minutes for demand information, pricing objectives, and customer surplus. Use the final discussion to compare budget-dependent willingness to pay with justified access.",
@@ -5263,10 +5265,10 @@
         "bullets": [
           "Known features and variances determine information at each profile.",
           "A fixed allocation attains the leading minimum cost at high accuracy in the linear model.",
-          "Unknown bias structure or revenue earned during learning changes the design problem."
+          "Learning unknown bias or correction weights consumes human evidence."
         ],
-        "notes": "Theorem 1 concerns worst-case coefficient MSE under the stated linear Gaussian model, with known response and bias dictionaries and constant source costs. It does not rule out lower-order finite-accuracy differences. Nonlinear response models can make information depend on unknown coefficients. The paper separately treats pilot estimation of noise variances while preserving known feature dictionaries. Compare this target with adaptive campaign profit and causal effects on purchases; M6 Section 6.28 supplies the interpretation.",
-        "source": "(Jasin et al., 2026). https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298"
+        "notes": "Theorem 1 concerns worst-case coefficient MSE under the stated linear Gaussian model, with known response and bias dictionaries and constant source costs. It does not rule out lower-order finite-accuracy differences. Nonlinear response models can make information depend on unknown coefficients. The paper separately treats pilot estimation of noise variances while preserving known feature dictionaries. Compare this target with adaptive campaign profit and causal effects on purchases; M6 Section 6.28 supplies the interpretation. A finite-sample prediction-powered mean-estimation result can favor human-only estimation even when tuning has an asymptotic efficiency guarantee (Mani et al., 2026). This concerns a different estimator and information structure. M7 Section 7.37.4 gives a separate exact pilot-cost example. Revenue earned during learning also changes the objective.",
+        "source": "(Jasin et al., 2026). https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298 [Finite-sample qualification](https://proceedings.mlr.press/v306/mani26b.html)."
       },
       {
         "kind": "bullets",
@@ -5470,7 +5472,8 @@
       "[M6. Causal Effects and Marketing Experiments](../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md)",
       "[Statistical Inference and AI-Assisted Analysis](../03_Data_and_Code/Statistical_Inference/README.md)",
       "[Evidence Thresholds and the Costs of Error](../03_Data_and_Code/Evidence_Standards/README.md)",
-      "[Recurring mHealth Examples](../03_Data_and_Code/mHealth/recurring_examples/README.md)"
+      "[Recurring mHealth Examples](../03_Data_and_Code/mHealth/recurring_examples/README.md)",
+      "[Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)"
     ],
     "practice": "Reproduce experiment calculations and specify purchase, return, and cancellation outcomes. Use the optional statistical-claims and data-center case exercises.",
     "application": "Compare fixed and adaptive research designs, treatment effects, AI-generated proposals, and customer outcomes. Evaluate inverse power, specified alternatives, and directional sensitivity. Targeted exposure, correct population weighting, and reasons for bearing experimental risk. Compare zero-null power, harm margins, and unsupported household reassurance. Calibrate belief under explicit predictive restrictions before relating evidence to a decision.",
@@ -6720,10 +6723,10 @@
         "kind": "figure",
         "title": "A Changed Record Needs a Matched Comparison",
         "figure": "../06_Lecture_Notes/figures/M07_twin_interventions.tex",
-        "caption": "Hold the model and task fixed; compare action, report, and control outcomes.",
+        "caption": "Matched fictional records test model dependence. Population validity needs human evidence.",
         "description": "A record intervention branches into action choices, matched and unrelated controls, and a separately elicited report. The final interpretation preserves coverage and answer-order checks.",
-        "notes": "The four component tests change ownership, a store memory, software ability, or a subscription goal. Each uses eight counterbalanced presentations. Choices and reports are separate model calls. A change can show dependence on the supplied record while leaving generic instruction following and human validity unresolved.",
-        "source": "(Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).",
+        "notes": "The four component tests change ownership, a store memory, software ability, or a subscription goal. Each uses eight counterbalanced presentations. Choices and reports are separate model calls. A change can show dependence on the supplied record while leaving generic instruction following and human validity unresolved. Paired human outcomes can correct a specified prediction mean under representative sampling and independent inference data (Angelopoulos et al., 2023). Correcting the population mean leaves generated individual answers and follow-up questions requiring separate evaluation (Krsteski et al., 2026). M7 Sections 7.37.4–7.37.5 price an independent correction pilot. With weak correlation its uncertainty can erase the gain, and selective human observation can retain bias.",
+        "source": "(Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md). [Calibration and assumptions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md).",
         "figure_height": 0.62,
         "context": "Virtual-customer tests: edit a fictional record’s ownership, memory, ability, or goal and compare responses."
       },
@@ -6789,7 +6792,8 @@
       "[Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)",
       "[Induction, Nuance, and Consumer Protection](../01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md#repetition-induction-and-a-reason-to-investigate)",
       "[Nike, Zodiac, and Predictive Scope](../01_Resources/58_Abstraction_Institutions_and_Explanation/NIKE_AND_PREDICTIVE_SCOPE.md)",
-      "[Causal Information and Individual Harm](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)"
+      "[Causal Information and Individual Harm](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)",
+      "[Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)"
     ],
     "practice": "Construct demand intervals and complaint-label sets, then evaluate omitted auxiliary bias separately from sampling variance.",
     "application": "Use twenty minutes for anomaly diagnosis and ten minutes for forecast and grader comparisons. Trace graph-label use within the validation block and preserve every evaluation denominator. Distinguish numerical convergence, a supported prediction, and reasons for acting under uncertainty. Use Nike’s channel reversal to examine whether a decision changes the conditions behind a forecast.",
@@ -8223,10 +8227,10 @@
         "kind": "figure",
         "title": "The Definition Does Not Supply Permission",
         "figure": "../06_Lecture_Notes/figures/M09_twin_representation.tex",
-        "caption": "A functional description leaves identity, authority, and moral justification open.",
+        "caption": "A corrected population estimate leaves customer authorization as a separate question.",
         "description": "Four panels distinguish prediction, preservation of reasons, authority to act for the human, and possible interests of the artificial system.",
-        "notes": "The proposed criterion of functional identity is a definition about contents and causal roles. It does not establish numerical identity with a represented person. A Scanlonian argument asks whether the editing principle can be justified to the person whose objection is excluded. Possible artificial welfare requires an additional argument.",
-        "source": "(Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).",
+        "notes": "The proposed criterion of functional identity is a definition about contents and causal roles. It does not establish numerical identity with a represented person. A Scanlonian argument asks whether the editing principle can be justified to the person whose objection is excluded. Possible artificial welfare requires an additional argument. A corrected mean concerns a specified quantity under sampling and modeling conditions. It supplies no authorization from a represented person. M9 Section 9.18.6 asks whether a principle permitting the firm to omit plausible customer objections and rely on favorable synthetic answers could be justified to the affected person. State what human evidence and customer objection would change the action.",
+        "source": "(Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md). [Human calibration and representation](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md).",
         "figure_height": 0.62,
         "context": "Virtual customers: a model of a person’s choices raises separate questions about representation and permission."
       },
@@ -8625,7 +8629,8 @@
       "[Optional Counterfactual Harm Exercise](../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md)",
       "[Methodological Form and Documentary Evidence](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md)",
       "[AI Decision Rights: Sources and Scope](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md)",
-      "[Who May Act in a Retention Campaign?](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md)"
+      "[Who May Act in a Retention Campaign?](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md)",
+      "[Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)"
     ],
     "practice": "Defend a recommendation using factual and normative premises, an affected person's strongest objection, and a feasible alternative. Extended numerical and philosophical cases are optional practice.",
     "application": "Build on the dialectical foundations from Sessions 1–2. Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy. Distinguish numerical convergence, a supported prediction, and reasons for acting under uncertainty. Use Nike’s channel reversal to examine whether a decision changes the conditions behind a forecast. Develop the cost of rigor through a definition, feasible comparison, and counterexample. Examine public analytics endorsements and the evidence required by a channel recommendation. Assess the construct, heterogeneity, and target population behind an AI-acceptance meta-analysis. Individual burdens and reasons for action despite an exact average.",

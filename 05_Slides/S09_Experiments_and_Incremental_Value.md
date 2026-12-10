@@ -20,6 +20,7 @@ Session 09. M6. 170 minutes.
 - [Statistical Inference and AI-Assisted Analysis](../03_Data_and_Code/Statistical_Inference/README.md)
 - [Evidence Thresholds and the Costs of Error](../03_Data_and_Code/Evidence_Standards/README.md)
 - [Recurring mHealth Examples](../03_Data_and_Code/mHealth/recurring_examples/README.md)
+- [Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)
 
 [Midpoint activity: An Experiment That Can Answer the Decision](activities/S09.md)
 
@@ -360,11 +361,11 @@ Source: M6 §6.35. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experime
 
 - Known features and variances determine information at each profile.
 - A fixed allocation attains the leading minimum cost at high accuracy in the linear model.
-- Unknown bias structure or revenue earned during learning changes the design problem.
+- Learning unknown bias or correction weights consumes human evidence.
 
-Theorem 1 concerns worst-case coefficient MSE under the stated linear Gaussian model, with known response and bias dictionaries and constant source costs. It does not rule out lower-order finite-accuracy differences. Nonlinear response models can make information depend on unknown coefficients. The paper separately treats pilot estimation of noise variances while preserving known feature dictionaries. Compare this target with adaptive campaign profit and causal effects on purchases; M6 Section 6.28 supplies the interpretation.
+Theorem 1 concerns worst-case coefficient MSE under the stated linear Gaussian model, with known response and bias dictionaries and constant source costs. It does not rule out lower-order finite-accuracy differences. Nonlinear response models can make information depend on unknown coefficients. The paper separately treats pilot estimation of noise variances while preserving known feature dictionaries. Compare this target with adaptive campaign profit and causal effects on purchases; M6 Section 6.28 supplies the interpretation. A finite-sample prediction-powered mean-estimation result can favor human-only estimation even when tuning has an asymptotic efficiency guarantee (Mani et al., 2026). This concerns a different estimator and information structure. M7 Section 7.37.4 gives a separate exact pilot-cost example. Revenue earned during learning also changes the objective.
 
-Source: (Jasin et al., 2026). https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298
+Source: (Jasin et al., 2026). https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298 [Finite-sample qualification](https://proceedings.mlr.press/v306/mani26b.html).
 
 ## Slide 30: Implementation Checks
 

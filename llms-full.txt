@@ -608,7 +608,9 @@ Generated from course.json and the source files identified below. This file cont
     "01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md",
     "07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md",
     "01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md",
-    "07_Labs/Agent_Workflows/DECISION_RIGHTS.md"
+    "07_Labs/Agent_Workflows/DECISION_RIGHTS.md",
+    "01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md",
+    "03_Data_and_Code/Auxiliary_Data/CALIBRATION.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -657,12 +659,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-12-07-ai-decision-rights-and-customer-authorization",
+    "revision": "2026-12-07-bias-restrictions-and-human-calibration",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 871,
+    "pages": 875,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -697,7 +699,7 @@ Generated from course.json and the source files identified below. This file cont
     "bad_control_examples": "03_Data_and_Code/Bad_Controls/README.md",
     "data_production_examples": "03_Data_and_Code/Data_Production/README.md",
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
-    "python_source_blocks": 163,
+    "python_source_blocks": 164,
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
@@ -1359,20 +1361,21 @@ Generated from course.json and the source files identified below. This file cont
     "reviewed_on": "2026-11-23",
     "ssrn_id": "7734298",
     "paper_revision_date": "2026-11-22",
-    "status": "Available in M3, M4, M6, M7, Sessions 4, 5, 9, and 11, and optional ungraded practice.",
+    "status": "Available in M3, M4, M6, M7, M9, Sessions 4, 5, 9, 11, and 14, and optional ungraded practice.",
     "primary_modules": [
       "M4",
       "M7"
     ],
     "related_modules": [
       "M3",
-      "M6"
+      "M6",
+      "M9"
     ],
     "source_pdf_published": false,
     "author_code_executed": false,
     "empirical_replication": false,
     "model_calls": 0,
-    "verification_scope": "Rounded published cost ratios, exact toy-design ranks, closed-form allocation versus an independent numerical search, rounding, and omitted-bias MSE.",
+    "verification_scope": "Rounded published cost ratios, exact toy-design ranks, closed-form allocation versus an independent numerical search, rounding, and omitted-bias MSE. Exact mean-calibration moments, prediction-shift invariance, perfect-prediction boundary, fixed budgets, and human-sample selection sensitivity.",
     "implemented_on": "2026-11-23",
     "examples": "03_Data_and_Code/Auxiliary_Data/README.md",
     "lab": "07_Labs/Auxiliary_Data/README.md",
@@ -1382,13 +1385,16 @@ Generated from course.json and the source files identified below. This file cont
       "M3 \u00a73.16",
       "M4 \u00a74.24",
       "M6 \u00a76.28",
-      "M7 \u00a77.37"
+      "M7 \u00a77.37",
+      "M7 \u00a7\u00a77.37.4\u20137.37.5",
+      "M9 \u00a79.18.6"
     ],
     "sessions": [
       4,
       5,
       9,
-      11
+      11,
+      14
     ],
     "discussion_minutes": {
       "4": 10,
@@ -1396,10 +1402,14 @@ Generated from course.json and the source files identified below. This file cont
       "9": 10,
       "11": 10
     },
-    "original_programs_executed": 2,
-    "independent_course_checks_passed": 6,
+    "original_programs_executed": 3,
+    "independent_course_checks_passed": 10,
     "original_figures": 3,
-    "scope": "Original analytic four-profile linear model with invented parameters; sampling cost, normal-equation checks, and omitted-bias sensitivity. No human observations, model calls, or empirical replication."
+    "scope": "Original analytic four-profile model and a separate invented Gaussian mean-calibration example. Exact bias, variance, and MSE; finite pilot cost and human-sample selection sensitivity. No human observations, model calls, interval-coverage evaluation, or empirical replication.",
+    "updated_on": "2026-12-07",
+    "related_readings": "01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md",
+    "calibration_example": "03_Data_and_Code/Auxiliary_Data/CALIBRATION.md",
+    "reading_entries": 7
   },
   "graph_coarsening": {
     "resources": "01_Resources/32_Graph_Coarsening/README.md",
@@ -2942,7 +2952,7 @@ Full code is printed in the [notes](06_Lecture_Notes/README.md) and saved with [
 - **Household electricity costs:** measurement in M2, regression in M3, qualitative disclosures in M5, inverse power and project exposure in M6, communication in M8, and stakeholder justification in M9. The critique distinguishes weak detection from evidence of negligible harm.
 - **Pricing and consumer protection:** demand in M4, controls and pooling in M6, pricing systems in M8, and individual reasons, authority, and legal frameworks in M9.
 - **Subscription fees and retention:** lifetime value in M4 and Session 6 leads to the sunk-cost salience case in M9 §9.7 and Session 14. The worked comparison separates current benefits from pressure to justify a past payment.
-- **AI-generated evidence:** source selection, text representation, workflow checks, model updates, and correction recur across M1–M9.
+- **AI-generated evidence:** source selection, text representation, workflow checks, model updates, and correction recur across M1–M9. The [auxiliary-data comparison](01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md) connects empirical support for bias restrictions to finite human-calibration budgets and the authority to represent customers.
 - **Data as artifacts:** recording rules in M2 lead to evidence access, confidentiality, responsibility, and maxims in M9 §§9.51–9.65.
 
 ## Worked Examples and Practice
@@ -2957,7 +2967,7 @@ Each example guide identifies inputs, provenance, dependencies, commands, output
 | [AI Workflow Evaluation](03_Data_and_Code/Agent_Workflows/README.md) | M1, M6, M7, M8 | [Practice](07_Labs/Agent_Workflows/README.md) |
 | [Analytical Arguments and Counterexamples](03_Data_and_Code/Analytical_Arguments/README.md) | M4, M6 | [Practice](07_Labs/Philosophical_Arguments/README.md) |
 | [Anomaly Detection and Retail Diagnosis](03_Data_and_Code/Anomaly_Diagnosis/README.md) | M7 | [Practice](07_Labs/Anomaly_Diagnosis/README.md) |
-| [Human and Synthetic Evidence for Product Design](03_Data_and_Code/Auxiliary_Data/README.md) | M4, M7 | [Practice](07_Labs/Auxiliary_Data/README.md) |
+| [Human and Synthetic Evidence for Product Design](03_Data_and_Code/Auxiliary_Data/README.md) | M3, M4, M6, M7, M9 | [Practice](07_Labs/Auxiliary_Data/README.md) |
 | [Bad Controls and Project Exposure](03_Data_and_Code/Bad_Controls/README.md) | M3, M6 | [Practice](07_Labs/Bad_Controls/README.md) |
 | [Clustering Optimization and Customer Segments](03_Data_and_Code/Clustering_Optimization/README.md) | M4 | [Practice](07_Labs/Clustering_Optimization/README.md) |
 | [Conflicts of Interest and Engagement Objectives](03_Data_and_Code/Conflicts_of_Interest/README.md) | M9 | [Practice](07_Labs/Conflicts_of_Interest/README.md) |
@@ -3402,7 +3412,7 @@ The [journal-review example](Consumer_Agency_Literature/README.md) includes 144 
 
 ## Auxiliary Data and Research Budgets
 
-[Human and Synthetic Evidence](Auxiliary_Data/README.md) contains two executed standard-library programs, four invented product profiles, analytic precision and bias calculations, and six independent checks. Three editable figures distinguish preserved feature contrasts, conditional cost savings, and persistent coefficient bias. Full Python appears in M4 §4.24 and M7 §7.37, with definitions and a separate source review.
+[Human and Synthetic Evidence](Auxiliary_Data/README.md) contains three executed standard-library programs, four invented product profiles, a separate fixed-budget mean-calibration comparison, and ten checks. Three editable figures distinguish preserved feature contrasts, conditional cost savings, and persistent coefficient bias. Full Python appears in M4 §4.24 and M7 §7.37, with definitions and a separate source review.
 
 ## Graph Coarsening
 
@@ -3667,6 +3677,10 @@ M6 §6.1.1 and M9 §9.90.8 connect identification to the documentary support for
 ## AI Decision Rights and Customer Authorization
 
 M1 §1.25.1 introduces authority across an AI workflow. M8 §8.30.2 connects review costs with effective intervention and changing permissions. M9 §§9.20.1–9.20.4 develops the ambiguity-and-risk framework, individual burdens, justified objectives, supervision, and persistent consequences. The [source guide](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md) records full article and abstract-only briefing inspection; the [campaign exercise](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md) is hypothetical and ungraded.
+
+## Bias Restrictions and Human Calibration
+
+M3 §3.16, M4 §4.24, M6 §6.28, and M7 §7.37 distinguish conditional guarantees from evidence supporting the bias model. M7 §§7.37.4–7.37.5 contain an exact fixed-budget calibration comparison and complete Python. M9 §9.18.6 examines the authority to use corrected estimates to represent customers. The [source guide](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md) and [optional lab](../07_Labs/Auxiliary_Data/README.md) connect the statistical and dialectical questions.
 
 ---
 
@@ -4522,6 +4536,10 @@ Session 1 uses a six-minute [retention-campaign discussion](../07_Labs/Agent_Wor
 
 M1 §1.25.1, M8 §8.30.2, and M9 §§9.20.1–9.20.4 distinguish task performance, decision authority, and the justification of the objective. The [source guide](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md) preserves the limits of the inspected research.
 
+## Human Calibration and Customer Representation
+
+Sessions 4, 5, 9, 11, and 14 connect empirical support for bias restrictions with finite research budgets and customer authority. The [reading guide](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md) records source scope. M7 §7.37 and the [calibration calculation](../03_Data_and_Code/Auxiliary_Data/CALIBRATION.md) provide the complete derivation and runnable Python.
+
 ---
 
 ## Source: 05_Slides/AGENTS.md
@@ -5048,7 +5066,8 @@ The [implemented examples](../03_Data_and_Code/Synthetic_Consumers/README.md) in
 
 ## Auxiliary Data and Bias Geometry
 
-[Jasin, Lin, and Zhang's working paper](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/SOURCE_REVIEW.md) supports M3 §3.16, M4 §4.24, M6 §6.28, and M7 §7.37. [Two original programs](../03_Data_and_Code/Auxiliary_Data/README.md) calculate means, optimal continuous precision, rounded allocations, and analytic MSE under an omitted bias feature. Six checks independently construct joint-regression normal equations, compare the allocation with a feasible numerical search, and assess the expanded bias dictionary. Three TikZ figures and nine slides across Sessions 4, 5, 9, and 11 retain the fixed coefficient loss and source assumptions. The paper's retrospective savings remain attributed and separate from the invented example; author code and survey microdata were not executed.
+[Auxiliary-data theory and calibration](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md) supports M3 §3.16, M4 §4.24, M6 §6.28, M7 §7.37, and M9 §9.18.6. Three original programs calculate the four-profile allocation, omitted-bias MSE, and a separate fixed-budget mean-calibration comparison. Ten checks cover the original normal-equation benchmarks and the calibration estimator's boundaries and invariances. Three existing TikZ figures and material in Sessions 4, 5, 9, 11, and 14 connect identifying restrictions, finite-sample cost, and customer representation. The linked catalog records seven sources and distinguishes detailed review from abstract-level review. No author code or survey microdata was executed.
+
 
 ## Graph Coarsening and Information Restrictions
 
@@ -5776,6 +5795,10 @@ Use [Presentation, Records, and a Decision](../07_Labs/Philosophical_Arguments/F
 Session 1 uses a six-minute [retention-campaign discussion](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md#six-minute-introduction) at slide 34 within the existing 110–140-minute application period. Students distinguish framing, acting, and learning, then compare permission to draft with authorization to contact a customer or change an account. Session 14 introduces the ambiguity-and-risk matrix at slide 4 and develops its philosophical assessment at slide 12. The [extended worksheet](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md#extended-comparison-25-minutes) is an alternative for its existing midpoint activity. All meetings retain 45 slides and 170 minutes.
 
 M1 §1.25.1, M8 §8.30.2, and M9 §§9.20.1–9.20.4 distinguish task performance, decision authority, and the justification of the objective. The [source guide](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md) preserves the limits of the inspected research.
+
+## Bias Restrictions and Human Calibration
+
+Sessions 4 and 5 examine the empirical support for excluding source bias from product comparisons. Session 9 distinguishes conditional fixed-design efficiency from the finite cost of estimating a correction. Session 11 connects synthetic-response evaluation to representative human calibration, and Session 14 examines the authority to represent customers. M7 §§7.37.4–7.37.5 supply the fixed-budget calculation; M9 §9.18.6 develops the dialectical argument. The [source guide](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md) and [optional practice](../07_Labs/Auxiliary_Data/README.md) support these comparisons within the existing meetings.
 
 ---
 
@@ -7692,6 +7715,16 @@ A Scanlonian assessment asks whether people could reasonably reject the principl
 The relevant maxim is concrete: when a recorded commitment conflicts with retention, the firm deletes it and treats the resulting output as permission to proceed. The difficulty lies in how the firm manufactures the premise supporting its action. A more defensible procedure preserves the objection, distinguishes a prediction from an authorization, and permits the person to revise the goal directly. The same principle allows a customer to reconsider voluntarily. An earlier commitment need not bind a person forever, and a later decision gains its authority from the person's deliberation and authorization.
 
 The functional account also invites ontological scrutiny. Its proposed criterion treats equivalent present contents and causal roles as the same functional self, independently of how that state arose. That definition does not establish that the system is numerically the same person whose history it represents. Actual history can matter for consent, responsibility, and the legitimacy of an intervention even when two records yield identical predictions. The course tests use authored fictional histories. Their results support conclusions about those model computations, while the person's standing and the justification of the firm's conduct remain distinct objects of argument.
+
+### 9.18.6 Corrected Estimates and Customer Reasons
+
+\noindent A firm may defend replacing customer research with synthetic responses by citing a precise corrected estimate. The justification first depends on the quantity estimated and the evidence that the correction applies to the intended population. Restricting the possible errors can make an auxiliary source informative. If a statistical screen supplies that restriction, the firm must explain why the excluded error is implausible for the decision at hand. Section 7.37 holds the primary target fixed and shows how admitting one excluded bias feature can eliminate auxiliary value under the specified worst-case criterion.
+
+Correction can improve a population estimate while leaving generated individual answers unreliable. This distinction matters when the firm uses synthetic answers to claim that customers welcome a policy or accept a burden. The survey-simulation literature explicitly confines its correction to the estimated quantity [(Krsteski et al., 2026)](https://aclanthology.org/2026.acl-long.498.pdf). Statistical accuracy, adequate representation of customer interests, and authority to implement the policy require separate supporting premises.
+
+A Scanlonian assessment considers a principle permitting a firm to omit plausible objections from its customer model and use the resulting favorable prediction to justify a decision. The affected person has reasons to demand an accurate account of their circumstances and an opportunity to contest the proposed treatment. Research savings contribute to the firm's case, while the customer's reasons concern the burdens imposed and the means of correction (Scanlon, 1998; Sections 9.28–9.32). This is an application of contractualist reasoning to the research practice. The statistical theorem supplies no permission to replace a person's authorization with predicted acceptance.
+
+A defensible recommendation identifies the actual human evidence, the restrictions imposed on possible errors, and a feasible route for affected customers to challenge the inference. The firm should state which new observation or objection would lead it to revise the action. A prediction about behavior can inform deliberation while leaving authority over the person's choices with that person.
 
 ## 9.19 Definitions, Evidence, and Permission
 
@@ -11468,7 +11501,7 @@ The [in-class worksheets](../05_Slides/activities/README.md) provide shorter dis
 | [Evidence Selection and AI Grader Evaluation](AI_Evidence_and_Evaluation/README.md) | Select evidence and evaluate AI graders. |
 | [AI Workflow Evaluation](Agent_Workflows/README.md) | Check logging counts, constructed errors, and workflow costs. |
 | [Anomaly Detection and Retail Diagnosis](Anomaly_Diagnosis/README.md) | Distinguish alerts, symptoms, and incident causes. |
-| [Human and Synthetic Research Budgets](Auxiliary_Data/README.md) | Allocate research spending and validate source bias. |
+| [Human and Synthetic Research Budgets](Auxiliary_Data/README.md) | Assess bias restrictions, price human calibration, and justify customer representation. |
 | [Bad Controls and Thoughtful Research Design](Bad_Controls/README.md) | Justify controls, project exposure, and sample windows. |
 | [Clustering Optimization and Interpretation](Clustering_Optimization/README.md) | Check weighted centroids, labels, and final scoring. |
 | [Engagement, Judgment, and Conflicts of Interest](Conflicts_of_Interest/README.md) | Identify duties, commercial incentives, and stopping authority. |
@@ -13902,7 +13935,7 @@ Keep separate conclusions for numerical agreement, interpretation, rendering, na
 
 A product manager can buy additional human survey responses or generate inexpensive synthetic responses. The useful comparison is the cost of estimating the product attributes that matter for the decision at a specified accuracy. Synthetic responses contribute when their bias can be separated from at least some of those attributes.
 
-Jasin, Lin, and Zhang's [Bias Geometry and the Value of Auxiliary Data](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298) supplies a useful explanation of this distinction. Its linear model allows unrestricted bias coefficients within a specified set of bias features. A synthetic respondent can overstate overall interest and distort price sensitivity while preserving the comparison between product features at a fixed price. Human observations remain necessary for the confounded coefficients.
+The relationship between response and bias features determines which contrasts remain informative [(Jasin et al., 2026)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298). Its linear model allows unrestricted bias coefficients within a specified set of bias features. A synthetic respondent can overstate overall interest and distort price sensitivity while preserving the comparison between product features at a fixed price. Human observations remain necessary for the confounded coefficients.
 
 ## Connections to Marketing Analytics
 
@@ -13913,7 +13946,7 @@ Jasin, Lin, and Zhang's [Bias Geometry and the Value of Auxiliary Data](https://
 | M6 | Explain why a fixed experimental design can be efficient when information is known in advance. | [Causal inference and experiments](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md) |
 | M7 | Evaluate the assumed bias features, respondent dependence, and stability on fresh human observations. | [Synthetic panel validation, §7.36](../../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md) |
 
-M4 §4.24 and M7 §7.37 contain the implemented example and complete Python, with connections in M3 §3.16 and M6 §6.28. [Two executed course programs](../../03_Data_and_Code/Auxiliary_Data/README.md), six independent checks, three TikZ figures, and nine slides across Sessions 4, 5, 9, and 11 support the discussion. The [case design](CASE_DESIGN.md) maps the example to [optional ungraded practice](../../07_Labs/Auxiliary_Data/README.md). The [source review](SOURCE_REVIEW.md) distinguishes the formal result and retrospective calibrations from the course calculations.
+M4 §4.24 and M7 §7.37 contain the implemented example and complete Python, with connections in M3 §3.16 and M6 §6.28. [Three executed course programs](../../03_Data_and_Code/Auxiliary_Data/README.md), ten checks, and three TikZ figures support the discussion. Sessions 4, 5, 9, 11, and 14 connect identifying restrictions, research cost, finite-sample calibration, and customer representation. The [case design](CASE_DESIGN.md) maps the example to [optional ungraded practice](../../07_Labs/Auxiliary_Data/README.md). The [source review](SOURCE_REVIEW.md) distinguishes the formal result and retrospective calibrations from the course calculations.
 
 ## Evidence and Interpretation
 
@@ -13932,6 +13965,10 @@ The program regenerates [source_checks.json](source_checks.json). It calculates 
 ## Source and Access
 
 The [catalog](catalog.json) records the working-paper version, stable source URL, file hash, and reading scope. The PDF is retained in the instructor's excluded Dropbox materials. The public repository contains original explanations and calculations with a source link. SSRN marks the paper as all rights reserved. The namespace for this folder's catalog is `auxiliary-bias`.
+
+## Calibration and Empirical Justification
+
+The [related reading guide](CALIBRATION_AND_ASSUMPTIONS.md) distinguishes a conditional theorem from evidence supporting its bias restrictions. M7 §§7.37.4–7.37.5 and the [calibration calculation](../../03_Data_and_Code/Auxiliary_Data/CALIBRATION.md) compare human-only estimation, naive pooling, and corrections at a fixed budget. M9 §9.18.6 examines the additional premises needed to use a corrected estimate as a reason for action. The [optional lab](../../07_Labs/Auxiliary_Data/README.md) includes a finite-sample comparison and a dialectical assessment.
 
 ---
 
@@ -14007,6 +14044,10 @@ The review covers the main text, §§1–8, Algorithms and Theorems cited above,
 
 [source_checks.py](source_checks.py) contains original calculations for the rounded cost ratios and the closed-form example, together with the synthetic sensitivity calculations described in [CASE_DESIGN.md](CASE_DESIGN.md). The PDF's hash and access record are in [catalog.json](catalog.json).
 
+## Related Methods and Empirical Support
+
+The [calibration guide](CALIBRATION_AND_ASSUMPTIONS.md) compares known bias dictionaries with correction from paired human outcomes. It records the reading scope for each related source and separates theoretical guarantees, empirical support for identifying restrictions, and authority to represent customers. The [additional course calculation](../../03_Data_and_Code/Auxiliary_Data/CALIBRATION.md) evaluates an original pilot-weighted estimator under an invented normal model; it does not reproduce PPI++ or the source paper.
+
 ---
 
 ## Source: 01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CASE_DESIGN.md
@@ -14060,7 +14101,7 @@ Run [source_checks.py](source_checks.py) using the command in the [resource guid
 
 # Human and Synthetic Evidence for Product Design
 
-A body-wash manager needs the value of a premium feature and customers' response to price. Four invented profiles show how an auxiliary source can preserve one comparison and distort the other. Two standard-library programs compare research cost at a common accuracy target and calculate the consequences of an omitted bias feature.
+A body-wash manager needs the value of a premium feature and customers' response to price. Four invented profiles show how an auxiliary source can preserve one comparison and distort the other. Two standard-library programs compare research cost at a common accuracy target and calculate the consequences of an omitted bias feature. A third, separate mean-estimation example compares corrections using a finite human budget.
 
 The statistical model follows §5.3 of Jasin, Lin, and Zhang's [Bias Geometry and the Value of Auxiliary Data](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298). The numerical inputs, programs, figures, and exercises are original course adaptations. No human responses, LLM calls, or author code are used. Conditional means, sampling variances, and expected estimation errors are calculated analytically.
 
@@ -14071,11 +14112,12 @@ The input is [data/parameters.json](data/parameters.json). [DATA_DICTIONARY.md](
 ```bash
 python3 03_Data_and_Code/Auxiliary_Data/allocate_responses.py
 python3 03_Data_and_Code/Auxiliary_Data/bias_sensitivity.py
+python3 03_Data_and_Code/Auxiliary_Data/calibration_budget.py
 python3 -m unittest discover -s 03_Data_and_Code/Auxiliary_Data -p 'test_*.py' -v
 python3 03_Data_and_Code/Auxiliary_Data/build_figures.py
 ```
 
-Both analysis programs resolve inputs relative to their own location and accept `--output /path/to/folder`. They require only Python's standard library. There is no random seed because the programs use exact mean and variance formulas without sampling. The figure builder writes editable TikZ from saved tables; the lecture builder compiles the figure previews and PDF.
+The two four-profile analysis programs resolve inputs relative to their own location and accept `--output /path/to/folder`. They require only Python's standard library. There is no random seed because the programs use exact mean and variance formulas without sampling. The figure builder writes editable TikZ from saved tables; the lecture builder compiles the figure previews and PDF.
 
 ## Results and Interpretation
 
@@ -14100,6 +14142,10 @@ The cost comparison estimates the same three coefficients with the same coding a
 - [Results](results/README.md), [verification](VERIFICATION.md), and [manifest](manifest.json) record reproducible values, checks, and file identities.
 
 The [source review](../../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/SOURCE_REVIEW.md) distinguishes the paper's retrospective calibrations from these invented calculations. Its PDF remains outside the public repository.
+
+## Human Calibration
+
+[Human Calibration at a Fixed Research Budget](CALIBRATION.md) defines a separate invented normal population and an exact comparison of four mean estimators. The pilot-weighted correction has MSE 0.003844 at correlation 0.1 and 0.001899 at correlation 0.8, compared with 0.003333 for human-only estimation at the same 300-unit budget. A selective-human-sample sensitivity preserves bias after correction. `calibration_budget.py` writes a 16-row CSV and a scope record using only the standard library. Its complete listing appears in M7 §7.37.5. Four additional boundary and invariance checks supplement the six existing four-profile checks.
 
 ---
 
@@ -14137,6 +14183,10 @@ The bias coefficients are unknown to the modeled estimator; their numerical valu
 
 No sample exclusions, imputations, joins, customer weights, or resampling occur. The analytical calculations use all four profiles with balanced counts within each source. Dependence across respondents or sources changes the information calculation and is outside these results.
 
+## Separate Mean-Calibration Example
+
+[CALIBRATION.md](CALIBRATION.md) specifies the independent paired samples and extra predictions used by `calibration_budget.py`. This calculation retains the existing four-profile parameters unchanged. `calibration_budget.csv` has one row per estimator and imposed correlation/selection scenario. `humans` counts inference outcomes, `pilot` counts independent slope-estimation pairs, and `predictions` counts additional prediction-only observations. `rho` is the population correlation, `human_shift` and `prediction_shift` are imposed mean shifts in rating points, `bias` is expected estimation error, `variance` and `mse` are in squared rating points, and `cost` is in normalized budget units. The scope JSON records the target and the absence of empirical replication or interval-coverage evaluation.
+
 ---
 
 ## Source: 03_Data_and_Code/Auxiliary_Data/AGENTS.md
@@ -14165,15 +14215,44 @@ Resolve inputs relative to the scripts. Preserve the four balanced profiles, uni
 
 Generate these files with `allocate_responses.py` and `bias_sensitivity.py` in the parent folder. Figure inputs are these saved tables. [Definitions](../DATA_DICTIONARY.md) and [verification](../VERIFICATION.md) state scope and commands.
 
+## Calibration Budget Results
+
+[calibration_budget.csv](calibration_budget.csv) contains 16 exact-moment comparisons under the invented population in [CALIBRATION.md](../CALIBRATION.md). [calibration_scope.json](calibration_scope.json) records the sampling setup and scope. All methods spend 300 units. Correlation changes the usefulness of correction, and the imposed human-sample shift raises the MSE of human-only and corrected estimates by 0.04. These outputs contain no observed or simulated respondent records.
+
 ---
 
 ## Source: 03_Data_and_Code/Auxiliary_Data/VERIFICATION.md
 
 # Verification of Auxiliary Data Examples
 
+## Human Calibration and Assumptions about Bias, December 7, 2026
+
+All three original analysis programs executed with Python 3.14.8. Ten checks passed: the six existing allocation and bias checks, plus four calibration checks covering the perfect-prediction boundary, invariance to a prediction mean shift, weak-prediction costs, and bias from selective human observations. The lecture-code check verified 164 matching, syntactically valid Python blocks. The source-arithmetic checks also passed.
+
+```bash
+python3 03_Data_and_Code/Auxiliary_Data/allocate_responses.py
+python3 03_Data_and_Code/Auxiliary_Data/bias_sensitivity.py
+python3 03_Data_and_Code/Auxiliary_Data/calibration_budget.py
+python3 -m unittest discover -s 03_Data_and_Code/Auxiliary_Data -p 'test_*.py' -v
+python3 scripts/check_lecture_code.py
+python3 01_Resources/31_Auxiliary_Data_and_Bias_Geometry/source_checks.py
+```
+
+The separate calibration example calculates exact unconditional bias, variance, and MSE for an invented Gaussian population. At a common cost of 300, human-only MSE is 0.003333. With correlation 0.1, unit correction has MSE 0.007207 and pilot-weighted correction has MSE 0.003844. With correlation 0.8, these values fall to 0.002379 and 0.001899. The pilot-weighted construction charges 20 pilot pairs and integrates over its estimated slope. A 0.2 human-sample mean shift adds squared bias of 0.04 to human-only and corrected estimators. The tables report squared rating points. No confidence-interval coverage or empirical savings were evaluated.
+
+The complete notes and standalone Marketing Dialectics notes compiled to 875 and 289 pages. The slide build and structural checks passed for fifteen 45-slide meetings with 170 minutes each. The ten unchanged session PDFs were retained, and the five updated decks were merged into the 675-page combined PDF. Every combined page matches the corresponding individual-deck text. The 37 existing artworks and 165 slide TikZ sources were preserved.
+
+Visual review covered complete-notes PDF pages 151–153, 207–209, 336–338, 505–512, and 624–626; standalone Dialectics PDF pages 38–40; and the changed slide in each of Sessions 4, 5, 9, 11, and 14. The slide pages are 30, 31, 29, 42, and 11 respectively. Original and updated slide renders were compared. The reviewed equations, tables, code, figures, and nearby page breaks fit their layouts without observed clipping. Build logs report no overfull boxes. Existing underfull-box and package warnings remain.
+
+The related-reading guide records the source sections inspected, including sources available only through their abstracts. The mathematical guarantees, evidence for bias restrictions, original teaching calculations, and philosophical applications are distinguished. No external model was called, no downloaded author code was executed, and no human dataset or published empirical result was replicated. The optional lab creates no new graded requirement. The manifest records the current inputs, programs, outputs, and documentation.
+
+## Initial Verification, November 23, 2026
+
+The following record describes the initial release and its document sizes at that date.
+
 Verified November 23, 2026 with Python 3.14.8. Both original analysis programs use the standard library and calculate analytic moments from invented parameters. No human responses were collected, no model service was called, and no author code or empirical study was reproduced.
 
-## Execution and Numerical Checks
+### Execution and Numerical Checks
 
 From the repository root:
 
@@ -14191,7 +14270,7 @@ At total coefficient MSE 0.01, primary-only sampling requires 300 responses. The
 
 A temporary relocated copy ran both programs from `/tmp` with an explicit output directory. All five output files matched the saved analytic tables and summaries byte for byte. The general lecture-example verification passed. All 83 full Python blocks in the notes match their corresponding scripts and parse successfully.
 
-## Figures and Documents
+### Figures and Documents
 
 The plotted coordinates were independently compared with `profile_means.csv`, `value_curve.csv`, and `bias_sensitivity.csv`. All twelve series match the tables, zero-value comparison, stated limit, or one-third threshold to absolute tolerance 0.00000001. The two contrast panels share the same rating scale. The zero-cost endpoint is marked as a limit, and the sample-size chart separates variance, omitted-bias MSE, squared bias, and the original target.
 
@@ -14230,6 +14309,22 @@ The paper's digital-twin example supplies a separate sensitivity question. Hold 
 Specify a future customer population and product decision. Identify which respondents and concepts would be reserved from prompt selection, bias-feature selection, and final evaluation. Explain how repeated ratings from a respondent affect the sampling unit. Include research setup and validation costs alongside per-response prices, and separate coefficient accuracy from a claim about purchases or customer welfare.
 
 An AI coding assistant can help implement a proposed change after the inputs, units, and expected result are specified. Check its calculations against a hand-worked contrast and the joint-regression checks. Describe any material assistance accurately, following the rules of an applicable assignment if this practice is later used within one.
+
+## Compare Human Calibration at a Fixed Budget
+
+Use the separate [calibration example](../../03_Data_and_Code/Auxiliary_Data/CALIBRATION.md) and run `calibration_budget.py`. Every method spends 300 normalized units. Compare human-only estimation, naive pooling, unit correction, and an independently estimated correction weight. State the target, independence assumptions, and cost of the pilot before reading the MSE table.
+
+1. Explain why a prediction shift of 0.5 cancels in the corrected estimators. Calculate why it remains in the pooled estimate.
+2. At correlation 0.1, identify why unbiased correction has higher MSE than human-only estimation. Separate the loss of inference observations from uncertainty about the pilot slope.
+3. At correlation 0.8, calculate the MSE reduction for each correction. Explain why this result supplies no universal saving from synthetic respondents.
+4. Examine the imposed 0.2 shift in the human sample's outcome mean. Explain why collecting more predictions leaves the target-population bias in place.
+5. Compare this mean-estimation setup with the four-profile coefficient model. Identify what each method needs to learn from humans and what each assumes about source errors.
+
+The program evaluates exact moments. For a separate interval exercise, derive a 95% interval for the fixed unit weight under known variances and independent normal samples. Explain why an estimated weight requires additional justification before assigning a coverage claim. A simulation extension should assess repeated-sample coverage explicitly and retain the distinction between a known population variance and an estimated standard error.
+
+## Defend the Use of the Result
+
+Suppose a retailer uses a corrected average purchase-intention score to justify reducing customer interviews. Reconstruct its argument, including the identifying restriction and the evidence for it. Develop the strongest objection from a customer whose circumstances the model omits. Identify what would support an accurate population estimate, what would support a claim about that customer's interests, and who has authority to approve the resulting action. Use [M9 §9.18.6](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md) and the [related reading guide](../../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md).
 
 ---
 
@@ -29323,6 +29418,114 @@ A strong response can favor automation when it completes an authorized request p
 ## Reading and Source Scope
 
 Use [M9 §§9.20.1–9.20.4](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9201-framing-acting-and-learning) and the [source guide](../../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md). The guide distinguishes the full MIT Sloan article from the briefing abstract. This conceptual exercise requires no uploads, live messages, account changes, or external model calls. A generated stakeholder response is a hypothetical argument to assess; it supplies no testimony from an actual customer.
+
+---
+
+## Source: 01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md
+
+# Human Calibration and Assumptions about Bias
+
+A manager deciding whether to replace customer interviews with generated responses needs to know which conclusions would change under plausible source errors. An allocation formula prices information under its stipulated model. Its usefulness for the research budget also depends on evidence for the restrictions that make the auxiliary source informative.
+
+## Restrictions That Determine the Gain
+
+The linear auxiliary-data model treats the response and bias feature dictionaries as known. Its guarantees allow arbitrary bias coefficients within that dictionary. Excluding a feature from the bias dictionary therefore supplies substantive identifying information. A significance screen supplies uncertain evidence about that exclusion. A coefficient omitted because its p-value exceeds a cutoff remains a plausible source of error (Jasin et al., 2026, Remark 1 and §6).
+
+The [source review](SOURCE_REVIEW.md#feature-selection-is-an-important-teaching-opportunity) gives an exact sensitivity implication of Table 1, Panel B. Keeping the five primary features fixed and allowing Republican-indicator bias makes the bias dictionary contain every primary feature. Theorem 2 then implies zero auxiliary value under the expanded unrestricted-bias criterion. The reported p-value of 0.034 exceeds the chosen 0.01 cutoff, but establishes no zero restriction. The course calculation preserves the primary estimand and changes the admissible errors. It does not refit the survey or estimate a revised savings percentage.
+
+The paper explicitly places feature selection and validation outside its formal allocation problem and reports qualitatively similar results under alternative selection procedures. Those qualifications matter. The critical issue is the empirical support for the restriction used in deployment. The theorem remains a valid conditional statement. Simulating from a selected model measures performance when that model generates the data; an independent human comparison can expose departures from its exclusions.
+
+## Correcting a Specified Estimate
+
+A second approach estimates prediction errors from paired human outcomes and predictions. For a population mean, the basic prediction-powered estimator adds an average human-minus-prediction residual to the prediction mean on an independent sample. The simple version requires a fixed predictor independent of inference observations and comparable sampling populations. With $n$ paired observations and $N$ independent predictions, its variance is $\operatorname{Var}(Y-F)/n+\operatorname{Var}(F)/N$. A large prediction sample leaves the uncertainty in the human residual correction in place (Angelopoulos et al., 2023).
+
+This approach replaces a known linear bias dictionary with evidence about residual errors and sampling conditions. The prediction source can be systematically shifted while still helping a specified estimate. It can also add variance when its predictions track human outcomes poorly. Power tuning adjusts the contribution of predictions, with an asymptotic efficiency guarantee under the relevant conditions (Angelopoulos et al., 2024). Finite-sample analysis of mean estimation identifies cases where estimating that adjustment performs worse than using human labels alone (Mani et al., 2026).
+
+The [original course calculation](../../03_Data_and_Code/Auxiliary_Data/CALIBRATION.md) prices an independent pilot explicitly. It uses exact moments for an invented normal population. Its pilot-weighted estimator is a separate teaching construction, not an implementation of PPI++. The observed-data samples and objectives also differ from the auxiliary-bias allocation model. A comparison should identify these differences before interpreting a ranking.
+
+## Human Evidence Has Competing Uses
+
+Human responses can train a model, estimate a correction, or evaluate performance on fresh cases. Assigning them all to training leaves no independent correction sample. Survey experiments find that allocating most of a limited human sample to rectification can outperform allocating it primarily to fine-tuning in their studied settings (Krsteski et al., 2026). The optimal division depends on prediction quality, sample size, outcome, and the inference procedure.
+
+Conjoint analysis offers a direct marketing application of correcting the discrepancy between human and generated responses (Wang et al., 2026). Its estimators, empirical samples, and reported savings should be assessed within that study's setup. Savings percentages across these papers do not share a common population, accuracy criterion, or accounting boundary.
+
+A representative human correction sample remains consequential. Reusing training observations for inference can understate uncertainty. Selection into the observed human sample can bias both corrected and human-only estimates. The practical synthesis connects these issues to survey sampling, missing-data methods, and data integration (Song et al., 2026). Calling the observed response a gold standard establishes an operational benchmark; the sampling frame and measurement instrument still determine which population quantity it measures.
+
+## Representation and Managerial Authority
+
+Correcting a population mean establishes a result about that quantity under the estimator's conditions. Generated individual answers, follow-up questions, and unmeasured outcomes require their own evaluation. This distinction is explicit in the survey-simulation discussion (Krsteski et al., 2026, §1).
+
+The course's dialectical application asks what authority a firm gives the corrected estimate. An accurate average purchase-intention score can inform product research. Replacing a customer's objection with a generated favorable answer raises a separate question about the person's reasons and authority over the decision. Students should defend the inference from observed records to the target quantity, then defend the inference from that quantity to the proposed action. M9 §9.18.6 develops the Scanlonian application. The cited statistical papers do not establish that philosophical conclusion.
+
+## Readings and Review Scope
+
+| Catalog ID | Source | Use and Scope |
+|---|---|---|
+| AB01 | [Jasin, Lin, and Zhang (2026), *Bias Geometry and the Value of Auxiliary Data*](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734298) | Main-text review and Table 1 sensitivity; see the existing detailed source review. |
+| AB02 | [Angelopoulos, Bates, Fannjiang, Jordan, and Zrnic (2023), *Prediction-Powered Inference*](https://arxiv.org/abs/2301.09633) | Mean correction, sampling conditions, and connections to earlier statistical methods; §§1.1–1.4. |
+| AB03 | [Angelopoulos, Duchi, and Zrnic (2024), *PPI++: Efficient Prediction-Powered Inference*](https://arxiv.org/abs/2311.01453) | Introduction, assumptions, and power-tuning formulation in the March 2024 version. |
+| AB04 | [Mani, Xu, Lipton, and Oberst (2026), *No Free Lunch: Non-Asymptotic Analysis of Prediction-Powered Inference*](https://proceedings.mlr.press/v306/mani26b.html) | Published abstract reviewed for the finite-sample qualification; no appendix or empirical replication. |
+| AB05 | [Wang, Zhang, and Zhang (2026), *Large Language Models for Market Research: A Data-Augmentation Approach*](https://doi.org/10.1287/mksc.2025.0009) | Publisher abstract reviewed for the conjoint application and correction strategy. |
+| AB06 | [Krsteski, Russo, Chang, West, and Gligorić (2026), *Valid Survey Simulations with Limited Human Data: The Roles of Prompting, Fine-Tuning, and Rectification*](https://aclanthology.org/2026.acl-long.498.pdf) | Published abstract and introduction, with the accessible preprint's introduction and method overview; no code execution. |
+| AB07 | [Song, Kluger, Parikh, and Gu (2026), *Demystifying Prediction-Powered Inference*](https://hdsr.mitpress.mit.edu/pub/dwrc1xcp/release/2) | Abstract and introduction reviewed for sampling assumptions, data reuse, and the reported illustrative failures. |
+
+IDs refer to the `auxiliary-bias` namespace in [catalog.json](catalog.json). Links establish access, not republication permission. The public materials contain original explanations and calculations. No additional third-party PDF or source code is redistributed.
+
+---
+
+## Source: 03_Data_and_Code/Auxiliary_Data/CALIBRATION.md
+
+# Human Calibration at a Fixed Research Budget
+
+A manager wants the population mean of a continuous product rating. The original four-profile example estimates three response coefficients under a specified bias dictionary. This separate example estimates one mean using paired human outcomes and model predictions. All inputs are invented, and all results are exact moments under an imposed normal model.
+
+## Population, Samples, and Costs
+
+Let $X$ and $\varepsilon$ be independent standard normal variables. A customer's rating is $Y=\mu+\rho X+\sqrt{1-\rho^2}\varepsilon$, and its fixed prediction is $F=\mu+b+X$. The target is $\mu=E[Y]$ in rating points. Both variances equal one, their correlation is $\rho$, and the prediction mean has shift $b=0.5$. The estimator does not know the true mean or shift. The normal rating is unbounded and represents a stylized continuous outcome.
+
+Three mutually independent samples supply an inference sample of $n$ paired observations, an optional pilot of $m$ paired observations, and $N$ additional predictions. Predictors are fixed independently of all three samples. A human response with its prediction costs one normalized unit. An additional prediction costs 0.01 units. The budget is 300. The comparison charges all pairs and predictions used, with zero setup cost imposed. Human-only estimation uses 300 outcomes. Naive pooling and unit correction use 290 human pairs and 1,000 additional predictions. Pilot weighting uses 20 pilot pairs, 270 inference pairs, and 1,000 additional predictions. This is a comparison of specified allocations, not an optimized budget split.
+
+## Estimators and Exact Error
+
+Human-only estimation averages human outcomes. Naive pooling averages the $n$ human outcomes and $N$ additional predictions as if they measured the same quantity. Its bias is $Nb/(n+N)$ and variance is $1/(n+N)$.
+
+For a correction weight $a$ fixed independently of the inference samples, define
+
+$$
+\widehat\mu(a)=\overline Y_n+a(\overline F_N-\overline F_n).
+$$
+
+The two prediction means have the same expectation, so the prediction shift cancels. Unit correction uses $a=1$. Its variance is $2(1-\rho)/n+1/N$. The optimal weight if the population correlation were known would be $a^*=k\rho$, where $k=N/(n+N)$.
+
+The pilot-weighted construction estimates the regression slope of $Y$ on $F$, with an intercept, using the independent $m$ pairs. It sets $\widehat a=k\widehat\rho$. There is no clipping or predictor training. Under the stipulated normal model, the slope is unbiased and has variance $(1-\rho^2)/(m-3)$ for $m>3$. Independence gives the exact unconditional estimator variance
+
+$$
+\operatorname{Var}(\widehat\mu(\widehat a))=
+\frac{1-2\rho E[\widehat a]+E[\widehat a^2]}{n}
++\frac{E[\widehat a^2]}{N},\qquad
+E[\widehat a^2]=k^2\rho^2+\frac{k^2(1-\rho^2)}{m-3}.
+$$
+
+The second term in the weight's second moment measures pilot-estimation uncertainty. Pricing the pilot also reduces the inference sample. These are distinct costs of learning the correction weight. The construction illustrates the finite-sample issue discussed by [Mani et al. (2026)](https://proceedings.mlr.press/v306/mani26b.html); it does not reproduce their estimator or theorem.
+
+## Results
+
+| Estimator | MSE at Correlation 0.1 | MSE at Correlation 0.8 | Cost |
+|---|---:|---:|---:|
+| Human Only | 0.003333 | 0.003333 | 300 |
+| Naive Pool | 0.151007 | 0.151007 | 300 |
+| Unit Correction | 0.007207 | 0.002379 | 300 |
+| Pilot-Weighted Correction | 0.003844 | 0.001899 | 300 |
+
+MSE is in squared rating points. At low correlation, correcting the mean removes prediction bias but both correction procedures have higher MSE than the human-only comparison. At high correlation, prediction errors are sufficiently stable for correction to improve accuracy. The gain depends on the residual variance and the cost of estimating the weight.
+
+A separate sensitivity shifts the mean of human outcomes in both paired samples by 0.2 while preserving the prediction distribution. This is an imposed selective-observation model, not an estimated response mechanism. Human-only and both corrected estimates then have bias 0.2 for the original population mean. Their MSE increases by 0.04. Correction from an unrepresentative human sample can retain the sample's error.
+
+## Reproduction and Interpretation
+
+Run `python3 03_Data_and_Code/Auxiliary_Data/calibration_budget.py` from the repository root. The standard-library script writes `results/calibration_budget.csv` and `results/calibration_scope.json`, resolving outputs relative to its own path. It needs no input dataset, random seed, model account, or downloaded code. The module notes reproduce the full program in M7 §7.37.5. Four additional boundary and invariance checks are in `test_calibration.py`.
+
+These calculations evaluate exact bias, variance, and MSE. They do not compute confidence-interval coverage, train a predictor, or reproduce empirical savings. Conditional normal intervals for a fixed weight and inference with an estimated weight require different treatments. A product-launch decision would additionally require an explicit link between the rating target and the consequences of launching.
 
 ---
 
