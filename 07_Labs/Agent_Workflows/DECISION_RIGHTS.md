@@ -50,6 +50,17 @@ Identify a consequence that remains after a transaction is reversed, such as dis
 
 A strong response can favor automation when it completes an authorized request promptly and reliably. It can reject the proposed active-account objective when that objective counts obstructed cancellations as success. Defend the conclusion through a general principle and the strongest individual reasons against its alternatives (Scanlon, 1998, ch. 5). Distinguish this course application from the AI Decision Matrix's managerial classification.
 
+## Architecture, Evidence, and Justification
+
+Use these questions within the existing group response and challenge phases of the extended comparison. Consider a proposed decomposition into a planner with read access, an executor with account-specific permissions, and a monitor that checks completion. All three use the same model and receive a summary that omits the first customer's refusal of retention contact. This is an additional hypothetical case variation.
+
+1. Identify an action the permissions prevent and an error all three components could share. State what access to the original request and resulting account state would let a reviewer check.
+2. Distinguish three claims: the architecture can be built; its controls work under the intended conditions; its objective and delegation are justified. Give the evidence or reason needed for each.
+3. Assess the principle allowing the firm's active-account objective to override a valid cancellation request. Give the strongest individual objection, then defend a feasible form of automation that could complete the request promptly.
+4. Change one premise that would revise the recommendation. Explain whether it changes technical reliability, authority, or the justification of the objective. Identify any burden that a later correction would leave unresolved.
+
+The [critical reading](../../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md) distinguishes architectural modularity from independent evidence and concentrated ownership. A strong answer can defend the source's engineering proposals while challenging its optimistic inferences. No answer requires accepting a particular conclusion about AI's long-term development.
+
 ## Reading and Source Scope
 
 Use [M9 §§9.20.1–9.20.4](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#9201-framing-acting-and-learning) and the [source guide](../../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md). The guide distinguishes the full MIT Sloan article from the briefing abstract. This conceptual exercise requires no uploads, live messages, account changes, or external model calls. A generated stakeholder response is a hypothetical argument to assess; it supplies no testimony from an actual customer.

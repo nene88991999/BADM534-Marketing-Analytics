@@ -19,3 +19,9 @@ The paper's figures include a seven-layer taxonomy and a five-stage evaluation c
 The [decision-rights guide](DECISION_RIGHTS.md) connects a managerial framework for framing, acting, and learning with the authority needed to draft, send, and execute a retention offer. It identifies the published source scope and distinguishes the reported company time saving from an identified productivity effect. M1 §1.25.1, M8 §8.30.2, and M9 §§9.20.1–9.20.4 develop the course application.
 
 Use the [campaign worksheet](../../07_Labs/Agent_Workflows/DECISION_RIGHTS.md) for a six-minute introduction in Session 1 or a 25-minute alternative midpoint case in Session 14. Students assess customer authorization, the supervisor's ability to intervene, persistent consequences, and the strongest defense of feasible automation. AW03 and AW04 are linked readings in this folder's catalog; the existing manifest describes the downloaded survey only.
+
+## Intelligence, Control, and Objectives
+
+The [critical reading](INTELLIGENCE_AS_A_RESOURCE.md) examines intelligence as an engineering resource (Krier, 2026). It separates architectural possibility, evidence of effective control, and reasons justifying the objective. The source's qualifications about concentrated ownership and complementary model alignment constrain its optimistic claims. Related studies supply a task-specific example of adversarial control evaluation and evidence about repeated individual outcomes under component sharing; their inspection is limited to official abstracts. Catalog entries AW05–AW07 record these scopes.
+
+M1 §1.25.1, M8 §8.30.3, and M9 §9.20.5 connect this argument to the cancellation case. The [worksheet extension](../../07_Labs/Agent_Workflows/DECISION_RIGHTS.md#architecture-evidence-and-justification) uses the existing 25-minute allocation. The guide describes the source figure in text; no source PDF or artwork is redistributed.

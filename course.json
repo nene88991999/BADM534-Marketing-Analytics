@@ -601,7 +601,8 @@
     "01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md",
     "07_Labs/Agent_Workflows/DECISION_RIGHTS.md",
     "01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md",
-    "03_Data_and_Code/Auxiliary_Data/CALIBRATION.md"
+    "03_Data_and_Code/Auxiliary_Data/CALIBRATION.md",
+    "01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -650,12 +651,12 @@
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-12-07-bias-restrictions-and-human-calibration",
+    "revision": "2026-12-07-intelligence-system-control-and-objectives",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 875,
+    "pages": 877,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -1017,13 +1018,13 @@
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 289,
+    "pages": 290,
     "figures_count": 45,
     "updated_on": "2026-12-07",
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
-    "revision": "2026-12-07-ai-decision-rights-and-customer-authorization"
+    "revision": "2026-12-07-intelligence-system-control-and-objectives"
   },
   "ai_experimentation_pricing": {
     "resources": "01_Resources/16_AI_Experimentation_and_Pricing/README.md",
@@ -1567,7 +1568,7 @@
     "four_cell_experiment_executed": false,
     "scope": "Observed mHealth logging reference for 358 prior-period users, invented checker cases, hypothetical costs, and an optional controlled model-comparison protocol.",
     "updated_on": "2026-12-07",
-    "reading_entries": 4,
+    "reading_entries": 7,
     "decision_rights_guide": "01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md",
     "decision_rights_exercise": "07_Labs/Agent_Workflows/DECISION_RIGHTS.md",
     "decision_rights_sections": [
@@ -1576,7 +1577,14 @@
       "M9 §§9.20.1–9.20.4"
     ],
     "decision_rights_source_scope": "Full MIT Sloan article and official MIT CISR abstract/bibliographic record; briefing PDF unavailable.",
-    "decision_rights_figure": "05_Slides/figures/ai_decision_rights_matrix.tex"
+    "decision_rights_figure": "05_Slides/figures/ai_decision_rights_matrix.tex",
+    "intelligence_as_resource_guide": "01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md",
+    "intelligence_as_resource_sections": [
+      "M1 §1.25.1",
+      "M8 §8.30.3",
+      "M9 §9.20.5"
+    ],
+    "intelligence_as_resource_scope": "Krier main argument pp. 1–24 and selected references; related control and monoculture studies inspected through official abstracts only. Original critical application; no live system evaluation."
   },
   "representation_alignment": {
     "resources": "01_Resources/36_Representation_Alignment/README.md",

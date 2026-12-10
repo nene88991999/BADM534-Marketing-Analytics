@@ -610,7 +610,8 @@ Generated from course.json and the source files identified below. This file cont
     "01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md",
     "07_Labs/Agent_Workflows/DECISION_RIGHTS.md",
     "01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md",
-    "03_Data_and_Code/Auxiliary_Data/CALIBRATION.md"
+    "03_Data_and_Code/Auxiliary_Data/CALIBRATION.md",
+    "01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -659,12 +660,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-12-07-bias-restrictions-and-human-calibration",
+    "revision": "2026-12-07-intelligence-system-control-and-objectives",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 875,
+    "pages": 877,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -1026,13 +1027,13 @@ Generated from course.json and the source files identified below. This file cont
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 289,
+    "pages": 290,
     "figures_count": 45,
     "updated_on": "2026-12-07",
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
-    "revision": "2026-12-07-ai-decision-rights-and-customer-authorization"
+    "revision": "2026-12-07-intelligence-system-control-and-objectives"
   },
   "ai_experimentation_pricing": {
     "resources": "01_Resources/16_AI_Experimentation_and_Pricing/README.md",
@@ -1576,7 +1577,7 @@ Generated from course.json and the source files identified below. This file cont
     "four_cell_experiment_executed": false,
     "scope": "Observed mHealth logging reference for 358 prior-period users, invented checker cases, hypothetical costs, and an optional controlled model-comparison protocol.",
     "updated_on": "2026-12-07",
-    "reading_entries": 4,
+    "reading_entries": 7,
     "decision_rights_guide": "01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md",
     "decision_rights_exercise": "07_Labs/Agent_Workflows/DECISION_RIGHTS.md",
     "decision_rights_sections": [
@@ -1585,7 +1586,14 @@ Generated from course.json and the source files identified below. This file cont
       "M9 \u00a7\u00a79.20.1\u20139.20.4"
     ],
     "decision_rights_source_scope": "Full MIT Sloan article and official MIT CISR abstract/bibliographic record; briefing PDF unavailable.",
-    "decision_rights_figure": "05_Slides/figures/ai_decision_rights_matrix.tex"
+    "decision_rights_figure": "05_Slides/figures/ai_decision_rights_matrix.tex",
+    "intelligence_as_resource_guide": "01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md",
+    "intelligence_as_resource_sections": [
+      "M1 \u00a71.25.1",
+      "M8 \u00a78.30.3",
+      "M9 \u00a79.20.5"
+    ],
+    "intelligence_as_resource_scope": "Krier main argument pp. 1\u201324 and selected references; related control and monoculture studies inspected through official abstracts only. Original critical application; no live system evaluation."
   },
   "representation_alignment": {
     "resources": "01_Resources/36_Representation_Alignment/README.md",
@@ -3061,6 +3069,10 @@ Sessions 1–2 use the [eight-minute evidence comparison](07_Labs/Philosophical_
 
 [Decision Rights, Customer Authorization, and AI](01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md) connects M1 §1.25.1, M8 §8.30.2, and M9 §§9.20.1–9.20.4 with Sessions 1 and 14. The [retention-campaign worksheet](07_Labs/Agent_Workflows/DECISION_RIGHTS.md) allocates authority across selection, drafting, recommendation, contact, and account changes. Students compare feasible automation with manual processing and assess the strongest individual objections. The six-minute introduction and 25-minute alternative use existing meeting allocations.
 
+## Intelligence, Control, and Objectives
+
+[Intelligence, System Control, and Justified Objectives](01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md) connects M1 §1.25.1, M8 §8.30.3, and M9 §9.20.5. Sessions 1 and 14 distinguish architectural possibility, evidence of effective control, and reasons justifying an objective. The campaign discussion examines shared information, concentrated authority, and a customer’s reason for an unobstructed cancellation.
+
 ---
 
 ## Source: LLM_GUIDE.md
@@ -3681,6 +3693,10 @@ M1 §1.25.1 introduces authority across an AI workflow. M8 §8.30.2 connects rev
 ## Bias Restrictions and Human Calibration
 
 M3 §3.16, M4 §4.24, M6 §6.28, and M7 §7.37 distinguish conditional guarantees from evidence supporting the bias model. M7 §§7.37.4–7.37.5 contain an exact fixed-budget calibration comparison and complete Python. M9 §9.18.6 examines the authority to use corrected estimates to represent customers. The [source guide](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md) and [optional lab](../07_Labs/Auxiliary_Data/README.md) connect the statistical and dialectical questions.
+
+## Intelligence, Control, and Objectives
+
+The [critical resource reading](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md) connects M1 §1.25.1, M8 §8.30.3, and M9 §9.20.5. It separates architectural possibility, evidence of control, and justified objectives, preserving source qualifications about concentrated ownership and the scope of related empirical evidence.
 
 ---
 
@@ -4540,6 +4556,10 @@ M1 §1.25.1, M8 §8.30.2, and M9 §§9.20.1–9.20.4 distinguish task performanc
 
 Sessions 4, 5, 9, 11, and 14 connect empirical support for bias restrictions with finite research budgets and customer authority. The [reading guide](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md) records source scope. M7 §7.37 and the [calibration calculation](../03_Data_and_Code/Auxiliary_Data/CALIBRATION.md) provide the complete derivation and runnable Python.
 
+## Intelligence, Control, and Objectives
+
+Session 1, slide 34, and Session 14, slide 12, separate architectural possibility, evidence of control, and justified objectives. The [critical resource reading](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md) and M8 §8.30.3 and M9 §9.20.5 develop the comparison. Shared components can retain common errors and concentrated authority. The worksheet extension remains within the existing discussion time.
+
 ---
 
 ## Source: 05_Slides/AGENTS.md
@@ -5239,6 +5259,10 @@ Sessions 1, 2, 7, 9, 10, and 14 carry the arguments into projected content and p
 
 The [causal description guide](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md) supplies seven primary readings with recorded inspection scopes. M2 §2.1.1 applies treatment abstraction; M6 §§6.58.2–6.58.3 establishes exact intervention equivalence and different harmed shares; M7 §7.52 evaluates causal benchmark validity; M9 §9.91 examines reasons for action. [Complete code and output tables](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md#all-hard-interventions-and-individual-harm) support the [25-minute practice](../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md). Description length is distinct from statistical power, and statistical non-identification establishes no metaphysical nonexistence.
 
+## Intelligence, Control, and Objectives
+
+[Intelligence, System Control, and Justified Objectives](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md) adds a conceptual source and two related abstract-level readings (catalog AW05–AW07). M1 §1.25.1, M8 §8.30.3, and M9 §9.20.5 examine a hypothetical cancellation service, control boundaries, shared failures, and justified objectives. No live-system performance or new numerical finding is reported.
+
 ---
 
 ## Source: 03_Data_and_Code/mHealth/recurring_examples/results/VISUALIZATION.md
@@ -5799,6 +5823,10 @@ M1 §1.25.1, M8 §8.30.2, and M9 §§9.20.1–9.20.4 distinguish task performanc
 ## Bias Restrictions and Human Calibration
 
 Sessions 4 and 5 examine the empirical support for excluding source bias from product comparisons. Session 9 distinguishes conditional fixed-design efficiency from the finite cost of estimating a correction. Session 11 connects synthetic-response evaluation to representative human calibration, and Session 14 examines the authority to represent customers. M7 §§7.37.4–7.37.5 supply the fixed-budget calculation; M9 §9.18.6 develops the dialectical argument. The [source guide](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md) and [optional practice](../07_Labs/Auxiliary_Data/README.md) support these comparisons within the existing meetings.
+
+## Intelligence, Control, and Objectives
+
+Session 1, slide 34, and Session 14, slide 12, separate architectural possibility, evidence of control, and justified objectives. The [critical resource reading](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md) and M8 §8.30.3 and M9 §9.20.5 develop the comparison. Shared components can retain common errors and concentrated authority. The worksheet extension remains within the existing discussion time.
 
 ---
 
@@ -7782,6 +7810,18 @@ Evidence for one permission scope need not support another. An agent that drafts
 \noindent Consider a hypothetical retailer choosing among manual approval for every action, bounded automation, and broad delegation under an active-account objective. One customer has requested cancellation and declined retention contact. Another has requested renewal options. Separate the permission to use approved records for a draft from permission to send an offer or change either account. For each action, state the instruction it implements and the evidence that would require intervention.
 
 The strongest defense of automation is that it can implement an authorized request consistently and promptly while reducing burdensome review. That defense depends on the particular request and controls. A delay caused by unnecessary human approval belongs in the comparison alongside the consequences of a mistaken automated action. The [campaign worksheet](../../07_Labs/Agent_Workflows/DECISION_RIGHTS.md) asks for an allocation across selection, message generation, offer recommendation, contact, and account changes. The resulting recommendation must explain whose purposes it serves, how objections reach someone able to respond, and what would change the judgment.
+
+### 9.20.5 Human Control and Justified Objectives
+
+\noindent A retailer can retain control of an automated cancellation service and direct it to obstruct a customer's exit. The operator chooses the objective, configures the permissions, and can stop execution. Those powers establish a location of control. The reasons for exercising them over the customer remain to be justified. The resource interpretation of intelligence helps distinguish model capability from the surrounding architecture, but high-level human direction acquires no moral authority merely through its position above the automated process (Krier, 2026, pp. 5 and 21, [source guide](../../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md)).
+
+Three arguments therefore require separate support. An implementation can establish that actions can be bounded. Evaluation can establish performance under specified conditions. A justification must address the reasons of people affected by the chosen objective and delegation. An ordinary bounded objective can produce serious burdens through accurate execution. A diagnosis of that harm need not attribute hostile intentions or an independent desire for power to the model.
+
+The principle permitting a mandatory retention procedure must answer the customer's reason against continued charges and unwanted obstacles. Compare it with a feasible rule that completes an authorized cancellation promptly while leaving the customer free to decline a retention offer. The firm's revenue interest and the costs of implementation enter that comparison, alongside the customer's burden. Contractualist assessment addresses the strongest individual reasons against each principle (Scanlon, 1998, ch. 5). Unnecessary manual delay also requires a defense. This reasoning can support bounded automation while rejecting the objective that rewards frustrated requests.
+
+Dividing the service among several agents leaves ownership, common information, and authority over objectives to be examined. The resource paper explicitly permits architectural modularity alongside concentrated ownership and treats the extension from software organization to market organization as an empirical question (Krier, 2026, pp. 13–14). Several modules owned and rewarded by the same firm provide no automatic institutional counterweight. A customer needs an effective route to correction and a reviewer who can act on the objection. Later engineering improvements can leave earlier disclosures, charges, and lost time unresolved.
+
+The resource metaphor makes design choices visible while potentially centering the purchaser's purposes. Identify whose work supplies the service, whose records it uses, and whose objections can change its objective. The [extended campaign discussion](../../07_Labs/Agent_Workflows/DECISION_RIGHTS.md#architecture-evidence-and-justification) tests these premises against the strongest defense of authorized automation. The collection of technical components supplies an architecture; the relationships that make it reliable and the reasons that make its use permissible require their own arguments.
 
 ## 9.21 Model Agreement and Independent Reasons
 
@@ -15046,6 +15086,12 @@ The [decision-rights guide](DECISION_RIGHTS.md) connects a managerial framework 
 
 Use the [campaign worksheet](../../07_Labs/Agent_Workflows/DECISION_RIGHTS.md) for a six-minute introduction in Session 1 or a 25-minute alternative midpoint case in Session 14. Students assess customer authorization, the supervisor's ability to intervene, persistent consequences, and the strongest defense of feasible automation. AW03 and AW04 are linked readings in this folder's catalog; the existing manifest describes the downloaded survey only.
 
+## Intelligence, Control, and Objectives
+
+The [critical reading](INTELLIGENCE_AS_A_RESOURCE.md) examines intelligence as an engineering resource (Krier, 2026). It separates architectural possibility, evidence of effective control, and reasons justifying the objective. The source's qualifications about concentrated ownership and complementary model alignment constrain its optimistic claims. Related studies supply a task-specific example of adversarial control evaluation and evidence about repeated individual outcomes under component sharing; their inspection is limited to official abstracts. Catalog entries AW05–AW07 record these scopes.
+
+M1 §1.25.1, M8 §8.30.3, and M9 §9.20.5 connect this argument to the cancellation case. The [worksheet extension](../../07_Labs/Agent_Workflows/DECISION_RIGHTS.md#architecture-evidence-and-justification) uses the existing 25-minute allocation. The guide describes the source figure in text; no source PDF or artwork is redistributed.
+
 ---
 
 ## Source: 01_Resources/35_Agent_Workflow_Evaluation/SOURCE_REVIEW.md
@@ -15403,6 +15449,10 @@ For optional live practice, use the [three-workflow protocol](../../03_Data_and_
 ## Allocate Decision Rights
 
 [Who May Act in a Retention Campaign?](DECISION_RIGHTS.md) separates drafting, recommendation, customer contact, and account changes. Use the six-minute introductory version in Session 1 or the 25-minute alternative in Session 14. The hypothetical case compares automation with manual review and asks who defines the objective, authorizes each action, and can stop execution. No customer data or external model call is required.
+
+## Intelligence, Control, and Objectives
+
+The [architecture, evidence, and justification questions](DECISION_RIGHTS.md#architecture-evidence-and-justification) extend the existing group response and challenge phases. A hypothetical shared-model system omits a customer objection from every agent’s input, allowing students to assess technical independence and the objective’s justification separately.
 
 ---
 
@@ -29359,6 +29409,10 @@ Use the [retention-campaign worksheet](../../07_Labs/Agent_Workflows/DECISION_RI
 
 Sources checked December 7, 2026. The briefing PDF could not be retrieved. Its detailed methods, matrix figure, and interview sample were not independently inspected. The article's executive count should therefore remain attributed to the article rather than be treated as a verified primary sample description. No source document or image is republished. The course supplies original prose, an editable conceptual diagram, and a hypothetical classroom case. No company records or AI service were used to produce the exercise. The [catalog](catalog.json) preserves source-specific access and rights information.
 
+## Architecture and Justified Objectives
+
+The [critical resource reading](INTELLIGENCE_AS_A_RESOURCE.md) examines whether a bounded architecture supplies effective control and whether human direction supplies a justified objective. M8 §8.30.3 and M9 §9.20.5 develop these separate arguments through the cancellation case. The source explicitly allows modular systems alongside concentrated ownership.
+
 ---
 
 ## Source: 07_Labs/Agent_Workflows/DECISION_RIGHTS.md
@@ -29414,6 +29468,17 @@ Compare a customer's reasons against unwanted contact or a delayed cancellation 
 Identify a consequence that remains after a transaction is reversed, such as disclosed information or time already lost. Explain how repeated individually small burdens could affect the same person. Avoid treating a lower average monetary cost as a complete answer to an objection about authority or treatment.
 
 A strong response can favor automation when it completes an authorized request promptly and reliably. It can reject the proposed active-account objective when that objective counts obstructed cancellations as success. Defend the conclusion through a general principle and the strongest individual reasons against its alternatives (Scanlon, 1998, ch. 5). Distinguish this course application from the AI Decision Matrix's managerial classification.
+
+## Architecture, Evidence, and Justification
+
+Use these questions within the existing group response and challenge phases of the extended comparison. Consider a proposed decomposition into a planner with read access, an executor with account-specific permissions, and a monitor that checks completion. All three use the same model and receive a summary that omits the first customer's refusal of retention contact. This is an additional hypothetical case variation.
+
+1. Identify an action the permissions prevent and an error all three components could share. State what access to the original request and resulting account state would let a reviewer check.
+2. Distinguish three claims: the architecture can be built; its controls work under the intended conditions; its objective and delegation are justified. Give the evidence or reason needed for each.
+3. Assess the principle allowing the firm's active-account objective to override a valid cancellation request. Give the strongest individual objection, then defend a feasible form of automation that could complete the request promptly.
+4. Change one premise that would revise the recommendation. Explain whether it changes technical reliability, authority, or the justification of the objective. Identify any burden that a later correction would leave unresolved.
+
+The [critical reading](../../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md) distinguishes architectural modularity from independent evidence and concentrated ownership. A strong answer can defend the source's engineering proposals while challenging its optimistic inferences. No answer requires accepting a particular conclusion about AI's long-term development.
 
 ## Reading and Source Scope
 
@@ -29526,6 +29591,64 @@ A separate sensitivity shifts the mean of human outcomes in both paired samples 
 Run `python3 03_Data_and_Code/Auxiliary_Data/calibration_budget.py` from the repository root. The standard-library script writes `results/calibration_budget.csv` and `results/calibration_scope.json`, resolving outputs relative to its own path. It needs no input dataset, random seed, model account, or downloaded code. The module notes reproduce the full program in M7 §7.37.5. Four additional boundary and invariance checks are in `test_calibration.py`.
 
 These calculations evaluate exact bias, variance, and MSE. They do not compute confidence-interval coverage, train a predictor, or reproduce empirical savings. Conditional normal intervals for a fixed weight and inference with an estimated weight require different treatments. A product-launch decision would additionally require an explicit link between the rating target and the consequences of launching.
+
+---
+
+## Source: 01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md
+
+# Intelligence, System Control, and Justified Objectives
+
+A retailer deciding whether to automate cancellation needs to specify what the system may read, recommend, and change. The relevant outcome includes whether the customer's authorized request is completed, the burden of review, and the consequences of mistakes. A capable language model is one component of that service. Its tools, permissions, stored information, monitors, and governing institution determine what the deployed system can do.
+
+## Source and Argument
+
+The resource interpretation of intelligence treats AI capability as something organized through bounded services and institutions (Krier, 2026, [paper](https://github.com/sebkrier/intelligence-as-a-resource/blob/f2bb802c0ce4c3a813e6f4645cc96c1b99c7986f/Krier_2026_Intelligence_as_a_Resource.pdf)). The December 4 version develops a conceptual argument and synthesis of other work. It supplies no new controlled evaluation establishing the reliability of its proposed architectures. The main argument occupies pp. 1–24; references occupy pp. 25–33. Figure 1, p. 5, places the base model inside post-training, software scaffolds, multi-agent protocols, and human institutional governance. Its layers identify possible locations for intervention; the diagram contains no estimated control effectiveness.
+
+The useful managerial consequence is to evaluate the complete service under specified permissions. A model that drafts an accurate message has demonstrated a different capability from a service that changes the correct account at the authorized time. Decomposition can make responsibilities and permissions inspectable. The resulting claim about safety still depends on how the components interact and whether the boundaries are enforced.
+
+## Three Claims Requiring Different Support
+
+| Claim | Supporting Evidence or Argument | Cancellation Application |
+| --- | --- | --- |
+| A bounded architecture can be constructed. | A specified implementation, authority boundaries, and functioning controls. | Drafting can use read access while account changes require a separate executor. |
+| Its controls work in the intended setting. | Evaluation under relevant inputs, interference, shared failures, workload, and recovery conditions. | Check refused contact, stale account state, duplicate requests, and whether stopping execution prevents the change. |
+| Its objective and delegation are justified. | Reasons addressed to affected persons, compared with feasible alternatives. | Explain why any delay or retention condition may be imposed on a customer who requested cancellation. |
+
+Implementation establishes an available arrangement. Reliable performance requires evidence about that arrangement. Justification also requires a defensible objective and allocation of authority. Success at one question supplies only part of the argument for deployment.
+
+## Architectural Possibility and Reliable Control
+
+The claim that modular architecture prevents strong power-seeking behavior is stronger than the accompanying architectural description establishes (Krier, 2026, p. 16). Keeping tasks bounded can constrain available actions when boundaries are enforced. Reliability also depends on permission configuration, communication between components, the information available to monitors, and incentives to maintain the restrictions. The paper itself acknowledges rushed deployment and insufficient checks as sources of failure (p. 21). Treat its prescriptions as designs to evaluate under stated conditions; their existence supplies no estimated probability of retaining control at greater scale.
+
+External control is already an empirical research question. A coding study evaluates protocols using an untrusted GPT-4 model, a trusted GPT-3.5 model, and limited trusted labor under deliberate attempts at subversion (Greenblatt et al., 2024, [official abstract](https://proceedings.mlr.press/v235/greenblatt24a.html)). This is evidence that control mechanisms can be subjected to adversarial comparison in a specified setting. Generalization to customer accounts requires an evaluation of the permissions, harms, and failure mechanisms in that setting. Taking dangerous behavior seriously is compatible with investigating architectural safeguards. The resource paper also explicitly treats system control and model alignment as complementary (p. 22).
+
+## Modularity and Concentrated Authority
+
+Several agents can share an owner, incentive, dataset, or model. Dividing a service among them therefore leaves the independence of their judgments and the distribution of authority unresolved. A reviewer whose input omits the same customer objection as the executor may reproduce the executor's error. More review messages can leave the relevant evidence unchanged.
+
+Component sharing also raises a distributional question: whether the same people repeatedly receive adverse outcomes across deployments. Fairness-benchmark experiments report more outcome homogenization with increased data sharing; results for shared foundation models depend on adaptation methods (Bommasani et al., 2022, [official abstract](https://proceedings.neurips.cc/paper_files/paper/2022/hash/17a234c91f746d9625a75cf8a8731ee2-Abstract.html)). This motivates checking dependence and repeated individual burdens. It does not establish that every shared model produces the same failures.
+
+The distinction between architectural modularity and concentrated power is acknowledged in the resource paper (Krier, 2026, p. 9 n. 3 and pp. 13–14). That concession limits the inference from software design to competitive or accountable institutions. Ownership, switching costs, access to infrastructure, and authority over objectives require their own economic analysis. The claim on p. 13 that rejecting the normative prescription would effectively deny human steering also goes too far: someone can favor deliberate institutional control while rejecting a particular decomposition or market prescription.
+
+## Human Direction and Reasons Owed to Customers
+
+High-level human guidance is described as a possible “extrinsic ground truth of value” for automated systems (Krier, 2026, p. 21). It can specify what an operator wants. Its authority over other people requires further justification. A retailer can retain complete technical control while deliberately making cancellation difficult. Better alignment with that objective can increase the customer's burden.
+
+The contractualist question concerns the principle permitting that practice and the strongest individual reasons for rejecting it (Scanlon, 1998, ch. 5; course application in M9 §9.20.5). A customer has a reason against being charged while an unwanted retention procedure delays a valid cancellation. The firm's interest in retained revenue requires comparison with that reason and with feasible alternatives. Prompt bounded automation can be defensible when it completes authorized requests and avoids unnecessary manual delay. Human involvement, commercial success, and accurate execution each leave this comparison to be made.
+
+Iterative improvement also needs a justified allocation of its costs. A later correction can leave disclosed information, lost time, or financial hardship unresolved. The availability of another engineering attempt does not establish permission to impose the consequences of the first. Specify testing conditions, intervention authority, and remedies before exposing customers to the process.
+
+## Metaphors and Explanatory Commitments
+
+Treating intelligence as a resource draws attention to design choices and institutional arrangements. It can also privilege the purchaser's perspective if the account leaves workers, data contributors, customers, and affected nonusers outside the objective. Calling a system a resource settles neither whose purposes deserve pursuit nor the metaphysics of intelligence. An account of a model's useful function needs to remain distinguishable from a claim about everything that the model is.
+
+The connection to the unity discussion in M9 §9.60.4 concerns the explanatory work assigned to a collection of components. Listing a model, monitor, permissions, and governing institution leaves their actual relationships to be demonstrated. This is an analogy about explanation and composition. Betti's metaphysical argument supplies no theorem about the reliability of multi-agent systems, and engineering failures establish no conclusion about the existence of compositional facts.
+
+## Course Application and Inspection Scope
+
+M1 §1.25.1 introduces the deployed workflow. M8 §8.30.3 develops controls and evaluation. M9 §9.20.5 examines objectives, authority, and individual burdens. The [campaign worksheet](../../07_Labs/Agent_Workflows/DECISION_RIGHTS.md#architecture-evidence-and-justification) adds these questions to the existing discussion without adding meeting time or assessment requirements.
+
+The main argument on pp. 1–24 and selected bibliography entries were inspected, together with the rendered architecture figure and p. 21. Specific incident accounts and claims about recent products were not independently verified and are not used as established course evidence. The two related studies above were inspected through their official abstracts and bibliographic records; their full methods and quantitative results were not independently reviewed or reproduced. The critical inferences and cancellation applications are original course analysis. Source records AW05–AW07 in [catalog.json](catalog.json) preserve version, inspection scope, and rights. The source PDF is linked only; no redistribution license was identified in its repository.
 
 ---
 

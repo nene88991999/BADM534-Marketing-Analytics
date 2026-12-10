@@ -115,3 +115,7 @@ M1 §1.25.1, M8 §8.30.2, and M9 §§9.20.1–9.20.4 distinguish task performanc
 ## Human Calibration and Customer Representation
 
 Sessions 4, 5, 9, 11, and 14 connect empirical support for bias restrictions with finite research budgets and customer authority. The [reading guide](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md) records source scope. M7 §7.37 and the [calibration calculation](../03_Data_and_Code/Auxiliary_Data/CALIBRATION.md) provide the complete derivation and runnable Python.
+
+## Intelligence, Control, and Objectives
+
+Session 1, slide 34, and Session 14, slide 12, separate architectural possibility, evidence of control, and justified objectives. The [critical resource reading](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md) and M8 §8.30.3 and M9 §9.20.5 develop the comparison. Shared components can retain common errors and concentrated authority. The worksheet extension remains within the existing discussion time.

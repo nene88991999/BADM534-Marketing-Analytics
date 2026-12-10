@@ -2428,6 +2428,17 @@ campaign discussion} compares those permissions with the customer's
 instructions. M9 §§9.20.1--9.20.4 develops the reasons for delegating an
 action and the objections that could defeat that justification.
 
+The deployed workflow includes the model, tools, memory, permissions,
+monitors, and governing institution. Treating intelligence as a resource
+helps identify where an action can be constrained (Krier, 2026,
+pp.~4--5,
+\href{../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md}{source
+guide}). A drafting model can have read access while a separate executor
+receives narrowly authorized account permissions. Evaluate whether those
+boundaries work and whether the objective respects the customer's
+request. An architecture that permits control, evidence that control
+succeeds, and reasons justifying its use answer different questions.
+
 \hypertarget{M01-reproducing-historical-advertising-evidence}{%
 \section{Reproducing Historical Advertising
 Evidence}\label{M01-reproducing-historical-advertising-evidence}}
@@ -32810,6 +32821,51 @@ delegation are justified. The
 guide} distinguishes a reported company time saving from an identified
 productivity or customer-welfare effect.
 
+\hypertarget{M08-bounded-services-and-system-control}{%
+\subsection{Bounded Services and System
+Control}\label{M08-bounded-services-and-system-control}}
+
+\noindent \noindent A cancellation service can separate reading the customer's
+instruction, proposing an action, executing an authorized account
+change, and verifying completion. This decomposition identifies where
+permissions and checks can operate. A resource interpretation of
+intelligence emphasizes this deployed system and its institutional
+setting (Krier, 2026, pp.~4--5 and 18--21,
+\href{../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md}{source
+guide}). The existence of separate components leaves the effectiveness
+of their boundaries to be evaluated.
+
+In a hypothetical implementation, a planner reads an approved request
+without permission to modify the account. An executor can perform only
+the specified action on that account. A monitor compares the resulting
+state with the original request, and an authorized operator can stop
+execution. Evaluate stale account information, duplicate requests,
+refused contact, and attempted actions outside the permission scope.
+Record whether the request was completed, which unintended actions
+occurred, how long intervention took, and what consequences remain after
+correction. These are proposed evaluation conditions; no live service
+has been tested here.
+
+Independence requires attention to information and incentives. A planner
+and monitor can share a model or receive the same incomplete record.
+Calling them separate agents leaves their common errors unresolved.
+Compare controls with access to the original customer instruction and
+checks of the actual account state. Related coding research evaluates
+external controls under intentional subversion, showing how
+architectural proposals can be tested in a specified task environment
+(Greenblatt et al., 2024,
+\href{https://proceedings.mlr.press/v235/greenblatt24a.html}{official
+abstract}). That setting supplies a research approach, with transfer to
+account management requiring its own evidence.
+
+The service may satisfy every technical restriction while pursuing an
+unjustified objective. Counting a pending cancellation as successful
+retention can reward delay even when every action remains within company
+permissions. M9 §9.20.5 examines the separate justification of that
+objective. Evaluate the complete arrangement against feasible
+alternatives, including prompt authorized automation and the delay
+imposed by unnecessary manual approval.
+
 \hypertarget{M08-hbs-reassurance-and-misleading-research-communication}{%
 \section{HBS Reassurance and Misleading Research
 Communication}\label{M08-hbs-reassurance-and-misleading-research-communication}}
@@ -35323,6 +35379,62 @@ asks for an allocation across selection, message generation, offer
 recommendation, contact, and account changes. The resulting
 recommendation must explain whose purposes it serves, how objections
 reach someone able to respond, and what would change the judgment.
+
+\hypertarget{M09-human-control-and-justified-objectives}{%
+\subsection{Human Control and Justified
+Objectives}\label{M09-human-control-and-justified-objectives}}
+
+\noindent \noindent A retailer can retain control of an automated cancellation
+service and direct it to obstruct a customer's exit. The operator
+chooses the objective, configures the permissions, and can stop
+execution. Those powers establish a location of control. The reasons for
+exercising them over the customer remain to be justified. The resource
+interpretation of intelligence helps distinguish model capability from
+the surrounding architecture, but high-level human direction acquires no
+moral authority merely through its position above the automated process
+(Krier, 2026, pp.~5 and 21,
+\href{../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md}{source
+guide}).
+
+Three arguments therefore require separate support. An implementation
+can establish that actions can be bounded. Evaluation can establish
+performance under specified conditions. A justification must address the
+reasons of people affected by the chosen objective and delegation. An
+ordinary bounded objective can produce serious burdens through accurate
+execution. A diagnosis of that harm need not attribute hostile
+intentions or an independent desire for power to the model.
+
+The principle permitting a mandatory retention procedure must answer the
+customer's reason against continued charges and unwanted obstacles.
+Compare it with a feasible rule that completes an authorized
+cancellation promptly while leaving the customer free to decline a
+retention offer. The firm's revenue interest and the costs of
+implementation enter that comparison, alongside the customer's burden.
+Contractualist assessment addresses the strongest individual reasons
+against each principle (Scanlon, 1998, ch.~5). Unnecessary manual delay
+also requires a defense. This reasoning can support bounded automation
+while rejecting the objective that rewards frustrated requests.
+
+Dividing the service among several agents leaves ownership, common
+information, and authority over objectives to be examined. The resource
+paper explicitly permits architectural modularity alongside concentrated
+ownership and treats the extension from software organization to market
+organization as an empirical question (Krier, 2026, pp.~13--14). Several
+modules owned and rewarded by the same firm provide no automatic
+institutional counterweight. A customer needs an effective route to
+correction and a reviewer who can act on the objection. Later
+engineering improvements can leave earlier disclosures, charges, and
+lost time unresolved.
+
+The resource metaphor makes design choices visible while potentially
+centering the purchaser's purposes. Identify whose work supplies the
+service, whose records it uses, and whose objections can change its
+objective. The
+\href{../07_Labs/Agent_Workflows/DECISION_RIGHTS.md\#architecture-evidence-and-justification}{extended
+campaign discussion} tests these premises against the strongest defense
+of authorized automation. The collection of technical components
+supplies an architecture; the relationships that make it reliable and
+the reasons that make its use permissible require their own arguments.
 
 \Needspace{8\baselineskip}
 

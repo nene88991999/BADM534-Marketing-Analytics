@@ -26,6 +26,7 @@ Session 01. M1, M9. 170 minutes.
 - [Presentation, Records, and a Decision](../07_Labs/Philosophical_Arguments/FORM_AND_EVIDENCE.md)
 - [AI Decision Rights: Sources and Scope](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md)
 - [Who May Act in a Retention Campaign?](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md)
+- [Intelligence, System Control, and Justified Objectives](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md)
 
 [Midpoint activity: A Revenue Total That Survives Review](activities/S01.md)
 
@@ -409,11 +410,11 @@ Hypothetical subscription-retention campaign
 - Frame: define eligible customers and a justified outcome.
 - Act: separate drafts, recommendations, and account changes.
 - Learn: review outcomes and decide who may revise rules.
-- Name who can stop execution before a consequential change.
+- Evaluate enforced permissions, control, and the chosen objective.
 
-A campaign specification identifies eligible customers, contact date, contribution horizon, costs, evidence for the untreated outcome, and a check that could reveal a wrong denominator. A randomized pilot may help resolve incremental response. It also needs an allocation of decision rights. In the hypothetical case, one customer has requested cancellation and declined further contact, while another has requested renewal options. Permission to draft a message leaves sending and account modification to be authorized separately. Use six minutes within the existing application period: two to distinguish actions and authorizations, two to compare accurate execution with customer purposes, and two to defend an arrangement and a revision condition. Automation may serve the customer by completing an authorized request promptly. The framework separates framing, acting, and learning; the course application assesses whose instruction and reasons govern each stage.
+A campaign specification identifies eligible customers, contact date, contribution horizon, costs, evidence for the untreated outcome, and a check that could reveal a wrong denominator. A randomized pilot may help resolve incremental response. It also needs an allocation of decision rights. In the hypothetical case, one customer has requested cancellation and declined further contact, while another has requested renewal options. Permission to draft a message leaves sending and account modification to be authorized separately. Use six minutes within the existing application period: two to distinguish actions and authorizations, two to compare accurate execution with customer purposes, and two to defend an arrangement and a revision condition. Automation may serve the customer by completing an authorized request promptly. The framework separates framing, acting, and learning; the course application assesses whose instruction and reasons govern each stage. Evaluate the complete deployed system: model, tools, memory, permissions, monitors, and governing institution. A bounded architecture identifies possible controls. Whether those controls work and whether the chosen objective is justified require separate support. A monitor sharing an incomplete record can repeat the planner’s error. The resource interpretation motivates this system boundary; it supplies no measured control guarantee (Krier, 2026, pp. 4–5 and 21).
 
-Source: M1 §§1.4 and 1.25.1; M9 §§9.20.1–9.20.4. [Source guide](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md). [Campaign worksheet](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md). (Sebastian et al., 2026, abstract).
+Source: M1 §§1.4 and 1.25.1; M9 §§9.20.1–9.20.4. [Source guide](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md). [Campaign worksheet](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md). (Sebastian et al., 2026, abstract). [Intelligence, Control, and Objectives](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md).
 
 ## Slide 35: Customer Data in an AI Workflow
 

@@ -93,11 +93,80 @@
       "teaching_use": "Original framework attribution; ambiguity/risk and allocation across framing, acting, and learning. Philosophical applications are course extensions.",
       "rights": "Repository lists CC BY-NC 4.0; linked only, no PDF or figure republished.",
       "local_file": null
+    },
+    {
+      "id": "AW05",
+      "title": "Intelligence as a Resource: How exactly should we think about artificial intelligence?",
+      "authors": [
+        "Sébastien Krier"
+      ],
+      "date": "2026-12-04",
+      "url": "https://github.com/sebkrier/intelligence-as-a-resource/blob/f2bb802c0ce4c3a813e6f4645cc96c1b99c7986f/Krier_2026_Intelligence_as_a_Resource.pdf",
+      "source_commit": "f2bb802c0ce4c3a813e6f4645cc96c1b99c7986f",
+      "sha256": "9fd95eee413dd654cf1c7e1f65470dc7bb4dbe5deb9786a96a231135e04e8790",
+      "pages": 33,
+      "publication_status": "Author-hosted perspective paper; dated version, no peer-review status established.",
+      "modules": [
+        "M1",
+        "M8",
+        "M9"
+      ],
+      "reviewed_on": "2026-12-07",
+      "inspection_scope": "Main argument pp. 1–24, selected bibliography entries, rendered Figure 1 and p. 21. Specific incident and recent-product claims not independently verified.",
+      "teaching_use": "Deployed systems, bounded permissions, conditions for reliable control, concentrated authority, and justification of objectives.",
+      "rights": "No redistribution license identified in the repository; source PDF linked only.",
+      "local_file": null
+    },
+    {
+      "id": "AW06",
+      "title": "AI Control: Improving Safety Despite Intentional Subversion",
+      "authors": [
+        "Ryan Greenblatt",
+        "Buck Shlegeris",
+        "Kshitij Sachan",
+        "Fabien Roger"
+      ],
+      "year": 2024,
+      "publication": "Proceedings of the 41st International Conference on Machine Learning, PMLR 235:16295–16336",
+      "url": "https://proceedings.mlr.press/v235/greenblatt24a.html",
+      "modules": [
+        "M8",
+        "M9"
+      ],
+      "reviewed_on": "2026-12-07",
+      "inspection_scope": "Official abstract and bibliographic record only; full methods and quantitative results not independently reviewed or reproduced.",
+      "teaching_use": "Adversarial evaluation of external controls in a specified coding setting; transfer requires separate evidence.",
+      "rights": "Linked and summarized; no source PDF or figure republished.",
+      "local_file": null
+    },
+    {
+      "id": "AW07",
+      "title": "Picking on the Same Person: Does Algorithmic Monoculture lead to Outcome Homogenization?",
+      "authors": [
+        "Rishi Bommasani",
+        "Kathleen A. Creel",
+        "Ananya Kumar",
+        "Dan Jurafsky",
+        "Percy Liang"
+      ],
+      "year": 2022,
+      "publication": "Advances in Neural Information Processing Systems 35",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/17a234c91f746d9625a75cf8a8731ee2-Abstract.html",
+      "modules": [
+        "M8",
+        "M9"
+      ],
+      "reviewed_on": "2026-12-07",
+      "inspection_scope": "Official abstract and bibliographic record only; full methods and quantitative results not independently reviewed or reproduced.",
+      "teaching_use": "Shared components and repeated individual burdens; data-sharing findings and adaptation-dependent model-sharing findings kept distinct.",
+      "rights": "Linked and summarized; no source PDF or figure republished.",
+      "local_file": null
     }
   ],
   "review": "SOURCE_REVIEW.md",
   "case_design": "CASE_DESIGN.md",
   "manifest": "manifest.json",
   "updated_on": "2026-12-07",
-  "decision_rights_guide": "DECISION_RIGHTS.md"
+  "decision_rights_guide": "DECISION_RIGHTS.md",
+  "intelligence_as_resource_guide": "INTELLIGENCE_AS_A_RESOURCE.md"
 }

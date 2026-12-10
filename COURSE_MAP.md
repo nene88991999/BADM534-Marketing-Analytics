@@ -158,3 +158,7 @@ Sessions 1–2 use the [eight-minute evidence comparison](07_Labs/Philosophical_
 ## AI Decision Rights and Customer Authorization
 
 [Decision Rights, Customer Authorization, and AI](01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md) connects M1 §1.25.1, M8 §8.30.2, and M9 §§9.20.1–9.20.4 with Sessions 1 and 14. The [retention-campaign worksheet](07_Labs/Agent_Workflows/DECISION_RIGHTS.md) allocates authority across selection, drafting, recommendation, contact, and account changes. Students compare feasible automation with manual processing and assess the strongest individual objections. The six-minute introduction and 25-minute alternative use existing meeting allocations.
+
+## Intelligence, Control, and Objectives
+
+[Intelligence, System Control, and Justified Objectives](01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md) connects M1 §1.25.1, M8 §8.30.3, and M9 §9.20.5. Sessions 1 and 14 distinguish architectural possibility, evidence of effective control, and reasons justifying an objective. The campaign discussion examines shared information, concentrated authority, and a customer’s reason for an unobstructed cancellation.

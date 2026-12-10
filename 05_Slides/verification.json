@@ -2,12 +2,12 @@
   "verified_on": "2026-12-07",
   "artifacts": {
     "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": {
-      "pages": 875,
-      "sha256": "0bf7baabe449923048d9ef9b4040b7fdcfd2ef5882b79378bfd8a572f79e62c5"
+      "pages": 877,
+      "sha256": "e58142142c4c7494bf11720989735075d640b6a7f5611a9f33ea66208fb8bc0d"
     },
     "06_Lecture_Notes/Marketing_Dialectics.pdf": {
-      "pages": 289,
-      "sha256": "11c2f9ff38945b09910226d84d5e900f8232992f47588aed701f70ade54d9a64"
+      "pages": 290,
+      "sha256": "edf307e8f141781ca47aa2ac6eb1d6627e7283ce940104b68c4232c44e8d6b33"
     },
     "02_Syllabus/Marketing_Analytics_Syllabus.pdf": {
       "pages": 4,
@@ -15,11 +15,11 @@
     },
     "05_Slides/Marketing_Analytics_Lectures.pdf": {
       "pages": 675,
-      "sha256": "e93e19fab9fe9c84f2ec92fa9bf751091373174f326dccad3a246664c7e5e140"
+      "sha256": "f33f41e06d3240c1908e168a56f22490031417ee389011d7a8ae7b22b51c22f3"
     },
     "05_Slides/S01_Marketing_Decisions_and_AI_Coding.pdf": {
       "pages": 45,
-      "sha256": "f3a1062cb281af5b749df6f46a670978ebebcc0e3c65f059104acb71f3d80478"
+      "sha256": "72b088d193b0373ca5c6f8aa37220d58c1acd0d649b10c8237bb49090ce290c5"
     },
     "05_Slides/S02_Customer_Data_and_Measurement.pdf": {
       "pages": 45,
@@ -71,7 +71,7 @@
     },
     "05_Slides/S14_Generative_AI_Consumer_Choice_and_Regulation.pdf": {
       "pages": 45,
-      "sha256": "a9fc50038e2b5c45da0ed11d85475b53beac803d81c8a360d7641d9c83ad3c0b"
+      "sha256": "19ef46c285da3016d5956438471d6164ec9c69853bc0c3c58c0a3663ab91281b"
     },
     "05_Slides/S15_Integrated_Decisions_and_Final_Presentations.pdf": {
       "pages": 45,
@@ -130,62 +130,40 @@
     "scheduled_session_artworks": 30,
     "case_artworks": 7,
     "distinct_tikz_sources": 165,
-    "local_links_checked": 1055,
+    "local_links_checked": 1061,
     "combined_pages_text_matches_individual_decks": 675,
     "matching_python_source_blocks": 164,
-    "auxiliary_example_checks_passed": 10,
+    "markdown_local_links_checked": 838,
+    "missing_links": [],
+    "context_paths_checked": 398,
     "visual_review": {
       "note_pdf_pages": [
-        151,
-        152,
-        153,
-        207,
-        208,
-        209,
-        336,
-        337,
-        338,
-        505,
-        506,
-        507,
-        508,
-        509,
-        510,
-        511,
-        512,
-        624,
-        625,
-        626
+        55,
+        56,
+        57,
+        588,
+        589,
+        590,
+        629,
+        630,
+        631
       ],
       "dialectics_pdf_pages": [
-        38,
-        39,
-        40
+        42,
+        43,
+        44
       ],
       "session_pdf_pages": {
-        "S04": [
-          30
-        ],
-        "S05": [
-          31
-        ],
-        "S09": [
-          29
-        ],
-        "S11": [
-          42
+        "S01": [
+          34
         ],
         "S14": [
-          11
+          12
         ]
       },
       "original_and_updated_slide_comparisons": true,
-      "finding": "Reviewed changed note and slide pages and nearby note page breaks. Equations, tables, code, and figures fit the existing layouts without observed clipping."
-    },
-    "markdown_local_links_checked": 1223,
-    "missing_links": [],
-    "context_paths_checked": 397,
-    "auxiliary_manifest_entries_verified": 27
+      "finding": "Revised prose, slides, and neighboring note page breaks inspected; no observed clipping. Final wording checked again on lecture pages 630–631 and dialectics pages 43–44."
+    }
   },
   "execution_scope": "Updated M3, M4, M6, M7, M9, five session decks, related readings, and optional practice. Executed three original analytic programs and ten checks. Built notes and all fifteen decks; retained the ten unchanged session PDFs and reassembled the combined deck. Verified combined-deck text and inspected the listed rendered pages. No new artwork, external model calls, human data collection, downloaded author-code execution, or empirical replication. The separate mean-calibration construction does not implement PPI++.",
   "reorganization_and_terminology_checks": {
@@ -374,7 +352,7 @@
     },
     "execution_scope": "Three original synthetic examples cover observational discount responses, randomized store-level partial pooling, and imposed revenue/profit/complaint objectives. Seven independent tests and saved-output reconciliation passed. Conditional interval coverage was evaluated across 200 samples; the intervals omit nuisance uncertainty and smoothing bias. All new figures and slides were visually reviewed. After shortening two cross-references, the final module endings and four contents pages were rechecked. Historical checks in other fields concern earlier revisions."
   },
-  "latest_revision": "2026-12-07-bias-restrictions-and-human-calibration",
+  "latest_revision": "2026-12-07-intelligence-system-control-and-objectives",
   "retail_accessibility_checks_2026_11_18": {
     "verified_on": "2026-11-18",
     "artifacts": {
@@ -4851,5 +4829,173 @@
     "build_errors": 0,
     "overfull_boxes": 0,
     "build_warnings": "Existing underfull-box and package warnings remain."
+  },
+  "previous_top_level_verification_before_intelligence_resource": {
+    "verified_on": "2026-12-07",
+    "latest_revision": "2026-12-07-bias-restrictions-and-human-calibration",
+    "checks": {
+      "sessions": 15,
+      "slides": 675,
+      "slides_per_session": [
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "minutes_per_session": 170,
+      "midpoint_activities": 15,
+      "distinct_artworks": 37,
+      "scheduled_session_artworks": 30,
+      "case_artworks": 7,
+      "distinct_tikz_sources": 165,
+      "local_links_checked": 1055,
+      "combined_pages_text_matches_individual_decks": 675,
+      "matching_python_source_blocks": 164,
+      "auxiliary_example_checks_passed": 10,
+      "visual_review": {
+        "note_pdf_pages": [
+          151,
+          152,
+          153,
+          207,
+          208,
+          209,
+          336,
+          337,
+          338,
+          505,
+          506,
+          507,
+          508,
+          509,
+          510,
+          511,
+          512,
+          624,
+          625,
+          626
+        ],
+        "dialectics_pdf_pages": [
+          38,
+          39,
+          40
+        ],
+        "session_pdf_pages": {
+          "S04": [
+            30
+          ],
+          "S05": [
+            31
+          ],
+          "S09": [
+            29
+          ],
+          "S11": [
+            42
+          ],
+          "S14": [
+            11
+          ]
+        },
+        "original_and_updated_slide_comparisons": true,
+        "finding": "Reviewed changed note and slide pages and nearby note page breaks. Equations, tables, code, and figures fit the existing layouts without observed clipping."
+      },
+      "markdown_local_links_checked": 1223,
+      "missing_links": [],
+      "context_paths_checked": 397,
+      "auxiliary_manifest_entries_verified": 27
+    }
+  },
+  "intelligence_resource_checks_2026_12_07": {
+    "sections": [
+      "M1 §1.25.1",
+      "M8 §8.30.3",
+      "M9 §9.20.5"
+    ],
+    "catalog_entries": [
+      "AW05",
+      "AW06",
+      "AW07"
+    ],
+    "source_version": "2026-12-04; commit f2bb802c0ce4c3a813e6f4645cc96c1b99c7986f",
+    "source_sha256_verified": "9fd95eee413dd654cf1c7e1f65470dc7bb4dbe5deb9786a96a231135e04e8790",
+    "source_pages_inspected": "Main argument pp. 1–24 and selected bibliography; rendered Figure 1 and p. 21.",
+    "related_studies_scope": "Official abstracts and bibliographic records only.",
+    "course_application": "Hypothetical cancellation architecture and normative comparison; no live system evaluation.",
+    "source_pdf_republished": false,
+    "assessment_requirements_changed": false,
+    "private_folders_tracked": false,
+    "checks": {
+      "sessions": 15,
+      "slides": 675,
+      "slides_per_session": [
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "minutes_per_session": 170,
+      "midpoint_activities": 15,
+      "distinct_artworks": 37,
+      "scheduled_session_artworks": 30,
+      "case_artworks": 7,
+      "distinct_tikz_sources": 165,
+      "local_links_checked": 1061,
+      "combined_pages_text_matches_individual_decks": 675,
+      "matching_python_source_blocks": 164,
+      "markdown_local_links_checked": 838,
+      "missing_links": [],
+      "context_paths_checked": 398,
+      "visual_review": {
+        "note_pdf_pages": [
+          55,
+          56,
+          57,
+          588,
+          589,
+          590,
+          629,
+          630,
+          631
+        ],
+        "dialectics_pdf_pages": [
+          42,
+          43,
+          44
+        ],
+        "session_pdf_pages": {
+          "S01": [
+            34
+          ],
+          "S14": [
+            12
+          ]
+        },
+        "original_and_updated_slide_comparisons": true,
+        "finding": "Revised prose, slides, and neighboring note page breaks inspected; no observed clipping. Final wording checked again on lecture pages 630–631 and dialectics pages 43–44."
+      }
+    }
   }
 }

@@ -215,3 +215,7 @@ M1 §1.25.1, M8 §8.30.2, and M9 §§9.20.1–9.20.4 distinguish task performanc
 ## Bias Restrictions and Human Calibration
 
 Sessions 4 and 5 examine the empirical support for excluding source bias from product comparisons. Session 9 distinguishes conditional fixed-design efficiency from the finite cost of estimating a correction. Session 11 connects synthetic-response evaluation to representative human calibration, and Session 14 examines the authority to represent customers. M7 §§7.37.4–7.37.5 supply the fixed-budget calculation; M9 §9.18.6 develops the dialectical argument. The [source guide](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md) and [optional practice](../07_Labs/Auxiliary_Data/README.md) support these comparisons within the existing meetings.
+
+## Intelligence, Control, and Objectives
+
+Session 1, slide 34, and Session 14, slide 12, separate architectural possibility, evidence of control, and justified objectives. The [critical resource reading](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md) and M8 §8.30.3 and M9 §9.20.5 develop the comparison. Shared components can retain common errors and concentrated authority. The worksheet extension remains within the existing discussion time.

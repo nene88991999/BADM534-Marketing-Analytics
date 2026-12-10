@@ -24,3 +24,7 @@ Use the [retention-campaign worksheet](../../07_Labs/Agent_Workflows/DECISION_RI
 - Stackpole, Beth. 2026. *A framework for determining when AI can make decisions*. MIT Sloan, September 22. Catalog entry AW03 records full article inspection.
 
 Sources checked December 7, 2026. The briefing PDF could not be retrieved. Its detailed methods, matrix figure, and interview sample were not independently inspected. The article's executive count should therefore remain attributed to the article rather than be treated as a verified primary sample description. No source document or image is republished. The course supplies original prose, an editable conceptual diagram, and a hypothetical classroom case. No company records or AI service were used to produce the exercise. The [catalog](catalog.json) preserves source-specific access and rights information.
+
+## Architecture and Justified Objectives
+
+The [critical resource reading](INTELLIGENCE_AS_A_RESOURCE.md) examines whether a bounded architecture supplies effective control and whether human direction supplies a justified objective. M8 §8.30.3 and M9 §9.20.5 develop these separate arguments through the cancellation case. The source explicitly allows modular systems alongside concentrated ownership.

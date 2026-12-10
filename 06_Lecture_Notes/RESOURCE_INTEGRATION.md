@@ -352,3 +352,7 @@ Sessions 1, 2, 7, 9, 10, and 14 carry the arguments into projected content and p
 ## Causal Information and Individual Harm
 
 The [causal description guide](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md) supplies seven primary readings with recorded inspection scopes. M2 §2.1.1 applies treatment abstraction; M6 §§6.58.2–6.58.3 establishes exact intervention equivalence and different harmed shares; M7 §7.52 evaluates causal benchmark validity; M9 §9.91 examines reasons for action. [Complete code and output tables](../03_Data_and_Code/Causal_Evidence_and_Unity/README.md#all-hard-interventions-and-individual-harm) support the [25-minute practice](../07_Labs/Evidence_Standards/COUNTERFACTUAL_HARM.md). Description length is distinct from statistical power, and statistical non-identification establishes no metaphysical nonexistence.
+
+## Intelligence, Control, and Objectives
+
+[Intelligence, System Control, and Justified Objectives](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md) adds a conceptual source and two related abstract-level readings (catalog AW05–AW07). M1 §1.25.1, M8 §8.30.3, and M9 §9.20.5 examine a hypothetical cancellation service, control boundaries, shared failures, and justified objectives. No live-system performance or new numerical finding is reported.

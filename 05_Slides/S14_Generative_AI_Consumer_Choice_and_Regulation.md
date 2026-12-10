@@ -34,6 +34,7 @@ Session 14. M8, M9. 170 minutes.
 - [AI Decision Rights: Sources and Scope](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md)
 - [Who May Act in a Retention Campaign?](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md)
 - [Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)
+- [Intelligence, System Control, and Justified Objectives](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md)
 
 [Midpoint activity: A Scanlonian Assessment of an Article](activities/S14.md)
 
@@ -173,16 +174,18 @@ The proposed criterion of functional identity is a definition about contents and
 
 Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md). [Human calibration and representation](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md).
 
-## Slide 12: Authority and the Customer’s Requested Outcome
+## Slide 12: Control and Justified Objectives
 
-- A customer asks to cancel.
-- The firm requires a retention survey before accepting the request.
-- The agent follows the firm’s rule.
-- Assess the customer’s authorization and the justification for the condition.
+Hypothetical cancellation service with bounded AI components
 
-Technical permission, company authority, customer authorization, and ethical justification concern different relationships. A valid execution record establishes what happened under the rule. Kantian respect for persons asks whether the means respect the customer’s purposes and reasons. Confucian rectification of names connects the stated service role with its conduct. A higher renewal rate leaves the legitimacy of an imposed exit obstacle unresolved. M9 §9.20 develops the argument. A generated retention response after removing a recorded objection supplies another instance: company permission to edit the model does not establish customer authorization to continue charging. M9 §9.18.5 develops the virtual-twin comparison. Apply the decision-rights framework by separating framing, acting, and learning. Ask whose burden determines risk, whether the active-account objective rewards delayed cancellation, whether the reviewer can intervene before action, and what consequences persist after reversal. The strongest defense of automation concerns prompt and reliable completion of an authorized request; compare that arrangement with delays imposed by manual approval. In the campaign worksheet, a supervisor receives a daily summary after execution and has a retention bonus. Both the timing of control and the incentive require justification.
+- Architecture: separate reading, execution, and monitoring.
+- Evidence: test permissions and shared failures.
+- Authority: identify who sets the objective and can stop action.
+- Justification: answer the customer’s reason for an unobstructed exit.
 
-Source: (Li et al., 2026, §§8–9). Original course applications: ../01_Resources/35_Agent_Workflow_Evaluation/README.md ../03_Data_and_Code/Agent_Workflows/README.md [Decision-rights source guide](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md).
+Technical permission, company authority, customer authorization, and ethical justification concern different relationships. A valid execution record establishes what happened under the rule. Kantian respect for persons asks whether the means respect the customer’s purposes and reasons. Confucian rectification of names connects the stated service role with its conduct. A higher renewal rate leaves the legitimacy of an imposed exit obstacle unresolved. M9 §9.20 develops the argument. A generated retention response after removing a recorded objection supplies another instance: company permission to edit the model does not establish customer authorization to continue charging. M9 §9.18.5 develops the virtual-twin comparison. Apply the decision-rights framework by separating framing, acting, and learning. Ask whose burden determines risk, whether the active-account objective rewards delayed cancellation, whether the reviewer can intervene before action, and what consequences persist after reversal. The strongest defense of automation concerns prompt and reliable completion of an authorized request; compare that arrangement with delays imposed by manual approval. In the campaign worksheet, a supervisor receives a daily summary after execution and has a retention bonus. Both the timing of control and the incentive require justification. The resource interpretation of intelligence makes system architecture and governance explicit. Distinguish the possibility of enforcing limits from evidence that limits work and reasons justifying the objective. The source acknowledges that architectural modularity can coexist with concentrated ownership (Krier, 2026, pp. 13–14). A firm can maintain technical control while using it to obstruct a cancellation. Strong external controls therefore leave the objective’s justification unresolved. A monitor supplied the same incomplete summary may repeat the planner’s omission; access to the original customer instruction and account state changes what it can check. The source’s human-guidance argument on p. 21 identifies who steers, while the contractualist application asks whether the principle can be justified to affected persons. These are course inferences, not findings of a tested cancellation system.
+
+Source: (Li et al., 2026, §§8–9). Original course applications: ../01_Resources/35_Agent_Workflow_Evaluation/README.md ../03_Data_and_Code/Agent_Workflows/README.md [Decision-rights source guide](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md). (Krier, 2026, pp. 13–14 and 21). M8 §8.30.3; M9 §9.20.5. [Critical reading](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md).
 
 ## Slide 13: What a Causal Effect Leaves Open
 

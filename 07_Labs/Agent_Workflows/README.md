@@ -70,3 +70,7 @@ For optional live practice, use the [three-workflow protocol](../../03_Data_and_
 ## Allocate Decision Rights
 
 [Who May Act in a Retention Campaign?](DECISION_RIGHTS.md) separates drafting, recommendation, customer contact, and account changes. Use the six-minute introductory version in Session 1 or the 25-minute alternative in Session 14. The hypothetical case compares automation with manual review and asks who defines the objective, authorizes each action, and can stop execution. No customer data or external model call is required.
+
+## Intelligence, Control, and Objectives
+
+The [architecture, evidence, and justification questions](DECISION_RIGHTS.md#architecture-evidence-and-justification) extend the existing group response and challenge phases. A hypothetical shared-model system omits a customer objection from every agent’s input, allowing students to assess technical independence and the objective’s justification separately.
