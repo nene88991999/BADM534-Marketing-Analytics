@@ -486,13 +486,13 @@ Source: ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
 ## Slide 40: Who Ought to Bear Experimental Risk?
 
-- Unbiased estimation supplies part of the justification for a decision.
-- Exposure, severity, and feasible alternatives shape each person’s objection.
-- Compare a price ceiling, compensation, and less burdensome offers.
+- Specify the learning objective, exposure, and relevant alternatives.
+- Compare a disclosed pilot, charge limits, compensation, and deployment.
+- Assignment supports inference; each imposed burden needs reasons.
 
-Expected loss helps describe exposure. Scanlonian justification requires a principle and reasons, including the purpose and value of learning and the interests of those who bear costs. Ex ante and ex post contractualism differ; a small probability alone does not establish acceptability. Suikkanen (2019) proposes one synthesis. Even exact measurement of the revenue contrast leaves reasons concerning the objective and exposure unresolved. M9 §§9.34.3–9.34.5 compares instrumentally rational conduct with reasonable principles across pricing and public reassurance.
+Expected loss helps describe exposure. Scanlonian justification requires a principle and reasons, including the purpose and value of learning and the interests of those who bear costs. Ex ante and ex post contractualism differ; a small probability alone does not establish acceptability. Suikkanen (2019) proposes one synthesis. Even exact measurement of the revenue contrast leaves reasons concerning the objective and exposure unresolved. M9 §§9.34.3–9.34.5 compares instrumentally rational conduct with reasonable principles across pricing and public reassurance. The price-experiment comparison in M6 §6.60 evaluates testing against realistic deployment alternatives. Meyer (2015, pp. 329–331) expressly denies blanket permission for corporate experiments and calls for responding to findings. Teachout (2026, printed pp. 178–187) emphasizes authority and unequal burdens. Disclosure can change behavior and participation, so define the resulting estimand. Calo (2013, pp. 101–102) proposes consumer research review as an institutional alternative; its authority and independence need evaluation.
 
-Source: https://doi.org/10.1007/s10892-019-09282-6 ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
+Source: https://doi.org/10.1007/s10892-019-09282-6 ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md [Pricing research review](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md)
 
 ## Slide 41: Equal Historical Fit, Different Price Effects
 

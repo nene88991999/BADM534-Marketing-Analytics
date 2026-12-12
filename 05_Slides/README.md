@@ -123,3 +123,7 @@ Session 1, slide 34, and Session 14, slide 12, separate architectural possibilit
 ## Engagement, Regret, and the Outside Option
 
 Sessions 7, 12, 13, and 14 distinguish measured regret, experienced enjoyment, reflective endorsement, and the social cost of leaving. Session 13 uses the synthetic time-share and revenue comparison from M8 §8.2.5. The [critical guide](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) supplies source scope and the [optional exercise](../07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md) supplies extended practice. All meetings retain 45 slides and 170 minutes.
+
+## Pricing Rules and Public Justification
+
+Sessions 3, 9, and 14 connect price records, experimental alternatives, and customer reasons. [The critical reading guide](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) links the full notes and optional exercise. The 45-slide and 170-minute allocations are preserved.

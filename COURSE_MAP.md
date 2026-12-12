@@ -166,3 +166,7 @@ Sessions 1–2 use the [eight-minute evidence comparison](07_Labs/Philosophical_
 ## Regret, Revenue, and Collective Exit
 
 The [reading guide](01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) links M5 §5.29.1 on measurement, M8 §§8.2.4–8.2.5 on consumer experience and revenue counterfactuals, and M9 §§9.46.1–9.46.2 on reflective endorsement and nonuser externalities. Sessions 7, 12, 13, and 14 use selected comparisons. The [optional exercise](07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md) combines evidence assessment, [synthetic accounting](03_Data_and_Code/Conflicts_of_Interest/README.md#usage-shares-and-revenue-counterfactuals), and competing principles.
+
+## Pricing Rules, Comparisons, and Justification
+
+[The pricing guide](01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) links M2 §2.39 on offer records, M6 §6.60 on experiments, M8 §8.37 on policy objectives, and M9 §9.92 on public justification. Sessions 3, 9, and 14 select these comparisons. The [optional exercise](07_Labs/Scanlon_Pricing/PRICING_RULES.md) examines rival explanations for different offers and the strongest objections to alternative pricing principles.

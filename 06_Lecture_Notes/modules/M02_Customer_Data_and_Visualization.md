@@ -2689,3 +2689,11 @@ A planned advertising page, a brand’s share of cigarette sales, and a lung-can
 ## 2.38 Availability and Fee Disclosure
 
 The [Grubhub case](../cases/Grubhub.md) retains all 30 sampled menus, including one closed restaurant with unobserved fees. Fee summaries use the 29 available menus. The current snapshot records service percentages before basket creation and a genuine fee waiver in the pilot. Those observations qualify any claim that the historical disclosure allegations describe the present sampled interface.
+
+## 2.39 Price Offers and the Conditions of Comparison
+
+\noindent A retailer assessing unequal prices needs records of product, quantity, time, location, channel, delivery, availability, membership, and mandatory fees. Preserve both the displayed offer and the amount paid. Transaction data omit people who declined or never received an offer; their average price describes selected purchases.
+
+Different prices can arise from changing demand or costs, personal information, randomized assignment, or different service bundles. Those mechanisms require different evidence. A screenshot comparison can motivate an inquiry while leaving the generating rule unresolved. Record the rule version, features actually used, and assignment probabilities when available. A vendor's advertised capability provides no direct observation of a retailer's use of that capability (Teachout, 2026, printed pp. 113–121, [paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6827139)).
+
+Specify the reference population and horizon. The [pricing guide](../../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) distinguishes posted, historical, and modeled prices before evaluating welfare and justification (§9.92).

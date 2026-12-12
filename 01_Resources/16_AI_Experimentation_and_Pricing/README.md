@@ -20,3 +20,7 @@ Primary texts on critique and respect for persons (Kant, 1781/1787, 1785) and ph
 ## Individual Reasons and Competitive Conduct
 
 The [contractualist assessment](SCANLON_ASSESSMENT.md) adds demand identification, individual burdens, experimental risk, and the mobile-targeting case (Dubé et al., 2017). The [antitrust guide](ANTITRUST_AND_REASONS.md) connects federal legal elements to the reasons of affected customers and the safeguards owed to an accused firm. Five executed programs and four TikZ figures accompany M4 §4.28, M6 §6.37, and M9 §§9.34–9.39. Replication access is recorded separately from the published-table reconstruction.
+
+## Public Prices and Experimental Authority
+
+[Pricing Rules, Public Comparisons, and Justification](../50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) assesses algorithmic-pricing criticism against historical price arguments, descriptive fairness research, experimental ethics, and distributional price theory. M2 §2.39, M6 §6.60, M8 §8.37, and M9 §9.92 preserve the distinction between an observed price, a generating mechanism, and a justified rule.

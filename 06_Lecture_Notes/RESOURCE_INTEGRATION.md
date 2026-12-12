@@ -360,3 +360,7 @@ The [causal description guide](../01_Resources/55_Identification_and_Consumer_Pr
 ## Regret, Agency, and Collective Exit
 
 The [critical guide](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) assesses the public essay against related empirical and philosophical sources. M5 §5.29.1 separates the timing and meaning of regret reports; M8 §§8.2.4–8.2.5 compares experience, time, and revenue; M9 §§9.46.1–9.46.2 develops endorsement and collective exit. The full Python listing matches `03_Data_and_Code/Conflicts_of_Interest/regret_revenue.py`. Sessions 7, 12, 13, and 14 select the material within their existing 45-slide allocations. The optional exercise creates no assessment requirement. Source versions, access limits, and checks are recorded in the collection catalog and verification record.
+
+## Pricing Rules and Public Justification
+
+[The pricing review](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) connects a fully inspected 90-page working paper with selected related sources, each with recorded reading scope. M2 §2.39, M6 §6.60, M8 §8.37, and M9 §9.92 distinguish measurement, identification, economic evaluation, and justification. Sessions 3, 9, and 14 select the material within existing allocations. No new numerical result, current legal determination, or graded requirement is introduced.

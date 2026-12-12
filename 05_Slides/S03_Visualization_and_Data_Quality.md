@@ -399,15 +399,15 @@ An executive summary can be concise while retaining consequential uncertainty. S
 
 Source: M2, Section 2.7, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 34: Honest Comparisons
+## Slide 34: Comparable Price Offers
 
-- Keep denominators and scales visible.
-- Preserve missing outcomes and relevant subgroup variation.
-- Avoid presenting a filtered descriptive pattern as a general causal effect.
+- Match product, timing, eligibility, delivery, and all-in price.
+- Include declined offers; purchases form a selected sample.
+- Different prices leave the generating rule to be established.
 
-A technically correct chart can still communicate a stronger claim than the evidence supports. The reader's likely interpretation matters when selecting a title and comparison.
+A screenshot records an offer under particular conditions. Preserve those conditions and distinguish the displayed quote from the transaction price. Inventory changes, service costs, individual targeting, and random assignment can produce price differences. Comparison requires evidence about the relevant mechanism. Keep denominators and missing outcomes visible; a selected descriptive pattern does not establish a general causal effect. M2 §2.39 connects this example to the broader principles for honest charts.
 
-Source: ETHICS_AND_REGULATION.md, M2-M3.
+Source: M2 §2.39; Teachout (2026), printed pp. 113–121. [Source review](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md)
 
 ## Slide 35: Digital Usage Across Illinois
 

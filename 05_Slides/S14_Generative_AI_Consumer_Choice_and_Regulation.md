@@ -480,19 +480,19 @@ Checked November 6, 2026. The FTC proposal cites the personalized-pricing study 
 
 Source: ../01_Resources/16_AI_Experimentation_and_Pricing/02_Policy/README.md
 
-## Slide 38: Created Records and Reasons Owed to People
+## Slide 38: Price Records and Reasons Owed to People
 
-Household electricity records: institutions choose the categories and access rules used to evaluate costs.
+Household bills and retail offers: distinguish records, explanations, and justified policy.
 
 Creation, evidential warrant, and justification require different premises.
 
-**Figure description:** Creation concerns purpose, schema, authority, and revision. Evidence concerns events, coverage, and comparison. Justification concerns people, objections, and alternatives. An objection can require changes to the evidence or the practice.
+**Figure description:** Creation concerns purpose, schema, authority, and revision. Evidence concerns events, coverage, and comparison. Justification concerns people, objections, and alternatives. An objection can require changes to the evidence or the practice. The lower questions concern household-cost claims; the accompanying retail example applies the same distinctions to price offers.
 
 [Editable TikZ](../06_Lecture_Notes/figures/M09_artifact_justification.tex)
 
-The artifactual application asks who designed the record and what practices govern it (Thomasson, 2003, 2014). The analogy with fictional characters concerns creation and dependence, leaving actual people distinct from their representation (Thomasson, 1999). Accurate charges leave the causal and moral questions open. Ask who can contest a category and which feasible alternative addresses the person’s burden (Scanlon, 1998). A document used as evidence can be mistaken. Its evidential role differs from the philosophical role of a truthmaker, and the truthmaker role differs from the role of unifying a complex (M9 §9.60.5). Calling records artifacts identifies creation and dependence; it does not make their referents fictional or establish the truth of the recorded claims. The review attributes the artifactual theory of fictional characters without attributing the invention of the adjective itself (M9 §9.89.3).
+The artifactual application asks who designed the record and what practices govern it (Thomasson, 2003, 2014). The analogy with fictional characters concerns creation and dependence, leaving actual people distinct from their representation (Thomasson, 1999). Accurate charges leave the causal and moral questions open. Ask who can contest a category and which feasible alternative addresses the person’s burden (Scanlon, 1998). A document used as evidence can be mistaken. Its evidential role differs from the philosophical role of a truthmaker, and the truthmaker role differs from the role of unifying a complex (M9 §9.60.5). Calling records artifacts identifies creation and dependence; it does not make their referents fictional or establish the truth of the recorded claims. The review attributes the artifactual theory of fictional characters without attributing the invention of the adjective itself (M9 §9.89.3). The same distinction applies to retail offers in M9 §9.92. A true record of different prices leaves inventory, eligibility, service, targeting, and random assignment as competing explanations. A public benchmark can aid comparison while remaining unaffordable. Historical fairness surveys describe attitudes, while reasonable rejection evaluates principles. Compare the urgent buyer, a customer newly able to purchase, service providers, and the seller bearing actual costs. The mechanism and moral assessment both require premises beyond the recorded charge.
 
-Source: M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+Source: M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md M9 §9.92; [Pricing source review](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md)
 
 ## Slide 39: How Agreements Can Shape the Public Record
 

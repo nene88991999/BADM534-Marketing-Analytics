@@ -234,3 +234,7 @@ The [DeepInfer guide](27_AI_Inference_Efficiency/DEEPINFER.md), catalog record I
 ## Causal Information and Individual Harm
 
 [Collection 55](55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md) adds the causal description gap and six related primary readings. M2, M6, M7, and M9 examine treatment versions, unresolved individual harm, benchmark validity, and the justification of action. The same guide is indexed as CDG01 in the curated catalog and `causal-description-and-individual-harm` in the additional catalog; these are overlapping entries.
+
+## Pricing Rules and Justification
+
+The [pricing review](50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) connects *Unjust Prices* to related philosophical, economic, behavioral, and research-ethics work. Source-specific reading scopes accompany the catalog. The course applications examine comparable offers, experimental alternatives, welfare criteria, and reasons owed to affected customers.

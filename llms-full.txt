@@ -613,7 +613,11 @@ Generated from course.json and the source files identified below. This file cont
     "03_Data_and_Code/Auxiliary_Data/CALIBRATION.md",
     "01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md",
     "01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md",
-    "07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md"
+    "07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md",
+    "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md",
+    "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/pricing_sources.json",
+    "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PRICING_VERIFICATION.md",
+    "07_Labs/Scanlon_Pricing/PRICING_RULES.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -662,12 +666,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "regret-agency-and-collective-exit",
+    "revision": "pricing-rules-and-public-justification",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 882,
+    "pages": 885,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -881,7 +885,7 @@ Generated from course.json and the source files identified below. This file cont
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "regret-agency-and-collective-exit",
+    "revision": "pricing-rules-and-public-justification",
     "context_subtitles": 73,
     "artwork_review": "05_Slides/assets/aesthetic_review.json",
     "artwork_reviewed_on": "2026-12-03"
@@ -1029,7 +1033,7 @@ Generated from course.json and the source files identified below. This file cont
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 292,
+    "pages": 294,
     "figures_count": 45,
     "updated_on": "2026-12-07",
     "glossary": "06_Lecture_Notes/Glossary.md",
@@ -1544,7 +1548,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "regret-agency-and-collective-exit",
+  "revision": "pricing-rules-and-public-justification",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2652,6 +2656,26 @@ Generated from course.json and the source files identified below. This file cont
       "9.30"
     ],
     "reading_path": "06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+  },
+  "pricing_rules_and_justification": {
+    "guide": "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md",
+    "catalog": "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/pricing_sources.json",
+    "verification": "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PRICING_VERIFICATION.md",
+    "practice": "07_Labs/Scanlon_Pricing/PRICING_RULES.md",
+    "source_records": 11,
+    "new_local_pdfs": 6,
+    "sections": [
+      "M2 \u00a72.39",
+      "M6 \u00a76.60",
+      "M8 \u00a78.37",
+      "M9 \u00a79.92"
+    ],
+    "sessions": [
+      3,
+      9,
+      14
+    ],
+    "scope": "Normative and methodological synthesis with source-specific reading scope; no new empirical estimates or current legal determination."
   }
 }
 ```
@@ -3086,6 +3110,10 @@ Sessions 1–2 use the [eight-minute evidence comparison](07_Labs/Philosophical_
 ## Regret, Revenue, and Collective Exit
 
 The [reading guide](01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) links M5 §5.29.1 on measurement, M8 §§8.2.4–8.2.5 on consumer experience and revenue counterfactuals, and M9 §§9.46.1–9.46.2 on reflective endorsement and nonuser externalities. Sessions 7, 12, 13, and 14 use selected comparisons. The [optional exercise](07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md) combines evidence assessment, [synthetic accounting](03_Data_and_Code/Conflicts_of_Interest/README.md#usage-shares-and-revenue-counterfactuals), and competing principles.
+
+## Pricing Rules, Comparisons, and Justification
+
+[The pricing guide](01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) links M2 §2.39 on offer records, M6 §6.60 on experiments, M8 §8.37 on policy objectives, and M9 §9.92 on public justification. Sessions 3, 9, and 14 select these comparisons. The [optional exercise](07_Labs/Scanlon_Pricing/PRICING_RULES.md) examines rival explanations for different offers and the strongest objections to alternative pricing principles.
 
 ---
 
@@ -3715,6 +3743,10 @@ The [critical resource reading](../01_Resources/35_Agent_Workflow_Evaluation/INT
 ## Regret, Revenue, and Consumer Authority
 
 M5 §5.29.1, M8 §§8.2.4–8.2.5, and M9 §§9.46.1–9.46.2 connect reported regret to measurement, economic counterfactuals, and philosophical questions about endorsement. The [critical source guide](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) preserves study-specific populations and access limits. The [complete synthetic program](../03_Data_and_Code/Conflicts_of_Interest/regret_revenue.py) accompanies M8, with [optional practice](../07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md).
+
+## Prices, Experiments, and Public Justification
+
+M2 §2.39 defines comparable offers; M6 §6.60 evaluates experimental alternatives; M8 §8.37 distinguishes pricing objectives; M9 §9.92 develops the philosophical argument. The [critical source review](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) preserves counterarguments and inspection limits. The [optional exercise](../07_Labs/Scanlon_Pricing/PRICING_RULES.md) asks students to distinguish pricing mechanisms and defend a feasible principle.
 
 ---
 
@@ -4582,6 +4614,10 @@ Session 1, slide 34, and Session 14, slide 12, separate architectural possibilit
 
 Sessions 7, 12, 13, and 14 distinguish measured regret, experienced enjoyment, reflective endorsement, and the social cost of leaving. Session 13 uses the synthetic time-share and revenue comparison from M8 §8.2.5. The [critical guide](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) supplies source scope and the [optional exercise](../07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md) supplies extended practice. All meetings retain 45 slides and 170 minutes.
 
+## Pricing Rules and Public Justification
+
+Sessions 3, 9, and 14 connect price records, experimental alternatives, and customer reasons. [The critical reading guide](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) links the full notes and optional exercise. The 45-slide and 170-minute allocations are preserved.
+
 ---
 
 ## Source: 05_Slides/AGENTS.md
@@ -5289,6 +5325,10 @@ The [causal description guide](../01_Resources/55_Identification_and_Consumer_Pr
 
 The [critical guide](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) assesses the public essay against related empirical and philosophical sources. M5 §5.29.1 separates the timing and meaning of regret reports; M8 §§8.2.4–8.2.5 compares experience, time, and revenue; M9 §§9.46.1–9.46.2 develops endorsement and collective exit. The full Python listing matches `03_Data_and_Code/Conflicts_of_Interest/regret_revenue.py`. Sessions 7, 12, 13, and 14 select the material within their existing 45-slide allocations. The optional exercise creates no assessment requirement. Source versions, access limits, and checks are recorded in the collection catalog and verification record.
 
+## Pricing Rules and Public Justification
+
+[The pricing review](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) connects a fully inspected 90-page working paper with selected related sources, each with recorded reading scope. M2 §2.39, M6 §6.60, M8 §8.37, and M9 §9.92 distinguish measurement, identification, economic evaluation, and justification. Sessions 3, 9, and 14 select the material within existing allocations. No new numerical result, current legal determination, or graded requirement is introduced.
+
 ---
 
 ## Source: 03_Data_and_Code/mHealth/recurring_examples/results/VISUALIZATION.md
@@ -5857,6 +5897,10 @@ Session 1, slide 34, and Session 14, slide 12, separate architectural possibilit
 ## Regret and Collective Exit
 
 Session 7 examines the timing, meaning, and denominator of regret reports. Session 12 compares immediate choice with later endorsement and individual departure with collective departure. Session 13 distinguishes time shares, gross-revenue shares, and counterfactual revenue effects using the original synthetic calculation in M8 §8.2.5. Session 14 compares reasons for authority over continuation, including burdens on people whose peers remain. These comparisons fit the existing session blocks and preserve the midpoint activities. The [source guide](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) and [optional practice](../07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md) support extended discussion.
+
+## Pricing Comparisons Within Existing Sessions
+
+Session 3 uses slide 34 to distinguish comparable offers from selected transactions. Session 9 uses slide 40 to compare experimental burdens with feasible deployment alternatives. Session 14 uses slide 38 to distinguish an accurate price record, an inferred mechanism, and a justified rule. The [extended reading and optional exercise](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) support these discussions within the existing blocks.
 
 ---
 
@@ -10908,6 +10952,45 @@ An expected-outcome objective can make the shared marginal distributions suffici
 
 The unity argument raises a related question about how supported claims belong together (Betti, 2015, chs. 2–3). Separate outcome margins need a joint specification before they describe individual effects. This is a methodological connection: statistical non-identification establishes no ontological conclusion about facts or relations. The causal hierarchy itself helps articulate the missing information (Bareinboim et al., 2022; Emadi, 2026, [sources](../../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)). Its limits can therefore support criticism of overextended causal authority without discrediting causal reasoning as a whole.
 
+
+## 9.92 Pricing Rules and Public Justification
+
+\noindent A retailer replacing a common posted price with individual offers changes how customers compare terms and challenge their treatment. The managerial question includes which information may influence the price, how burdens are distributed, and which alternatives remain accessible. An increase in revenue can be accurately estimated while leaving these questions unresolved.
+
+### 9.92.1 Public Prices and Dependence
+
+\noindent The critique of opaque algorithmic prices connects price formation to fair exchange and the ability to contest terms (Teachout, 2026, [paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6827139), printed pp. 123–143, 147–177). A posted reference can reduce search costs and provide common evidence for complaints. Its existence also leaves room for exclusion, coercive circumstances, and an unaffordable price. The legitimacy of a rule therefore requires more than restoring a single number on a shelf.
+
+A historical distinction concerns the seller's loss from supplying a good and the buyer's special advantage or urgent need (Aquinas, *Summa Theologiae*, II–II, q. 77, a. 1, [text](https://www.logicmuseum.com/wiki/Authors/Thomas_Aquinas/Summa_Theologiae/Part_IIb/Q77)). In a hypothetical emergency sale, ask whether a surcharge finances additional provision or exploits the customer's inability to wait. The distinction requires evidence about costs, scarcity, available substitutes, and the affected person's circumstances. It supplies a reason to examine the transaction without establishing a universal cost-based pricing formula.
+
+The strongest economic response concerns information and adjustment. Connected local prices can transmit scarcity information without any person observing the whole market (Hayek, 1945, §§V–VI, [text](https://dev.oll.libertyfund.org/titles/hayek-the-use-of-knowledge-in-society-1945/read)). That argument accommodates local price differences and changing conditions. A criticism should identify how a particular pricing practice obstructs comparison or coordination, and compare the consequences of the proposed alternative.
+
+### 9.92.2 Familiar Prices and Moral Authority
+
+\noindent Customer expectations affect how a price change is received. Survey judgments about hypothetical transactions identify patterns of perceived entitlement, including distinctions between protecting a firm's prior profit and exploiting a demand increase. The original study explicitly treats these patterns as descriptive and notes that accepted reference transactions need not be just (Kahneman, Knetsch, and Thaler, 1986, pp. 729–730, [paper](https://eml.berkeley.edu/~saez/course131/Kahneman-FairnessConstraintProfit-1986.pdf)). The Canadian telephone-survey population and historical setting constrain applications to contemporary personalized pricing.
+
+A retailer can use fairness surveys to investigate customer expectations. Deciding whether those expectations deserve institutional support requires a further argument. A familiar charge can become normalized through dependence; an unfamiliar discount can create defensible access. Moral assessment asks what reasons support the distinction and who can reasonably reject the principle governing it.
+
+### 9.92.3 Welfare, Access, and Individual Objections
+
+\noindent Profit, aggregate consumer surplus, and the distribution of access describe different consequences. The personalized-pricing case in §9.14.2 preserves its modeled welfare comparison and field-tested revenue comparison. A favorable average or a majority receiving lower prices leaves the losses borne by other people to be considered. An optimized uniform counterfactual also depends on a demand model and the assumed alternatives.
+
+Competition alone does not settle distributional justification. A price-theoretic model can favor a lower price under income-sensitive utilitarian welfare even when the market clears competitively. Its common concave utility, income distribution, and rationing conditions make the normative and institutional premises visible (Kominers and Dworczak, 2025, §§2.1–2.3). Interpersonal utility comparisons require defense. A Scanlonian assessment instead examines the reasons of people in affected positions under competing principles (§§9.30–9.34).
+
+Consider an urgent buyer, a customer newly able to purchase through a discount, staff who provide the service, and a seller who incurs genuine additional costs. A rule against using vulnerability to raise prices must address whether the alternative restricts supply or access. A defense of differentiated pricing must address privacy, understanding, and the customer's ability to contest eligibility. The comparison concerns feasible principles and serious individual reasons; neither a survey majority nor total revenue settles it.
+
+### 9.92.4 Experimental Learning and Authority
+
+\noindent Random assignment provides evidence about responses under an experiment's conditions. Permission to impose those conditions requires reasons concerning the objective, exposure, and alternatives. An experiment can reduce uncertainty about a harmful practice, while secrecy, unnecessary burdens, or refusal to act on findings can undermine its justification (Meyer, 2015, pp. 288–290, 329–331; Calo, 2013, pp. 101–102; [readings](../../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/pricing_sources.json)).
+
+Compare a disclosed pilot, a charge ceiling, compensation, unrestricted deployment, and declining the change. Notice can change participation and hence the population to which the result applies. That consequence calls for an explicit estimand. It establishes no general necessity for secret experimentation. Review should have the authority to revise the objective and halt exposure when the justification fails (§6.60).
+
+### 9.92.5 Price Observations and the Unity of an Account
+
+\noindent A price record is created through a schema, a collection process, and institutional choices. It can accurately report an actual offer while omitting eligibility, unavailable alternatives, or the rule that generated it (§2.39). Those omissions limit an explanation without making the observed transaction fictional. The comparison needs a common specification of product, timing, customer conditions, and full terms.
+
+The connection to the unity problem concerns the support for bringing separate observations into one explanation (§§9.60, 9.89). A collection of unequal prices establishes no single mechanism. A fitted account requires evidence linking the observations to that mechanism, and a recommendation requires reasons for its governing principle. Price dispersion alone establishes neither an ontological conclusion about facts nor a moral conclusion about the seller.
+
 ---
 
 ## Source: 01_Resources/16_AI_Experimentation_and_Pricing/README.md
@@ -10934,6 +11017,10 @@ Primary texts on critique and respect for persons (Kant, 1781/1787, 1785) and ph
 ## Individual Reasons and Competitive Conduct
 
 The [contractualist assessment](SCANLON_ASSESSMENT.md) adds demand identification, individual burdens, experimental risk, and the mobile-targeting case (Dubé et al., 2017). The [antitrust guide](ANTITRUST_AND_REASONS.md) connects federal legal elements to the reasons of affected customers and the safeguards owed to an accused firm. Five executed programs and four TikZ figures accompany M4 §4.28, M6 §6.37, and M9 §§9.34–9.39. Replication access is recorded separately from the published-table reconstruction.
+
+## Public Prices and Experimental Authority
+
+[Pricing Rules, Public Comparisons, and Justification](../50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) assesses algorithmic-pricing criticism against historical price arguments, descriptive fairness research, experimental ethics, and distributional price theory. M2 §2.39, M6 §6.60, M8 §8.37, and M9 §9.92 preserve the distinction between an observed price, a generating mechanism, and a justified rule.
 
 ---
 
@@ -17843,6 +17930,10 @@ Read [M9 §§9.76–9.82](../../06_Lecture_Notes/modules/M09_Marketing_Dialectic
 
 For the electricity case, identify the project commitment, the possible recovery path, the household outcome, and the resident's opportunity to participate. For engagement, distinguish intertemporal consistency from authority over a stopping purpose. For enforcement, compare an information request with a final penalty before defending the evidentiary threshold. These remain optional, ungraded activities.
 
+## Pricing Rules and Public Comparisons
+
+The [optional, ungraded pricing exercise](PRICING_RULES.md) compares inventory, targeting, and random assignment as explanations for unequal offers. Students examine disclosure, experimental alternatives, supply responses, access, and reasonable rejection. It supplements the existing calculations and creates no new assessment requirement.
+
 ---
 
 ## Source: 01_Resources/15_Marketing_Dialectics/08_Logic_and_Analytical_Arguments/README.md
@@ -20872,6 +20963,10 @@ These are conditional criticisms of arguments and actions. The readings contain 
 [M9 §§9.76–9.82](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md) includes the detailed argument, complete Python, and an Illinois-color TikZ diagram. [The reproducible examples](../../03_Data_and_Code/Price_Theory_and_Justification/README.md) use constructed budgets and dollar incidence; they estimate no real misconduct. [Optional practice](../../07_Labs/Scanlon_Pricing/README.md#price-theory-and-moral-permission) asks students to defend both the recommendation and its strongest criticism.
 
 Sessions 5 and 14 select examples within their existing discussion blocks. The [statistical-virtues guide](../48_Statistical_Virtues_and_Ontology/README.md), [engagement readings](../49_Online_Engagement_and_Agency/README.md), and [evidence-standards collection](../47_Evidence_Standards_and_Error_Costs/README.md) provide related cases. Historical antitrust arguments are distinguished from the separately maintained record of current legal scope. [Verification](VERIFICATION.md) records retrieval, numerical checks, and rendered outputs.
+
+## Pricing Rules and Public Justification
+
+The [critical review of Unjust Prices and related work](UNJUST_PRICES.md) adds an [11-record source catalog](pricing_sources.json), measurement and experimental-design applications, and an [optional pricing exercise](../../07_Labs/Scanlon_Pricing/PRICING_RULES.md). The review distinguishes public comparability, perceived fairness, welfare objectives, and reasonable rejection. Its [verification record](PRICING_VERIFICATION.md) identifies source versions and release checks.
 
 ---
 
@@ -29817,6 +29912,339 @@ Explain which preference evidence has authority in your recommendation and why. 
 ## Revise the Decision: Four Minutes
 
 Give a brief recommendation with a factual premise, a normative premise, a feasible alternative, and a condition for revision. Specify separate commercial, experiential, and agency outcomes. Include follow-up among people who leave the platform, a plan for missing responses, and the unit of assignment if peers can affect one another. Identify which question remains unresolved rather than forcing all outcomes into an unsupported welfare score.
+
+---
+
+## Source: 01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md
+
+# Pricing Rules, Public Comparisons, and Justification
+
+A retailer choosing a pricing system must decide which information may influence an offer, how customers can compare terms, and who bears the cost of learning. Revenue estimates answer only part of that decision. A useful comparison also identifies access, customer losses, privacy, alternatives, and the reasons supporting different treatment.
+
+The starting reading is [Unjust Prices](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6827139) (Teachout, 2026), read in the 90-page working version with printed pages 101–190. It argues that personalized, rapidly changing, and experimental prices expose disagreements about fair exchange that a common public price can obscure. The [source catalog](pricing_sources.json) records the inspected version and related readings. This is a focused review of the principal historical, economic, behavioral, and research-ethics arguments, with access and inspection limits recorded for each source.
+
+## Distinctions That Change the Decision
+
+| Pricing Practice | Evidence Needed to Describe It | Question for Justification |
+| --- | --- | --- |
+| Prices responding to aggregate demand, inventory, or cost | Time, location, availability, cost changes, and the rule used | Who receives scarce supply, and how does the rule affect replenishment? |
+| Prices using individual information | Features actually used, data provenance, eligibility, and counterfactual offers | Does the purpose justify using this information and imposing the resulting terms? |
+| Randomized price offers | Assignment probabilities, exposure history, eligibility, and offer duration | Are the experimental arms, burdens, and learning objective defensible? |
+| Fees, discounts, and ranked offers | All-in price, default quantities, membership conditions, and alternatives shown | Can customers understand and contest the comparison? |
+
+These mechanisms can coexist. A difference between two screenshots establishes a difference in displayed offers under recorded conditions. Identifying its cause requires further evidence. Vendor capabilities and commercial incentives supply hypotheses about deployment. The requested paper itself acknowledges uncertainty about the prevalence of surveillance pricing (printed pp. 120–121).
+
+## The Strongest Contributions
+
+**A price is part of an institution.** Historical accounts connect just price to reciprocal exchange, dependence, and public utility provision (Boyd, 2018, abstract inspected). An individualized offer can change the customer's ability to compare terms and organize a complaint even when the offer remains profitable to accept. Public disclosure can improve comparison while leaving affordability and exclusion unresolved.
+
+**The reason for a price difference matters.** The distinction between a seller's sacrifice and a buyer's special need provides a demanding question about exploiting vulnerability (Aquinas, *Summa Theologiae*, II–II, q. 77, a. 1). Apply it to a hypothetical urgent purchase: does the increase cover additional provision costs, or capture the customer's inability to wait? The answer requires evidence about both circumstances. This historical argument supplies a moral distinction, not a current statutory formula.
+
+**Experimental learning allocates burdens.** A price test can expose customers to losses for the benefit of future decisions. A defensible protocol addresses the purpose, relevant alternatives, data use, severity, duration, stopping conditions, and correction. A proposal for consumer research review treats governance as an institutional design problem and acknowledges the risk of capture and procedural gaming (Calo, 2013, pp. 98–102). It is a proposed institution, not a description of a legal requirement.
+
+## Counterarguments the Critique Must Answer
+
+**The knowledge argument does not require universal visibility or fixed prices.** The tin example concerns dispersed knowledge transmitted through connected local prices; it explicitly allows transport-related price differences and relies on adaptation (Hayek, 1945, §§V–VI). A criticism of opaque offers should identify which connection, comparison, or adjustment fails. Price variation alone establishes neither the collapse of market communication nor monopoly power.
+
+**Perceived fairness and justified fairness have different evidentiary roles.** Telephone surveys in Toronto and Vancouver during 1984–1985 elicited judgments about hypothetical transactions. The authors explicitly deny normative status for their descriptive rules and explain that a familiar reference transaction can become accepted without being just (Kahneman, Knetsch, and Thaler, 1986, pp. 729–730). These findings motivate investigation of customer expectations; they neither settle a moral principle nor measure current reactions to algorithmic pricing.
+
+**Economic welfare criteria differ.** The requested paper uses “welfarist” as shorthand for total-welfare analysis. Consumer surplus, total monetary surplus, and a utilitarian objective with income-sensitive marginal utilities can rank policies differently. A competitive price can fail to maximize the latter objective in a static model with income heterogeneity, common concave consumption utility, and uniform rationing below the clearing price (Kominers and Dworczak, 2025, §§2.1–2.3). The interpersonal utility comparison and rationing assumption are substantive premises. The model supplies no general endorsement of price caps or claim about their long-run effects.
+
+**A defense of experimentation can demand safeguards.** The corporate-experimentation argument acknowledges inadequate consent in the Facebook case and expressly rejects blanket permission for experiments. It compares learning with unchecked deployment and asks firms to respond to findings and communicate relevant results (Meyer, 2015, pp. 288–290, 329–331). A rigorous criticism must compare feasible options, including disclosed pilots, capped exposure, compensation, and declining the practice. Disclosure can change the estimand; that does not establish that all useful experimentation requires secrecy.
+
+**Personalization need not move every customer in the same direction.** The existing [pricing assessment](../16_AI_Experimentation_and_Pricing/SCANLON_ASSESSMENT.md) separates model-based consumer surplus from field-tested revenue and preserves the distinct benchmarks in the published personalized-pricing study (Dubé and Misra, 2023). The share receiving lower prices cannot substitute for the size and distribution of gains and losses. An optimized uniform price is also a constructed counterfactual whose assumptions need examination.
+
+## A Cited Empirical Result That Requires Care
+
+The November 20, 2025 preliminary disaster-pricing draft studies retailer scanner records for 2006–2019 and other supply information. Its within-state law changes involve Hawaii, Oregon, and Rhode Island, with limited disaster frequency. The authors distinguish suggestive evidence about existing laws from the effects of enforced price caps and reserve model estimation and welfare counterfactuals for later drafts (Dinerstein et al., 2025, pp. 4–5, §4.1).
+
+Three questions follow. Which pricing effects remain compatible with the uncertainty intervals? How do law adoption, disaster declaration, and enforcement select the comparison? Which conclusions concern recorded transactions, stockouts, or unmet demand? Failure to detect a law effect establishes no equivalence between enforced caps and unrestricted pricing. This review inspects the argument and design; it does not reestimate the confidential data or calculate the study's power.
+
+## Connection to Facts, Artifacts, and Dialectics
+
+A transaction can be accurately recorded even when its generating rule remains unknown. A common benchmark must specify the product, customer eligibility, time, channel, availability, and full terms. Defining those objects makes the comparison inspectable; it does not make a desired comparison true. The connection to the unity problem is methodological: isolated observations need a warranted account of how they belong together. Price dispersion establishes no metaphysical nonexistence of facts.
+
+A Scanlonian comparison asks which general pricing principle people in affected positions could reasonably reject. Include a customer facing an urgent need, someone who gains access through a discount, staff who supply the service, and a seller bearing genuine costs. Explain the strongest objection to each feasible alternative, including a uniform price that excludes some customers. Neither aggregate revenue nor a public vote settles that comparison. The relevant reading on reasonable rejection is reused from [the existing philosophical catalog](catalog.json), C13.
+
+## Course Use
+
+- [M2 §2.39](../../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md): the observation unit and the missing offers in transaction data.
+- [M6 §6.60](../../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md): assignment, informed consent, feasible alternatives, and experimental burdens.
+- [M8 §8.37](../../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md): compare pricing policies under several objectives.
+- [M9 §9.92](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md): public prices, historical arguments, empirical fairness, and reasonable rejection.
+- [Optional pricing exercise](../../07_Labs/Scanlon_Pricing/PRICING_RULES.md): formulate rival explanations and defend an alternative policy. Sessions 3, 9, and 14 select these comparisons within their existing allocations.
+
+The [verification record](PRICING_VERIFICATION.md) distinguishes source inspection, compilation, and rendered review. Original papers retain their rights and are excluded from public Git.
+
+---
+
+## Source: 01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/pricing_sources.json
+
+{
+  "collection": "Pricing Rules, Public Comparisons, and Justification",
+  "scope": "Focused citation-chain review; inspection scope is source-specific, not an exhaustive review of all related work.",
+  "records": [
+    {
+      "id": "JP01",
+      "authors": "Zephyr Teachout",
+      "year": 2026,
+      "title": "Unjust Prices: How Modern Algorithmic Pricing is Reviving Ancient Intuitions about Just Price",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6827139",
+      "inspection_scope": "Full 90-page PDF read, printed pp. 101–190. Legal and historical claims are distinguished from independent verification of current law.",
+      "teaching_insight": "Distinguish the mechanism that sets a price, its distributional effects, and the principle justifying it.",
+      "rights": "Original annotations and links are public. Source rights remain with their owners; downloaded originals are local reference copies excluded from Git.",
+      "modules": [
+        "M2",
+        "M6",
+        "M8",
+        "M9"
+      ],
+      "version": "90-page working file with California Law Review 115 (2027) running header; forthcoming, not treated as a published 2027 article. SSRN page displayed last revised 12 December 2026; search cache displayed an older 47-page revision. Hash identifies the inspected file.",
+      "local_path": "readings/04_Pricing_Rules/Teachout_WorkingPaper2026.pdf",
+      "bytes": 974261,
+      "sha256": "d5fe889d53c045e12a51f08d45e5da41d96ba327718da6ad59a938fe7f51083a",
+      "pdf_pages": 90
+    },
+    {
+      "id": "JP02",
+      "authors": "Thomas Aquinas",
+      "year": "thirteenth century",
+      "title": "Summa Theologiae, II–II, Question 77",
+      "url": "https://www.logicmuseum.com/wiki/Authors/Thomas_Aquinas/Summa_Theologiae/Part_IIb/Q77",
+      "inspection_scope": "Article 1, English translation and parallel Latin inspected online; focus on seller loss and buyer special advantage.",
+      "teaching_insight": "A historical argument about the basis for a charge; no current legal formula or complete account of medieval price theory.",
+      "rights": "Original annotations and links are public. Source rights remain with their owners; downloaded originals are local reference copies excluded from Git.",
+      "modules": [
+        "M2",
+        "M6",
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "id": "JP03",
+      "authors": "F. A. Hayek",
+      "year": 1945,
+      "title": "The Use of Knowledge in Society",
+      "url": "https://dev.oll.libertyfund.org/titles/hayek-the-use-of-knowledge-in-society-1945/read",
+      "inspection_scope": "Sections I–II and IV–VII inspected in online transcription, with focus on §§V–VI and the tin example. PDF endpoint failed certificate validation and was not retained.",
+      "teaching_insight": "The argument permits connected local prices and dispersed information. Variation alone does not refute coordination.",
+      "rights": "Original annotations and links are public. Source rights remain with their owners; downloaded originals are local reference copies excluded from Git.",
+      "modules": [
+        "M2",
+        "M6",
+        "M8",
+        "M9"
+      ]
+    },
+    {
+      "id": "JP04",
+      "authors": "Daniel Kahneman; Jack L. Knetsch; Richard Thaler",
+      "year": 1986,
+      "title": "Fairness as a Constraint on Profit Seeking: Entitlements in the Market",
+      "url": "https://eml.berkeley.edu/~saez/course131/Kahneman-FairnessConstraintProfit-1986.pdf",
+      "inspection_scope": "Full PDF retrieved; pp. 728–730 and concluding discussion inspected. Focus on sampling, descriptive status, reference transactions, and normalized terms.",
+      "teaching_insight": "Historical survey judgments supply descriptive evidence, not moral authority.",
+      "rights": "Original annotations and links are public. Source rights remain with their owners; downloaded originals are local reference copies excluded from Git.",
+      "modules": [
+        "M2",
+        "M6",
+        "M8",
+        "M9"
+      ],
+      "version": "American Economic Review 76(4):728–741; 15-page PDF includes archive cover.",
+      "local_path": "readings/04_Pricing_Rules/KahnemanKnetschThaler_AmericanEconomicReview1986.pdf",
+      "bytes": 706797,
+      "sha256": "f6a957f335bfa2853369f64fcbc1d08f26fd9e4b56eef6fe66420d5eb038f710",
+      "pdf_pages": 15
+    },
+    {
+      "id": "JP05",
+      "authors": "Michelle N. Meyer",
+      "year": 2015,
+      "title": "Two Cheers for Corporate Experimentation: The A/B Illusion and the Virtues of Data-Driven Innovation",
+      "url": "https://ctlj-dev.cu.law/wp-content/uploads/2015/08/Meyer-final.pdf",
+      "inspection_scope": "Full PDF retrieved; contents, pp. 288–290 and 329–331 inspected. No claim to have read all intervening legal analysis.",
+      "teaching_insight": "Compare experimentation with actual deployment alternatives while preserving consent, risk, response, and communication concerns.",
+      "rights": "Original annotations and links are public. Source rights remain with their owners; downloaded originals are local reference copies excluded from Git.",
+      "modules": [
+        "M2",
+        "M6",
+        "M8",
+        "M9"
+      ],
+      "version": "Colorado Technology Law Journal 13:273–332.",
+      "local_path": "readings/04_Pricing_Rules/Meyer_ColoradoTechnologyLawJournal2015.pdf",
+      "bytes": 678776,
+      "sha256": "3f751e7a96999f120b48c9d227d83dd5314ca561d7fb1c3ae23ad8f0758afd74",
+      "pdf_pages": 60
+    },
+    {
+      "id": "JP06",
+      "authors": "Ryan Calo",
+      "year": 2013,
+      "title": "Consumer Subject Review Boards: A Thought Experiment",
+      "url": "https://bigdata.fpf.org/wp-content/uploads/2015/11/Calo-Consumer-Subject-Review-Boards.pdf",
+      "inspection_scope": "Six-page original retrieved; abstract and pp. 98–102 inspected. Historical claims about legal coverage are not imported as current law.",
+      "teaching_insight": "Consumer research governance requires authority and safeguards against capture; a committee is not sufficient by itself.",
+      "rights": "Original annotations and links are public. Source rights remain with their owners; downloaded originals are local reference copies excluded from Git.",
+      "modules": [
+        "M2",
+        "M6",
+        "M8",
+        "M9"
+      ],
+      "version": "Stanford Law Review Online 66:97–102.",
+      "local_path": "readings/04_Pricing_Rules/Calo_StanfordLawReviewOnline2013.pdf",
+      "bytes": 169637,
+      "sha256": "c926dbacad0bf7b62c91b39d63cd5a64f1e260de1b6374db9cf66a941358f4d5",
+      "pdf_pages": 6
+    },
+    {
+      "id": "JP07",
+      "authors": "Scott Duke Kominers; Piotr Dworczak",
+      "year": 2025,
+      "title": "A Price Theory of Price Gouging",
+      "url": "https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/1/2465/files/2025/07/Price-gouging.pdf",
+      "inspection_scope": "Full 21-page PDF retrieved; introduction, framework, welfare criterion, rationing assumption, and definition inspected (PDF pp. 2–7). Later derivations and policy extensions not fully reviewed.",
+      "teaching_insight": "Distinguish Pareto efficiency from income-sensitive utilitarian welfare; identify interpersonal comparisons, rationing, and static scope.",
+      "rights": "Original annotations and links are public. Source rights remain with their owners; downloaded originals are local reference copies excluded from Git.",
+      "modules": [
+        "M2",
+        "M6",
+        "M8",
+        "M9"
+      ],
+      "version": "July 4, 2025; author order follows the PDF, which identifies it as certified random order.",
+      "local_path": "readings/04_Pricing_Rules/KominersDworczak_WorkingPaper2025.pdf",
+      "bytes": 430719,
+      "sha256": "5744969026ade5e056f55c43b4be6d1ac61e334c048d94b30c4175fef9356a01",
+      "pdf_pages": 21
+    },
+    {
+      "id": "JP08",
+      "authors": "Michael Dinerstein; Nadia Lucas; Ishan Nath; Johanna Rayl",
+      "year": 2025,
+      "title": "The Effects and Effectiveness of Emergency Price Controls During Natural Disasters",
+      "url": "https://jrayl.github.io/files/Dinerstein_Lucas_Nath_Rayl_PriceGouging.pdf",
+      "inspection_scope": "Full 47-page PDF retrieved; abstract, introduction, sample discussion, and §4.1 law-comparison discussion inspected, including pp. 4–5 and 24. No reestimation, replication, or study-specific power calculation.",
+      "teaching_insight": "Existing-law comparisons and enforced-cap counterfactuals differ; the inspected draft defers model estimation and counterfactual exercises.",
+      "rights": "Original annotations and links are public. Source rights remain with their owners; downloaded originals are local reference copies excluded from Git.",
+      "modules": [
+        "M2",
+        "M6",
+        "M8",
+        "M9"
+      ],
+      "version": "November 20, 2025 preliminary draft.",
+      "local_path": "readings/04_Pricing_Rules/DinersteinLucasNathRayl_WorkingPaper2025.pdf",
+      "bytes": 5412537,
+      "sha256": "58f3fa7bc9a78c13b790fe17684bf37cd258a49682e982c81d5b8e85091ca636",
+      "pdf_pages": 47
+    },
+    {
+      "id": "JP09",
+      "authors": "William Boyd",
+      "year": 2018,
+      "title": "Just Price, Public Utility, and the Long History of Economic Regulation in America",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3176224",
+      "inspection_scope": "Original abstract and metadata inspected. The Yale PDF download returned verification HTML and was discarded; no full-text reading claimed.",
+      "teaching_insight": "Historical link between reciprocal exchange, economic coercion, and utility rate institutions.",
+      "rights": "Original annotations and links are public. Source rights remain with their owners; downloaded originals are local reference copies excluded from Git.",
+      "modules": [
+        "M2",
+        "M6",
+        "M8",
+        "M9"
+      ],
+      "version": "Yale Journal on Regulation 35:721–777."
+    },
+    {
+      "id": "JP10",
+      "authors": "Jean-Pierre Dubé; Sanjog Misra",
+      "year": 2023,
+      "title": "Personalized Pricing and Consumer Welfare",
+      "url": "https://www.nber.org/papers/w23775",
+      "inspection_scope": "Reuses existing inspected June 2021 working version and published-table assessment; full article not newly reread for this update.",
+      "teaching_insight": "Preserve separate modeled welfare and field revenue comparisons, including their distinct benchmarks.",
+      "rights": "Original annotations and links are public. Source rights remain with their owners; downloaded originals are local reference copies excluded from Git.",
+      "modules": [
+        "M2",
+        "M6",
+        "M8",
+        "M9"
+      ],
+      "version": "Published Journal of Political Economy 131(1), 2023; existing course R02 records the local 2021 file.",
+      "existing_record": "../16_AI_Experimentation_and_Pricing/catalog.json#R02"
+    },
+    {
+      "id": "JP11",
+      "authors": "T. M. Scanlon",
+      "year": 1998,
+      "title": "What We Owe to Each Other",
+      "url": "https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf",
+      "inspection_scope": "Reuses existing selected primary-text assessment, pp. 192–196, in catalog.json C13. No new full-book reading claimed.",
+      "teaching_insight": "Reasonable rejection concerns defensible principles and individual reasons, not a survey vote.",
+      "rights": "Original annotations and links are public. Source rights remain with their owners; downloaded originals are local reference copies excluded from Git.",
+      "modules": [
+        "M2",
+        "M6",
+        "M8",
+        "M9"
+      ],
+      "existing_record": "catalog.json#C13"
+    }
+  ]
+}
+
+---
+
+## Source: 01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PRICING_VERIFICATION.md
+
+# Pricing Research and Course Verification
+
+Revision: `pricing-rules-and-public-justification`.
+
+## Sources and Reading Scope
+
+The [11-record catalog](pricing_sources.json) covers the requested paper and related philosophical, economic, behavioral, and research-ethics sources. The 90-page *Unjust Prices* working draft was read in full. Other entries specify selected passages, abstract-only inspection, or reuse of previously inspected course readings. The review does not claim an exhaustive reading of the entire bibliography or all related scholarship.
+
+Six newly retained PDFs are local reference copies in the ignored `readings/04_Pricing_Rules/` folder. File sizes, SHA-256 hashes, page counts, and Git exclusions were checked. The requested file has 90 pages and printed pagination 101–190; the catalog distinguishes its forthcoming journal header and SSRN revision metadata from publication status. The Yale download for the historical public-utility essay returned verification HTML, so only its inspected abstract is used. The market-knowledge article was read in an online transcription after its PDF endpoint failed certificate validation.
+
+The review preserves counterarguments and consequential limits. Historical fairness responses are descriptive. Economic welfare criteria need explicit premises. Corporate-experimentation defenses include qualifications concerning consent and risk. The disaster-pricing draft postpones model estimation and welfare counterfactuals. No confidential data were reestimated, no study-specific power calculation was performed, and no current legal finding is asserted.
+
+## Teaching Changes
+
+M2 §2.39 defines price observations and comparison conditions. M6 §6.60 compares experimental alternatives. M8 §8.37 separates policy objectives. M9 §9.92 develops public comparability, historical arguments, fairness judgments, individual reasons, and the relationship between records and explanation. The hypothetical pricing exercise is optional and ungraded.
+
+Sessions 3, 9, and 14 retain their existing slide and time allocations. The revision changes slide 34, slide 40, and slide 38 respectively. The shared figure in Session 14 continues to identify its household-cost example and adds a retail application in the explanatory text. Artwork and analytical figure sources remain unchanged.
+
+## Verification Scope
+
+The lecture-note builder and the three affected slide builds completed. Generated Markdown and LaTeX companions carry the same substantive content. The combined lecture PDF was regenerated with session bookmarks. The slide checker verified 15 sessions, 45 slides per session, 675 scheduled slides, 170 minutes per meeting, and all 15 midpoint activities. It checked 1,072 local links. The lecture-code checker verified 165 matching, syntactically valid source blocks; this update adds no numerical calculation or claim of newly executing every existing example.
+
+Rendered review covered each revised slide and the added prose with its page continuations in both note volumes. A short continuation at the end of M2 was tightened before the final build. The build logs contain underfull-box and existing package-encoding warnings; no overfull-box or unresolved-reference warning was found in the checked outputs. Review concerns the changed material, rather than a fresh visual inspection of every preexisting page.
+
+Release checks also cover the explicit LLM-context paths, relative links in changed Markdown, JSON syntax, source-file exclusions, and the absence of tracked private collaboration folders. The final PDF counts are recorded in `course.json`. Downloaded originals and temporary extraction or rendering files are excluded from publication.
+
+---
+
+## Source: 07_Labs/Scanlon_Pricing/PRICING_RULES.md
+
+# Pricing Rules and Reasons Owed to Customers
+
+This optional, ungraded discussion uses a hypothetical retailer. It creates no new submission requirement or deadline. Read the [pricing guide](../../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) and M9 §9.92.
+
+Two customers report different prices for an apparently identical essential product. One needed immediate delivery; the other could wait. A manager proposes a randomized discount pilot and claims that higher revenue would justify rollout. The scenario supplies no evidence about the rule that generated the reported offers.
+
+1. Specify the observations needed to compare the offers: product, quantity, timestamp, channel, delivery, availability, membership, fees, and eligibility. Include people who received an offer and declined it. Explain how a transaction-only sample changes the population.
+2. Develop rival accounts involving inventory, service costs, individual targeting, and random assignment. State which records would distinguish them. Separate a reason to investigate from an established finding of misconduct.
+3. Compare a posted uniform price, a disclosed eligibility discount, and a bounded randomized pilot. Identify the learning objective, affected population, feasible notice or consent, burden limits, stopping conditions, and correction. Consider a public baseline that is itself unaffordable.
+4. Give the strongest reason for and against each option from the positions of the urgent buyer, a customer newly able to purchase, the people supplying the service, and the seller. Explain the principle governing different treatment. Assess whether anonymizing the data would answer the objection about the price itself.
+5. Distinguish the information supplied by profit, consumer surplus, access, survey fairness, and reasonable rejection. Read the original fairness paper's distinction between descriptive opinion and normative judgment. Explain which further premises would support the manager's recommendation.
+6. Challenge your own proposal. Consider learning forgone, supply responses, administrative burdens, privacy, and exclusions. State the evidence or reason that would change your judgment.
+
+An LLM can help generate rival mechanisms and locate passages. Verify those passages and the source version before using its interpretation. An invented customer quote, fitted demand curve, or legal rule remains unusable as empirical evidence. The scenario requires no collection of personal information or live price experiment.
 
 ---
 

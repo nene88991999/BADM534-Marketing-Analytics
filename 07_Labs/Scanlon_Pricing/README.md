@@ -34,3 +34,7 @@ Read [M9 §§9.76–9.82](../../06_Lecture_Notes/modules/M09_Marketing_Dialectic
 5. Distinguish a moral violation under established premises from an unverified empirical allegation and from a legal violation. Do not infer any of them from school affiliation or a method's name.
 
 For the electricity case, identify the project commitment, the possible recovery path, the household outcome, and the resident's opportunity to participate. For engagement, distinguish intertemporal consistency from authority over a stopping purpose. For enforcement, compare an information request with a final penalty before defending the evidentiary threshold. These remain optional, ungraded activities.
+
+## Pricing Rules and Public Comparisons
+
+The [optional, ungraded pricing exercise](PRICING_RULES.md) compares inventory, targeting, and random assignment as explanations for unequal offers. Students examine disclosure, experimental alternatives, supply responses, access, and reasonable rejection. It supplements the existing calculations and creates no new assessment requirement.

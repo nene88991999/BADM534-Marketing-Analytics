@@ -1650,14 +1650,14 @@
       },
       {
         "kind": "bullets",
-        "title": "Honest Comparisons",
+        "title": "Comparable Price Offers",
         "bullets": [
-          "Keep denominators and scales visible.",
-          "Preserve missing outcomes and relevant subgroup variation.",
-          "Avoid presenting a filtered descriptive pattern as a general causal effect."
+          "Match product, timing, eligibility, delivery, and all-in price.",
+          "Include declined offers; purchases form a selected sample.",
+          "Different prices leave the generating rule to be established."
         ],
-        "notes": "A technically correct chart can still communicate a stronger claim than the evidence supports. The reader's likely interpretation matters when selecting a title and comparison.",
-        "source": "ETHICS_AND_REGULATION.md, M2-M3."
+        "notes": "A screenshot records an offer under particular conditions. Preserve those conditions and distinguish the displayed quote from the transaction price. Inventory changes, service costs, individual targeting, and random assignment can produce price differences. Comparison requires evidence about the relevant mechanism. Keep denominators and missing outcomes visible; a selected descriptive pattern does not establish a general causal effect. M2 §2.39 connects this example to the broader principles for honest charts.",
+        "source": "M2 §2.39; Teachout (2026), printed pp. 113–121. [Source review](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md)"
       },
       {
         "kind": "figure",
@@ -5407,12 +5407,12 @@
         "kind": "bullets",
         "title": "Who Ought to Bear Experimental Risk?",
         "bullets": [
-          "Unbiased estimation supplies part of the justification for a decision.",
-          "Exposure, severity, and feasible alternatives shape each person’s objection.",
-          "Compare a price ceiling, compensation, and less burdensome offers."
+          "Specify the learning objective, exposure, and relevant alternatives.",
+          "Compare a disclosed pilot, charge limits, compensation, and deployment.",
+          "Assignment supports inference; each imposed burden needs reasons."
         ],
-        "notes": "Expected loss helps describe exposure. Scanlonian justification requires a principle and reasons, including the purpose and value of learning and the interests of those who bear costs. Ex ante and ex post contractualism differ; a small probability alone does not establish acceptability. Suikkanen (2019) proposes one synthesis. Even exact measurement of the revenue contrast leaves reasons concerning the objective and exposure unresolved. M9 §§9.34.3–9.34.5 compares instrumentally rational conduct with reasonable principles across pricing and public reassurance.",
-        "source": "https://doi.org/10.1007/s10892-019-09282-6 ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md"
+        "notes": "Expected loss helps describe exposure. Scanlonian justification requires a principle and reasons, including the purpose and value of learning and the interests of those who bear costs. Ex ante and ex post contractualism differ; a small probability alone does not establish acceptability. Suikkanen (2019) proposes one synthesis. Even exact measurement of the revenue contrast leaves reasons concerning the objective and exposure unresolved. M9 §§9.34.3–9.34.5 compares instrumentally rational conduct with reasonable principles across pricing and public reassurance. The price-experiment comparison in M6 §6.60 evaluates testing against realistic deployment alternatives. Meyer (2015, pp. 329–331) expressly denies blanket permission for corporate experiments and calls for responding to findings. Teachout (2026, printed pp. 178–187) emphasizes authority and unequal burdens. Disclosure can change behavior and participation, so define the resulting estimand. Calo (2013, pp. 101–102) proposes consumer research review as an institutional alternative; its authority and independence need evaluation.",
+        "source": "https://doi.org/10.1007/s10892-019-09282-6 ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md [Pricing research review](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md)"
       },
       {
         "kind": "figure",
@@ -8536,13 +8536,13 @@
       },
       {
         "kind": "figure",
-        "title": "Created Records and Reasons Owed to People",
+        "title": "Price Records and Reasons Owed to People",
         "figure": "../06_Lecture_Notes/figures/M09_artifact_justification.tex",
         "caption": "Creation, evidential warrant, and justification require different premises.",
-        "description": "Creation concerns purpose, schema, authority, and revision. Evidence concerns events, coverage, and comparison. Justification concerns people, objections, and alternatives. An objection can require changes to the evidence or the practice.",
-        "notes": "The artifactual application asks who designed the record and what practices govern it (Thomasson, 2003, 2014). The analogy with fictional characters concerns creation and dependence, leaving actual people distinct from their representation (Thomasson, 1999). Accurate charges leave the causal and moral questions open. Ask who can contest a category and which feasible alternative addresses the person’s burden (Scanlon, 1998). A document used as evidence can be mistaken. Its evidential role differs from the philosophical role of a truthmaker, and the truthmaker role differs from the role of unifying a complex (M9 §9.60.5). Calling records artifacts identifies creation and dependence; it does not make their referents fictional or establish the truth of the recorded claims. The review attributes the artifactual theory of fictional characters without attributing the invention of the adjective itself (M9 §9.89.3).",
-        "source": "M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md",
-        "context": "Household electricity records: institutions choose the categories and access rules used to evaluate costs."
+        "description": "Creation concerns purpose, schema, authority, and revision. Evidence concerns events, coverage, and comparison. Justification concerns people, objections, and alternatives. An objection can require changes to the evidence or the practice. The lower questions concern household-cost claims; the accompanying retail example applies the same distinctions to price offers.",
+        "notes": "The artifactual application asks who designed the record and what practices govern it (Thomasson, 2003, 2014). The analogy with fictional characters concerns creation and dependence, leaving actual people distinct from their representation (Thomasson, 1999). Accurate charges leave the causal and moral questions open. Ask who can contest a category and which feasible alternative addresses the person’s burden (Scanlon, 1998). A document used as evidence can be mistaken. Its evidential role differs from the philosophical role of a truthmaker, and the truthmaker role differs from the role of unifying a complex (M9 §9.60.5). Calling records artifacts identifies creation and dependence; it does not make their referents fictional or establish the truth of the recorded claims. The review attributes the artifactual theory of fictional characters without attributing the invention of the adjective itself (M9 §9.89.3). The same distinction applies to retail offers in M9 §9.92. A true record of different prices leaves inventory, eligibility, service, targeting, and random assignment as competing explanations. A public benchmark can aid comparison while remaining unaffordable. Historical fairness surveys describe attitudes, while reasonable rejection evaluates principles. Compare the urgent buyer, a customer newly able to purchase, service providers, and the seller bearing actual costs. The mechanism and moral assessment both require premises beyond the recorded charge.",
+        "source": "M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md M9 §9.92; [Pricing source review](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md)",
+        "context": "Household bills and retail offers: distinguish records, explanations, and justified policy."
       },
       {
         "kind": "figure",

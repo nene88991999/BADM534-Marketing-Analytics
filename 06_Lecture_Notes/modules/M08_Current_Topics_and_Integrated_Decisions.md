@@ -1466,3 +1466,12 @@ A media allocation model selects recipients through its objective and constraint
 ## 8.36 Adaptive Interfaces and Customer Understanding
 
 The [Grubhub case](../cases/Grubhub.md) compares a synthetic adaptive policy that maximizes conversion with one that constrains eligibility by comprehension. The assumed response probabilities and constraint are explicit. The allocation changes because the governing objective changes; an actual deployment would require independent measurement of understanding and its uncertainty.
+
+
+## 8.37 Pricing Rules and the Objective Being Pursued
+
+\noindent A manager evaluating personalized or changing prices must specify the comparison policy. A posted uniform price, a cost-responsive schedule, an eligibility discount, and a randomized pilot can differ in access, revenue, privacy, and customer understanding. Evaluate supply incentives and customer burdens over the same horizon. Include people excluded from purchase and distinguish actual compensation from the possibility of compensating them.
+
+Competitive allocation and a particular social welfare objective need not agree. A static model with income heterogeneity and concave consumption utility can favor lowering a competitive clearing price under specified rationing conditions. Interpersonal utility comparisons and uniform rationing support that result; dynamic replenishment and alternative redistribution policies require further analysis (Kominers and Dworczak, 2025, §§2.1–2.3, [paper](https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/1/2465/files/2025/07/Price-gouging.pdf)). These premises should accompany any application to emergency purchases.
+
+A public benchmark helps customers compare and challenge terms. Publicity alone leaves open whether the price excludes people or whether a differentiated offer expands access on defensible terms. M2 §2.39 defines the observation; M6 §6.60 evaluates experimental alternatives; M9 §9.92 examines the reasons supporting the pricing rule. The [source guide](../../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) also separates evidence about weakly enforced existing laws from the unestimated consequences of enforced price caps.

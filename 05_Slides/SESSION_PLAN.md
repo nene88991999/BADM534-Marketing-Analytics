@@ -223,3 +223,7 @@ Session 1, slide 34, and Session 14, slide 12, separate architectural possibilit
 ## Regret and Collective Exit
 
 Session 7 examines the timing, meaning, and denominator of regret reports. Session 12 compares immediate choice with later endorsement and individual departure with collective departure. Session 13 distinguishes time shares, gross-revenue shares, and counterfactual revenue effects using the original synthetic calculation in M8 §8.2.5. Session 14 compares reasons for authority over continuation, including burdens on people whose peers remain. These comparisons fit the existing session blocks and preserve the midpoint activities. The [source guide](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) and [optional practice](../07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md) support extended discussion.
+
+## Pricing Comparisons Within Existing Sessions
+
+Session 3 uses slide 34 to distinguish comparable offers from selected transactions. Session 9 uses slide 40 to compare experimental burdens with feasible deployment alternatives. Session 14 uses slide 38 to distinguish an accurate price record, an inferred mechanism, and a justified rule. The [extended reading and optional exercise](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) support these discussions within the existing blocks.

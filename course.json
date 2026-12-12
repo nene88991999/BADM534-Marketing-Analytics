@@ -604,7 +604,11 @@
     "03_Data_and_Code/Auxiliary_Data/CALIBRATION.md",
     "01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md",
     "01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md",
-    "07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md"
+    "07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md",
+    "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md",
+    "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/pricing_sources.json",
+    "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PRICING_VERIFICATION.md",
+    "07_Labs/Scanlon_Pricing/PRICING_RULES.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -653,12 +657,12 @@
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "regret-agency-and-collective-exit",
+    "revision": "pricing-rules-and-public-justification",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 882,
+    "pages": 885,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -872,7 +876,7 @@
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "regret-agency-and-collective-exit",
+    "revision": "pricing-rules-and-public-justification",
     "context_subtitles": 73,
     "artwork_review": "05_Slides/assets/aesthetic_review.json",
     "artwork_reviewed_on": "2026-12-03"
@@ -1020,7 +1024,7 @@
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 292,
+    "pages": 294,
     "figures_count": 45,
     "updated_on": "2026-12-07",
     "glossary": "06_Lecture_Notes/Glossary.md",
@@ -1535,7 +1539,7 @@
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "regret-agency-and-collective-exit",
+  "revision": "pricing-rules-and-public-justification",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2643,5 +2647,25 @@
       "9.30"
     ],
     "reading_path": "06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
+  },
+  "pricing_rules_and_justification": {
+    "guide": "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md",
+    "catalog": "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/pricing_sources.json",
+    "verification": "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PRICING_VERIFICATION.md",
+    "practice": "07_Labs/Scanlon_Pricing/PRICING_RULES.md",
+    "source_records": 11,
+    "new_local_pdfs": 6,
+    "sections": [
+      "M2 §2.39",
+      "M6 §6.60",
+      "M8 §8.37",
+      "M9 §9.92"
+    ],
+    "sessions": [
+      3,
+      9,
+      14
+    ],
+    "scope": "Normative and methodological synthesis with source-specific reading scope; no new empirical estimates or current legal determination."
   }
 }
