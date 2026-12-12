@@ -219,3 +219,7 @@ Sessions 4 and 5 examine the empirical support for excluding source bias from pr
 ## Intelligence, Control, and Objectives
 
 Session 1, slide 34, and Session 14, slide 12, separate architectural possibility, evidence of control, and justified objectives. The [critical resource reading](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md) and M8 §8.30.3 and M9 §9.20.5 develop the comparison. Shared components can retain common errors and concentrated authority. The worksheet extension remains within the existing discussion time.
+
+## Regret and Collective Exit
+
+Session 7 examines the timing, meaning, and denominator of regret reports. Session 12 compares immediate choice with later endorsement and individual departure with collective departure. Session 13 distinguishes time shares, gross-revenue shares, and counterfactual revenue effects using the original synthetic calculation in M8 §8.2.5. Session 14 compares reasons for authority over continuation, including burdens on people whose peers remain. These comparisons fit the existing session blocks and preserve the midpoint activities. The [source guide](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) and [optional practice](../07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md) support extended discussion.

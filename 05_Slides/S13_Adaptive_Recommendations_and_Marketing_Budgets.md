@@ -19,6 +19,7 @@ Session 13. M8. 170 minutes.
 - [Synthetic Lecture Examples](../03_Data_and_Code/Lecture_Examples/README.md)
 - [Evidence Thresholds and the Costs of Error](../03_Data_and_Code/Evidence_Standards/README.md)
 - [Recurring mHealth Examples](../03_Data_and_Code/mHealth/recurring_examples/README.md)
+- [Regret and Collective Exit](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md)
 
 [Midpoint activity: A Budget with Competing Claims](activities/S13.md)
 
@@ -339,15 +340,15 @@ Resources assigned to one use are unavailable to another. Compare marginal conse
 
 Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 
-## Slide 28: Attention and the Optimization Target
+## Slide 28: Time, Revenue, and Welfare Are Different Quantities
 
-- A free service can require customer time and attention.
-- More exposure can benefit advertisers while burdening customers.
-- Evaluate voluntary use and customer outcomes alongside engagement.
+- Synthetic viewing block: 31 minutes in A; 69 in B.
+- At half or twice B's revenue per minute, A earns 18.34% or 47.33% of total revenue.
+- Removing A also requires a substitution counterfactual.
 
-Tim Wu's Blind Spot discusses attention markets and the difficulty of analyzing exchanges without a monetary user price. A course application should measure time, control, and value rather than equate engagement with welfare.
+Tim Wu's Blind Spot discusses attention markets and the difficulty of analyzing exchanges without a monetary user price. A course application should measure time, control, and value rather than equate engagement with welfare. The original course calculation holds category B at one revenue unit per minute. A has no psychological or clinical interpretation. Under equal rates, removing A with zero, half, or full replacement by B gives revenue-loss shares of 31%, 15.5%, and zero. The published 31% self-control result is a model-implied change in use among selected adults (Allcott et al., 2022); it does not label minutes or estimate revenue from regret. Revenue effects require additional evidence about prices, ad load, and behavioral responses. M8 §8.2.5 contains complete runnable Python.
 
-Source: (Wu, 2019). https://scholarship.law.columbia.edu/faculty_scholarship/2029/
+Source: ../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md; (Wu, 2019), https://scholarship.law.columbia.edu/faculty_scholarship/2029/
 
 ## Slide 29: Investigation, Protection, and Remedy
 

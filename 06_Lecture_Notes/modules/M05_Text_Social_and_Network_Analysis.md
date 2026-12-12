@@ -2072,6 +2072,14 @@ Qualitative evidence can help identify the relevant conflict. Code a stated purp
 
 A claim that a company uses a published insight needs a documented connection, while a claim that the use harms consumers needs relevant outcome evidence. These questions remain separate even when both deserve investigation. Compare the [publication and industry cases](../../01_Resources/49_Online_Engagement_and_Agency/README.md), then assess a design through the argument in M9 §§9.70–9.75 and the complete synthetic feed-policy program in §9.48.
 
+### 5.29.1 Measuring Regret Across a Session
+
+\noindent A platform comparing feed designs needs an outcome that distinguishes an unwanted session from a valued long session. Record a purpose and intended duration before exposure, enjoyment during or immediately after use, and retrospective endorsement at a specified later horizon. Link these measures within person and retain deliberate revisions of the initial goal. Regret about a disappointing result differs from regret about the procedure that induced continuation. Neither response alone establishes a clinical condition.
+
+A survey comparing regret across activities also compares the people who choose those activities. Report the eligible-user denominator for each activity and preserve question wording, recall period, sampling weights, and missing responses. A within-person comparison reduces some composition differences while leaving time-varying circumstances and selection into activities unresolved. A panel can describe discrepancies across anticipation, experience, and reflection; attributing those discrepancies to a feature requires a supported intervention comparison. Follow-up should include people who stopped using the service, since retention can select away the people most dissatisfied with it.
+
+Text coding should distinguish reported enjoyment, a stopping attempt, difficulty implementing a chosen limit, and a fear of losing social contact. The last mechanism concerns the cost of individual departure when peers remain. Counting all four as addiction would erase differences relevant to product design. The [regret and collective-exit guide](../../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) links the underlying sources and M9 §§9.46.1–9.46.2 develops their implications for consumer authority.
+
 ## 5.30 Source Passages, Coding, and the Scope of a Claim
 
 \noindent A utility's account of infrastructure financing can reveal a mechanism without establishing a realized household bill increase. Interpretation depends on speaker, date, customer class, regulatory setting, and surrounding qualifications. An extracted passage can omit the condition that determines who pays.

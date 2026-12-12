@@ -1,13 +1,13 @@
 {
-  "verified_on": "2026-12-07",
+  "verified_on": null,
   "artifacts": {
     "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf": {
-      "pages": 877,
-      "sha256": "e58142142c4c7494bf11720989735075d640b6a7f5611a9f33ea66208fb8bc0d"
+      "pages": 882,
+      "sha256": "c7432d69730815c3035ffb9c7a80cf010285d0f3e22db2e2f4534071e2857043"
     },
     "06_Lecture_Notes/Marketing_Dialectics.pdf": {
-      "pages": 290,
-      "sha256": "edf307e8f141781ca47aa2ac6eb1d6627e7283ce940104b68c4232c44e8d6b33"
+      "pages": 292,
+      "sha256": "832bb46124452167d0c981ca103c0d3429e650f305afc4621b527870b69c31e6"
     },
     "02_Syllabus/Marketing_Analytics_Syllabus.pdf": {
       "pages": 4,
@@ -15,7 +15,7 @@
     },
     "05_Slides/Marketing_Analytics_Lectures.pdf": {
       "pages": 675,
-      "sha256": "f33f41e06d3240c1908e168a56f22490031417ee389011d7a8ae7b22b51c22f3"
+      "sha256": "f976dad889568e196cb6f223ad3a5664b730fa12dc42cd61715d842cdb30856e"
     },
     "05_Slides/S01_Marketing_Decisions_and_AI_Coding.pdf": {
       "pages": 45,
@@ -43,7 +43,7 @@
     },
     "05_Slides/S07_Text_Social_Media_and_Networks.pdf": {
       "pages": 45,
-      "sha256": "c64fc7d21d1b25370ae3aff548cbaaa829ce542ebadf3d9654d6474651b2a049"
+      "sha256": "68ca846270e96828b70bc04334a58369e47da5fecaf639826efe6fd6f6802a82"
     },
     "05_Slides/S08_Project_Evidence_and_Midterm_Presentations.pdf": {
       "pages": 45,
@@ -63,15 +63,15 @@
     },
     "05_Slides/S12_Recommendation_Systems_and_Customer_Goals.pdf": {
       "pages": 45,
-      "sha256": "2dbbf4b3f8c79f3151d0106c38440b9cd566acd656d6ec2269dfc941dec57c9d"
+      "sha256": "a512fab8bea5dd8ecfe4aa23085b3038e295920655768057fe2b498f6f5a259e"
     },
     "05_Slides/S13_Adaptive_Recommendations_and_Marketing_Budgets.pdf": {
       "pages": 45,
-      "sha256": "2e668b296963d1a1c572ef6dd711eae3d44327201d9493682e413e8d690890b2"
+      "sha256": "1147d3d2151bca16a729290452646df5a792207e037cb1720822fce51bb2dc72"
     },
     "05_Slides/S14_Generative_AI_Consumer_Choice_and_Regulation.pdf": {
       "pages": 45,
-      "sha256": "19ef46c285da3016d5956438471d6164ec9c69853bc0c3c58c0a3663ab91281b"
+      "sha256": "710f7ecde80dc4a4611153cd8d7dac7835ae5039b924111541c623fcbe2f374d"
     },
     "05_Slides/S15_Integrated_Decisions_and_Final_Presentations.pdf": {
       "pages": 45,
@@ -130,39 +130,51 @@
     "scheduled_session_artworks": 30,
     "case_artworks": 7,
     "distinct_tikz_sources": 165,
-    "local_links_checked": 1061,
+    "local_links_checked": 1067,
     "combined_pages_text_matches_individual_decks": 675,
-    "matching_python_source_blocks": 164,
-    "markdown_local_links_checked": 838,
+    "matching_python_source_blocks": 165,
+    "markdown_local_links_checked": 1074,
     "missing_links": [],
-    "context_paths_checked": 398,
+    "context_paths_checked": 400,
     "visual_review": {
       "note_pdf_pages": [
-        55,
-        56,
-        57,
-        588,
-        589,
-        590,
-        629,
-        630,
-        631
+        294,
+        295,
+        296,
+        544,
+        545,
+        546,
+        547,
+        548,
+        549,
+        694,
+        695,
+        696,
+        697
       ],
       "dialectics_pdf_pages": [
-        42,
-        43,
-        44
+        104,
+        105,
+        106,
+        107
       ],
       "session_pdf_pages": {
-        "S01": [
-          34
+        "S07": [
+          44
+        ],
+        "S12": [
+          32,
+          38
+        ],
+        "S13": [
+          28
         ],
         "S14": [
-          12
+          45
         ]
       },
       "original_and_updated_slide_comparisons": true,
-      "finding": "Revised prose, slides, and neighboring note page breaks inspected; no observed clipping. Final wording checked again on lecture pages 630–631 and dialectics pages 43–44."
+      "finding": "All revised prose, equations, table, complete Python, neighboring page breaks, and five changed slides inspected. Final revenue slide checked again after specifying category B. No observed clipping."
     }
   },
   "execution_scope": "Updated M3, M4, M6, M7, M9, five session decks, related readings, and optional practice. Executed three original analytic programs and ten checks. Built notes and all fifteen decks; retained the ten unchanged session PDFs and reassembled the combined deck. Verified combined-deck text and inspected the listed rendered pages. No new artwork, external model calls, human data collection, downloaded author-code execution, or empirical replication. The separate mean-calibration construction does not implement PPI++.",
@@ -352,7 +364,7 @@
     },
     "execution_scope": "Three original synthetic examples cover observational discount responses, randomized store-level partial pooling, and imposed revenue/profit/complaint objectives. Seven independent tests and saved-output reconciliation passed. Conditional interval coverage was evaluated across 200 samples; the intervals omit nuisance uncertainty and smoothing bias. All new figures and slides were visually reviewed. After shortening two cross-references, the final module endings and four contents pages were rechecked. Historical checks in other fields concern earlier revisions."
   },
-  "latest_revision": "2026-12-07-intelligence-system-control-and-objectives",
+  "latest_revision": "regret-agency-and-collective-exit",
   "retail_accessibility_checks_2026_11_18": {
     "verified_on": "2026-11-18",
     "artifacts": {
@@ -4997,5 +5009,83 @@
         "finding": "Revised prose, slides, and neighboring note page breaks inspected; no observed clipping. Final wording checked again on lecture pages 630–631 and dialectics pages 43–44."
       }
     }
+  },
+  "previous_top_level_verification_before_regret": {
+    "latest_revision": "2026-12-07-intelligence-system-control-and-objectives",
+    "verified_on": "2026-12-07",
+    "checks": {
+      "sessions": 15,
+      "slides": 675,
+      "slides_per_session": [
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45,
+        45
+      ],
+      "minutes_per_session": 170,
+      "midpoint_activities": 15,
+      "distinct_artworks": 37,
+      "scheduled_session_artworks": 30,
+      "case_artworks": 7,
+      "distinct_tikz_sources": 165,
+      "local_links_checked": 1061,
+      "combined_pages_text_matches_individual_decks": 675,
+      "matching_python_source_blocks": 164,
+      "markdown_local_links_checked": 838,
+      "missing_links": [],
+      "context_paths_checked": 398,
+      "visual_review": {
+        "note_pdf_pages": [
+          55,
+          56,
+          57,
+          588,
+          589,
+          590,
+          629,
+          630,
+          631
+        ],
+        "dialectics_pdf_pages": [
+          42,
+          43,
+          44
+        ],
+        "session_pdf_pages": {
+          "S01": [
+            34
+          ],
+          "S14": [
+            12
+          ]
+        },
+        "original_and_updated_slide_comparisons": true,
+        "finding": "Revised prose, slides, and neighboring note page breaks inspected; no observed clipping. Final wording checked again on lecture pages 630–631 and dialectics pages 43–44."
+      }
+    }
+  },
+  "regret_agency_and_collective_exit": {
+    "source_catalog": "01_Resources/49_Online_Engagement_and_Agency/catalog.json",
+    "source_records": 21,
+    "local_source_copies": 10,
+    "source_copies_hashes_verified": true,
+    "public_original_pdfs": false,
+    "synthetic_revenue_program_executed": true,
+    "existing_feed_program_and_verifier_executed": true,
+    "paper_replication_performed": false,
+    "compile_logs": "No overfull-box, undefined-reference, or error messages in final affected builds. Underfull-box warnings remain.",
+    "llm_context_source_sections": 1273,
+    "inspection_limits": "Essay read; commissioned-poll technical report not located. Collective-traps published abstract plus November 2024 author version inspected; final full text inaccessible. Other passage scopes are in the catalog."
   }
 }

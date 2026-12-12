@@ -119,3 +119,7 @@ Sessions 4, 5, 9, 11, and 14 connect empirical support for bias restrictions wit
 ## Intelligence, Control, and Objectives
 
 Session 1, slide 34, and Session 14, slide 12, separate architectural possibility, evidence of control, and justified objectives. The [critical resource reading](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md) and M8 §8.30.3 and M9 §9.20.5 develop the comparison. Shared components can retain common errors and concentrated authority. The worksheet extension remains within the existing discussion time.
+
+## Engagement, Regret, and the Outside Option
+
+Sessions 7, 12, 13, and 14 distinguish measured regret, experienced enjoyment, reflective endorsement, and the social cost of leaving. Session 13 uses the synthetic time-share and revenue comparison from M8 §8.2.5. The [critical guide](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) supplies source scope and the [optional exercise](../07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md) supplies extended practice. All meetings retain 45 slides and 170 minutes.

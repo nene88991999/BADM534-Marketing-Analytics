@@ -68,7 +68,7 @@ Each example guide identifies inputs, provenance, dependencies, commands, output
 | [Human and Synthetic Evidence for Product Design](03_Data_and_Code/Auxiliary_Data/README.md) | M3, M4, M6, M7, M9 | [Practice](07_Labs/Auxiliary_Data/README.md) |
 | [Bad Controls and Project Exposure](03_Data_and_Code/Bad_Controls/README.md) | M3, M6 | [Practice](07_Labs/Bad_Controls/README.md) |
 | [Clustering Optimization and Customer Segments](03_Data_and_Code/Clustering_Optimization/README.md) | M4 | [Practice](07_Labs/Clustering_Optimization/README.md) |
-| [Conflicts of Interest and Engagement Objectives](03_Data_and_Code/Conflicts_of_Interest/README.md) | M9 | [Practice](07_Labs/Conflicts_of_Interest/README.md) |
+| [Conflicts of Interest and Engagement Objectives](03_Data_and_Code/Conflicts_of_Interest/README.md) | M8, M9 | [Practice](07_Labs/Conflicts_of_Interest/README.md) |
 | [Conformal Prediction: Data and Code](03_Data_and_Code/Conformal_Prediction/README.md) | M7 | See worked example |
 | [Consumer Agency in Recent Marketing Research](03_Data_and_Code/Consumer_Agency_Literature/README.md) | M2, M4, M5 | See worked example |
 | [Data Production and Access](03_Data_and_Code/Data_Production/README.md) | M2 | [Practice](07_Labs/Data_Truth_and_Norms/README.md) |
@@ -162,3 +162,7 @@ Sessions 1–2 use the [eight-minute evidence comparison](07_Labs/Philosophical_
 ## Intelligence, Control, and Objectives
 
 [Intelligence, System Control, and Justified Objectives](01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md) connects M1 §1.25.1, M8 §8.30.3, and M9 §9.20.5. Sessions 1 and 14 distinguish architectural possibility, evidence of effective control, and reasons justifying an objective. The campaign discussion examines shared information, concentrated authority, and a customer’s reason for an unobstructed cancellation.
+
+## Regret, Revenue, and Collective Exit
+
+The [reading guide](01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) links M5 §5.29.1 on measurement, M8 §§8.2.4–8.2.5 on consumer experience and revenue counterfactuals, and M9 §§9.46.1–9.46.2 on reflective endorsement and nonuser externalities. Sessions 7, 12, 13, and 14 use selected comparisons. The [optional exercise](07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md) combines evidence assessment, [synthetic accounting](03_Data_and_Code/Conflicts_of_Interest/README.md#usage-shares-and-revenue-counterfactuals), and competing principles.

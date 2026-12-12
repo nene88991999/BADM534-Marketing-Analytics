@@ -730,7 +730,12 @@
         "worksheet": "activities/S07.md"
       },
       "deepinfer_coverage": "Preserve raw outputs and task identifiers in generator–judge comparisons.",
-      "causal_authority_coverage": "Slide 32: the independent intellectual value of interpretation; M5 §5.28.1 and M9 §9.90.2."
+      "causal_authority_coverage": "Slide 32: the independent intellectual value of interpretation; M5 §5.28.1 and M9 §9.90.2.",
+      "regret_and_collective_exit_coverage": {
+        "scope": "Regret reports: timing, interpretation, activity-specific denominators, and selective follow-up (M5 §5.29.1).",
+        "guide": "../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md",
+        "allocation": "Selected comparisons within existing session blocks; no additional meeting time."
+      }
     },
     {
       "session": 8,
@@ -1239,7 +1244,12 @@
         "duration_minutes": 25,
         "worksheet": "activities/S12.md"
       },
-      "virtual_twins_coverage": "Integrated in the existing comparison and discussion blocks; no additional meeting time."
+      "virtual_twins_coverage": "Integrated in the existing comparison and discussion blocks; no additional meeting time.",
+      "regret_and_collective_exit_coverage": {
+        "scope": "Immediate desire, later endorsement, and individual versus collective exit (M8 §8.2.4; M9 §§9.46.1–9.46.2).",
+        "guide": "../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md",
+        "allocation": "Selected comparisons within existing session blocks; no additional meeting time."
+      }
     },
     {
       "session": 13,
@@ -1335,6 +1345,11 @@
         "last_slide": 26,
         "duration_minutes": 25,
         "worksheet": "activities/S13.md"
+      },
+      "regret_and_collective_exit_coverage": {
+        "scope": "Synthetic time-share and revenue counterfactual; substitution and welfare interpretation (M8 §8.2.5).",
+        "guide": "../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md",
+        "allocation": "Selected comparisons within existing session blocks; no additional meeting time."
       }
     },
     {
@@ -1514,7 +1529,12 @@
       "methodological_form_coverage": "Slide 34 and an alternative source pair within the existing 25-minute activity; strongest defenses, descriptive inquiry, and reasons for evidence thresholds.",
       "ai_decision_rights_coverage": "Matrix at slide 4, customer authorization at slide 12, and optional 25-minute retention-campaign midpoint case.",
       "auxiliary_data_coverage": "Empirical support for bias restrictions, finite human-calibration budgets, and authority to represent customers; M3 §3.16, M4 §4.24, M6 §6.28, M7 §7.37, M9 §9.18.6.",
-      "intelligence_as_resource_coverage": "Architecture, evidence of control, and justified objectives within the existing decision-rights discussion; M1 §1.25.1, M8 §8.30.3, M9 §9.20.5."
+      "intelligence_as_resource_coverage": "Architecture, evidence of control, and justified objectives within the existing decision-rights discussion; M1 §1.25.1, M8 §8.30.3, M9 §9.20.5.",
+      "regret_and_collective_exit_coverage": {
+        "scope": "Authority over continuation and reasons of people facing the social cost of departure (M9 §§9.46.1–9.47).",
+        "guide": "../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md",
+        "allocation": "Selected comparisons within existing session blocks; no additional meeting time."
+      }
     },
     {
       "session": 15,

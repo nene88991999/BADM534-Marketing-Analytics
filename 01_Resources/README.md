@@ -189,7 +189,7 @@ The [16-source philosophical guide](48_Statistical_Virtues_and_Ontology/README.m
 
 ## Marketing Publications and Online Engagement
 
-The [15-source guide](49_Online_Engagement_and_Agency/README.md) covers ten marketing and consumer-research papers, supporting economics evidence, three company documents, and a preliminary regulatory notice. It connects streaks, content sequences, uncertain rewards, gamification, and binge viewing to M5 §5.29 and M9 §§9.70–9.75. Eight reference copies remain local to Dropbox; public annotations distinguish mechanisms, actual practice, explicit research citations, and evidence of harm.
+The [21-source guide](49_Online_Engagement_and_Agency/README.md) covers ten marketing and consumer-research papers, supporting economics evidence, three company documents, and a preliminary regulatory notice. It connects streaks, content sequences, uncertain rewards, gamification, and binge viewing to M5 §5.29 and M9 §§9.70–9.75. The [regret and collective-exit extension](49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) adds measurement, revenue counterfactuals, and philosophical assessment in M5 §5.29.1, M8 §§8.2.4–8.2.5, and M9 §§9.46.1–9.46.2. Ten reference copies remain local to Dropbox; public annotations distinguish mechanisms, actual practice, explicit research citations, and evidence of harm.
 
 ## Chicago Price Theory and Moral Justification
 

@@ -283,7 +283,7 @@ Sixteen annotated philosophical sources support M1 §1.24, M6 §6.46.6, and M9 �
 
 ## Marketing Research and Online Engagement
 
-The 15-source collection in `01_Resources/49_Online_Engagement_and_Agency/` supports M5 §5.29 and M9 §§9.70–9.75. Ten marketing and consumer-research papers cover mechanisms and a protective application; supporting economics, company, and regulatory records establish different forms of evidence. Sessions 7 and 14 add selected cases and an editable evidence diagram. Optional practice reuses the existing synthetic feed program without changing its calculations. Full-text access and inspection limits are recorded source by source.
+The 21-source collection in `01_Resources/49_Online_Engagement_and_Agency/` supports M5 §5.29 and M9 §§9.70–9.75. Ten marketing and consumer-research papers cover mechanisms and a protective application; supporting economics, company, and regulatory records establish different forms of evidence. Sessions 7 and 14 add selected cases and an editable evidence diagram. Optional practice reuses the existing synthetic feed program without changing its calculations. Full-text access and inspection limits are recorded source by source.
 
 ## Chicago Price Theory and Moral Justification
 
@@ -356,3 +356,7 @@ The [causal description guide](../01_Resources/55_Identification_and_Consumer_Pr
 ## Intelligence, Control, and Objectives
 
 [Intelligence, System Control, and Justified Objectives](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md) adds a conceptual source and two related abstract-level readings (catalog AW05–AW07). M1 §1.25.1, M8 §8.30.3, and M9 §9.20.5 examine a hypothetical cancellation service, control boundaries, shared failures, and justified objectives. No live-system performance or new numerical finding is reported.
+
+## Regret, Agency, and Collective Exit
+
+The [critical guide](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) assesses the public essay against related empirical and philosophical sources. M5 §5.29.1 separates the timing and meaning of regret reports; M8 §§8.2.4–8.2.5 compares experience, time, and revenue; M9 §§9.46.1–9.46.2 develops endorsement and collective exit. The full Python listing matches `03_Data_and_Code/Conflicts_of_Interest/regret_revenue.py`. Sessions 7, 12, 13, and 14 select the material within their existing 45-slide allocations. The optional exercise creates no assessment requirement. Source versions, access limits, and checks are recorded in the collection catalog and verification record.

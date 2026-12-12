@@ -35,6 +35,7 @@ Session 14. M8, M9. 170 minutes.
 - [Who May Act in a Retention Campaign?](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md)
 - [Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)
 - [Intelligence, System Control, and Justified Objectives](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md)
+- [Regret and Collective Exit](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md)
 
 [Midpoint activity: A Scanlonian Assessment of an Article](activities/S14.md)
 
@@ -567,12 +568,12 @@ Openness makes criticism possible without guaranteeing that it occurs promptly. 
 
 Source: M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
-## Slide 45: A Decision with Consumer Outcomes
+## Slide 45: Who Has Authority Over Continued Use?
 
-- State the decision, affected people, and evidence.
-- Defend what the actor ought to do, with a normative premise.
-- Answer the strongest objection and name a condition for revision.
+- Compare a settled boundary, deliberate revision, and commercial pressure.
+- Include users who bear the social cost of leaving alone.
+- Defend a feasible rule and answer the strongest personal objection.
 
-A recommendation needs a justified principle connecting evidence to action. Compare the reasons of customers, workers, households, and others affected by the decision. Distinguish a feasible alternative from an imagined costless option. An effective argument can disagree with the instructor while supporting its premises and answering objections.
+A recommendation needs a justified principle connecting evidence to action. Compare the reasons of customers, workers, households, and others affected by the decision. Distinguish a feasible alternative from an imagined costless option. An effective argument can disagree with the instructor while supporting its premises and answering objections. The regret case distinguishes individual self-control from nonuser externalities. Neither a higher revenue total nor a larger count of regret reports performs a contractualist comparison. Explain why the chosen rule honors authority while accounting for people who value extended access and creators whose livelihoods depend on the service. M9 §§9.46.1–9.47; optional practice in Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md.
 
-Source: Primary-source scope and status record: ../06_Lecture_Notes/ETHICS_AND_REGULATION.md.
+Source: ../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md

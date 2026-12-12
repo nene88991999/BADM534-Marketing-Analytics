@@ -1,6 +1,20 @@
 # Source and Course Verification
 
-Checked November 27, 2026.
+## Regret, Agency, and Collective Exit
+
+Revision: `regret-agency-and-collective-exit`.
+
+The collection contains 21 records. E16–E21 add the public essay, collective-trap research, two boredom sources, the original second-order-volition argument, and a choice-based welfare framework. E11 now records selected methods and model passages from the existing local *Digital Addiction* working paper. The catalog states the inspected passages and versions. The final collective-traps full text was inaccessible; its published abstract and the author-hosted November 2024 version were used. The essay's dedicated poll methodology and microdata were not located. No research replication or clinical assessment was performed.
+
+Ten local reference copies match their recorded sizes and SHA-256 hashes. All remain ignored by Git. Public files contain original annotations, teaching prose, and links. The older regulatory record retains its explicitly dated preliminary status and was not refreshed in this revision.
+
+The synthetic revenue program executed using Python 3 and the standard library. Hand calculations reproduce revenue shares of 18.3432%, 31%, and 47.3282% with a common 31% time share. Equal-rate removal scenarios with no, half, and full replacement reproduce revenue losses of 31%, 15.5%, and zero. The existing feed-policy calculation and its independent checks also pass. These results verify constructed comparisons, not real platform effects.
+
+The complete notes compile to 882 pages and Marketing Dialectics to 292. The four affected decks retain 45 slides each; the combined collection has 675. All 15 meetings retain 170 minutes and their midpoint activities. The lecture checker verifies 165 matching, syntactically valid Python listings. Seventeen changed and neighboring note pages and all five changed slides were rendered and visually inspected, with no observed clipping. The revenue slide was inspected again after clarifying its comparator. Final affected compile logs contain no overfull-box, undefined-reference, or error messages. Current artifact hashes and PDF-page locators are in `05_Slides/verification.json` at the repository root.
+
+The following record preserves the earlier source and release snapshot. Its page counts and assessment-status statements are historical; `course.json` and the released syllabus identify current materials and requirements.
+
+# Historical Verification: November 27, 2026
 
 ## Source Scope
 

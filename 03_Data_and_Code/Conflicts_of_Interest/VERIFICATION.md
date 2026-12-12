@@ -1,4 +1,16 @@
-# Verification of the Synthetic Feed Comparison
+# Verification of Engagement and Revenue Comparisons
+
+## Regret, Agency, and Collective Exit
+
+Revision: `regret-agency-and-collective-exit`.
+
+`regret_revenue.py` ran with Python 3 and its standard library. Exact-fraction calculations reproduce the three gross-revenue shares and the three replacement scenarios in M8 §8.2.5. Independent expected fractions are 31/169, 31/100, and 62/131; expected counterfactual revenue totals are 69, 84.5, and 100 normalized units. Counts and common time shares also pass. The output is `results/regret_revenue.json`.
+
+The existing `evaluate_policies.py` and `verify_policies.py` also ran successfully. Their original eight-row synthetic feed comparison is unchanged. `scripts/check_lecture_code.py` verifies 165 matching Python blocks across the notes, including the new complete program. No external data or downloaded research code were executed.
+
+Current PDF verification and source limits appear in the [engagement resource record](../../01_Resources/49_Online_Engagement_and_Agency/VERIFICATION.md). The record below describes an earlier release; its page counts and policy status are historical.
+
+# Historical Verification of the Synthetic Feed Comparison
 
 Executed November 26, 2026, using Python 3.14.8 and the standard library:
 

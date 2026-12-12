@@ -87,6 +87,100 @@ An analyst evaluating a marketplace should record whether an item is sold by the
 
 A benchmark distinguishes better matching from changes in users' preferences under a recommendation process [(Zhu et al., 2023)](https://arxiv.org/abs/2210.05662v2). Its experiments use synthetic and real-world datasets within the proposed framework. They motivate measuring preference change separately from click-through performance. They do not establish that every online performance gain represents manipulation. A customer may learn to appreciate an unfamiliar product; whether that change serves the customer requires a stated criterion and evidence beyond a higher click count.
 
+### 8.2.4 Continued Use, Experience, and Collective Exit
+
+\noindent A recommendation team choosing between a continuously changing feed and an optional uninterrupted viewing mode needs to measure the experience each design creates. Video-switching experiments support a causal effect on boredom in specified tasks, with less conclusive findings for online articles and nonuniversity samples [(Tam and Inzlicht, 2024)](https://doi.org/10.1037/xge0001639). That evidence motivates a comparison of viewing modes and user purposes. It leaves the effect of a particular platform redesign to be evaluated in the relevant population.
+
+The outside option also matters. Leaving alone while peers remain can impose a social cost, so continued use can coexist with a preference for coordinated departure. College-student experiments distinguish individual from conditional collective deactivation over four weeks [(Bursztyn et al., 2025)](https://www.aeaweb.org/articles?id=10.1257/aer.20231468). These elicited comparisons do not measure the realized consequences of a worldwide ban. An evaluation of group controls should specify whose participation changes, preserve access to important contacts, and account for interference between participants. Randomization by person can answer a different question from a policy applied to a social group.
+
+Commercial performance, experienced enjoyment, and reflective endorsement belong in separate outcome records. Conflicting evidence can leave the welfare ranking unresolved. A managerial recommendation should explain how it treats that conflict and whose authority governs a change in the objective. M9 §§9.46.1–9.46.2 develops the philosophical reasoning; the public essay that motivates the comparison is assessed in the [source guide](../../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md).
+
+### 8.2.5 A Usage Share Does Not Identify a Revenue Effect
+
+\noindent An advertising-funded platform asks how revenue would change if a design reduced unwanted use. A model-implied change in time supplies only one input to that question. In an experiment with selected US adult Android users, a structural model predicts a 31% reduction in steady-state social-media use when self-control problems are eliminated [(Allcott et al., 2022)](https://www.aeaweb.org/articles?id=10.1257/aer.20210867). That result neither labels particular minutes as regretted nor identifies the revenue earned from them. Applying it to another platform and period requires support for transportability, monetization, and the behavioral response.
+
+Consider an original synthetic example comprising one hypothetical 100-minute block, with 31 minutes assigned to category A and 69 to B. These categories have no psychological or clinical interpretation. Let $s_T$ be A's share of time, and let $r_A$ and $r_B$ be gross revenue in normalized currency units per minute in the same period. With revenue proportional to minutes within each category, A's gross-revenue share is the accounting identity
+
+$$s_R=\frac{s_T r_A}{s_T r_A+(1-s_T)r_B}.$$
+
+The numerator is A's revenue per minute of total viewing; the denominator adds both categories. Set $r_B=1$ and keep $s_T=0.31$. Changing only $r_A$ gives the following comparisons.
+
+| A Revenue per Minute | A Share of Time | A Share of Gross Revenue |
+| ---: | ---: | ---: |
+| 0.5 | 31% | 18.34% |
+| 1.0 | 31% | 31.00% |
+| 2.0 | 31% | 47.33% |
+
+The equal-rates benchmark produces 100 revenue units, of which A contributes 31. Suppose an intervention removes A and a fraction $q$ of its minutes is replaced by B on the same platform, at the unchanged unit rate. Foregone revenue as a share of the benchmark is
+
+$$\frac{R_0-R_1}{R_0}=0.31(1-q),$$
+
+where $R_0=100$ and $R_1=69+31q$. No replacement gives a 31% loss; half replacement gives 15.5%; complete replacement gives zero. The same observed revenue allocation is compatible with all three counterfactuals. In a real advertising market, prices, ad load, user composition, other platforms, and subscription choices can also respond. The illustration holds these objects fixed to isolate the distinction between gross allocation and revenue change. Revenue loss and consumer welfare remain different outcomes.
+
+Python source: [regret_revenue.py](../../03_Data_and_Code/Conflicts_of_Interest/regret_revenue.py). From the source directory, run `python3 regret_revenue.py`. The standard-library program creates the synthetic inputs, checks the shares against hand calculations, and writes the comparison to `results/regret_revenue.json` beside the source. It uses no platform data or estimated behavioral parameters.
+
+```python
+"""Synthetic accounting examples; no platform data or welfare estimates."""
+
+from fractions import Fraction
+import json
+from pathlib import Path
+
+
+def calculate():
+    # One hypothetical 100-minute block; category A has no clinical meaning.
+    minutes_a = Fraction(31)
+    minutes_b = Fraction(69)
+    revenue_b = Fraction(1)  # Normalized revenue units per minute.
+    allocations = []
+    for revenue_a in (Fraction(1, 2), Fraction(1), Fraction(2)):
+        gross_a = minutes_a * revenue_a
+        total = gross_a + minutes_b * revenue_b
+        allocations.append({
+            "a_revenue_per_minute": float(revenue_a),
+            "a_time_share": float(minutes_a / (minutes_a + minutes_b)),
+            "a_gross_revenue_share": float(gross_a / total),
+            "total_revenue_units": float(total),
+        })
+
+    # Equal rates benchmark: A and B each earn one revenue unit per minute.
+    baseline = minutes_a + minutes_b
+    counterfactuals = []
+    for replacement in (Fraction(0), Fraction(1, 2), Fraction(1)):
+        remaining = minutes_b + replacement * minutes_a
+        counterfactuals.append({
+            "replacement_fraction": float(replacement),
+            "baseline_revenue_units": float(baseline),
+            "counterfactual_revenue_units": float(remaining),
+            "revenue_loss_share": float((baseline - remaining) / baseline),
+        })
+
+    # Independent hand calculations and boundary cases.
+    assert len(allocations) == len(counterfactuals) == 3
+    expected_shares = (31 / 169, 31 / 100, 62 / 131)
+    for row, expected in zip(allocations, expected_shares):
+        assert abs(row["a_gross_revenue_share"] - expected) < 1e-12
+        assert row["a_time_share"] == 0.31
+    remaining = [r["counterfactual_revenue_units"] for r in counterfactuals]
+    assert remaining == [69, 84.5, 100]
+    losses = [r["revenue_loss_share"] for r in counterfactuals]
+    assert losses == [0.31, 0.155, 0]
+    return {
+        "status": "original synthetic illustration",
+        "unit": "one hypothetical 100-minute block; normalized revenue units",
+        "allocations": allocations,
+        "counterfactuals": counterfactuals,
+    }
+
+
+if __name__ == "__main__":
+    result = calculate()
+    output = Path(__file__).resolve().parent / "results" / "regret_revenue.json"
+    output.parent.mkdir(exist_ok=True)
+    output.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps(result, indent=2))
+```
+
 ## 8.3 Marketing-Mix Models Combine Carryover and Saturation
 
 A marketing-mix model relates aggregate outcomes to media activity and other determinants across time or markets. Its appeal is practical: many firms observe weekly sales and channel spending even when individual customer paths are unavailable. The analytical challenge is that media decisions often respond to expected demand. Advertising, promotions, holidays, distribution, and competitor actions can move together.

@@ -20,6 +20,7 @@ Session 07. M5. 170 minutes.
 - [Utility Disclosures, Qualitative Evidence, and Affordability](../07_Labs/Qualitative_Evidence/README.md)
 - [Retail Availability and Customer Access](../03_Data_and_Code/Retail_Accessibility/README.md)
 - [Network Compression and Customer Decisions](../03_Data_and_Code/Graph_Coarsening/README.md)
+- [Regret and Collective Exit](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md)
 
 [Midpoint activity: What Does a Utility Statement Establish?](activities/S07.md)
 
@@ -517,15 +518,15 @@ Content-sequence and logged-streak experiments concern specified behavioral outc
 
 Source: ../01_Resources/49_Online_Engagement_and_Agency/README.md
 
-## Slide 44: Classify the Claim Before Coding the Text
+## Slide 44: Code Regret with Its Timing and Denominator
 
-- Separate a mechanism, deployed feature, citation, and harmful outcome.
-- Retain source role, chronology, and the population represented.
-- Code endorsed long use alongside unwanted continuation.
+- Separate intended use, experience, and later endorsement.
+- Record deliberate goal revisions and attempts to stop.
+- Follow people who leave; report missing responses.
 
-The company method report explicitly cites streak research (Freeman et al., 2023); its earlier experiment predates the paper (Duolingo, 2020). A citation documents a connection without establishing that the paper originated a feature. Qualitative coding should distinguish a stated purpose, exposure, reported consequence, and stopping attempt. Public complaints are selected accounts, and copied statements are not independent cases. M5 §5.29.
+The company method report explicitly cites streak research (Freeman et al., 2023); its earlier experiment predates the paper (Duolingo, 2020). A citation documents a connection without establishing that the paper originated a feature. Qualitative coding should distinguish a stated purpose, exposure, reported consequence, and stopping attempt. Public complaints are selected accounts, and copied statements are not independent cases. M5 §5.29. Regret rates across activities can compare different user populations. Linked within-person reports describe discrepancies but do not identify the effect of an interface by themselves. Distinguish regret about a result from regret about a procedure. M5 §5.29.1.
 
-Source: ../01_Resources/49_Online_Engagement_and_Agency/README.md
+Source: ../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md
 
 ## Slide 45: Text-Analysis Discussion
 

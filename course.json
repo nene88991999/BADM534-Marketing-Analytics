@@ -602,7 +602,9 @@
     "07_Labs/Agent_Workflows/DECISION_RIGHTS.md",
     "01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md",
     "03_Data_and_Code/Auxiliary_Data/CALIBRATION.md",
-    "01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md"
+    "01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md",
+    "01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md",
+    "07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -651,12 +653,12 @@
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-12-07-intelligence-system-control-and-objectives",
+    "revision": "regret-agency-and-collective-exit",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 877,
+    "pages": 882,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -691,7 +693,7 @@
     "bad_control_examples": "03_Data_and_Code/Bad_Controls/README.md",
     "data_production_examples": "03_Data_and_Code/Data_Production/README.md",
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
-    "python_source_blocks": 164,
+    "python_source_blocks": 165,
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
@@ -870,7 +872,7 @@
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "2026-12-07-ai-decision-rights-and-customer-authorization",
+    "revision": "regret-agency-and-collective-exit",
     "context_subtitles": 73,
     "artwork_review": "05_Slides/assets/aesthetic_review.json",
     "artwork_reviewed_on": "2026-12-03"
@@ -1013,18 +1015,18 @@
     "resources": "01_Resources/15_Marketing_Dialectics/README.md",
     "catalog": "01_Resources/15_Marketing_Dialectics/catalog.json",
     "example": "03_Data_and_Code/Marketing_Dialectics/README.md",
-    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction; direct human claims, residual shareholder returns under fixed payments, and reasonable evidentiary principles for unequal burdens; virtual consumer records, functional selfhood, representation, and authorization; relational unity, truthmaking, construct comparability, and the target of meta-analysis; conceptual premises, interpretive inquiry, access-driven research agendas, prosecutorial persuasion, and the intellectual authority of causal methods; individual counterfactual harm, exact intervention equivalence, and reasons for action",
+    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction; direct human claims, residual shareholder returns under fixed payments, and reasonable evidentiary principles for unequal burdens; virtual consumer records, functional selfhood, representation, and authorization; relational unity, truthmaking, construct comparability, and the target of meta-analysis; conceptual premises, interpretive inquiry, access-driven research agendas, prosecutorial persuasion, and the intellectual authority of causal methods; individual counterfactual harm, exact intervention equivalence, and reasons for action; second-order volitions, unresolved welfare rankings, collective traps, and authority over continued use",
     "source_records": 41,
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 290,
+    "pages": 292,
     "figures_count": 45,
     "updated_on": "2026-12-07",
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
-    "revision": "2026-12-07-intelligence-system-control-and-objectives"
+    "revision": "regret-agency-and-collective-exit"
   },
   "ai_experimentation_pricing": {
     "resources": "01_Resources/16_AI_Experimentation_and_Pricing/README.md",
@@ -1533,7 +1535,7 @@
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-12-07-ai-decision-rights-and-customer-authorization",
+  "revision": "regret-agency-and-collective-exit",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2218,21 +2220,29 @@
     "guide": "01_Resources/49_Online_Engagement_and_Agency/README.md",
     "catalog": "01_Resources/49_Online_Engagement_and_Agency/catalog.json",
     "verification": "01_Resources/49_Online_Engagement_and_Agency/VERIFICATION.md",
-    "source_records": 15,
+    "source_records": 21,
     "marketing_papers": 10,
-    "local_source_copies": 8,
+    "local_source_copies": 10,
     "sections": [
-      "M5 §5.29",
+      "M5 §§5.29–5.29.1",
+      "M8 §§8.2.4–8.2.5",
+      "M9 §§9.46–9.48",
       "M9 §§9.70–9.75"
     ],
     "sessions": [
       7,
+      12,
+      13,
       14
     ],
     "practice": "07_Labs/Conflicts_of_Interest/README.md",
     "existing_code": "03_Data_and_Code/Conflicts_of_Interest/README.md",
     "figure": "06_Lecture_Notes/figures/M09_engagement_evidence.tex",
-    "scope": "Distinguishes published mechanisms, deployed practices, explicit industry citations, user consequences, clinical claims, and normative justification. Includes beneficial habit-research applications and dated preliminary EU findings. Reuses existing synthetic feed-policy code."
+    "scope": "Distinguishes research mechanisms, industry connections, user consequences, and normative justification. Adds regret measurement, second-order volitions, collective exit, and synthetic revenue counterexamples. Source versions and access limits are recorded individually.",
+    "revision": "regret-agency-and-collective-exit",
+    "critical_guide": "01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md",
+    "regret_practice": "07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md",
+    "regret_code": "03_Data_and_Code/Conflicts_of_Interest/regret_revenue.py"
   },
   "chicago_price_theory_and_moral_justification": {
     "updated_on": "2026-11-27",

@@ -1,0 +1,44 @@
+{
+  "status": "original synthetic illustration",
+  "unit": "one hypothetical 100-minute block; normalized revenue units",
+  "allocations": [
+    {
+      "a_revenue_per_minute": 0.5,
+      "a_time_share": 0.31,
+      "a_gross_revenue_share": 0.1834319526627219,
+      "total_revenue_units": 84.5
+    },
+    {
+      "a_revenue_per_minute": 1.0,
+      "a_time_share": 0.31,
+      "a_gross_revenue_share": 0.31,
+      "total_revenue_units": 100.0
+    },
+    {
+      "a_revenue_per_minute": 2.0,
+      "a_time_share": 0.31,
+      "a_gross_revenue_share": 0.4732824427480916,
+      "total_revenue_units": 131.0
+    }
+  ],
+  "counterfactuals": [
+    {
+      "replacement_fraction": 0.0,
+      "baseline_revenue_units": 100.0,
+      "counterfactual_revenue_units": 69.0,
+      "revenue_loss_share": 0.31
+    },
+    {
+      "replacement_fraction": 0.5,
+      "baseline_revenue_units": 100.0,
+      "counterfactual_revenue_units": 84.5,
+      "revenue_loss_share": 0.155
+    },
+    {
+      "replacement_fraction": 1.0,
+      "baseline_revenue_units": 100.0,
+      "counterfactual_revenue_units": 100.0,
+      "revenue_loss_share": 0.0
+    }
+  ]
+}

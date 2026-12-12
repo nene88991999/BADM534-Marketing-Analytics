@@ -49,4 +49,4 @@ The [affiliation analysis](../../03_Data_and_Code/Consumer_Agency_Literature/AFF
 
 ## Focused Engagement Assessment
 
-The [online-engagement collection](../49_Online_Engagement_and_Agency/README.md) adds a close reading of selected mechanisms and documented commercial applications, including older foundational studies. Its 15 records overlap with this census and must not be added as a unique-paper total. Its source-by-source inspection record distinguishes accessible full text, selected passages, and abstracts.
+The [online-engagement collection](../49_Online_Engagement_and_Agency/README.md) adds a close reading of selected mechanisms and documented commercial applications, including older foundational studies. Its 21 records overlap with this census and must not be added as a unique-paper total. Its source-by-source inspection record distinguishes accessible full text, selected passages, and abstracts.

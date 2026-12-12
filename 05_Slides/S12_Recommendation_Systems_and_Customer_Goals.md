@@ -19,6 +19,7 @@ Session 12. M7. 170 minutes.
 - [Synthetic Lecture Examples](../03_Data_and_Code/Lecture_Examples/README.md)
 - [Ethics and Regulation in Marketing Analytics](../06_Lecture_Notes/ETHICS_AND_REGULATION.md)
 - [Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)
+- [Regret and Collective Exit](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md)
 
 [Midpoint activity: A Virtual Customer Whose Goal Can Be Erased](activities/S12.md)
 
@@ -372,15 +373,15 @@ The experiment transfers external records, with no transfer of learned weights o
 
 Source: (Yoshizawa and Kanai, 2026). Original course experiment: [Virtual Twins](../03_Data_and_Code/Virtual_Twins/README.md). [M7 §§7.36.3–7.36.5](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md).
 
-## Slide 32: An Immediate Click and a Later Outcome
+## Slide 32: An Immediate Click and a Later Judgment
 
-- Choose a horizon that matches the promised benefit.
-- Follow returns, dissatisfaction, or repeated use when relevant.
-- Preserve the original eligibility denominator.
+- Measure the prior purpose, current enjoyment, and later regret.
+- A later report can reflect new information or pressure.
+- Explain which evidence governs the recommendation.
 
-Short-run response can misrepresent longer-run customer outcomes. A recommendation that induces a click may create a costly return or displace an option the customer would prefer later.
+A click may coexist with dissatisfaction or a wish that a different desire guide conduct. A second-order volition concerns which desire becomes effective (Frankfurt, 1971, pp. 8–10). A welfare ranking needs reasons for privileging particular choice situations (Bernheim and Rangel, 2009). Follow the original eligible population and distinguish deliberate revisions from repeated pressure to override a limit. M5 §5.29.1; M9 §9.46.1.
 
-Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+Source: ../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md
 
 ## Slide 33: Useful Variety and Irrelevant Variety
 
@@ -432,15 +433,15 @@ Neither stated preference nor recorded purchase automatically supplies a complet
 
 Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
 
-## Slide 38: The Outside Option in Recommendation
+## Slide 38: Leaving Alone and Leaving Together
 
-- Customers can decline the list.
-- A useful system can support that choice.
-- Measure unwanted continuation separately from use.
+- Leaving while peers remain can impose a social cost.
+- Compare the same horizon and a specified network.
+- A collective trap can coexist with consistent individual choice.
 
-A recommendation evaluated only on continued activity can penalize an appropriate decision to stop. Preserve the option to leave and examine whether the system respects a settled instruction.
+College-student experiments elicit individual and conditional collective deactivation valuations (Bursztyn et al., 2025). The inspected 2024 author version concerns four weeks and participating students at a university, with collective implementation conditional on recruitment. It does not implement a worldwide ban. Preserving access to contacts can address a different burden from individual stopping controls. Specify substitution and interference when evaluating an alternative. M8 §8.2.4; M9 §9.46.2.
 
-Source: Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)
+Source: ../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md
 
 ## Slide 39: Permission to Use a History
 

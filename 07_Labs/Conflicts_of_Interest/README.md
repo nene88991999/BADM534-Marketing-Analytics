@@ -71,3 +71,7 @@ Construct a factual premise, a normative premise, and an ought conclusion. Compa
 ### Assess the Strongest Reply
 
 Use the smartphone-reduction study as a beneficial application of habit research. Explain why its presence changes a blanket objection to behavioral design. Then identify a design condition under which your narrower criticism remains valid. Ask an AI assistant to challenge the argument, verify its source claims, and retain any reply that exposes an unsupported premise.
+
+## Regret and Collective Exit
+
+The [25-minute optional exercise](REGRET_AND_COLLECTIVE_EXIT.md) distinguishes self-control, experience, and the social cost of leaving. It includes a synthetic revenue counterexample and a comparison of reasons for effective stopping controls and coordinated alternatives.

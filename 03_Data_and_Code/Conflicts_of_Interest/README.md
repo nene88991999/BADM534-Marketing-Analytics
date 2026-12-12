@@ -43,3 +43,9 @@ Original course construction. The [philosophical and empirical reading guide](..
 ## Marketing Publication Cases
 
 M9 §§9.70–9.75 and the [optional practice](../../07_Labs/Conflicts_of_Interest/README.md#marketing-publications-and-unwanted-continuation) use this synthetic policy comparison alongside the [engagement literature](../../01_Resources/49_Online_Engagement_and_Agency/README.md). The program is unchanged. Its constructed outcomes are not estimates of the products, populations, or interventions in those sources.
+
+## Usage Shares and Revenue Counterfactuals
+
+[regret_revenue.py](regret_revenue.py) constructs one hypothetical 100-minute block, with 31 minutes in category A and 69 in B. The categories carry no behavioral or clinical interpretation. Per-minute revenue is measured in normalized currency units. Holding B's rate at one, A's rates of 0.5, 1, and 2 give gross-revenue shares of 18.34%, 31%, and 47.33%. A second comparison uses equal rates and replaces none, half, or all of A after removal, giving revenue-loss shares of 31%, 15.5%, and zero.
+
+Run `python3 03_Data_and_Code/Conflicts_of_Interest/regret_revenue.py` from the repository root. Python 3.10 or later and the standard library suffice. There are no external inputs, dependencies, network calls, or random draws. The program uses exact fractions and verifies the results against hand calculations. Output [regret_revenue.json](results/regret_revenue.json) defines the unit and retains all scenario inputs. M8 §8.2.5 contains the complete matching code. These are original accounting counterexamples with fixed rates and specified substitution, not estimated platform responses or welfare measures. The [source guide](../../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) explains the motivating inference.

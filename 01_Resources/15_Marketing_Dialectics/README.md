@@ -74,3 +74,7 @@ The [publication guide](../49_Online_Engagement_and_Agency/README.md) adds exper
 ## Consumer Purposes and Purchase Optimization
 
 [The empirical and methodological research guide](10_Personalization_and_Consumer_Autonomy/README.md) examines sunk-cost salience, checkout effort, retargeting, latent purchase themes, personalization claims, and sponsored rankings. Its separate publication inventory records versions and reading scope. The philosophical questions concern the premises connecting commercial effects to consumer benefit and the reasons that justify a firm's intervention.
+
+## Desire, Endorsement, and Collective Exit
+
+The [regret guide](../49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) connects second-order volitions, behavioral welfare ambiguity, and nonuser externalities to M9 §§9.46.1–9.46.2. It distinguishes an individual's difficulty implementing a chosen boundary from the social cost of leaving while peers remain. The accompanying practice compares affected people's reasons without treating use, regret, or willingness to pay as a complete moral criterion.

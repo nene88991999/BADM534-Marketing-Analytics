@@ -4232,14 +4232,14 @@
       },
       {
         "kind": "bullets",
-        "title": "Classify the Claim Before Coding the Text",
+        "title": "Code Regret with Its Timing and Denominator",
         "bullets": [
-          "Separate a mechanism, deployed feature, citation, and harmful outcome.",
-          "Retain source role, chronology, and the population represented.",
-          "Code endorsed long use alongside unwanted continuation."
+          "Separate intended use, experience, and later endorsement.",
+          "Record deliberate goal revisions and attempts to stop.",
+          "Follow people who leave; report missing responses."
         ],
-        "notes": "The company method report explicitly cites streak research (Freeman et al., 2023); its earlier experiment predates the paper (Duolingo, 2020). A citation documents a connection without establishing that the paper originated a feature. Qualitative coding should distinguish a stated purpose, exposure, reported consequence, and stopping attempt. Public complaints are selected accounts, and copied statements are not independent cases. M5 §5.29.",
-        "source": "../01_Resources/49_Online_Engagement_and_Agency/README.md"
+        "notes": "The company method report explicitly cites streak research (Freeman et al., 2023); its earlier experiment predates the paper (Duolingo, 2020). A citation documents a connection without establishing that the paper originated a feature. Qualitative coding should distinguish a stated purpose, exposure, reported consequence, and stopping attempt. Public complaints are selected accounts, and copied statements are not independent cases. M5 §5.29. Regret rates across activities can compare different user populations. Linked within-person reports describe discrepancies but do not identify the effect of an interface by themselves. Distinguish regret about a result from regret about a procedure. M5 §5.29.1.",
+        "source": "../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md"
       },
       {
         "kind": "bullets",
@@ -4258,10 +4258,11 @@
       "[Utility Disclosures and Household Costs](../03_Data_and_Code/Utility_Cost_Recovery/README.md)",
       "[Utility Disclosures, Qualitative Evidence, and Affordability](../07_Labs/Qualitative_Evidence/README.md)",
       "[Retail Availability and Customer Access](../03_Data_and_Code/Retail_Accessibility/README.md)",
-      "[Network Compression and Customer Decisions](../03_Data_and_Code/Graph_Coarsening/README.md)"
+      "[Network Compression and Customer Decisions](../03_Data_and_Code/Graph_Coarsening/README.md)",
+      "[Regret and Collective Exit](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md)"
     ],
     "practice": "Assess pricing-source support and reproduce the four-zone compression calculation; compare original and compressed access.",
-    "application": "Compare pricing evidence, anchor sensitivity, and network interpretation. Retain original origins, group sizes, and access denominators when compressing a graph. Assess the source and inference behind an online-engagement claim.",
+    "application": "Compare pricing evidence, anchor sensitivity, and network interpretation. Retain original origins, group sizes, and access denominators when compressing a graph. Assess the source and inference behind an online-engagement claim. Regret reports: timing, interpretation, activity-specific denominators, and selective follow-up (M5 §5.29.1).",
     "activity": {
       "title": "What Does a Utility Statement Establish?",
       "start_minute": 75,
@@ -7222,14 +7223,14 @@
       },
       {
         "kind": "bullets",
-        "title": "An Immediate Click and a Later Outcome",
+        "title": "An Immediate Click and a Later Judgment",
         "bullets": [
-          "Choose a horizon that matches the promised benefit.",
-          "Follow returns, dissatisfaction, or repeated use when relevant.",
-          "Preserve the original eligibility denominator."
+          "Measure the prior purpose, current enjoyment, and later regret.",
+          "A later report can reflect new information or pressure.",
+          "Explain which evidence governs the recommendation."
         ],
-        "notes": "Short-run response can misrepresent longer-run customer outcomes. A recommendation that induces a click may create a costly return or displace an option the customer would prefer later.",
-        "source": "Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)"
+        "notes": "A click may coexist with dissatisfaction or a wish that a different desire guide conduct. A second-order volition concerns which desire becomes effective (Frankfurt, 1971, pp. 8–10). A welfare ranking needs reasons for privileging particular choice situations (Bernheim and Rangel, 2009). Follow the original eligible population and distinguish deliberate revisions from repeated pressure to override a limit. M5 §5.29.1; M9 §9.46.1.",
+        "source": "../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md"
       },
       {
         "kind": "bullets",
@@ -7288,14 +7289,14 @@
       },
       {
         "kind": "bullets",
-        "title": "The Outside Option in Recommendation",
+        "title": "Leaving Alone and Leaving Together",
         "bullets": [
-          "Customers can decline the list.",
-          "A useful system can support that choice.",
-          "Measure unwanted continuation separately from use."
+          "Leaving while peers remain can impose a social cost.",
+          "Compare the same horizon and a specified network.",
+          "A collective trap can coexist with consistent individual choice."
         ],
-        "notes": "A recommendation evaluated only on continued activity can penalize an appropriate decision to stop. Preserve the option to leave and examine whether the system respects a settled instruction.",
-        "source": "Marketing Analytics Lecture Notes. [M7 lecture notes](../06_Lecture_Notes/modules/M07_Prediction_and_Machine_Learning.md)"
+        "notes": "College-student experiments elicit individual and conditional collective deactivation valuations (Bursztyn et al., 2025). The inspected 2024 author version concerns four weeks and participating students at a university, with collective implementation conditional on recruitment. It does not implement a worldwide ban. Preserving access to contacts can address a different burden from individual stopping controls. Specify substitution and interference when evaluating an alternative. M8 §8.2.4; M9 §9.46.2.",
+        "source": "../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md"
       },
       {
         "kind": "bullets",
@@ -7378,10 +7379,11 @@
       "[Recurring mHealth Examples](../03_Data_and_Code/mHealth/recurring_examples/README.md)",
       "[Synthetic Lecture Examples](../03_Data_and_Code/Lecture_Examples/README.md)",
       "[Ethics and Regulation in Marketing Analytics](../06_Lecture_Notes/ETHICS_AND_REGULATION.md)",
-      "[Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)"
+      "[Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)",
+      "[Regret and Collective Exit](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md)"
     ],
     "practice": "Compare ranking baselines, calculate NDCG, and assess a goal-weight sensitivity.",
-    "application": "Check a generated recommendation explanation and design an online outcome comparison.",
+    "application": "Check a generated recommendation explanation and design an online outcome comparison. Immediate desire, later endorsement, and individual versus collective exit (M8 §8.2.4; M9 §§9.46.1–9.46.2).",
     "activity": {
       "title": "A Virtual Customer Whose Goal Can Be Erased",
       "start_minute": 75,
@@ -7825,14 +7827,14 @@
       },
       {
         "kind": "bullets",
-        "title": "Attention and the Optimization Target",
+        "title": "Time, Revenue, and Welfare Are Different Quantities",
         "bullets": [
-          "A free service can require customer time and attention.",
-          "More exposure can benefit advertisers while burdening customers.",
-          "Evaluate voluntary use and customer outcomes alongside engagement."
+          "Synthetic viewing block: 31 minutes in A; 69 in B.",
+          "At half or twice B's revenue per minute, A earns 18.34% or 47.33% of total revenue.",
+          "Removing A also requires a substitution counterfactual."
         ],
-        "notes": "Tim Wu's Blind Spot discusses attention markets and the difficulty of analyzing exchanges without a monetary user price. A course application should measure time, control, and value rather than equate engagement with welfare.",
-        "source": "(Wu, 2019). https://scholarship.law.columbia.edu/faculty_scholarship/2029/"
+        "notes": "Tim Wu's Blind Spot discusses attention markets and the difficulty of analyzing exchanges without a monetary user price. A course application should measure time, control, and value rather than equate engagement with welfare. The original course calculation holds category B at one revenue unit per minute. A has no psychological or clinical interpretation. Under equal rates, removing A with zero, half, or full replacement by B gives revenue-loss shares of 31%, 15.5%, and zero. The published 31% self-control result is a model-implied change in use among selected adults (Allcott et al., 2022); it does not label minutes or estimate revenue from regret. Revenue effects require additional evidence about prices, ad load, and behavioral responses. M8 §8.2.5 contains complete runnable Python.",
+        "source": "../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md; (Wu, 2019), https://scholarship.law.columbia.edu/faculty_scholarship/2029/"
       },
       {
         "kind": "bullets",
@@ -8024,10 +8026,11 @@
       "[M8. Current Topics and Integrated Marketing Decisions](../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md)",
       "[Synthetic Lecture Examples](../03_Data_and_Code/Lecture_Examples/README.md)",
       "[Evidence Thresholds and the Costs of Error](../03_Data_and_Code/Evidence_Standards/README.md)",
-      "[Recurring mHealth Examples](../03_Data_and_Code/mHealth/recurring_examples/README.md)"
+      "[Recurring mHealth Examples](../03_Data_and_Code/mHealth/recurring_examples/README.md)",
+      "[Regret and Collective Exit](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md)"
     ],
     "practice": "Compare list objectives and solve a budget allocation with an independent grid check.",
-    "application": "Compare known-function decision objectives within the existing application block, alongside feedback and forecast interpretation. Evaluate service restoration under profit and population access.",
+    "application": "Compare known-function decision objectives within the existing application block, alongside feedback and forecast interpretation. Evaluate service restoration under profit and population access. Synthetic time-share and revenue counterfactual; substitution and welfare interpretation (M8 §8.2.5).",
     "activity": {
       "title": "A Budget with Competing Claims",
       "start_minute": 75,
@@ -8605,14 +8608,14 @@
       },
       {
         "kind": "bullets",
-        "title": "A Decision with Consumer Outcomes",
+        "title": "Who Has Authority Over Continued Use?",
         "bullets": [
-          "State the decision, affected people, and evidence.",
-          "Defend what the actor ought to do, with a normative premise.",
-          "Answer the strongest objection and name a condition for revision."
+          "Compare a settled boundary, deliberate revision, and commercial pressure.",
+          "Include users who bear the social cost of leaving alone.",
+          "Defend a feasible rule and answer the strongest personal objection."
         ],
-        "notes": "A recommendation needs a justified principle connecting evidence to action. Compare the reasons of customers, workers, households, and others affected by the decision. Distinguish a feasible alternative from an imagined costless option. An effective argument can disagree with the instructor while supporting its premises and answering objections.",
-        "source": "Primary-source scope and status record: ../06_Lecture_Notes/ETHICS_AND_REGULATION.md."
+        "notes": "A recommendation needs a justified principle connecting evidence to action. Compare the reasons of customers, workers, households, and others affected by the decision. Distinguish a feasible alternative from an imagined costless option. An effective argument can disagree with the instructor while supporting its premises and answering objections. The regret case distinguishes individual self-control from nonuser externalities. Neither a higher revenue total nor a larger count of regret reports performs a contractualist comparison. Explain why the chosen rule honors authority while accounting for people who value extended access and creators whose livelihoods depend on the service. M9 §§9.46.1–9.47; optional practice in Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md.",
+        "source": "../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md"
       }
     ],
     "links": [
@@ -8633,10 +8636,11 @@
       "[AI Decision Rights: Sources and Scope](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md)",
       "[Who May Act in a Retention Campaign?](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md)",
       "[Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)",
-      "[Intelligence, System Control, and Justified Objectives](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md)"
+      "[Intelligence, System Control, and Justified Objectives](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md)",
+      "[Regret and Collective Exit](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md)"
     ],
     "practice": "Defend a recommendation using factual and normative premises, an affected person's strongest objection, and a feasible alternative. Extended numerical and philosophical cases are optional practice.",
-    "application": "Build on the dialectical foundations from Sessions 1–2. Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy. Distinguish numerical convergence, a supported prediction, and reasons for acting under uncertainty. Use Nike’s channel reversal to examine whether a decision changes the conditions behind a forecast. Develop the cost of rigor through a definition, feasible comparison, and counterexample. Examine public analytics endorsements and the evidence required by a channel recommendation. Assess the construct, heterogeneity, and target population behind an AI-acceptance meta-analysis. Individual burdens and reasons for action despite an exact average.",
+    "application": "Build on the dialectical foundations from Sessions 1–2. Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy. Distinguish numerical convergence, a supported prediction, and reasons for acting under uncertainty. Use Nike’s channel reversal to examine whether a decision changes the conditions behind a forecast. Develop the cost of rigor through a definition, feasible comparison, and counterexample. Examine public analytics endorsements and the evidence required by a channel recommendation. Assess the construct, heterogeneity, and target population behind an AI-acceptance meta-analysis. Individual burdens and reasons for action despite an exact average. Authority over continuation and reasons of people facing the social cost of departure (M9 §§9.46.1–9.47).",
     "activity": {
       "title": "A Scanlonian Assessment of an Article",
       "start_minute": 75,

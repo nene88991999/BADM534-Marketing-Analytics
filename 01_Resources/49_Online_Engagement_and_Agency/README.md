@@ -2,7 +2,7 @@
 
 A platform can retain a person by serving a purpose the person endorses or by making departure harder. Marketing publications help explain how sequences, rewards, and records sustain activity. The critical question is whether the commercial use respects the person's purposes and authority to stop.
 
-This collection contains ten marketing and consumer-research papers, one economics paper, three company documents, and one regulatory notice. It is a focused selection of mechanisms and documented applications, with no claim to estimate their prevalence across the literature. The [catalog](catalog.json) records author metadata, inspected passages, access limits, and local retrieval hashes. IDs E01–E15 refer to this collection only.
+This collection contains 21 records: ten marketing and consumer-research papers, three economics papers, two psychology papers, one philosophical article, one public essay, three company documents, and one regulatory notice. It is a focused selection of mechanisms and documented applications, with no claim to estimate their prevalence across the literature. The [catalog](catalog.json) records author metadata, inspected passages, access limits, and local retrieval hashes. IDs E01–E21 refer to this collection only.
 
 ## Evidence and Interpretation
 
@@ -57,8 +57,12 @@ Kantian respect concerns the person's authority to set ends. Contractualist reas
 - [Synthetic feed-policy code](../../03_Data_and_Code/Conflicts_of_Interest/README.md) and the complete Python in M9 §9.48 supply the numerical comparison. No new platform data or paper replication is claimed.
 - Sessions 7 and 14 select the cases within existing meeting allocations. The broader [journal census](../13_Consumer_Agency_and_Recent_Research/README.md) covers a different selection purpose; collection counts overlap.
 
-Eight reference copies are saved under the ignored `readings/` directory in Dropbox. GitHub contains the guide, catalog, and original teaching material. Full-text gaps and inspection limits appear in the catalog and [verification record](VERIFICATION.md).
+Ten reference copies are saved under the ignored `readings/` directory in Dropbox. GitHub contains the guide, catalog, and original teaching material. Full-text gaps and inspection limits appear in the catalog and [verification record](VERIFICATION.md).
 
 ## Rational Addiction and Moral Permission
 
 [M9 §9.78](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md) connects engagement mechanisms to intertemporal optimization and advertising complementarity. The [price-theory collection](../50_Chicago_Price_Theory_and_Moral_Justification/README.md) asks which further premises would justify the terms of a design. A model of continued use leaves the person's authority to stop open to assessment.
+
+## Regret and Collective Exit
+
+The [critical reading guide](REGRET_AND_COLLECTIVE_EXIT.md) connects *The Regret Economy* (Thompson, 2026) to self-control, switching experiments, nonuser externalities, second-order volitions, and behavioral welfare analysis. E16–E21 record these sources, and E11 now includes inspection of the structural interpretation and recruitment. M5 §5.29.1, M8 §§8.2.4–8.2.5, and M9 §§9.46.1–9.46.2 distinguish measurement, revenue counterfactuals, and authority over continuation. The [synthetic revenue comparison](../../03_Data_and_Code/Conflicts_of_Interest/README.md#usage-shares-and-revenue-counterfactuals) and [optional practice](../../07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md) supply reproducible calculations and competing arguments.

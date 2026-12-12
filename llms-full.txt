@@ -611,7 +611,9 @@ Generated from course.json and the source files identified below. This file cont
     "07_Labs/Agent_Workflows/DECISION_RIGHTS.md",
     "01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md",
     "03_Data_and_Code/Auxiliary_Data/CALIBRATION.md",
-    "01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md"
+    "01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md",
+    "01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md",
+    "07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -660,12 +662,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "2026-12-07-intelligence-system-control-and-objectives",
+    "revision": "regret-agency-and-collective-exit",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 877,
+    "pages": 882,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -700,7 +702,7 @@ Generated from course.json and the source files identified below. This file cont
     "bad_control_examples": "03_Data_and_Code/Bad_Controls/README.md",
     "data_production_examples": "03_Data_and_Code/Data_Production/README.md",
     "evidence_standards_examples": "03_Data_and_Code/Evidence_Standards/README.md",
-    "python_source_blocks": 164,
+    "python_source_blocks": 165,
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
@@ -879,7 +881,7 @@ Generated from course.json and the source files identified below. This file cont
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "2026-12-07-ai-decision-rights-and-customer-authorization",
+    "revision": "regret-agency-and-collective-exit",
     "context_subtitles": 73,
     "artwork_review": "05_Slides/assets/aesthetic_review.json",
     "artwork_reviewed_on": "2026-12-03"
@@ -1022,18 +1024,18 @@ Generated from course.json and the source files identified below. This file cont
     "resources": "01_Resources/15_Marketing_Dialectics/README.md",
     "catalog": "01_Resources/15_Marketing_Dialectics/catalog.json",
     "example": "03_Data_and_Code/Marketing_Dialectics/README.md",
-    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction; direct human claims, residual shareholder returns under fixed payments, and reasonable evidentiary principles for unequal burdens; virtual consumer records, functional selfhood, representation, and authorization; relational unity, truthmaking, construct comparability, and the target of meta-analysis; conceptual premises, interpretive inquiry, access-driven research agendas, prosecutorial persuasion, and the intellectual authority of causal methods; individual counterfactual harm, exact intervention equivalence, and reasons for action",
+    "coverage": "Kantian critique and ethics; scrutiny of interested claims (Hume, 1741; Smith, 1776); Confucian conduct; Scanlonian reasons; stakeholder obligations and public voice; empirical and industry cases; measurement history, conceptual engineering of evidentiary standards, unequal error costs, and proportionate action under uncertainty; marketing research, online engagement mechanisms, documented industry applications, and authority to stop; Chicago price theory, monetary valuation, rational addiction, compensation, and the moral justification of market institutions; artifactual data, corporate standing, NDA governance, responsibility, maxims, replication, and correction; source preservation, claim support, institutional authority, reasonable objection, and decision correction; direct human claims, residual shareholder returns under fixed payments, and reasonable evidentiary principles for unequal burdens; virtual consumer records, functional selfhood, representation, and authorization; relational unity, truthmaking, construct comparability, and the target of meta-analysis; conceptual premises, interpretive inquiry, access-driven research agendas, prosecutorial persuasion, and the intellectual authority of causal methods; individual counterfactual harm, exact intervention equivalence, and reasons for action; second-order volitions, unresolved welfare rankings, collective traps, and authority over continued use",
     "source_records": 41,
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 290,
+    "pages": 292,
     "figures_count": 45,
     "updated_on": "2026-12-07",
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
-    "revision": "2026-12-07-intelligence-system-control-and-objectives"
+    "revision": "regret-agency-and-collective-exit"
   },
   "ai_experimentation_pricing": {
     "resources": "01_Resources/16_AI_Experimentation_and_Pricing/README.md",
@@ -1542,7 +1544,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "2026-12-07-ai-decision-rights-and-customer-authorization",
+  "revision": "regret-agency-and-collective-exit",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2227,21 +2229,29 @@ Generated from course.json and the source files identified below. This file cont
     "guide": "01_Resources/49_Online_Engagement_and_Agency/README.md",
     "catalog": "01_Resources/49_Online_Engagement_and_Agency/catalog.json",
     "verification": "01_Resources/49_Online_Engagement_and_Agency/VERIFICATION.md",
-    "source_records": 15,
+    "source_records": 21,
     "marketing_papers": 10,
-    "local_source_copies": 8,
+    "local_source_copies": 10,
     "sections": [
-      "M5 \u00a75.29",
+      "M5 \u00a7\u00a75.29\u20135.29.1",
+      "M8 \u00a7\u00a78.2.4\u20138.2.5",
+      "M9 \u00a7\u00a79.46\u20139.48",
       "M9 \u00a7\u00a79.70\u20139.75"
     ],
     "sessions": [
       7,
+      12,
+      13,
       14
     ],
     "practice": "07_Labs/Conflicts_of_Interest/README.md",
     "existing_code": "03_Data_and_Code/Conflicts_of_Interest/README.md",
     "figure": "06_Lecture_Notes/figures/M09_engagement_evidence.tex",
-    "scope": "Distinguishes published mechanisms, deployed practices, explicit industry citations, user consequences, clinical claims, and normative justification. Includes beneficial habit-research applications and dated preliminary EU findings. Reuses existing synthetic feed-policy code."
+    "scope": "Distinguishes research mechanisms, industry connections, user consequences, and normative justification. Adds regret measurement, second-order volitions, collective exit, and synthetic revenue counterexamples. Source versions and access limits are recorded individually.",
+    "revision": "regret-agency-and-collective-exit",
+    "critical_guide": "01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md",
+    "regret_practice": "07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md",
+    "regret_code": "03_Data_and_Code/Conflicts_of_Interest/regret_revenue.py"
   },
   "chicago_price_theory_and_moral_justification": {
     "updated_on": "2026-11-27",
@@ -2978,7 +2988,7 @@ Each example guide identifies inputs, provenance, dependencies, commands, output
 | [Human and Synthetic Evidence for Product Design](03_Data_and_Code/Auxiliary_Data/README.md) | M3, M4, M6, M7, M9 | [Practice](07_Labs/Auxiliary_Data/README.md) |
 | [Bad Controls and Project Exposure](03_Data_and_Code/Bad_Controls/README.md) | M3, M6 | [Practice](07_Labs/Bad_Controls/README.md) |
 | [Clustering Optimization and Customer Segments](03_Data_and_Code/Clustering_Optimization/README.md) | M4 | [Practice](07_Labs/Clustering_Optimization/README.md) |
-| [Conflicts of Interest and Engagement Objectives](03_Data_and_Code/Conflicts_of_Interest/README.md) | M9 | [Practice](07_Labs/Conflicts_of_Interest/README.md) |
+| [Conflicts of Interest and Engagement Objectives](03_Data_and_Code/Conflicts_of_Interest/README.md) | M8, M9 | [Practice](07_Labs/Conflicts_of_Interest/README.md) |
 | [Conformal Prediction: Data and Code](03_Data_and_Code/Conformal_Prediction/README.md) | M7 | See worked example |
 | [Consumer Agency in Recent Marketing Research](03_Data_and_Code/Consumer_Agency_Literature/README.md) | M2, M4, M5 | See worked example |
 | [Data Production and Access](03_Data_and_Code/Data_Production/README.md) | M2 | [Practice](07_Labs/Data_Truth_and_Norms/README.md) |
@@ -3072,6 +3082,10 @@ Sessions 1–2 use the [eight-minute evidence comparison](07_Labs/Philosophical_
 ## Intelligence, Control, and Objectives
 
 [Intelligence, System Control, and Justified Objectives](01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md) connects M1 §1.25.1, M8 §8.30.3, and M9 §9.20.5. Sessions 1 and 14 distinguish architectural possibility, evidence of effective control, and reasons justifying an objective. The campaign discussion examines shared information, concentrated authority, and a customer’s reason for an unobstructed cancellation.
+
+## Regret, Revenue, and Collective Exit
+
+The [reading guide](01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) links M5 §5.29.1 on measurement, M8 §§8.2.4–8.2.5 on consumer experience and revenue counterfactuals, and M9 §§9.46.1–9.46.2 on reflective endorsement and nonuser externalities. Sessions 7, 12, 13, and 14 use selected comparisons. The [optional exercise](07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md) combines evidence assessment, [synthetic accounting](03_Data_and_Code/Conflicts_of_Interest/README.md#usage-shares-and-revenue-counterfactuals), and competing principles.
 
 ---
 
@@ -3697,6 +3711,10 @@ M3 §3.16, M4 §4.24, M6 §6.28, and M7 §7.37 distinguish conditional guarantee
 ## Intelligence, Control, and Objectives
 
 The [critical resource reading](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md) connects M1 §1.25.1, M8 §8.30.3, and M9 §9.20.5. It separates architectural possibility, evidence of control, and justified objectives, preserving source qualifications about concentrated ownership and the scope of related empirical evidence.
+
+## Regret, Revenue, and Consumer Authority
+
+M5 §5.29.1, M8 §§8.2.4–8.2.5, and M9 §§9.46.1–9.46.2 connect reported regret to measurement, economic counterfactuals, and philosophical questions about endorsement. The [critical source guide](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) preserves study-specific populations and access limits. The [complete synthetic program](../03_Data_and_Code/Conflicts_of_Interest/regret_revenue.py) accompanies M8, with [optional practice](../07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md).
 
 ---
 
@@ -4560,6 +4578,10 @@ Sessions 4, 5, 9, 11, and 14 connect empirical support for bias restrictions wit
 
 Session 1, slide 34, and Session 14, slide 12, separate architectural possibility, evidence of control, and justified objectives. The [critical resource reading](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md) and M8 §8.30.3 and M9 §9.20.5 develop the comparison. Shared components can retain common errors and concentrated authority. The worksheet extension remains within the existing discussion time.
 
+## Engagement, Regret, and the Outside Option
+
+Sessions 7, 12, 13, and 14 distinguish measured regret, experienced enjoyment, reflective endorsement, and the social cost of leaving. Session 13 uses the synthetic time-share and revenue comparison from M8 §8.2.5. The [critical guide](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) supplies source scope and the [optional exercise](../07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md) supplies extended practice. All meetings retain 45 slides and 170 minutes.
+
 ---
 
 ## Source: 05_Slides/AGENTS.md
@@ -5189,7 +5211,7 @@ Sixteen annotated philosophical sources support M1 §1.24, M6 §6.46.6, and M9 �
 
 ## Marketing Research and Online Engagement
 
-The 15-source collection in `01_Resources/49_Online_Engagement_and_Agency/` supports M5 §5.29 and M9 §§9.70–9.75. Ten marketing and consumer-research papers cover mechanisms and a protective application; supporting economics, company, and regulatory records establish different forms of evidence. Sessions 7 and 14 add selected cases and an editable evidence diagram. Optional practice reuses the existing synthetic feed program without changing its calculations. Full-text access and inspection limits are recorded source by source.
+The 21-source collection in `01_Resources/49_Online_Engagement_and_Agency/` supports M5 §5.29 and M9 §§9.70–9.75. Ten marketing and consumer-research papers cover mechanisms and a protective application; supporting economics, company, and regulatory records establish different forms of evidence. Sessions 7 and 14 add selected cases and an editable evidence diagram. Optional practice reuses the existing synthetic feed program without changing its calculations. Full-text access and inspection limits are recorded source by source.
 
 ## Chicago Price Theory and Moral Justification
 
@@ -5262,6 +5284,10 @@ The [causal description guide](../01_Resources/55_Identification_and_Consumer_Pr
 ## Intelligence, Control, and Objectives
 
 [Intelligence, System Control, and Justified Objectives](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md) adds a conceptual source and two related abstract-level readings (catalog AW05–AW07). M1 §1.25.1, M8 §8.30.3, and M9 §9.20.5 examine a hypothetical cancellation service, control boundaries, shared failures, and justified objectives. No live-system performance or new numerical finding is reported.
+
+## Regret, Agency, and Collective Exit
+
+The [critical guide](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) assesses the public essay against related empirical and philosophical sources. M5 §5.29.1 separates the timing and meaning of regret reports; M8 §§8.2.4–8.2.5 compares experience, time, and revenue; M9 §§9.46.1–9.46.2 develops endorsement and collective exit. The full Python listing matches `03_Data_and_Code/Conflicts_of_Interest/regret_revenue.py`. Sessions 7, 12, 13, and 14 select the material within their existing 45-slide allocations. The optional exercise creates no assessment requirement. Source versions, access limits, and checks are recorded in the collection catalog and verification record.
 
 ---
 
@@ -5827,6 +5853,10 @@ Sessions 4 and 5 examine the empirical support for excluding source bias from pr
 ## Intelligence, Control, and Objectives
 
 Session 1, slide 34, and Session 14, slide 12, separate architectural possibility, evidence of control, and justified objectives. The [critical resource reading](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md) and M8 §8.30.3 and M9 §9.20.5 develop the comparison. Shared components can retain common errors and concentrated authority. The worksheet extension remains within the existing discussion time.
+
+## Regret and Collective Exit
+
+Session 7 examines the timing, meaning, and denominator of regret reports. Session 12 compares immediate choice with later endorsement and individual departure with collective departure. Session 13 distinguishes time shares, gross-revenue shares, and counterfactual revenue effects using the original synthetic calculation in M8 §8.2.5. Session 14 compares reasons for authority over continuation, including burdens on people whose peers remain. These comparisons fit the existing session blocks and preserve the midpoint activities. The [source guide](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) and [optional practice](../07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md) support extended discussion.
 
 ---
 
@@ -6512,7 +6542,7 @@ The [affiliation analysis](../../03_Data_and_Code/Consumer_Agency_Literature/AFF
 
 ## Focused Engagement Assessment
 
-The [online-engagement collection](../49_Online_Engagement_and_Agency/README.md) adds a close reading of selected mechanisms and documented commercial applications, including older foundational studies. Its 15 records overlap with this census and must not be added as a unique-paper total. Its source-by-source inspection record distinguishes accessible full text, selected passages, and abstracts.
+The [online-engagement collection](../49_Online_Engagement_and_Agency/README.md) adds a close reading of selected mechanisms and documented commercial applications, including older foundational studies. Its 21 records overlap with this census and must not be added as a unique-paper total. Its source-by-source inspection record distinguishes accessible full text, selected passages, and abstracts.
 
 ---
 
@@ -6978,6 +7008,10 @@ The [publication guide](../49_Online_Engagement_and_Agency/README.md) adds exper
 ## Consumer Purposes and Purchase Optimization
 
 [The empirical and methodological research guide](10_Personalization_and_Consumer_Autonomy/README.md) examines sunk-cost salience, checkout effort, retargeting, latent purchase themes, personalization claims, and sponsored rankings. Its separate publication inventory records versions and reading scope. The philosophical questions concern the premises connecting commercial effects to consumer benefit and the reasons that justify a firm's intervention.
+
+## Desire, Endorsement, and Collective Exit
+
+The [regret guide](../49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) connects second-order volitions, behavioral welfare ambiguity, and nonuser externalities to M9 §§9.46.1–9.46.2. It distinguishes an individual's difficulty implementing a chosen boundary from the social cost of leaving while peers remain. The accompanying practice compares affected people's reasons without treating use, regret, or willingness to pay as a complete moral criterion.
 
 ---
 
@@ -9023,6 +9057,24 @@ Separate experimental evidence concerns responses to self-control interventions:
 A responsible evaluation would compare feasible feed designs using outcomes chosen before observing results. These could include completion of a user-stated purpose, compliance with a requested stopping point, unwanted continuation reported later, and displacement of other activities. Survey missingness matters when dissatisfied users leave before responding. Report outcomes over the eligible population and assess selective follow-up. Qualitative accounts can clarify what users meant by a stopping request, while an appropriately designed experiment identifies effects of the assigned design.
 
 The analyst must also consider users who value sustained entertainment, social contact, or accessible browsing. Automatically restricting all use could burden them. A design that allows informed continuation while honoring revocable stopping instructions provides a concrete alternative to examine. Its consequences require evaluation, and its justification requires reasons that affected people can challenge. The absence of a neural measure supplies no permission to disregard an expressed refusal.
+
+### 9.46.1 Desire, Endorsement, and the Authority to Stop
+
+\noindent A person can want to continue browsing while wanting a different desire to determine what they do. The distinction between a first-order desire and a second-order volition identifies a conflict that a click record can omit. A second-order desire concerns having a desire; a second-order volition concerns which desire becomes effective in action [(Frankfurt, 1971, pp. 8–10)](https://www.phil.uu.nl/~joel/3027/Frankfurt-FreedomWillConceptPerson.pdf). Reflective endorsement can also affirm an existing desire. Wanting to become a different person is no prerequisite for considered choice, and this philosophical account supplies no authority to deny a consumer moral standing.
+
+A later expression of regret deserves attention without automatically settling the person's interests. Changed information, a revised purpose, or social pressure can affect the response. A platform should preserve the person's explanation, the conditions under which an instruction was given, and whether a later revision was deliberate. Repeated prompts to override a boundary can themselves change the decision environment. Treating every eventual click as authorization would allow the provider to manufacture the evidence it then invokes as permission.
+
+A choice-based approach to behavioral welfare can retain ambiguity when choices conflict instead of imposing a complete ranking from every observed action [(Bernheim and Rangel, 2009, §§I–III)](https://www.rnl.caltech.edu/publications/pdf/bernheim2009.pdf). Applying such an approach requires a defensible account of which choice situations are welfare-relevant. The person who reports regret should have an opportunity to explain its object: the time spent, an outcome, an induced desire, or the loss of effective control. An analyst's preferred definition of wellbeing is itself open to challenge.
+
+The practical obligation can concern a procedure even while the complete welfare ranking remains unresolved. An informed stopping instruction gives a provider a reason to honor a boundary, subject to justified exceptions and an intelligible process for revision. The argument in §9.47 compares that principle with a commercially motivated override. Its normative premise must be defended directly. A finding about boredom or a count of dissatisfied users cannot perform the contractualist comparison on its own.
+
+### 9.46.2 Collective Traps and the Social Cost of Departure
+
+\noindent A person who needs a platform to maintain social connections may reasonably choose to stay while preferring a world in which their peers coordinate elsewhere. The alternatives in the two judgments differ. A collective trap can arise through costs imposed on nonusers even when people have consistent preferences and accurate expectations. This mechanism directs attention to the social conditions of choice rather than attributing every unwanted continuation to deficient self-control [(Bursztyn et al., 2025)](https://www.aeaweb.org/articles?id=10.1257/aer.20231468).
+
+A hypothetical choice between individual limits and coordinated departure therefore involves different burdens. Effective limits may help a person implement a goal while leaving the cost of social exclusion intact. Coordination may reduce that cost but burden people who value the existing community or cannot use the proposed substitute. The empirical comparison should specify the participating network, horizon, likely replacement activities, and access to important messages. The moral comparison should identify a feasible alternative and the reasons of the people who bear its costs.
+
+A platform's commercial interest becomes especially troubling if it deliberately increases the cost of nonparticipation to retain people who wish to leave. Demonstrating that conduct requires evidence about the design, available alternatives, and effects on nonusers. Once those premises are supported, an individual's objection to manufactured dependence cannot be answered simply by reporting a positive valuation of access under the dependence. That valuation can reflect the cost of being excluded. Conversely, evidence of a collective trap does not by itself justify coercive restrictions on every user. The relevant principle must address both the burden of dependence and the burden of the proposed remedy.
 
 ## 9.47 From Commercial Incentives to an Ought Conclusion
 
@@ -18382,11 +18434,29 @@ Original course construction. The [philosophical and empirical reading guide](..
 
 M9 §§9.70–9.75 and the [optional practice](../../07_Labs/Conflicts_of_Interest/README.md#marketing-publications-and-unwanted-continuation) use this synthetic policy comparison alongside the [engagement literature](../../01_Resources/49_Online_Engagement_and_Agency/README.md). The program is unchanged. Its constructed outcomes are not estimates of the products, populations, or interventions in those sources.
 
+## Usage Shares and Revenue Counterfactuals
+
+[regret_revenue.py](regret_revenue.py) constructs one hypothetical 100-minute block, with 31 minutes in category A and 69 in B. The categories carry no behavioral or clinical interpretation. Per-minute revenue is measured in normalized currency units. Holding B's rate at one, A's rates of 0.5, 1, and 2 give gross-revenue shares of 18.34%, 31%, and 47.33%. A second comparison uses equal rates and replaces none, half, or all of A after removal, giving revenue-loss shares of 31%, 15.5%, and zero.
+
+Run `python3 03_Data_and_Code/Conflicts_of_Interest/regret_revenue.py` from the repository root. Python 3.10 or later and the standard library suffice. There are no external inputs, dependencies, network calls, or random draws. The program uses exact fractions and verifies the results against hand calculations. Output [regret_revenue.json](results/regret_revenue.json) defines the unit and retains all scenario inputs. M8 §8.2.5 contains the complete matching code. These are original accounting counterexamples with fixed rates and specified substitution, not estimated platform responses or welfare measures. The [source guide](../../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md) explains the motivating inference.
+
 ---
 
 ## Source: 03_Data_and_Code/Conflicts_of_Interest/VERIFICATION.md
 
-# Verification of the Synthetic Feed Comparison
+# Verification of Engagement and Revenue Comparisons
+
+## Regret, Agency, and Collective Exit
+
+Revision: `regret-agency-and-collective-exit`.
+
+`regret_revenue.py` ran with Python 3 and its standard library. Exact-fraction calculations reproduce the three gross-revenue shares and the three replacement scenarios in M8 §8.2.5. Independent expected fractions are 31/169, 31/100, and 62/131; expected counterfactual revenue totals are 69, 84.5, and 100 normalized units. Counts and common time shares also pass. The output is `results/regret_revenue.json`.
+
+The existing `evaluate_policies.py` and `verify_policies.py` also ran successfully. Their original eight-row synthetic feed comparison is unchanged. `scripts/check_lecture_code.py` verifies 165 matching Python blocks across the notes, including the new complete program. No external data or downloaded research code were executed.
+
+Current PDF verification and source limits appear in the [engagement resource record](../../01_Resources/49_Online_Engagement_and_Agency/VERIFICATION.md). The record below describes an earlier release; its page counts and policy status are historical.
+
+# Historical Verification of the Synthetic Feed Comparison
 
 Executed November 26, 2026, using Python 3.14.8 and the standard library:
 
@@ -18483,6 +18553,10 @@ Construct a factual premise, a normative premise, and an ought conclusion. Compa
 ### Assess the Strongest Reply
 
 Use the smartphone-reduction study as a beneficial application of habit research. Explain why its presence changes a blanket objection to behavioral design. Then identify a design condition under which your narrower criticism remains valid. Ask an AI assistant to challenge the argument, verify its source claims, and retain any reply that exposes an unsupported premise.
+
+## Regret and Collective Exit
+
+The [25-minute optional exercise](REGRET_AND_COLLECTIVE_EXIT.md) distinguishes self-control, experience, and the social cost of leaving. It includes a synthetic revenue counterexample and a comparison of reasons for effective stopping controls and coordinated alternatives.
 
 ---
 
@@ -20688,7 +20762,7 @@ The 16 records in [catalog.json](catalog.json) use IDs V01–V16 local to this f
 
 A platform can retain a person by serving a purpose the person endorses or by making departure harder. Marketing publications help explain how sequences, rewards, and records sustain activity. The critical question is whether the commercial use respects the person's purposes and authority to stop.
 
-This collection contains ten marketing and consumer-research papers, one economics paper, three company documents, and one regulatory notice. It is a focused selection of mechanisms and documented applications, with no claim to estimate their prevalence across the literature. The [catalog](catalog.json) records author metadata, inspected passages, access limits, and local retrieval hashes. IDs E01–E15 refer to this collection only.
+This collection contains 21 records: ten marketing and consumer-research papers, three economics papers, two psychology papers, one philosophical article, one public essay, three company documents, and one regulatory notice. It is a focused selection of mechanisms and documented applications, with no claim to estimate their prevalence across the literature. The [catalog](catalog.json) records author metadata, inspected passages, access limits, and local retrieval hashes. IDs E01–E21 refer to this collection only.
 
 ## Evidence and Interpretation
 
@@ -20743,11 +20817,15 @@ Kantian respect concerns the person's authority to set ends. Contractualist reas
 - [Synthetic feed-policy code](../../03_Data_and_Code/Conflicts_of_Interest/README.md) and the complete Python in M9 §9.48 supply the numerical comparison. No new platform data or paper replication is claimed.
 - Sessions 7 and 14 select the cases within existing meeting allocations. The broader [journal census](../13_Consumer_Agency_and_Recent_Research/README.md) covers a different selection purpose; collection counts overlap.
 
-Eight reference copies are saved under the ignored `readings/` directory in Dropbox. GitHub contains the guide, catalog, and original teaching material. Full-text gaps and inspection limits appear in the catalog and [verification record](VERIFICATION.md).
+Ten reference copies are saved under the ignored `readings/` directory in Dropbox. GitHub contains the guide, catalog, and original teaching material. Full-text gaps and inspection limits appear in the catalog and [verification record](VERIFICATION.md).
 
 ## Rational Addiction and Moral Permission
 
 [M9 §9.78](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md) connects engagement mechanisms to intertemporal optimization and advertising complementarity. The [price-theory collection](../50_Chicago_Price_Theory_and_Moral_Justification/README.md) asks which further premises would justify the terms of a design. A model of continued use leaves the person's authority to stop open to assessment.
+
+## Regret and Collective Exit
+
+The [critical reading guide](REGRET_AND_COLLECTIVE_EXIT.md) connects *The Regret Economy* (Thompson, 2026) to self-control, switching experiments, nonuser externalities, second-order volitions, and behavioral welfare analysis. E16–E21 record these sources, and E11 now includes inspection of the structural interpretation and recruitment. M5 §5.29.1, M8 §§8.2.4–8.2.5, and M9 §§9.46.1–9.46.2 distinguish measurement, revenue counterfactuals, and authority over continuation. The [synthetic revenue comparison](../../03_Data_and_Code/Conflicts_of_Interest/README.md#usage-shares-and-revenue-counterfactuals) and [optional practice](../../07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md) supply reproducible calculations and competing arguments.
 
 ---
 
@@ -29649,6 +29727,96 @@ The connection to the unity discussion in M9 §9.60.4 concerns the explanatory w
 M1 §1.25.1 introduces the deployed workflow. M8 §8.30.3 develops controls and evaluation. M9 §9.20.5 examines objectives, authority, and individual burdens. The [campaign worksheet](../../07_Labs/Agent_Workflows/DECISION_RIGHTS.md#architecture-evidence-and-justification) adds these questions to the existing discussion without adding meeting time or assessment requirements.
 
 The main argument on pp. 1–24 and selected bibliography entries were inspected, together with the rendered architecture figure and p. 21. Specific incident accounts and claims about recent products were not independently verified and are not used as established course evidence. The two related studies above were inspected through their official abstracts and bibliographic records; their full methods and quantitative results were not independently reviewed or reproduced. The critical inferences and cancellation applications are original course analysis. Source records AW05–AW07 in [catalog.json](catalog.json) preserve version, inspection scope, and rights. The source PDF is linked only; no redistribution license was identified in its repository.
+
+---
+
+## Source: 01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md
+
+# Regret, Consumer Agency, and Collective Exit
+
+A platform considering autoplay, stopping controls, or advertising targets needs to know whether continued use serves its customers. Continued activity, enjoyment during a session, and endorsement afterward answer different questions. The essay *The Regret Economy* brings these distinctions to a public debate about digital leisure and commercial incentives [(Thompson, 2026)](https://www.derekthompson.org/p/the-regret-economy). The decision becomes more informative when each proposed mechanism is connected to an appropriate comparison and a feasible alternative.
+
+## Three Mechanisms and Their Alternatives
+
+| Mechanism | Relevant Comparison | Candidate Response to Evaluate |
+| --- | --- | --- |
+| Difficulty implementing a chosen limit | Voluntary commitment with a specified revision rule versus ordinary use | Effective stopping controls and support for the person's chosen purpose |
+| Switching that worsens the viewing experience | Comparable viewing tasks with different switching opportunities | Optional session boundaries or a less fragmented viewing mode |
+| A cost of leaving while peers remain | Individual departure versus coordinated departure over the same horizon | Ways to preserve social access while reducing unwanted participation |
+
+These mechanisms can coexist. A response aimed at one can leave another intact. A person who needs a platform for community information may continue using it consistently with their preferences over the available alternatives. Asking that person to exercise more self-control leaves the social cost of departure unchanged.
+
+## What the Evidence Supports
+
+The economic self-control estimate comes from an experiment with selected US adult Android users during 2020. A structural model combines responses to temporary incentives and optional future limits; eliminating self-control problems lowers predicted steady-state use by 31% under its maintained specification. The working-paper discussion identifies linear demand, geometric habit decay, sample selection, and omitted network effects as consequential conditions [(Allcott et al., 2022, working-paper pp. 3–5, 9)](https://web.stanford.edu/~gentzkow/research/DigitalAddiction.pdf). The percentage measures a counterfactual change in use. It supplies neither a classification of individual regretted minutes nor a clinical diagnosis.
+
+Seven experiments, with 1,223 participants in total, examine digital switching and boredom. The video experiments support a mechanism through which switching can worsen the immediate experience; results involving online articles and nonuniversity participants are less conclusive [(Tam and Inzlicht, 2024a)](https://doi.org/10.1037/xge0001639). A broader review discusses several pathways connecting digital media and boredom [(Tam and Inzlicht, 2024b)](https://www.nature.com/articles/s44271-024-00155-9). General claims that all digital media increase boredom require evidence beyond these tasks and the review's synthesis.
+
+College-student elicitation experiments compare individual deactivation with a collective scenario involving participating students at the same university. The inspected November 2024 version specifies four weeks and implementation conditional on recruiting two-thirds of the university's students. Its reported average willingness to pay $24 for the TikTok collective scenario concerns that conditional comparison. It is not a payment to abolish TikTok globally or a measured consequence of an implemented universal ban. The published abstract retains the distinction between positive conventional valuations and negative valuations accounting for nonuser externalities [(Bursztyn et al., 2025)](https://www.aeaweb.org/articles?id=10.1257/aer.20231468). Selection into participation, comprehension restrictions, beliefs about implementation, and the specified network affect interpretation. Details are drawn from the [author-hosted version](https://home.uchicago.edu/~bursztyn/CollectiveTraps_Nov2024.pdf), pp. 1–4; the final full text was not accessible.
+
+## Assess the Public Claims
+
+The essay's poll motivates questions about regretted activity. An activity-specific regret rate needs its eligible-user denominator, question wording, recruitment, weights, field dates, and response rate. Comparing activities does not hold their users or purposes fixed. A comparison with a historical television survey also requires comparable instruments and populations. The essay does not supply the linked respondent-level panel needed to establish a within-person sequence from anticipation through experience to reflection. No dedicated technical report for its commissioned poll was located in this review.
+
+Its extrapolation from a model-implied share of use to a corresponding share of platform revenue needs several additional premises. Advertising density, prices, user composition, substitution, and the platform's response can change the relationship between time and revenue. Even an observed allocation of gross revenue would leave the revenue effect of removing the activity unresolved. M8 §8.2.5 gives an original counterexample with fixed time shares and different monetization rates. Neither the illustration nor the paper estimates a platform's revenue from regret.
+
+## Whose Preference Has Authority?
+
+Wanting an activity differs from wanting that desire to govern one's conduct. A second-order desire concerns having a desire; a second-order volition concerns its effectiveness in directing action [(Frankfurt, 1971, pp. 8–10)](https://www.phil.uu.nl/~joel/3027/Frankfurt-FreedomWillConceptPerson.pdf). This account helps formulate questions about chosen commitments. It provides no test for denying a consumer moral standing, and reflective endorsement can affirm an existing desire. A person need not wish to become different to exercise reflection.
+
+A later regret report can also reflect new information, social pressure, or a changed goal. Giving that report automatic supremacy over every earlier choice would introduce an additional normative rule. A choice-based welfare framework can preserve unresolved comparisons when choices conflict, while requiring justification for excluding particular choice situations [(Bernheim and Rangel, 2009, §§I–III, VII)](https://www.rnl.caltech.edu/publications/pdf/bernheim2009.pdf). In an application, the analyst should explain which situations count and why. More accurate prediction of continuation cannot supply that judgment.
+
+The contractualist question concerns principles that people could reasonably reject. Compare a rule allowing a provider to defeat a settled stopping instruction for advertising revenue with one that honors the instruction and permits deliberate revision. Consider the burdens on people trying to stop, people who value extended access, people whose contacts remain online, and creators or workers who depend on the service. A count of regret reports alone does not weigh these objections. Effective alternatives and the seriousness of each person's burden matter (M9 §9.47).
+
+## Course Application and Source Scope
+
+M5 §5.29.1 develops measurement; M8 §§8.2.4–8.2.5 separates experience, revenue, and counterfactuals; M9 §§9.46.1–9.46.2 examines endorsement and collective exit. Sessions 7, 12, 13, and 14 select these arguments within existing meeting time. The [optional exercise](../../07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md) combines an evidence assessment, a reproducible calculation, and competing principles.
+
+Catalog entries E16–E21 record the essay and related sources; E11 records the expanded reading of *Digital Addiction*. References support particular premises. The course's proposed measurement design, revenue counterexample, and contractualist application are original teaching constructions. No new experiment, clinical assessment, or replication of the research papers was conducted. The essay's additional gambling magnitudes are not incorporated because their separate designs and denominators were not assessed here. Original source files are not redistributed in the public repository.
+
+---
+
+## Source: 07_Labs/Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md
+
+# Regret, Revenue, and Collective Exit
+
+Optional ungraded practice, approximately 25 minutes. Read the [source guide](../../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md), M8 §§8.2.4–8.2.5, and M9 §§9.46.1–9.46.2. This exercise adds no submission requirement or permission to experiment on people.
+
+## A Feed-Design Decision
+
+A hypothetical platform is considering effective stopping controls, optional uninterrupted viewing, and a way for groups to coordinate reduced use while preserving access to essential messages. Management proposes ranking these designs by advertising revenue. A consumer advocate proposes ranking them by next-day regret. Your task is to assess the evidence and defend a governing principle that addresses the affected people's reasons.
+
+## Assess the Claims: Five Minutes
+
+Classify each proposition as descriptive evidence, experimental evidence, a model-dependent counterfactual, or a normative premise. Identify its population, horizon, and missing inferential step where relevant.
+
+1. People who report using an activity also report regretting it.
+2. A video-switching manipulation increases boredom in a particular task.
+3. Eliminating self-control problems in an estimated model reduces predicted steady-state use.
+4. Willingness to pay for conditional collective deactivation establishes the welfare effect of a worldwide ban.
+5. A platform ought to honor an informed stopping instruction.
+
+Use the original references to correct proposition 4. Explain whether the three empirical mechanisms in propositions 1–3 support the same product change. State one observation that would challenge your preferred interpretation.
+
+## Reproduce the Counterexample: Seven Minutes
+
+Run from the repository root:
+
+```bash
+python3 03_Data_and_Code/Conflicts_of_Interest/regret_revenue.py
+```
+
+For the synthetic 100-minute block, category A occupies 31 minutes. Compute its gross-revenue share when its per-minute revenue is half, equal to, and twice that of category B. Then compare removing A when none, half, or all of its minutes are replaced by B under equal rates. Explain why allocation and intervention are different quantities. Identify what additional observations and behavioral conditions would be needed to apply the calculation to a real platform. The category label supplies no information about regret or diagnosis.
+
+## Compare Reasons: Nine Minutes
+
+Construct the strongest argument for honoring a user's chosen boundary and the strongest objection from a user who values extended access. Add the position of a person who cannot leave without losing contact with peers. Distinguish a self-control intervention from a change in the social outside option. Assess a creator's or worker's objection to the proposed design without assuming that all commercial losses have the same importance.
+
+Explain which preference evidence has authority in your recommendation and why. A next-day regret report, a preselected limit, and an informed revision can conflict. Discuss how you would distinguish a deliberate revision from repeated pressure to override a limit. An LLM can help reconstruct the competing arguments; verify its citations and keep its normative assumptions explicit.
+
+## Revise the Decision: Four Minutes
+
+Give a brief recommendation with a factual premise, a normative premise, a feasible alternative, and a condition for revision. Specify separate commercial, experiential, and agency outcomes. Include follow-up among people who leave the platform, a plan for missing responses, and the unit of assignment if peers can affect one another. Identify which question remains unresolved rather than forcing all outcomes into an unsupported welfare score.
 
 ---
 
