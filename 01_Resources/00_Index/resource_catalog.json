@@ -1,5 +1,5 @@
 {
- "built": "2026-12-05",
+ "built": "2026-12-07",
  "folders": {
   "M1": "01_M1_Marketing_Analytics_and_Python",
   "M2": "02_M2_Customer_Data_and_Visualization",
@@ -21326,6 +21326,65 @@
    "summary": "Identical full hard-intervention laws can leave individual harm unresolved. Treatment abstractions and benchmark inputs determine the question being answered.",
    "local_companion": "01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md",
    "notes": "Overlaps curated catalog CDG01 and collection 55 entries I17–I23; source originals excluded from this addition."
+  },
+  {
+   "id": "mohist-dialectics-and-marketing-judgment",
+   "folder": "59_Mohist_Dialectics",
+   "category": "M9",
+   "section": "Marketing Dialectics",
+   "subtopic": "Principles and empirical evidence",
+   "priority": "optional",
+   "title": "Mohist Reasoning and Marketing Judgment",
+   "authors": "Original course guide with attributed translations and philosophical sources",
+   "year": 2026,
+   "type": "course-guide",
+   "url": "https://cjfraser.net/mohist-canons/",
+   "access": "Public source links; local collection incomplete",
+   "level": "graduate",
+   "modules": [
+    "M9",
+    "M2"
+   ],
+   "ai_angle": true,
+   "summary": "Standards, analogy, quantification, constrained choice, authority, and the limits of aggregation.",
+   "wiki_use": "Compare a proposed marketing principle with a feasible alternative through objections and replies.",
+   "notes": "Full Fraser book unavailable; public supplement and selected related passages support the synthesis. Mohism and contractualism retain distinct commitments.",
+   "local_files": [
+    "59_Mohist_Dialectics/README.md",
+    "59_Mohist_Dialectics/MARKETING_DIALECTICS.md",
+    "59_Mohist_Dialectics/catalog.json"
+   ]
+  },
+  {
+   "id": "marketing-science-contractualism-2020-2025",
+   "folder": "60_Marketing_Science_Scanlon_2020_2025",
+   "category": "M9",
+   "section": "Marketing Dialectics",
+   "subtopic": "Principles and empirical evidence",
+   "priority": "optional",
+   "title": "Marketing Science and Scanlonian Ethics, 2020–2025",
+   "authors": "Original course analysis with attributed journal sources",
+   "year": 2026,
+   "type": "course-guide",
+   "url": "https://pubsonline.informs.org/journal/mksc",
+   "access": "Public source links; local collection incomplete",
+   "level": "graduate",
+   "modules": [
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M9"
+   ],
+   "ai_angle": true,
+   "summary": "Twelve contested practices and interpretations in advertising, targeting, and personalization.",
+   "wiki_use": "State the evidence, general principle, individual objection, strongest reply, and alternative.",
+   "notes": "Six issue years; incomplete full-text collection; selected-passage review. Inclusion is not a misconduct finding or ethical ranking.",
+   "local_files": [
+    "60_Marketing_Science_Scanlon_2020_2025/README.md",
+    "60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md",
+    "60_Marketing_Science_Scanlon_2020_2025/READING_RECORD.md"
+   ]
   }
  ]
 }

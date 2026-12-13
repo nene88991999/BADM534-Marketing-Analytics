@@ -617,7 +617,15 @@ Generated from course.json and the source files identified below. This file cont
     "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md",
     "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/pricing_sources.json",
     "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PRICING_VERIFICATION.md",
-    "07_Labs/Scanlon_Pricing/PRICING_RULES.md"
+    "07_Labs/Scanlon_Pricing/PRICING_RULES.md",
+    "01_Resources/59_Mohist_Dialectics/README.md",
+    "01_Resources/59_Mohist_Dialectics/MARKETING_DIALECTICS.md",
+    "01_Resources/59_Mohist_Dialectics/DISCUSSION.md",
+    "01_Resources/59_Mohist_Dialectics/catalog.json",
+    "01_Resources/60_Marketing_Science_Scanlon_2020_2025/README.md",
+    "01_Resources/60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md",
+    "01_Resources/60_Marketing_Science_Scanlon_2020_2025/READING_RECORD.md",
+    "01_Resources/60_Marketing_Science_Scanlon_2020_2025/REVIEW_PROTOCOL.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -666,12 +674,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "pricing-rules-and-public-justification",
+    "revision": "mohist-dialectics-and-marketing-science-contractualism",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 885,
+    "pages": 887,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -1033,13 +1041,13 @@ Generated from course.json and the source files identified below. This file cont
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 294,
+    "pages": 296,
     "figures_count": 45,
     "updated_on": "2026-12-07",
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
-    "revision": "regret-agency-and-collective-exit"
+    "revision": "mohist-dialectics-and-marketing-science-contractualism"
   },
   "ai_experimentation_pricing": {
     "resources": "01_Resources/16_AI_Experimentation_and_Pricing/README.md",
@@ -1548,7 +1556,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "pricing-rules-and-public-justification",
+  "revision": "mohist-dialectics-and-marketing-science-contractualism",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2653,7 +2661,8 @@ Generated from course.json and the source files identified below. This file cont
     "reading_sections": [
       "9.1\u20139.4",
       "9.11",
-      "9.30"
+      "9.30",
+      "9.93"
     ],
     "reading_path": "06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
   },
@@ -2676,6 +2685,51 @@ Generated from course.json and the source files identified below. This file cont
       14
     ],
     "scope": "Normative and methodological synthesis with source-specific reading scope; no new empirical estimates or current legal determination."
+  },
+  "mohist_dialectics": {
+    "guide": "01_Resources/59_Mohist_Dialectics/MARKETING_DIALECTICS.md",
+    "index": "01_Resources/59_Mohist_Dialectics/README.md",
+    "catalog": "01_Resources/59_Mohist_Dialectics/catalog.json",
+    "discussion": "01_Resources/59_Mohist_Dialectics/DISCUSSION.md",
+    "full_book_access": "not retrieved; public supplement available",
+    "local_pdf_files": 18,
+    "local_html_files": 2,
+    "sections": [
+      "M9 \u00a79.93"
+    ],
+    "sessions": [
+      2,
+      14
+    ]
+  },
+  "marketing_science_contractualism": {
+    "guide": "01_Resources/60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md",
+    "index": "01_Resources/60_Marketing_Science_Scanlon_2020_2025/README.md",
+    "inventory": "01_Resources/60_Marketing_Science_Scanlon_2020_2025/inventory.json",
+    "reading_record": "01_Resources/60_Marketing_Science_Scanlon_2020_2025/READING_RECORD.md",
+    "issue_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "metadata_records": 458,
+    "research_articles": 350,
+    "database_reports": 1,
+    "local_pdf_papers": 73,
+    "local_author_web_texts": 1,
+    "additional_public_texts_viewed": 2,
+    "selected_cases": 12,
+    "fulltext_collection_complete": false,
+    "reading_scope": "Selected passages for twelve cases; corpus title screening and file identity checks are distinct from substantive review.",
+    "sections": [
+      "M9 \u00a79.94"
+    ],
+    "sessions": [
+      14
+    ]
   }
 }
 ```
@@ -3114,6 +3168,10 @@ The [reading guide](01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLL
 ## Pricing Rules, Comparisons, and Justification
 
 [The pricing guide](01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) links M2 §2.39 on offer records, M6 §6.60 on experiments, M8 §8.37 on policy objectives, and M9 §9.92 on public justification. Sessions 3, 9, and 14 select these comparisons. The [optional exercise](07_Labs/Scanlon_Pricing/PRICING_RULES.md) examines rival explanations for different offers and the strongest objections to alternative pricing principles.
+
+## Mohist Reasoning and Marketing Science
+
+M9 §§9.93–9.94 develop constrained choice, analogy, individual objections, and principles of use. Session 2 introduces the Mohist distinctions; Session 14 applies them to the [twelve journal cases](01_Resources/60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md). The [source collection](01_Resources/59_Mohist_Dialectics/README.md) preserves the full-book access gap and the public supplement’s scope. These resources add no assessment requirements.
 
 ---
 
@@ -3747,6 +3805,10 @@ M5 §5.29.1, M8 §§8.2.4–8.2.5, and M9 §§9.46.1–9.46.2 connect reported r
 ## Prices, Experiments, and Public Justification
 
 M2 §2.39 defines comparable offers; M6 §6.60 evaluates experimental alternatives; M8 §8.37 distinguishes pricing objectives; M9 §9.92 develops the philosophical argument. The [critical source review](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) preserves counterarguments and inspection limits. The [optional exercise](../07_Labs/Scanlon_Pricing/PRICING_RULES.md) asks students to distinguish pricing mechanisms and defend a feasible principle.
+
+## Mohist Reasoning and Principles of Use
+
+M9 §§9.93–9.94 connect Mohist disputation to Scanlonian assessment of advertising and personalization. The [Mohist guide](../01_Resources/59_Mohist_Dialectics/README.md) records the unavailable complete book and available supplement; the [journal review](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/README.md) records corpus coverage and reading scope.
 
 ---
 
@@ -4618,6 +4680,10 @@ Sessions 7, 12, 13, and 14 distinguish measured regret, experienced enjoyment, r
 
 Sessions 3, 9, and 14 connect price records, experimental alternatives, and customer reasons. [The critical reading guide](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) links the full notes and optional exercise. The 45-slide and 170-minute allocations are preserved.
 
+## Mohist Reasoning and Journal Cases
+
+Session 2 introduces constrained choice and relevant similarity through M9 §9.93. Session 14 supports the [twelve-paper review](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md) within the existing midpoint activity. Source records distinguish public manuscripts and journal versions.
+
 ---
 
 ## Source: 05_Slides/AGENTS.md
@@ -5329,6 +5395,10 @@ The [critical guide](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_
 
 [The pricing review](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) connects a fully inspected 90-page working paper with selected related sources, each with recorded reading scope. M2 §2.39, M6 §6.60, M8 §8.37, and M9 §9.92 distinguish measurement, identification, economic evaluation, and justification. Sessions 3, 9, and 14 select the material within existing allocations. No new numerical result, current legal determination, or graded requirement is introduced.
 
+## Mohist Reasoning and Marketing Science
+
+M9 §§9.93–9.94 integrate standards, analogy, constrained choice, and objections to principles of use. Session 2 introduces the distinctions; Session 14 uses selected journal cases within the existing activity. The cases also support M4 consumer choice, M5 social advertising, M6 experimental interpretation, and M7 objective selection. Original sources remain local and are not part of the public LLM context.
+
 ---
 
 ## Source: 03_Data_and_Code/mHealth/recurring_examples/results/VISUALIZATION.md
@@ -5901,6 +5971,10 @@ Session 7 examines the timing, meaning, and denominator of regret reports. Sessi
 ## Pricing Comparisons Within Existing Sessions
 
 Session 3 uses slide 34 to distinguish comparable offers from selected transactions. Session 9 uses slide 40 to compare experimental burdens with feasible deployment alternatives. Session 14 uses slide 38 to distinguish an accurate price record, an inferred mechanism, and a justified rule. The [extended reading and optional exercise](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) support these discussions within the existing blocks.
+
+## Mohist Reasoning and Journal Cases
+
+Session 2 uses slide 8 for constrained choice and develops analogy in the notes to slide 10. Session 14 adds the twelve-paper review as an option within its existing 25-minute activity on slides 22–26. Students preserve favorable findings, theoretical conditions, and proposed-policy status. The 45-slide decks and 170-minute meetings are unchanged.
 
 ---
 
@@ -10990,6 +11064,54 @@ Compare a disclosed pilot, a charge ceiling, compensation, unrestricted deployme
 \noindent A price record is created through a schema, a collection process, and institutional choices. It can accurately report an actual offer while omitting eligibility, unavailable alternatives, or the rule that generated it (§2.39). Those omissions limit an explanation without making the observed transaction fictional. The comparison needs a common specification of product, timing, customer conditions, and full terms.
 
 The connection to the unity problem concerns the support for bringing separate observations into one explanation (§§9.60, 9.89). A collection of unequal prices establishes no single mechanism. A fitted account requires evidence linking the observations to that mechanism, and a recommendation requires reasons for its governing principle. Price dispersion alone establishes neither an ontological conclusion about facts nor a moral conclusion about the seller.
+
+## 9.93 Mohist Disputation and Marketing Judgment
+
+\noindent A platform choosing a ranking or notification rule must explain which outcome it seeks and why the affected people should accept that objective. Mohist disputation provides a discipline for examining the categories and comparisons that enter this argument. The *Lesser Selection* connects disputation to clarifying distinctions, resolving doubts, and examining benefit and harm. Its treatment of analogy warns that similar expressions can rest on different grounds (Mòzǐ, trans. Fraser, 2020, 45.1a–e, printed pp. 77–79 of the [public dialectics supplement](https://cjfraser.net/site/uploads/2020/02/Fraser_MohistDialectics_March2020.pdf)).
+
+### 9.93.1 Relevant Similarity and Consistent Reasons
+
+\noindent A salesperson remembering a preference and a platform reconstructing activity across services can both improve a recommendation. They differ in persistence, scale, visibility, and the person's power to refuse. An analogy supports a conclusion only when the relevant similarities survive those differences. Describing both practices as personalization leaves this assessment unfinished. Conversely, a criticism that treats every recommendation as manipulation overlooks assistance that a person has deliberately requested.
+
+The same discipline applies to empirical transfer. An estimated effect concerns a treatment, population, and comparison. A shared label does not establish that another intervention preserves the mechanism or that the affected people face comparable burdens. Mohist reasoning motivates examination of those similarities without supplying a modern statistical identification theorem.
+
+### 9.93.2 Choosing Under Constraint
+
+\noindent Choosing the lesser of two harms does not establish that the available menu is beneficial. The *Greater Selection* develops this distinction through examples of sacrifice under threat (44.3a, pp. 67–68). A customer may accept tracking to preserve access while retaining a reasonable objection to the principle that makes tracking a condition of access. The comparison requires feasible alternatives, the costs of refusal, and reasons concerning the authority to impose the terms. Strategic agreement and reasonable justification remain distinct in contractualism as well (Scanlon, 1998, pp. 192–195).
+
+Inclusive care broadens the people whose interests count. It leaves a further question about how competing claims should be resolved. An increase in an average permits losses to some people, and an improvement in two platform metrics need not benefit each viewer. The Mohist discussions of quantification and part–whole predication reinforce the need to state which claim is being made (45.2e–f, pp. 82–84). Scanlonian assessment then compares the reasons individuals have to reject competing principles. Neither a total benefit nor an objection considered in isolation settles that comparison.
+
+### 9.93.3 Intention, Authority, and Revision
+
+\noindent Caring about someone and successfully benefiting them are distinct; intentions and achievements can also diverge (44.1–2, p. 67; 44.19, p. 72). A good intention therefore needs an outcome assessment, while a successful commercial outcome still needs a justification of the procedure. Research that reveals harmful incentives can contribute to protection even when deploying those incentives would be objectionable.
+
+Mohist appeals to unified political judgment raise a further question about the institutions through which disagreement is heard. A shared organizational definition can support coordination while obscuring the people who bear costs outside that definition. Protecting reasoned challenges, recording objections, and allowing reviewers to change an objective make agreement answerable to reasons (Fraser, 2021, [political-epistemology manuscript](https://cjfraser.net/site/uploads/2020/10/Fraser_MzPoliticalEpistemology_August2020-Web.pdf), PDF pp. 1–4, 12–14). The historical tradition's hierarchical and religious commitments remain distinct from this contemporary application.
+
+The [extended source guide](../../01_Resources/59_Mohist_Dialectics/MARKETING_DIALECTICS.md) develops standards, realism, reconstruction, and aesthetic resource use. The [optional discussion](../../01_Resources/59_Mohist_Dialectics/DISCUSSION.md) compares ranking principles through objections and replies.
+
+## 9.94 Commercial Effectiveness and Principles of Use
+
+\noindent A valid estimate can establish that a practice changes behavior while leaving unresolved whether the practice is permissible. The [twelve-paper review](../../01_Resources/60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md) applies this distinction to advertising and personalization in *Marketing Science*, using final issue years 2020–2025. Each case specifies the evidence, a principle of use, an individual objection, a serious reply, and an alternative. Its cases concern contested applications and interpretations; inclusion supplies no allegation of author misconduct.
+
+### 9.94.1 Concealment and the Ability to Object
+
+\noindent Price obfuscation can weaken expressed peer-fairness concerns while increasing sellers' pricing power. A laboratory study also finds changes in distributive concerns and discusses ambiguous welfare effects (Allender et al., 2021, §§6–7, [article](https://doi.org/10.1287/mksc.2020.1244)). The moral question concerns a rule permitting information to be withheld because it would enable customers to contest their treatment. Reduced expression of an objection supplies no answer to the objection itself. Feasible alternatives must preserve transaction privacy and consider people who benefit from discounts.
+
+The theoretical notification case supplies a related comparison. A service can use noisy notifications to induce checking, yet some modeled push strategies improve utility relative to no push. A comparison with truthful notifications can yield a different welfare judgment (Iyer and Zhong, 2022; [public manuscript](https://faculty.haas.berkeley.edu/giyer/index_files/Pushing_Information.pdf), Corollaries 1–2 and conclusion). The relevant alternative therefore matters both analytically and morally. Useful alerts do not automatically justify deliberately creating uncertainty.
+
+### 9.94.2 The Boundary of the Objective
+
+\noindent A targeting model's advertising surplus can include the platform and advertisers while excluding the user's privacy burden (Rafieian and Yoganarasimhan, 2021, introduction and §7, [article](https://doi.org/10.1287/mksc.2020.1235)). A multiobjective policy can improve the balance between sponsored and organic viewing while leaving unwanted exposure unmeasured (Rafieian et al., 2025, §§5–6, [article](https://doi.org/10.1287/mksc.2023.0122)). These calculations retain their technical meanings. Their accounting boundaries and choice of objectives require further defense before supporting a principle governing viewers.
+
+A Pareto frontier over expected metrics also differs from a Pareto improvement for persons. The former removes policies dominated in the specified outcome space. It establishes no conclusion about every affected person's interests. User-selected purposes, meaningful refusal, and justified constraints can change the feasible set before optimization begins.
+
+### 9.94.3 Findings That Constrain the Criticism
+
+\noindent Personalized rankings can improve modeled consumer surplus as well as retailer outcomes. Evidence from one retailer supports that possibility and limits generalization to other settings (Donnelly et al., 2024, §§4.4–5, [advance article](https://robdonnelly.me/files/personalized_rankings.pdf)). An ethical assessment must preserve the favorable result while examining the governing rule and the distribution of burdens.
+
+The Pandora study reports a modeled welfare loss under its proposed ad-load personalization. The reviewed July 2024 manuscript states that the algorithm had not been adopted and evaluates its performance using experimental variation (Goli et al., 2025, [manuscript](https://davidreiley.com/papers/PersonalizedVersioning.pdf), p. 35 n. 25). Criticism can therefore concern the proposed allocation of attention burdens while crediting the study for making those costs visible. An allegation of actual deployment would exceed this source.
+
+For each case, compare the reasons for the proposed principle with the reasons for a feasible alternative. State which evidence would change the judgment and who can revise or halt the practice. The resulting recommendation concerns both what the intervention achieves and what people have reason to accept.
 
 ---
 
@@ -22682,6 +22804,10 @@ Use [Causal Methods and Intellectual Authority](../../07_Labs/Philosophical_Argu
 
 Use [Who May Act in a Retention Campaign?](../../07_Labs/Agent_Workflows/DECISION_RIGHTS.md) within the same five phases and 25 minutes. Read the source guide's distinction between the public article and briefing abstract. In the hypothetical case, compare manual approval, bounded automation, and broad delegation. Assign authority separately over customer selection, drafting, recommendation, contact, and account changes. Defend the objective and the strongest individual reasons against its alternatives, then specify a reviewer who has the information and authority to stop execution. An allocation can favor automation when it completes an authorized customer request promptly.
 
+## Journal-Case Option
+
+Use one case from the [twelve-paper review](../../01_Resources/60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md) within the same 3, 5, 7, 6, and 4-minute phases. Notifications, personalized rankings, and ad load provide contrasting cases. Preserve the modeled benefits of rankings, the benchmark-dependent notification results, and the Pandora manuscript’s disclosure of nondeployment. State a principle, an individual objection, the strongest reply, and a feasible revision. Explain why the result supports that interpretation. Students may conclude that the criticism fails. This option changes no grading requirement.
+
 ---
 
 ## Source: 05_Slides/activities/S15.md
@@ -30248,11 +30374,753 @@ An LLM can help generate rival mechanisms and locate passages. Verify those pass
 
 ---
 
+## Source: 01_Resources/59_Mohist_Dialectics/README.md
+
+# Mohist Dialectics
+
+The pictured book is *The Essential Mòzǐ: Ethical, Political, and Dialectical Writings*, translated by Chris Fraser (Oxford University Press, 2020; ISBN 9780198848103). No complete publicly accessible copy of that translation was established or downloaded. The collection includes its public 98-page dialectics supplement, which covers selected Part IV material and is not a substitute for the complete book.
+
+- [Marketing Dialectics](MARKETING_DIALECTICS.md): standards, analogy, quantification, constrained choice, intentions, consequences, authority, and realism.
+- [Discussion](DISCUSSION.md): an optional ranking-policy exercise with objections, replies, and revision.
+- [Annotated Readings](READINGS.md) and [catalog](catalog.json): source-specific access, inspection, version, and rights records.
+- [Twelve Journal Cases](../60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md): applications to advertising and personalization.
+
+## Local Collection and Public Release
+
+There are 18 valid local PDFs: the supplement, 16 related Fraser translations or papers, and one paper by Hui-chieh Loy. Two Stanford Encyclopedia of Philosophy entries are retained as HTML. The catalog also records the unavailable complete book and three further literature leads. This is a curated related-literature collection, not every publication about Mohism. Bibliographic identification used the [translator's publications page](https://cjfraser.net/publications/) and original source pages.
+
+The teaching synthesis draws on the specific passages recorded in the catalog. Additional downloads have narrower inspection or metadata-only status. Chinese characters, mathematical notation, and some scanned pages do not extract reliably. English text was inspected for the cited passages; no independent reconstruction of ancient Chinese texts is claimed. The course application and its comparison with Scanlon are original interpretive arguments.
+
+Originals, raw metadata, and text extractions remain in ignored local directories. The supplement permits personal downloading and printing but restricts reposting. Public availability alone establishes no redistribution permission. GitHub contains source links, metadata, and original teaching material. No access controls were bypassed, and no institutional account or purchased copy was used.
+
+## Course Placement
+
+M9 §9.93 and Session 2 connect Mohist reasoning to the early foundations of Marketing Dialectics. M9 §9.94 and Session 14 apply the distinctions to the journal cases. These additions establish no assessment requirement or change in the meeting calendar.
+
+---
+
+## Source: 01_Resources/59_Mohist_Dialectics/MARKETING_DIALECTICS.md
+
+# Mohist Reasoning and Marketing Decisions
+
+By Nathan Yang
+
+A platform deciding how to rank products must explain what its ranking improves, whose interests enter that comparison, and why the people exposed to it should accept the governing rule. An increase in purchases answers only part of this question. Mohist disputation supplies ways to examine the descriptions, analogies, and standards through which an observed response becomes a recommendation. Contractualism adds a demanding comparison of the reasons people have to reject the principle authorizing that recommendation.
+
+## Standards That Can Be Examined
+
+The *Lesser Selection* describes disputation as a practice of clarifying distinctions, examining similarities and differences, resolving doubts, and distinguishing benefit from harm. Names identify objects, statements express judgments, and explanations supply reasons. A competent disputant must apply comparisons consistently while recognizing their limits (Mòzǐ, trans. Fraser, 2020, 45.1a–e, printed pp. 77–79 of the [public supplement](https://cjfraser.net/site/uploads/2020/02/Fraser_MohistDialectics_March2020.pdf)).
+
+For a marketing decision, state what counts as a customer, an interruption, a purchase, a benefit, and an acceptable alternative. Then examine the justification for each classification. Calling an interrupted viewing session “engagement” supplies no reason to welcome the interruption. Calling a matched advertisement “relevant” leaves open whether the person wanted the underlying inference to be made. The disagreement may concern the category governing the analysis before it concerns a coefficient.
+
+Mohist standards also require historical interpretation. The earlier Three Standards concern the correctness of proposed ways of acting and governing. They include appeals to exemplary precedent, experience, and practical consequences. They are not interchangeable with contemporary statistical tests. Later Mohist attention to truth and correct predication also prevents reducing the tradition to the claim that useful statements are true (Fraser, 2012, pp. 351–353, 366, [article](https://cjfraser.net/site/uploads/2021/01/Fraser-JCP3932012.pdf)).
+
+## Analogy Requires Relevant Similarity
+
+The *Lesser Selection* distinguishes forms of comparison, including using a counterpart, placing expressions in parallel, drawing on an opponent's accepted case, and extending an accepted judgment. Its warning is equally important: expressions can look alike while depending on different grounds (45.1c–e, pp. 78–79).
+
+Consider the proposed analogy between a salesperson remembering a preference and an advertising platform reconstructing activity across unrelated services. Both can improve a recommendation. They can differ in scale, persistence, visibility, sensitivity, and the person's power to refuse. A defensible analogy specifies which similarities support the conclusion and which differences defeat it. Conversely, calling every tailored recommendation “manipulation” erases distinctions between assistance with a chosen task and interference with the person's ability to choose that task.
+
+This discipline also applies to methodological transfer. A causal effect for one notification format supplies evidence about that treatment, population, and comparison. Applying it to a different format requires an account of the relevant similarities. A familiar label such as “personalization” does not supply that account.
+
+## Some Beneficiaries and Each Affected Person
+
+The discussions of quantification and part–whole predication distinguish what follows from a claim about some instances from what follows about all instances. Predicates do not transfer uniformly between a collection and its parts (45.2e–f, pp. 82–84). Inclusive care also attends to the people included in the whole, rather than treating “the world” as an object detached from its members (A7–A8, p. 3; 44.6, pp. 69–70).
+
+The contemporary application is precise. A positive average effect permits some individuals to lose. A policy that improves two platform metrics can impose serious costs on one viewer. A group-level result cannot establish that every member benefits. These are logical distinctions; estimating individual causal effects from observed data introduces further identification problems. The Mohist texts supply no modern solution to those problems.
+
+Scanlonian reasoning asks whether affected people have reasonable grounds to reject a principle, considering the reasons for alternatives as well. The fact that many people receive a small convenience does not itself answer one person's complaint about a serious intrusion. At the same time, a complaint is not an automatic veto: restrictions can impose significant burdens on other people, including those who depend on affordable services (Scanlon, 1998, chapter 5, especially pp. 192–197, [excerpt](https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf)).
+
+## Choosing the Lesser Harm
+
+The *Greater Selection* distinguishes choosing a lesser harm under constraint from treating that harm as a benefit. Its examples include giving up a finger to avoid death and accepting a demand under robbery (44.3a, printed pp. 67–68). The comparison concerns the alternatives actually available to the chooser.
+
+A customer who accepts tracking to retain access to an essential service may have chosen the preferable available option. That choice leaves the justification of the imposed menu unresolved. Assess the costs of refusal, the feasibility of a less intrusive service, and whether the terms could be defended to someone in that position. Scanlon's discussion of an agreement reached with a monopolist controlling water makes a related distinction between strategic agreement and reasonable justification (1998, pp. 192–195). The connection is an application across traditions, not an assertion that their ethical theories coincide.
+
+## Intention, Achievement, and Responsibility
+
+The *Greater Selection* separates caring from successfully benefiting someone and distinguishes intention from achievement (44.1–2, p. 67; 44.19, p. 72). A beneficial intention does not establish a beneficial outcome. A realized gain does not establish that the procedure treated people appropriately.
+
+For a recommendation system, document the intended benefit, the measured outcome, and the foreseeable burden. A firm may intend to reduce search costs while increasing unwanted exposure. A study may identify that exposure accurately and thereby support consumer protection. The ethical assessment of investigating the mechanism and the assessment of deploying it require separate arguments. Research that makes a harmful mechanism visible should receive credit for that contribution.
+
+## The Limits of Outcome Aggregation
+
+Inclusive concern widens the circle of people whose interests count. It does not uniquely determine how their competing claims should be resolved. The Mohist texts contain difficult and sometimes fragmentary discussions of benefit, sacrifice, and choosing between harms. Treating them as an unambiguous formula for maximizing a sum of modern utilities would erase interpretive problems (44.3, 44.28; Fraser's accompanying notes).
+
+The disagreement with contractualism is productive. A proposed policy may increase the total benefit while concentrating a serious, avoidable burden on a few people. Ask whether an appeal to inclusive benefit answers those people's objections. Then assess objections to the alternative, including lost access and the costs of providing the service. This comparison requires a description of feasible institutions and individual reasons. Neither tradition supplies a ready-made monetary threshold.
+
+## Authority, Agreement, and Dissent
+
+Early Mohist political thought connects coordination to a hierarchy of exemplary authorities and shared standards. Reporting misconduct and remonstrating with superiors have roles within this structure. Its appeal to unified judgment nevertheless raises questions about pluralism and the treatment of disagreement (Fraser, 2021, [author manuscript](https://cjfraser.net/site/uploads/2020/10/Fraser_MzPoliticalEpistemology_August2020-Web.pdf), PDF pp. 1–4, 12–14).
+
+A marketing organization can require a common definition while preserving challenges to that definition. Analysts need a route to contest a revenue objective, identify omitted people, and stop a deployment whose justification fails. Agreement among a firm's leaders or among several LLMs supplies no substitute for those institutions. Scanlonian reasonable rejectability also differs from an actual vote or consensus among the people currently in the room.
+
+The historical tradition's concern with Heaven, spirits, reward, punishment, social order, and material provision should remain visible. Translating selected ideas into modern organizational practice involves selection and reinterpretation. It does not establish that ancient Mohism was contemporary managerial ethics (Loy, 2021, pp. 117–119, [article](https://jcpc.skku.edu/xml/44397/44397.pdf)).
+
+## Human Categories and a World That Constrains Them
+
+The interpretation of later Mohist kinds involves a dispute over conventional naming and similarities grounded in features of the world. A realist reading can recognize conventional words while allowing that their application succeeds or fails in relation to those features (Fraser, 2021, [author manuscript](https://cjfraser.net/site/uploads/2020/03/Fraser_Canons_Realism_Dec2019-Web.pdf), introduction).
+
+Customer records are created through schemas and institutional choices. Those choices affect which events become visible, but they do not make every description equally accurate. A cancellation timestamp can misrepresent when a person requested cancellation. A transaction can be recorded correctly while leaving its surrounding constraints unrecorded. Artifact status makes provenance and conceptual adequacy consequential; it does not establish that events or truthful descriptions are fictional.
+
+## Reconstruction and Model Repair
+
+The dialectical chapters survive in a difficult textual condition. The supplement's introduction explains why a proposed emendation needs support from the text, parallels, and a plausible account of corruption. Producing a coherent sentence is insufficient by itself (Fraser, 2020, printed pp. v–xiii).
+
+An analogous discipline is useful when an LLM repairs data or completes an argument. Retain the original, identify the change, supply evidence for the proposed repair, and compare rival reconstructions. An internally coherent explanation can still be wrong about the source. The analogy concerns standards of warranted reconstruction; textual criticism and statistical imputation remain distinct practices.
+
+## Implications for Course Aesthetics
+
+The Mohist tradition's criticism of costly music and elaborate practices raises a question about labor and resources committed to cultural production ([Mohism](https://plato.stanford.edu/entries/mohism/), sections on doctrine and ethics). That question places pressure on the course's Confucian aesthetic commitments without reducing the disagreement to a prohibition on beauty. An illustration should justify its place through what it helps students perceive, the resources it uses, and whether it distracts from the argument. Retain the distinction between an artistic analogy and evidence about a market.
+
+The resulting teaching practice is a structured exchange: state a principle, test its descriptions and analogies, identify the strongest objection from an affected position, and revise the principle in response. The [journal cases](../60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md) make that exchange concrete.
+
+---
+
+## Source: 01_Resources/59_Mohist_Dialectics/DISCUSSION.md
+
+# A Ranking Rule Under Challenge
+
+By Nathan Yang
+
+Optional discussion activity; no grading or submission requirement is established here.
+
+## Decision
+
+Consider a hypothetical retailer choosing between a ranking that maximizes expected contribution and a ranking that helps shoppers compare products against their own stated criteria. Both rankings use the same catalog. The first ranking increases purchases in a pilot. The retailer has not measured unwanted purchases, understanding of the ordering, or differences in outcomes across customer positions. These are illustrative conditions, not findings from a published paper.
+
+## First Exchange
+
+Write the general principle authorizing each ranking. Identify the people affected, the information each can observe, and the feasible alternatives. Explain the strongest defense of profit-sensitive ordering, including the costs of providing recommendations and the possibility that profitable products also fit shoppers well.
+
+Use the *Lesser Selection* to examine an analogy between the ranking and advice from a salesperson. Identify a similarity that supports the analogy and a difference that could defeat it. Explain whether “increased purchases,” “improved matching,” and “benefited customers” name the same outcome. State the further premise needed for each inference.
+
+## Objections and Replies
+
+Adopt the position of a shopper whose preferred affordable product becomes less visible. Explain the reason that person has to reject the rule, without assuming that every loss settles the moral question. Adopt the position of a shopper who depends on a free comparison service that the alternative might make costly. Assess the strength of that person's objection too. Compare feasible rules rather than an imperfect service with a costless ideal.
+
+Use the *Greater Selection* to explain why accepting the available offer may be compatible with an objection to the available menu. Distinguish an objection about intrusion or authority from an empirical claim about the size of a purchase effect.
+
+## Revision
+
+Propose a revised ranking rule with a specific control, such as user-selected ordering, accessible price filters, a limit on undisclosed margin weighting, or a review procedure that can change the objective. Explain its costs and which objection remains unresolved. Identify evidence that would change the recommendation and who has authority to act on it.
+
+For a published comparison, use case 9 in the [twelve-paper review](../60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md). Preserve its favorable modeled consumer-welfare finding. Explain what that finding changes in the hypothetical argument and which questions still require reasons.
+
+---
+
+## Source: 01_Resources/59_Mohist_Dialectics/catalog.json
+
+[
+  {
+    "id": "MZ00",
+    "title": "The Essential Mòzǐ: Ethical, Political, and Dialectical Writings",
+    "authors": "Mòzǐ; Chris Fraser (translator)",
+    "year": 2020,
+    "publisher": "Oxford University Press",
+    "isbn": "9780198848103",
+    "url": "https://global.oup.com/academic/product/the-essential-mz-9780198848103",
+    "download_status": "full_book_not_retrieved",
+    "reading_scope": "Cover identified from supplied photo; full book not read. MZ01 is a public supplement, not the full book.",
+    "rights": "Copyrighted translation; no public complete copy established"
+  },
+  {
+    "id": "MZ01",
+    "title": "The Mohist Dialectics: A Supplement to The Essential Mòzǐ",
+    "authors": "Mòzǐ; Chris Fraser (editor and translator)",
+    "year": 2020,
+    "url": "https://cjfraser.net/site/uploads/2020/02/Fraser_MohistDialectics_March2020.pdf",
+    "local_path": "readings/Fraser_OxfordUniversityPress2020_DialecticsSupplement.pdf",
+    "download_status": "downloaded_pdf",
+    "version": "March 1, 2020; 98 PDF pages; introduction i–xiv and selected dialectics 1–84",
+    "bytes": 976594,
+    "sha256": "6e46408f140f2cb24f96631bf9518e4104851d6d55a6fa615409075d3af879e0",
+    "rights": "Personal download and printing permitted. Supplement restricts reposting; kept local and excluded from Git.",
+    "reading_scope": "Introduction v–xiii; A1–A8; Greater Selection 44.1–44.28 selected passages; Lesser Selection 45.1–45.2 in full. English text inspected; no claim to independent philological verification."
+  },
+  {
+    "title": "Selections from the Mohist “Dialogues”",
+    "url": "https://cjfraser.net/site/uploads//2017/05/Fraser_Mozi_Dialogues.pdf",
+    "download_status": "downloaded_pdf",
+    "local_path": "readings/Fraser_WorkingPaper2016_MZ02.pdf",
+    "bytes": 217387,
+    "sha256": "3f243b1600bdf0c8e23f4f0b14ba7b587c02ae3988fabcba70209aa8712b9fb3",
+    "id": "MZ02",
+    "authors": "Chris Fraser",
+    "year": 2016,
+    "version": "November 2016 selected translation; source draft",
+    "reading_scope": "Title page and selected introductory material",
+    "rights": "Author-hosted source retained locally. Redistribution not established; excluded from Git.",
+    "bibliography_source": "https://cjfraser.net/publications/"
+  },
+  {
+    "title": "Realism about Kinds in Later Mohism",
+    "url": "https://cjfraser.net/site/uploads//2020/03/Fraser_Canons_Realism_Dec2019-Web.pdf",
+    "download_status": "downloaded_pdf",
+    "local_path": "readings/Fraser_WorkingPaper2019_MZ03.pdf",
+    "bytes": 197724,
+    "sha256": "63abe2856ed56ff6e3182995f61afdb27aa6cf6f395484c8ecae948e5b26431a",
+    "id": "MZ03",
+    "authors": "Chris Fraser",
+    "year": 2021,
+    "version": "December 2019 author manuscript of Dao 20:93–114",
+    "reading_scope": "Abstract and introduction; no full-article reading claimed",
+    "rights": "Author-hosted source retained locally. Redistribution not established; excluded from Git.",
+    "bibliography_source": "https://cjfraser.net/publications/"
+  },
+  {
+    "title": "Rationalism and Anti-Rationalism in Later Mohism and Zhuangzi",
+    "url": "https://cjfraser.net/site/uploads//2016/07/Fraser_RationalismAntirationalism.pdf",
+    "download_status": "downloaded_pdf",
+    "local_path": "readings/Fraser_WorkingPaper2016_MZ04.pdf",
+    "bytes": 308051,
+    "sha256": "4e1c8624465da143dcd3644a28ec0e41c5ede5f6c062ab32c4fdcd7640109f4a",
+    "id": "MZ04",
+    "authors": "Chris Fraser",
+    "year": 2018,
+    "version": "July 2016 manuscript; published in Having a Word with Angus Graham, pp. 251–274",
+    "reading_scope": "Title page and introduction only",
+    "rights": "Author-hosted source retained locally. Redistribution not established; excluded from Git.",
+    "bibliography_source": "https://cjfraser.net/publications/"
+  },
+  {
+    "title": "Truth in Moist Dialectics",
+    "url": "https://cjfraser.net/site/uploads//2021/01/Fraser-JCP3932012.pdf",
+    "download_status": "downloaded_pdf",
+    "local_path": "readings/Fraser_JournalofChinesePhilosophy2012_MZ05.pdf",
+    "bytes": 115477,
+    "sha256": "68eb8e1c6486cd6cf1e2a363dd6cbb84dfd6cfb4fb1abe2e8fa153a560430f64",
+    "id": "MZ05",
+    "authors": "Chris Fraser",
+    "year": 2012,
+    "version": "Published article 39(3):351–368",
+    "reading_scope": "Introduction and conclusion, printed pp. 351–353 and 366; selected endnotes",
+    "rights": "Author-hosted source retained locally. Redistribution not established; excluded from Git.",
+    "bibliography_source": "https://cjfraser.net/publications/"
+  },
+  {
+    "title": "More Mohist Marginalia: A Reply to Makeham on Later Mohist Canon and Explanation B 67",
+    "url": "https://cjfraser.net/site/wp-content/uploads/2009/05/fraser-b67.pdf",
+    "download_status": "downloaded_pdf",
+    "local_path": "readings/Fraser_JournalofChinesePhilosophyandCulture2007_MZ06.pdf",
+    "bytes": 366304,
+    "sha256": "9b5bd4b44b0d4729ec8707b16ff8da7ca0207cbe88da0c57a7b747d6eb66e296",
+    "id": "MZ06",
+    "authors": "Chris Fraser",
+    "year": 2007,
+    "version": "Article; bibliographic details from author publications page",
+    "reading_scope": "Metadata only; extraction quality poor",
+    "rights": "Author-hosted source retained locally. Redistribution not established; excluded from Git.",
+    "bibliography_source": "https://cjfraser.net/publications/"
+  },
+  {
+    "title": "Later Mohist Logic, Ethics and Science After 25 Years",
+    "url": "https://cjfraser.net/site/wp-content/uploads/2009/05/grahamintro.pdf",
+    "download_status": "downloaded_pdf",
+    "local_path": "readings/Fraser_ChineseUniversityPress2003_MZ07.pdf",
+    "bytes": 735621,
+    "sha256": "9f25e6ddb51c1ff861e4e0948e856d2f6d06e52c8f88f666b8723d091cda94b6",
+    "id": "MZ07",
+    "authors": "Chris Fraser",
+    "year": 2003,
+    "version": "Introduction to reprint of A. C. Graham; author-hosted scan",
+    "reading_scope": "Metadata only; scan has no usable extracted text",
+    "rights": "Author-hosted source retained locally. Redistribution not established; excluded from Git.",
+    "bibliography_source": "https://cjfraser.net/publications/"
+  },
+  {
+    "title": "Identifying Upward: Political Epistemology in an Early Chinese Political Theory",
+    "url": "https://cjfraser.net/site/uploads//2020/10/Fraser_MzPoliticalEpistemology_August2020-Web.pdf",
+    "download_status": "downloaded_pdf",
+    "local_path": "readings/Fraser_WorkingPaper2020_MZ08.pdf",
+    "bytes": 169870,
+    "sha256": "b2c7a8b274c05cfc012a94ef32f554ae0b60eb6eee7d3cf6f9897ca1e2338ef2",
+    "id": "MZ08",
+    "authors": "Chris Fraser",
+    "year": 2021,
+    "version": "August 2020 manuscript; Routledge Handbook of Political Epistemology, pp. 24–34",
+    "reading_scope": "PDF pp. 1–4 and 12–14",
+    "rights": "Author-hosted source retained locally. Redistribution not established; excluded from Git.",
+    "bibliography_source": "https://cjfraser.net/publications/"
+  },
+  {
+    "title": "The Mozi and Just War Theory in Pre-Han Thought",
+    "url": "https://cjfraser.net/site/uploads//2021/01/JCMH_005_02_135-175-Fraser.pdf",
+    "download_status": "downloaded_pdf",
+    "local_path": "readings/Fraser_JournalofChineseMilitaryHistory2016_MZ09.pdf",
+    "bytes": 652129,
+    "sha256": "511f9a813afa6180283b70b4b490b411ad17cb64da2382bbaef43416e1c245a7",
+    "id": "MZ09",
+    "authors": "Chris Fraser",
+    "year": 2016,
+    "version": "Published article 5(2):135–175",
+    "reading_scope": "Title page and abstract only",
+    "rights": "Author-hosted source retained locally. Redistribution not established; excluded from Git.",
+    "bibliography_source": "https://cjfraser.net/publications/"
+  },
+  {
+    "title": "The Mohist Conception of Reality",
+    "url": "https://cjfraser.net/site/uploads//2014/03/Fraser_Mohist_Reality-March2014.pdf",
+    "download_status": "downloaded_pdf",
+    "local_path": "readings/Fraser_WorkingPaper2014_MZ10.pdf",
+    "bytes": 140737,
+    "sha256": "0a70461807f20beda49d887720e7634a8d055cd28e0250323995ec810a2b88fe",
+    "id": "MZ10",
+    "authors": "Chris Fraser",
+    "year": 2015,
+    "version": "March 2014 manuscript; Chinese Metaphysics and Its Problems, pp. 69–84",
+    "reading_scope": "Title page and introduction only",
+    "rights": "Author-hosted source retained locally. Redistribution not established; excluded from Git.",
+    "bibliography_source": "https://cjfraser.net/publications/"
+  },
+  {
+    "title": "The Ethics of the Mohist “Dialogues”",
+    "url": "https://cjfraser.net/site/uploads//2021/01/9789004234345_06-Fraser.pdf",
+    "download_status": "downloaded_pdf",
+    "local_path": "readings/Fraser_Brill2013_MZ11.pdf",
+    "bytes": 607178,
+    "sha256": "50144110248016619cf1b2ec7ddf37c04bc74044c9d0a1139a94944479185c9c",
+    "id": "MZ11",
+    "authors": "Chris Fraser",
+    "year": 2013,
+    "version": "Chapter in The Mozi as an Evolving Text, pp. 175–204",
+    "reading_scope": "Metadata and front matter only",
+    "rights": "Author-hosted source retained locally. Redistribution not established; excluded from Git.",
+    "bibliography_source": "https://cjfraser.net/publications/"
+  },
+  {
+    "title": "Major Rival Schools: Mohism and Legalism",
+    "url": "https://cjfraser.net/images//2013/02/Fraser_Major-Rival-Schools.pdf",
+    "download_status": "downloaded_pdf",
+    "local_path": "readings/Fraser_OxfordUniversityPress2011_MZ12.pdf",
+    "bytes": 102930,
+    "sha256": "197c66534e83eed75ba3f599366ae368847f9c86a794868125fbca6057c3d675",
+    "id": "MZ12",
+    "authors": "Chris Fraser",
+    "year": 2011,
+    "version": "Author manuscript of Oxford Handbook of World Philosophy chapter, pp. 58–67; manuscript date not established",
+    "reading_scope": "Title page and introduction only",
+    "rights": "Author-hosted source retained locally. Redistribution not established; excluded from Git.",
+    "bibliography_source": "https://cjfraser.net/publications/"
+  },
+  {
+    "title": "Moism and Self-Interest",
+    "url": "https://cjfraser.net/site/uploads//2021/01/jcp35.3.pdf",
+    "download_status": "downloaded_pdf",
+    "local_path": "readings/Fraser_JournalofChinesePhilosophy2008_MZ13.pdf",
+    "bytes": 116293,
+    "sha256": "0d985458f1e8ef35dcaeff87f4bd4f6ae66b49704dba32a0af8de04dbc2b1a7c",
+    "id": "MZ13",
+    "authors": "Chris Fraser",
+    "year": 2008,
+    "version": "Published article 35(3):437–454",
+    "reading_scope": "Title page and introduction only",
+    "rights": "Author-hosted source retained locally. Redistribution not established; excluded from Git.",
+    "bibliography_source": "https://cjfraser.net/publications/"
+  },
+  {
+    "title": "Thematic Relationships in MZ 8–10 and 11–13",
+    "url": "https://cjfraser.net/site/uploads//2020/08/wsp1-137-142.pdf",
+    "download_status": "downloaded_pdf",
+    "local_path": "readings/Fraser_WarringStatesPapers2010_MZ14.pdf",
+    "bytes": 113361,
+    "sha256": "a702b26153194b0e0994260cb0f19824e943a9e9ce706adbbaf855846a45fef2",
+    "id": "MZ14",
+    "authors": "Chris Fraser",
+    "year": 2010,
+    "version": "Published note 1:137–142; earlier conference date retained in source",
+    "reading_scope": "Title page and abstract only",
+    "rights": "Author-hosted source retained locally. Redistribution not established; excluded from Git.",
+    "bibliography_source": "https://cjfraser.net/publications/"
+  },
+  {
+    "title": "Doctrinal Developments in MZ 14–16",
+    "url": "https://cjfraser.net/site/uploads//2020/08/wsp1-132-136.pdf",
+    "download_status": "downloaded_pdf",
+    "local_path": "readings/Fraser_WarringStatesPapers2010_MZ15.pdf",
+    "bytes": 199150,
+    "sha256": "7d12262c38bb019df2c78e5edf3a5023211d5e38887e09e1b9f9ca14cb72ff3e",
+    "id": "MZ15",
+    "authors": "Chris Fraser",
+    "year": 2010,
+    "version": "Published note 1:132–136",
+    "reading_scope": "Title page and abstract only",
+    "rights": "Author-hosted source retained locally. Redistribution not established; excluded from Git.",
+    "bibliography_source": "https://cjfraser.net/publications/"
+  },
+  {
+    "title": "Is MZ 17 a Fragment of MZ 26?",
+    "url": "https://cjfraser.net/site/uploads//2020/08/wsp1-122-125.pdf",
+    "download_status": "downloaded_pdf",
+    "local_path": "readings/Fraser_WarringStatesPapers2010_MZ16.pdf",
+    "bytes": 66676,
+    "sha256": "714a7a62dac5ec166603a142722262629927469468d40f99a5ca3fb18b8d7b1c",
+    "id": "MZ16",
+    "authors": "Chris Fraser",
+    "year": 2010,
+    "version": "Published note 1:122–125",
+    "reading_scope": "Title page and abstract only",
+    "rights": "Author-hosted source retained locally. Redistribution not established; excluded from Git.",
+    "bibliography_source": "https://cjfraser.net/publications/"
+  },
+  {
+    "title": "Mohism and Motivation",
+    "url": "https://cjfraser.net/site/wp-content/uploads/2010/03/fraser-mohismmotivation1.pdf",
+    "download_status": "downloaded_pdf",
+    "local_path": "readings/Fraser_WorkingPaper2010_MZ17.pdf",
+    "bytes": 204813,
+    "sha256": "ce39389dbb9a10e8b31d1194f556a33d5a06fc87ec71d35756d4c58861e6c2d2",
+    "id": "MZ17",
+    "authors": "Chris Fraser",
+    "year": 2011,
+    "version": "2010 author draft; published in Ethics in Early China, pp. 83–103",
+    "reading_scope": "Selected introductory passages and endnotes; no complete reading claimed",
+    "rights": "Author-hosted source retained locally. Redistribution not established; excluded from Git.",
+    "bibliography_source": "https://cjfraser.net/publications/"
+  },
+  {
+    "filename": "Loy_JournalofConfucianPhilosophyandCulture2021.pdf",
+    "url": "https://jcpc.skku.edu/xml/44397/44397.pdf",
+    "http_status": "200",
+    "downloaded": true,
+    "sha256": "d3ba98159e0520141de9b630d6ac9d946e1b6d250fe5b197327a7fc8dd37177c",
+    "bytes": 235753,
+    "id": "MZ19",
+    "local_path": "readings/Loy_JournalofConfucianPhilosophyandCulture2021.pdf",
+    "rights": "Public source retained locally; excluded from Git.",
+    "reading_scope": "Abstract and introduction, printed pp. 117–119",
+    "title": "The Nature and Scope of Mohist Morality",
+    "authors": "Hui-chieh Loy",
+    "year": 2021,
+    "version": "Journal of Confucian Philosophy and Culture 36:117–145"
+  },
+  {
+    "filename": "Mohism.html",
+    "url": "https://plato.stanford.edu/entries/mohism/",
+    "http_status": "200",
+    "downloaded": true,
+    "sha256": "0a282839b67c28b0a087854caa4c03d940ee2444ad7bd205a18a2bd3d6696ecc",
+    "bytes": 179466,
+    "id": "MZ20",
+    "local_path": "readings/Mohism.html",
+    "rights": "Public source retained locally; excluded from Git.",
+    "reading_scope": "Doctrine, ethics, and music passages",
+    "title": "Mohism",
+    "authors": "Chris Fraser",
+    "year": null,
+    "version": "Public Stanford Encyclopedia of Philosophy entry; exact revision date retained in HTML"
+  },
+  {
+    "filename": "MohistCanons.html",
+    "url": "https://plato.stanford.edu/entries/mohist-canons/",
+    "http_status": "200",
+    "downloaded": true,
+    "sha256": "122fe2e1e6d9bf481e4ae8e8bfc543ff29ebf72855859e2e88dc310bdb4e9d45",
+    "bytes": 183398,
+    "id": "MZ21",
+    "local_path": "readings/MohistCanons.html",
+    "rights": "Public source retained locally; excluded from Git.",
+    "reading_scope": "Downloaded reference; not independently reviewed for this synthesis",
+    "title": "Mohist Canons",
+    "authors": "Chris Fraser",
+    "year": null,
+    "version": "Public Stanford Encyclopedia of Philosophy entry; exact revision date retained in HTML"
+  },
+  {
+    "id": "MZ22",
+    "title": "On a Gedankenexperiment in the Mozi Core Chapters",
+    "authors": "Hui-chieh Loy",
+    "year": "2005–2006",
+    "url": "https://d-nb.info/1140079964/34",
+    "version": "Oriens Extremus 45:141–158",
+    "download_status": "download_failed",
+    "reading_scope": "Opening pages viewed through web index; not used as a substantive source in the course synthesis"
+  },
+  {
+    "id": "MZ23",
+    "title": "Justification and Debate: Thoughts on Moist Moral Epistemology",
+    "authors": "Hui-chieh Loy",
+    "year": 2008,
+    "url": "https://doi.org/10.1111/j.1540-6253.2008.00491.x",
+    "download_status": "not_retrieved",
+    "reading_scope": "Bibliographic lead only"
+  },
+  {
+    "id": "MZ24",
+    "title": "Mohist Care",
+    "authors": "Dan Robins",
+    "year": 2012,
+    "url": "https://doi.org/10.1353/pew.2012.0005",
+    "download_status": "not_retrieved",
+    "reading_scope": "Bibliographic lead only"
+  }
+]
+
+---
+
+## Source: 01_Resources/60_Marketing_Science_Scanlon_2020_2025/README.md
+
+# Marketing Science and Scanlonian Ethics, 2020–2025
+
+## Teaching Materials
+
+- [Twelve Cases](DIRTY_DOZEN.md): the requested “Dirty Dozen,” with evidence, individual objections, strongest replies, and feasible alternatives.
+- [Reading Record](READING_RECORD.md): passages, versions, and access for each selected paper.
+- [Review Protocol](REVIEW_PROTOCOL.md): coverage and the reasonable-rejection assessment.
+- [Complete Metadata Inventory](INVENTORY.md) and [JSON](inventory.json): publication records and individual retrieval outcomes.
+- [Mohist Companion](../59_Mohist_Dialectics/MARKETING_DIALECTICS.md): standards, analogy, constrained choice, and inclusive concern.
+
+## Coverage and Remaining Gaps
+
+The inventory covers final issue years 2020–2025, volumes 39–44 and 36 volume–issue pairs. This is six calendar years. Crossref supplied 458 records: 350 research articles, one database report, three practice-prize reports, 24 editorials/comments/corrections, one memorial, and 79 notices. DOI years and online-first dates can differ from issue years. OpenAlex supplied supplementary public access locations. An attempted DBLP cross-check returned access challenges, so independent completeness has not been established.
+
+Public copies for **73 distinct papers are saved as PDFs**, and one additional paper is saved as author-hosted web text. The PDF directory contains 74 files because two versions of the retargeting paper are retained. Public full text for two further selected papers was inspected through the web index but could not be downloaded as a complete local file. The complete journal corpus has **not** been downloaded. Recorded access locations and targeted author searches were attempted; additional public copies may exist. Every unresolved record remains in the inventory.
+
+The twelve cases draw on selected passages from nine downloaded PDF papers, one downloaded author web text, and two public texts viewed online. The full corpus has not been substantively read. File identity checks and title screening do not establish a paper's methods, findings, or ethical implications. Case selection is purposive and affected by public access. It provides neither a ranking of unethical authors nor an estimate of the prevalence of objectionable research.
+
+## Provenance and Verification
+
+Original public copies, raw metadata, and extracted text stay in ignored local directories. Public GitHub files contain original teaching analysis, metadata, and source links. Author manuscripts can differ from published papers. Version dates for the selected cases are recorded explicitly; other repository copies retain a version-verification caveat. No institutional account, purchased access, or access-control bypass was used.
+
+The retrieval process checks response status and PDF signatures, then records URL, file size, and SHA-256. The verification program checks PDF structure and title correspondence in the opening pages. Two downloaded files were rejected after visual inspection showed unrelated works; the food-labeling record was subsequently replaced with a matching public manuscript. The scanned rankings paper was checked visually. A successful download is therefore separate from a verified match. Public availability does not establish permission to republish.
+
+Local PDFs preserve figures, tables, and appendices. Automated text extraction can lose columns, mathematical symbols, Chinese characters in the related philosophical collection, and scanned text. The author-hosted decoy transcription contains malformed tables and broken footnote links; it was used for the cited prose and sections, with this limitation retained. The source-specific reading record identifies the material actually examined. No downloaded research code was executed and no empirical result was independently replicated.
+
+## Reproducing Access and File Checks
+
+`download_public_copies.py` uses Python's standard library and `curl` to try recorded public locations. It stops using hosts that return access or rate-limit errors and retains access gaps. Newly retrieved PDFs receive a pending identity status. `verify_downloads.py` requires `pypdf` and checks their structure and title correspondence. Its automated match should be supplemented by visual inspection when extraction fails or a source version changes.
+
+```bash
+python3 01_Resources/60_Marketing_Science_Scanlon_2020_2025/download_public_copies.py
+python3 01_Resources/60_Marketing_Science_Scanlon_2020_2025/verify_downloads.py
+```
+
+Review and reconcile any changed access counts and version records before revising this README. Downloading a new version does not extend the prior reading scope to that version.
+
+The December 7, 2026 release passed source-hash, PDF-identity, unique-DOI, catalog-ID, and local-link checks. The affected slide decks and lecture notes compiled, and the changed pages and contents entries were visually inspected. The combined slide file retains 675 slides; each meeting retains 45 slides and 170 minutes. The portable course context was regenerated from the released teaching sources.
+
+## Course Placement
+
+M9 §9.94 develops the distinction between commercial effectiveness and justified use. Session 14 offers the cases within its existing 25-minute discussion. The collection also supports consumer choice in M4, social advertising in M5, interpretation of experiments in M6, and objective selection in M7. Activities remain optional teaching resources and establish no new assessment requirements.
+
+---
+
+## Source: 01_Resources/60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md
+
+# The 2020–2025 “Dirty Dozen of Marketing Analytics”
+
+## Twelve Cases for Scanlonian Assessment
+
+By Nathan Yang
+
+A retailer or platform can establish that an intervention increases purchases, advertising response, or revenue while leaving its authority to impose that intervention unresolved. The most consequential philosophical weakness arises when commercial effectiveness supplies the justification for a practice that shapes other people's information, attention, or opportunities. Ethical assessment must specify the principle authorizing the practice, the people who bear its burdens, and the feasible alternatives.
+
+The twelve cases below concern papers published in *Marketing Science* in final issue years 2020–2025, a six-year interval. “Dirty Dozen” is the teaching title for contested practices and interpretations. Inclusion is not a finding of unethical research, author misconduct, or an invalid empirical result. Several papers supply evidence against harmful practices, and case 9 provides a substantive counterexample to a blanket criticism of personalization. The cases are ordered chronologically, without an ethical ranking. [Coverage and reading records](README.md) distinguish public manuscripts, journal versions, selected-passage inspection, and unavailable copies.
+
+## What Requires Justification
+
+Contractualism examines principles that people could reasonably reject as a basis for informed, unforced general agreement. A person's acceptance of an available transaction can coexist with a reasonable objection to the principle governing the available terms. The assessment considers objections to competing principles, including the costs that restrictions impose on other people. It is neither a vote nor a veto for every complaint (Scanlon, 1998, chapter 5, especially pp. 192–197, [excerpt](https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf)).
+
+Three comparisons discipline the criticism. First, distinguish a person's reasons from a measured behavioral response: a click, repeated purchase, or reduced expression of unfairness does not establish informed endorsement. Second, identify whose welfare enters a calculation: advertiser surplus, viewer time, and an individual person's interests are different objects. Third, compare a proposed restriction with feasible provision under that restriction. Free services, useful information, and access financed by advertising can matter greatly to people who would lose them.
+
+The ethical judgments below are course arguments. The proposed protections are alternatives for evaluation, not protections tested by the cited papers. Where the evidence supports only a conditional concern, the judgment remains conditional.
+
+## 1. Engineering Dominance Comparisons
+
+**Paper:** “Profiting from the Decoy Effect: A Case Study of an Online Diamond Retailer” (Wu and Cosguner, 2020), [publication](https://doi.org/10.1287/mksc.2020.1231), MS057.
+
+**Evidence.** An observational model of diamond sales links dominance relationships to sale hazards. The managerial analysis examines changes in decoys, price dispersion, and detection. The reported 14.3% gross-profit contribution is model-based. Identification separates detection and response using symmetric detection and exclusion restrictions; it does not come from randomized introduction of decoys. The conclusion also recognizes possible burdens on smaller sellers from manipulating listing order ([author text](https://docs.chunhuawu.com/master.md), §§5.4, 7–8).
+
+**Objection.** Consider a principle permitting retailers to arrange comparisons specifically to exploit contextual susceptibility whenever doing so raises profit. A buyer making a consequential, infrequent purchase can object that the seller uses its control of the comparison to redirect judgment toward its own objective. The complaint concerns the conditions of deliberation even if the displayed attributes are accurate. Detecting a profitable response supplies no argument that the influence is permissible.
+
+**Reply and alternative.** Dominated products may arise naturally, and a comparison can help buyers recognize better value. The study does not establish that every affected buyer chose against their interests. Compare selective decoy placement with complete, consistently ordered comparisons, clear total prices, and access to independent quality information. The strongest criticism applies where deliberate selection impairs a buyer's informed choice and a feasible, comparably useful presentation avoids that burden. Customer welfare and understanding require evidence beyond the fitted sales hazard.
+
+## 2. Converting a Social Connection Into an Advertising Input
+
+**Paper:** “Social Advertising Effectiveness Across Products: A Large-Scale Field Experiment” (Huang et al., 2020), [publication](https://doi.org/10.1287/mksc.2020.1240), MS069.
+
+**Evidence.** A randomized field experiment studies social cues in advertisements across products and finds heterogeneous effects on advertising response. The intervention uses social endorsements or engagement associated with friends. It is evidence about the influence of those cues, with differences across product characteristics ([public article](https://ide.mit.edu/sites/default/files/publications/mksc.2020.1240.pdf), introduction and product-comparison results). The cues should not be described as fabricated endorsements.
+
+**Objection.** A principle that permits a platform to mobilize a person's social identity whenever it improves an advertiser's response can burden both the viewer and the person represented. A person may reasonably distinguish expressing a preference to friends from authorizing its repeated deployment in commercial persuasion. The viewer can also object to ambiguity about whether a friend is intentionally recommending the offer. These objections concern contextual permission and interpretation, independently of whether the cue causes a click.
+
+**Reply and alternative.** Genuine recommendations convey useful information and can reduce search costs. The paper's experiment establishes no general finding that social advertising is harmful or that participants lacked the permissions relevant to the study. The application therefore needs examination of the actual permission mechanism, audience, and representation. Compare an explicitly authorized, accurately described endorsement with automatic reuse of social activity. Specific revocation and audience controls may preserve informational value while answering the represented person's objection.
+
+## 3. Suppressing the Expression of a Fairness Concern
+
+**Paper:** “Price Fairness and Strategic Obfuscation” (Allender et al., 2021), [publication](https://doi.org/10.1287/mksc.2020.1244), MS081.
+
+**Evidence.** A model and a seller–buyer laboratory experiment examine concealment of prices offered to peers. Obfuscation can reduce peer-induced fairness concerns and increase pricing power, while increasing the salience of distributive concerns. The paper explicitly discusses ambiguous welfare consequences and possible gains to lower-willingness-to-pay buyers ([public full text](https://www.researchgate.net/publication/346019485_Price_Fairness_and_Strategic_Obfuscation), §§6–7; advance-version pp. 18–20).
+
+**Objection.** The particularly troubling principle permits a seller to remove information because that information would enable customers to recognize and contest their treatment. A fall in expressed unfairness then becomes a measure of the seller's success at limiting comparison. It supplies no resolution of the underlying complaint. Translating fairness entirely into a demand constraint allows the firm to profit from making the objection harder to formulate.
+
+**Reply and alternative.** The analysis exposes this mechanism and preserves welfare qualifications; its descriptive contribution should not be confused with an endorsement. Uniform pricing can exclude customers who benefit from discounts, and disclosure can conflict with transaction privacy. Compare rules allowing justified discounts with intelligible eligibility criteria, confidential review, and meaningful recourse. The ethical objection concerns strategic concealment that defeats contestation. It does not establish that every price difference must be eliminated or every customer's transaction publicly disclosed.
+
+## 4. Treating an Advertising Market's Surplus as a Sufficient Policy Objective
+
+**Paper:** “Targeting and Privacy in Mobile Advertising” (Rafieian and Yoganarasimhan, 2021), [publication](https://doi.org/10.1287/mksc.2020.1235), MS086.
+
+**Evidence.** A targeting and auction framework estimates advertiser valuations and compares targeting regimes. The surplus calculation combines the advertising network's revenue and advertisers' surplus. In the studied setting, the network can prefer contextual targeting because finer targeting weakens competition among advertisers. The paper connects that incentive to privacy-preserving behavior and possible implications for external regulation ([public article](https://omidraf.github.io/data/TPMA.pdf), pp. 194–195 and §7, including limitations).
+
+**Objection.** The inference from a platform's current revenue incentive to adequate protection of persons is particularly weak. A user can reasonably reject protection that depends on whether privacy happens to maximize an intermediary's revenue. The relevant principle must remain defensible when market conditions change. Moreover, a surplus measure defined over advertisers and the network leaves the user's own privacy burden outside that accounting boundary.
+
+**Reply and alternative.** Demonstrating a commercial incentive for contextual targeting is valuable and challenges the assumption that invasive targeting always benefits platforms. The results are explicitly short-run counterfactuals. Compare reliance on that incentive with an enforceable restriction on collection, retention, or use, together with a viable contextual service. The case supports exploiting an alignment when present while examining durable protections and consumer interests separately. It does not establish that the modeled auction results are incorrect.
+
+## 5. Inferring Permission From Continued Search
+
+**Paper:** “A Dynamic Model of Optimal Retargeting” (Villas-Boas and Yao, 2021), [publication](https://doi.org/10.1287/mksc.2020.1267), MS100.
+
+**Evidence.** A theoretical model studies a firm's advertising decisions when consumer search and departure are partly unobserved. Better tracking can shorten retargeting duration while expanding the beliefs under which retargeting is profitable. Informative advertising can benefit consumers; an extension also allows price responses ([August 2020 author manuscript](https://www.jesseyao.com/Final_Retargeting.pdf), abstract, model setup, and §§4–5). These are conditional theoretical results.
+
+**Objection.** A principle authorizing persistent monitoring whenever behavior suggests purchase interest conflates evidence of a possible desire with authority to observe and pursue the person. A shopper can want information without consenting to a continuing relationship. Nonresponse is also ambiguous: it can reflect refusal, inattention, a completed purchase, or changed circumstances. A probabilistic belief about search cannot itself resolve that normative ambiguity.
+
+**Reply and alternative.** Useful follow-up can lower search costs, and better information can prevent irrelevant repetition. Those benefits give customers reasons to accept some retargeting. Compare an expressly requested reminder with inferred permission, and evaluate duration limits, frequency limits, and a reliable stop mechanism. The defensible criticism concerns the rule governing initiation and continuation. Rejecting all informational follow-up would ignore a benefit already present in the model.
+
+## 6. Profiting From Notification-Induced Uncertainty
+
+**Paper:** “Pushing Notifications as Dynamic Information Design” (Iyer and Zhong, 2022), [publication](https://doi.org/10.1287/mksc.2021.1305), MS137.
+
+**Evidence.** A theoretical model permits genuine, noisy, and partial notifications. Phantom notifications or selective muting can increase checking even with rational expectations. Both genuine and noisy push can improve consumer utility relative to no push under stated conditions. Noisy push can nevertheless reduce welfare relative to truthful notifications; a self-control extension considers blocking ([April 2021 author manuscript](https://faculty.haas.berkeley.edu/giyer/index_files/Pushing_Information.pdf), Corollaries 1–2 and concluding discussion, PDF pp. 36–37).
+
+**Objection.** A principle permitting a service to manufacture uncertainty to induce profitable checking creates an especially serious burden of justification. The service is changing the conditions under which the person must manage attention. Rational anticipation of that strategy does not establish that the person has adequate reasons to accept the governing rule. A favorable comparison with silence leaves the less intrusive alternative of truthful, user-controlled notification to be assessed.
+
+**Reply and alternative.** Notifications can supply timely information, and the paper itself identifies welfare tradeoffs and self-control concerns. Its theoretical findings are not evidence that a named platform implemented phantom notifications or caused addiction. Compare the strategy with genuine alerts, batching, quiet periods, and user-chosen urgency. Where a feasible alternative preserves useful information without manufacturing uncertainty, the additional checking revenue provides a weak answer to the affected person's complaint.
+
+## 7. Making the Purchase Funnel the Customer's Destination
+
+**Paper:** “Morphing for Consumer Dynamics: Bandits Meet Hidden Markov Models” (Liberali and Ferecatu, 2022), [publication](https://doi.org/10.1287/mksc.2021.1346), MS179.
+
+**Evidence.** The framework combines learning about latent consumer states with website adaptations that move visitors toward action. The introduction includes the timing of detailed product information among its applications. Experiments and simulations assess performance; the second application explicitly augments observed visitors with synthetic visitors. Its large simulated comparisons must retain that designation ([public article](https://pure.eur.nl/ws/files/93013343/Morphing_for_Consumer_Dynamics_Bandits_Meet_Hidden_Markov_Models.pdf), pp. 769–770, 789–790).
+
+**Objection.** A principle that regards progression toward purchase as the correct destination can subordinate the customer's inquiry to the seller's preferred action. A customer may be deciding whether to leave, compare, or reject the product. Where adaptation delays consequential information to maintain progress, the affected person has a strong complaint about the control of deliberation. Movement in a fitted latent state supplies no independent measure of informed judgment.
+
+**Reply and alternative.** Tailoring complexity to a person's current needs can make information easier to understand. The framework also has applications outside selling. The paper's examples do not establish unlawful concealment or harmful deployment. Compare adaptive presentation that keeps consequential terms immediately accessible with presentation that makes those terms difficult to obtain. Evaluate understanding and successful refusal alongside conversion, and let users choose the depth and order of information.
+
+## 8. Optimizing the Sequence While Leaving the Objective Unexamined
+
+**Paper:** “Optimizing User Engagement Through Adaptive Ad Sequencing” (Rafieian, 2023), [publication](https://doi.org/10.1287/mksc.2022.1423), MS265.
+
+**Evidence.** A dynamic framework sequences advertisements using within-session responses and evaluates policies against alternative allocations. The application optimizes expected clicks over a session. The paper also finds less concentration of ad exposure under its policy and explains that other reward functions are possible. Evaluation depends on the setting's allocation variation and model conditions ([public article](https://omidraf.github.io/data/AdSeqUser.pdf), introduction and §§5–7).
+
+**Objection.** A principle authorizing continuous adaptation whenever it increases clicks treats each person as an opportunity to elicit the next response. The concern becomes stronger when time, fatigue, unwanted persuasion, or difficulty leaving matters to the individual but does not enter the reward. Greater ability to optimize a sequence intensifies the need to justify that reward. It cannot supply the justification itself.
+
+**Reply and alternative.** Better sequencing can reduce irrelevant advertising and improve discovery; greater ad diversity can matter to smaller advertisers. The method is general enough to support other objectives. Compare click maximization with a user-endorsed task objective, limits on exposure, and outcomes reflecting completed tasks or unwanted time. The methodological contribution can survive a change in the permissible objective. A claim that the paper establishes harmful manipulation would require evidence beyond the reported engagement comparison.
+
+## 9. A Beneficial Ranking and the Limits of General Permission
+
+**Paper:** “Welfare Effects of Personalized Rankings” (Donnelly, Kanodia, and Morozov, 2024), [publication](https://doi.org/10.1287/mksc.2023.1441), MS288.
+
+**Evidence.** An experiment and estimated choice model examine personalized rankings at one retailer. The model finds substantial consumer-surplus gains alongside retailer benefits. Increasing the profit weight can reduce consumer gains, but the observed algorithm balances objectives. The discussion expressly limits extrapolation across retailers and categories ([May 2023 advance article](https://robdonnelly.me/files/personalized_rankings.pdf), §§4.4–5, especially printed pp. 18–19).
+
+**Objection.** The ethically questionable extension would authorize undisclosed profit-sensitive ranking whenever average modeled surplus rises. A person disadvantaged by the ranking can still ask why the relevant steering rule applies to them and whether a usable alternative exists. The estimated mean does not identify every person's burden, and welfare interpretation depends on the choice model and the stability conditions used for counterfactual rankings.
+
+**Reply and alternative.** The favorable finding directly challenges an assertion that personalization necessarily exploits customers. Its evidentiary force must be preserved. Compare blanket prohibition with accessible sorting controls, intelligible disclosure of commercial ordering, and investigation of consequential losses. This case belongs in the set as a constraint on criticism: the article provides evidence for beneficial personalization, while an unrestricted permission inferred from that evidence would exceed its scope.
+
+## 10. Converting Advertiser Costs Into a Privacy Justification
+
+**Paper:** “Estimating the Value of Offsite Tracking Data to Advertisers: Evidence from Meta” (Wernerfelt et al., 2025), [publication and public text](https://doi.org/10.1287/mksc.2023.0274), MS385.
+
+**Evidence.** The experiment compares purchase- and click-optimized delivery, with holdouts, across participating advertisers. It studies a unilateral optimization change rather than removing all tracking data from the market. The paper discusses a simpler experimental click model, continued availability of some pixel-derived features, and limited outcome coverage. It also explicitly leaves consumer welfare and general-equilibrium effects unresolved (§§3.3, 5.2.4, 6).
+
+**Objection.** A principle allowing tracking because restrictions raise customer-acquisition costs makes the tracked person's authority depend on an advertiser's commercial loss. That loss matters, especially where small firms and affordable services are affected. It nevertheless leaves privacy, data externalities, and the costs of refusal to be justified to the person exposed. The claim becomes especially weak if a policy conclusion silently changes the experiment's counterfactual.
+
+**Reply and alternative.** Measuring these costs supplies information that a serious privacy policy needs. The discussion recognizes competing considerations and privacy-preserving technology. Those qualifications materially constrain the criticism. Compare contextual delivery, limited-purpose data use, and effective refusal with unrestricted offsite use. Assess the firm's and customer's objections to each rule. Employment and financial disclosures are relevant to review arrangements and independent scrutiny; they do not establish that the results are false. The principal objection here targets an overextended policy interpretation.
+
+## 11. Personalizing the Burden of an Advertising-Financed Service
+
+**Paper:** “Personalizing Ad Load to Optimize Subscription and Ad Revenues: Product Strategies Constructed from Experiments on Pandora” (Goli, Reiley, and Zhang, 2025), [publication](https://doi.org/10.1287/mksc.2022.0357), MS388.
+
+**Evidence.** The public July 2024 manuscript uses a long advertising-load experiment to construct personalized policies. Its proposed policy increases subscription profit while holding advertising profit constant and reports an average modeled consumer-welfare reduction of about 2%. Losses are more pronounced for users with higher willingness to pay. The personalization algorithm had not been adopted by Pandora in that version; its performance was evaluated using inverse probability weighting ([manuscript](https://davidreiley.com/papers/PersonalizedVersioning.pdf), abstract, welfare analysis, p. 35 n. 25).
+
+**Objection.** A principle permitting a service to tailor the burden of its free version to induce profitable upgrading can be rejected by someone whose access becomes deliberately more costly in attention. Keeping the money price at zero leaves that burden real. Aggregate revenue balance does not answer why particular users should bear the inducement or whether they can understand and contest the allocation.
+
+**Reply and alternative.** Advertising finances access, and uniform increases can burden more users. The paper's explicit welfare analysis and disclosure of nondeployment strengthen the public record. Compare disclosed tiers, a common ad ceiling, user-chosen limits, and policies constrained by individual burden. The evidence supports serious scrutiny of the proposed allocation, with credit for making its modeled costs visible. It does not support an allegation that Pandora deployed the proposed policy or concealed its reported harm.
+
+## 12. A Pareto Frontier Over Metrics Is Not Agreement Among Persons
+
+**Paper:** “Multiobjective Personalization of Marketing Interventions” (Rafieian, Kapoor, and Sharma, 2025), [publication](https://doi.org/10.1287/mksc.2023.0122), MS394.
+
+**Evidence.** A video-advertising experiment compares skippable long ads, nonskippable short ads, and no ads. The framework identifies policies that balance sponsored and organic content consumption and evaluates them using experimental data. Its Pareto frontier is defined over selected expected outcomes. It improves on choosing a policy solely for one of those outcomes ([public article](https://omidraf.github.io/data/MOP.pdf), pp. 457–458, §§5.3–6).
+
+**Objection.** The dangerous inference treats efficiency in that outcome space as sufficient justification to viewers. Improving two expected metrics can coexist with harm to an individual; more organic viewing can also depart from the person's own desired use of time. The choice of outcomes and their normative interpretation remain substantive decisions. No optimization theorem turns seconds watched into reasons the viewer must accept.
+
+**Reply and alternative.** Making tradeoffs visible is a contribution, and the framework can accommodate additional outcomes. Compare the original objective space with outcomes that reflect user-selected purposes, unwanted exposure, and effective control over skipping or stopping. Serious individual objections may require constraints or prohibitions rather than another weighted metric. A defensible application uses the frontier to compare technically feasible policies after the governing principles have been examined.
+
+## What the Cases Support
+
+The recurring problem is the institutional passage from a measured response to authority over another person's options. It can occur in a valid experiment, a correctly solved model, or an effective optimization algorithm. The strongest responses therefore change the objective, permission structure, exposure rule, or review authority while preserving whatever empirical knowledge is sound.
+
+The [Mohist companion](../59_Mohist_Dialectics/MARKETING_DIALECTICS.md) sharpens the argument: an analogy needs relevant similarity; choosing a lesser harm does not establish that the imposed menu is beneficial; an intention differs from its achievement; and a claim about a whole does not automatically transfer to each member. Students should state the strongest reply before deciding which principle survives these challenges.
+
+---
+
+## Source: 01_Resources/60_Marketing_Science_Scanlon_2020_2025/READING_RECORD.md
+
+# Source Versions and Reading Scope
+
+The twelve teaching cases were examined through selected passages. None is presented as a complete replication, proof review, or ethical finding about the authors. PDF page numbers and manuscript dates refer to the linked version, which can differ from the final journal issue.
+
+| Case | Paper | Version and Access | Passages Examined |
+| --- | --- | --- | --- |
+| 1 (MS057) | [Profiting from the Decoy Effect: A Case Study of an Online Diamond Retailer](https://docs.chunhuawu.com/master.md) | Author-hosted web transcription; malformed tables and broken footnote links retained in original; no independent line-by-line match to journal PDF. downloaded_author_web_text. | Author web text: introduction, §5.4 identification, §§7–8; no full derivation or replication review. |
+| 2 (MS069) | [Social Advertising Effectiveness Across Products: A Large-Scale Field Experiment](https://ide.mit.edu/sites/default/files/publications/mksc.2020.1240.pdf) | Published Articles in Advance, October 2020; final issue 2020. downloaded_pdf. | Advance article: introduction and selected product-effect tables; no review of all appendix specifications. |
+| 3 (MS081) | [Price Fairness and Strategic Obfuscation](https://www.researchgate.net/publication/346019485_Price_Fairness_and_Strategic_Obfuscation) | Advance journal article (2020). public_fulltext_viewed_not_downloaded. | Advance article through public web PDF: introduction, model passages, §§6–7, printed pp. 18–20. PDF file retrieval blocked. |
+| 4 (MS086) | [Targeting and Privacy in Mobile Advertising](https://omidraf.github.io/data/TPMA.pdf) | Journal article, volume 40(2), 2021. downloaded_pdf. | Journal article: introduction, surplus definition, §7 policy comparisons and limitations. No replication. |
+| 5 (MS100) | [A Dynamic Model of Optimal Retargeting](https://www.jesseyao.com/Final_Retargeting.pdf) | August 2020 author manuscript; separate publisher-format copy retained but not used for quoted locators. downloaded_pdf. | August 2020 manuscript: abstract, model setup, §4 and selected consumer-payoff passages in §5. Published-version equivalence not verified. |
+| 6 (MS137) | [Pushing Notifications as Dynamic Information Design](https://faculty.haas.berkeley.edu/giyer/index_files/Pushing_Information.pdf) | April 2021 author manuscript; journal issue 2022. downloaded_pdf. | April 2021 manuscript: introduction, notification mechanisms, Corollaries 1–2, self-control and pricing extensions, conclusion and selected proofs. Published-version equivalence not verified. |
+| 7 (MS179) | [Morphing for Consumer Dynamics: Bandits Meet Hidden Markov Models](https://pure.eur.nl/ws/files/93013343/Morphing_for_Consumer_Dynamics_Bandits_Meet_Hidden_Markov_Models.pdf) | Journal article, volume 41(4), 2022. downloaded_pdf. | Journal article: introduction, selected application setup, pp. 789–790 and discussion; synthetic augmentation explicitly checked. |
+| 8 (MS265) | [Optimizing User Engagement Through Adaptive Ad Sequencing](https://omidraf.github.io/data/AdSeqUser.pdf) | Journal article, volume 42(5), 2023. downloaded_pdf. | Journal article: introduction, data and objective, selected evaluation and diversity results, §6 and conclusion. No policy replication. |
+| 9 (MS288) | [Welfare Effects of Personalized Rankings](https://robdonnelly.me/files/personalized_rankings.pdf) | May 2023 Articles in Advance; final issue 2024. downloaded_pdf. | May 2023 advance article: introduction through web index; printed pp. 18–19 and Figure 5 visually inspected in local PDF. Scanned PDF; extracted text inadequate. |
+| 10 (MS385) | [Estimating the Value of Offsite Tracking Data to Advertisers: Evidence from Meta](https://pubsonline.informs.org/doi/10.1287/mksc.2023.0274) | Journal full text (2025). public_fulltext_viewed_not_downloaded. | Journal HTML: introduction, experimental counterfactual and implementation caveats §3.3, §5.2.4, §6, conclusion and disclosure. No downloaded full-text file. |
+| 11 (MS388) | [Personalizing Ad Load to Optimize Subscription and Ad Revenues: Product Strategies Constructed from Experiments on Pandora](https://davidreiley.com/papers/PersonalizedVersioning.pdf) | July 8, 2024 author manuscript; final issue 2025. downloaded_pdf. | July 2024 manuscript: abstract, experiment description, welfare discussion and p. 35 n. 25. Proposed policy nondeployment checked. Published-version equivalence not verified. |
+| 12 (MS394) | [Multiobjective Personalization of Marketing Interventions](https://omidraf.github.io/data/MOP.pdf) | Journal article, volume 44(2), 2025. downloaded_pdf. | Journal article: introduction, treatment versions, §§5.3–6; Pareto objective definition and held-out policy comparisons checked. |
+
+## Selection Limits
+
+The title inventory was screened across all six years. Targeted searches and full-text access informed the final case selection; the distribution of authors and topics is not representative of the journal. Several related candidates, including AI hiring, loot-box pricing, dynamic coupons, and generated video advertising, were not selected on the basis of abstracts alone. Their absence is not a finding that their applications are ethically unproblematic.
+
+The cases include a positive welfare result and explicit qualifications so that students can test the criticism itself. Research documenting a harmful incentive can support consumer protection. Neither publication in the journal nor inclusion in this review establishes a recommendation to deploy the mechanism.
+
+---
+
+## Source: 01_Resources/60_Marketing_Science_Scanlon_2020_2025/REVIEW_PROTOCOL.md
+
+# Review Protocol for Marketing Science, 2020–2025
+
+## Coverage and Access
+
+Use final issue assignment to volumes 39–44, covering six calendar years from 2020 through 2025. Preserve all indexed journal records, distinguish research articles from notices, editorials, comments, and corrections, and retain related corrections beside the relevant study. Crossref supplies the publication inventory; OpenAlex supplies supplementary access locations. Dates of working papers and DOI strings do not determine the issue year.
+
+Download public publisher, author, and institutional repository copies. Retain the original file, URL, hash, version, and access result locally. Full texts and extracted text remain excluded from Git. A metadata record, an abstract, a downloaded PDF, a selected-passage reading, and a complete reading are distinct statuses. Record access gaps without treating inaccessible papers as ethically unproblematic.
+
+## Selection and Ethical Assessment
+
+The requested “Dirty Dozen” is a set of twelve papers for critical examination under contractualism. Selection concerns a paper's objective, proposed practice, interpretation, or conditions for application. It does not establish misconduct, malicious intent, a legal violation, or empirical invalidity. A paper that exposes a harmful practice is not thereby endorsing it.
+
+For each candidate, record the following:
+
+1. The intervention, population, objective, and result supported by the inspected text.
+2. The general principle that would authorize the proposed use, including relevant conditions.
+3. Affected persons, including noncustomers, excluded customers, workers, and third parties where relevant.
+4. The strongest individual reasons for rejecting that principle: deception, dependence, intrusion, unfair burdens, lost opportunities, or impaired agency.
+5. A feasible alternative and the objections to that alternative, including access, cost, and learning forgone.
+6. The paper's strongest defense, safeguards, and findings that constrain the criticism.
+7. A conditional ethical judgment and the further evidence or institutional change that could alter it.
+
+Survey disapproval is evidence about attitudes. Purchasing or accepting a service is behavior under available options. Neither establishes reasonable rejection or moral permission. Profits, aggregate surplus, prediction, and identified causal effects require further premises before they justify a principle. Contractualism supplies no automatic numerical threshold or universal veto over all risk.
+
+Screen the complete title inventory and available abstracts, then inspect full-text passages for the final selections. Include counterexamples and exclusions to show why topic relevance alone is insufficient. Do not present the twelve as an estimated prevalence, a ranking of unethical authors, or an exhaustive list of problematic research. State the narrower evidentiary scope when a full text is unavailable.
+
+## Course Application
+
+Use the cases to practice objections and replies in Marketing Dialectics. Students should be able to reconstruct a paper's strongest argument before criticizing its normative implications. The comparison with Mohist reasoning asks whose benefit counts, which standards govern an inference, whether an analogy holds, and how institutions handle dissent. The traditions retain their distinct approaches to consequences, individual reasons, and authority.
+
+---
+
 ## Resource Metadata: curated
 
 Source: 01_Resources/RESOURCE_CATALOG.json
 
-134 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
+136 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
 
 ---
 
@@ -32606,11 +33474,47 @@ Rights or Access: Source links and original annotations; retrieved originals rem
 
 ---
 
+### curated:MOZI01 | Mohist Reasoning and Marketing Judgment
+
+Source URL: https://cjfraser.net/mohist-canons/
+
+Modules: M9, M2
+
+Priority: Optional
+
+Focus: Standards, analogy, quantification, constrained choice, authority, and the limits of aggregation.
+
+Teaching Suggestion: Compare a proposed marketing principle with a feasible alternative through objections and replies.
+
+Cautions: Full Fraser book unavailable; public supplement and selected related passages support the synthesis. Mohism and contractualism retain distinct commitments.
+
+Rights or Access: Original course material and links; source copies excluded from Git.; Public sources with documented access gaps.
+
+---
+
+### curated:MSC01 | Marketing Science and Scanlonian Ethics, 2020–2025
+
+Source URL: https://pubsonline.informs.org/journal/mksc
+
+Modules: M4, M5, M6, M7, M9
+
+Priority: Optional
+
+Focus: Twelve contested practices and interpretations in advertising, targeting, and personalization.
+
+Teaching Suggestion: State the evidence, general principle, individual objection, strongest reply, and alternative.
+
+Cautions: Six issue years; incomplete full-text collection; selected-passage review. Inclusion is not a misconduct finding or ethical ranking.
+
+Rights or Access: Original course material and links; source copies excluded from Git.; Public sources with documented access gaps.
+
+---
+
 ## Resource Metadata: additional
 
 Source: 01_Resources/00_Index/resource_catalog.json
 
-735 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
+737 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
 
 ---
 
@@ -45547,3 +46451,39 @@ Focus: Identical full hard-intervention laws can leave individual harm unresolve
 Cautions: Overlaps curated catalog CDG01 and collection 55 entries I17–I23; source originals excluded from this addition.
 
 Rights or Access: Seven linked primary readings with inspection scopes
+
+---
+
+### additional:mohist-dialectics-and-marketing-judgment | Mohist Reasoning and Marketing Judgment
+
+Source URL: https://cjfraser.net/mohist-canons/
+
+Modules: M9, M2
+
+Priority: optional
+
+Focus: Standards, analogy, quantification, constrained choice, authority, and the limits of aggregation.
+
+Teaching Suggestion: Compare a proposed marketing principle with a feasible alternative through objections and replies.
+
+Cautions: Full Fraser book unavailable; public supplement and selected related passages support the synthesis. Mohism and contractualism retain distinct commitments.
+
+Rights or Access: Public source links; local collection incomplete
+
+---
+
+### additional:marketing-science-contractualism-2020-2025 | Marketing Science and Scanlonian Ethics, 2020–2025
+
+Source URL: https://pubsonline.informs.org/journal/mksc
+
+Modules: M4, M5, M6, M7, M9
+
+Priority: optional
+
+Focus: Twelve contested practices and interpretations in advertising, targeting, and personalization.
+
+Teaching Suggestion: State the evidence, general principle, individual objection, strongest reply, and alternative.
+
+Cautions: Six issue years; incomplete full-text collection; selected-passage review. Inclusion is not a misconduct finding or ethical ranking.
+
+Rights or Access: Public source links; local collection incomplete

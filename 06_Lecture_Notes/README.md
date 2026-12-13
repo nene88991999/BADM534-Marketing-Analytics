@@ -137,3 +137,7 @@ M5 §5.29.1, M8 §§8.2.4–8.2.5, and M9 §§9.46.1–9.46.2 connect reported r
 ## Prices, Experiments, and Public Justification
 
 M2 §2.39 defines comparable offers; M6 §6.60 evaluates experimental alternatives; M8 §8.37 distinguishes pricing objectives; M9 §9.92 develops the philosophical argument. The [critical source review](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) preserves counterarguments and inspection limits. The [optional exercise](../07_Labs/Scanlon_Pricing/PRICING_RULES.md) asks students to distinguish pricing mechanisms and defend a feasible principle.
+
+## Mohist Reasoning and Principles of Use
+
+M9 §§9.93–9.94 connect Mohist disputation to Scanlonian assessment of advertising and personalization. The [Mohist guide](../01_Resources/59_Mohist_Dialectics/README.md) records the unavailable complete book and available supplement; the [journal review](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/README.md) records corpus coverage and reading scope.

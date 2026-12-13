@@ -127,3 +127,7 @@ Sessions 7, 12, 13, and 14 distinguish measured regret, experienced enjoyment, r
 ## Pricing Rules and Public Justification
 
 Sessions 3, 9, and 14 connect price records, experimental alternatives, and customer reasons. [The critical reading guide](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) links the full notes and optional exercise. The 45-slide and 170-minute allocations are preserved.
+
+## Mohist Reasoning and Journal Cases
+
+Session 2 introduces constrained choice and relevant similarity through M9 §9.93. Session 14 supports the [twelve-paper review](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md) within the existing midpoint activity. Source records distinguish public manuscripts and journal versions.

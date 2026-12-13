@@ -364,3 +364,7 @@ The [critical guide](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_
 ## Pricing Rules and Public Justification
 
 [The pricing review](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) connects a fully inspected 90-page working paper with selected related sources, each with recorded reading scope. M2 §2.39, M6 §6.60, M8 §8.37, and M9 §9.92 distinguish measurement, identification, economic evaluation, and justification. Sessions 3, 9, and 14 select the material within existing allocations. No new numerical result, current legal determination, or graded requirement is introduced.
+
+## Mohist Reasoning and Marketing Science
+
+M9 §§9.93–9.94 integrate standards, analogy, constrained choice, and objections to principles of use. Session 2 introduces the distinctions; Session 14 uses selected journal cases within the existing activity. The cases also support M4 consumer choice, M5 social advertising, M6 experimental interpretation, and M7 objective selection. Original sources remain local and are not part of the public LLM context.

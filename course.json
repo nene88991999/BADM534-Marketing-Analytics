@@ -608,7 +608,15 @@
     "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md",
     "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/pricing_sources.json",
     "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PRICING_VERIFICATION.md",
-    "07_Labs/Scanlon_Pricing/PRICING_RULES.md"
+    "07_Labs/Scanlon_Pricing/PRICING_RULES.md",
+    "01_Resources/59_Mohist_Dialectics/README.md",
+    "01_Resources/59_Mohist_Dialectics/MARKETING_DIALECTICS.md",
+    "01_Resources/59_Mohist_Dialectics/DISCUSSION.md",
+    "01_Resources/59_Mohist_Dialectics/catalog.json",
+    "01_Resources/60_Marketing_Science_Scanlon_2020_2025/README.md",
+    "01_Resources/60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md",
+    "01_Resources/60_Marketing_Science_Scanlon_2020_2025/READING_RECORD.md",
+    "01_Resources/60_Marketing_Science_Scanlon_2020_2025/REVIEW_PROTOCOL.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -657,12 +665,12 @@
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "pricing-rules-and-public-justification",
+    "revision": "mohist-dialectics-and-marketing-science-contractualism",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 206,
-    "pages": 885,
+    "pages": 887,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -1024,13 +1032,13 @@
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 294,
+    "pages": 296,
     "figures_count": 45,
     "updated_on": "2026-12-07",
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
-    "revision": "regret-agency-and-collective-exit"
+    "revision": "mohist-dialectics-and-marketing-science-contractualism"
   },
   "ai_experimentation_pricing": {
     "resources": "01_Resources/16_AI_Experimentation_and_Pricing/README.md",
@@ -1539,7 +1547,7 @@
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "pricing-rules-and-public-justification",
+  "revision": "mohist-dialectics-and-marketing-science-contractualism",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2644,7 +2652,8 @@
     "reading_sections": [
       "9.1–9.4",
       "9.11",
-      "9.30"
+      "9.30",
+      "9.93"
     ],
     "reading_path": "06_Lecture_Notes/modules/M09_Marketing_Dialectics.md"
   },
@@ -2667,5 +2676,50 @@
       14
     ],
     "scope": "Normative and methodological synthesis with source-specific reading scope; no new empirical estimates or current legal determination."
+  },
+  "mohist_dialectics": {
+    "guide": "01_Resources/59_Mohist_Dialectics/MARKETING_DIALECTICS.md",
+    "index": "01_Resources/59_Mohist_Dialectics/README.md",
+    "catalog": "01_Resources/59_Mohist_Dialectics/catalog.json",
+    "discussion": "01_Resources/59_Mohist_Dialectics/DISCUSSION.md",
+    "full_book_access": "not retrieved; public supplement available",
+    "local_pdf_files": 18,
+    "local_html_files": 2,
+    "sections": [
+      "M9 §9.93"
+    ],
+    "sessions": [
+      2,
+      14
+    ]
+  },
+  "marketing_science_contractualism": {
+    "guide": "01_Resources/60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md",
+    "index": "01_Resources/60_Marketing_Science_Scanlon_2020_2025/README.md",
+    "inventory": "01_Resources/60_Marketing_Science_Scanlon_2020_2025/inventory.json",
+    "reading_record": "01_Resources/60_Marketing_Science_Scanlon_2020_2025/READING_RECORD.md",
+    "issue_years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "metadata_records": 458,
+    "research_articles": 350,
+    "database_reports": 1,
+    "local_pdf_papers": 73,
+    "local_author_web_texts": 1,
+    "additional_public_texts_viewed": 2,
+    "selected_cases": 12,
+    "fulltext_collection_complete": false,
+    "reading_scope": "Selected passages for twelve cases; corpus title screening and file identity checks are distinct from substantive review.",
+    "sections": [
+      "M9 §9.94"
+    ],
+    "sessions": [
+      14
+    ]
   }
 }

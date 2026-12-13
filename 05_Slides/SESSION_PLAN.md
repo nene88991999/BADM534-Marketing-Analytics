@@ -227,3 +227,7 @@ Session 7 examines the timing, meaning, and denominator of regret reports. Sessi
 ## Pricing Comparisons Within Existing Sessions
 
 Session 3 uses slide 34 to distinguish comparable offers from selected transactions. Session 9 uses slide 40 to compare experimental burdens with feasible deployment alternatives. Session 14 uses slide 38 to distinguish an accurate price record, an inferred mechanism, and a justified rule. The [extended reading and optional exercise](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) support these discussions within the existing blocks.
+
+## Mohist Reasoning and Journal Cases
+
+Session 2 uses slide 8 for constrained choice and develops analogy in the notes to slide 10. Session 14 adds the twelve-paper review as an option within its existing 25-minute activity on slides 22–26. Students preserve favorable findings, theoretical conditions, and proposed-policy status. The 45-slide decks and 170-minute meetings are unchanged.

@@ -238,3 +238,7 @@ The [DeepInfer guide](27_AI_Inference_Efficiency/DEEPINFER.md), catalog record I
 ## Pricing Rules and Justification
 
 The [pricing review](50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) connects *Unjust Prices* to related philosophical, economic, behavioral, and research-ethics work. Source-specific reading scopes accompany the catalog. The course applications examine comparable offers, experimental alternatives, welfare criteria, and reasons owed to affected customers.
+
+## Mohist Dialectics and Marketing Science
+
+The [Mohist collection](59_Mohist_Dialectics/README.md) contains a public dialectics supplement and related literature, with a course synthesis and optional discussion. The [Marketing Science collection](60_Marketing_Science_Scanlon_2020_2025/README.md) supplies a 2020–2025 inventory, access records, and twelve cases for Scanlonian assessment. Download and reading statuses are separate.

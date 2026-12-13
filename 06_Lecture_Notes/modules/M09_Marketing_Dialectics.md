@@ -3889,3 +3889,51 @@ Compare a disclosed pilot, a charge ceiling, compensation, unrestricted deployme
 \noindent A price record is created through a schema, a collection process, and institutional choices. It can accurately report an actual offer while omitting eligibility, unavailable alternatives, or the rule that generated it (§2.39). Those omissions limit an explanation without making the observed transaction fictional. The comparison needs a common specification of product, timing, customer conditions, and full terms.
 
 The connection to the unity problem concerns the support for bringing separate observations into one explanation (§§9.60, 9.89). A collection of unequal prices establishes no single mechanism. A fitted account requires evidence linking the observations to that mechanism, and a recommendation requires reasons for its governing principle. Price dispersion alone establishes neither an ontological conclusion about facts nor a moral conclusion about the seller.
+
+## 9.93 Mohist Disputation and Marketing Judgment
+
+\noindent A platform choosing a ranking or notification rule must explain which outcome it seeks and why the affected people should accept that objective. Mohist disputation provides a discipline for examining the categories and comparisons that enter this argument. The *Lesser Selection* connects disputation to clarifying distinctions, resolving doubts, and examining benefit and harm. Its treatment of analogy warns that similar expressions can rest on different grounds (Mòzǐ, trans. Fraser, 2020, 45.1a–e, printed pp. 77–79 of the [public dialectics supplement](https://cjfraser.net/site/uploads/2020/02/Fraser_MohistDialectics_March2020.pdf)).
+
+### 9.93.1 Relevant Similarity and Consistent Reasons
+
+\noindent A salesperson remembering a preference and a platform reconstructing activity across services can both improve a recommendation. They differ in persistence, scale, visibility, and the person's power to refuse. An analogy supports a conclusion only when the relevant similarities survive those differences. Describing both practices as personalization leaves this assessment unfinished. Conversely, a criticism that treats every recommendation as manipulation overlooks assistance that a person has deliberately requested.
+
+The same discipline applies to empirical transfer. An estimated effect concerns a treatment, population, and comparison. A shared label does not establish that another intervention preserves the mechanism or that the affected people face comparable burdens. Mohist reasoning motivates examination of those similarities without supplying a modern statistical identification theorem.
+
+### 9.93.2 Choosing Under Constraint
+
+\noindent Choosing the lesser of two harms does not establish that the available menu is beneficial. The *Greater Selection* develops this distinction through examples of sacrifice under threat (44.3a, pp. 67–68). A customer may accept tracking to preserve access while retaining a reasonable objection to the principle that makes tracking a condition of access. The comparison requires feasible alternatives, the costs of refusal, and reasons concerning the authority to impose the terms. Strategic agreement and reasonable justification remain distinct in contractualism as well (Scanlon, 1998, pp. 192–195).
+
+Inclusive care broadens the people whose interests count. It leaves a further question about how competing claims should be resolved. An increase in an average permits losses to some people, and an improvement in two platform metrics need not benefit each viewer. The Mohist discussions of quantification and part–whole predication reinforce the need to state which claim is being made (45.2e–f, pp. 82–84). Scanlonian assessment then compares the reasons individuals have to reject competing principles. Neither a total benefit nor an objection considered in isolation settles that comparison.
+
+### 9.93.3 Intention, Authority, and Revision
+
+\noindent Caring about someone and successfully benefiting them are distinct; intentions and achievements can also diverge (44.1–2, p. 67; 44.19, p. 72). A good intention therefore needs an outcome assessment, while a successful commercial outcome still needs a justification of the procedure. Research that reveals harmful incentives can contribute to protection even when deploying those incentives would be objectionable.
+
+Mohist appeals to unified political judgment raise a further question about the institutions through which disagreement is heard. A shared organizational definition can support coordination while obscuring the people who bear costs outside that definition. Protecting reasoned challenges, recording objections, and allowing reviewers to change an objective make agreement answerable to reasons (Fraser, 2021, [political-epistemology manuscript](https://cjfraser.net/site/uploads/2020/10/Fraser_MzPoliticalEpistemology_August2020-Web.pdf), PDF pp. 1–4, 12–14). The historical tradition's hierarchical and religious commitments remain distinct from this contemporary application.
+
+The [extended source guide](../../01_Resources/59_Mohist_Dialectics/MARKETING_DIALECTICS.md) develops standards, realism, reconstruction, and aesthetic resource use. The [optional discussion](../../01_Resources/59_Mohist_Dialectics/DISCUSSION.md) compares ranking principles through objections and replies.
+
+## 9.94 Commercial Effectiveness and Principles of Use
+
+\noindent A valid estimate can establish that a practice changes behavior while leaving unresolved whether the practice is permissible. The [twelve-paper review](../../01_Resources/60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md) applies this distinction to advertising and personalization in *Marketing Science*, using final issue years 2020–2025. Each case specifies the evidence, a principle of use, an individual objection, a serious reply, and an alternative. Its cases concern contested applications and interpretations; inclusion supplies no allegation of author misconduct.
+
+### 9.94.1 Concealment and the Ability to Object
+
+\noindent Price obfuscation can weaken expressed peer-fairness concerns while increasing sellers' pricing power. A laboratory study also finds changes in distributive concerns and discusses ambiguous welfare effects (Allender et al., 2021, §§6–7, [article](https://doi.org/10.1287/mksc.2020.1244)). The moral question concerns a rule permitting information to be withheld because it would enable customers to contest their treatment. Reduced expression of an objection supplies no answer to the objection itself. Feasible alternatives must preserve transaction privacy and consider people who benefit from discounts.
+
+The theoretical notification case supplies a related comparison. A service can use noisy notifications to induce checking, yet some modeled push strategies improve utility relative to no push. A comparison with truthful notifications can yield a different welfare judgment (Iyer and Zhong, 2022; [public manuscript](https://faculty.haas.berkeley.edu/giyer/index_files/Pushing_Information.pdf), Corollaries 1–2 and conclusion). The relevant alternative therefore matters both analytically and morally. Useful alerts do not automatically justify deliberately creating uncertainty.
+
+### 9.94.2 The Boundary of the Objective
+
+\noindent A targeting model's advertising surplus can include the platform and advertisers while excluding the user's privacy burden (Rafieian and Yoganarasimhan, 2021, introduction and §7, [article](https://doi.org/10.1287/mksc.2020.1235)). A multiobjective policy can improve the balance between sponsored and organic viewing while leaving unwanted exposure unmeasured (Rafieian et al., 2025, §§5–6, [article](https://doi.org/10.1287/mksc.2023.0122)). These calculations retain their technical meanings. Their accounting boundaries and choice of objectives require further defense before supporting a principle governing viewers.
+
+A Pareto frontier over expected metrics also differs from a Pareto improvement for persons. The former removes policies dominated in the specified outcome space. It establishes no conclusion about every affected person's interests. User-selected purposes, meaningful refusal, and justified constraints can change the feasible set before optimization begins.
+
+### 9.94.3 Findings That Constrain the Criticism
+
+\noindent Personalized rankings can improve modeled consumer surplus as well as retailer outcomes. Evidence from one retailer supports that possibility and limits generalization to other settings (Donnelly et al., 2024, §§4.4–5, [advance article](https://robdonnelly.me/files/personalized_rankings.pdf)). An ethical assessment must preserve the favorable result while examining the governing rule and the distribution of burdens.
+
+The Pandora study reports a modeled welfare loss under its proposed ad-load personalization. The reviewed July 2024 manuscript states that the algorithm had not been adopted and evaluates its performance using experimental variation (Goli et al., 2025, [manuscript](https://davidreiley.com/papers/PersonalizedVersioning.pdf), p. 35 n. 25). Criticism can therefore concern the proposed allocation of attention burdens while crediting the study for making those costs visible. An allegation of actual deployment would exceed this source.
+
+For each case, compare the reasons for the proposed principle with the reasons for a feasible alternative. State which evidence would change the judgment and who can revise or halt the practice. The resulting recommendation concerns both what the intervention achieves and what people have reason to accept.

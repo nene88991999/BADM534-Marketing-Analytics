@@ -23,6 +23,7 @@ Session 02. M2, M9. 170 minutes.
 - [Causal Information and Individual Harm](../01_Resources/55_Identification_and_Consumer_Protection/CAUSAL_DESCRIPTION_GAP.md)
 - [Final Project: Dialectical Investigations](../04_Assignments/Final_Project/README.md)
 - [Methodological Form and Documentary Evidence](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md)
+- [Mohist Reasoning and Marketing Decisions](../01_Resources/59_Mohist_Dialectics/MARKETING_DIALECTICS.md)
 
 [Midpoint activity: Cancellation, Evidence, and Reasons](activities/S02.md)
 
@@ -113,15 +114,15 @@ A missing record supports a zero only when the recording system covers the relev
 
 Source: Marketing Analytics Lecture Notes, corresponding module.
 
-## Slide 8: A Claim About Customer Benefit
+## Slide 8: Chosen Terms and Justified Terms
 
-- A hypothetical subscription manager calls continued payment evidence of satisfaction.
-- A customer may value the service or face difficulty leaving.
-- Examine the premise connecting the record to the customer’s judgment.
+- A customer may accept tracking to preserve access to a valued service.
+- Choosing the lesser harm leaves the imposed menu open to challenge.
+- Compare feasible terms and the reasons for accepting or rejecting each rule.
 
-This hypothetical interpretation problem leaves competing explanations open. Specify evidence about intention, terms, requests, and effective exit. Marketing dialectics asks what licenses the inference and what reasons justify the proposed action.
+The hypothetical customer chooses among available alternatives. The Greater Selection distinguishes choosing a lesser harm from treating that harm as a benefit (Mòzǐ, trans. Fraser, 2020, 44.3a, printed pp. 67–68). Scanlon (1998, pp. 192–195) also distinguishes strategic agreement from reasonable justification. Examine access costs, the feasibility of a less intrusive option, and the authority to impose the menu. These traditions have distinct ethical commitments. A choice under constraint does not establish informed endorsement of the rule.
 
-Source: M9 §§9.1–9.5. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+Source: M9 §9.93.2. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md ; ../01_Resources/59_Mohist_Dialectics/MARKETING_DIALECTICS.md
 
 ## Slide 9: Evidence and Reasons for Action
 
@@ -145,9 +146,9 @@ Competing conclusions can depend on the same unsupported premise.
 
 [Editable TikZ](../06_Lecture_Notes/figures/M09_shared_premise.tex)
 
-In this marketing analogy, both an enthusiastic and a hostile interpretation can assume that observed behavior fully represents a customer’s ends. Examine that shared premise before choosing a side. Kant’s transcendental dialectic concerns the limits of theoretical reason; a disputed business metric is not itself a transcendental antinomy.
+In this marketing analogy, both an enthusiastic and a hostile interpretation can assume that observed behavior fully represents a customer’s ends. Examine that shared premise before choosing a side. Kant’s transcendental dialectic concerns the limits of theoretical reason; a disputed business metric is not itself a transcendental antinomy. The Lesser Selection warns that similar expressions can have different grounds (Mòzǐ, trans. Fraser, 2020, 45.1c–e). Compare a salesperson remembering a request with cross-service tracking: specify similarities and differences in persistence, visibility, and refusal. A shared label does not validate the analogy.
 
-Source: M9 §§9.2.2–9.3. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+Source: M9 §§9.2.2–9.3. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md ; M9 §9.93.1; ../01_Resources/59_Mohist_Dialectics/MARKETING_DIALECTICS.md
 
 ## Slide 11: Respect for Persons
 

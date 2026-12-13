@@ -170,3 +170,7 @@ The [reading guide](01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLL
 ## Pricing Rules, Comparisons, and Justification
 
 [The pricing guide](01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md) links M2 §2.39 on offer records, M6 §6.60 on experiments, M8 §8.37 on policy objectives, and M9 §9.92 on public justification. Sessions 3, 9, and 14 select these comparisons. The [optional exercise](07_Labs/Scanlon_Pricing/PRICING_RULES.md) examines rival explanations for different offers and the strongest objections to alternative pricing principles.
+
+## Mohist Reasoning and Marketing Science
+
+M9 §§9.93–9.94 develop constrained choice, analogy, individual objections, and principles of use. Session 2 introduces the Mohist distinctions; Session 14 applies them to the [twelve journal cases](01_Resources/60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md). The [source collection](01_Resources/59_Mohist_Dialectics/README.md) preserves the full-book access gap and the public supplement’s scope. These resources add no assessment requirements.

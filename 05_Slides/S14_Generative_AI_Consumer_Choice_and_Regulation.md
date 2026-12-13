@@ -36,6 +36,7 @@ Session 14. M8, M9. 170 minutes.
 - [Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)
 - [Intelligence, System Control, and Justified Objectives](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md)
 - [Regret and Collective Exit](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md)
+- [Twelve Journal Cases for Scanlonian Assessment](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md)
 
 [Midpoint activity: A Scanlonian Assessment of an Article](activities/S14.md)
 
@@ -302,23 +303,23 @@ Source: ../01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/README.md 
 
 ## Slide 22: A Scanlonian Assessment of an Article
 
-- Choose a claim about AI decision rights, causal methods, or another course case and the action it supports.
+- Choose a journal case, AI decision-rights claim, or causal-method claim and its proposed use.
 - Which proposed principle could an affected person reasonably reject?
 - Discuss in a small group and give one reason for your initial judgment.
 
-For the causal-method option, use the Causal Methods and Intellectual Authority worksheet. Select one source passage, reconstruct its strongest defense, and examine whether a method’s technical merits justify authority over research priorities, interpretation, or investigation. Assess a rule requiring a preferred causal design before investigating a documented burden. This rule is a course application, not a quoted Mixtape policy. Compare personal reasons for rejecting it with the burdens of a feasible inquiry or safeguard. Students may defend or criticize the source and reject the course argument. The five phases remain 3, 5, 7, 6, and 4 minutes; this opening phase is three minutes. For the AI decision-rights option, use the retention-campaign worksheet. Compare manual approval, bounded automation, and broad delegation under the stipulated active-account objective. Allocate permissions to individual actions, compare affected persons’ reasons, and specify who can intervene before execution. The alternative occupies the same 25 minutes.
+For the causal-method option, use the Causal Methods and Intellectual Authority worksheet. Select one source passage, reconstruct its strongest defense, and examine whether a method’s technical merits justify authority over research priorities, interpretation, or investigation. Assess a rule requiring a preferred causal design before investigating a documented burden. This rule is a course application, not a quoted Mixtape policy. Compare personal reasons for rejecting it with the burdens of a feasible inquiry or safeguard. Students may defend or criticize the source and reject the course argument. The five phases remain 3, 5, 7, 6, and 4 minutes; this opening phase is three minutes. For the AI decision-rights option, use the retention-campaign worksheet. Compare manual approval, bounded automation, and broad delegation under the stipulated active-account objective. Allocate permissions to individual actions, compare affected persons’ reasons, and specify who can intervene before execution. The alternative occupies the same 25 minutes. The twelve Marketing Science cases provide an additional option. Choose notifications (case 6), personalized rankings (case 9), or ad load (case 11). Preserve each source qualification: theoretical notification comparisons depend on the benchmark; rankings show favorable modeled consumer welfare; the reviewed Pandora manuscript reports welfare losses and nondeployment. Inclusion in the case collection is not an allegation of misconduct. Choose one case within the existing 25 minutes.
 
-Source: [Midpoint activity](activities/S14.md). [Campaign worksheet](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md). [Causal-authority worksheet](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md). M9 §§9.20 and 9.30–9.32.
+Source: [Midpoint activity](activities/S14.md). [Campaign worksheet](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md). [Causal-authority worksheet](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md). M9 §§9.20 and 9.30–9.32. [Journal cases](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md).
 
 ## Slide 23: Evidence for the Comparison
 
-- Separate the source’s words from your inference.
-- Identify the practice, affected people, and feasible alternative.
-- Distinguish uncertainty about an effect from permission to proceed.
+- Identify the proposed practice, affected person, and feasible alternative.
+- Keep experiments, model results, and proposed deployments distinct.
+- Preserve the strongest welfare finding and qualification.
 
-Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct. For the publicity option, use the source register to separate a headline, an academic answer, and an interested testimonial; preserve the source’s strongest qualification.
+Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct. For the publicity option, use the source register to separate a headline, an academic answer, and an interested testimonial; preserve the source’s strongest qualification. In the ad-load case, the July 2024 public manuscript reports an average modeled consumer-welfare loss and says the personalization algorithm had not been adopted. In the rankings case, the model finds consumer gains. Neither an allegation of actual deployment nor a blanket assertion of harmful personalization follows.
 
-Source: [Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32.
+Source: [Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32. [Source and reading records](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/READING_RECORD.md).
 
 ## Slide 24: A Defensible Group Response
 
@@ -336,7 +337,7 @@ Source: [Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lec
 - Does the corporate loss translate into a specific human burden?
 - What observation or argument would make you revise the conclusion?
 
-Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined. Ask whether another variable would distinguish the competing mechanisms or only describe the same history more closely. Name the evidence that would change the inference and the cost of waiting for it. Nike’s direct-channel comparison supplies an optional example of a decision that changes those conditions; identify the evidence needed to distinguish additional demand from channel substitution. Give a counterexample in which the requirement prevents a serious mistake without imposing the claimed additional burden. Check whether the definition prejudges every method as harmful. A critique of the Nike endorsement must also explain why the later reversal alone leaves Zodiac’s causal contribution unidentified.
+Give the competing argument its strongest plausible form. Explain why it would change the recommendation, and identify the premise that must be examined. Ask whether another variable would distinguish the competing mechanisms or only describe the same history more closely. Name the evidence that would change the inference and the cost of waiting for it. Nike’s direct-channel comparison supplies an optional example of a decision that changes those conditions; identify the evidence needed to distinguish additional demand from channel substitution. Give a counterexample in which the requirement prevents a serious mistake without imposing the claimed additional burden. Check whether the definition prejudges every method as harmful. A critique of the Nike endorsement must also explain why the later reversal alone leaves Zodiac’s causal contribution unidentified. For the journal cases, distinguish a Pareto frontier over expected metrics from a Pareto improvement for persons. Explain whose interests enter the objectives. Apply the Mohist test of analogy and the distinction between some beneficiaries and every affected person. Identify an objection to the proposed safeguard as well as to the original practice.
 
 Source: [Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32.
 
