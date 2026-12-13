@@ -1,0 +1,25 @@
+\begin{tikzpicture}[x=1cm,y=1cm,
+ auditwide/.style={draw=IlliniBlue,rounded corners=2pt,align=center,text=IlliniBlue,text width=10.5cm,minimum height=.85cm,inner sep=5pt,font=\sffamily\fontsize{9.5}{11.5}\selectfont},
+ audithalf/.style={draw=IlliniBlue,rounded corners=2pt,align=center,text=IlliniBlue,text width=4.65cm,minimum height=1.15cm,inner sep=5pt,font=\sffamily\fontsize{9.5}{11.5}\selectfont},
+ auditflow/.style={-{Latex[length=2mm]},thick,IlliniBlue},
+ auditreturn/.style={-{Latex[length=2mm]},thick,dashed,IlliniOrange}]
+\node[auditwide] (decision) at (0,0) {\textbf{1. Define the Decision}\\Actor, Proposed Use, Affected People, and Information};
+\node[audithalf] (evidence) at (-2.95,-1.6) {\textbf{\mbox{2. Verify the Evidence}}\\\mbox{Source, Design, and Findings}\\\mbox{Preserve Qualifications}};
+\node[audithalf] (principle) at (2.95,-1.6) {\textbf{\mbox{3. Specify P and Q}}\\\mbox{Rule and Feasible Alternative}\\\mbox{Permissions, Limits, and Costs}};
+\node[auditwide] (reasons) at (0,-3.25) {\textbf{4. Compare Each Person's Reasons}\\Burdens Under P and Q; Agency, Access, and Contestation};
+\node[audithalf] (objection) at (-2.95,-4.85) {\textbf{\mbox{5. Challenge the Objection}}\\\mbox{Evidence and Assumptions}\\\mbox{Find a Counterexample}};
+\node[audithalf,draw=IlliniOrange,thick] (defense) at (2.95,-4.85) {\textbf{\mbox{6. Strongest Defense}}\\\mbox{Benefits and Safeguards}\\\mbox{Burdens of the Alternative}};
+\node[auditwide,very thick] (judgment) at (0,-6.6) {\textbf{7. Record a Provisional Judgment}\\\mbox{Objection, Defense, or Unresolved Comparison}\\\mbox{State What Would Change the Judgment}};
+\draw[auditflow] (decision.south) -- (0,-.7) -| (evidence.north);
+\draw[auditflow] (decision.south) -- (0,-.7) -| (principle.north);
+\draw[auditflow] (evidence.south) -- ([xshift=-2.95cm]reasons.north);
+\draw[auditflow] (principle.south) -- ([xshift=2.95cm]reasons.north);
+\draw[auditflow] ([xshift=-2.95cm]reasons.south) -- (objection.north);
+\draw[auditflow] ([xshift=2.95cm]reasons.south) -- (defense.north);
+\draw[auditflow] (objection.south) -- ([xshift=-2.95cm]judgment.north);
+\draw[auditflow] (defense.south) -- ([xshift=2.95cm]judgment.north);
+\draw[auditreturn] (judgment.west) -- (-6.3,-6.6) -- (-6.3,-1.6) -- (evidence.west);
+\node[rotate=90,font=\sffamily\scriptsize,text=IlliniBlue,inner sep=3pt] at (-6.65,-4.05) {Resolve Factual Gaps};
+\draw[auditreturn] (judgment.east) -- (6.3,-6.6) -- (6.3,-1.6) -- (principle.east);
+\node[rotate=90,font=\sffamily\scriptsize,text=IlliniBlue,inner sep=3pt] at (6.65,-4.05) {Revise the Rule or Alternative};
+\end{tikzpicture}

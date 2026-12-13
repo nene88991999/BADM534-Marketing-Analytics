@@ -368,3 +368,7 @@ The [critical guide](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_
 ## Mohist Reasoning and Marketing Science
 
 M9 §§9.93–9.94 integrate standards, analogy, constrained choice, and objections to principles of use. Session 2 introduces the distinctions; Session 14 uses selected journal cases within the existing activity. The cases also support M4 consumer choice, M5 social advertising, M6 experimental interpretation, and M7 objective selection. Original sources remain local and are not part of the public LLM context.
+
+## Scanlonian Audit and Independent LLM Assessment
+
+M9 §9.94 connects a [50-paper audit](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md) to marketing decisions, personal reasons, and feasible alternatives. The [student guide](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md) supplies source checks, reusable prompts, an evidence ledger, a separate defense, and a report template. The [shared TikZ workflow](figures/M09_scanlonian_audit.md) appears in the notes and Session 14 slide 22. Each case identifies its public version and selected reading scope. Positive contributions and unresolved applications receive explicit treatment.

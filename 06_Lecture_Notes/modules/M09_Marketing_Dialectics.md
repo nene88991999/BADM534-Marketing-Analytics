@@ -3916,7 +3916,7 @@ The [extended source guide](../../01_Resources/59_Mohist_Dialectics/MARKETING_DI
 
 ## 9.94 Commercial Effectiveness and Principles of Use
 
-\noindent A valid estimate can establish that a practice changes behavior while leaving unresolved whether the practice is permissible. The [twelve-paper review](../../01_Resources/60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md) applies this distinction to advertising and personalization in *Marketing Science*, using final issue years 2020–2025. Each case specifies the evidence, a principle of use, an individual objection, a serious reply, and an alternative. Its cases concern contested applications and interpretations; inclusion supplies no allegation of author misconduct.
+\noindent A valid estimate can establish that a practice changes behavior while leaving unresolved whether the practice is permissible. The [50-paper Scanlonian Audit](../../01_Resources/60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md) applies this distinction to pricing, privacy, platforms, consumer protection, and research interpretation in *Marketing Science*, using final issue years 2020–2025. Each case specifies the evidence, a principle of use, an individual objection, a serious reply, and an alternative. Its cases concern contested applications and interpretations; inclusion supplies no allegation of author misconduct.
 
 ### 9.94.1 Concealment and the Ability to Object
 
@@ -3937,3 +3937,13 @@ A Pareto frontier over expected metrics also differs from a Pareto improvement f
 The Pandora study reports a modeled welfare loss under its proposed ad-load personalization. The reviewed July 2024 manuscript states that the algorithm had not been adopted and evaluates its performance using experimental variation (Goli et al., 2025, [manuscript](https://davidreiley.com/papers/PersonalizedVersioning.pdf), p. 35 n. 25). Criticism can therefore concern the proposed allocation of attention burdens while crediting the study for making those costs visible. An allegation of actual deployment would exceed this source.
 
 For each case, compare the reasons for the proposed principle with the reasons for a feasible alternative. State which evidence would change the judgment and who can revise or halt the practice. The resulting recommendation concerns both what the intervention achieves and what people have reason to accept.
+
+### 9.94.4 Conducting a Scanlonian Audit
+
+\noindent A marketing rule assigns authority over information, prices, attention, or access. Assessing that rule requires a verified account of the decision and the evidence offered for it. State a principle that a serious defender could endorse and a feasible alternative with its implementation costs. Compare the reasons each affected person has against the two rules, preserving benefits that constrain the criticism. A favorable estimate and a plausible objection both require this comparison before they support a conclusion.
+
+![The Scanlonian Audit connects the decision, verified evidence, competing principles, personal reasons, objection, defense, and provisional judgment. Dashed return paths lead to renewed factual investigation and revision of the rule or alternative.](../figures/M09_scanlonian_audit.png)
+
+The solid paths require both an objection and its strongest defense before a provisional judgment. The dashed paths return unresolved factual premises to evidence collection and successful challenges to revision of the principles. A conclusion can defend the proposed rule, support an objection, or remain unresolved. Its revision condition identifies the evidence or institutional change that would alter the judgment.
+
+An LLM can organize an evidence ledger, suggest a counterexample, and reconstruct a defense. Its simulated response supplies no testimony from affected people, and agreement across models supplies no independent verification. A study of intertemporal choices finds material differences between LLM responses and human benchmarks, with sensitivity to model, language, and prompting (Goli and Singh, 2024, [public manuscript](https://arxiv.org/pdf/2305.02531), discussion). Read and verify the passages supporting consequential claims, distinguish hypotheses from observed burdens, and supply the final judgment personally. The [student workflow](../../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md) and [report template](../../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_TEMPLATE.md) provide prompts, a source record, and a disagreement log.

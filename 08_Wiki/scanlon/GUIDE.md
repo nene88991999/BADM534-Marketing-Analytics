@@ -73,3 +73,7 @@ A matching quotation establishes textual correspondence. Assess whether its cont
 - Scanlon, T. M. (1998). *What We Owe to Each Other*, chapter 5, §§1–3, especially pp. 191–196. [Chapter excerpt](https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf).
 - Scanlon, T. M. (2009). *Being Realistic About Reasons*, Lecture 2, pp. 12–14. [Lecture text](https://media.philosophy.ox.ac.uk/assets/pdf_file/0008/25856/Lecture_2.pdf).
 - [Marketing Dialectics](https://github.com/nene88991999/BADM534-Marketing-Analytics/blob/main/06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.31 on reasons and reasonable rejection, §9.69 on the strongest reply, and §9.86 on identification and inquiry.
+
+## Fifty-Paper Scanlonian Audit
+
+The [Scanlonian Audit](../../01_Resources/60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md) provides 50 source-grounded cases. The [student LLM workflow](../../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md) includes reusable prompts, source verification, a separate defense, a report template, and instructions for assessing the full collection. Its [TikZ diagram](../../06_Lecture_Notes/figures/M09_scanlonian_audit.md) maps the procedure. Students can use these resources alongside the app without establishing any new assessment-specific AI permission.

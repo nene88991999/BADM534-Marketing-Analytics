@@ -173,4 +173,8 @@ The [reading guide](01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLL
 
 ## Mohist Reasoning and Marketing Science
 
-M9 §§9.93–9.94 develop constrained choice, analogy, individual objections, and principles of use. Session 2 introduces the Mohist distinctions; Session 14 applies them to the [twelve journal cases](01_Resources/60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md). The [source collection](01_Resources/59_Mohist_Dialectics/README.md) preserves the full-book access gap and the public supplement’s scope. These resources add no assessment requirements.
+M9 §§9.93–9.94 develop constrained choice, analogy, individual objections, and principles of use. Session 2 introduces the Mohist distinctions; Session 14 applies them to the [50-paper Scanlonian Audit](01_Resources/60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md). The [source collection](01_Resources/59_Mohist_Dialectics/README.md) preserves the full-book access gap and the public supplement’s scope. These resources add no assessment requirements.
+
+## Scanlonian Audit and Student Workflow
+
+The [50-paper Scanlonian Audit](01_Resources/60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md) records source evidence, personal objections, strongest defenses, and revision conditions. The [student LLM instructions](01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md) and [report template](01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_TEMPLATE.md) support independent assessments. The [editable TikZ workflow](06_Lecture_Notes/figures/M09_scanlonian_audit.md) maps the process. These resources add no graded requirements or assessment-specific AI permissions.

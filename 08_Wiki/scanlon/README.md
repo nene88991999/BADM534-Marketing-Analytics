@@ -59,3 +59,7 @@ Open `http://127.0.0.1:8765/scanlon/`. There is no package installation or build
 | `vendor/pdfjs/` | Licensed PDF reader and provenance |
 
 The existing electricity lesson remains a separate local pilot. The full course wiki has not been built.
+
+## Fifty-Paper Scanlonian Audit
+
+The [Scanlonian Audit](../../01_Resources/60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md) provides 50 source-grounded cases. The [student LLM workflow](../../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md) includes reusable prompts, source verification, a separate defense, a report template, and instructions for assessing the full collection. Its [TikZ diagram](../../06_Lecture_Notes/figures/M09_scanlonian_audit.md) maps the procedure. Students can use these resources alongside the app without establishing any new assessment-specific AI permission.

@@ -93,3 +93,7 @@ Use the [Scanlonian Scrutiny app](https://nene88991999.github.io/BADM534-Marketi
 ## Critique the Authority of a Method
 
 Use M9 §9.90, the [Mixtape source review](01_Resources/55_Identification_and_Consumer_Protection/MIXTAPE_REVIEW.md), and the [argument exercise](07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md). Ask whether the method's technical merits justify the particular authority claimed over research priorities, interpretation, explanation, or action. Preserve the passage's scope and strongest defense; distinguish its actual claim from an extension being criticized. Test the course argument as critically as the source. Betti's critique of fact entities supplies no theorem against causal inference, and a hypothetical mechanism supplies no finding about a textbook's societal effects. Identify what evidence or argument would require revision.
+
+## Scanlonian Audit and Student Workflow
+
+The [50-paper Scanlonian Audit](01_Resources/60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md) records source evidence, personal objections, strongest defenses, and revision conditions. The [student LLM instructions](01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md) and [report template](01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_TEMPLATE.md) support independent assessments. The [editable TikZ workflow](06_Lecture_Notes/figures/M09_scanlonian_audit.md) maps the process. These resources add no graded requirements or assessment-specific AI permissions.

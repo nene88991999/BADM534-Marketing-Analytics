@@ -130,4 +130,6 @@ Sessions 3, 9, and 14 connect price records, experimental alternatives, and cust
 
 ## Mohist Reasoning and Journal Cases
 
-Session 2 introduces constrained choice and relevant similarity through M9 §9.93. Session 14 supports the [twelve-paper review](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md) within the existing midpoint activity. Source records distinguish public manuscripts and journal versions.
+Session 2 introduces constrained choice and relevant similarity through M9 §9.93. Session 14 supports the [50-paper Scanlonian Audit](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md) within the existing midpoint activity. Source records distinguish public manuscripts and journal versions.
+
+Session 14 slide 22 uses the shared editable TikZ audit workflow. The student LLM guide and report template support optional preparation and independent follow-up. The five-phase midpoint activity retains its timing.

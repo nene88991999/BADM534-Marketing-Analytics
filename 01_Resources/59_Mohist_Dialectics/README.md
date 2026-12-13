@@ -5,7 +5,7 @@ The pictured book is *The Essential Mòzǐ: Ethical, Political, and Dialectical 
 - [Marketing Dialectics](MARKETING_DIALECTICS.md): standards, analogy, quantification, constrained choice, intentions, consequences, authority, and realism.
 - [Discussion](DISCUSSION.md): an optional ranking-policy exercise with objections, replies, and revision.
 - [Annotated Readings](READINGS.md) and [catalog](catalog.json): source-specific access, inspection, version, and rights records.
-- [Twelve Journal Cases](../60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md): applications to advertising and personalization.
+- [Scanlonian Audit: 50 Journal Papers](../60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md): applications to advertising and personalization.
 
 ## Local Collection and Public Release
 

@@ -4117,7 +4117,7 @@
     {
       "id": "MSC01",
       "category": "60_Marketing_Science_Scanlon_2020_2025",
-      "title": "Marketing Science and Scanlonian Ethics, 2020–2025",
+      "title": "Scanlonian Audit: 50 Marketing Science Papers, 2020–2025",
       "url": "https://pubsonline.informs.org/journal/mksc",
       "owner": "Original course analysis with attributed journal sources",
       "priority": "Optional",
@@ -4129,16 +4129,19 @@
         "M7",
         "M9"
       ],
-      "focus": "Twelve contested practices and interpretations in advertising, targeting, and personalization.",
-      "teaching_use": "State the evidence, general principle, individual objection, strongest reply, and alternative.",
+      "focus": "Fifty source-grounded assessments of marketing practices and interpretations, with competing principles, individual reasons, defenses, and revision conditions.",
+      "teaching_use": "Use the student LLM workflow and report template to verify source evidence, compare principles and personal reasons, test the strongest defense, and record a conditional judgment. Editable TikZ maps the process.",
       "cautions": "Six issue years; incomplete full-text collection; selected-passage review. Inclusion is not a misconduct finding or ethical ranking.",
       "rights": "Original course material and links; source copies excluded from Git.",
       "access": "Public sources with documented access gaps.",
       "reviewed_on": "2026-12-07",
       "local_files": [
         "60_Marketing_Science_Scanlon_2020_2025/README.md",
-        "60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md",
-        "60_Marketing_Science_Scanlon_2020_2025/READING_RECORD.md"
+        "60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md",
+        "60_Marketing_Science_Scanlon_2020_2025/READING_RECORD.md",
+        "60_Marketing_Science_Scanlon_2020_2025/AUDIT_INDEX.json",
+        "60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md",
+        "60_Marketing_Science_Scanlon_2020_2025/AUDIT_TEMPLATE.md"
       ]
     }
   ],

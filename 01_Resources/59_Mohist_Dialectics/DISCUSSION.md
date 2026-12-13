@@ -24,4 +24,4 @@ Use the *Greater Selection* to explain why accepting the available offer may be 
 
 Propose a revised ranking rule with a specific control, such as user-selected ordering, accessible price filters, a limit on undisclosed margin weighting, or a review procedure that can change the objective. Explain its costs and which objection remains unresolved. Identify evidence that would change the recommendation and who has authority to act on it.
 
-For a published comparison, use case 9 in the [twelve-paper review](../60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md). Preserve its favorable modeled consumer-welfare finding. Explain what that finding changes in the hypothetical argument and which questions still require reasons.
+For a published comparison, use MS288 in the [50-paper Scanlonian Audit](../60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md). Preserve its favorable modeled consumer-welfare finding. Explain what that finding changes in the hypothetical argument and which questions still require reasons.

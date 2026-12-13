@@ -41,7 +41,7 @@ Marketing Dialectics begins in Session 1 on January 20 and receives substantial 
 | 11 | 2027-04-07 | M7 | [Prediction, Validation, and Marketing Actions](S11_Prediction_Validation_and_Marketing_Actions.md) | [A Forecast Threshold and the People It Misses](activities/S11.md) |
 | 12 | 2027-04-14 | M7 | [Recommendation Systems and Customer Goals](S12_Recommendation_Systems_and_Customer_Goals.md) | [A Virtual Customer Whose Goal Can Be Erased](activities/S12.md) |
 | 13 | 2027-04-21 | M8 | [Adaptive Recommendations and Marketing Budgets](S13_Adaptive_Recommendations_and_Marketing_Budgets.md) | [A Budget with Competing Claims](activities/S13.md) |
-| 14 | 2027-04-28 | M8, M9 | [Generative AI, Consumer Choice, and Regulation](S14_Generative_AI_Consumer_Choice_and_Regulation.md) | [A Scanlonian Assessment of an Article](activities/S14.md) |
+| 14 | 2027-04-28 | M8, M9 | [Generative AI, Consumer Choice, and Regulation](S14_Generative_AI_Consumer_Choice_and_Regulation.md) | [The Scanlonian Audit](activities/S14.md) |
 | 15 | 2027-05-05 | M1-M8 | [Integrated Decisions and Final Presentations](S15_Integrated_Decisions_and_Final_Presentations.md) | [A Decision Defended Before Its Stakeholders](activities/S15.md) |
 
 ## Decisions and Comparisons
@@ -230,4 +230,6 @@ Session 3 uses slide 34 to distinguish comparable offers from selected transacti
 
 ## Mohist Reasoning and Journal Cases
 
-Session 2 uses slide 8 for constrained choice and develops analogy in the notes to slide 10. Session 14 adds the twelve-paper review as an option within its existing 25-minute activity on slides 22–26. Students preserve favorable findings, theoretical conditions, and proposed-policy status. The 45-slide decks and 170-minute meetings are unchanged.
+Session 2 uses slide 8 for constrained choice and develops analogy in the notes to slide 10. Session 14 adds the 50-paper Scanlonian Audit as an option within its existing 25-minute activity on slides 22–26. Students preserve favorable findings, theoretical conditions, and proposed-policy status. The 45-slide decks and 170-minute meetings are unchanged.
+
+Session 14 slide 22 uses the shared editable TikZ audit workflow. The student LLM guide and report template support optional preparation and independent follow-up. The five-phase midpoint activity retains its timing.

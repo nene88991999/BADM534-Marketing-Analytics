@@ -21362,7 +21362,7 @@
    "section": "Marketing Dialectics",
    "subtopic": "Principles and empirical evidence",
    "priority": "optional",
-   "title": "Marketing Science and Scanlonian Ethics, 2020–2025",
+   "title": "Scanlonian Audit: 50 Marketing Science Papers, 2020–2025",
    "authors": "Original course analysis with attributed journal sources",
    "year": 2026,
    "type": "course-guide",
@@ -21377,13 +21377,16 @@
     "M9"
    ],
    "ai_angle": true,
-   "summary": "Twelve contested practices and interpretations in advertising, targeting, and personalization.",
-   "wiki_use": "State the evidence, general principle, individual objection, strongest reply, and alternative.",
+   "summary": "Fifty source-grounded assessments of marketing practices and interpretations, with competing principles, individual reasons, defenses, and revision conditions.",
+   "wiki_use": "Use the student LLM workflow and report template to verify source evidence, compare principles and personal reasons, test the strongest defense, and record a conditional judgment. Editable TikZ maps the process.",
    "notes": "Six issue years; incomplete full-text collection; selected-passage review. Inclusion is not a misconduct finding or ethical ranking.",
    "local_files": [
     "60_Marketing_Science_Scanlon_2020_2025/README.md",
-    "60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md",
-    "60_Marketing_Science_Scanlon_2020_2025/READING_RECORD.md"
+    "60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md",
+    "60_Marketing_Science_Scanlon_2020_2025/READING_RECORD.md",
+    "60_Marketing_Science_Scanlon_2020_2025/AUDIT_INDEX.json",
+    "60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md",
+    "60_Marketing_Science_Scanlon_2020_2025/AUDIT_TEMPLATE.md"
    ]
   }
  ]

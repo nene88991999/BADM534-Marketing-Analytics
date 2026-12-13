@@ -1,4 +1,4 @@
-# Review Protocol for Marketing Science, 2020–2025
+# Scanlonian Audit Protocol for Marketing Science, 2020–2025
 
 ## Coverage and Access
 
@@ -8,7 +8,7 @@ Download public publisher, author, and institutional repository copies. Retain t
 
 ## Selection and Ethical Assessment
 
-The requested “Dirty Dozen” is a set of twelve papers for critical examination under contractualism. Selection concerns a paper's objective, proposed practice, interpretation, or conditions for application. It does not establish misconduct, malicious intent, a legal violation, or empirical invalidity. A paper that exposes a harmful practice is not thereby endorsing it.
+The Scanlonian Audit contains 50 distinct papers for examination under contractualism. Its conclusions can support an objection, a defense, a protective contribution, or an unresolved application. Selection concerns a paper's objective, proposed practice, interpretation, or conditions for application. It does not establish misconduct, malicious intent, a legal violation, or empirical invalidity. A paper that exposes a harmful practice is not thereby endorsing it.
 
 For each candidate, record the following:
 
@@ -22,8 +22,12 @@ For each candidate, record the following:
 
 Survey disapproval is evidence about attitudes. Purchasing or accepting a service is behavior under available options. Neither establishes reasonable rejection or moral permission. Profits, aggregate surplus, prediction, and identified causal effects require further premises before they justify a principle. Contractualism supplies no automatic numerical threshold or universal veto over all risk.
 
-Screen the complete title inventory and available abstracts, then inspect full-text passages for the final selections. Include counterexamples and exclusions to show why topic relevance alone is insufficient. Do not present the twelve as an estimated prevalence, a ranking of unethical authors, or an exhaustive list of problematic research. State the narrower evidentiary scope when a full text is unavailable.
+Screen the complete title inventory and available abstracts, then inspect full-text passages for the final selections. Include counterexamples and exclusions to show why topic relevance alone is insufficient. Do not present the collection as an estimated prevalence, a ranking of unethical authors, or an exhaustive list of problematic research. State the narrower evidentiary scope when a full text is unavailable.
 
 ## Course Application
 
 Use the cases to practice objections and replies in Marketing Dialectics. Students should be able to reconstruct a paper's strongest argument before criticizing its normative implications. The comparison with Mohist reasoning asks whose benefit counts, which standards govern an inference, whether an analogy holds, and how institutions handle dissent. The traditions retain their distinct approaches to consequences, individual reasons, and authority.
+
+## Student Reproduction
+
+Follow the [LLM instructions](AUDIT_WITH_LLM.md) with the [report template](AUDIT_TEMPLATE.md). Establish source access, verify an evidence ledger, state competing principles, compare individual reasons, conduct a separate defense, and record a revision condition. Model agreement is not independent evidence. Keep source findings, proposed uses, and ethical judgments separately attributable. The [TikZ workflow](../../06_Lecture_Notes/figures/M09_scanlonian_audit.md) records these dependencies and the return paths for missing evidence and revised principles.

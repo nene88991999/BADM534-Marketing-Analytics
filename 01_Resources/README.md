@@ -241,4 +241,8 @@ The [pricing review](50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRIC
 
 ## Mohist Dialectics and Marketing Science
 
-The [Mohist collection](59_Mohist_Dialectics/README.md) contains a public dialectics supplement and related literature, with a course synthesis and optional discussion. The [Marketing Science collection](60_Marketing_Science_Scanlon_2020_2025/README.md) supplies a 2020–2025 inventory, access records, and twelve cases for Scanlonian assessment. Download and reading statuses are separate.
+The [Mohist collection](59_Mohist_Dialectics/README.md) contains a public dialectics supplement and related literature, with a course synthesis and optional discussion. The [Marketing Science collection](60_Marketing_Science_Scanlon_2020_2025/README.md) supplies a 2020–2025 inventory, access records, and 50 cases in the Scanlonian Audit. Download and reading statuses are separate.
+
+## Scanlonian Audit and Student Workflow
+
+The [50-paper Scanlonian Audit](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md) records source evidence, personal objections, strongest defenses, and revision conditions. The [student LLM instructions](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md) and [report template](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_TEMPLATE.md) support independent assessments. The [editable TikZ workflow](../06_Lecture_Notes/figures/M09_scanlonian_audit.md) maps the process. These resources add no graded requirements or assessment-specific AI permissions.

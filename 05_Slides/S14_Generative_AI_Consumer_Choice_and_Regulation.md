@@ -36,9 +36,11 @@ Session 14. M8, M9. 170 minutes.
 - [Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)
 - [Intelligence, System Control, and Justified Objectives](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md)
 - [Regret and Collective Exit](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md)
-- [Twelve Journal Cases for Scanlonian Assessment](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md)
+- [Scanlonian Audit: 50 Journal Papers](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md)
+- [Student LLM Audit Instructions](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md)
+- [Audit Report Template](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_TEMPLATE.md)
 
-[Midpoint activity: A Scanlonian Assessment of an Article](activities/S14.md)
+[Midpoint activity: The Scanlonian Audit](activities/S14.md)
 
 ## Meeting Rhythm
 
@@ -47,7 +49,7 @@ Session 14. M8, M9. 170 minutes.
 | 0–20 | 1–7 | Advanced application: subscription growth and AI workflow quality |
 | 20–55 | 8–16 | Mechanism and evidence |
 | 55–75 | 17–21 | Interpretation and competing explanations |
-| 75–100 | 22–26 | A Scanlonian Assessment of an Article |
+| 75–100 | 22–26 | The Scanlonian Audit |
 | 100–110 | 27–27 | Break |
 | 110–140 | 28–36 | Application and substantive consequences |
 | 140–170 | 37–45 | Justification, challenge, and decision |
@@ -301,15 +303,17 @@ Moral agency, moral patiency, and legal personality answer distinct questions (H
 
 Source: ../01_Resources/45_Data_Truth_and_Norms/06_Corporate_Standing/README.md ; ../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md
 
-## Slide 22: A Scanlonian Assessment of an Article
+## Slide 22: The Scanlonian Audit
 
-- Choose a journal case, AI decision-rights claim, or causal-method claim and its proposed use.
-- Which proposed principle could an affected person reasonably reject?
-- Discuss in a small group and give one reason for your initial judgment.
+Choose one paper and compare its proposed rule with a feasible alternative.
 
-For the causal-method option, use the Causal Methods and Intellectual Authority worksheet. Select one source passage, reconstruct its strongest defense, and examine whether a method’s technical merits justify authority over research priorities, interpretation, or investigation. Assess a rule requiring a preferred causal design before investigating a documented burden. This rule is a course application, not a quoted Mixtape policy. Compare personal reasons for rejecting it with the burdens of a feasible inquiry or safeguard. Students may defend or criticize the source and reject the course argument. The five phases remain 3, 5, 7, 6, and 4 minutes; this opening phase is three minutes. For the AI decision-rights option, use the retention-campaign worksheet. Compare manual approval, bounded automation, and broad delegation under the stipulated active-account objective. Allocate permissions to individual actions, compare affected persons’ reasons, and specify who can intervene before execution. The alternative occupies the same 25 minutes. The twelve Marketing Science cases provide an additional option. Choose notifications (case 6), personalized rankings (case 9), or ad load (case 11). Preserve each source qualification: theoretical notification comparisons depend on the benchmark; rankings show favorable modeled consumer welfare; the reviewed Pandora manuscript reports welfare losses and nondeployment. Inclusion in the case collection is not an allegation of misconduct. Choose one case within the existing 25 minutes.
+**Figure description:** The decision leads to verified evidence and competing principles, then personal reasons, objection and defense, and a provisional judgment. Dashed paths return factual gaps to evidence and challenges to revision of the principles.
 
-Source: [Midpoint activity](activities/S14.md). [Campaign worksheet](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md). [Causal-authority worksheet](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md). M9 §§9.20 and 9.30–9.32. [Journal cases](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/DIRTY_DOZEN.md).
+[Editable TikZ](../06_Lecture_Notes/figures/M09_scanlonian_audit.tex)
+
+For the causal-method option, use the Causal Methods and Intellectual Authority worksheet. Select one source passage, reconstruct its strongest defense, and examine whether a method’s technical merits justify authority over research priorities, interpretation, or investigation. Assess a rule requiring a preferred causal design before investigating a documented burden. This rule is a course application, not a quoted Mixtape policy. Compare personal reasons for rejecting it with the burdens of a feasible inquiry or safeguard. Students may defend or criticize the source and reject the course argument. The five phases remain 3, 5, 7, 6, and 4 minutes; this opening phase is three minutes. For the AI decision-rights option, use the retention-campaign worksheet. Compare manual approval, bounded automation, and broad delegation under the stipulated active-account objective. Allocate permissions to individual actions, compare affected persons’ reasons, and specify who can intervene before execution. The alternative occupies the same 25 minutes. The Scanlonian Audit provides 50 journal-paper options. Choose notifications (MS137), personalized rankings (MS288), or ad load (MS388). Preserve each source qualification: theoretical notification comparisons depend on the benchmark; rankings show favorable modeled consumer welfare; the reviewed Pandora manuscript reports welfare losses and nondeployment. Inclusion in the case collection is not an allegation of misconduct. Choose one case within the existing 25 minutes. Source versions and provisional conclusions appear in each case. Use the student LLM guide for an extended independent assessment. For this three-minute opening, select one verified claim and state the rule being assessed. The diagram requires both the objection and the strongest defense; an unresolved judgment is appropriate when a pivotal premise is unknown.
+
+Source: [Midpoint activity](activities/S14.md). [Campaign worksheet](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md). [Causal-authority worksheet](../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md). M9 §§9.20 and 9.30–9.32. [Journal cases](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md). [Student LLM instructions](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md).
 
 ## Slide 23: Evidence for the Comparison
 

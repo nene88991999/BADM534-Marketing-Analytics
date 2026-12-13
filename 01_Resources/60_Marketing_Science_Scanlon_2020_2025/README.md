@@ -1,8 +1,11 @@
-# Marketing Science and Scanlonian Ethics, 2020–2025
+# Scanlonian Audit: 50 Marketing Science Papers, 2020–2025
 
 ## Teaching Materials
 
-- [Twelve Cases](DIRTY_DOZEN.md): the requested “Dirty Dozen,” with evidence, individual objections, strongest replies, and feasible alternatives.
+- [Scanlonian Audit](SCANLONIAN_AUDIT.md): 50 paper assessments with source evidence, competing principles, individual reasons, defenses, and revision conditions.
+- [Student LLM Instructions](AUDIT_WITH_LLM.md) and [Report Template](AUDIT_TEMPLATE.md): a provider-neutral workflow, reusable prompts, evidence ledger, separate defense, and human verification.
+- [Machine-Readable Case Index](AUDIT_INDEX.json): stable IDs, source versions, and provisional conclusions.
+- [TikZ Workflow](../../06_Lecture_Notes/figures/M09_scanlonian_audit.md): editable source, PDF, and text explanation.
 - [Reading Record](READING_RECORD.md): passages, versions, and access for each selected paper.
 - [Review Protocol](REVIEW_PROTOCOL.md): coverage and the reasonable-rejection assessment.
 - [Complete Metadata Inventory](INVENTORY.md) and [JSON](inventory.json): publication records and individual retrieval outcomes.
@@ -12,9 +15,9 @@
 
 The inventory covers final issue years 2020–2025, volumes 39–44 and 36 volume–issue pairs. This is six calendar years. Crossref supplied 458 records: 350 research articles, one database report, three practice-prize reports, 24 editorials/comments/corrections, one memorial, and 79 notices. DOI years and online-first dates can differ from issue years. OpenAlex supplied supplementary public access locations. An attempted DBLP cross-check returned access challenges, so independent completeness has not been established.
 
-Public copies for **73 distinct papers are saved as PDFs**, and one additional paper is saved as author-hosted web text. The PDF directory contains 74 files because two versions of the retargeting paper are retained. Public full text for two further selected papers was inspected through the web index but could not be downloaded as a complete local file. The complete journal corpus has **not** been downloaded. Recorded access locations and targeted author searches were attempted; additional public copies may exist. Every unresolved record remains in the inventory.
+Public copies for **73 distinct papers are saved as PDFs**, and one additional paper is saved as author-hosted web text. The PDF directory contains 75 files because multiple versions of the retargeting and privacy-preference papers are retained. Public full text for two further selected papers was inspected through the web index but could not be downloaded as a complete local file. The complete journal corpus has **not** been downloaded. Recorded access locations and targeted author searches were attempted; additional public copies may exist. Every unresolved record remains in the inventory.
 
-The twelve cases draw on selected passages from nine downloaded PDF papers, one downloaded author web text, and two public texts viewed online. The full corpus has not been substantively read. File identity checks and title screening do not establish a paper's methods, findings, or ethical implications. Case selection is purposive and affected by public access. It provides neither a ranking of unethical authors nor an estimate of the prevalence of objectionable research.
+The 50 cases draw on selected passages from 47 downloaded PDF papers, one downloaded author web text, and two public texts viewed online. The public versions include dated working papers and a conference version; equivalence to final journal text is not assumed. The full corpus has not been substantively read. File identity checks and title screening do not establish a paper's methods, findings, or ethical implications. Case selection is purposive and affected by public access. It provides neither a ranking of unethical authors nor an estimate of the prevalence of objectionable research.
 
 ## Provenance and Verification
 
@@ -35,7 +38,7 @@ python3 01_Resources/60_Marketing_Science_Scanlon_2020_2025/verify_downloads.py
 
 Review and reconcile any changed access counts and version records before revising this README. Downloading a new version does not extend the prior reading scope to that version.
 
-The December 7, 2026 release passed source-hash, PDF-identity, unique-DOI, catalog-ID, and local-link checks. The affected slide decks and lecture notes compiled, and the changed pages and contents entries were visually inspected. The combined slide file retains 675 slides; each meeting retains 45 slides and 170 minutes. The portable course context was regenerated from the released teaching sources.
+The [verification record](VERIFICATION.md) identifies the checks completed for this release. Source verification, compilation, visual inspection, and empirical replication are distinct activities.
 
 ## Course Placement
 

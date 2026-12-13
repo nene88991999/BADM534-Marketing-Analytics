@@ -265,7 +265,7 @@
       "openalex_id": "https://openalex.org/W2899302442",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract, PDF p. 3; conclusion, PDF pp. 42–43. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://madoc.bib.uni-mannheim.de/51167/1/dp18059.pdf",
@@ -274,11 +274,11 @@
           "status": "received"
         }
       ],
-      "local_path": "readings/HunoldKeslerLaitenberger_MarketingScience2020_MS006.pdf",
+      "local_path": "readings/HunoldKeslerLaitenberger_WorkingPaper2018_MS006.pdf",
       "download_url": "https://madoc.bib.uni-mannheim.de/51167/1/dp18059.pdf",
       "bytes": 721599,
       "sha256": "1675b789453b590ca78c7465dfc43ab69af3ef880a20bfedf8ef43f2df830871",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "ZEW Discussion Paper 18-059 (2018); earlier public manuscript, final-version equivalence unverified.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -290,13 +290,15 @@
       "metadata_summary_available": true,
       "public_copies": [
         {
-          "local_path": "readings/HunoldKeslerLaitenberger_MarketingScience2020_MS006.pdf",
+          "local_path": "readings/HunoldKeslerLaitenberger_WorkingPaper2018_MS006.pdf",
           "download_url": "https://madoc.bib.uni-mannheim.de/51167/1/dp18059.pdf",
           "bytes": 721599,
           "sha256": "1675b789453b590ca78c7465dfc43ab69af3ef880a20bfedf8ef43f2df830871"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Filename records the inspected working-paper version year; journal issue year remains in the publication record.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS006.md"
     },
     {
       "id": "MS007",
@@ -495,7 +497,7 @@
       "openalex_id": "https://openalex.org/W3000546774",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract, PDF p. 1; managerial and consumer-protection discussion, PDF pp. 19–20. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://dau.url.edu/bitstream/20.500.14342/5088/1/Consumer%20Protection%20on%20Kickstarter.pdf",
@@ -508,7 +510,7 @@
       "download_url": "https://dau.url.edu/bitstream/handle/20.500.14342/5088/Consumer%20Protection%20on%20Kickstarter.pdf?sequence=1",
       "bytes": 1381904,
       "sha256": "63b6233b33d343bd164c9f7c1960fc81f835d5a4be0d25f1f68a305ffe0c9a0b",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "Publisher-format journal article (2020).",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -526,7 +528,9 @@
           "sha256": "63b6233b33d343bd164c9f7c1960fc81f835d5a4be0d25f1f68a305ffe0c9a0b"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS011.md"
     },
     {
       "id": "MS012",
@@ -2649,7 +2653,7 @@
       "openalex_id": "https://openalex.org/W3046925189",
       "screening_terms": [],
       "download_status": "downloaded_author_web_text",
-      "reading_scope": "Author web text: introduction, §5.4 identification, §§7–8; no full derivation or replication review.",
+      "reading_scope": "Author web text: introduction, §5.4 identification, §§7–8; no full derivation or replication review. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2020.1231",
@@ -2673,7 +2677,6 @@
       "bytes": 148356,
       "sha256": "a0eb0e83286f4cbd3d6a7e2a88a3a56cdec92639a604d19a8b4372835306f774",
       "version_status": "Author-hosted web transcription; malformed tables and broken footnote links retained in original; no independent line-by-line match to journal PDF",
-      "selected_case": 1,
       "metadata_summary_available": true,
       "public_copies": [
         {
@@ -2682,7 +2685,9 @@
           "bytes": 148356,
           "sha256": "a0eb0e83286f4cbd3d6a7e2a88a3a56cdec92639a604d19a8b4372835306f774"
         }
-      ]
+      ],
+      "selected_for_audit": true,
+      "audit_case": "cases/MS057.md"
     },
     {
       "id": "MS058",
@@ -2725,7 +2730,7 @@
         "discrimination"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract, PDF p. 3; conclusion, PDF pp. 23–24. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://www.ifo.de/DocDL/cesifo1_wp7964.pdf",
@@ -2734,11 +2739,11 @@
           "status": "received"
         }
       ],
-      "local_path": "readings/BelleflammeLamVergote_MarketingScience2020_MS058.pdf",
+      "local_path": "readings/BelleflammeLamVergote_WorkingPaper2019_MS058.pdf",
       "download_url": "https://www.ifo.de/DocDL/cesifo1_wp7964.pdf",
       "bytes": 841697,
       "sha256": "26e29613aba579bc1fa84f213867e4693efccd892308d6bef6013092ae03712d",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "CESifo Working Paper 7964, November 2019.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -2750,13 +2755,15 @@
       "metadata_summary_available": true,
       "public_copies": [
         {
-          "local_path": "readings/BelleflammeLamVergote_MarketingScience2020_MS058.pdf",
+          "local_path": "readings/BelleflammeLamVergote_WorkingPaper2019_MS058.pdf",
           "download_url": "https://www.ifo.de/DocDL/cesifo1_wp7964.pdf",
           "bytes": 841697,
           "sha256": "26e29613aba579bc1fa84f213867e4693efccd892308d6bef6013092ae03712d"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Filename records the inspected working-paper version year; journal issue year remains in the publication record.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS058.md"
     },
     {
       "id": "MS059",
@@ -3000,7 +3007,7 @@
       "openalex_id": "https://openalex.org/W2926068118",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract, PDF p. 2; general discussion, PDF pp. 36–37. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://s3.amazonaws.com/fieldexperiments-papers2/papers/00660.pdf",
@@ -3009,11 +3016,11 @@
           "status": "received"
         }
       ],
-      "local_path": "readings/GoswamiUrminsky_MarketingScience2020_MS064.pdf",
+      "local_path": "readings/GoswamiUrminsky_WorkingPaper2018_MS064.pdf",
       "download_url": "https://s3.amazonaws.com/fieldexperiments-papers2/papers/00660.pdf",
       "bytes": 2546809,
       "sha256": "27cc65cf0aa377b0c45adf930f97d7029838f39fdb532922414fbb61ee594a58",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "September 2018 working paper.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -3025,13 +3032,15 @@
       "metadata_summary_available": true,
       "public_copies": [
         {
-          "local_path": "readings/GoswamiUrminsky_MarketingScience2020_MS064.pdf",
+          "local_path": "readings/GoswamiUrminsky_WorkingPaper2018_MS064.pdf",
           "download_url": "https://s3.amazonaws.com/fieldexperiments-papers2/papers/00660.pdf",
           "bytes": 2546809,
           "sha256": "27cc65cf0aa377b0c45adf930f97d7029838f39fdb532922414fbb61ee594a58"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Filename records the inspected working-paper version year; journal issue year remains in the publication record.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS064.md"
     },
     {
       "id": "MS065",
@@ -3291,7 +3300,7 @@
         "advertising"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Advance article: introduction and selected product-effect tables; no review of all appendix specifications.",
+      "reading_scope": "Advance article: introduction and selected product-effect tables; no review of all appendix specifications. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://pubsonline.informs.org/doi/pdf/10.1287/mksc.2020.1240",
@@ -3339,7 +3348,6 @@
       "download_url": "https://ide.mit.edu/sites/default/files/publications/mksc.2020.1240.pdf",
       "bytes": 1437953,
       "sha256": "4b56030ccd67799d5a50a5cfe2ee0dd6a219788ef96d9fec8688f1235b6c0693",
-      "selected_case": 2,
       "metadata_summary_available": true,
       "file_verification": {
         "pdf_signature": true,
@@ -3349,7 +3357,9 @@
         "title_token_coverage": 1.0,
         "identity_status": "title_text_corresponds"
       },
-      "version_status": "Published Articles in Advance, October 2020; final issue 2020"
+      "version_status": "Published Articles in Advance, October 2020; final issue 2020",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS069.md"
     },
     {
       "id": "MS070",
@@ -3428,7 +3438,7 @@
         "subscription"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract, PDF p. 1; optimization and conclusion, PDF pp. 15–16. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://cdr.lib.unc.edu/downloads/1g05ft86g",
@@ -3441,7 +3451,7 @@
       "download_url": "https://cdr.lib.unc.edu/downloads/1g05ft86g",
       "bytes": 1863520,
       "sha256": "663263a7a7a554d26011dcb86cd402becdbe75d1f7ec60e268a5f76d0aeea3d6",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "Publisher-format journal article (2020).",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -3459,7 +3469,9 @@
           "sha256": "663263a7a7a554d26011dcb86cd402becdbe75d1f7ec60e268a5f76d0aeea3d6"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS071.md"
     },
     {
       "id": "MS072",
@@ -3923,7 +3935,7 @@
       "openalex_id": "https://openalex.org/W3091741951",
       "screening_terms": [],
       "download_status": "public_fulltext_viewed_not_downloaded",
-      "reading_scope": "Advance article through public web PDF: introduction, model passages, §§6–7, printed pp. 18–20. PDF file retrieval blocked.",
+      "reading_scope": "Advance article through public web PDF: introduction, model passages, §§6–7, printed pp. 18–20. PDF file retrieval blocked. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2020.1244",
@@ -3944,8 +3956,9 @@
       ],
       "public_text_url": "https://www.researchgate.net/publication/346019485_Price_Fairness_and_Strategic_Obfuscation",
       "version_status": "Advance journal article (2020)",
-      "selected_case": 3,
-      "metadata_summary_available": true
+      "metadata_summary_available": true,
+      "selected_for_audit": true,
+      "audit_case": "cases/MS081.md"
     },
     {
       "id": "MS082",
@@ -4164,7 +4177,7 @@
         "targeting"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Journal article: introduction, surplus definition, §7 policy comparisons and limitations. No replication.",
+      "reading_scope": "Journal article: introduction, surplus definition, §7 policy comparisons and limitations. No replication. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2020.1235",
@@ -4200,7 +4213,6 @@
       "download_url": "https://omidraf.github.io/data/TPMA.pdf",
       "bytes": 2056641,
       "sha256": "b8e0bf08dd2691e62864891c989030f296e2d1c630837d42630193404c15c5c1",
-      "selected_case": 4,
       "metadata_summary_available": true,
       "file_verification": {
         "pdf_signature": true,
@@ -4210,7 +4222,9 @@
         "title_token_coverage": 1.0,
         "identity_status": "title_text_corresponds"
       },
-      "version_status": "Journal article, volume 40(2), 2021"
+      "version_status": "Journal article, volume 40(2), 2021",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS086.md"
     },
     {
       "id": "MS087",
@@ -4354,7 +4368,7 @@
       "openalex_id": "https://openalex.org/W1769525332",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract, PDF p. 3; conclusion, PDF pp. 40–41. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://researchonline.lse.ac.uk/id/eprint/107034/1/categorycaptaincy_mktscience_accepted_maindocument.pdf",
@@ -4367,7 +4381,7 @@
       "download_url": "https://researchonline.lse.ac.uk/id/eprint/107034/1/categorycaptaincy_mktscience_accepted_maindocument.pdf",
       "bytes": 509962,
       "sha256": "681ca83a010a60260ac189f7b5272b99cfd6e89e979aee9752d8d07b584f15bf",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "LSE accepted manuscript; exact manuscript date unspecified.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -4385,7 +4399,9 @@
           "sha256": "681ca83a010a60260ac189f7b5272b99cfd6e89e979aee9752d8d07b584f15bf"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS089.md"
     },
     {
       "id": "MS090",
@@ -4859,7 +4875,7 @@
         "retargeting"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "August 2020 manuscript: abstract, model setup, §4 and selected consumer-payoff passages in §5. Published-version equivalence not verified.",
+      "reading_scope": "August 2020 manuscript: abstract, model setup, §4 and selected consumer-payoff passages in §5. Published-version equivalence not verified. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2020.1267",
@@ -4900,7 +4916,6 @@
       "download_url": "https://www.jesseyao.com/Final_Retargeting.pdf",
       "bytes": 1165211,
       "sha256": "aeb3e7da27e87d93904941ff90583068d28895b5d7725859abd095b641d981bc",
-      "selected_case": 5,
       "metadata_summary_available": true,
       "file_verification": {
         "pdf_signature": true,
@@ -4910,7 +4925,9 @@
         "title_token_coverage": 1.0,
         "identity_status": "title_text_corresponds"
       },
-      "version_status": "August 2020 author manuscript; separate publisher-format copy retained but not used for quoted locators"
+      "version_status": "August 2020 author manuscript; separate publisher-format copy retained but not used for quoted locators",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS100.md"
     },
     {
       "id": "MS101",
@@ -5636,7 +5653,7 @@
       "openalex_id": "https://openalex.org/W3161680113",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; discussion, PDF pp. 28–29. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://lbsresearch.london.edu/id/eprint/1494/1/Lambrecht_OnlineReviews.pdf",
@@ -5649,7 +5666,7 @@
       "download_url": "https://lbsresearch.london.edu/id/eprint/1494/1/Lambrecht_OnlineReviews.pdf",
       "bytes": 673927,
       "sha256": "c5e8a03058c6e7053c49726874e882c5f0427da5dc773a968ef961578f07ca50",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "Author accepted manuscript in the LBS repository; date unspecified.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -5667,7 +5684,9 @@
           "sha256": "c5e8a03058c6e7053c49726874e882c5f0427da5dc773a968ef961578f07ca50"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS114.md"
     },
     {
       "id": "MS115",
@@ -6115,7 +6134,7 @@
       "openalex_id": "https://openalex.org/W3189043304",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract and model setup, PDF pp. 1, 3–5; conclusion, PDF p. 34. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2021.1287",
@@ -6146,11 +6165,11 @@
           "status": "received"
         }
       ],
-      "local_path": "readings/MorozovSeilerDongHou_MarketingScience2021_MS123.pdf",
+      "local_path": "readings/MorozovSeilerDongHou_WorkingPaper2020_MS123.pdf",
       "download_url": "https://spiral.imperial.ac.uk/server/api/core/bitstreams/34e1baf5-5aad-422e-999a-ec3a41cb8e97/content",
       "bytes": 1604805,
       "sha256": "868773a6efca5ec00b03ca97038365ece7b3fff11920f3dc911dbd5dc045c981",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "November 18, 2020 author manuscript.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -6162,13 +6181,15 @@
       "metadata_summary_available": true,
       "public_copies": [
         {
-          "local_path": "readings/MorozovSeilerDongHou_MarketingScience2021_MS123.pdf",
+          "local_path": "readings/MorozovSeilerDongHou_WorkingPaper2020_MS123.pdf",
           "download_url": "https://spiral.imperial.ac.uk/server/api/core/bitstreams/34e1baf5-5aad-422e-999a-ec3a41cb8e97/content",
           "bytes": 1604805,
           "sha256": "868773a6efca5ec00b03ca97038365ece7b3fff11920f3dc911dbd5dc045c981"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Filename records the inspected working-paper version year; journal issue year remains in the publication record.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS123.md"
     },
     {
       "id": "MS124",
@@ -6591,7 +6612,7 @@
         "discrimination"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; conclusion, PDF pp. 22–23. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://ceibs.globalimpact.cn/ws/files/15768040/mksc.2021.1302.pdf",
@@ -6604,7 +6625,7 @@
       "download_url": "https://ceibs.globalimpact.cn/ws/files/15768040/mksc.2021.1302.pdf",
       "bytes": 818470,
       "sha256": "1da65fd258ec18fa7c7a79e7c64ba270b7d8951b6908169e6e0073efd038b568",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "Publisher-format journal article (2021), with repository cover.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -6622,7 +6643,9 @@
           "sha256": "1da65fd258ec18fa7c7a79e7c64ba270b7d8951b6908169e6e0073efd038b568"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS132.md"
     },
     {
       "id": "MS133",
@@ -6836,7 +6859,7 @@
         "notification"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "April 2021 manuscript: introduction, notification mechanisms, Corollaries 1–2, self-control and pricing extensions, conclusion and selected proofs. Published-version equivalence not verified.",
+      "reading_scope": "April 2021 manuscript: introduction, notification mechanisms, Corollaries 1–2, self-control and pricing extensions, conclusion and selected proofs. Published-version equivalence not verified. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2021.1305",
@@ -6872,7 +6895,6 @@
       "download_url": "https://faculty.haas.berkeley.edu/giyer/index_files/Pushing_Information.pdf",
       "bytes": 724871,
       "sha256": "c389745621accdc0840202a1e46d4bb59f6449ea4ed1df32ae7f6ba9df418013",
-      "selected_case": 6,
       "metadata_summary_available": true,
       "file_verification": {
         "pdf_signature": true,
@@ -6882,7 +6904,9 @@
         "title_token_coverage": 1.0,
         "identity_status": "title_text_corresponds"
       },
-      "version_status": "April 2021 author manuscript; journal issue 2022"
+      "version_status": "April 2021 author manuscript; journal issue 2022",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS137.md"
     },
     {
       "id": "MS138",
@@ -7168,7 +7192,7 @@
       "openalex_id": "https://openalex.org/W3178201586",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; discussion, PDF pp. 16–18, including limitations. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/488264/mksc.2021.1317.pdf;jsessionid=743497EE68E4269B14386E434464605D?sequence=3",
@@ -7231,7 +7255,7 @@
       "download_url": "https://epub.ub.uni-muenchen.de/94956/1/mksc.2021.1317.pdf",
       "bytes": 1249117,
       "sha256": "398fe7777cb03cf753070da628c0e5208821439b0692986df52e581262d8d0dc",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "Publisher-format journal article (2022).",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -7249,7 +7273,9 @@
           "sha256": "398fe7777cb03cf753070da628c0e5208821439b0692986df52e581262d8d0dc"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS143.md"
     },
     {
       "id": "MS144",
@@ -8592,7 +8618,7 @@
         "privacy"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract, PDF p. 2; conclusion, PDF p. 36. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://knowledge.uchicago.edu/record/2224/files/Lin_uchicago_0330D_15151.pdf",
@@ -8641,29 +8667,37 @@
           "status": "received"
         }
       ],
-      "local_path": "readings/Lin_MarketingScience2022_MS174.pdf",
-      "download_url": "https://knowledge.uchicago.edu/records/grjfh-ffs08/files/Lin_uchicago_0330D_15151.pdf",
-      "bytes": 1146834,
-      "sha256": "3586742fda1abd3486fa8fbc56cb56c789f6daf87b56f3b760fd8023b8fa01da",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "local_path": "readings/Lin_WorkingPaper2021_MS174.pdf",
+      "download_url": "https://open.bu.edu/server/api/core/bitstreams/d3fc17ac-3d35-4794-aeca-c3256ea2572f/content",
+      "bytes": 1209784,
+      "sha256": "e39b40d5a142bc42ca38bd616b93e7cc29016fedf766b43042d9458fc8d5fc8b",
+      "version_status": "August 26, 2021 author manuscript, OpenBU copy.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
-        "checked_sha256": "3586742fda1abd3486fa8fbc56cb56c789f6daf87b56f3b760fd8023b8fa01da",
-        "pages": 86,
-        "title_token_coverage": 1.0,
-        "identity_status": "title_text_corresponds"
+        "checked_sha256": "e39b40d5a142bc42ca38bd616b93e7cc29016fedf766b43042d9458fc8d5fc8b",
+        "pages": 49,
+        "identity_status": "title_and_author_manually_checked"
       },
       "metadata_summary_available": true,
       "public_copies": [
         {
-          "local_path": "readings/Lin_MarketingScience2022_MS174.pdf",
+          "local_path": "readings/Lin_Dissertation2020_MS174.pdf",
           "download_url": "https://knowledge.uchicago.edu/records/grjfh-ffs08/files/Lin_uchicago_0330D_15151.pdf",
           "bytes": 1146834,
-          "sha256": "3586742fda1abd3486fa8fbc56cb56c789f6daf87b56f3b760fd8023b8fa01da"
+          "sha256": "3586742fda1abd3486fa8fbc56cb56c789f6daf87b56f3b760fd8023b8fa01da",
+          "version_status": "June 2020 dissertation; earlier source retained separately from the August 2021 manuscript used in this audit."
+        },
+        {
+          "local_path": "readings/Lin_WorkingPaper2021_MS174.pdf",
+          "download_url": "https://open.bu.edu/server/api/core/bitstreams/d3fc17ac-3d35-4794-aeca-c3256ea2572f/content",
+          "bytes": 1209784,
+          "sha256": "e39b40d5a142bc42ca38bd616b93e7cc29016fedf766b43042d9458fc8d5fc8b"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Primary filename records the inspected August 2021 working-paper version; the June 2020 dissertation is separately retained.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS174.md"
     },
     {
       "id": "MS175",
@@ -8872,7 +8906,7 @@
       "openalex_id": "https://openalex.org/W3209462287",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; conclusion and policy discussion, PDF pp. 20–21. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://www.research-collection.ethz.ch/bitstream/20.500.11850/406601/6/CLE_WP_2020_01.pdf",
@@ -8965,7 +8999,7 @@
       "download_url": "https://rennes-sb.hal.science/hal-03868320/document",
       "bytes": 1678954,
       "sha256": "258b7d99f7efca043b3ab66117b4853a501980badeaa4d6a6006518aecf1e352",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "Publisher-format article (2022), HAL repository copy.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -8983,7 +9017,9 @@
           "sha256": "258b7d99f7efca043b3ab66117b4853a501980badeaa4d6a6006518aecf1e352"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS178.md"
     },
     {
       "id": "MS179",
@@ -9015,7 +9051,7 @@
       "openalex_id": "https://openalex.org/W4211153006",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Journal article: introduction, selected application setup, pp. 789–790 and discussion; synthetic augmentation explicitly checked.",
+      "reading_scope": "Journal article: introduction, selected application setup, pp. 789–790 and discussion; synthetic augmentation explicitly checked. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2021.1346",
@@ -9059,7 +9095,6 @@
       "download_url": "https://pure.eur.nl/ws/files/93013343/Morphing_for_Consumer_Dynamics_Bandits_Meet_Hidden_Markov_Models.pdf",
       "bytes": 1863611,
       "sha256": "b6aed45faa6212bb00847955565f05f1eff4771a33821034f01525100c02a1bd",
-      "selected_case": 7,
       "metadata_summary_available": true,
       "file_verification": {
         "pdf_signature": true,
@@ -9069,7 +9104,9 @@
         "title_token_coverage": 1.0,
         "identity_status": "title_text_corresponds"
       },
-      "version_status": "Journal article, volume 41(4), 2022"
+      "version_status": "Journal article, volume 41(4), 2022",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS179.md"
     },
     {
       "id": "MS180",
@@ -9414,7 +9451,7 @@
       "openalex_id": "https://openalex.org/W4210929366",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; conclusion, PDF pp. 20–21. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2021.1344",
@@ -9439,7 +9476,7 @@
       "download_url": "https://udspace.udel.edu/server/api/core/bitstreams/d0f41f96-0bac-4c86-90d4-ca80a0fd75fb/content",
       "bytes": 4018633,
       "sha256": "08ba31133d8307b80b7a43a87247636c4adf9408d703a6d306250a59a8636641",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "Publisher-format advance article, final issue 2022.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -9457,7 +9494,9 @@
           "sha256": "08ba31133d8307b80b7a43a87247636c4adf9408d703a6d306250a59a8636641"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS187.md"
     },
     {
       "id": "MS188",
@@ -9494,7 +9533,7 @@
       "openalex_id": "https://openalex.org/W3151441651",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract and introduction; concluding discussion beginning PDF p. 45. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://mpra.ub.uni-muenchen.de/105507/1/MPRA_paper_105507.pdf",
@@ -9503,11 +9542,11 @@
           "status": "received"
         }
       ],
-      "local_path": "readings/HeHollenbeckProserpio_MarketingScience2022_MS188.pdf",
+      "local_path": "readings/HeHollenbeckProserpio_WorkingPaper2021_MS188.pdf",
       "download_url": "https://mpra.ub.uni-muenchen.de/105507/1/MPRA_paper_105507.pdf",
       "bytes": 602987,
       "sha256": "0ef94be6e1b652227613629ab6b9371c970984fad7bc44baa006d5bbb8bd0e33",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "MPRA working paper, January 21, 2021; final issue 2022.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -9519,13 +9558,15 @@
       "metadata_summary_available": true,
       "public_copies": [
         {
-          "local_path": "readings/HeHollenbeckProserpio_MarketingScience2022_MS188.pdf",
+          "local_path": "readings/HeHollenbeckProserpio_WorkingPaper2021_MS188.pdf",
           "download_url": "https://mpra.ub.uni-muenchen.de/105507/1/MPRA_paper_105507.pdf",
           "bytes": 602987,
           "sha256": "0ef94be6e1b652227613629ab6b9371c970984fad7bc44baa006d5bbb8bd0e33"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Filename records the inspected working-paper version year; journal issue year remains in the publication record.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS188.md"
     },
     {
       "id": "MS189",
@@ -9733,7 +9774,7 @@
       "openalex_id": "https://openalex.org/W3124187224",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Introduction and design summary, PDF p. 3; conclusion, PDF pp. 20–21. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://www.cea-uchile.cl/wp-content/uploads/doctrab/ASOCFILE120180806103256.pdf",
@@ -9742,7 +9783,7 @@
           "status": "received"
         }
       ],
-      "version_status": "Author manuscript dated December 13, 2021; journal issue year 2022",
+      "version_status": "December 13, 2021 author manuscript; final issue 2022.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -9769,7 +9810,10 @@
           "bytes": 2051445,
           "sha256": "1f8799765e96544dee5bf2aee0e7f786844c2b6b580a22553bdffe2434f1a3b9"
         }
-      ]
+      ],
+      "selected_for_audit": true,
+      "audit_case": "cases/MS192.md",
+      "filename_note": "Filename records the inspected working-paper version year; journal issue year remains in the publication record."
     },
     {
       "id": "MS193",
@@ -10712,7 +10756,7 @@
       "openalex_id": "https://openalex.org/W4311861511",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; discussion, PDF p. 13. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://madoc.bib.uni-mannheim.de/64004/1/mksc.2022.1408.pdf",
@@ -10725,7 +10769,7 @@
       "download_url": "https://madoc.bib.uni-mannheim.de/64004/1/mksc.2022.1408.pdf",
       "bytes": 1826063,
       "sha256": "224852e3f303e754b118f60f1e10ba5f99499b7abae44ed42320b1fdb6a8deed",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "Publisher-format advance article (2022), final issue 2023.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -10743,7 +10787,9 @@
           "sha256": "224852e3f303e754b118f60f1e10ba5f99499b7abae44ed42320b1fdb6a8deed"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS214.md"
     },
     {
       "id": "MS215",
@@ -10943,7 +10989,7 @@
       "openalex_id": "https://openalex.org/W4311058516",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; discussion, PDF pp. 31–32. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://pure.manchester.ac.uk/ws/files/212633559/Bulldozers_MKSC_full.pdf",
@@ -10956,7 +11002,7 @@
       "download_url": "https://pure.manchester.ac.uk/ws/files/212633559/Bulldozers_MKSC_full.pdf",
       "bytes": 3443024,
       "sha256": "568e24f416c104434fb342e3549002292d490a1c2acac3ccdc9af62798640233",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "Author accepted manuscript in the Manchester repository; date unspecified.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -10974,7 +11020,9 @@
           "sha256": "568e24f416c104434fb342e3549002292d490a1c2acac3ccdc9af62798640233"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS218.md"
     },
     {
       "id": "MS219",
@@ -11236,7 +11284,7 @@
       "openalex_id": "https://openalex.org/W4293660518",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; discussion, PDF pp. 17–18. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2022.1375",
@@ -11271,7 +11319,7 @@
       "download_url": "https://spiral.imperial.ac.uk/server/api/core/bitstreams/d1773f24-9599-4768-9f48-25961ac3a57b/content",
       "bytes": 2207071,
       "sha256": "a45836031c4200673f2c47c093ec8372f464ec0c34ffc8346988c6edb839e8fb",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "Publisher-format advance article (2022), final issue 2023.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -11289,7 +11337,9 @@
           "sha256": "a45836031c4200673f2c47c093ec8372f464ec0c34ffc8346988c6edb839e8fb"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS225.md"
     },
     {
       "id": "MS226",
@@ -11942,7 +11992,7 @@
         "targeting"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; conclusion, PDF pp. 31–32. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2022.1387",
@@ -11967,11 +12017,11 @@
           "status": "received"
         }
       ],
-      "local_path": "readings/SmithSeilerAggarwal_MarketingScience2023_MS240.pdf",
+      "local_path": "readings/SmithSeilerAggarwal_WorkingPaper2022_MS240.pdf",
       "download_url": "https://spiral.imperial.ac.uk/server/api/core/bitstreams/d9b0dd7b-6e66-4322-9c90-45192015da60/content",
       "bytes": 508292,
       "sha256": "5b307e811dde5cdd29a8fb529b0f381fc2e577397fce368c7fa76a66f6a344b1",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "July 12, 2022 author manuscript; final issue 2023.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -11983,13 +12033,15 @@
       "metadata_summary_available": true,
       "public_copies": [
         {
-          "local_path": "readings/SmithSeilerAggarwal_MarketingScience2023_MS240.pdf",
+          "local_path": "readings/SmithSeilerAggarwal_WorkingPaper2022_MS240.pdf",
           "download_url": "https://spiral.imperial.ac.uk/server/api/core/bitstreams/d9b0dd7b-6e66-4322-9c90-45192015da60/content",
           "bytes": 508292,
           "sha256": "5b307e811dde5cdd29a8fb529b0f381fc2e577397fce368c7fa76a66f6a344b1"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Filename records the inspected working-paper version year; journal issue year remains in the publication record.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS240.md"
     },
     {
       "id": "MS241",
@@ -12271,7 +12323,7 @@
       "openalex_id": "https://openalex.org/W4295925019",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Title page and concluding discussion, PDF pp. 38–39. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2022.1395",
@@ -12302,11 +12354,11 @@
           "status": "received"
         }
       ],
-      "local_path": "readings/DiaoHarutyunyanJiang_MarketingScience2023_MS245.pdf",
+      "local_path": "readings/DiaoHarutyunyanJiang_WorkingPaper2022_MS245.pdf",
       "download_url": "https://spiral.imperial.ac.uk/server/api/core/bitstreams/90ff93bf-4cd2-4f13-928a-da02ec34ac50/content",
       "bytes": 1825686,
       "sha256": "2d3a68ad62ee134cbaea9f0b339c902fdd6a698c903497234bff2d956a23b2f8",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "April 25, 2022 author manuscript; final issue 2023.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -12318,13 +12370,15 @@
       "metadata_summary_available": true,
       "public_copies": [
         {
-          "local_path": "readings/DiaoHarutyunyanJiang_MarketingScience2023_MS245.pdf",
+          "local_path": "readings/DiaoHarutyunyanJiang_WorkingPaper2022_MS245.pdf",
           "download_url": "https://spiral.imperial.ac.uk/server/api/core/bitstreams/90ff93bf-4cd2-4f13-928a-da02ec34ac50/content",
           "bytes": 1825686,
           "sha256": "2d3a68ad62ee134cbaea9f0b339c902fdd6a698c903497234bff2d956a23b2f8"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Filename records the inspected working-paper version year; journal issue year remains in the publication record.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS245.md"
     },
     {
       "id": "MS246",
@@ -12812,7 +12866,7 @@
         "advertising"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; concluding discussion beginning PDF p. 39. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2022.1413",
@@ -12827,11 +12881,11 @@
           "status": "received"
         }
       ],
-      "local_path": "readings/GordonMoaklerZettelmeyer_MarketingScience2023_MS256.pdf",
+      "local_path": "readings/GordonMoaklerZettelmeyer_WorkingPaper2022_MS256.pdf",
       "download_url": "https://arxiv.org/pdf/2201.07055",
       "bytes": 1492630,
       "sha256": "0e6ff583bf848fcba35363c88727d4e403b58035d4427a113b18db099d1f1e51",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "arXiv version 2, October 4, 2022; final issue 2023.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -12843,13 +12897,15 @@
       "metadata_summary_available": true,
       "public_copies": [
         {
-          "local_path": "readings/GordonMoaklerZettelmeyer_MarketingScience2023_MS256.pdf",
+          "local_path": "readings/GordonMoaklerZettelmeyer_WorkingPaper2022_MS256.pdf",
           "download_url": "https://arxiv.org/pdf/2201.07055",
           "bytes": 1492630,
           "sha256": "0e6ff583bf848fcba35363c88727d4e403b58035d4427a113b18db099d1f1e51"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Filename records the inspected working-paper version year; journal issue year remains in the publication record.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS256.md"
     },
     {
       "id": "MS257",
@@ -13074,7 +13130,7 @@
       "openalex_id": "https://openalex.org/W4362697170",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; discussion, PDF pp. 18–19. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2023.1439",
@@ -13109,7 +13165,7 @@
       "download_url": "https://open.bu.edu/server/api/core/bitstreams/8883967d-11df-484b-a83b-dc3218a4be32/content",
       "bytes": 460334,
       "sha256": "6036fb464f20c0c9b63daf789d8dd9df648f9aae88c1dd39a214c9f368abd4fc",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "OpenBU author manuscript cataloged in 2022; final issue 2023.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -13127,7 +13183,9 @@
           "sha256": "6036fb464f20c0c9b63daf789d8dd9df648f9aae88c1dd39a214c9f368abd4fc"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS262.md"
     },
     {
       "id": "MS263",
@@ -13280,7 +13338,7 @@
         "engagement"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Journal article: introduction, data and objective, selected evaluation and diversity results, §6 and conclusion. No policy replication.",
+      "reading_scope": "Journal article: introduction, data and objective, selected evaluation and diversity results, §6 and conclusion. No policy replication. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2022.1423",
@@ -13316,7 +13374,6 @@
       "download_url": "https://omidraf.github.io/data/AdSeqUser.pdf",
       "bytes": 3582045,
       "sha256": "3ee7e8b908d43f569668540381150083ae25382d9e059e580003bdd63e366c84",
-      "selected_case": 8,
       "metadata_summary_available": true,
       "file_verification": {
         "pdf_signature": true,
@@ -13326,7 +13383,9 @@
         "title_token_coverage": 1.0,
         "identity_status": "title_text_corresponds"
       },
-      "version_status": "Journal article, volume 42(5), 2023"
+      "version_status": "Journal article, volume 42(5), 2023",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS265.md"
     },
     {
       "id": "MS266",
@@ -14057,7 +14116,7 @@
       "openalex_id": "https://openalex.org/W4387975453",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; discussion, PDF pp. 10–11. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://epub.ub.uni-muenchen.de/108243/7/wl%C3%B6mert-et-al-2024-frontiers-the-interplay-of-user-generated-content-content-industry-revenues-and-platform-regulation.pdf",
@@ -14070,7 +14129,7 @@
       "download_url": "https://epub.ub.uni-muenchen.de/108243/7/wl%C3%B6mert-et-al-2024-frontiers-the-interplay-of-user-generated-content-content-industry-revenues-and-platform-regulation.pdf",
       "bytes": 2370674,
       "sha256": "5e97287b1734bded44c66c340ccccfc80ee90a80831126304813c4a6d4c334a4",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "Publisher-format advance article (2023), final issue 2024.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -14088,7 +14147,9 @@
           "sha256": "5e97287b1734bded44c66c340ccccfc80ee90a80831126304813c4a6d4c334a4"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS281.md"
     },
     {
       "id": "MS282",
@@ -14272,7 +14333,7 @@
         "advertising"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; conclusion, PDF pp. 33–34. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://eprints.whiterose.ac.uk/195453/1/tracker-round3anto%20-%20Antonio%20Russo.pdf",
@@ -14285,7 +14346,7 @@
       "download_url": "https://eprints.whiterose.ac.uk/id/eprint/195453/1/tracker-round3anto%20-%20Antonio%20Russo.pdf",
       "bytes": 828519,
       "sha256": "6cfdfbe8eba3c652c66afad25010e4a0382953f3bb7747e341d6d63b2464ab7a",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "Accepted manuscript in White Rose Research Online; final issue 2024.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -14303,7 +14364,9 @@
           "sha256": "6cfdfbe8eba3c652c66afad25010e4a0382953f3bb7747e341d6d63b2464ab7a"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS285.md"
     },
     {
       "id": "MS286",
@@ -14341,7 +14404,7 @@
       "openalex_id": "https://openalex.org/W4366487778",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract, PDF p. 1; managerial recommendations and limitations, PDF pp. 27–29. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2023.1434",
@@ -14360,7 +14423,7 @@
       "download_url": "https://ora.ox.ac.uk/objects/uuid:428ac105-a3ec-4752-b3b2-c4b063aa706c/files/sc534fq42n",
       "bytes": 1649478,
       "sha256": "5d678c0cba1c6f5476a5f6503497d37e24dd7443cff1110222047603ae888cdc",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "Oxford repository author manuscript, earlier title “Can AI Help in Crowdsourcing?”; date unspecified.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -14378,7 +14441,9 @@
           "sha256": "5d678c0cba1c6f5476a5f6503497d37e24dd7443cff1110222047603ae888cdc"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS286.md"
     },
     {
       "id": "MS287",
@@ -14456,7 +14521,7 @@
         "welfare"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "May 2023 advance article: introduction through web index; printed pp. 18–19 and Figure 5 visually inspected in local PDF. Scanned PDF; extracted text inadequate.",
+      "reading_scope": "May 2023 advance article: introduction through web index; printed pp. 18–19 and Figure 5 visually inspected in local PDF. Scanned PDF; extracted text inadequate. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2023.1441",
@@ -14486,7 +14551,6 @@
       "download_url": "https://robdonnelly.me/files/personalized_rankings.pdf",
       "bytes": 27446308,
       "sha256": "d018e614681afb26f4da26780ad0533bf38a28112196d4dec9b7687316b1116f",
-      "selected_case": 9,
       "metadata_summary_available": true,
       "file_verification": {
         "pdf_signature": true,
@@ -14497,7 +14561,9 @@
         "identity_status": "visually_verified_title_and_selected_pages",
         "manual_check": "Authors, running title, pp. 18–19 and Figure 5 visually inspected."
       },
-      "version_status": "May 2023 Articles in Advance; final issue 2024"
+      "version_status": "May 2023 Articles in Advance; final issue 2024",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS288.md"
     },
     {
       "id": "MS289",
@@ -14995,7 +15061,7 @@
       "openalex_id": "https://openalex.org/W4390105117",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; conclusion and treatment-comparison table, PDF pp. 10–11. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://researchonline.lse.ac.uk/id/eprint/120477/3/germann-et-al-2023-frontiers-breaking-the-glass-ceiling-empowering-female-entrepreneurs-through-female-mentors.pdf",
@@ -15008,7 +15074,7 @@
       "download_url": "https://researchonline.lse.ac.uk/id/eprint/120477/3/germann-et-al-2023-frontiers-breaking-the-glass-ceiling-empowering-female-entrepreneurs-through-female-mentors.pdf",
       "bytes": 2101350,
       "sha256": "88c692b8e8e2330e7d56cf9e1106eb66ebcc0ec064b560666d842d7c653ad429",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "Publisher-format article with repository cover; final issue 2024.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -15026,7 +15092,9 @@
           "sha256": "88c692b8e8e2330e7d56cf9e1106eb66ebcc0ec064b560666d842d7c653ad429"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS301.md"
     },
     {
       "id": "MS302",
@@ -15245,7 +15313,7 @@
         "manipulation"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; conclusions, PDF pp. 23–24. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://cdr.lib.unc.edu/downloads/2514p327j",
@@ -15258,7 +15326,7 @@
       "download_url": "https://cdr.lib.unc.edu/downloads/2514p327j",
       "bytes": 9476433,
       "sha256": "92b49c042125752267b954ad64c5fa9b856dba39ce7e7b7449dd0d93f1c5760b",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "Publisher-format journal article (2024).",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -15276,7 +15344,9 @@
           "sha256": "92b49c042125752267b954ad64c5fa9b856dba39ce7e7b7449dd0d93f1c5760b"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS306.md"
     },
     {
       "id": "MS307",
@@ -16139,7 +16209,7 @@
       "openalex_id": "https://openalex.org/W4387495865",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; conclusion, PDF pp. 38–39. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2022.0046",
@@ -16174,7 +16244,7 @@
       "download_url": "https://lbsresearch.london.edu/id/eprint/2936/1/Hotels_extended_accepted.pdf",
       "bytes": 1276969,
       "sha256": "bf2b65476b41563e3256da389efc9833dfbefff219d64fbcb28e057a3090309a",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "LBS accepted manuscript; final issue 2024.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -16192,7 +16262,9 @@
           "sha256": "bf2b65476b41563e3256da389efc9833dfbefff219d64fbcb28e057a3090309a"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS325.md"
     },
     {
       "id": "MS326",
@@ -16513,7 +16585,7 @@
       "openalex_id": "https://openalex.org/W4395465733",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; discussion, PDF pp. 22–23. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2023.0306",
@@ -16534,11 +16606,11 @@
           "status": "received"
         }
       ],
-      "local_path": "readings/GoliSingh_MarketingScience2024_MS332.pdf",
+      "local_path": "readings/GoliSingh_WorkingPaper2024_MS332.pdf",
       "download_url": "https://arxiv.org/pdf/2305.02531",
       "bytes": 601886,
       "sha256": "de57074d05737ceaabcc2b8cc7d6ceb3947e7465b02c7640c3ffaf660260c099",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "arXiv version 6, February 29, 2024.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -16550,13 +16622,15 @@
       "metadata_summary_available": true,
       "public_copies": [
         {
-          "local_path": "readings/GoliSingh_MarketingScience2024_MS332.pdf",
+          "local_path": "readings/GoliSingh_WorkingPaper2024_MS332.pdf",
           "download_url": "https://arxiv.org/pdf/2305.02531",
           "bytes": 601886,
           "sha256": "de57074d05737ceaabcc2b8cc7d6ceb3947e7465b02c7640c3ffaf660260c099"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Filename records the inspected working-paper version year; journal issue year remains in the publication record.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS332.md"
     },
     {
       "id": "MS333",
@@ -16594,7 +16668,7 @@
       "openalex_id": "https://openalex.org/W4399322716",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; general discussion, PDF pp. 19–20. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://rationality-and-competition.de/wp-content/uploads/discussion_paper/501.pdf",
@@ -16603,11 +16677,11 @@
           "status": "received"
         }
       ],
-      "local_path": "readings/GabelMolitorSpann_MarketingScience2024_MS333.pdf",
+      "local_path": "readings/GabelMolitorSpann_WorkingPaper2024_MS333.pdf",
       "download_url": "https://rationality-and-competition.de/wp-content/uploads/discussion_paper/501.pdf",
       "bytes": 2457006,
       "sha256": "7524a35ece4c37bc9d09793c0b434fefe284ba7565a56a41f87dca79d5095a4c",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "Discussion Paper 501, April 2, 2024.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -16619,13 +16693,15 @@
       "metadata_summary_available": true,
       "public_copies": [
         {
-          "local_path": "readings/GabelMolitorSpann_MarketingScience2024_MS333.pdf",
+          "local_path": "readings/GabelMolitorSpann_WorkingPaper2024_MS333.pdf",
           "download_url": "https://rationality-and-competition.de/wp-content/uploads/discussion_paper/501.pdf",
           "bytes": 2457006,
           "sha256": "7524a35ece4c37bc9d09793c0b434fefe284ba7565a56a41f87dca79d5095a4c"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Filename records the inspected working-paper version year; journal issue year remains in the publication record.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS333.md"
     },
     {
       "id": "MS334",
@@ -17187,7 +17263,7 @@
         "advertising"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; conclusions, PDF pp. 21–22. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://cdr.lib.unc.edu/downloads/qb98mz53c",
@@ -17200,7 +17276,7 @@
       "download_url": "https://cdr.lib.unc.edu/downloads/qb98mz53c",
       "bytes": 1402002,
       "sha256": "21dc9bb0314ccf50cf659c786091646ae5a0df362ab049007c6c294376fbfd4e",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "Publisher-format journal article (2024).",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -17218,7 +17294,9 @@
           "sha256": "21dc9bb0314ccf50cf659c786091646ae5a0df362ab049007c6c294376fbfd4e"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS346.md"
     },
     {
       "id": "MS347",
@@ -18537,7 +18615,7 @@
       "openalex_id": "https://openalex.org/W4403762910",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; conclusion, PDF pp. 31–32. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://lbsresearch.london.edu/id/eprint/3728/1/Platform_Endorsement_SSRN.pdf",
@@ -18550,7 +18628,7 @@
       "download_url": "https://lbsresearch.london.edu/id/eprint/3728/1/Platform_Endorsement_SSRN.pdf",
       "bytes": 682612,
       "sha256": "154df9c3073a93d0a756104648bc859daa42892c4385c7578b0dc40da00a8890",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "LBS author manuscript; final issue 2025.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -18568,7 +18646,9 @@
           "sha256": "154df9c3073a93d0a756104648bc859daa42892c4385c7578b0dc40da00a8890"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS373.md"
     },
     {
       "id": "MS374",
@@ -19209,7 +19289,7 @@
         "advertisers"
       ],
       "download_status": "public_fulltext_viewed_not_downloaded",
-      "reading_scope": "Journal HTML: introduction, experimental counterfactual and implementation caveats §3.3, §5.2.4, §6, conclusion and disclosure. No downloaded full-text file.",
+      "reading_scope": "Journal HTML: introduction, experimental counterfactual and implementation caveats §3.3, §5.2.4, §6, conclusion and disclosure. No downloaded full-text file. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2023.0274",
@@ -19230,8 +19310,9 @@
       ],
       "public_text_url": "https://pubsonline.informs.org/doi/10.1287/mksc.2023.0274",
       "version_status": "Journal full text (2025)",
-      "selected_case": 10,
-      "metadata_summary_available": true
+      "metadata_summary_available": true,
+      "selected_for_audit": true,
+      "audit_case": "cases/MS385.md"
     },
     {
       "id": "MS386",
@@ -19385,7 +19466,7 @@
         "subscription"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "July 2024 manuscript: abstract, experiment description, welfare discussion and p. 35 n. 25. Proposed policy nondeployment checked. Published-version equivalence not verified.",
+      "reading_scope": "July 2024 manuscript: abstract, experiment description, welfare discussion and p. 35 n. 25. Proposed policy nondeployment checked. Published-version equivalence not verified. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2022.0357",
@@ -19421,7 +19502,6 @@
       "download_url": "https://davidreiley.com/papers/PersonalizedVersioning.pdf",
       "bytes": 1196066,
       "sha256": "6424c78c15116c6b821a5800973c0dff04c5a125b8467191c2c0b269a934d410",
-      "selected_case": 11,
       "metadata_summary_available": true,
       "file_verification": {
         "pdf_signature": true,
@@ -19431,7 +19511,9 @@
         "title_token_coverage": 1.0,
         "identity_status": "title_text_corresponds"
       },
-      "version_status": "July 8, 2024 author manuscript; final issue 2025"
+      "version_status": "July 8, 2024 author manuscript; final issue 2025",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS388.md"
     },
     {
       "id": "MS389",
@@ -19677,7 +19759,7 @@
         "advertising"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; discussion and conclusion, PDF pp. 35–36. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2022.0194",
@@ -19692,11 +19774,11 @@
           "status": "received"
         }
       ],
-      "local_path": "readings/WaismanSahniNairLin_MarketingScience2025_MS393.pdf",
+      "local_path": "readings/WaismanSahniNairLin_WorkingPaper2024_MS393.pdf",
       "download_url": "https://arxiv.org/pdf/1903.11198",
       "bytes": 3852120,
       "sha256": "43117906804d313e9786e8b96455329fbaca03e5f16e9066cbcb1396c8f38ec8",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "March 1, 2024 author manuscript; final issue 2025.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -19708,13 +19790,15 @@
       "metadata_summary_available": true,
       "public_copies": [
         {
-          "local_path": "readings/WaismanSahniNairLin_MarketingScience2025_MS393.pdf",
+          "local_path": "readings/WaismanSahniNairLin_WorkingPaper2024_MS393.pdf",
           "download_url": "https://arxiv.org/pdf/1903.11198",
           "bytes": 3852120,
           "sha256": "43117906804d313e9786e8b96455329fbaca03e5f16e9066cbcb1396c8f38ec8"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Filename records the inspected working-paper version year; journal issue year remains in the publication record.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS393.md"
     },
     {
       "id": "MS394",
@@ -19750,7 +19834,7 @@
         "personalization"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Journal article: introduction, treatment versions, §§5.3–6; Pareto objective definition and held-out policy comparisons checked.",
+      "reading_scope": "Journal article: introduction, treatment versions, §§5.3–6; Pareto objective definition and held-out policy comparisons checked. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2023.0122",
@@ -19786,7 +19870,6 @@
       "download_url": "https://omidraf.github.io/data/MOP.pdf",
       "bytes": 3977203,
       "sha256": "5896edd56d06c4e5606864c2dd294f05d350a07d76f22e3505fd4a749cb49b8b",
-      "selected_case": 12,
       "metadata_summary_available": true,
       "file_verification": {
         "pdf_signature": true,
@@ -19796,7 +19879,9 @@
         "title_token_coverage": 1.0,
         "identity_status": "title_text_corresponds"
       },
-      "version_status": "Journal article, volume 44(2), 2025"
+      "version_status": "Journal article, volume 44(2), 2025",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS394.md"
     },
     {
       "id": "MS395",
@@ -20131,7 +20216,7 @@
         "recommending"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Introduction, PDF p. 3; discussion, PDF pp. 15–16. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2024.1121",
@@ -20178,7 +20263,7 @@
       "download_url": "https://aisel.aisnet.org/cgi/viewcontent.cgi?article=1137&context=icis2024",
       "bytes": 837222,
       "sha256": "de1f09f268a7ba08f980d0e817c77caaa8476951fd4bc28196f7b0cb50832426",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "ICIS 2024 conference version, December 2024; equivalence to the 2025 journal article unverified.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -20196,7 +20281,9 @@
           "sha256": "de1f09f268a7ba08f980d0e817c77caaa8476951fd4bc28196f7b0cb50832426"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS403.md"
     },
     {
       "id": "MS404",
@@ -20661,7 +20748,7 @@
       "openalex_id": "https://openalex.org/W4404567146",
       "screening_terms": [],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; conclusion, PDF pp. 28–29. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2022.0396",
@@ -20680,7 +20767,7 @@
       "download_url": "https://arxiv.org/pdf/2209.03499",
       "bytes": 7063831,
       "sha256": "aa56beb1c19b6013d79a954be4244f8d84b17d23724abb4aa84038a0e3cfd292",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "Public arXiv manuscript; version date not established from the inspected title page.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -20698,7 +20785,9 @@
           "sha256": "aa56beb1c19b6013d79a954be4244f8d84b17d23724abb4aa84038a0e3cfd292"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS412.md"
     },
     {
       "id": "MS413",
@@ -21550,7 +21639,7 @@
         "nudging"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; discussion, PDF pp. 27–28. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://www.econstor.eu/bitstream/10419/268751/1/1837095035.pdf",
@@ -21559,11 +21648,11 @@
           "status": "received"
         }
       ],
-      "local_path": "readings/vonZahnBauerMihale-WilsonJagowSpeicherHinz_MarketingScience2025_MS429.pdf",
+      "local_path": "readings/vonZahnBauerMihale-WilsonJagowSpeicherHinz_WorkingPaper2022_MS429.pdf",
       "download_url": "https://www.econstor.eu/bitstream/10419/268751/1/1837095035.pdf",
       "bytes": 2906189,
       "sha256": "591688fb0df7926f4b378b24a3f13004b2a9eb39275b1c85c475a474176ddb49",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "SAFE Working Paper 363 (2022), earlier public version; final issue 2025.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -21575,13 +21664,15 @@
       "metadata_summary_available": true,
       "public_copies": [
         {
-          "local_path": "readings/vonZahnBauerMihale-WilsonJagowSpeicherHinz_MarketingScience2025_MS429.pdf",
+          "local_path": "readings/vonZahnBauerMihale-WilsonJagowSpeicherHinz_WorkingPaper2022_MS429.pdf",
           "download_url": "https://www.econstor.eu/bitstream/10419/268751/1/1837095035.pdf",
           "bytes": 2906189,
           "sha256": "591688fb0df7926f4b378b24a3f13004b2a9eb39275b1c85c475a474176ddb49"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Filename records the inspected working-paper version year; journal issue year remains in the publication record.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS429.md"
     },
     {
       "id": "MS430",
@@ -22588,7 +22679,7 @@
         "privacy"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; conclusion, PDF pp. 29–30. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2023.0373",
@@ -22603,11 +22694,11 @@
           "status": "received"
         }
       ],
-      "local_path": "readings/LinStrulov-Shlain_MarketingScience2025_MS450.pdf",
+      "local_path": "readings/LinStrulov-Shlain_WorkingPaper2023_MS450.pdf",
       "download_url": "https://arxiv.org/pdf/2308.13496",
       "bytes": 7488595,
       "sha256": "fe953807094c81d827ffdf571c7b91d59b8f8179ed3991e9fc5599dc5921cd8b",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "August 21, 2023 author manuscript; final issue 2025.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -22619,13 +22710,15 @@
       "metadata_summary_available": true,
       "public_copies": [
         {
-          "local_path": "readings/LinStrulov-Shlain_MarketingScience2025_MS450.pdf",
+          "local_path": "readings/LinStrulov-Shlain_WorkingPaper2023_MS450.pdf",
           "download_url": "https://arxiv.org/pdf/2308.13496",
           "bytes": 7488595,
           "sha256": "fe953807094c81d827ffdf571c7b91d59b8f8179ed3991e9fc5599dc5921cd8b"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Filename records the inspected working-paper version year; journal issue year remains in the publication record.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS450.md"
     },
     {
       "id": "MS451",
@@ -22773,7 +22866,7 @@
         "privacy"
       ],
       "download_status": "downloaded_pdf",
-      "reading_scope": "Title inventory screened; metadata only. Downloading and file-identity checks do not constitute a substantive paper review.",
+      "reading_scope": "Abstract; conclusion, PDF pp. 30–31. Selected-passage assessment; no replication or complete proof review.",
       "access_attempts": [
         {
           "url": "https://doi.org/10.1287/mksc.2024.0879",
@@ -22798,7 +22891,7 @@
       "download_url": "https://utoronto.scholaris.ca/server/api/core/bitstreams/a58997d0-fed0-4007-928a-b48f049d01a3/content",
       "bytes": 1647613,
       "sha256": "8688807e18cc0c99462e444ab29b385f850c96e5daae05cf51381dc29bff3bcc",
-      "version_status": "Public repository copy matched by title text. Exact manuscript date and equivalence to final article not established.",
+      "version_status": "Accepted manuscript in the University of Toronto repository; final issue 2025.",
       "file_verification": {
         "pdf_signature": true,
         "sha256_matches": true,
@@ -22816,7 +22909,9 @@
           "sha256": "8688807e18cc0c99462e444ab29b385f850c96e5daae05cf51381dc29bff3bcc"
         }
       ],
-      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date."
+      "filename_note": "Journal year in this provisional collection filename identifies the catalog record; it does not establish manuscript date.",
+      "selected_for_audit": true,
+      "audit_case": "cases/MS453.md"
     },
     {
       "id": "MS454",
@@ -23070,7 +23165,7 @@
   "scope_notes": [
     "Final issue years 2020–2025, volumes 39–44: six calendar years and 36 volume–issue pairs.",
     "Crossref metadata inventory supplemented with OpenAlex access locations; database completeness is not independently guaranteed.",
-    "Source title inventory screened. Twelve cases have source-specific selected-passage review. Full corpus has not been read or replicated.",
+    "Source title inventory screened. Fifty cases have source-specific selected-passage review. Full corpus has not been read or replicated.",
     "Metadata summaries can be publisher blurbs, not full abstracts.",
     "Public availability and topical selection affect case choice. The set is neither an ethical ranking nor a prevalence estimate."
   ],
@@ -23088,8 +23183,9 @@
     "local_pdf_papers": 73,
     "local_author_web_texts": 1,
     "additional_public_fulltexts_viewed_without_download": 2,
-    "selected_cases": 12,
+    "selected_cases": 50,
     "independent_dblp_check": "Attempted all six volume indexes; HTTP 202 challenge responses supplied no usable records. No independent completeness claim.",
-    "coverage_limit": "Recorded public access locations and targeted author searches were attempted. More public copies may exist. The full journal corpus has not been downloaded."
+    "coverage_limit": "Recorded public access locations and targeted author searches were attempted. More public copies may exist. The full journal corpus has not been downloaded.",
+    "local_pdf_files": 75
   }
 }
