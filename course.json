@@ -3,7 +3,7 @@
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-15",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -675,12 +675,14 @@
     "01_Resources/61_Philosophy_and_Consumer_Research/READINGS.md",
     "01_Resources/61_Philosophy_and_Consumer_Research/DISCUSSION.md",
     "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md",
-    "07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md"
+    "07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md",
+    "01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md",
+    "03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-12-07",
+    "updated_on": "2026-12-15",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -724,12 +726,12 @@
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "personalized-pricing-public-reassurance",
+    "revision": "pricing-interviews-investor-calls-and-artifactual-data",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
-    "figures_count": 208,
-    "pages": 892,
+    "figures_count": 209,
+    "pages": 895,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -1606,7 +1608,7 @@
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "philosophy-consumer-research-and-marketing-dialectics",
+  "revision": "pricing-interviews-investor-calls-and-artifactual-data",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2834,5 +2836,29 @@
     "microdata_reanalysis": false,
     "grading_change": false,
     "calendar_change": false
+  },
+  "pricing_interviews_and_investor_calls": {
+    "guide": "01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md",
+    "sources": "01_Resources/42_Qualitative_Evidence/price_setting_sources.json",
+    "exercise": "03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md",
+    "modules": [
+      "M2",
+      "M5",
+      "M9"
+    ],
+    "sections": [
+      "2.33.4",
+      "5.14.5",
+      "5.14.6",
+      "9.61.3"
+    ],
+    "sessions": [
+      2,
+      7,
+      14
+    ],
+    "status": "available as optional ungraded extension of the existing conference-call exercise",
+    "graded": false,
+    "scope": "Targeted source review; anonymous interviews cannot be linked to public issuers, and the fixed call corpus begins after the qualitative interviews. No audience effect, pricing effect, or deceptive intent is estimated."
   }
 }

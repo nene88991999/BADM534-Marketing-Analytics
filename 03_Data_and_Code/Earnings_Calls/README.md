@@ -46,3 +46,7 @@ The original score combines chosen percentile weights among positive-match firms
 - [FTC, Surveillance Pricing 6(b) Study: Research Summaries, January 2025](https://www.ftc.gov/system/files/ftc_gov/pdf/p246202_surveillancepricing6bstudy_researchsummaries_redacted.pdf): US staff research findings concerning intermediary tools and data. This document supplies research context, not a rule taking effect or a finding against a firm in the course sample.
 
 Both sources were checked on November 2, 2026. Other dates and legal claims in the supplied event list are not used in the executed exercise.
+
+## Research Interviews and Investor Calls
+
+[Pricing Accounts Across Research Interviews and Investor Calls](INTERVIEWS_AND_INVESTOR_CALLS.md) extends this exercise with the NY Fed pricing interviews and a contemporaneous public call. It compares elicitation, disclosure incentives, actual pricing evidence, and data as artifacts. The fixed numerical corpus and existing analyses remain the starting point; no paired interview-call data or estimated audience effect is supplied.

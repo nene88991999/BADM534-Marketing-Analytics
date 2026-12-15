@@ -153,3 +153,5 @@ M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to 
 ## Personalized Pricing and Public Reassurance
 
 M9 §9.14.2 preserves three welfare benchmarks; §9.92.6 develops the critical argument about the authority of public reassurance. M4 §4.32.1, M6 §6.60.1, and M8 §8.37.1 connect household circumstances, validation, and pricing alternatives. The [source assessment](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md) and [student practice](../07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md) identify source-access limits and the strongest economic reply.
+
+The [pricing-account comparison](../01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md) connects M2 §2.33.4, M5 §§5.14.5–5.14.6, and M9 §9.61.3. The [conference-call exercise](../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) preserves competing audience hypotheses, source construction, and the distinction between statements and outcomes.

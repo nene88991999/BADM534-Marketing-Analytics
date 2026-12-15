@@ -17,3 +17,7 @@ For a future empirical evaluation, define the construct before annotation, draw 
 ## Challenge a Causal Explanation
 
 Ask for before/after rates around February 27, 2024, with exact window endpoints, an excluded event day, all available firms, and firms observed in both windows. Run `event_windows.py`. Have the assistant reconcile why five versus two mentions can coexist with an unchanged 2/27 call rate. Require a separate statement of the treatment, outcome, and counterfactual that would be needed to identify a causal effect on disclosure, prices, or customer outcomes.
+
+## Compare Research Interviews with Investor Calls
+
+Follow [Pricing Accounts Across Research Interviews and Investor Calls](INTERVIEWS_AND_INVESTOR_CALLS.md) for source assessment, multi-label coding, competing explanations, an artifact history, and a Scanlonian evaluation. Preserve contrary cases and distinguish public excerpts from full confidential transcripts. The supplied dictionary measures pricing-method disclosure; it has not been evaluated for pass-through or selective emphasis.

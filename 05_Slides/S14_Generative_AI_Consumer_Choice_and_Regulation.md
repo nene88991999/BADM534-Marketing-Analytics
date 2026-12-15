@@ -510,7 +510,7 @@ Identify actual terms: access, permitted analysis, and publication are separate 
 
 [Editable TikZ](../06_Lecture_Notes/figures/M09_restricted_research.tex)
 
-An NDA may concern confidentiality alone; a data-use or research agreement may add scope, linkage, review, or publication terms. Distinguish a fixed review for disclosure risks from discretionary sponsor approval. Selection at publication can change the visible literature even when the preselection estimator is unbiased. Unknown terms do not reveal hidden results. Contract provisions have been studied in clinical research (Mello et al., 2005); no marketing prevalence claim follows. M9 §9.65 distinguishes ICMJE guidance and AEA policy, with their applicable scope.
+An NDA may concern confidentiality alone; a data-use or research agreement may add scope, linkage, review, or publication terms. Distinguish a fixed review for disclosure risks from discretionary sponsor approval. Selection at publication can change the visible literature even when the preselection estimator is unbiased. Unknown terms do not reveal hidden results. Contract provisions have been studied in clinical research (Mello et al., 2005); no marketing prevalence claim follows. M9 §9.65 distinguishes ICMJE guidance and AEA policy, with their applicable scope. For research interviews, confidentiality can encourage candor while limiting external verification. The NY Fed protocol promises anonymized transcripts; this does not establish a corporate publication veto. M9 §9.61.3 compares these conditions with public investor calls.
 
 Source: M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 
@@ -544,7 +544,7 @@ Allocate duties to actors with knowledge and control.
 
 [Editable TikZ](figures/S14_responsibility.tex)
 
-The problem of many hands makes responsibility difficult to assign without making it disappear (Nissenbaum, 1996, pp. 27–29). A prospective obligation to repair can be shared without equal blame (Young, 2006). The course applies these arguments to data production.
+The problem of many hands makes responsibility difficult to assign without making it disappear (Nissenbaum, 1996, pp. 27–29). A prospective obligation to repair can be shared without equal blame (Young, 2006). The course applies these arguments to data production. Apply this to pricing accounts: speaker selection, question wording, transcription, excerpts, and codes are decisions with evidential consequences. Compare customers’ reasons to demand support for an assurance with respondents’ reasons for confidentiality. M9 §9.61.3 uses Thomasson’s artifactual account as an analogy about creation and dependence.
 
 Source: M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
 

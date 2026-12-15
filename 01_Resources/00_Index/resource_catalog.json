@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07",
+ "built": "2026-12-15",
  "folders": {
   "M1": "01_M1_Marketing_Analytics_and_Python",
   "M2": "02_M2_Customer_Data_and_Visualization",
@@ -21451,6 +21451,34 @@
     "50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md",
     "50_Chicago_Price_Theory_and_Moral_Justification/pricing_reassurance_sources.json",
     "50_Chicago_Price_Theory_and_Moral_Justification/PRICING_REASSURANCE_VERIFICATION.md"
+   ]
+  },
+  {
+   "id": "pricing-interviews-investor-calls",
+   "folder": "42_Qualitative_Evidence",
+   "category": "M5",
+   "section": "Text and Marketing Dialectics",
+   "subtopic": "Audience and production of pricing accounts",
+   "priority": "optional",
+   "title": "Price-Setting Interviews and Investor Communication",
+   "authors": "Original course assessment; sources identified individually",
+   "year": 2026,
+   "type": "course-guide",
+   "url": "https://www.newyorkfed.org/research/staff_reports/sr1217",
+   "access": "Public sources; proprietary interview transcripts unavailable",
+   "level": "graduate",
+   "modules": [
+    "M2",
+    "M5",
+    "M9"
+   ],
+   "ai_angle": true,
+   "summary": "Compare Federal Reserve pricing interviews with investor calls; examine elicitation, reporting incentives, coding, pass-through claims, and data as artifacts.",
+   "wiki_use": "Staged LLM source assessment, coding, counterevidence, artifact history, and Scanlonian evaluation.",
+   "notes": "Targeted source review; anonymous interviews cannot be linked to public issuers, and the fixed call corpus begins after the qualitative interviews. No audience effect, pricing effect, or deceptive intent is estimated.",
+   "local_files": [
+    "42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md",
+    "42_Qualitative_Evidence/price_setting_sources.json"
    ]
   }
  ]

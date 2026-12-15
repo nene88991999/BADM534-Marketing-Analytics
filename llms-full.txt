@@ -12,7 +12,7 @@ Generated from course.json and the source files identified below. This file cont
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-15",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -684,12 +684,14 @@ Generated from course.json and the source files identified below. This file cont
     "01_Resources/61_Philosophy_and_Consumer_Research/READINGS.md",
     "01_Resources/61_Philosophy_and_Consumer_Research/DISCUSSION.md",
     "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md",
-    "07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md"
+    "07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md",
+    "01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md",
+    "03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-12-07",
+    "updated_on": "2026-12-15",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -733,12 +735,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "personalized-pricing-public-reassurance",
+    "revision": "pricing-interviews-investor-calls-and-artifactual-data",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
-    "figures_count": 208,
-    "pages": 892,
+    "figures_count": 209,
+    "pages": 895,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -1615,7 +1617,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "philosophy-consumer-research-and-marketing-dialectics",
+  "revision": "pricing-interviews-investor-calls-and-artifactual-data",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2843,6 +2845,30 @@ Generated from course.json and the source files identified below. This file cont
     "microdata_reanalysis": false,
     "grading_change": false,
     "calendar_change": false
+  },
+  "pricing_interviews_and_investor_calls": {
+    "guide": "01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md",
+    "sources": "01_Resources/42_Qualitative_Evidence/price_setting_sources.json",
+    "exercise": "03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md",
+    "modules": [
+      "M2",
+      "M5",
+      "M9"
+    ],
+    "sections": [
+      "2.33.4",
+      "5.14.5",
+      "5.14.6",
+      "9.61.3"
+    ],
+    "sessions": [
+      2,
+      7,
+      14
+    ],
+    "status": "available as optional ungraded extension of the existing conference-call exercise",
+    "graded": false,
+    "scope": "Targeted source review; anonymous interviews cannot be linked to public issuers, and the fixed call corpus begins after the qualitative interviews. No audience effect, pricing effect, or deceptive intent is estimated."
   }
 }
 ```
@@ -3297,6 +3323,10 @@ M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to 
 ## Personalized Pricing and Public Reassurance
 
 The [critical assessment](01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md) connects willingness to pay in M4 §4.32.1, validation in M6 §6.60.1, pricing alternatives in M8 §8.37.1, and individual reasons in M9 §§9.14.2 and 9.92.6. The [student workflow](07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md) can supply Session 14's existing midpoint case.
+
+## Pricing Accounts and Data Artifacts
+
+Use the [existing earnings-call extension](03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) with the [pricing-interview assessment](01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md). M2 §2.33.4 traces data production, M5 §§5.14.5–5.14.6 compares audiences and evidence, and M9 §9.61.3 develops the artifactual and contractualist arguments. Sessions 2, 7, and 14 incorporate the comparison within existing time allocations.
 
 ---
 
@@ -3950,6 +3980,8 @@ M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to 
 ## Personalized Pricing and Public Reassurance
 
 M9 §9.14.2 preserves three welfare benchmarks; §9.92.6 develops the critical argument about the authority of public reassurance. M4 §4.32.1, M6 §6.60.1, and M8 §8.37.1 connect household circumstances, validation, and pricing alternatives. The [source assessment](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md) and [student practice](../07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md) identify source-access limits and the strongest economic reply.
+
+The [pricing-account comparison](../01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md) connects M2 §2.33.4, M5 §§5.14.5–5.14.6, and M9 §9.61.3. The [conference-call exercise](../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) preserves competing audience hypotheses, source construction, and the distinction between statements and outcomes.
 
 ---
 
@@ -4835,6 +4867,10 @@ M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to 
 
 Sessions 5, 9, and 14 connect price sensitivity, experimental precision, and the justification of public reassurance. The shared editable TikZ figure in Session 14 distinguishes purchasing responses, welfare conditions, permissible rules, and the actual policy comparison. The [student exercise](../07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md) fits the existing midpoint activity.
 
+## Pricing Accounts Across Audiences
+
+Sessions 2, 7, and 14 connect the existing conference-call example with Federal Reserve pricing interviews and the ontology of data artifacts. The [student extension](../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) contains source locations, coding fields, competing predictions, and LLM instructions. The source JSON maintains the slide counts and activity timing.
+
 ---
 
 ## Source: 05_Slides/AGENTS.md
@@ -5562,6 +5598,10 @@ M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to 
 
 The [source guide](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md) and [source record](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/pricing_reassurance_sources.json) support M4 §4.32.1, M6 §6.60.1, M8 §8.37.1, and M9 §§9.14.2 and 9.92.6. Sessions 5, 9, and 14 retain their existing counts and timing. The critique preserves favorable findings, version-specific welfare benchmarks, and the full-commentary access gap.
 
+## Pricing Interviews and Investor Communication
+
+The [source assessment](../01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md) and [student workflow](../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) extend the existing earnings-call example. M2 §2.33.4 addresses production of the record; M5 §§5.14.5–5.14.6 addresses audience, prompts, silence, and coding; M9 §9.61.3 connects artifactual dependence with justified reliance. Sessions 2, 7, and 14 retain their lengths and midpoint activities. Research-interview confidentiality and investor disclosure incentives generate competing hypotheses. The public sources do not identify a same-firm audience effect.
+
 ---
 
 ## Source: 03_Data_and_Code/mHealth/recurring_examples/results/VISUALIZATION.md
@@ -6149,6 +6189,10 @@ M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to 
 
 Session 5, slide 43, distinguishes price sensitivity from household disadvantage. Session 9, slide 43, adds the distinction between behavioral validation and welfare-based policy advice. Session 14, slide 38, maps the extra premises needed for public reassurance; slide 37 retains the dated policy record. The [25-minute pricing exercise](../07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md) is an optional source choice within the existing midpoint activity. All meetings retain 45 slides and 170 minutes.
 
+## Research Interviews and Investor Communication
+
+Within the existing coverage, Session 2 uses audience and elicitation to explain data production; Session 7 compares pricing accounts and their coding; Session 14 examines justified reliance and correction. The [conference-call extension](../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) is optional practice. No meeting, grade weight, or midpoint allocation changes.
+
 ---
 
 ## Source: 02_Syllabus/TEACHING_PLAN.md
@@ -6519,6 +6563,10 @@ The original score combines chosen percentile weights among positive-match firms
 
 Both sources were checked on November 2, 2026. Other dates and legal claims in the supplied event list are not used in the executed exercise.
 
+## Research Interviews and Investor Calls
+
+[Pricing Accounts Across Research Interviews and Investor Calls](INTERVIEWS_AND_INVESTOR_CALLS.md) extends this exercise with the NY Fed pricing interviews and a contemporaneous public call. It compares elicitation, disclosure incentives, actual pricing evidence, and data as artifacts. The fixed numerical corpus and existing analyses remain the starting point; no paired interview-call data or estimated audience effect is supplied.
+
 ---
 
 ## Source: 03_Data_and_Code/Earnings_Calls/DATA_DICTIONARY.md
@@ -6592,6 +6640,10 @@ For a future empirical evaluation, define the construct before annotation, draw 
 ## Challenge a Causal Explanation
 
 Ask for before/after rates around February 27, 2024, with exact window endpoints, an excluded event day, all available firms, and firms observed in both windows. Run `event_windows.py`. Have the assistant reconcile why five versus two mentions can coexist with an unchanged 2/27 call rate. Require a separate statement of the treatment, outcome, and counterfactual that would be needed to identify a causal effect on disclosure, prices, or customer outcomes.
+
+## Compare Research Interviews with Investor Calls
+
+Follow [Pricing Accounts Across Research Interviews and Investor Calls](INTERVIEWS_AND_INVESTOR_CALLS.md) for source assessment, multi-label coding, competing explanations, an artifact history, and a Scanlonian evaluation. Preserve contrary cases and distinguish public excerpts from full confidential transcripts. The supplied dictionary measures pricing-method disclosure; it has not been evaluated for pass-through or selective emphasis.
 
 ---
 
@@ -9914,6 +9966,18 @@ Similarly, revenue divided by electricity sold has a defined aggregate meaning. 
 ### 9.61.2 Two Invalid Inferences
 
 \noindent Institutional production does not make data automatically false: billing incentives can improve accuracy, and independent records can verify entries. Conversely, accuracy within a schema does not make the institution's account of people complete. A correct payment record leaves interests, alternatives, and objections unresolved. Identify the specific omission that changes the inference. Empirical gaps remain investigable, while the Kantian limit concerns the reach of theoretical representation (§9.55.3).
+
+### 9.61.3 An Interview is an Institutional Artifact
+
+\noindent A public assurance about firms' pricing can acquire authority from the institution publishing the research. Evaluating that assurance requires tracing how the underlying account was produced. A manager's answer, its transcript, an extracted passage, a categorical code, and the resulting table are distinct objects. The transition between them depends on questions, access rules, and interpretive decisions. Thomasson's account of created, dependent artifacts supplies questions about those dependencies; the application to empirical records extends the account beyond its treatment of fictional characters (Thomasson, 1999, chapter 3).
+
+In the Federal Reserve pricing study, the interview introduction names monetary policymakers as beneficiaries and promises anonymized transcripts (Dogra et al., 2026, Appendix B). The institutional audience could encourage responsible-sounding accounts of costs and constraints. Confidentiality could instead facilitate candid discussion. Investor calls offer another setting in which reputational and financial incentives can affect what managers disclose. Their public character also permits questions and comparison with subsequent outcomes. A source's audience is therefore part of its evidential history, with effects that need to be investigated rather than presumed.
+
+A strong criticism targets the passage from institutionalized account to authoritative conclusion. The claim that a firm can explain itself clearly does not establish that its explanation exhausts the causes of its conduct. Nor does an unmentioned influence disappear from the process. Conversely, accounts of raising margins do not by themselves establish deception or wrongful conduct. The report contains such accounts alongside descriptions of constraints, making them important contrary cases for any blanket allegation of sanitization. M5 §5.14.5 preserves both kinds of passage.
+
+The moral issue concerns the principle governing public reliance. A customer facing a consequential price increase can reasonably demand that an assurance of restraint distinguish reported intention, operational constraint, realized pricing, and ethical justification. Respondents can also have reasonable confidentiality claims. Protected scrutiny, explicit protocols, preserved contrary cases, narrower conclusions, and independent outcome evidence are feasible alternatives to unrestricted disclosure. Their relative burden depends on the claim's consequences and the information required to assess it (Scanlon, 1998, chapters 4–5).
+
+Accurate construction of a table can coexist with an unjustified assurance. A code that faithfully records a manager's statement establishes something about that statement under the coding rule. Its use as evidence about customer burdens requires a further connection. The artifactual perspective locates decisions for which researchers and institutions can give reasons; it leaves the truth of the represented claims open to disciplined inquiry and correction.
 
 ## 9.62 Reasons Owed to the People Represented
 
@@ -17874,6 +17938,10 @@ Primary-source URLs, dates, document identities, and the relevant mechanisms wer
 
 [Abstraction, institutions, and consumer harm](../58_Abstraction_Institutions_and_Explanation/README.md) asks which institutional observations change a premise or distinguish competing mechanisms. Its [comparison activity](../58_Abstraction_Institutions_and_Explanation/DISCUSSION.md) links the utility-call case to the meaning of heterogeneity in pricing models. Each requested detail should explain a specific relationship between the observed record and the household burden.
 
+## Price-Setting Interviews and Investor Communication
+
+[Price-Setting Interviews and Investor Communication](PRICE_SETTING_INTERVIEWS.md) examines the NY Fed report, competing audience effects, coding and pass-through interpretation, and data as artifacts. The [source register](price_setting_sources.json) records public access and precise reading scope. The [existing conference-call exercise extension](../../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) includes a fixed starting set, counterevidence, coding fields, and staged student LLM instructions. M2 §2.33.4, M5 §§5.14.5–5.14.6, and M9 §9.61.3 develop the comparison.
+
 ---
 
 ## Source: 03_Data_and_Code/Utility_Cost_Recovery/README.md
@@ -18105,6 +18173,10 @@ Use [Evidence Standards and Reasonable Protection](../Evidence_Standards/README.
 ## Interpretation and Causal Authority
 
 Read M5 §5.28.1 and M9 §9.90.2. State whether the question concerns meaning, institutional responsibility, a mechanism, or an intervention effect, then defend the evidence standard appropriate to that question. Use the [source-based argument exercise](../Philosophical_Arguments/CAUSAL_AUTHORITY.md) to assess the claim that a preferred causal design should organize all empirical work. Retain the strongest defense of the source and identify a reason to reject the proposed criticism.
+
+## Research Interviews and the Audience for Pricing Accounts
+
+The [conference-call extension](../../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) compares Federal Reserve research interviews with investor communication. Apply the same distinction between reported plans and customer outcomes used in the utility exercise. Record how questions, confidentiality, excerpt selection, and coding produce the research artifact. Test audience-related restraint against candid counterexamples and differences in firms, products, and timing.
 
 ---
 
@@ -22612,6 +22684,10 @@ The earnings-call corpus supplies qualitative evidence about a process. Its prev
 - [Utility Disclosures, Qualitative Evidence, and Affordability](../../07_Labs/Qualitative_Evidence/README.md)
 - [Retail Availability and Customer Access](../../03_Data_and_Code/Retail_Accessibility/README.md)
 - [Network Compression and Customer Decisions](../../03_Data_and_Code/Graph_Coarsening/README.md)
+
+## Extension: Interviews and Investor Communication
+
+Apply the source-and-claim distinction to [pricing interviews and investor calls](../../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md). Compare monetary-policy audiences and confidentiality with investor audiences and analyst questioning. Keep contrary passages and explain whether the contrast concerns an account, an implemented practice, or a customer outcome. This optional extension uses the existing discussion and adds no required meeting or assessment.
 
 ---
 
@@ -33706,11 +33782,193 @@ Write a connected argument giving the decision, the supported evidence, a genera
 
 ---
 
+## Source: 01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md
+
+# Price-Setting Interviews and Investor Communication
+
+A pricing analyst must decide whether managers' accounts justify an assurance that firms absorb cost increases or a concern that they use those increases to expand margins. Both conclusions depend on how the accounts were elicited and what they describe. Comparing research interviews with investor calls makes the production of evidence part of the substantive inquiry. Use this guide with the [existing earnings-call exercise](../../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md), M5 §5.14.5, and M9 §9.61.3.
+
+## Sources and the Comparison
+
+The focal working paper develops pricing categories from interviews and examines pricing responses in subsequent surveys [(Dogra et al., 2026)](https://www.newyorkfed.org/research/staff_reports/sr1217). Its contribution includes access to decision processes, contractual constraints, product portfolios, and managers' explanations for changing prices. These accounts can reveal distinctions that a predetermined regression specification would miss.
+
+| Evidence | Population and Timing | Observation and Access |
+| --- | --- | --- |
+| Qualitative interviews | 33 business contacts of the Atlanta, Cleveland, and New York Feds; four interviews in March 2020 and 29 in April–October 2021 | Managerial accounts; public questionnaire and selected anonymized passages; proprietary full transcripts |
+| Follow-up surveys | December 2022–January 2023 and December 2025; regional business panels | Reported past changes, forecasts, and hypothetical responses; Table D.1 distinguishes respondents from regression samples |
+| Existing course calls | November 2, 2021–November 2, 2026; selected listed companies | Public numerical teaching export, source URLs, and course-authored interpretation cases; full transcripts are outside the export |
+| Additional contemporaneous example | PepsiCo, October 5, 2021 | Issuer-hosted corrected Q&A transcript, especially pp. 6–7; linked separately from the fixed course corpus |
+
+The public interview material does not permit a verified same-firm linkage. The course corpus starts after the qualitative interviews ended. Sector comparisons and the additional call provide contextual contrasts; they do not identify an effect of changing the audience. Private firms, business-to-business contracts, regulated prices, and listed consumer brands face different pricing opportunities. Firm composition, date, product, question, and speaker role must remain visible.
+
+## The Audience Hypothesis
+
+A manager speaking to monetary-policy researchers may emphasize necessity, competitive discipline, or cost absorption to present the business as responsible. The same manager addressing investors may emphasize pricing power, successful execution, and margin recovery. This hypothesis concerns selective emphasis and disclosure. It does not establish deliberate deception, propaganda, or a difference in actual pass-through.
+
+There are plausible opposing mechanisms. Confidentiality can reduce reputational concerns and enable detailed discussion of internal pricing. Public calls expose claims to analyst questioning, subsequent performance, and scrutiny by customers and competitors. Investor communication can also conceal conduct that would attract criticism. Evidence about informational content in calls motivates distinguishing prepared remarks from analyst discussion [(Matsumoto, Pronk, and Roelofsen, 2011)](https://pure.eur.nl/en/publications/what-makes-conference-calls-useful-the-information-content-of-man/). Greater information content for investors does not establish completeness about consumer burdens.
+
+The earlier interview literature explicitly considers incentives to conceal information and limits to articulating one's own motives (Blinder et al., 1998, chapter 1, printed pp. 8–10). These concerns supply a basis for examining the setting, without assuming that all interview evidence is unreliable.
+
+The interview opening explicitly connects the research to monetary policymakers, promises to omit the respondent's and firm's names from transcripts, permits stopping the recording, and says there are no wrong answers (Appendix B, printed pp. 51–52; PDF pp. 53–54). These features support competing predictions about candor. The claim in the recording request that transcription eliminates interviewer bias is too strong: preserving words helps subsequent review while leaving selection, question wording, probing, and interpersonal effects in place. The guide includes prompts about macroeconomic information, wage connections, cost pressure, and changing pricing power. Record whether an answer was volunteered or followed a prompt; the published guide is not a complete record of which prompts each interviewee received.
+
+## Compare Passages That Can Challenge the Hypothesis
+
+The [PepsiCo Q&A](https://investor.pepsico.com/docs/album/investors/q3-2021/q3-2021-pep_transcript_e74t1tek8hxymhgv.pdf), pp. 6–7, supplies a concrete investor-facing example. The CFO discusses expected cost recovery through pricing and its timing. An analyst then asks about elasticity; the CEO reports lower price sensitivity and offers several possible explanations, including reduced attention to prices. These are management's claims and conjectures. The passage supplies neither a verified elasticity estimate nor a measured causal effect of consumer inattention.
+
+Preserve counterevidence from the interviews. A real-estate respondent describes prices rising faster than costs, and a construction respondent describes increasing margins after securing enough business (printed p. 39; PDF p. 41). Retail accounts describe preserving prices on sensitive products while recovering margins elsewhere (printed p. 22; PDF p. 24). The interviews therefore include claims about pricing opportunities as well as constraints. A firm can face elastic demand on one item and exercise pricing power on another. Those propositions can both be true.
+
+Use the comparison to ask which decisions each audience makes salient. In the public call, an analyst's question makes elasticity explicit. In the research interview, a question about cost pressure can make cost recovery explicit. A difference in emphasis becomes evidence of sanitization only with further support concerning comparable opportunities to disclose, systematic omission, or conflicting accounts of the same event. Coding every reference to competition as restraint would build the desired conclusion into the measurement.
+
+## Where the Focal Interpretation Needs Scrutiny
+
+| Claim or Analytical Choice | Consequential Issue | Evidence or Analysis That Would Help |
+| --- | --- | --- |
+| Silence about aggregate expectations establishes their unimportance; conclusion, printed p. 41 | Awareness, willingness to disclose, vocabulary, prompting, and the transmission through own-cost expectations affect what is said. An unmentioned influence can operate through suppliers or an organizational routine. | Compare explicit denials, silence, prompted answers, and operational records; examine mediated channels and decisions over time. |
+| Bureaucratic firms can articulate their decision process; conclusion | An explanation rehearsed for employees or stakeholders can be informative and institutionally selective. Articulacy alone establishes neither accuracy nor completeness. | Compare roles, internal decision documents where authorized, customer accounts, and later outcomes. |
+| Past and expected cost-price regressions measure pass-through; Table 11 | Simultaneous demand changes, product mix, common reporting error, and average versus marginal costs complicate a causal interpretation. Employment calibration does not remove selection within cells. | Report the weighting formula and cell counts; compare price and cost definitions; assess alternative weights, trimming, omitted shocks, and response selection. |
+| An insignificant aggregate-inflation coefficient supports a small role | Nonrejection leaves meaningful magnitudes possible. Conditioning on expected own costs can remove a channel through which aggregate beliefs operate. | Report intervals, a substantively justified equivalence margin, and the total versus conditional relationship. |
+| Hypothetical cost shocks give a causal response; pp. 29–30 | The design elicits conditional plans. Implementation, respondents' interpretation of competitor reactions, shock persistence, and their understanding of the baseline require separate evidence. | Comprehension checks, explicit shock scope, alternative wordings, and subsequent realized decisions. |
+| Cross-wave hypothetical means; Table 12 | The second wave reminds respondents of baseline expected prices; the first does not. The paper itself says this question is not comparable across waves. | Keep wave estimates separate; test wording within a common population before interpreting a temporal change. |
+| Lower labor-cost pass-through; pp. 33–34 and Appendix E | The reported revision is conditional on respondents saying they would change their answer. Labor and nonlabor follow-ups appear sequentially, and the shock is an increment to total cost growth attributed primarily to one source. | Retain the conditional denominator; assess order effects and comprehension; distinguish a wage-rate increase from the stated total-cost scenario. |
+| Matched-firm comparisons | Matching addresses turnover in observed firms while leaving selective panel retention, changing products, reporting, and economic conditions. | Compare retained and nonretained firms, disclose item-specific samples, and assess differential response. |
+| Percentage pass-through below one shows firms absorb the dollar cost | Percentage and dollar changes have different denominators when price exceeds cost. | Report units, baseline margins, product mix, and dollar as well as percentage pass-through. |
+
+The last issue has a useful exact example. With a fixed dollar margin, price equals cost plus that margin. Raising price by the entire dollar increase in cost preserves the margin while producing a smaller percentage increase in price. Evidence and theory on this distinction appear in [Sangani (2026)](https://kunalsangani.com/files/complete_passthrough_live.pdf). The focal paper acknowledges this possibility in its discussion of dollar targets. It should remain beside any broader interpretation of incomplete pass-through as consumer protection. Even genuine cost absorption can reflect profit maximization under demand constraints; ethical restraint requires a further argument.
+
+The paper's macroeconomic conclusions also require an aggregation argument. An individual firm's direct account of labor costs leaves open labor embodied in purchased inputs, changes in capacity, and demand channels. Evidence concerning the firm's own forecast conditional on its own costs differs from the total role of expectations in inflation. The qualitative findings can discipline theories without uniquely identifying the historical contribution of each mechanism.
+
+## Assess the Automated Coding as a Measurement Procedure
+
+The focal implementation uses the `all-MiniLM-L6-v2` sentence encoder, semantic similarity, prompts, keywords, and thresholds. This differs from asking a generative assistant for a narrative interpretation. Appendix C allows chunks containing interviewer questions and respondent answers. A question can therefore supply the very vocabulary the retrieval rule seeks. Separate the question from the answer during assessment, preserve negation, and require respondent evidence for a positive code.
+
+Table 2's pooled reader agreement does not describe every construct equally. Inspect construct-level agreement and the frequency of positive labels; agreement between people who use a shared framework establishes consistency under that framework. It does not validate the account against actual transactions. Prompt and threshold selection should be distinguished from evaluation on an untouched set of firms. Appendix C also contains an elasticity prompt whose wording associates more elastic demand with greater scope to raise prices. Its intended interpretation and any effect on classification merit checking against the implementation; the wording alone does not prove that reported classifications are wrong.
+
+Assess independence in related call research too. The dictionary and GPT-based indices in [Weber et al. (2025)](https://doi.org/10.1016/j.strueco.2025.04.005) share construct definitions and elements of their development process. Agreement between them is useful sensitivity evidence with possible common errors. The principal regressions use quarterly aggregates, so the number of calls is not the number of independent macroeconomic observations. Their paper describes the regressions as descriptive and acknowledges disclosure incentives, selected firms, and uneven robustness. Preserve those qualifications when discussing implicit coordination. An optimistic statement about overcoming a cost increase can describe successful adaptation without establishing collusion or consumer harm.
+
+## Data as an Artifact and the Reasons Owed to Others
+
+The dependence of fictional characters on acts of creation and sustaining practices motivates questions about the identity and history of research objects [(Thomasson, 1999, chapter 3)](https://www.cambridge.org/core/books/abs/fiction-and-metaphysics/fictional-characters-as-abstract-artifacts/CE4968D080D4B81C9DE76FF589C70017). Applying those questions to data is a course extension of the artifactual account. An interview transcript and a coded table depend on human practices; the transactions and burdens they purport to describe need not depend on that particular record.
+
+The firm selects a representative, the interviewer frames a question, the respondent chooses an explanation, a transcript preserves selected features of speech, and analysts produce excerpts and categories. Each resulting object has a purpose, a version, and rules governing access and correction. A code for cost absorption is a new research classification. It may accurately represent an account while leaving actual cost absorption unresolved. Human construction gives reasons to investigate these transitions; it supplies no inference that every statement is fictional or that interpretation is unconstrained.
+
+The contractualist question concerns the principle governing reliance on those objects. Could affected customers reasonably reject a public assurance based solely on firms' accounts when feasible checks address serious risks of omission? Researchers and respondents can reasonably object to demands for unrestricted confidential transcripts. Narrower claims, complete public protocols, protected independent review, sensitivity analyses, and outcome evidence provide alternatives. The duty is to offer a defensible justification commensurate with the claim and its consequences. A suspicion about audience incentives neither establishes misconduct nor removes the obligation to investigate it.
+
+## Related Reading and Access
+
+An Australian comparison places earnings-call indicators alongside indicators from confidential liaison notes and a business survey; the series broadly track one another (Cokis, Windsor, and Zang, 2023, Graph 2). This provides a useful challenge to an automatic ranking of sources by candor. Similar aggregate movements can coexist with common shocks, shared omissions, or differences at the firm level. They do not establish the truth of every account.
+
+The [source register](price_setting_sources.json) records versions, reading scope, and local acquisition. The review follows the focal bibliography into pricing surveys, open-ended methods, pass-through measurement, and earnings-call research, with philosophy linked to existing course readings. It is a targeted review of these connections; the full inflation literature and every cited work have not been read.
+
+- [Haaland et al. (2025), April working-paper version](https://www.econtribute.de/RePEc/ajk/ajkdps/ECONtribute_362_2025.pdf), especially pp. 15–18: open-ended questions can reduce imposed response categories while introducing selective response, ambiguous interpretation, effort differences, and coding choices. The published JEL version is separately identified in the register.
+- [Windsor and Zang (2023)](https://www.rba.gov.au/publications/rdp/2023/2023-06.html) and [Cokis, Windsor, and Zang (2023)](https://www.rba.gov.au/publications/bulletin/2023/sep/reading-through-the-lines-price-setting-indicators-from-earnings-calls.html): central-bank research already uses investor communication alongside liaison information. Institutional affiliation and communication channel are separate dimensions.
+- [Matsumoto, Pronk, and Roelofsen (2011)](https://doi.org/10.2308/accr-10034), with an accessible [earlier dissertation chapter](https://repub.eur.nl/pub/18013/): analyst questioning can contribute information beyond management's presentation. The chapter and published article are distinct versions.
+- [Blinder et al. (1998), chapter 1](https://www.russellsage.org/sites/default/files/blinder_chapter1_pdf.pdf): contrasts direct questions about pricing theories with econometric inference and discusses the dependence on respondents' recognition of their reasons.
+- [Existing qualitative-methods guide](README.md): contextual interpretation, transparent coding, contrary cases, and reporting standards.
+
+Public links and original teaching analyses are released. Downloaded research copies remain local; accessibility alone does not establish redistribution rights. No proprietary transcript was accessed, no firms were deanonymized, and no empirical estimate of a Fed-audience effect or pricing effect was produced.
+
+---
+
+## Source: 03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md
+
+# Pricing Accounts Across Research Interviews and Investor Calls
+
+A consumer-policy team is considering an assurance that businesses generally absorb cost increases. Extend the existing conference-call exercise by comparing the evidence for that assurance with managers' research interviews. The question is whether the accounts reflect different pricing conditions, different incentives to describe those conditions, or both. This is optional ungraded practice. It adds no assignment requirement.
+
+## Assemble the Course Context
+
+Give your LLM the current `course.json`, `COURSE_MAP.md`, M5 §5.14, M9 §§9.60–9.63, this folder's [README](README.md), [data dictionary](DATA_DICTIONARY.md), and [methods guide](../../01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md). Ask it to identify the decision, available evidence, missing evidence, and relevant course distinctions before analyzing any passages. Record the provider, model/version if supplied, date, prompt, source versions, and material human revisions. An LLM without web or file access must state that limitation.
+
+Run the existing offline programs as instructed in the README. They measure coverage, dictionary matches, and disclosure. Their pricing-method dictionary was not designed to detect cost pass-through, moral restraint, or propaganda. A low hit rate cannot answer the new question. Preserve the existing data and results; place any new annotations in a separate local file with their own codebook and provenance.
+
+The committed export contains numerical metadata and course-authored paraphrases. Use source links to read public passages. Do not assume that an assistant can retrieve underlying transcripts from the export or upload the local original bundle to an external service. An unavailable full passage remains unavailable. The interview appendix offers selected excerpts, not the complete confidential interviews.
+
+## State Predictions Before Coding
+
+Write two competing explanations and evidence that would weaken each:
+
+1. **Audience-related restraint:** managers emphasize necessity and constraints when speaking to monetary-policy researchers and pricing power when addressing investors. Comparable accounts that reverse the pattern, or detailed opportunities discussed in research interviews, weaken a blanket version of this claim.
+2. **Candor and economic context:** confidentiality permits frank discussion, while actual product, contract, and demand differences explain much of the contrast. Consistent, unexplained contradictions about the same decision across audiences would weaken this account.
+
+Selective emphasis, mistaken recollection, omission, and an affirmative falsehood are different findings. Deliberate deception requires additional evidence concerning knowledge and intent. Leave intent unclassified when the evidence does not establish it.
+
+## Read the Fixed Starting Set
+
+Use the December 2026 [NY Fed report](https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1217.pdf). Page references below give printed pages first and PDF pages in parentheses. The [source register](../../01_Resources/42_Qualitative_Evidence/price_setting_sources.json) records the exact version and access scope.
+
+| Source Location | Course-Authored Description | Question for the Reader |
+| --- | --- | --- |
+| Appendix B, pp. 51–52 (53–54) | The introduction names monetary policymakers and promises anonymized transcripts. | How might policy relevance and confidentiality affect answers in opposite directions? |
+| Appendix B, pp. 54–61 (56–63) | Prompts cover information inputs, wage links, costs, and increased pricing ability. | Was a topic volunteered, prompted, denied, or simply absent from the available excerpt? |
+| Pricing portfolios, p. 22 (24) | Retail accounts discuss different pricing responses across products. | Does an aggregate claim of restraint conceal transfers across customers or items? |
+| Demand and margins, p. 39 (41) | Respondents describe opportunities to increase margins or prices beyond costs. | What remains of the sanitization hypothesis after retaining these cases? |
+| Conclusion, p. 41 (43) | The argument uses nonmention to infer that a proposed influence is unimportant. | What conditions connect the absence of a report to the absence of a mechanism? |
+| [PepsiCo Q&A, October 5, 2021](https://investor.pepsico.com/docs/album/investors/q3-2021/q3-2021-pep_transcript_e74t1tek8hxymhgv.pdf), pp. 6–7 | The CFO discusses expected recovery of cost inflation; the CEO answers an elasticity question with reported lower sensitivity and possible explanations. | Which statements concern plans, realized changes, or conjectures? What did the analyst's question elicit? |
+
+This set is purposeful and cannot estimate prevalence. PepsiCo is an additional contextual example outside the fixed course dataset. There is no claim that it was an interview participant. Do not infer interview identities from sector, size, or quotations.
+
+## Preserve the Unit and Its Construction
+
+Use a question plus the relevant answer and necessary adjoining context as the interpretive unit. Code the respondent's claim separately from the question. For prepared remarks, mark the absence of an immediate eliciting question. Retain these fields:
+
+| Field | Meaning |
+| --- | --- |
+| `source_id`, `url`, `version`, `locator` | Reproducible source identity and page, paragraph, or call turn |
+| `firm_id`, `event_date`, `sector`, `product`, `customer_type` | Known context; unknown values remain unknown |
+| `channel`, `speaker_role`, `segment` | Research interview, prepared statement, or investor Q&A; distinguish management from analyst speech |
+| `question_context`, `elicitation` | Prompted, volunteered, unclear; exact prompt only when observed |
+| `cost_definition`, `price_definition`, `units`, `horizon` | Total or marginal costs, wages or labor costs, percentage or dollars, and relevant time |
+| `constraint`, `pricing_opportunity`, `stated_reason` | Multiple codes allowed; keep operational constraints separate from moral reasons |
+| `claim_status` | Past action, present practice, intention, conditional plan, conjecture, denial, or unclear |
+| `counterevidence`, `alternative_reading` | Passages or interpretations that challenge the proposed claim |
+| `support`, `missing_evidence` | What the source establishes and what remains needed |
+| `access_scope`, `reviewer`, `model_record` | Full document versus selected excerpt, human review, and model provenance |
+
+Do not count multiple excerpts from one firm as independent firms. Treat discussion of several products as potentially overlapping codes. Anonymized interview IDs are not linkable public-company identifiers. Distinguish “no mention in the reviewed material” from an explicit denial and from an observed absence of the behavior.
+
+## Prompts for Independent LLM Use
+
+Run the following stages separately and preserve the outputs. Review source support yourself. Multiple responses from one model do not constitute independent human validation.
+
+**Source assessment**
+
+> Use only the supplied documents and successfully retrieved public sources. List what you actually accessed, its version and locator. Identify the managerial decision, population, dates, priced object, and observation unit. Check whether the interview and call samples can be matched by firm, product, and period. Return unknown when necessary. Do not identify anonymous interview participants or invent missing transcript text.
+
+**Evidence extraction**
+
+> Apply the supplied fields to each question-and-answer unit. Separate interviewer or analyst language from the respondent's claims. Permit constraints and pricing opportunities in the same unit. Distinguish description, intention, conjecture, and moral justification. Supply a short source-supported paraphrase, an exact locator, the strongest alternative reading, and the evidence needed to resolve it. Do not infer actual pass-through, truthfulness, or intent from sentiment alone.
+
+**Competing explanations**
+
+> Assess the audience-related restraint hypothesis and the confidentiality/context explanation symmetrically. For each, identify supporting passages, contrary passages, and unresolved comparisons. Explain how question wording, role, business model, and economic timing could generate the observed accounts. State what evidence would warrant selective-emphasis, contradiction, or deliberate-deception claims, and which of those thresholds the available material meets.
+
+**Artifact assessment**
+
+> Trace the sequence from pricing event to selected speaker, question, response, recording, transcript, published excerpt, code, and public conclusion. Identify the human choices and access rules at each transition. Apply Thomasson's account as an analogy about creation and dependence; do not attribute a theory of marketing data to her or infer that constructed evidence is false. Explain which omitted feature would change the analytical question.
+
+**Scanlonian assessment**
+
+> Formulate a principle allowing public reliance on managerial accounts, identify the strongest individual complaint against it, and compare feasible alternatives. Include customers' exposure to misleading reassurance and respondents' confidentiality interests. Give the strongest defense of the study and of the proposed criticism. Separate empirical uncertainty, moral permissibility, and a legal allegation. Recommend a proportionate inquiry or narrower claim, with a condition for revision.
+
+## Make the Comparison Reproducible
+
+Two readers should code independently before discussing disagreements. If only one reader is available, disclose that arrangement. Blind the coding stage to the preferred hypothesis where feasible while retaining context needed for interpretation. Freeze definitions before evaluating additional cases. Include unsuccessful retrievals and a sample of passages outside keyword hits. Evaluate agreement by construct and channel; agreement on selected positive examples is neither recall nor accuracy against real pricing behavior.
+
+An observed difference in coded accounts is a descriptive difference for the specified sources. To estimate an audience effect, a stronger design could vary the disclosed audience while holding the scenario and wording constant, subject to appropriate research approval and truthful consent. It would identify an effect on elicited statements under that design. A same-firm, same-product, same-period observational comparison improves comparability but still leaves question selection and strategic disclosure. Actual pass-through additionally requires price and cost evidence with a defined shock, horizon, and identification argument.
+
+Deliver a source table, the two predictions, coded cases with contrary evidence, an artifact history for one case, and a reasoned recommendation. State any claim you revised. Report no numerical audience effect from the supplied sources. The published appendix cannot supply the denominator of all relevant statements in the confidential transcripts.
+
+## Discussion in the Existing Session
+
+Use the comparison as an extension of S07's source-and-claim discussion. Apply the same distinction between an announced recovery plan and a realized customer charge already used in the utility-call activity. In Session 2, identify how a transcript and a code become different research artifacts. In Session 14, defend the principle governing reliance on such evidence and the feasible terms of correction. These applications preserve the existing meeting and assessment structure.
+
+---
+
 ## Resource Metadata: curated
 
 Source: 01_Resources/RESOURCE_CATALOG.json
 
-138 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
+139 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
 
 ---
 
@@ -36136,11 +36394,29 @@ Rights or Access: Original analysis and links public; source PDFs excluded from 
 
 ---
 
+### curated:QE01 | Price-Setting Interviews and Investor Communication
+
+Source URL: https://www.newyorkfed.org/research/staff_reports/sr1217
+
+Modules: M2, M5, M9
+
+Priority: Optional
+
+Focus: Compare Federal Reserve pricing interviews with investor calls; examine elicitation, reporting incentives, coding, pass-through claims, and data as artifacts.
+
+Teaching Suggestion: Extend the existing conference-call exercise in Sessions 2, 7, and 14.
+
+Cautions: Targeted source review; anonymous interviews cannot be linked to public issuers, and the fixed call corpus begins after the qualitative interviews. No audience effect, pricing effect, or deceptive intent is estimated.
+
+Rights or Access: Original analysis and source links public; downloaded reference PDFs local only.
+
+---
+
 ## Resource Metadata: additional
 
 Source: 01_Resources/00_Index/resource_catalog.json
 
-739 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
+740 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
 
 ---
 
@@ -49149,3 +49425,21 @@ Teaching Suggestion: Evidence and reasonable-rejection exercise with student LLM
 Cautions: Full commentary unavailable; verified title and research passages distinguished from argument reconstruction. No microdata reanalysis, prevalence estimate, or allegation of misconduct.
 
 Rights or Access: Public research copies; commentary full text unavailable
+
+---
+
+### additional:pricing-interviews-investor-calls | Price-Setting Interviews and Investor Communication
+
+Source URL: https://www.newyorkfed.org/research/staff_reports/sr1217
+
+Modules: M2, M5, M9
+
+Priority: optional
+
+Focus: Compare Federal Reserve pricing interviews with investor calls; examine elicitation, reporting incentives, coding, pass-through claims, and data as artifacts.
+
+Teaching Suggestion: Staged LLM source assessment, coding, counterevidence, artifact history, and Scanlonian evaluation.
+
+Cautions: Targeted source review; anonymous interviews cannot be linked to public issuers, and the fixed call corpus begins after the qualitative interviews. No audience effect, pricing effect, or deceptive intent is estimated.
+
+Rights or Access: Public sources; proprietary interview transcripts unavailable

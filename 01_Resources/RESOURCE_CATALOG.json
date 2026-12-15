@@ -4198,6 +4198,29 @@
         "50_Chicago_Price_Theory_and_Moral_Justification/PRICING_REASSURANCE_VERIFICATION.md"
       ],
       "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "QE01",
+      "category": "42_Qualitative_Evidence",
+      "title": "Price-Setting Interviews and Investor Communication",
+      "url": "https://www.newyorkfed.org/research/staff_reports/sr1217",
+      "owner": "Original course assessment; source authors recorded separately",
+      "priority": "Optional",
+      "kind": "Source comparison and student LLM workflow",
+      "modules": [
+        "M2",
+        "M5",
+        "M9"
+      ],
+      "focus": "Compare Federal Reserve pricing interviews with investor calls; examine elicitation, reporting incentives, coding, pass-through claims, and data as artifacts.",
+      "teaching_use": "Extend the existing conference-call exercise in Sessions 2, 7, and 14.",
+      "cautions": "Targeted source review; anonymous interviews cannot be linked to public issuers, and the fixed call corpus begins after the qualitative interviews. No audience effect, pricing effect, or deceptive intent is estimated.",
+      "rights": "Original analysis and source links public; downloaded reference PDFs local only.",
+      "local_files": [
+        "42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md",
+        "42_Qualitative_Evidence/price_setting_sources.json"
+      ],
+      "reviewed_on": "2026-12-15"
     }
   ],
   "scope": "Curated resource library covering the sample syllabus and AI-assisted coding. Sources are material for later lesson design, not validated assignments."

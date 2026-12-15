@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[box,text width=3.45cm,minimum height=1.35cm] (event) at (1.7,0) {\textbf{Pricing decision}\\Product, costs, demand,\\contract, and timing};
+\node[box,text width=3.45cm,minimum height=1.35cm] (interview) at (6.1,1.35) {\textbf{Research interview}\\Policy audience, prompts,\\confidentiality};
+\node[orangebox,text width=3.45cm,minimum height=1.35cm] (call) at (6.1,-1.35) {\textbf{Investor call}\\Prepared claims, analyst\\questions, public scrutiny};
+\node[box,text width=3.25cm,minimum height=1.35cm] (record) at (10.6,0) {\textbf{Research artifact}\\Transcript, selected excerpt,\\code, and version};
+\draw[edge] (event.east) -- (interview.west);
+\draw[accent] (event.east) -- (call.west);
+\draw[edge] (interview.east) -- (record.west);
+\draw[accent] (call.east) -- (record.west);
+\node[box,text width=5.1cm,minimum height=1.25cm] (compare) at (3.3,-4.1) {\textbf{Compare accounts}\\Match context; retain prompts,\\constraints, and contrary cases.};
+\node[orangebox,text width=5.1cm,minimum height=1.25cm] (action) at (9.2,-4.1) {\textbf{Justify the conclusion}\\Check outcomes and affected\\people's reasons; allow correction.};
+\draw[edge] (record.south) -- (10.6,-2.7) -- (3.3,-2.7) -- (compare.north);
+\draw[accent] (compare) -- (action);
+\node[anchor=north,align=center,text width=12.4cm,font=\footnotesize] at (6.1,-5.5) {Conceptual comparison: firms are not matched across audiences.\\Different accounts leave their cause and pricing outcomes to be established.};
+\end{tikzpicture}

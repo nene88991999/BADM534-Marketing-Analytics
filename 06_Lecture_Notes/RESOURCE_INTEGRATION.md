@@ -380,3 +380,7 @@ M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to 
 ## Personalized Pricing and the Authority of Reassurance
 
 The [source guide](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md) and [source record](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/pricing_reassurance_sources.json) support M4 §4.32.1, M6 §6.60.1, M8 §8.37.1, and M9 §§9.14.2 and 9.92.6. Sessions 5, 9, and 14 retain their existing counts and timing. The critique preserves favorable findings, version-specific welfare benchmarks, and the full-commentary access gap.
+
+## Pricing Interviews and Investor Communication
+
+The [source assessment](../01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md) and [student workflow](../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) extend the existing earnings-call example. M2 §2.33.4 addresses production of the record; M5 §§5.14.5–5.14.6 addresses audience, prompts, silence, and coding; M9 §9.61.3 connects artifactual dependence with justified reliance. Sessions 2, 7, and 14 retain their lengths and midpoint activities. Research-interview confidentiality and investor disclosure incentives generate competing hypotheses. The public sources do not identify a same-firm audience effect.

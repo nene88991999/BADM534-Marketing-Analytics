@@ -141,3 +141,7 @@ M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to 
 ## Personalized-Pricing Assessment
 
 Sessions 5, 9, and 14 connect price sensitivity, experimental precision, and the justification of public reassurance. The shared editable TikZ figure in Session 14 distinguishes purchasing responses, welfare conditions, permissible rules, and the actual policy comparison. The [student exercise](../07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md) fits the existing midpoint activity.
+
+## Pricing Accounts Across Audiences
+
+Sessions 2, 7, and 14 connect the existing conference-call example with Federal Reserve pricing interviews and the ontology of data artifacts. The [student extension](../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) contains source locations, coding fields, competing predictions, and LLM instructions. The source JSON maintains the slide counts and activity timing.

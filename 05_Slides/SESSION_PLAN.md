@@ -241,3 +241,7 @@ M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to 
 ## Public Reassurance About Personalized Pricing
 
 Session 5, slide 43, distinguishes price sensitivity from household disadvantage. Session 9, slide 43, adds the distinction between behavioral validation and welfare-based policy advice. Session 14, slide 38, maps the extra premises needed for public reassurance; slide 37 retains the dated policy record. The [25-minute pricing exercise](../07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md) is an optional source choice within the existing midpoint activity. All meetings retain 45 slides and 170 minutes.
+
+## Research Interviews and Investor Communication
+
+Within the existing coverage, Session 2 uses audience and elicitation to explain data production; Session 7 compares pricing accounts and their coding; Session 14 examines justified reliance and correction. The [conference-call extension](../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) is optional practice. No meeting, grade weight, or midpoint allocation changes.

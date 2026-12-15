@@ -226,15 +226,15 @@ Long documents and repeated records can dominate term-weighted summaries. A busi
 
 Source: M5, Section 5.12, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 18: Which Pricing Statements Deserve Review?
+## Slide 18: Pricing Accounts and Their Audiences
 
-- A retailer reviews competitors' public pricing communication.
-- A keyword occurrence supplies a reading lead.
-- Define the priced object, timing, and evidence before interpreting adoption.
+- Compare research interviews with investor-facing pricing accounts.
+- Policy relevance and confidentiality can affect disclosure in opposite directions.
+- Define the product, cost, timing, question, and speaker before interpreting restraint.
 
-The supplied corpus includes core terms for pricing methods and shelf-label infrastructure. Among observed calls, core-call rates are 2.90% in retail, 2.02% in restaurants, and 10.49% in the selected comparison group. These are call-weighted disclosure rates.
+The NY Fed report draws on contacts of the Atlanta, Cleveland, and New York Feds. Its protocol names monetary policymakers and promises anonymized transcripts. Test selective emphasis against confidentiality-induced candor and genuine economic differences. The existing call corpus begins after the qualitative interviews ended; the anonymous firms cannot be linked to issuers. A dictionary hit in the existing pricing-method exercise does not measure cost pass-through.
 
-Source: M5, Section 5.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
+Source: M5 §§5.14.5–5.14.6; Dogra et al. (2026), §2 and Appendix B. ../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md
 
 ## Slide 19: Speaking Time Changes the Comparison
 
@@ -250,27 +250,27 @@ Raw counts rank management higher, whereas exposure-adjusted intensity is slight
 
 Source: M5, Section 5.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 
-## Slide 20: Same Vocabulary, Different Evidence
+## Slide 20: Retain Evidence Against the Hypothesis
 
-- Amazon: current price information; Eventbrite: advertising cost per click.
-- Wendy's: planned tests; Kroger: shelf-label infrastructure.
-- A claim about use still requires evidence on implementation and outcomes.
+- PepsiCo, October 2021: expected cost recovery and reported lower price sensitivity.
+- Fed interviews also describe margin expansion and prices rising beyond costs.
+- An account, a conditional plan, and an observed pricing outcome require different support.
 
-Seven purposeful, source-linked paraphrases are provided in interpretation_cases.csv. They are examples of construct distinctions, not a representative precision sample. Delta's January 2025 question recorded as management/prepared also motivates reviewing heuristic speaker boundaries.
+Read the issuer-hosted Q&A, pp. 6–7, with the analyst questions, and the interview report, printed p. 39. PepsiCo is an additional contextual example outside the fixed course corpus; no identity match is claimed. Consumer inattention is management’s conjecture. The interview counterexamples undermine a blanket assertion that all Fed-facing accounts conceal pricing opportunities. Retain the seven existing pricing-method interpretation cases as a separate construct exercise.
 
-Source: M5, Section 5.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
+Source: Dogra et al. (2026), printed pp. 22, 39; PepsiCo Q3 2021 Q&A, October 5, pp. 6–7. ../01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md
 
-## Slide 21: A Text Claim Requires an Interpretive Link
+## Slide 21: How a Pricing Account Becomes Data
 
-Retrieval locates passages; interpretation determines their evidential scope.
+Audience, elicitation, selection, and coding shape the research artifact.
 
-**Figure description:** A source passage becomes a code and then a claim, with context supporting the coding and contrary cases challenging the claim.
+**Figure description:** A pricing decision reaches research interviews and investor calls through distinct audiences and questions. Transcripts, selected excerpts, and codes become research artifacts. Compare supported accounts before assessing outcomes and reasons for action. No same-firm linkage is asserted.
 
-[Editable TikZ](figures/S07_text_evidence.tex)
+[Editable TikZ](../06_Lecture_Notes/figures/M05_pricing_accounts.tex)
 
-A utility’s intention to seek recovery differs from regulatory approval and a collected residential charge. Retain passages that challenge the proposed explanation. A transparent codebook and source trail let another reader inspect the inferential step.
+The diagram is conceptual. Thomasson’s account of created, dependent artifacts motivates questions about the record’s production and preservation; applying it to data is a course extension. Constructed records can be accurate. Absence of a statement can reflect selection or elicitation, so nonmention alone does not rule out a mechanism. Require evidence connecting managerial accounts with prices, costs, and customer burdens.
 
-Source: Marketing Analytics Lecture Notes, corresponding module.
+Source: M2 §2.33.4; M5 §§5.14.5–5.14.6; M9 §9.61.3. ../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md
 
 ## Slide 22: What Does a Utility Statement Establish?
 
@@ -340,7 +340,7 @@ Source: Original conceptual illustration. 05_Slides/assets/PROVENANCE.md.
 - Relevant paraphrases can escape the dictionary.
 - Validate held-out firms or later calls with independently labeled hits and misses.
 
-Run construct_checks.py for eight synthetic sentences. A purposeful case set cannot estimate corpus precision or recall. Probability sampling and appropriate weights are needed for population metrics. No external model or labeling API was run for the supplied course example.
+Run construct_checks.py for eight synthetic sentences. A purposeful case set cannot estimate corpus precision or recall. Probability sampling and appropriate weights are needed for population metrics. No external model or labeling API was run for the supplied course example. For the interview extension, separate respondent evidence from questions before assigning a code. The focal sentence-embedding method can include both within a chunk. Reader agreement evaluates consistency under a codebook, and it leaves the truth of the reported practice unresolved.
 
 Source: M5, Section 5.14, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M05_Text_Social_and_Network_Analysis.md
 

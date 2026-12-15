@@ -419,7 +419,7 @@ Synthetic subscription history: changing the representation changes the availabl
 
 [Editable TikZ](../06_Lecture_Notes/figures/M02_artifact_identity.tex)
 
-Artifact creation involves intended features and sufficient success in realizing them (Thomasson, 2003, 2014). A valid table can contain false entries; an accurate entry can support a narrow claim while leaving a broader interpretation unjustified. Row order is irrelevant under this example’s declared identity rule. A file hash checks bytes, while evidence about the event is needed to check the record. The complete Python program appears in M2 §2.34.
+Artifact creation involves intended features and sufficient success in realizing them (Thomasson, 2003, 2014). A valid table can contain false entries; an accurate entry can support a narrow claim while leaving a broader interpretation unjustified. Row order is irrelevant under this example’s declared identity rule. A file hash checks bytes, while evidence about the event is needed to check the record. The complete Python program appears in M2 §2.34. A research interview and an investor call also depend on audiences, questions, recording, and release rules. M2 §2.33.4 and M5 §5.14.5 trace these choices without identifying construction with falsehood (Thomasson, 1999).
 
 Source: M2 §§2.33–2.34. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 

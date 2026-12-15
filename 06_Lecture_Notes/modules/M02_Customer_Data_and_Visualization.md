@@ -2370,6 +2370,12 @@ For AI-assisted coding, specify both the requested output and the meaning of the
 
 The distinction connects representation to the unity problem discussed in §9.60.4. A database already contains structure. The practical question concerns which actual relationship its structure is warranted to represent. Accurate computation of a join preserves the matching rule while leaving the rule’s substantive interpretation open to assessment.
 
+### 2.33.4 The Audience Enters the Record
+
+\noindent An earnings-call transcript and a research-interview transcript arise from different communicative practices. The selected speaker, intended audience, question, recording, and release conditions help determine what each record contains. A subsequent code for pricing restraint adds a classification whose definition and evidence must be preserved. The resulting dataset is a created object with a history; whether it accurately describes pricing remains answerable to evidence about the events represented.
+
+The account of fictional characters as dependent artifacts motivates questions about creation, identity, and preservation (Thomasson, 1999, chapter 3). Applying those questions to transcripts does not make the businesses or their transactions fictional. It directs attention to the connection between an account and the event it describes. M5 §§5.14.5–5.14.6 compares Federal Reserve research interviews with investor calls, and M9 §9.61.3 considers the reasons owed to people who may rely on their interpretation.
+
 ## 2.34 Worked Example: Retention and Pending Cancellation
 
 Suppose six synthetic accounts are subscribed at the start of January 2027. Four submit explicit cancellation requests during January. One request is completed before 00:00 UTC on February 1, while three remain pending at that cutoff. The other two accounts submit no request. No new subscription or other closure occurs. This constructed history holds events fixed and changes the fields made available for analysis.

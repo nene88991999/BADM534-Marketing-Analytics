@@ -14,7 +14,7 @@
 \noindent{\color{IlliniOrange}\rule{\textwidth}{2pt}}\par
 \vspace{.7cm}
 {\large By Nathan Yang\par}
-{\large December 7, 2026\par}
+{\large December 15, 2026\par}
 \end{titlepage}
 \pagenumbering{roman}
 \hypersetup{pageanchor=true}
@@ -6474,6 +6474,28 @@ in §9.60.4. A database already contains structure. The practical
 question concerns which actual relationship its structure is warranted
 to represent. Accurate computation of a join preserves the matching rule
 while leaving the rule's substantive interpretation open to assessment.
+
+\hypertarget{M02-the-audience-enters-the-record}{%
+\subsection{The Audience Enters the
+Record}\label{M02-the-audience-enters-the-record}}
+
+\noindent \noindent An earnings-call transcript and a research-interview
+transcript arise from different communicative practices. The selected
+speaker, intended audience, question, recording, and release conditions
+help determine what each record contains. A subsequent code for pricing
+restraint adds a classification whose definition and evidence must be
+preserved. The resulting dataset is a created object with a history;
+whether it accurately describes pricing remains answerable to evidence
+about the events represented.
+
+The account of fictional characters as dependent artifacts motivates
+questions about creation, identity, and preservation (Thomasson, 1999,
+chapter 3). Applying those questions to transcripts does not make the
+businesses or their transactions fictional. It directs attention to the
+connection between an account and the event it describes. M5
+§§5.14.5--5.14.6 compares Federal Reserve research interviews with
+investor calls, and M9 §9.61.3 considers the reasons owed to people who
+may rely on their interpretation.
 
 \hypertarget{M02-worked-example-retention-and-pending-cancellation}{%
 \section{Worked Example: Retention and Pending
@@ -13363,6 +13385,99 @@ reviewer can see why a firm was selected. A no-match firm remains in the
 coverage table, and absent text remains unknown. Pricing behavior,
 consumer outcomes, and legal exposure require observations beyond
 disclosure counts.
+
+\hypertarget{M05-pricing-accounts-across-audiences}{%
+\subsection{Pricing Accounts Across
+Audiences}\label{M05-pricing-accounts-across-audiences}}
+
+\noindent \noindent A consumer-policy team considering whether firms absorb cost
+increases needs to distinguish a managerial account from the pricing
+outcome it describes. Research interviews and investor calls offer
+different opportunities to observe those accounts. Monetary-policy
+researchers may elicit explanations about costs, contracts, and
+competition, while investors may reward claims about pricing power and
+margin recovery. Confidentiality can encourage candor, and analyst
+questioning can reveal qualifications. The direction of an audience
+effect remains an empirical question.
+
+The interview study recruits business contacts of the Atlanta,
+Cleveland, and New York Federal Reserve Banks. Its opening statement
+connects the inquiry to monetary policymakers and promises to remove
+personal and firm names from transcripts. The public record contains the
+guide and selected anonymized passages. The full interviews remain
+proprietary (Dogra et al., 2026, §2 and Appendix B). Transcription
+preserves an account for review while leaving the effects of selection,
+wording, and probing to be examined. An analyst should record the
+question as well as the answer and distinguish a volunteered explanation
+from a response to a specific prompt.
+
+The
+\href{https://investor.pepsico.com/docs/album/investors/q3-2021/q3-2021-pep_transcript_e74t1tek8hxymhgv.pdf}{October
+5, 2021 PepsiCo call}, pp.~6--7, supplies an investor-facing comparison.
+Management discusses expected cost recovery and reports lower price
+sensitivity in response to an analyst's question. Possible explanations
+include stronger brands and changes in consumers' attention. These
+statements describe management's account and conjectures. The interview
+study also reports opportunities to increase prices beyond cost growth
+and to raise margins after securing sufficient business (Dogra et al.,
+2026, printed p.~39). Preserving those passages prevents a comparison
+from assuming in advance that research interviews contain only restraint
+and investor calls contain only pricing power.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/M05_pricing_accounts.tex}
+\caption{Pricing decisions reach research interviews and investor calls through different audiences, questions, and disclosure conditions. Transcripts, selected excerpts, and codes become research artifacts. Comparing the accounts requires context and contrary evidence; a pricing or ethical conclusion requires additional support. The diagram is conceptual and does not assert matched firms across the two sources.}\label{fig:M05_pricing_accounts}
+\end{figure}
+
+The existing call corpus begins after the qualitative interviews ended,
+and anonymous interview firms cannot be reliably matched to public
+issuers. A difference between these sources combines possible audience
+effects with firm composition, economic timing, product scope, and
+elicitation. It supports inquiry into those mechanisms. The
+\href{../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md}{extended
+conference-call exercise} preserves that distinction and supplies source
+locations, coding fields, and staged LLM prompts. Its additional 2021
+call remains outside the fixed corpus and is not identified as an
+interview participant.
+
+\hypertarget{M05-silence-coding-and-the-mechanism-claimed}{%
+\subsection{Silence, Coding, and the Mechanism
+Claimed}\label{M05-silence-coding-and-the-mechanism-claimed}}
+
+\noindent \noindent A respondent's failure to mention a factor can reflect low
+salience, limited knowledge, an alternative vocabulary, selective
+disclosure, or the available question. Inferring that the factor has no
+important influence requires an argument connecting its operation to an
+observable report. The conclusion of the pricing study uses nonmention
+to rule out an important role for aggregate inflation expectations
+(Dogra et al., 2026, printed p.~41). That exclusion is stronger than the
+interview evidence establishes. A factor may operate through suppliers,
+own-cost expectations, or organizational routines even when a manager
+does not name it. Qualitative evidence remains valuable for discovering
+those processes and challenging a model's description of decision
+making.
+
+The automated procedure creates another interpretive step. The study
+uses a sentence encoder, semantic similarity, keywords, and thresholds;
+chunks can contain interviewer questions as well as respondent speech. A
+question may provide the topic vocabulary without an affirmative answer.
+Assess respondent-only evidence, negation, omitted context, and
+construct-specific disagreement before interpreting a firm-level code.
+Open-ended responses and their coding can also vary with effort,
+nonresponse, and the categories chosen by researchers (Haaland et al.,
+2025, April working paper, pp.~15--18).
+
+Investor-call research faces related issues. A cost-sentiment index and
+actual pass-through describe different objects. Agreement between a
+dictionary and a language model can coexist with shared category
+definitions and common source selection. Quarterly regressions on call
+aggregates have quarters as their time-series observations, even when
+many transcripts contribute to each observation. The earnings-call
+analysis of implicit coordination explicitly describes its regressions
+as descriptive and acknowledges incentives to present favorable accounts
+(Weber et al., 2025, §§4--5). Applying the same scrutiny to both sources
+gives the audience comparison an evidential basis.
 
 \hypertarget{M05-repeated-prompt-revision-and-independent-text-evaluation}{%
 \section{Repeated Prompt Revision and Independent Text
@@ -41493,6 +41608,61 @@ leaves interests, alternatives, and objections unresolved. Identify the
 specific omission that changes the inference. Empirical gaps remain
 investigable, while the Kantian limit concerns the reach of theoretical
 representation (§9.55.3).
+
+\hypertarget{M09-an-interview-is-an-institutional-artifact}{%
+\subsection{An Interview is an Institutional
+Artifact}\label{M09-an-interview-is-an-institutional-artifact}}
+
+\noindent \noindent A public assurance about firms' pricing can acquire authority
+from the institution publishing the research. Evaluating that assurance
+requires tracing how the underlying account was produced. A manager's
+answer, its transcript, an extracted passage, a categorical code, and
+the resulting table are distinct objects. The transition between them
+depends on questions, access rules, and interpretive decisions.
+Thomasson's account of created, dependent artifacts supplies questions
+about those dependencies; the application to empirical records extends
+the account beyond its treatment of fictional characters (Thomasson,
+1999, chapter 3).
+
+In the Federal Reserve pricing study, the interview introduction names
+monetary policymakers as beneficiaries and promises anonymized
+transcripts (Dogra et al., 2026, Appendix B). The institutional audience
+could encourage responsible-sounding accounts of costs and constraints.
+Confidentiality could instead facilitate candid discussion. Investor
+calls offer another setting in which reputational and financial
+incentives can affect what managers disclose. Their public character
+also permits questions and comparison with subsequent outcomes. A
+source's audience is therefore part of its evidential history, with
+effects that need to be investigated rather than presumed.
+
+A strong criticism targets the passage from institutionalized account to
+authoritative conclusion. The claim that a firm can explain itself
+clearly does not establish that its explanation exhausts the causes of
+its conduct. Nor does an unmentioned influence disappear from the
+process. Conversely, accounts of raising margins do not by themselves
+establish deception or wrongful conduct. The report contains such
+accounts alongside descriptions of constraints, making them important
+contrary cases for any blanket allegation of sanitization. M5 §5.14.5
+preserves both kinds of passage.
+
+The moral issue concerns the principle governing public reliance. A
+customer facing a consequential price increase can reasonably demand
+that an assurance of restraint distinguish reported intention,
+operational constraint, realized pricing, and ethical justification.
+Respondents can also have reasonable confidentiality claims. Protected
+scrutiny, explicit protocols, preserved contrary cases, narrower
+conclusions, and independent outcome evidence are feasible alternatives
+to unrestricted disclosure. Their relative burden depends on the claim's
+consequences and the information required to assess it (Scanlon, 1998,
+chapters 4--5).
+
+Accurate construction of a table can coexist with an unjustified
+assurance. A code that faithfully records a manager's statement
+establishes something about that statement under the coding rule. Its
+use as evidence about customer burdens requires a further connection.
+The artifactual perspective locates decisions for which researchers and
+institutions can give reasons; it leaves the truth of the represented
+claims open to disciplined inquiry and correction.
 
 \Needspace{8\baselineskip}
 

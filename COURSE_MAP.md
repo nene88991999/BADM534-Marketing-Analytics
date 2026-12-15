@@ -186,3 +186,7 @@ M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to 
 ## Personalized Pricing and Public Reassurance
 
 The [critical assessment](01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md) connects willingness to pay in M4 §4.32.1, validation in M6 §6.60.1, pricing alternatives in M8 §8.37.1, and individual reasons in M9 §§9.14.2 and 9.92.6. The [student workflow](07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md) can supply Session 14's existing midpoint case.
+
+## Pricing Accounts and Data Artifacts
+
+Use the [existing earnings-call extension](03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) with the [pricing-interview assessment](01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md). M2 §2.33.4 traces data production, M5 §§5.14.5–5.14.6 compares audiences and evidence, and M9 §9.61.3 develops the artifactual and contractualist arguments. Sessions 2, 7, and 14 incorporate the comparison within existing time allocations.

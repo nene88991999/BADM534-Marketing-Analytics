@@ -46,3 +46,7 @@ Use [Evidence Standards and Reasonable Protection](../Evidence_Standards/README.
 ## Interpretation and Causal Authority
 
 Read M5 §5.28.1 and M9 §9.90.2. State whether the question concerns meaning, institutional responsibility, a mechanism, or an intervention effect, then defend the evidence standard appropriate to that question. Use the [source-based argument exercise](../Philosophical_Arguments/CAUSAL_AUTHORITY.md) to assess the claim that a preferred causal design should organize all empirical work. Retain the strongest defense of the source and identify a reason to reject the proposed criticism.
+
+## Research Interviews and the Audience for Pricing Accounts
+
+The [conference-call extension](../../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) compares Federal Reserve research interviews with investor communication. Apply the same distinction between reported plans and customer outcomes used in the utility exercise. Record how questions, confidentiality, excerpt selection, and coding produce the research artifact. Test audience-related restraint against candid counterexamples and differences in firms, products, and timing.

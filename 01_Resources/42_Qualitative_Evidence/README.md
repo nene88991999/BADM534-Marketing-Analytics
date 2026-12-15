@@ -33,3 +33,7 @@ Primary-source URLs, dates, document identities, and the relevant mechanisms wer
 ## Institutional Detail and Explanation
 
 [Abstraction, institutions, and consumer harm](../58_Abstraction_Institutions_and_Explanation/README.md) asks which institutional observations change a premise or distinguish competing mechanisms. Its [comparison activity](../58_Abstraction_Institutions_and_Explanation/DISCUSSION.md) links the utility-call case to the meaning of heterogeneity in pricing models. Each requested detail should explain a specific relationship between the observed record and the household burden.
+
+## Price-Setting Interviews and Investor Communication
+
+[Price-Setting Interviews and Investor Communication](PRICE_SETTING_INTERVIEWS.md) examines the NY Fed report, competing audience effects, coding and pass-through interpretation, and data as artifacts. The [source register](price_setting_sources.json) records public access and precise reading scope. The [existing conference-call exercise extension](../../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) includes a fixed starting set, counterevidence, coding fields, and staged student LLM instructions. M2 §2.33.4, M5 §§5.14.5–5.14.6, and M9 §9.61.3 develop the comparison.

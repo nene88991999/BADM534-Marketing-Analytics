@@ -250,3 +250,7 @@ The [50-paper Scanlonian Audit](../01_Resources/60_Marketing_Science_Scanlon_202
 ## Philosophy and Consumer Research
 
 M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to construct definitions, evidence, and reasons for action. The [source synthesis](../01_Resources/61_Philosophy_and_Consumer_Research/PHILOSOPHY_AND_MARKETING_DIALECTICS.md) includes the strongest methodological replies and qualifications to the focal review. The optional cancellation discussion uses existing activity time; grading and meeting allocations remain unchanged.
+
+## Pricing Accounts Across Audiences
+
+The [pricing-interview guide](42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md) connects the NY Fed study, earnings-call research, and data as artifacts. Its [source register](42_Qualitative_Evidence/price_setting_sources.json) distinguishes acquired full texts, selected passages, abstracts, and access gaps. Downloaded reference copies are local only.
