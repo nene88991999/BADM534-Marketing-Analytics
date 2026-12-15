@@ -669,7 +669,11 @@
     "01_Resources/60_Marketing_Science_Scanlon_2020_2025/cases/MS412.md",
     "01_Resources/60_Marketing_Science_Scanlon_2020_2025/cases/MS429.md",
     "01_Resources/60_Marketing_Science_Scanlon_2020_2025/cases/MS450.md",
-    "01_Resources/60_Marketing_Science_Scanlon_2020_2025/cases/MS453.md"
+    "01_Resources/60_Marketing_Science_Scanlon_2020_2025/cases/MS453.md",
+    "01_Resources/61_Philosophy_and_Consumer_Research/README.md",
+    "01_Resources/61_Philosophy_and_Consumer_Research/PHILOSOPHY_AND_MARKETING_DIALECTICS.md",
+    "01_Resources/61_Philosophy_and_Consumer_Research/READINGS.md",
+    "01_Resources/61_Philosophy_and_Consumer_Research/DISCUSSION.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -718,12 +722,12 @@
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "scanlonian-audit-50-papers-and-student-workflow",
+    "revision": "philosophy-consumer-research-and-marketing-dialectics",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 207,
-    "pages": 888,
+    "pages": 889,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -1085,7 +1089,7 @@
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 297,
+    "pages": 298,
     "figures_count": 46,
     "updated_on": "2026-12-07",
     "glossary": "06_Lecture_Notes/Glossary.md",
@@ -1600,7 +1604,7 @@
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "scanlonian-audit-50-papers-and-student-workflow",
+  "revision": "philosophy-consumer-research-and-marketing-dialectics",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2781,5 +2785,28 @@
     "audit_index": "01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_INDEX.json",
     "workflow_figure": "06_Lecture_Notes/figures/M09_scanlonian_audit.tex",
     "workflow_figure_companion": "06_Lecture_Notes/figures/M09_scanlonian_audit.md"
+  },
+  "philosophy_and_consumer_research": {
+    "updated_on": "2026-12-07",
+    "status": "available",
+    "source": "https://doi.org/10.1002/arcp.70018",
+    "guide": "01_Resources/61_Philosophy_and_Consumer_Research/README.md",
+    "synthesis": "01_Resources/61_Philosophy_and_Consumer_Research/PHILOSOPHY_AND_MARKETING_DIALECTICS.md",
+    "reading_guide": "01_Resources/61_Philosophy_and_Consumer_Research/READINGS.md",
+    "discussion": "01_Resources/61_Philosophy_and_Consumer_Research/DISCUSSION.md",
+    "inventory": "01_Resources/61_Philosophy_and_Consumer_Research/SOURCE_INVENTORY.json",
+    "reference_ledger": "01_Resources/61_Philosophy_and_Consumer_Research/FOCAL_REFERENCE_LEDGER.json",
+    "downloaded_pdfs": 9,
+    "review_records": 13,
+    "crossref_reference_records": 191,
+    "sections": [
+      "M9 §9.1.1"
+    ],
+    "sessions": [
+      1,
+      2
+    ],
+    "scope": "Purposive literature review; nine downloaded PDFs with source-specific reading scopes, public HTML and abstract-only records, and documented access gaps. Conceptual reviews supply no prevalence estimate of harmful research.",
+    "assessment_change": false
   }
 }

@@ -372,3 +372,7 @@ M9 §§9.93–9.94 integrate standards, analogy, constrained choice, and objecti
 ## Scanlonian Audit and Independent LLM Assessment
 
 M9 §9.94 connects a [50-paper audit](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md) to marketing decisions, personal reasons, and feasible alternatives. The [student guide](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md) supplies source checks, reusable prompts, an evidence ledger, a separate defense, and a report template. The [shared TikZ workflow](figures/M09_scanlonian_audit.md) appears in the notes and Session 14 slide 22. Each case identifies its public version and selected reading scope. Positive contributions and unresolved applications receive explicit treatment.
+
+## Philosophy and Consumer Research
+
+M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to construct definitions, evidence, and reasons for action. The [source synthesis](../01_Resources/61_Philosophy_and_Consumer_Research/PHILOSOPHY_AND_MARKETING_DIALECTICS.md) includes the strongest methodological replies and qualifications to the focal review. The optional cancellation discussion uses existing activity time; grading and meeting allocations remain unchanged.

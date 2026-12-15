@@ -233,3 +233,7 @@ Session 3 uses slide 34 to distinguish comparable offers from selected transacti
 Session 2 uses slide 8 for constrained choice and develops analogy in the notes to slide 10. Session 14 adds the 50-paper Scanlonian Audit as an option within its existing 25-minute activity on slides 22–26. Students preserve favorable findings, theoretical conditions, and proposed-policy status. The 45-slide decks and 170-minute meetings are unchanged.
 
 Session 14 slide 22 uses the shared editable TikZ audit workflow. The student LLM guide and report template support optional preparation and independent follow-up. The five-phase midpoint activity retains its timing.
+
+## Philosophy and Consumer Research
+
+M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to construct definitions, evidence, and reasons for action. The [source synthesis](../01_Resources/61_Philosophy_and_Consumer_Research/PHILOSOPHY_AND_MARKETING_DIALECTICS.md) includes the strongest methodological replies and qualifications to the focal review. The optional cancellation discussion uses existing activity time; grading and meeting allocations remain unchanged.

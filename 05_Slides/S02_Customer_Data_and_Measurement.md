@@ -116,13 +116,13 @@ Source: Marketing Analytics Lecture Notes, corresponding module.
 
 ## Slide 8: Chosen Terms and Justified Terms
 
-- A customer may accept tracking to preserve access to a valued service.
-- Choosing the lesser harm leaves the imposed menu open to challenge.
-- Compare feasible terms and the reasons for accepting or rejecting each rule.
+- An available option, felt autonomy, and control over outcomes are different.
+- Accepting tracking to retain access leaves the imposed menu open to challenge.
+- Compare feasible terms, effective refusal, and reasons for each rule.
 
-The hypothetical customer chooses among available alternatives. The Greater Selection distinguishes choosing a lesser harm from treating that harm as a benefit (Mòzǐ, trans. Fraser, 2020, 44.3a, printed pp. 67–68). Scanlon (1998, pp. 192–195) also distinguishes strategic agreement from reasonable justification. Examine access costs, the feasibility of a less intrusive option, and the authority to impose the menu. These traditions have distinct ethical commitments. A choice under constraint does not establish informed endorsement of the rule.
+The hypothetical customer chooses among available alternatives. The Greater Selection distinguishes choosing a lesser harm from treating that harm as a benefit (Mòzǐ, trans. Fraser, 2020, 44.3a, printed pp. 67–68). Scanlon (1998, pp. 192–195) also distinguishes strategic agreement from reasonable justification. Examine access costs, the feasibility of a less intrusive option, and the authority to impose the menu. These traditions have distinct ethical commitments. A choice under constraint does not establish informed endorsement of the rule. Choice freedom, felt autonomy, and perceived control over outcomes have distinct meanings (Botti et al., 2023). Actual and perceived autonomy can diverge (Wertenbroch et al., 2020). A customer can feel free while lacking effective exit, or knowingly delegate a decision while retaining an override. Ask which meaning the chosen variable supports.
 
-Source: M9 §9.93.2. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md ; ../01_Resources/59_Mohist_Dialectics/MARKETING_DIALECTICS.md
+Source: M9 §9.93.2. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md ; ../01_Resources/59_Mohist_Dialectics/MARKETING_DIALECTICS.md; M9 §9.1.1; Botti et al. (2023), https://doi.org/10.1002/jcpy.1325 ; Wertenbroch et al. (2020), https://doi.org/10.1007/s11002-020-09521-z
 
 ## Slide 9: Evidence and Reasons for Action
 
@@ -132,9 +132,9 @@ A recommendation depends on factual premises and a defended principle.
 
 [Editable TikZ](../06_Lecture_Notes/figures/M09_argument_premises.tex)
 
-Under the hypothetical premises, a valid withdrawal and feasible secure exit support prompt cancellation when combined with a defended obligation to respect withdrawal. Evidence establishes neither the normative premise nor its application by itself. Invite a challenge to the factual claim of feasibility and to the proposed principle.
+Under the hypothetical premises, a valid withdrawal and feasible secure exit support prompt cancellation when combined with a defended obligation to respect withdrawal. Evidence establishes neither the normative premise nor its application by itself. Invite a challenge to the factual claim of feasibility and to the proposed principle. Compare a mandatory offer sequence with prompt secure cancellation and an optional offer. A serious defense concerns accidental cancellation, service continuity, and security. An objection concerns time, unwanted charges, and interference with a settled refusal. Investigate whether a less burdensome secure alternative is feasible. The optional discussion in Collection 61 develops this hypothetical comparison.
 
-Source: M9 §9.30.3. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+Source: M9 §9.30.3. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md; M9 §9.1.1; ../01_Resources/61_Philosophy_and_Consumer_Research/DISCUSSION.md
 
 ## Slide 10: An Objection Can Change the Question
 

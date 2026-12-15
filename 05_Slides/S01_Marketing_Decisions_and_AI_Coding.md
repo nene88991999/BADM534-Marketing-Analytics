@@ -99,9 +99,9 @@ A counterexample preserves the premises while challenging the inference.
 
 [Editable TikZ](../06_Lecture_Notes/figures/M09_argument_revision.tex)
 
-A marketing recommendation moves from evidence to a claim about what a firm should do. Identify the factual and normative premises connecting those steps. Develop the strongest objection and assess the reply under the same standards. Revision can support acceptance, a narrower claim, redesign, rejection, or suspended judgment. A compromise is not an automatic outcome. The course applies this critical discipline to commercial decisions while distinguishing it from the particular transcendental arguments in Kant (1781/1787).
+A marketing recommendation moves from evidence to a claim about what a firm should do. Identify the factual and normative premises connecting those steps. Develop the strongest objection and assess the reply under the same standards. Revision can support acceptance, a narrower claim, redesign, rejection, or suspended judgment. A compromise is not an automatic outcome. The course applies this critical discipline to commercial decisions while distinguishing it from the particular transcendental arguments in Kant (1781/1787). Philosophy in consumer research clarifies the concepts used to explain behavior; philosophy of consumer research examines its aims and evidential standards (Fritze et al., 2026). The review supplies a conceptual motivation for examining assumptions. It estimates neither the prevalence of harmful studies nor the effects of philosophical training.
 
-Source: M9 §§9.1–9.4; M1 §1.20. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+Source: M9 §§9.1–9.4; M1 §1.20. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md; Fritze et al. (2026), §§2–4, https://doi.org/10.1002/arcp.70018 ; M9 §9.1.1.
 
 ## Slide 7: Which Ends Deserve Pursuit?
 
@@ -110,19 +110,19 @@ Source: M9 §§9.1–9.4; M1 §1.20. ../06_Lecture_Notes/modules/M09_Marketing_D
 - Which reasons matter even when they are difficult to quantify?
 - An accurate algorithm can advance an objectionable end.
 
-Empirical analysis informs consequences and feasibility, while philosophical reasoning supplies the premises about ends, authority, and obligations. The limit of theoretical knowledge to objects of possible experience (Kant, 1781/1787) means that an empirical model does not exhaust the person represented. This limit differs from a missing variable that remains open to investigation. Practical respect has its own justification in the Groundwork (Kant, 1785), developed alongside these distinctions in M9 §9.41.
+Empirical analysis informs consequences and feasibility, while philosophical reasoning supplies the premises about ends, authority, and obligations. The limit of theoretical knowledge to objects of possible experience (Kant, 1781/1787) means that an empirical model does not exhaust the person represented. This limit differs from a missing variable that remains open to investigation. Practical respect has its own justification in the Groundwork (Kant, 1785), developed alongside these distinctions in M9 §9.41. Measuring profit alone does not establish a commitment to maximizing it regardless of other reasons. Locate the step at which an outcome is described as an improvement and used to recommend action. The moral-philosophy review motivates examining that inference (Lamberton et al., 2025, pp. 107–115).
 
-Source: M1 §1.20 and M9 §9.41. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+Source: M1 §1.20 and M9 §9.41. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md; Lamberton et al. (2025), https://doi.org/10.1086/733201 ; M9 §9.1.1.
 
 ## Slide 8: Factual and Normative Premises
 
 - A renewal record shows continued payment.
-- A customer-benefit claim needs evidence about the person’s purpose and ability to leave.
-- A recommendation needs reasons for the principle governing the practice.
+- A causal effect on renewal leaves informed endorsement to be established.
+- A deployment decision needs reasons for the principle governing the practice.
 
-Use the renewal decision to distinguish recorded behavior, interpretation, and a recommendation. The factual branch asks what happened and what alternatives are feasible. The normative branch asks why the proposed treatment is justified. A profitable offer can help a customer pursue an informed goal, while a profitable barrier can obstruct a settled refusal. Examine which description the evidence supports.
+Use the renewal decision to distinguish recorded behavior, interpretation, and a recommendation. The factual branch asks what happened and what alternatives are feasible. The normative branch asks why the proposed treatment is justified. A profitable offer can help a customer pursue an informed goal, while a profitable barrier can obstruct a settled refusal. Examine which description the evidence supports. Greater precision about billing leaves the definition of customer benefit and justification of the rule as separate questions. An experiment can estimate a specified effect; interviews and exit records can investigate why payment continued. A stronger empirical design does not make an unsupported normative premise valid.
 
-Source: M9 §§9.1, 9.3–9.4, 9.30. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md
+Source: M9 §§9.1, 9.3–9.4, 9.30. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md; Fritze et al. (2026), §§2–4, https://doi.org/10.1002/arcp.70018 ; M9 §9.1.1.
 
 ## Slide 9: Arguments Across Representations
 

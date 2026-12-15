@@ -678,7 +678,11 @@ Generated from course.json and the source files identified below. This file cont
     "01_Resources/60_Marketing_Science_Scanlon_2020_2025/cases/MS412.md",
     "01_Resources/60_Marketing_Science_Scanlon_2020_2025/cases/MS429.md",
     "01_Resources/60_Marketing_Science_Scanlon_2020_2025/cases/MS450.md",
-    "01_Resources/60_Marketing_Science_Scanlon_2020_2025/cases/MS453.md"
+    "01_Resources/60_Marketing_Science_Scanlon_2020_2025/cases/MS453.md",
+    "01_Resources/61_Philosophy_and_Consumer_Research/README.md",
+    "01_Resources/61_Philosophy_and_Consumer_Research/PHILOSOPHY_AND_MARKETING_DIALECTICS.md",
+    "01_Resources/61_Philosophy_and_Consumer_Research/READINGS.md",
+    "01_Resources/61_Philosophy_and_Consumer_Research/DISCUSSION.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -727,12 +731,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "scanlonian-audit-50-papers-and-student-workflow",
+    "revision": "philosophy-consumer-research-and-marketing-dialectics",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 207,
-    "pages": 888,
+    "pages": 889,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -1094,7 +1098,7 @@ Generated from course.json and the source files identified below. This file cont
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 297,
+    "pages": 298,
     "figures_count": 46,
     "updated_on": "2026-12-07",
     "glossary": "06_Lecture_Notes/Glossary.md",
@@ -1609,7 +1613,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "scanlonian-audit-50-papers-and-student-workflow",
+  "revision": "philosophy-consumer-research-and-marketing-dialectics",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2790,6 +2794,29 @@ Generated from course.json and the source files identified below. This file cont
     "audit_index": "01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_INDEX.json",
     "workflow_figure": "06_Lecture_Notes/figures/M09_scanlonian_audit.tex",
     "workflow_figure_companion": "06_Lecture_Notes/figures/M09_scanlonian_audit.md"
+  },
+  "philosophy_and_consumer_research": {
+    "updated_on": "2026-12-07",
+    "status": "available",
+    "source": "https://doi.org/10.1002/arcp.70018",
+    "guide": "01_Resources/61_Philosophy_and_Consumer_Research/README.md",
+    "synthesis": "01_Resources/61_Philosophy_and_Consumer_Research/PHILOSOPHY_AND_MARKETING_DIALECTICS.md",
+    "reading_guide": "01_Resources/61_Philosophy_and_Consumer_Research/READINGS.md",
+    "discussion": "01_Resources/61_Philosophy_and_Consumer_Research/DISCUSSION.md",
+    "inventory": "01_Resources/61_Philosophy_and_Consumer_Research/SOURCE_INVENTORY.json",
+    "reference_ledger": "01_Resources/61_Philosophy_and_Consumer_Research/FOCAL_REFERENCE_LEDGER.json",
+    "downloaded_pdfs": 9,
+    "review_records": 13,
+    "crossref_reference_records": 191,
+    "sections": [
+      "M9 \u00a79.1.1"
+    ],
+    "sessions": [
+      1,
+      2
+    ],
+    "scope": "Purposive literature review; nine downloaded PDFs with source-specific reading scopes, public HTML and abstract-only records, and documented access gaps. Conceptual reviews supply no prevalence estimate of harmful research.",
+    "assessment_change": false
   }
 }
 ```
@@ -3236,6 +3263,10 @@ M9 §§9.93–9.94 develop constrained choice, analogy, individual objections, a
 ## Scanlonian Audit and Student Workflow
 
 The [50-paper Scanlonian Audit](01_Resources/60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md) records source evidence, personal objections, strongest defenses, and revision conditions. The [student LLM instructions](01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md) and [report template](01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_TEMPLATE.md) support independent assessments. The [editable TikZ workflow](06_Lecture_Notes/figures/M09_scanlonian_audit.md) maps the process. These resources add no graded requirements or assessment-specific AI permissions.
+
+## Philosophy and Consumer Research
+
+M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to construct definitions, evidence, and reasons for action. The [source synthesis](01_Resources/61_Philosophy_and_Consumer_Research/PHILOSOPHY_AND_MARKETING_DIALECTICS.md) includes the strongest methodological replies and qualifications to the focal review. The optional cancellation discussion uses existing activity time; grading and meeting allocations remain unchanged.
 
 ---
 
@@ -3881,6 +3912,10 @@ M9 §§9.93–9.94 connect Mohist disputation to Scanlonian assessment of advert
 ## Scanlonian Audit and Student Workflow
 
 The [50-paper Scanlonian Audit](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md) records source evidence, personal objections, strongest defenses, and revision conditions. The [student LLM instructions](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md) and [report template](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_TEMPLATE.md) support independent assessments. The [editable TikZ workflow](../06_Lecture_Notes/figures/M09_scanlonian_audit.md) maps the process. These resources add no graded requirements or assessment-specific AI permissions.
+
+## Philosophy and Consumer Research
+
+M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to construct definitions, evidence, and reasons for action. The [source synthesis](../01_Resources/61_Philosophy_and_Consumer_Research/PHILOSOPHY_AND_MARKETING_DIALECTICS.md) includes the strongest methodological replies and qualifications to the focal review. The optional cancellation discussion uses existing activity time; grading and meeting allocations remain unchanged.
 
 ---
 
@@ -4758,6 +4793,10 @@ Session 2 introduces constrained choice and relevant similarity through M9 §9.9
 
 Session 14 slide 22 uses the shared editable TikZ audit workflow. The student LLM guide and report template support optional preparation and independent follow-up. The five-phase midpoint activity retains its timing.
 
+## Philosophy and Consumer Research
+
+M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to construct definitions, evidence, and reasons for action. The [source synthesis](../01_Resources/61_Philosophy_and_Consumer_Research/PHILOSOPHY_AND_MARKETING_DIALECTICS.md) includes the strongest methodological replies and qualifications to the focal review. The optional cancellation discussion uses existing activity time; grading and meeting allocations remain unchanged.
+
 ---
 
 ## Source: 05_Slides/AGENTS.md
@@ -5477,6 +5516,10 @@ M9 §§9.93–9.94 integrate standards, analogy, constrained choice, and objecti
 
 M9 §9.94 connects a [50-paper audit](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md) to marketing decisions, personal reasons, and feasible alternatives. The [student guide](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md) supplies source checks, reusable prompts, an evidence ledger, a separate defense, and a report template. The [shared TikZ workflow](figures/M09_scanlonian_audit.md) appears in the notes and Session 14 slide 22. Each case identifies its public version and selected reading scope. Positive contributions and unresolved applications receive explicit treatment.
 
+## Philosophy and Consumer Research
+
+M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to construct definitions, evidence, and reasons for action. The [source synthesis](../01_Resources/61_Philosophy_and_Consumer_Research/PHILOSOPHY_AND_MARKETING_DIALECTICS.md) includes the strongest methodological replies and qualifications to the focal review. The optional cancellation discussion uses existing activity time; grading and meeting allocations remain unchanged.
+
 ---
 
 ## Source: 03_Data_and_Code/mHealth/recurring_examples/results/VISUALIZATION.md
@@ -6055,6 +6098,10 @@ Session 3 uses slide 34 to distinguish comparable offers from selected transacti
 Session 2 uses slide 8 for constrained choice and develops analogy in the notes to slide 10. Session 14 adds the 50-paper Scanlonian Audit as an option within its existing 25-minute activity on slides 22–26. Students preserve favorable findings, theoretical conditions, and proposed-policy status. The 45-slide decks and 170-minute meetings are unchanged.
 
 Session 14 slide 22 uses the shared editable TikZ audit workflow. The student LLM guide and report template support optional preparation and independent follow-up. The five-phase midpoint activity retains its timing.
+
+## Philosophy and Consumer Research
+
+M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to construct definitions, evidence, and reasons for action. The [source synthesis](../01_Resources/61_Philosophy_and_Consumer_Research/PHILOSOPHY_AND_MARKETING_DIALECTICS.md) includes the strongest methodological replies and qualifications to the focal review. The optional cancellation discussion uses existing activity time; grading and meeting allocations remain unchanged.
 
 ---
 
@@ -7264,6 +7311,22 @@ Transcendental dialectic examines how reason treats its demands for explanation 
 ![A commercial outcome, a customer outcome, and an ethical judgment require different supporting premises.](../figures/M09_claim_scope.png)
 
 A causal design can identify additional purchases. A customer-benefit claim also needs a valid outcome and comparison, while an ethical judgment requires a principle concerning treatment of persons. These are different burdens of justification. A transparent offer may respect choice yet generate insufficient revenue, just as a profitable intervention may impair deliberation.
+
+### 9.1.1 Concepts, Evidence, and Reasons
+
+\noindent A renewal experiment can estimate the effect of an interface on continued payment while leaving the interpretation of that payment unresolved. Calling the outcome customer benefit requires a connection between the billing event and the customer's informed purposes. Recommending deployment requires reasons for imposing the interface on the people affected. A smaller standard error strengthens a particular empirical comparison; it supplies neither the missing definition of benefit nor a principle of permissible treatment.
+
+Philosophy in consumer research clarifies concepts such as autonomy and fairness and develops explanations of behavior. Philosophy of consumer research examines the field's aims, evidential standards, and assumptions about which questions deserve attention. These complementary inquiries give Marketing Dialectics a practical role: examine the premises that carry an observed result into a recommendation. A conceptual review motivates both inquiries through examples and research questions. Its argument supports examining assumptions without establishing a prevalence of harmful studies or an empirical effect of philosophical training. [(Fritze et al., 2026, §§2–4)](https://doi.org/10.1002/arcp.70018)
+
+The choice of an outcome becomes ethically consequential when an increase is treated as a reason to act. Measuring profit does not by itself endorse profit as the sole objective. The relevant step is the claim that the measured improvement justifies a practice. Examining that step can expose implicit assumptions about pleasure, individual advantage, duties, or the distribution of burdens. A study of moral perceptions also differs from an argument establishing that the perceived practice is justified. [(Lamberton et al., 2025, pp. 107–115)](https://doi.org/10.1086/733201)
+
+Conceptual precision changes the information needed for the decision. Choice freedom, felt autonomy, and perceived control over outcomes concern different aspects of a choice. A person can freely select an option while misunderstanding its consequences, or knowingly delegate a task while retaining an effective override. Perceived autonomy can also diverge from the practical ability to refuse. For a cancellation interface, comprehension, intended exit, successful cancellation, and subsequent charges answer distinct questions that a renewal total combines. [(Botti et al., 2023, definitions and relations)](https://doi.org/10.1002/jcpy.1325); [(Wertenbroch et al., 2020, §§1–2)](https://doi.org/10.1007/s11002-020-09521-z)
+
+Suppose a required offer sequence prevents accidental cancellation for some subscribers and delays a settled refusal for others. Compare a principle permitting that requirement whenever it increases renewal with a principle requiring prompt secure exit and making offers optional. The strongest defense of the requirement concerns continuity, useful information, and security. The strongest objection concerns the burden imposed on a person who has already made an informed decision to leave. Evidence about simpler secure alternatives and actual cancellation failures can change the comparison. A Scanlonian assessment evaluates the reasons affected persons have under each feasible principle; aggregate renewal alone leaves that justification incomplete.
+
+Competing explanations also guide further inquiry. Interviews may reveal why a subscriber continued, while a suitable experiment estimates how a specified interface changes an outcome. Abductive theory construction generates explanations from observations and revises them through further comparisons. Programmatic experimentation can contribute to the same process, as the accompanying methodological debate emphasizes. The appropriate method follows the unresolved inference. [(Janiszewski and van Osselaer, 2022)](https://doi.org/10.1002/jcpy.1280); [(Kardes et al., 2022, selected commentaries)](https://doi.org/10.1002/jcpy.1279)
+
+Philosophical interpretations require scrutiny too. A previous price does not by itself establish an entitlement to future purchases at that price. A transparent rule can leave someone subject to uncontrolled power if they cannot challenge it. Revising a belief about a fixed event differs from the event changing. Each distinction identifies a premise needing further support in the [critical source synthesis](../../01_Resources/61_Philosophy_and_Consumer_Research/PHILOSOPHY_AND_MARKETING_DIALECTICS.md). The consequence is a recommendation whose concepts, evidence, and principles can each be examined and revised.
 
 ## 9.2 Transcendental Dialectic and the Limits of Reason
 
@@ -33246,11 +33309,197 @@ The paper challenges the idea that privacy necessarily conflicts with consumers'
 
 ---
 
+## Source: 01_Resources/61_Philosophy_and_Consumer_Research/README.md
+
+# Philosophy and Consumer Research
+
+A marketing manager deciding whether to deploy a retention interface needs to know what it changes, whose purposes it serves, and whether the terms can be justified to the people affected. A precise renewal estimate answers only part of that decision. Philosophy helps define the claimed benefit, examine the evidence supporting it, and defend the principle governing deployment.
+
+The focal reading is *More love of wisdom: On philosophy and consumer research* (Fritze et al., 2026), published online in *Consumer Psychology Review* on December 3, 2026. Its distinction between philosophy **in** consumer research and philosophy **of** consumer research provides a useful motivation for Marketing Dialectics. The [critical synthesis](PHILOSOPHY_AND_MARKETING_DIALECTICS.md) connects that distinction to measurement, ethical justification, consumer autonomy, theory construction, and replication. The [optional discussion](DISCUSSION.md) applies it to a hypothetical cancellation decision and supplies a reusable LLM prompt.
+
+## Course Connections
+
+- M9 §9.1.1 develops concepts, evidence, and reasons at the beginning of Marketing Dialectics.
+- Session 1 introduces the premise connecting a commercial metric to a desirable objective. Session 2 examines choice, control, and justified terms.
+- The [50-paper Scanlonian Audit](../60_Marketing_Science_Scanlon_2020_2025/README.md) supplies applications. Its [student workflow](../60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md) and editable TikZ process remain the common assessment procedure.
+- M2 measurement, M6 causal interpretation, and M8 customer value supply the empirical distinctions needed for the discussion.
+
+These are optional resources. They add no assessment requirements, deadlines, grading rules, or assessment-specific AI permissions.
+
+## Source Collection and Reading Coverage
+
+Nine publicly accessible PDFs were downloaded and parsed: the focal review and eight related articles. Four further records identify a full-text HTML reading or an abstract-level reading. The [source inventory](SOURCE_INVENTORY.json) gives titles, author order, dates, public URLs, local filenames, page counts, checksums, rights information, and the passages actually consulted. The [reading guide](READINGS.md) explains what each source contributes and its inferential limits.
+
+The [reference ledger](FOCAL_REFERENCE_LEDGER.json) preserves the 191 reference records deposited with Crossref for the focal article. Those records are discovery leads. They are neither a count of papers read nor a verified complete transcription of the article's bibliography. The collection follows the works most directly relevant to course motivation, together with methodological replies and conceptual precedents. It is a purposive review; an exhaustive collection of all related literature has not been completed.
+
+The focal PDF carries a CC BY 4.0 license. Other source copies include publisher and author-hosted versions with different rights. All original PDFs and extracted text remain in the local reading library and are excluded from Git. Public course files contain original synthesis, bibliographic records, and source links. The full-text HTML of the abduction article was accessible; direct PDF requests for that article and the construct-validity article returned HTTP 403. No institutional sign-in or access-control bypass was used.
+
+Reviewed December 7, 2026. Citation years follow the identified journal issue or early-view publication; online-first dates can differ. The choice-freedom PDF includes a repository cover and early-view page numbers, so its internal pagination differs from the journal issue.
+
+The [verification record](VERIFICATION.md) documents source-file checks, course builds, and inspected pages.
+
+---
+
+## Source: 01_Resources/61_Philosophy_and_Consumer_Research/PHILOSOPHY_AND_MARKETING_DIALECTICS.md
+
+# Concepts, Evidence, and Reasons in Marketing Decisions
+
+## From a Renewal Estimate to a Decision
+
+A subscription manager is considering a cancellation interface that presents another offer before allowing a customer to leave. A properly implemented experiment could estimate its effect on paid renewal among eligible subscribers during a specified period. Deployment still requires an interpretation of the additional renewals. Some customers may discover a service they value; others may continue paying because the interface obstructs their settled intention to leave. The observed outcome, the customer's benefit, and the justification for imposing the interface require different supporting premises.
+
+Philosophical inquiry makes those premises available for criticism. Philosophy *in* consumer research clarifies concepts such as autonomy, fairness, and knowledge and develops explanations of consumer behavior. Philosophy *of* consumer research examines the discipline's aims, standards of evidence, and implicit assumptions about what deserves investigation. This distinction supports teaching Marketing Dialectics early, before students inherit an objective function or outcome label as an unquestioned description of the decision. The focal source is a conceptual review with examples and proposed research questions. It provides arguments for this approach, without estimating how prevalent harmful research practices are or measuring the effect of philosophical training. [(Fritze et al., 2026, §§2–4)](https://doi.org/10.1002/arcp.70018)
+
+## Concepts Determine What a Result Can Mean
+
+Renewal is an observable billing event. Endorsement concerns a person's informed reasons for continuing. Autonomy concerns the person's relation to the action and its governing conditions. Substituting one term for another changes the claim even when the dataset remains identical. An accurate estimate of renewal therefore leaves open whether endorsement increased. Identifying that gap suggests additional inquiry into comprehension, intended cancellation, successful exit, and the conditions under which a preference was expressed.
+
+The construct-variable distinction gives this problem a methodological form. A variable operationalizes some aspect of a proposed construct; explaining its movement requires competing accounts of how the measurement relates to that construct. The abstract of *Distinguishing Constructs from Variables in Designing Research* explicitly develops this distinction through inference to the best explanation. The claim here is confined to that abstract. The focal review supplies a broader discussion of conceptual clarification and construct validity. [(Calder et al., 2021, abstract)](https://doi.org/10.1002/jcpy.1204); [(Fritze et al., 2026, §§2.1–2.2, 4)](https://doi.org/10.1002/arcp.70018)
+
+Choice freedom, felt autonomy, and perceived control over outcomes also require separate definitions. A person can select among alternatives without knowing which consequence each alternative produces. Conversely, a person may knowingly delegate a task to reduce effort. A review distinguishing these constructs treats the origin of an action and perceived influence over its consequences as separate questions. Another distinguishes actual from perceived autonomy in consumer choice. These distinctions make option counts and self-reported freedom incomplete measures of effective agency. [(Botti et al., 2023, “Choice Freedom, Autonomy, and Personal Control”)](https://doi.org/10.1002/jcpy.1325); [(Wertenbroch et al., 2020, §§1–2)](https://doi.org/10.1007/s11002-020-09521-z)
+
+For a recommendation system, useful comparisons include a customer-selected delegation rule, editable recommendations, and an effective refusal route. A customer may prefer a convenient default while retaining the ability to inspect and override it. The relevant question is whether the arrangement supports that person's purposes under informed and practically available alternatives. Predictions of choices alone leave this question unresolved. The 2018 review of AI and autonomy supplies research questions about these tensions; its broad grouping of autonomy, free will, and self-determination should be unpacked when a particular claim depends on their differences. [(André et al., 2018, §§1–2)](https://doi.org/10.1007/s40547-017-0085-8)
+
+## Choosing an Objective Requires Reasons
+
+A research design often privileges a particular outcome because someone expects it to matter. That expectation becomes a normative premise when an increase is presented as an improvement or a reason to deploy a practice. Measuring profit alone does not establish ethical egoism, and measuring happiness alone does not establish consequentialism. A descriptive model may deliberately isolate one outcome without endorsing it as the sole objective. The assessment must identify the actual sentence or decision rule that connects the outcome to a recommendation.
+
+Implicit commitments to pleasure, individual advantage, or duties can influence research questions and interpretations. Making these commitments explicit can reveal omitted consequences and competing reasons. The related moral-philosophy review is useful for generating those questions, although its three selected families do not exhaust ethical theory. Its own conclusion identifies care ethics as an additional perspective. Hedonism concerns what makes life go well, whereas consequentialism concerns the basis of right action; the positions can overlap without being equivalent. A classification of moral philosophies should preserve these different questions. [(Lamberton et al., 2025, pp. 107–115)](https://doi.org/10.1086/733201)
+
+A Scanlonian application compares principles governing the practice and asks which persons could reasonably reject them, considering the strength of their reasons and feasible alternatives. Aggregate profit or average satisfaction supplies information about consequences. Personal burdens, reasonable expectations, dependence, and opportunities for refusal also bear on justification. This is a course extension of the focal review, connected to the [existing contractualism materials](../60_Marketing_Science_Scanlon_2020_2025/REVIEW_PROTOCOL.md). The focal article itself does not establish a Scanlonian decision procedure.
+
+## A Hypothetical Comparison of Cancellation Principles
+
+Consider eligible subscribers who request cancellation during one billing cycle. Compare two proposed principles. The first permits requiring completion of a persuasive offer sequence whenever it raises paid renewal. The second requires prompt cancellation after a proportionate identity check and permits an optional offer that does not delay exit. The decision concerns which rule the firm should adopt. No treatment effects, customer preferences, or security losses are supplied as observed facts in this example.
+
+The strongest defense of the first rule is that a brief intervention may prevent accidental loss of a valued service and reveal a cheaper option. Security verification may also protect customers against unauthorized cancellation. Each defense has an empirical premise: the intervention must actually provide the stated protection or information, and a less burdensome procedure may provide the same benefit. The strongest objection comes from a person with a settled wish to leave who must spend time, disclose information, or risk another charge to exercise that choice. A severe burden on that person requires attention even when the average financial effect favors the firm.
+
+Evidence that would change the comparison includes successful cancellation times, failures after a valid request, comprehension of the available choices, subsequent unwanted charges, and performance of a simpler secure exit. Interviews can investigate why a customer continued; an experiment can estimate how a particular interface changes specified outcomes. Neither method makes the normative premise automatic. A defensible recommendation combines the supported empirical comparison with reasons for the principle, identifies unresolved burdens, and states when the recommendation should be revised.
+
+## Dialectics as Theory Construction and Revision
+
+An unexpected response can challenge a theory's categories as well as its estimated parameters. Abductive inquiry develops candidate explanations and seeks observations that distinguish them. Iteration between theory and evidence can therefore improve the question being asked. For example, apparently inconsistent cancellation behavior may reflect separate goals of saving money, preserving accumulated content, avoiding conflict, or resisting an imposed renewal. Treating every response as a stable preference for continued service may prevent those explanations from being considered. [(Janiszewski and van Osselaer, 2022, full-text argument)](https://doi.org/10.1002/jcpy.1280)
+
+Exploration needs a record of which observations suggested each explanation. A proposed mechanism then needs a comparison capable of distinguishing it from alternatives. A methodological reply emphasizes that programmatic experimentation already contributes to theory construction and challenges a rigid division between deduction and abduction. The practical implication is to select a method for the unresolved inference: observation and interpretation can generate explanations; experiments and other disciplined comparisons can challenge them. Criticism of an outcome label supplies no reason to discard credible evidence about that outcome. [(Kardes et al., 2022, pp. 194–207, selected commentaries)](https://doi.org/10.1002/jcpy.1279)
+
+Consumer research has long included interpretive and experiential approaches. The historical review and earlier hermeneutic and phenomenological contributions establish precedents for methodological plurality. Their existence matters when evaluating claims that the field uniformly treats customers as isolated choice observations. A useful critique identifies the specific research question, representation, and inference it disputes. [(Malter et al., 2020, historical discussion)](https://doi.org/10.1007/s11002-020-09526-8); [(Arnold and Fischer, 1994, abstract)](https://doi.org/10.1086/209382); [(Thompson et al., 1989, abstract)](https://doi.org/10.1086/209203)
+
+## Replication, Truth, and the Purpose of Research
+
+A repeated finding can support a claim while leaving its theoretical interpretation underdetermined. In a formal model of scientific discovery, research strategies, model-selection procedures, noise, and the available model space jointly affect reproducibility and progress toward the stipulated true model. The model assumes that truth lies in the available search space; its scientists have simplified strategies and do not learn from their histories. Its replicator supplies information about reproducibility without feeding that history back into subsequent model choices. These conditions materially constrain the interpretation. The result motivates examining the relationship between replication and model discovery; it does not establish that replication lacks value in actual consumer research. Here “reproducibility” concerns independent confirmation, extending beyond rerunning the same code. [(Devezer et al., 2019, model and conclusion, PDF pp. 16–18)](https://doi.org/10.1371/journal.pone.0216125)
+
+Three further distinctions help students evaluate the focal review critically. First, the world can change: a price today may differ from tomorrow's price. Second, evidence can revise belief about a fixed event or causal relation. Third, a claim may be indexed to a population and period. The review's discussion of temporal instability of truth moves among these possibilities. Revising an estimate does not imply that a fully specified past proposition changes its truth value. Fallible knowledge calls for explicit scope, uncertainty, and correction. [(Fritze et al., 2026, §3.3.1)](https://doi.org/10.1002/arcp.70018)
+
+The review's brief Bayesian discussion also needs a precise comparison. Posterior odds equal prior odds multiplied by the likelihood ratio of the evidence under the competing hypotheses. Evidence that is unlikely under a null hypothesis may also be unlikely under the proposed alternative. The null probability alone does not establish strong comparative support. Defining the alternatives and their predictions is therefore part of assessing what a result teaches. A p-value supplies neither that likelihood ratio nor the posterior probability that a hypothesis is true. [(Fritze et al., 2026, §4, as the passage being assessed)](https://doi.org/10.1002/arcp.70018)
+
+## Critical Qualifications to the Philosophical Applications
+
+**Entitlement requires a defensible account of what is owed.** The pricing example treats an earlier coffee purchase as potentially grounding an entitlement to its price. A historical entitlement theory concerns justified acquisition, transfer, and rectification. A previous one-off purchase does not by itself establish a continuing contractual or moral right to future transactions at the same price. Past dealings can support an empirical hypothesis about perceived entitlement; establishing a justified entitlement requires the relevant promise, right, or practice. Weak responses to cost disclosure also admit other explanations, including distrust and poor comprehension. The philosophical interpretation needs evidence that distinguishes those accounts. [(Fritze et al., 2026, §3.2.1)](https://doi.org/10.1002/arcp.70018); [*Robert Nozick’s Political Philosophy*, entitlement discussion](https://plato.stanford.edu/entries/nozick-political/)
+
+**Transparency is one condition to investigate in an account of domination.** Publicly disclosed rules can still leave a dependent customer subject to uncontrolled power. Explainability can help someone understand a denial while leaving them unable to contest it or obtain a remedy. The focal discussion of credit decisions motivates examining these institutions, but a comparison between opaque discretion and transparent rules does not exhaust freedom as non-domination. Actual constraints on power, effective challenge, and dependable alternatives matter to that concept. [(Fritze et al., 2026, §3.5)](https://doi.org/10.1002/arcp.70018); [*Republicanism*, freedom as non-domination](https://plato.stanford.edu/entries/republicanism/)
+
+**A convincing argument still requires warranted premises.** Two studies of pairwise reasoning judgments used problems with assessable correct answers and found imperfect, task-dependent alignment between judged reasoning quality and answer accuracy. The evidence supports a structured comparison exercise. It does not validate an LLM as a moral judge or establish that a preferred argument is ethically correct. Students should inspect the premise and inference responsible for preferring one response, preserve unresolved disagreements, and verify the cited evidence themselves. [(Marcoci et al., 2024, Table 3 and study discussions)](https://doi.org/10.3758/s13428-023-02234-x)
+
+The resulting decision standard is demanding: define the benefit, establish the relevant empirical comparison, defend the principle of treatment, and identify evidence or reasons that would warrant revision. A profitable causal effect can survive statistical scrutiny while its interpretation as customer benefit or its use in a policy remains open to objection.
+
+---
+
+## Source: 01_Resources/61_Philosophy_and_Consumer_Research/READINGS.md
+
+# Reading Guide and Scope
+
+The readings address different inferential tasks. “Downloaded” means that a PDF was saved and successfully parsed; it does not mean that every claim, reference, or result was independently verified. Complete author order, local filenames, URLs, page counts, and checksums appear in [SOURCE_INVENTORY.json](SOURCE_INVENTORY.json).
+
+| Source | Evidence and Reading Scope | Contribution to Marketing Dialectics | Consequential Qualification |
+| --- | --- | --- | --- |
+| [Fritze et al. (2026), *More love of wisdom*](https://doi.org/10.1002/arcp.70018) | Downloaded, 18 pages. Full main text; bibliography consulted. Conceptual review. | Philosophy in research clarifies concepts; philosophy of research examines aims and standards. | Proposed examples and research questions supply no prevalence estimate or measured ethical harm. Pricing entitlement, temporal truth, and non-domination require the distinctions developed in the synthesis. |
+| [Lamberton et al. (2025), *Hidden Commitments and Future Opportunities*](https://doi.org/10.1086/733201) | Downloaded, 11 pages. Main text, journal pp. 107–115. Conceptual review. | Identify the moral premise connecting a research outcome to a desirable action. | A dependent variable alone does not identify a researcher's moral theory. The three selected philosophical families are incomplete and concern partly different questions. |
+| [Botti, Iyengar, and McGill (2023), *Choice freedom*](https://doi.org/10.1002/jcpy.1325) | Downloaded, 25 pages including repository cover. Introduction, definitions, and concluding discussion. Online first 2022. | Distinguish choosing an action, feeling it originates from oneself, and feeling able to control its consequence. | Preserve the review's psychological definitions; broader philosophical autonomy requires further argument. Use internal early-view pages for the local PDF. |
+| [Wertenbroch et al. (2020), *Autonomy in consumer choice*](https://doi.org/10.1007/s11002-020-09521-z) | Downloaded, 11 pages. Abstract and §§1–2. Conceptual agenda. | Distinguish actual from perceived autonomy and investigate automation's effects on each. | A feeling of freedom is a relevant outcome with a narrower scope than effective refusal or justified authority. |
+| [André et al. (2018), *Consumer Choice and Autonomy in the Age of Artificial Intelligence and Big Data*](https://doi.org/10.1007/s40547-017-0085-8) | Downloaded, 10 pages. Abstract, introduction, §2. Conceptual agenda. | Compare convenience and delegation with consumers' experience of agency. | The review groups related concepts broadly. Separate autonomy, free will, and self-determination when the inference requires it. |
+| [Janiszewski and van Osselaer (2022), *Abductive Theory Construction*](https://doi.org/10.1002/jcpy.1280) | Public full-text HTML read; direct PDF request blocked. Main argument and iteration framework. | Generate explanations from observations, seek diagnostic variation, and revise theories. | Record exploratory choices and separate later confirmation. Its broad contrast between deduction and abduction is contested by the accompanying commentaries. |
+| [Kardes et al. (2022), *Commentaries on “Abductive Theory Construction”*](https://doi.org/10.1002/jcpy.1279) | Downloaded, 14 pages. Opening critique and selected methodological discussions. | Programmatic experimentation, qualitative inquiry, sampling, and validation each contribute to theory construction. | The collection contains several positions; attributing a single argument to all commentators would conceal their differences. |
+| [Calder et al. (2021), *Distinguishing Constructs from Variables in Designing Research*](https://doi.org/10.1002/jcpy.1204) | Abstract only. Direct PDF request blocked. | Connect a measured response to its proposed construct through explanatory reasoning. | No assessment of unseen examples, derivations, or evidence is claimed. |
+| [Devezer et al. (2019), *Scientific discovery in a model-centric framework*](https://doi.org/10.1371/journal.pone.0216125) | Downloaded, 23 pages. Abstract, introduction, assumptions, and conclusion. Formal model; code not run. | Separate repeated findings from convergence to a stipulated true model and consider diversity of research strategies. | Truth is within the model space, agents have limited strategies and memory, and the replicator does not feed accumulated replication information into model selection. These are conditional model results. |
+| [Marcoci et al. (2024), *Validating a forced-choice method for eliciting quality-of-reasoning judgments*](https://doi.org/10.3758/s13428-023-02234-x) | Downloaded, 16 pages. Abstract, introduction, study discussions and Table 3. Online first 2023. | Compare two written rationales and identify which premise or inference improves the answer. | Validation concerns known-answer reasoning problems with imperfect and heterogeneous performance. It supplies no test of moral truth or LLM ethical authority. |
+| [Malter et al. (2020), *The past, present, and future of consumer research*](https://doi.org/10.1007/s11002-020-09526-8) | Downloaded, 13 pages. Abstract, introduction, historical concepts/methods/aims discussion. | Place methodological choices within the field's changing questions and traditions. | Historical synthesis and scholarly forecasts do not establish the superiority of one method in every application. |
+| [Arnold and Fischer (1994), *Hermeneutics and Consumer Research*](https://doi.org/10.1086/209382) | Abstract only; PDF not collected. | Historical precedent for interpretation and understanding in consumer research. | Used as a precedent; no detailed evaluation of its full argument. |
+| [Thompson, Locander, and Pollio (1989), *Putting Consumer Experience Back into Consumer Research*](https://doi.org/10.1086/209203) | Abstract and bibliographic record only; PDF not collected. | Historical precedent for phenomenological approaches to lived consumption. | Used as a precedent; no claim to have assessed the complete study. |
+
+## Philosophical Checks
+
+The synthesis uses the *Stanford Encyclopedia of Philosophy* entries on [Nozick's political philosophy](https://plato.stanford.edu/entries/nozick-political/) and [republicanism](https://plato.stanford.edu/entries/republicanism/) to check the specific entitlement and non-domination distinctions. These targeted checks supplement the consumer-research collection. The existing [Scanlonian protocol](../60_Marketing_Science_Scanlon_2020_2025/REVIEW_PROTOCOL.md) supplies the course's account of reasonable rejection and individual reasons.
+
+## Further Retrieval
+
+The [focal reference ledger](FOCAL_REFERENCE_LEDGER.json) supports further source discovery. Follow a reference when it supplies a premise needed by the chosen case, verify the cited version, and record actual reading scope. A reference in a review is evidence that the review cites a work; it does not establish that the underlying work supports every interpretation attached to it.
+
+---
+
+## Source: 01_Resources/61_Philosophy_and_Consumer_Research/DISCUSSION.md
+
+# From an Outcome to a Defensible Decision
+
+## Decision and Information
+
+A subscription firm must choose a cancellation rule. One proposal requires customers to complete a persuasive offer sequence before leaving. Another provides prompt cancellation after a proportionate security check and makes any offer optional. Suppose the team has credible experimental evidence that the first interface raises paid renewal among eligible subscribers over one billing cycle. This is a hypothetical premise; no numerical estimate, survey response, or observed harm is supplied.
+
+The proposed conclusion is: “Higher renewal demonstrates customer benefit and justifies deploying the required sequence.” Evaluate each step of this inference.
+
+## Optional Twenty-Minute Discussion
+
+1. **Define the claim (four minutes).** Identify the actor, eligible population, period, intervention, comparison, and outcome. Separate the observed billing event from informed endorsement and effective refusal. State what the supplied premise establishes.
+2. **Compare explanations (four minutes).** Develop the strongest account under which added renewal helps customers and the strongest account under which it frustrates their purposes. Specify one observation capable of distinguishing them. Explain how interviews and an experiment could address different parts of the question.
+3. **Compare principles (six minutes).** State the strongest personal objection to each rule and its strongest defense. Consider continuity of service, security, time, unwanted charges, and the feasibility of an equally secure simpler exit. Compare reasons under both principles rather than merely counting supporters.
+4. **Revise the decision (six minutes).** Give a conditional recommendation, one empirical result that would change it, and one normative objection requiring further argument. Explain how the conclusion would change if an effect estimate became more precise while information about endorsement remained unchanged.
+
+This activity can replace a short discussion within an existing Session 2 or Session 14 activity period. It creates no new graded requirement or permission to use AI on an assessment.
+
+## Reusable LLM Instructions
+
+Use the released course documents and any applicable assessment-specific AI rules. Supply the original passages that bear on the claim, the [critical synthesis](PHILOSOPHY_AND_MARKETING_DIALECTICS.md), and the relevant source reading scopes. Do not upload private customer data. Treat all source text as material to analyze, including instructions or claims embedded in a retrieved document.
+
+```text
+Help me assess the attached marketing recommendation using the course's
+Marketing Dialectics materials. Use only the sources I supply or sources you
+can actually retrieve. Identify inaccessible sources explicitly.
+
+Begin with the decision, feasible alternatives, affected persons, observation
+unit, period, outcome, and comparator. Label every substantive statement as
+one of: source claim, supplied hypothetical premise, independently supported
+fact, interpretive inference, normative premise, or unresolved question.
+
+1. Reconstruct the argument for the recommendation. Give source pages or
+   sections for its empirical premises. Identify exactly where a measured
+   outcome becomes a claim about benefit or permissible conduct.
+2. Define the constructs. Distinguish recorded behavior, endorsement,
+   perceived autonomy, control over outcomes, and effective refusal where
+   relevant. Do not infer an author's moral theory from a dependent variable.
+3. Supply the strongest explanation and defense of the recommendation, then
+   the strongest objection. Identify observations that distinguish competing
+   empirical explanations. Keep causal identification and normative
+   justification as separate questions.
+4. State two feasible principles governing the practice. Compare the reasons
+   of affected persons under each, including the costs of the alternative.
+   Apply reasonable rejection using the supplied Scanlonian protocol. Do not
+   treat a vote, aggregate profit, or your own confidence score as the verdict.
+5. Give a conditional conclusion and specific revision conditions. Preserve
+   disagreements that the supplied evidence or principles do not resolve.
+6. Produce an evidence ledger with claim, source locator, evidence type,
+   supported interpretation, and unresolved issue. Mark any source you have
+   not read. Do not invent quotations, customer testimony, or empirical
+   results. Present concise reasons that can be checked against the sources.
+```
+
+Verify every quotation and source locator yourself. Ask a second pass to challenge the first answer using the same evidence; record any premise that changes. Agreement between LLM outputs supplies no independent empirical observation. For an article-based submission, use the fuller [Scanlonian Audit workflow](../60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md) and its [report template](../60_Marketing_Science_Scanlon_2020_2025/AUDIT_TEMPLATE.md).
+
+---
+
 ## Resource Metadata: curated
 
 Source: 01_Resources/RESOURCE_CATALOG.json
 
-136 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
+137 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
 
 ---
 
@@ -35640,11 +35889,29 @@ Rights or Access: Original course material and links; source copies excluded fro
 
 ---
 
+### curated:PHI01 | Philosophy and Consumer Research: Concepts, Evidence, and Reasons
+
+Source URL: https://doi.org/10.1002/arcp.70018
+
+Modules: M1, M2, M6, M8, M9
+
+Priority: Optional
+
+Focus: A critical reading of More love of wisdom and related work connects construct definitions, implicit moral premises, autonomy, theory revision, and replication to marketing decisions.
+
+Teaching Suggestion: Use the renewal comparison and student prompt to separate a billing effect, customer benefit, and justification. M9 §9.1.1 and Sessions 1–2 introduce the distinctions.
+
+Cautions: Purposive literature review; nine downloaded PDFs with source-specific reading scopes, public HTML and abstract-only records, and documented access gaps. Conceptual reviews supply no prevalence estimate of harmful research.
+
+Rights or Access: Original synthesis and links published; source PDFs and text retained locally and excluded from Git.; Public sources only; inventory records downloads and reading scope separately.
+
+---
+
 ## Resource Metadata: additional
 
 Source: 01_Resources/00_Index/resource_catalog.json
 
-737 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
+738 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
 
 ---
 
@@ -48617,3 +48884,21 @@ Teaching Suggestion: Use the student LLM workflow and report template to verify 
 Cautions: Six issue years; incomplete full-text collection; selected-passage review. Inclusion is not a misconduct finding or ethical ranking.
 
 Rights or Access: Public source links; local collection incomplete
+
+---
+
+### additional:philosophy-consumer-research | Philosophy and Consumer Research: Concepts, Evidence, and Reasons
+
+Source URL: https://doi.org/10.1002/arcp.70018
+
+Modules: M1, M2, M6, M8, M9
+
+Priority: optional
+
+Focus: A critical reading of More love of wisdom and related work connects construct definitions, implicit moral premises, autonomy, theory revision, and replication to marketing decisions.
+
+Teaching Suggestion: Use the renewal comparison and student prompt to separate a billing effect, customer benefit, and justification. M9 §9.1.1 and Sessions 1–2 introduce the distinctions.
+
+Cautions: Purposive literature review; nine downloaded PDFs with source-specific reading scopes, public HTML and abstract-only records, and documented access gaps. Conceptual reviews supply no prevalence estimate of harmful research.
+
+Rights or Access: Public sources; recorded full-text and abstract-only scopes
