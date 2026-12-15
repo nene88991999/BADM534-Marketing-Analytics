@@ -21,6 +21,7 @@ Session 09. M6. 170 minutes.
 - [Evidence Thresholds and the Costs of Error](../03_Data_and_Code/Evidence_Standards/README.md)
 - [Recurring mHealth Examples](../03_Data_and_Code/mHealth/recurring_examples/README.md)
 - [Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)
+- [Personalized pricing and public reassurance](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md)
 
 [Midpoint activity: An Experiment That Can Answer the Decision](activities/S09.md)
 
@@ -525,7 +526,7 @@ Source: M6 §6.38. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experime
 - A harm-margin test asks whether the data exclude a specified increase.
 - Choose the outcome, population, horizon, and meaningful margin before interpreting the result.
 
-A household assurance concerns a burden that matters to the affected person. Under the fixed-SE Gaussian approximation, the one-sided test has null theta at least delta and alternative theta below delta. Nonrejection of theta equal to zero supplies no rejection of this different null. The margin is a substantive premise, with its units and justification stated explicitly. The preferred residential coefficient is positive and meets the paper's 10% convention; the criticism concerns the unsupported move from nonrejection at 5% to harmlessness. M6 §6.47.
+A household assurance concerns a burden that matters to the affected person. Under the fixed-SE Gaussian approximation, the one-sided test has null theta at least delta and alternative theta below delta. Nonrejection of theta equal to zero supplies no rejection of this different null. The margin is a substantive premise, with its units and justification stated explicitly. The preferred residential coefficient is positive and meets the paper's 10% convention; the criticism concerns the unsupported move from nonrejection at 5% to harmlessness. M6 §6.47. The personalized-pricing case provides a second application: validation of purchasing predictions leaves demand-model welfare and public permission to be assessed separately. The reported incremental-profit test in the accepted manuscript has p = .069 (Dubé and Misra, 2023, §4.5.1). This is neither an equivalence result nor a magnitude. Preserve the comparator and inspect uncertainty in the policy difference. M6 §6.60.1 and M9 §9.14.2.
 
 Source: ../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md
 

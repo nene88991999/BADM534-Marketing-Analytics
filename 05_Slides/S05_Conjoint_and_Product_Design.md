@@ -21,6 +21,7 @@ Session 05. M4. 170 minutes.
 - [Prices, Budgets, and Justification](../03_Data_and_Code/Price_Theory_and_Justification/README.md)
 - [Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)
 - [Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)
+- [Personalized pricing and public reassurance](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md)
 
 [Midpoint activity: A Launch That Customers Can Decline](activities/S05.md)
 
@@ -513,11 +514,11 @@ Source: ../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.m
 
 ## Slide 43: A High Willingness to Pay Has Several Sources
 
-- Value, income, urgency, and alternatives can affect payment.
-- A fitted demand curve does not distinguish them automatically.
-- Targeting needs a defended use of that information.
+- Resources and alternatives affect willingness to pay.
+- Urgency can make a constrained customer less price-sensitive.
+- A claim about poorer households needs evidence about their circumstances.
 
-Interpreting willingness to pay as a sufficient moral reason to charge more requires an additional premise. A customer under necessity may have a strong reason to object even when the price is accurately predicted to be accepted.
+Interpreting willingness to pay as a sufficient moral reason to charge more requires an additional premise. A customer under necessity may have a strong reason to object even when the price is accurately predicted to be accepted. A majority receiving lower offers does not establish a benefit to poorer households. The public-reassurance case separates estimated willingness to pay, personal circumstances, and reasons for priority. Ask what evidence would establish the distributional interpretation. M4 §4.32.1 and M9 §9.92.6.
 
 Source: Marketing Analytics Lecture Notes. [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)
 

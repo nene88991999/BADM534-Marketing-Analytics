@@ -39,6 +39,7 @@ Session 14. M8, M9. 170 minutes.
 - [Scanlonian Audit: 50 Journal Papers](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md)
 - [Student LLM Audit Instructions](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md)
 - [Audit Report Template](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_TEMPLATE.md)
+- [Personalized pricing and public reassurance](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md)
 
 [Midpoint activity: The Scanlonian Audit](activities/S14.md)
 
@@ -481,23 +482,23 @@ Source: ../01_Resources/13_Consumer_Agency_and_Recent_Research/Policy/README.md
 - New York: disclosure law in effect; broader restrictions await enactment.
 - Price gouging requires its own covered circumstances and legal elements.
 
-Checked November 6, 2026. The FTC proposal cites the personalized-pricing study (Dubé and Misra, 2021, 2023). October 28 Section 6(b) orders do not establish violations. New York GBL 349-a applies to covered personal, family, and household purchases, with exceptions. S8623B/A9349B has legislative passage without recorded gubernatorial enactment. GBL 396-r addresses essential goods and services during abnormal market disruptions.
+Checked November 6, 2026. The FTC proposal cites the personalized-pricing study (Dubé and Misra, 2021, 2023). October 28 Section 6(b) orders do not establish violations. New York GBL 349-a applies to covered personal, family, and household purchases, with exceptions. S8623B/A9349B has legislative passage without recorded gubernatorial enactment. GBL 396-r addresses essential goods and services during abnormal market disruptions. The separate Colorado HB26-1210 proposal was vetoed June 2, 2026. Its listed exceptions preserve specified cost differences, public group eligibility, qualifying loyalty arrangements, and needs-based discounts. Compare the actual proposal before claiming that regulation removes every beneficial discount. Colorado source checked December 7, 2026: https://leg.colorado.gov/bills/HB26-1210 .
 
 Source: ../01_Resources/16_AI_Experimentation_and_Pricing/02_Policy/README.md
 
-## Slide 38: Price Records and Reasons Owed to People
+## Slide 38: Personalized Pricing and Public Reassurance
 
-Household bills and retail offers: distinguish records, explanations, and justified policy.
+A beneficial possibility leaves a broader policy judgment to be defended.
 
-Creation, evidential warrant, and justification require different premises.
+Specify the benchmark, affected person, and feasible protection.
 
-**Figure description:** Creation concerns purpose, schema, authority, and revision. Evidence concerns events, coverage, and comparison. Justification concerns people, objections, and alternatives. An objection can require changes to the evidence or the practice. The lower questions concern household-cost claims; the accompanying retail example applies the same distinctions to price offers.
+**Figure description:** Purchasing responses support welfare through model conditions. A normative premise connects welfare to a permissible rule. Public advice also depends on competition, detection, exit, and regulatory scope. A dashed path returns market conditions to the welfare comparison.
 
-[Editable TikZ](../06_Lecture_Notes/figures/M09_artifact_justification.tex)
+[Editable TikZ](../06_Lecture_Notes/figures/M09_pricing_reassurance.tex)
 
-The artifactual application asks who designed the record and what practices govern it (Thomasson, 2003, 2014). The analogy with fictional characters concerns creation and dependence, leaving actual people distinct from their representation (Thomasson, 1999). Accurate charges leave the causal and moral questions open. Ask who can contest a category and which feasible alternative addresses the person’s burden (Scanlon, 1998). A document used as evidence can be mistaken. Its evidential role differs from the philosophical role of a truthmaker, and the truthmaker role differs from the role of unifying a complex (M9 §9.60.5). Calling records artifacts identifies creation and dependence; it does not make their referents fictional or establish the truth of the recorded claims. The review attributes the artifactual theory of fictional characters without attributing the invention of the adjective itself (M9 §9.89.3). The same distinction applies to retail offers in M9 §9.92. A true record of different prices leaves inventory, eligibility, service, targeting, and random assignment as competing explanations. A public benchmark can aid comparison while remaining unaffordable. Historical fairness surveys describe attitudes, while reasonable rejection evaluates principles. Compare the urgent buyer, a customer newly able to purchase, service providers, and the seller bearing actual costs. The mechanism and moral assessment both require premises beyond the recorded charge.
+The Economist headline calls concern about personalized pricing excessive. The course assesses the headline and reconstructed economic defense; full commentary access was unavailable, so no unverified omission or author intention is attributed. A majority of beneficiaries leaves the magnitude and justification of individual burdens unresolved. Competition also depends on targeting information: geographic targeting intensifies competition in the cinema model, while behavioral targeting softens it (Dubé et al., 2017). Grant exact knowledge of the commercial result. Ask what reasons justify the governing principle to the person who loses, and what the proposed restriction actually changes. Preserve the person who gains affordable access in the strongest reply. M9 §§9.14.2 and 9.92.6 supply the welfare comparisons and source locators. The artifact comparison remains in M9 §9.92.5.
 
-Source: M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md M9 §9.92; [Pricing source review](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md)
+Source: M9 §§9.14.2 and 9.92.6. [Critical source guide](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md) [Student assessment](../07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md)
 
 ## Slide 39: How Agreements Can Shape the Public Record
 

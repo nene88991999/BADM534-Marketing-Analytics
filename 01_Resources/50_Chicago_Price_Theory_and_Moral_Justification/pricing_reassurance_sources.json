@@ -1,0 +1,79 @@
+{
+  "collection": "Personalized Pricing and Public Reassurance",
+  "updated_on": "2026-12-07",
+  "rights": "Original course analysis and source links are public. Source PDFs retain original rights and remain excluded from Git.",
+  "scope": "Focused critical assessment. Full commentary access unavailable; research findings, argument reconstruction, and normative inference distinguished.",
+  "records": [
+    {
+      "id": "PR01",
+      "authors": "The Economist",
+      "year": 2026,
+      "title": "The panic over personalised pricing is overdone",
+      "url": "https://www.economist.com/business/2026/11/12/the-panic-over-personalised-pricing-is-overdone",
+      "version": "November 12, 2026",
+      "inspection_scope": "Publisher title, subtitle, opening paragraph and access barrier inspected in the preceding review; indexed excerpts used to identify studies. Full article unavailable. No complete paragraph-level fact check or allegation of an unverified omission.",
+      "local_full_text": false
+    },
+    {
+      "id": "PR02",
+      "authors": "Jean-Pierre Dubé; Sanjog Misra",
+      "year": 2023,
+      "title": "Personalized Pricing and Consumer Welfare",
+      "url": "https://doi.org/10.1086/720793",
+      "public_copy": "https://ungated-research.s3.amazonaws.com/pdf/1777-JPE-2023-1-Personalized_Pricing_and_Consumer_Welfare.pdf",
+      "version": "January 4, 2022 accepted manuscript; published JPE 131(1), 2023, pp. 131–189.",
+      "inspection_scope": "Sections 4.3, 4.5–5.1 and Tables 6–8 inspected directly; published abstract and indexed final Table 8 cross-checked. Complete PDF retained; no full-paper replication.",
+      "pdf_pages": 63,
+      "local_path": "readings/05_Public_Reassurance/DubeMisra_JPE2023_Accepted2022.pdf",
+      "bytes": 930678,
+      "sha256": "200b9f3844b19cc6f0e5cc286f081cdc6bb26404d9b511ef948251dd917b7317"
+    },
+    {
+      "id": "PR03",
+      "authors": "Jean-Pierre Dubé; Zheng Fang; Nathan Fong; Xueming Luo",
+      "year": 2017,
+      "title": "Competitive Price Targeting with Smartphone Coupons",
+      "url": "https://doi.org/10.1287/mksc.2017.1042",
+      "public_copy": "https://www.fox.temple.edu/sites/fox/files/competitive-price-targeting-pub.pdf",
+      "version": "Marketing Science 36(6):944–975",
+      "inspection_scope": "Abstract, experimental setting, and competitive-targeting discussion in §§6–7 inspected. Complete PDF retained. No microdata reanalysis.",
+      "pdf_pages": 32,
+      "local_path": "readings/05_Public_Reassurance/DubeFangFongLuo_MarketingScience2017.pdf",
+      "bytes": 664590,
+      "sha256": "f9c5167ca896b4abe5ac6c4db4e099a0c314e64700f0b4a0154899612a8bcd23"
+    },
+    {
+      "id": "PR04",
+      "authors": "Colorado General Assembly",
+      "year": 2026,
+      "title": "HB26-1210: Prohibit Surveillance Price & Wage Setting",
+      "url": "https://leg.colorado.gov/bills/HB26-1210",
+      "inspection_scope": "Official summary, exceptions, and veto history.",
+      "jurisdiction": "Colorado, United States",
+      "status": "Governor vetoed June 2, 2026",
+      "effective_date": null,
+      "checked_on": "2026-12-07",
+      "interpretation": "Unenacted proposal, not an operative prohibition; status history governs despite generic enacted-summary boilerplate."
+    },
+    {
+      "id": "PR05",
+      "authors": "Federal Trade Commission",
+      "year": 2025,
+      "title": "FTC Surveillance Pricing Study Indicates Wide Range of Personal Data Used to Set Individualized Consumer Prices",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-surveillance-pricing-study-indicates-wide-range-personal-data-used-set-individualized-consumer",
+      "inspection_scope": "Initial findings announcement, coverage and hypothetical-example qualification.",
+      "jurisdiction": "United States federal",
+      "status": "Research publication, not a rule or adjudication",
+      "effective_date": null
+    },
+    {
+      "id": "PR06",
+      "authors": "T. M. Scanlon",
+      "year": 1998,
+      "title": "What We Owe to Each Other",
+      "url": "https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf",
+      "inspection_scope": "Reuses existing primary-excerpt assessment, chapter 5, pp. 192–196. Contemporary pricing application is course analysis.",
+      "existing_record": "catalog.json#C13"
+    }
+  ]
+}

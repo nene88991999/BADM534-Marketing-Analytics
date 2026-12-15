@@ -38,3 +38,7 @@ For the electricity case, identify the project commitment, the possible recovery
 ## Pricing Rules and Public Comparisons
 
 The [optional, ungraded pricing exercise](PRICING_RULES.md) compares inventory, targeting, and random assignment as explanations for unequal offers. Students examine disclosure, experimental alternatives, supply responses, access, and reasonable rejection. It supplements the existing calculations and creates no new assessment requirement.
+
+## Assessing Public Reassurance
+
+[Personalized pricing and public reassurance](PUBLIC_REASSURANCE.md) supplies a 25-minute comparison of evidence, individual objections, and feasible pricing rules. It includes source verification and sequential LLM prompts. Students distinguish an economic possibility from a general claim that concern is excessive. The activity is optional and ungraded.

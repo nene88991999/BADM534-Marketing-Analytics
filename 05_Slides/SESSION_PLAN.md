@@ -237,3 +237,7 @@ Session 14 slide 22 uses the shared editable TikZ audit workflow. The student LL
 ## Philosophy and Consumer Research
 
 M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to construct definitions, evidence, and reasons for action. The [source synthesis](../01_Resources/61_Philosophy_and_Consumer_Research/PHILOSOPHY_AND_MARKETING_DIALECTICS.md) includes the strongest methodological replies and qualifications to the focal review. The optional cancellation discussion uses existing activity time; grading and meeting allocations remain unchanged.
+
+## Public Reassurance About Personalized Pricing
+
+Session 5, slide 43, distinguishes price sensitivity from household disadvantage. Session 9, slide 43, adds the distinction between behavioral validation and welfare-based policy advice. Session 14, slide 38, maps the extra premises needed for public reassurance; slide 37 retains the dated policy record. The [25-minute pricing exercise](../07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md) is an optional source choice within the existing midpoint activity. All meetings retain 45 slides and 170 minutes.

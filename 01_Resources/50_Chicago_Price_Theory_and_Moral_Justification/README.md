@@ -43,3 +43,7 @@ Sessions 5 and 14 select examples within their existing discussion blocks. The [
 ## Pricing Rules and Public Justification
 
 The [critical review of Unjust Prices and related work](UNJUST_PRICES.md) adds an [11-record source catalog](pricing_sources.json), measurement and experimental-design applications, and an [optional pricing exercise](../../07_Labs/Scanlon_Pricing/PRICING_RULES.md). The review distinguishes public comparability, perceived fairness, welfare objectives, and reasonable rejection. Its [verification record](PRICING_VERIFICATION.md) identifies source versions and release checks.
+
+## Personalized Pricing and Public Reassurance
+
+The [critical assessment](PERSONALIZED_PRICING_REASSURANCE.md) examines the inference from commercial results to public permission, with benchmark-sensitive welfare, conditional competition, and Scanlonian objections. The [source record](pricing_reassurance_sources.json) preserves incomplete commentary access and exact study versions. [Student practice](../../07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md) includes a sequential workflow for the student's own LLM.

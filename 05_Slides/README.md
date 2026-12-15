@@ -137,3 +137,7 @@ Session 14 slide 22 uses the shared editable TikZ audit workflow. The student LL
 ## Philosophy and Consumer Research
 
 M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to construct definitions, evidence, and reasons for action. The [source synthesis](../01_Resources/61_Philosophy_and_Consumer_Research/PHILOSOPHY_AND_MARKETING_DIALECTICS.md) includes the strongest methodological replies and qualifications to the focal review. The optional cancellation discussion uses existing activity time; grading and meeting allocations remain unchanged.
+
+## Personalized-Pricing Assessment
+
+Sessions 5, 9, and 14 connect price sensitivity, experimental precision, and the justification of public reassurance. The shared editable TikZ figure in Session 14 distinguishes purchasing responses, welfare conditions, permissible rules, and the actual policy comparison. The [student exercise](../07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md) fits the existing midpoint activity.

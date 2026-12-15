@@ -3013,11 +3013,11 @@
         "kind": "bullets",
         "title": "A High Willingness to Pay Has Several Sources",
         "bullets": [
-          "Value, income, urgency, and alternatives can affect payment.",
-          "A fitted demand curve does not distinguish them automatically.",
-          "Targeting needs a defended use of that information."
+          "Resources and alternatives affect willingness to pay.",
+          "Urgency can make a constrained customer less price-sensitive.",
+          "A claim about poorer households needs evidence about their circumstances."
         ],
-        "notes": "Interpreting willingness to pay as a sufficient moral reason to charge more requires an additional premise. A customer under necessity may have a strong reason to object even when the price is accurately predicted to be accepted.",
+        "notes": "Interpreting willingness to pay as a sufficient moral reason to charge more requires an additional premise. A customer under necessity may have a strong reason to object even when the price is accurately predicted to be accepted. A majority receiving lower offers does not establish a benefit to poorer households. The public-reassurance case separates estimated willingness to pay, personal circumstances, and reasons for priority. Ask what evidence would establish the distributional interpretation. M4 §4.32.1 and M9 §9.92.6.",
         "source": "Marketing Analytics Lecture Notes. [M4 lecture notes](../06_Lecture_Notes/modules/M04_Conjoint_Segmentation_and_CLV.md)"
       },
       {
@@ -3049,7 +3049,8 @@
       "[Human and Synthetic Evidence for Product Design](../03_Data_and_Code/Auxiliary_Data/README.md)",
       "[Prices, Budgets, and Justification](../03_Data_and_Code/Price_Theory_and_Justification/README.md)",
       "[Virtual Twins: Protocol and Recorded Model Outputs](../03_Data_and_Code/Virtual_Twins/README.md)",
-      "[Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)"
+      "[Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)",
+      "[Personalized pricing and public reassurance](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md)"
     ],
     "practice": "Calculate choice probabilities and compare human and synthetic sampling costs at a common accuracy target.",
     "application": "Use 20 minutes for synthetic concept screening and human validation, followed by 10 minutes for demand information, pricing objectives, and customer surplus. Use the final discussion to compare budget-dependent willingness to pay with justified access.",
@@ -5446,7 +5447,7 @@
           "A harm-margin test asks whether the data exclude a specified increase.",
           "Choose the outcome, population, horizon, and meaningful margin before interpreting the result."
         ],
-        "notes": "A household assurance concerns a burden that matters to the affected person. Under the fixed-SE Gaussian approximation, the one-sided test has null theta at least delta and alternative theta below delta. Nonrejection of theta equal to zero supplies no rejection of this different null. The margin is a substantive premise, with its units and justification stated explicitly. The preferred residential coefficient is positive and meets the paper's 10% convention; the criticism concerns the unsupported move from nonrejection at 5% to harmlessness. M6 §6.47.",
+        "notes": "A household assurance concerns a burden that matters to the affected person. Under the fixed-SE Gaussian approximation, the one-sided test has null theta at least delta and alternative theta below delta. Nonrejection of theta equal to zero supplies no rejection of this different null. The margin is a substantive premise, with its units and justification stated explicitly. The preferred residential coefficient is positive and meets the paper's 10% convention; the criticism concerns the unsupported move from nonrejection at 5% to harmlessness. M6 §6.47. The personalized-pricing case provides a second application: validation of purchasing predictions leaves demand-model welfare and public permission to be assessed separately. The reported incremental-profit test in the accepted manuscript has p = .069 (Dubé and Misra, 2023, §4.5.1). This is neither an equivalence result nor a magnitude. Preserve the comparator and inspect uncertainty in the policy difference. M6 §6.60.1 and M9 §9.14.2.",
         "source": "../01_Resources/51_Modern_Power_and_Harm_Bounds/README.md"
       },
       {
@@ -5476,7 +5477,8 @@
       "[Statistical Inference and AI-Assisted Analysis](../03_Data_and_Code/Statistical_Inference/README.md)",
       "[Evidence Thresholds and the Costs of Error](../03_Data_and_Code/Evidence_Standards/README.md)",
       "[Recurring mHealth Examples](../03_Data_and_Code/mHealth/recurring_examples/README.md)",
-      "[Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)"
+      "[Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)",
+      "[Personalized pricing and public reassurance](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md)"
     ],
     "practice": "Reproduce experiment calculations and specify purchase, return, and cancellation outcomes. Use the optional statistical-claims and data-center case exercises.",
     "application": "Compare fixed and adaptive research designs, treatment effects, AI-generated proposals, and customer outcomes. Evaluate inverse power, specified alternatives, and directional sensitivity. Targeted exposure, correct population weighting, and reasons for bearing experimental risk. Compare zero-null power, harm margins, and unsupported household reassurance. Calibrate belief under explicit predictive restrictions before relating evidence to a decision.",
@@ -8531,18 +8533,18 @@
           "New York: disclosure law in effect; broader restrictions await enactment.",
           "Price gouging requires its own covered circumstances and legal elements."
         ],
-        "notes": "Checked November 6, 2026. The FTC proposal cites the personalized-pricing study (Dubé and Misra, 2021, 2023). October 28 Section 6(b) orders do not establish violations. New York GBL 349-a applies to covered personal, family, and household purchases, with exceptions. S8623B/A9349B has legislative passage without recorded gubernatorial enactment. GBL 396-r addresses essential goods and services during abnormal market disruptions.",
+        "notes": "Checked November 6, 2026. The FTC proposal cites the personalized-pricing study (Dubé and Misra, 2021, 2023). October 28 Section 6(b) orders do not establish violations. New York GBL 349-a applies to covered personal, family, and household purchases, with exceptions. S8623B/A9349B has legislative passage without recorded gubernatorial enactment. GBL 396-r addresses essential goods and services during abnormal market disruptions. The separate Colorado HB26-1210 proposal was vetoed June 2, 2026. Its listed exceptions preserve specified cost differences, public group eligibility, qualifying loyalty arrangements, and needs-based discounts. Compare the actual proposal before claiming that regulation removes every beneficial discount. Colorado source checked December 7, 2026: https://leg.colorado.gov/bills/HB26-1210 .",
         "source": "../01_Resources/16_AI_Experimentation_and_Pricing/02_Policy/README.md"
       },
       {
         "kind": "figure",
-        "title": "Price Records and Reasons Owed to People",
-        "figure": "../06_Lecture_Notes/figures/M09_artifact_justification.tex",
-        "caption": "Creation, evidential warrant, and justification require different premises.",
-        "description": "Creation concerns purpose, schema, authority, and revision. Evidence concerns events, coverage, and comparison. Justification concerns people, objections, and alternatives. An objection can require changes to the evidence or the practice. The lower questions concern household-cost claims; the accompanying retail example applies the same distinctions to price offers.",
-        "notes": "The artifactual application asks who designed the record and what practices govern it (Thomasson, 2003, 2014). The analogy with fictional characters concerns creation and dependence, leaving actual people distinct from their representation (Thomasson, 1999). Accurate charges leave the causal and moral questions open. Ask who can contest a category and which feasible alternative addresses the person’s burden (Scanlon, 1998). A document used as evidence can be mistaken. Its evidential role differs from the philosophical role of a truthmaker, and the truthmaker role differs from the role of unifying a complex (M9 §9.60.5). Calling records artifacts identifies creation and dependence; it does not make their referents fictional or establish the truth of the recorded claims. The review attributes the artifactual theory of fictional characters without attributing the invention of the adjective itself (M9 §9.89.3). The same distinction applies to retail offers in M9 §9.92. A true record of different prices leaves inventory, eligibility, service, targeting, and random assignment as competing explanations. A public benchmark can aid comparison while remaining unaffordable. Historical fairness surveys describe attitudes, while reasonable rejection evaluates principles. Compare the urgent buyer, a customer newly able to purchase, service providers, and the seller bearing actual costs. The mechanism and moral assessment both require premises beyond the recorded charge.",
-        "source": "M9 §§9.60–9.65. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md M9 §9.92; [Pricing source review](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/UNJUST_PRICES.md)",
-        "context": "Household bills and retail offers: distinguish records, explanations, and justified policy."
+        "title": "Personalized Pricing and Public Reassurance",
+        "context": "A beneficial possibility leaves a broader policy judgment to be defended.",
+        "figure": "../06_Lecture_Notes/figures/M09_pricing_reassurance.tex",
+        "caption": "Specify the benchmark, affected person, and feasible protection.",
+        "description": "Purchasing responses support welfare through model conditions. A normative premise connects welfare to a permissible rule. Public advice also depends on competition, detection, exit, and regulatory scope. A dashed path returns market conditions to the welfare comparison.",
+        "notes": "The Economist headline calls concern about personalized pricing excessive. The course assesses the headline and reconstructed economic defense; full commentary access was unavailable, so no unverified omission or author intention is attributed. A majority of beneficiaries leaves the magnitude and justification of individual burdens unresolved. Competition also depends on targeting information: geographic targeting intensifies competition in the cinema model, while behavioral targeting softens it (Dubé et al., 2017). Grant exact knowledge of the commercial result. Ask what reasons justify the governing principle to the person who loses, and what the proposed restriction actually changes. Preserve the person who gains affordable access in the strongest reply. M9 §§9.14.2 and 9.92.6 supply the welfare comparisons and source locators. The artifact comparison remains in M9 §9.92.5.",
+        "source": "M9 §§9.14.2 and 9.92.6. [Critical source guide](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md) [Student assessment](../07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md)"
       },
       {
         "kind": "figure",
@@ -8640,7 +8642,8 @@
       "[Regret and Collective Exit](../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md)",
       "[Scanlonian Audit: 50 Journal Papers](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md)",
       "[Student LLM Audit Instructions](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md)",
-      "[Audit Report Template](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_TEMPLATE.md)"
+      "[Audit Report Template](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_TEMPLATE.md)",
+      "[Personalized pricing and public reassurance](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md)"
     ],
     "practice": "Defend a recommendation using factual and normative premises, an affected person's strongest objection, and a feasible alternative. Extended numerical and philosophical cases are optional practice.",
     "application": "Build on the dialectical foundations from Sessions 1–2. Evaluate subscription fees, pricing, engagement, and household reassurance through factual premises, personal burdens, and feasible alternatives. Distinguish grounds for qualitative inquiry, causal attribution, and a remedy. Distinguish numerical convergence, a supported prediction, and reasons for acting under uncertainty. Use Nike’s channel reversal to examine whether a decision changes the conditions behind a forecast. Develop the cost of rigor through a definition, feasible comparison, and counterexample. Examine public analytics endorsements and the evidence required by a channel recommendation. Assess the construct, heterogeneity, and target population behind an AI-acceptance meta-analysis. Individual burdens and reasons for action despite an exact average. Authority over continuation and reasons of people facing the social cost of departure (M9 §§9.46.1–9.47). Compare advertising and personalization principles using the 50-paper Scanlonian Audit and each paper’s strongest defense.",

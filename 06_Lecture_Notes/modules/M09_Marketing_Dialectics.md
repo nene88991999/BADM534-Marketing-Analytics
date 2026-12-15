@@ -469,11 +469,19 @@ Appendix A also describes steering emotional valence, including fear. An accurat
 
 ### 9.14.2 Pricing, Profit, and Customer Surplus
 
-The personalized-pricing study concerns prospective employers purchasing recruiting services. Its model projects a 19% profit gain from personalization relative to the optimized uniform price, alongside a 23% decline in total customer surplus in the June 2021 version. More than 60% of customers benefit under that comparison. The later field test uses a different uniform benchmark and capped personalized prices. Its rounded realized revenue means imply about a 10.1% advantage for personalization. Consumer surplus is calculated through the demand model. [NBER revision, Sections 4–5](https://www.nber.org/system/files/working_papers/w23775/w23775.pdf); published as *Journal of Political Economy* 131(1), 2023.
+\noindent Prospective employers purchasing monthly recruiting subscriptions face different price policies in the personalized-pricing study. Its model estimates lower personalized prices for 63% relative to a $327 optimal uniform price, while aggregate consumer surplus falls. The welfare comparison changes with both the permitted price range and the uniform benchmark (Dubé and Misra, 2023; January 2022 accepted version, §5.1 and Table 8, [manuscript](https://ungated-research.s3.amazonaws.com/pdf/1777-JPE-2023-1-Personalized_Pricing_and_Consumer_Welfare.pdf)).
 
-These results expose an economically meaningful conflict: a policy can increase profit and benefit a majority while reducing the sum of customer surplus. The incidence of gains and losses therefore matters alongside their aggregate. A claim that every customer loses would misstate the evidence. Equally, the fact that a majority gains supplies no automatic justification for how a losing minority is treated. The authors examine alternative welfare weights and the consequences of restricting data. That analysis creates a basis for criticism of particular objectives and policy choices.
+| Personalized Policy | Uniform Benchmark | Modeled Change in Aggregate Consumer Surplus |
+| --- | --- | --- |
+| Unrestricted | Optimal, $327 | −25.01% |
+| Implemented, $499 ceiling | Optimal, $327 | −2.04% |
+| Implemented, $499 ceiling | Implemented, $249 | −11.45% |
 
-The benchmark also matters. A price increase from an initially low uniform price combines the exercise of previously unused market power with the effect of personalization. A comparison with an already optimized uniform price isolates a different change. The model's forecast and the later experiment use different price policies, so their percentage gains answer different questions. Neither comparison is an experiment in emergency pricing of household necessities.
+These percentages describe demand-model welfare calculations for the study population. The share receiving a lower price and the sum of surplus changes answer different questions. Some inequality-averse welfare measures favor personalization. Choosing that aggregation adds a substantive evaluative premise. A person's objection to the pricing rule still requires consideration alongside the consequences of feasible alternatives.
+
+All unrestricted personalized prices exceed the original $99 price. The validation experiment tests capped prices against $249 uniform pricing and the original price; its reported additional-profit test against $249 has p = .069 (§4.5.1). Out-of-sample validation strengthens the behavioral evidence. Model-derived welfare and public permission require additional support. A statistically imprecise gain establishes neither an absent effect nor a reliable magnitude.
+
+The original low price and a profit-maximizing uniform price each define an economic comparison. Assigning either moral priority requires a further argument. The [public-reassurance assessment](../../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md) and §9.92.6 examine that step.
 
 ### 9.14.3 Robustness and Segmentation
 
@@ -3905,6 +3913,24 @@ Compare a disclosed pilot, a charge ceiling, compensation, unrestricted deployme
 \noindent A price record is created through a schema, a collection process, and institutional choices. It can accurately report an actual offer while omitting eligibility, unavailable alternatives, or the rule that generated it (§2.39). Those omissions limit an explanation without making the observed transaction fictional. The comparison needs a common specification of product, timing, customer conditions, and full terms.
 
 The connection to the unity problem concerns the support for bringing separate observations into one explanation (§§9.60, 9.89). A collection of unequal prices establishes no single mechanism. A fitted account requires evidence linking the observations to that mechanism, and a recommendation requires reasons for its governing principle. Price dispersion alone establishes neither an ontological conclusion about facts nor a moral conclusion about the seller.
+
+### 9.92.6 Personalized Pricing and Public Reassurance
+
+\noindent Describing concern as excessive asks the public to accept a judgment about the risks and legitimacy of a practice. The headline “The panic over personalised pricing is overdone” makes that judgment central (The Economist, 2026, [article](https://www.economist.com/business/2026/11/12/the-panic-over-personalised-pricing-is-overdone)). Evidence that a pricing rule can benefit some customers establishes a narrower proposition. Moving between the propositions requires an account of actual deployment, the people who lose, the feasible protections, and the reasons for accepting the remaining burden.
+
+A majority of beneficiaries supplies no answer to a serious individual complaint. It can coexist with large losses to others, as the model comparisons in §9.14.2 demonstrate. Replacing a majority count with total surplus or an inequality-sensitive welfare function changes the evaluative criterion. The resulting ranking still requires justification. Treating a commercially useful ranking as sufficient permission silently assigns moral authority to the chosen objective.
+
+![Purchasing responses support a welfare comparison through demand-model conditions. A normative premise connects welfare to a permissible rule. A public recommendation also depends on competition, detection, exit, and the actual scope and exceptions of regulation. Dashed feedback connects those market conditions to the welfare comparison.](../figures/M09_pricing_reassurance.png)
+
+The competition defense is also conditional. Geographic targeting intensifies competition in the cinema model, while behavioral targeting softens it and is selected when targeting choice is endogenous (Dubé et al., 2017, abstract and §§6–7, [paper](https://www.fox.temple.edu/sites/fox/files/competitive-price-targeting-pub.pdf)). Choosing only the favorable mechanism would remove precisely the condition on which the reassurance depends. A policy judgment must establish why that mechanism applies to the market at issue.
+
+Neither willingness to pay nor acceptance identifies moral priority. A customer may pay more because delay is costly and alternatives are poor. Another may bargain effectively because resources and information make search inexpensive. An inference about benefits to poorer households needs evidence about those circumstances. When customers are enterprises, trace consequences to people before asserting that a commercial surplus change represents their individual burden.
+
+Reputational protection requires discoverable treatment and workable exit. A customer who cannot observe comparable offers may be unable to recognize a disadvantage. The absence of an objection then supplies little evidence of justified treatment. This possibility motivates investigation; it does not establish concealed conduct by a named retailer. Likewise, a proposal limiting certain information uses must be assessed with its exceptions intact. A defense of familiar discounts cannot answer a restriction that preserves those discounts.
+
+Consider a hypothetical rule allowing a seller to exploit inferred urgency whenever doing so benefits most other customers. Compare the urgent person's reason against that rule with the reasons of a person who would lose access under a uniform-price requirement. Examine transparent discounts, an accessible common-price option, and restrictions on sensitive inputs as possible alternatives. Each requires evidence about feasibility and supply. Reasonable rejection concerns these competing individual reasons (Scanlon, 1998, ch. 5). Firm profit and the number of beneficiaries leave the strongest complaint to be answered.
+
+The criticism survives even if every narrow commercial estimate is exact. Precision cannot establish authority to impose the terms. A recommendation deserves acceptance only when its empirical premises support the specified action and its governing principle answers the strongest reasonable objection. The [student exercise](../../07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md) makes the inference, the reply, and the condition for revision explicit.
 
 ## 9.93 Mohist Disputation and Marketing Judgment
 

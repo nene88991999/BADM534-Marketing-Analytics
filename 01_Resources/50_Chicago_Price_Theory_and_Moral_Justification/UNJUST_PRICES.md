@@ -56,3 +56,7 @@ A Scanlonian comparison asks which general pricing principle people in affected 
 - [Optional pricing exercise](../../07_Labs/Scanlon_Pricing/PRICING_RULES.md): formulate rival explanations and defend an alternative policy. Sessions 3, 9, and 14 select these comparisons within their existing allocations.
 
 The [verification record](PRICING_VERIFICATION.md) distinguishes source inspection, compilation, and rendered review. Original papers retain their rights and are excluded from public Git.
+
+## Public Reassurance and the Burden of Proof
+
+The [personalized-pricing assessment](PERSONALIZED_PRICING_REASSURANCE.md) develops the benchmark, competition, and reasonable-rejection arguments. It distinguishes the headline's policy judgment from the narrower research findings and compares actual regulatory exceptions. The full commentary remained inaccessible; its [source record](pricing_reassurance_sources.json) identifies the inspected material.

@@ -4173,6 +4173,31 @@
         "61_Philosophy_and_Consumer_Research/SOURCE_INVENTORY.json",
         "61_Philosophy_and_Consumer_Research/FOCAL_REFERENCE_LEDGER.json"
       ]
+    },
+    {
+      "id": "PR01",
+      "category": "50_Chicago_Price_Theory_and_Moral_Justification",
+      "title": "Personalized Pricing and the Burden of Public Reassurance",
+      "url": "https://www.economist.com/business/2026/11/12/the-panic-over-personalised-pricing-is-overdone",
+      "owner": "Original course assessment; sources identified individually",
+      "priority": "Optional",
+      "kind": "Critical case and student LLM workflow",
+      "modules": [
+        "M4",
+        "M6",
+        "M8",
+        "M9"
+      ],
+      "focus": "Critical assessment of the move from personalized-pricing results to public reassurance: welfare benchmarks, conditional competition, personal burdens, and feasible safeguards.",
+      "teaching_use": "Compare evidence, individual objections, the strongest reply, and actual regulatory alternatives. Sessions 5, 9, and 14.",
+      "cautions": "Full commentary unavailable; verified title and research passages distinguished from argument reconstruction. No microdata reanalysis, prevalence estimate, or allegation of misconduct.",
+      "rights": "Original analysis and links public; source PDFs excluded from Git.",
+      "local_files": [
+        "50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md",
+        "50_Chicago_Price_Theory_and_Moral_Justification/pricing_reassurance_sources.json",
+        "50_Chicago_Price_Theory_and_Moral_Justification/PRICING_REASSURANCE_VERIFICATION.md"
+      ],
+      "reviewed_on": "2026-12-07"
     }
   ],
   "scope": "Curated resource library covering the sample syllabus and AI-assisted coding. Sources are material for later lesson design, not validated assignments."

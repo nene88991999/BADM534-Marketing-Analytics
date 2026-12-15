@@ -182,3 +182,7 @@ The [50-paper Scanlonian Audit](01_Resources/60_Marketing_Science_Scanlon_2020_2
 ## Philosophy and Consumer Research
 
 M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to construct definitions, evidence, and reasons for action. The [source synthesis](01_Resources/61_Philosophy_and_Consumer_Research/PHILOSOPHY_AND_MARKETING_DIALECTICS.md) includes the strongest methodological replies and qualifications to the focal review. The optional cancellation discussion uses existing activity time; grading and meeting allocations remain unchanged.
+
+## Personalized Pricing and Public Reassurance
+
+The [critical assessment](01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md) connects willingness to pay in M4 §4.32.1, validation in M6 §6.60.1, pricing alternatives in M8 §8.37.1, and individual reasons in M9 §§9.14.2 and 9.92.6. The [student workflow](07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md) can supply Session 14's existing midpoint case.

@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[box,text width=3.6cm,minimum height=2.5cm] (response) at (1.8,3.9) {\textbf{Purchasing Response}\\Assignment, population,\\tested prices};
+\node[box,text width=3.6cm,minimum height=2.5cm] (welfare) at (7.4,3.9) {\textbf{Welfare Comparison}\\Demand model, benchmark,\\distribution of losses};
+\node[orangebox,text width=3.6cm,minimum height=2.5cm] (rule) at (13.0,3.9) {\textbf{Permissible Rule}\\Personal reasons, privacy,\\feasible alternatives};
+\draw[edge] (response) -- node[above,font=\scriptsize,align=center] {Model\\conditions} (welfare);
+\draw[accent] (welfare) -- node[above,font=\scriptsize,align=center] {Normative\\premise} (rule);
+\node[box,text width=6.0cm,minimum height=1.7cm] (market) at (3.0,0) {\textbf{Market and Policy Conditions}\\Competition, detection, exit,\\scope and exceptions of regulation};
+\node[orangebox,text width=5.5cm,minimum height=1.7cm] (advice) at (11.3,0) {\textbf{Public Recommendation}\\Specify the action and the people\\who bear the cost of error};
+\draw[edge] (market) -- node[above,font=\scriptsize] {Evidence} (advice);
+\draw[accent] (rule.south) -- ++(0,-.7) -| (advice.north);
+\draw[edge,dashed] (market.north) -- ++(0,.5) -| (welfare.south);
+\end{tikzpicture}

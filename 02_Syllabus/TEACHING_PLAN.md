@@ -93,3 +93,7 @@ Use the [eight-minute evidence comparison](../07_Labs/Philosophical_Arguments/FO
 Session 1 uses a six-minute [retention-campaign discussion](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md#six-minute-introduction) at slide 34 within the existing 110–140-minute application period. Students distinguish framing, acting, and learning, then compare permission to draft with authorization to contact a customer or change an account. Session 14 introduces the ambiguity-and-risk matrix at slide 4 and develops its philosophical assessment at slide 12. The [extended worksheet](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md#extended-comparison-25-minutes) is an alternative for its existing midpoint activity. All meetings retain 45 slides and 170 minutes.
 
 M1 §1.25.1, M8 §8.30.2, and M9 §§9.20.1–9.20.4 distinguish task performance, decision authority, and the justification of the objective. The [source guide](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md) preserves the limits of the inspected research.
+
+## Personalized-Pricing Public Claims
+
+The [critical pricing assessment](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md) fits Sessions 5, 9, and 14. Its optional [25-minute discussion](../07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md) can replace the source choice within Session 14's midpoint activity. Coverage connects willingness to pay, welfare assumptions, and reasonable rejection without changing grading or scheduled minutes.

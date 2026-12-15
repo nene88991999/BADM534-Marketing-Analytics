@@ -2139,6 +2139,10 @@ The cost of rigor in §9.56.3 makes this institutional consequence an explicit o
 A defense of allocating access by willingness to pay must therefore explain the role of budgets, cost recovery, excluded customers, and feasible alternatives. The same distinction applies to a demand estimate that predicts high acceptance among customers with few alternatives. Acceptance describes a choice within an institution; a reasoned assessment also examines the institution's terms (Dworkin, 1980; Scanlon, 1998). The [price-theory reading guide](../../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/README.md) and complete Python in M9 §9.77 connect monetary valuation to compensation, agency, and justified pricing principles.
 
 
+### 4.32.1 Price Sensitivity and Personal Circumstances
+
+\noindent A financially constrained buyer facing an urgent need may be less price-sensitive than an affluent customer with time to search. Willingness to pay therefore cannot identify disadvantage without evidence about resources and alternatives. For a proposed personalized-pricing policy, report who receives which offers and how the burden relates to circumstances beyond the demand coefficient. M9 §§9.14.2 and 9.92.6 distinguish a useful commercial forecast from a justified allocation of access. The [public-reassurance exercise](../../07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md) asks which additional premise could support the allocation.
+
 ## 4.33 Retention Value and the Ability to Leave
 
 Continued purchase can reflect satisfaction, dependence, or restricted alternatives. A retention calculation values that continuation for the firm without identifying its source. The [historical tobacco case](../cases/Tobacco_Advertising.md#choice-retention-and-the-objective-being-optimized) pairs observed magazine-profile segmentation with synthetic cessation-support choices and retention values. The moral assessment asks whether the means used to increase continuation respect a person’s authority to reconsider.
