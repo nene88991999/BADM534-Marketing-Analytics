@@ -508,15 +508,15 @@ An adaptive policy changes who bears risk while the system learns. Accurate esti
 
 Source: Marketing Analytics Lecture Notes. [M8 lecture notes](../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md)
 
-## Slide 44: A Policy Can Earn the Right to Continue
+## Slide 44: When Should Measurement Continue?
 
-- Specify commercial and customer outcomes.
-- Retain evidence that challenges the objective.
-- Reconsider the policy when a condition fails.
+- Name the decision improved and the work displaced.
+- Compare benefits, gaming, and feasible alternatives.
+- Assign responsibility and a trigger for revision.
 
-Continuation is a decision under new evidence. A system’s ability to improve its chosen reward supplies no independent reason to keep that reward or its data collection unchanged.
+Continuation requires new evidence about the objective and the measurement system. The ten-item checklist considers usefulness, additional measures, alternatives, audience, acquisition costs, management purpose, participation, goal diversion, and limits, alongside how people respond to measurement (Muller, 2018, chapter 16, pp. 177–183). For a complaint dashboard, compare use for diagnosis with use for bonuses. Internal monitoring can carry high stakes, and external scrutiny can expose failures. Retain commercial and customer outcomes, including evidence that challenges the chosen objective. A useful measure may justify its costs despite foreseeable gaming; alternatives relying on discretion also need scrutiny. The decision may retain, simplify, change the use of, or discontinue the measure. Specify who can investigate and correct the record. The optional LLM extension develops the complete checklist outside the existing session discussion. M8 §8.34.3.
 
-Source: Marketing Analytics Lecture Notes. [M8 lecture notes](../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md)
+Source: M8 §8.34.3; Muller (2018), pp. 177–183. ../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md
 
 ## Slide 45: Policy Discussion
 

@@ -513,15 +513,15 @@ Schema validity confirms a data format. Construct validity concerns whether the 
 
 Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md) [Treatment abstractions](https://proceedings.neurips.cc/paper_files/paper/2023/file/fd83f4e0dcaf1c64ea15bbb1695bb40f-Paper-Conference.pdf).
 
-## Slide 43: Responsibility for a Definition
+## Slide 43: Who Defines and Uses the Measure?
 
-- Identify who chose the recording rule.
-- Examine whose costs remain unrecorded.
-- Specify a feasible correction or supplementary record.
+- State the decision and the consequences attached to the score.
+- Include practitioner knowledge and affected customers.
+- Retain a way to challenge and correct the classification.
 
-Definitions can serve operational purposes and still provide incomplete evidence for public claims. Responsibility concerns the decision to use a particular record for a particular inference, as well as the original collection choice.
+A hypothetical complaint-closure rate can diagnose delays or determine bonuses. Its formula can stay fixed while its use changes service, case selection, and recording. Improved service is a competing explanation for a higher score. Preserve unresolved cases, repeated contacts, and evidence of customer outcomes. Practitioner knowledge can reveal case complexity; customer accounts can reveal an unresolved burden. Participation does not guarantee validity. Compare the costs of collection and displaced work with the information needed for the decision, including the costs of going without standardized measurement. M2 §2.33.7; Muller (2018), chapter 16, pp. 177–181.
 
-Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)
+Source: M2 §2.33.7; Muller (2018), pp. 177–181. ../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md
 
 ## Slide 44: An Unknown State Remains Informative
 

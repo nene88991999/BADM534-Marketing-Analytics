@@ -68,3 +68,25 @@ Use this prompt:
 > Identify what each field records and the premises required to interpret it as informed endorsement. Assess whether additional computation on the same fields resolves the missing information. Propose a small, relevant extension to the evidence and explain how it could change the recommendation. Compare disclosure alone with intelligible terms, timely help, effective refusal, and voluntary delegation. Give the strongest defense of disclosure and the strongest objection to your alternative. Do not assume either universal customer incompetence or universal informed choice.
 
 Write two versions of the recommendation: one restricted to the available records, and one conditional on the additional evidence. Identify who bears the work and cost of using the information under each policy. Explain how a verified calculation could still support an unjustified conclusion if the represented object is too narrow. Link this explanation to the supplied p. 47 discussion of spreadsheets (Muller, 2018) and to M1 §1.24.1, M2 §2.33.6, and M9 §9.1.2. Attribute the Levy quotation to its appearance in the book unless you independently inspect the original source.
+
+## Choosing Whether and How to Measure
+
+For an optional 15–20-minute extension, compare two hypothetical uses of a weekly complaint-closure rate: a team diagnoses service delays, or management determines bonuses from the rate. No outcome data are supplied. Use the ten-item [measurement-use checklist](../../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md#decide-whether-and-how-to-measure), adapted from the supplied chapter 16 pages (Muller, 2018, pp. 177–183). Save the source version, model name, date, prompts, and corrections alongside your response.
+
+First ask your LLM:
+
+> Define the managerial decision, complaint population, time window, numerator, denominator, and meaning of closure. Compare diagnosis with bonus determination using the same measure. Apply each of the ten checklist items, identifying its source page and the course application separately. For each proposed mechanism, state the observation that would help distinguish it from improved service. Assess proxy usefulness, marginal information, collection and opportunity costs, alternatives to standardized measurement, management's purpose, practitioner and customer participation, goal diversion, and the limits of transparency. Label unknown quantities and hypothetical examples. Give concise reasons grounded in the supplied sources; invent no data, quotation, or finding of misconduct.
+
+Then give a fresh LLM session your draft and the same source guide:
+
+> Challenge this recommendation. Give the strongest case for standardized measurement and external accountability, including the risks of unreviewable discretion. Identify who benefits and who bears the burden under each feasible alternative. Ask whether the recommendation has mistaken fewer recorded complaints for fewer underlying problems. Check whether proposed safeguards create new burdens or incentives. Explain what additional evidence could reverse the recommendation. Do not treat disagreement, participation, or a numerical score as sufficient ethical justification.
+
+Prepare a short decision memo choosing to retain, simplify, change the use of, or discontinue the measure. Include:
+
+1. The decision the information supports and what would be lost without it.
+2. A record of expected benefits, burdens, and uncertainty, including work displaced by collection.
+3. One practitioner and one customer objection, the strongest competing reasons, and a feasible response to each.
+4. A named organizational role responsible for investigating discrepancies, correcting records, and reconsidering the measure.
+5. A review trigger and the evidence that would change the decision. Explain what publication alone leaves unresolved.
+
+Verify every source locator and challenge at least one suggestion from each LLM. State whether it changed your judgment and why. Treat the model's output as a proposal requiring assessment. The earlier fixed-signal pooling calculation concerns how a reporting rule treats given evidence; a new bonus policy could also change which evidence is produced. A causal claim about that response needs a suitable design and data. This extension supplies neither a field result nor a new graded requirement.

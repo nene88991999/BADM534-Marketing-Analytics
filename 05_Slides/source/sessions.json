@@ -1144,14 +1144,14 @@
       },
       {
         "kind": "bullets",
-        "title": "Responsibility for a Definition",
+        "title": "Who Defines and Uses the Measure?",
         "bullets": [
-          "Identify who chose the recording rule.",
-          "Examine whose costs remain unrecorded.",
-          "Specify a feasible correction or supplementary record."
+          "State the decision and the consequences attached to the score.",
+          "Include practitioner knowledge and affected customers.",
+          "Retain a way to challenge and correct the classification."
         ],
-        "notes": "Definitions can serve operational purposes and still provide incomplete evidence for public claims. Responsibility concerns the decision to use a particular record for a particular inference, as well as the original collection choice.",
-        "source": "Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md)"
+        "notes": "A hypothetical complaint-closure rate can diagnose delays or determine bonuses. Its formula can stay fixed while its use changes service, case selection, and recording. Improved service is a competing explanation for a higher score. Preserve unresolved cases, repeated contacts, and evidence of customer outcomes. Practitioner knowledge can reveal case complexity; customer accounts can reveal an unresolved burden. Participation does not guarantee validity. Compare the costs of collection and displaced work with the information needed for the decision, including the costs of going without standardized measurement. M2 §2.33.7; Muller (2018), chapter 16, pp. 177–181.",
+        "source": "M2 §2.33.7; Muller (2018), pp. 177–181. ../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md"
       },
       {
         "kind": "bullets",
@@ -8033,14 +8033,14 @@
       },
       {
         "kind": "bullets",
-        "title": "A Policy Can Earn the Right to Continue",
+        "title": "When Should Measurement Continue?",
         "bullets": [
-          "Specify commercial and customer outcomes.",
-          "Retain evidence that challenges the objective.",
-          "Reconsider the policy when a condition fails."
+          "Name the decision improved and the work displaced.",
+          "Compare benefits, gaming, and feasible alternatives.",
+          "Assign responsibility and a trigger for revision."
         ],
-        "notes": "Continuation is a decision under new evidence. A system’s ability to improve its chosen reward supplies no independent reason to keep that reward or its data collection unchanged.",
-        "source": "Marketing Analytics Lecture Notes. [M8 lecture notes](../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md)"
+        "notes": "Continuation requires new evidence about the objective and the measurement system. The ten-item checklist considers usefulness, additional measures, alternatives, audience, acquisition costs, management purpose, participation, goal diversion, and limits, alongside how people respond to measurement (Muller, 2018, chapter 16, pp. 177–183). For a complaint dashboard, compare use for diagnosis with use for bonuses. Internal monitoring can carry high stakes, and external scrutiny can expose failures. Retain commercial and customer outcomes, including evidence that challenges the chosen objective. A useful measure may justify its costs despite foreseeable gaming; alternatives relying on discretion also need scrutiny. The decision may retain, simplify, change the use of, or discontinue the measure. Specify who can investigate and correct the record. The optional LLM extension develops the complete checklist outside the existing session discussion. M8 §8.34.3.",
+        "source": "M8 §8.34.3; Muller (2018), pp. 177–183. ../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md"
       },
       {
         "kind": "bullets",
@@ -8354,7 +8354,7 @@
         "caption": "A lower flag count can conceal unresolved exposure when presented as reassurance.",
         "description": "Fixed synthetic exposure feeds a pooled estimate and posterior decision rule. Detection and actual false flags both fall. Matching actual false flags restores equal detection. A separate institutional decision must preserve unresolved cases and justify its response.",
         "context": "Consumer protection: did harm decline, or did the rule flag fewer harmed groups?",
-        "notes": "The book opens with The Wire and juking the stats (Muller, 2018, introduction, pp. 1–2). Chapter 2, pp. 23–25 distinguishes metric substitution, selection, reclassification, and cheating. In the course construction, the conditional update documented in bayesm (Rossi, 2025) with fixed hyperparameters improves average MSE but reduces detection under the nominal posterior rule. False flags also fall. Matching actual false flags restores detection, so this construction supplies no intrinsic information-loss result. Criticize the institutional inference from fewer flags to safer conduct. Intentional manipulation and actual price gouging require further evidence. Descriptive, instrumental, and normative uses of stakeholder theory require different arguments (Donaldson and Preston, 1995). Managerial salience depends on power, legitimacy, and urgency (Mitchell et al., 1997). Fair cooperation can generate obligations (Phillips, 1997), while general duties still matter for involuntarily affected people. A resident’s moral standing does not depend on the cost they can impose on the firm. Identify the actual relationship and defend the proposed obligation.",
+        "notes": "The book opens with The Wire and juking the stats (Muller, 2018, introduction, pp. 1–2). Chapter 2, pp. 23–25 distinguishes metric substitution, selection, reclassification, and cheating. In the course construction, the conditional update documented in bayesm (Rossi, 2025) with fixed hyperparameters improves average MSE but reduces detection under the nominal posterior rule. False flags also fall. Matching actual false flags restores detection, so this construction supplies no intrinsic information-loss result. Criticize the institutional inference from fewer flags to safer conduct. Intentional manipulation and actual price gouging require further evidence. Descriptive, instrumental, and normative uses of stakeholder theory require different arguments (Donaldson and Preston, 1995). Managerial salience depends on power, legitimacy, and urgency (Mitchell et al., 1997). Fair cooperation can generate obligations (Phillips, 1997), while general duties still matter for involuntarily affected people. A resident’s moral standing does not depend on the cost they can impose on the firm. Identify the actual relationship and defend the proposed obligation. The fixed-signal comparison changes how given evidence is treated. A new incentive can additionally change service, case selection, or reporting; those mechanisms need their own evidence. Chapter 16, pp. 177–183 makes metric purpose, consequences, and revisability part of the decision. M9 §9.57.8.",
         "source": "M9 §9.57.7. ../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md"
       },
       {
@@ -8632,8 +8632,8 @@
         "figure": "figures/S14_correction.tex",
         "caption": "Access, investigation, response, and institutional action work together.",
         "description": "Preserved artifacts lead to independent inspection and public challenge; replication supplies a separate test. Correction must reach journals, teaching, advice, and later users.",
-        "notes": "Openness makes criticism possible without guaranteeing that it occurs promptly. Protect participants while preserving enough independent access to examine a consequential claim. Correcting an unreliable recommendation need not wait for a final allocation of blame.",
-        "source": "M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md",
+        "notes": "Openness makes criticism possible without guaranteeing that it occurs promptly. Protect participants while preserving enough independent access to examine a consequential claim. Correcting an unreliable recommendation need not wait for a final allocation of blame. Making a problem visible can support accountability while leaving authority or resources for remedy unresolved (Muller, 2018, pp. 182–183). Compare a closure target with a diagnostic series and independent outcome review. Give practitioners and affected customers a continuing way to challenge classifications. Participation and transparency need a route to action; agreement alone does not settle reasonable rejection. Compare the strongest customer, employee, and management objections under feasible alternatives. Standardized measures can also expose failures that professional discretion conceals. M9 §9.57.8.",
+        "source": "M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md ../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md",
         "figure_height": 0.76,
         "context": "Research integrity: revisit the archived car-insurance mileage records behind a retracted honesty study."
       },

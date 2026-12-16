@@ -124,6 +124,8 @@ Examine candidate eligibility, ranking, exposure, and customer goals. The midpoi
 
 Compare marginal returns under a shared budget and examine recommendation feedback. Justify the objective, safeguards, and conditions for revision.
 
+Within the existing continuation discussion, compare the information supplied by a measure with its collection costs, incentive effects, and alternatives (M8 §8.34.3). The complete ten-item checklist is an optional exercise. Session 2 introduces purpose and participation; Session 14 connects these choices to reasonable rejection and correction.
+
 [M8. Current Topics and Integrated Marketing Decisions](../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md) | [Synthetic Lecture Examples](../03_Data_and_Code/Lecture_Examples/README.md)
 
 ### Session 14: Generative AI, Consumer Choice, and Regulation

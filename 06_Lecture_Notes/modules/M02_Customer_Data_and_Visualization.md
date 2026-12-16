@@ -2390,6 +2390,14 @@ Section 2.34 holds the events fixed and exposes a related interpretive error: ac
 
 For a renewal offer, distinguish the notice shown, the charge understood, the option selected, any request for assistance, and successful exit. Record timing and the relevant population for each measure. These proposed fields are original teaching examples; their definitions and collection methods need assessment. Supplementary accounts may reveal a burden that a standardized field misses. M9 §9.1.2 compares the reasons for disclosure, assistance, delegation, and effective refusal.
 
+### 2.33.7 Measurement Can Change the Record
+
+\noindent A service manager can use the weekly complaint-closure rate to diagnose delays or to determine employee bonuses. The formula can remain unchanged while its use changes employees' choices. Faster resolution, selection of easier cases, and premature closure are competing explanations for a higher recorded rate. The distinction between information for learning and information tied to rewards makes the production of the record part of its assessment (Muller, 2018, chapter 16, pp. 177–181).
+
+Preserve the complaint population, entry rule, closure definition, unresolved cases, and repeated contacts alongside the rate. Ask practitioners which tasks the code omits and customers whether the problem was resolved. These perspectives can reveal omissions while remaining open to challenge. A reward may support valued work or divert effort from unmeasured responsibilities. Assess the consequences in the particular setting; a change after introducing a target alone does not identify its causal effect.
+
+Collection also consumes time that could be spent on service. Before adding another field, identify which decision it could change, who must produce it, and what information would be available without it (pp. 178–180). Record these costs even when they cannot be valued precisely. A well-defined measure can still be a poor use of attention. M8 §8.34.3 develops the choice to retain, revise, or discontinue it.
+
 ## 2.34 Worked Example: Retention and Pending Cancellation
 
 Suppose six synthetic accounts are subscribed at the start of January 2027. Four submit explicit cancellation requests during January. One request is completed before 00:00 UTC on February 1, while three remain pending at that cutoff. The other two accounts submit no request. No new subscription or other closure occurs. This constructed history holds events fixed and changes the fields made available for analysis.

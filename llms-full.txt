@@ -737,7 +737,7 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "metrics-consumer-choice-and-selective-representation",
+    "revision": "measurement-purpose-participation-and-judgment",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
@@ -956,7 +956,7 @@ Generated from course.json and the source files identified below. This file cont
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "metrics-consumer-choice-and-selective-representation",
+    "revision": "measurement-purpose-participation-and-judgment",
     "context_subtitles": 73,
     "artwork_review": "05_Slides/assets/aesthetic_review.json",
     "artwork_reviewed_on": "2026-12-03"
@@ -1110,7 +1110,7 @@ Generated from course.json and the source files identified below. This file cont
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
-    "revision": "metrics-consumer-choice-and-selective-representation"
+    "revision": "measurement-purpose-participation-and-judgment"
   },
   "ai_experimentation_pricing": {
     "resources": "01_Resources/16_AI_Experimentation_and_Pricing/README.md",
@@ -1619,7 +1619,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "metrics-consumer-choice-and-selective-representation",
+  "revision": "measurement-purpose-participation-and-judgment",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2889,23 +2889,25 @@ Generated from course.json and the source files identified below. This file cont
     "figure": "06_Lecture_Notes/figures/M09_metrics_and_missed_harm.tex",
     "sections": [
       "M1 \u00a71.24.1",
-      "M2 \u00a7\u00a72.33.5\u20132.33.6",
+      "M2 \u00a7\u00a72.33.5\u20132.33.7",
       "M4 \u00a74.31.5",
       "M6 \u00a76.46.7",
-      "M8 \u00a78.34.2",
+      "M8 \u00a7\u00a78.34.2\u20138.34.3",
       "M9 \u00a79.1.2",
-      "M9 \u00a79.57.7"
+      "M9 \u00a7\u00a79.57.7\u20139.57.8"
     ],
     "sessions": [
       1,
       2,
       4,
       6,
+      13,
       14
     ],
     "scope": "Measurement incentives and the institutional interpretation of a synthetic conditional pooling comparison. Actual false flags differ; matching them restores equal detection. No empirical price-gouging or deliberate-manipulation finding.",
-    "additional_reading_scope": "Supplied consumer-choice excerpt with no visible page number and p. 47 on information technology; secondary quotations preserved as such.",
-    "choice_extension": "Information provision, comprehension, feasible action, voluntary delegation, and the selective representation supplied by analytical tools."
+    "additional_reading_scope": "Supplied consumer-choice excerpt with no visible page number; p. 47 on information technology; chapter 16 pp. 177\u2013183, including checklist items 1\u201310 and conclusion. Secondary quotations preserved as such.",
+    "choice_extension": "Information provision, comprehension, feasible action, voluntary delegation, and the selective representation supplied by analytical tools.",
+    "measurement_use_extension": "Ten-item checklist on whether and how to measure; diagnostic and incentive uses, acquisition and opportunity costs, practitioner and customer participation, goal diversion, trade-offs, and limits of transparency. Optional 15\u201320-minute LLM exercise."
   }
 }
 ```
@@ -3370,6 +3372,8 @@ Use the [existing earnings-call extension](03_Data_and_Code/Earnings_Calls/INTER
 M2 §2.33.5, M4 §4.31.5, M6 §6.46.7, M8 §8.34.2, and M9 §9.57.7 connect metric incentives to the interpretation of customer records and statistical flags. Sessions 2, 4, 6, and 14 use the [source guide](01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md). The [optional LLM exercise](07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) evaluates the synthetic comparison, including the matched-calibration reply and a reporting rule that preserves unresolved exposure.
 
 The consumer-choice extension adds M1 §1.24.1, M2 §2.33.6, and M9 §9.1.2, with coverage in Sessions 1, 2, and 14. Students assess usable information, authority to delegate, and the limits of numerical representations before treating disclosure or model complexity as a justification for a practice.
+
+M2 §2.33.7, M8 §8.34.3, and M9 §9.57.8 apply the closing ten-item checklist to measurement purpose, incentives, costs, participation, and correction. Sessions 2, 13, and 14 integrate these comparisons within existing discussion. The [measurement-use extension](07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md#choosing-whether-and-how-to-measure) asks students to defend retaining, revising, or discontinuing a measure and answer the strongest objection.
 
 ---
 
@@ -4029,6 +4033,8 @@ The [pricing-account comparison](../01_Resources/42_Qualitative_Evidence/PRICE_S
 The [metrics guide](../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) connects M2 §2.33.5, M4 §4.31.5, M6 §6.46.7, M8 §8.34.2, and M9 §9.57.7. The [optional LLM exercise](../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) requires the matched-calibration reply and distinguishes fewer flags from reduced exposure.
 
 M1 §1.24.1, M2 §2.33.6, and M9 §9.1.2 extend the metrics lesson to selective representation, usable information, and the conditions for exercising agency. The [optional extension](../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md#information-and-the-models-boundaries) compares a disclosure dashboard with the evidence needed to establish informed endorsement.
+
+M2 §2.33.7, M8 §8.34.3, and M9 §9.57.8 apply the closing measurement checklist to behavioral responses, collection and opportunity costs, practitioner and customer participation, and the authority to correct a record. The [measurement-use exercise](../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md#choosing-whether-and-how-to-measure) compares feasible alternatives and requires a reasoned decision about continuing the measure.
 
 ---
 
@@ -4924,6 +4930,8 @@ Sessions 2, 4, 6, and 14 connect performance targets, the conditional hierarchic
 
 The consumer-choice and information-technology passages extend this lesson in Sessions 1, 2, and 14. Students distinguish disclosure from understanding, examine voluntary delegation and effective refusal, and ask whether additional computation addresses a missing relationship. The early course sequence connects these questions to the institutional critique of metric-based reassurance.
 
+The closing measurement checklist (Muller, 2018, pp. 177–183) informs Session 2 slide 43, Session 13 slide 44, and Session 14 presenter notes for slides 19 and 44. Students compare diagnostic and incentive uses, collection costs, participant knowledge, feasible alternatives, and the route from disclosure to remedy. The complete ten-item application is optional practice; existing timing and midpoint activities are preserved.
+
 ---
 
 ## Source: 05_Slides/AGENTS.md
@@ -5661,6 +5669,8 @@ The [source guide](../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_A
 
 The supplied consumer-choice excerpt and p. 47 extend this source review to M1 §1.24.1, M2 §2.33.6, and M9 §9.1.2. The first excerpt has no visible page number. Quotations attributed to Levy (1984) and Klarman (1991) are treated as secondary citations through the book page. The lesson makes no independent empirical finding about the health-care literature alluded to in the excerpt.
 
+Supplied chapter 16, pp. 177–183 supplies checklist items 1–10 and the concluding discussion. The original course adaptation appears in M2 §2.33.7, M8 §8.34.3, M9 §9.57.8, Sessions 2, 13, and 14, and an optional LLM exercise. It preserves the costs of foregoing measurement, beneficial incentive responses, and the possibility that a useful measure justifies its predictable drawbacks. The fixed-signal pooling calculation remains distinct from behavioral responses to measurement. Source photographs remain outside the public repository.
+
 ---
 
 ## Source: 03_Data_and_Code/mHealth/recurring_examples/results/VISUALIZATION.md
@@ -6129,6 +6139,8 @@ Examine candidate eligibility, ranking, exposure, and customer goals. The midpoi
 ### Session 13: Adaptive Recommendations and Marketing Budgets
 
 Compare marginal returns under a shared budget and examine recommendation feedback. Justify the objective, safeguards, and conditions for revision.
+
+Within the existing continuation discussion, compare the information supplied by a measure with its collection costs, incentive effects, and alternatives (M8 §8.34.3). The complete ten-item checklist is an optional exercise. Session 2 introduces purpose and participation; Session 14 connects these choices to reasonable rejection and correction.
 
 [M8. Current Topics and Integrated Marketing Decisions](../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md) | [Synthetic Lecture Examples](../03_Data_and_Code/Lecture_Examples/README.md)
 
@@ -9937,6 +9949,16 @@ The documented hierarchical update (Rossi, 2025) provides a concrete statistical
 A strong defense of conservative detection emphasizes avoided false accusations, investigation costs, and better estimation for many customers. These are relevant reasons. The seriously exposed person's objection is that a majority-weighted improvement can leave their own substantial burden harder to detect and their opportunity for inquiry extinguished. A Scanlonian assessment requires comparing those personal objections under feasible alternatives, including a reversible investigation (Scanlon, 1998, chapter 5). Describing the procedure as rigorous leaves this justification unfinished.
 
 The record also has an institutional history. A case can become invisible through eligibility rules, missing testimony, coding choices, or closure definitions before any model is estimated. M2 §2.33.5 and §9.61.3 connect these choices to data as artifacts and audience-dependent accounts. The strongest criticism identifies exactly where a person's concern loses standing and what evidence or alternative procedure would restore a fair assessment. The [source guide](../../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) and [student LLM workflow](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) develop this argument and its strongest reply.
+
+### 9.57.8 Learning, Rewards, and the People Being Measured
+
+\noindent A firm can retain a complaint-closure measure for diagnosing delays while questioning its suitability for determining bonuses. The two uses change what employees have reason to do with difficult cases. A better score could reflect improved service, changed case selection, or a new interpretation of closure. Assessing those mechanisms connects the measure's purpose to its validity (Muller, 2018, chapter 16, pp. 177–182). In §9.57.7, the synthetic pooling calculation holds the signal process fixed. Behavioral responses to a new incentive require additional evidence about how the record is produced.
+
+The strongest criticism concerns a rule that lets an organization count an unresolved burden as successful performance. A customer can reasonably demand that their concern remain visible and receive an answer. An employee can object to penalties driven by cases outside their control or reporting demands that displace service. Management and other customers can demand timely resolution and evidence that reveals poor performance. Compare these personal reasons under feasible alternatives, including retaining a diagnostic measure with independent outcome review. An aggregate performance score does not settle their relative force.
+
+Participation gives people an opportunity to supply knowledge and contest a classification. Practitioner involvement can improve the standard, while affected customers may reveal interests absent from the professional definition (pp. 180–181). Participation is valuable when it changes access to evidence, criticism, or correction. Agreement alone does not establish that a rule is justifiable, and self-protective professional discretion also requires scrutiny. The authority to revise the measure should be accompanied by reasons for its continued use.
+
+The closing discussion treats foreseeable gaming as a cost to weigh alongside a measure's benefits (pp. 182–183). It also separates visibility from a solution. Publishing unresolved complaints can support accountability, but a remedy requires someone with authority, resources, and a duty to respond. Specify who investigates, how records can be corrected, and when the rule will be reconsidered. Metrics inform this judgment; the organization remains responsible for the consequences attached to them.
 
 ## 9.58 A Reasonable Principle for Acting Under Uncertainty
 
@@ -21013,6 +21035,8 @@ Use [Metrics, Missed Harm, and the Use of Rigor](METRICS_AND_MISSED_HARM.md) for
 
 The [information and model-boundaries extension](METRICS_AND_MISSED_HARM.md#information-and-the-models-boundaries) adds an optional ten-minute assessment of a hypothetical renewal dashboard. Its LLM prompt separates displayed information from comprehension and endorsement, then compares disclosure with assistance, effective refusal, and voluntary delegation.
 
+The [measurement-use extension](METRICS_AND_MISSED_HARM.md#choosing-whether-and-how-to-measure) adds optional 15–20-minute practice with the ten-item checklist from chapter 16. Compare diagnosis with bonus determination, assess costs and alternatives, and write a decision memo after a fresh LLM session challenges the recommendation. The exercise preserves practitioner and customer objections, useful measurement, and the need for a route from transparency to correction.
+
 ---
 
 ## Source: 03_Data_and_Code/Data_Production/artifact_results/README.md
@@ -21385,9 +21409,11 @@ The 18 records in [catalog.json](catalog.json) use IDs V01–V18 local to this f
 
 [Metrics, Statistical Rigor, and Consumer Harm](METRICS_AND_CONSUMER_HARM.md) connects the supplied recurring-flaws chapter to the existing hierarchical example. Its table separates estimation accuracy, harmed-group detection, actual false flags, and missed-case exposure. The [student LLM workflow](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) requires the matched-calibration reply and a justified reporting rule.
 
-V17 records *The Tyranny of Metrics* (Muller, 2018): supplied chapter 2, pp. 23–25; the supplied consumer-choice excerpt (page number not visible); supplied p. 47 on information technology; and selected public introduction passages. V18 records the hosted creator-interview transcript about *The Wire* (Simon and Moyers, n.d.). These two records add no locally redistributed source copies. The book's complete text and new preface were not reviewed.
+V17 records *The Tyranny of Metrics* (Muller, 2018): supplied chapter 2, pp. 23–25; the supplied consumer-choice excerpt (page number not visible); supplied p. 47 on information technology; supplied chapter 16, pp. 177–183; and selected public introduction passages. V18 records the hosted creator-interview transcript about *The Wire* (Simon and Moyers, n.d.). These two records add no locally redistributed source copies. The book's complete text and new preface were not reviewed.
 
 The additional passages support [information, consumer choice, and responsibility](METRICS_AND_CONSUMER_HARM.md#information-consumer-choice-and-responsibility) and [the questions made visible by analytical tools](METRICS_AND_CONSUMER_HARM.md#analytical-tools-shape-the-questions-asked). M1 §1.24.1, M2 §2.33.6, and M9 §9.1.2 connect these arguments to AI-assisted analysis, records of disclosure, and voluntary delegation. The original works quoted on p. 47 and the health-care studies alluded to in the cropped excerpt were not independently inspected for this extension.
+
+The [ten-item measurement-use checklist](METRICS_AND_CONSUMER_HARM.md#decide-whether-and-how-to-measure) adapts chapter 16 to diagnostic and incentive uses, costs, alternatives, participation, goal diversion, and the limits of transparency. The [optional student task](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md#choosing-whether-and-how-to-measure) requires a decision memo and an independent LLM challenge. M2 §2.33.7, M8 §8.34.3, and M9 §9.57.8 develop the underlying comparisons.
 
 ---
 
@@ -34185,6 +34211,45 @@ The same question applies to AI-assisted analysis. A generated dashboard can com
 
 The connection to “juking the stats” is the unsupported conversion of a recorded achievement into a broader defense of conduct. Fewer flags can be converted into harmlessness; a displayed notice can be converted into informed endorsement; model complexity can be converted into adequate understanding. Each inference has premises that should remain open to challenge. The book's historical claim about the effectiveness of patient empowerment is not independently established by the supplied excerpt; this lesson adopts the question about usable information without asserting a general finding about health-care outcomes.
 
+## Decide Whether and How to Measure
+
+A manager considering a complaint-resolution target must choose the information to collect, the use of that information, and the consequences attached to the result. A useful diagnostic measure can behave differently after it determines bonuses, staffing, or sanctions. The closing checklist addresses these decisions together, including the possibility that a measure costs more than it contributes (Muller, 2018, chapter 16, pp. 177–183). The following questions paraphrase its ten items and apply them to marketing decisions.
+
+| Checklist Item and Pages | Question for a Marketing Decision | Evidence or Comparison to Preserve |
+|---|---|---|
+| 1. Object and response, p. 177 | How might customers, employees, or firms respond to being measured? | Changes in service, case selection, recording, and effort; beneficial responses as well as gaming. |
+| 2. Usefulness, pp. 177–178 | Does the proxy answer a question that matters to the decision? | The customer interest, the proposed interpretation, and evidence connecting the measure to that interest. |
+| 3. Additional measures, p. 178 | What decision would one more measure improve? | Incremental information, ranking uncertainty, and the marginal burden of collection. |
+| 4. Alternatives, p. 178 | What would be lost by dispensing with standardized measurement? | Practitioner experience, customer testimony, other records, and the limitations of each alternative. |
+| 5. Purpose and audience, pp. 178–180 | Who will see the result, and what will it determine? | Distinct uses for learning, support, public accountability, pay, promotion, and sanctions. |
+| 6. Acquisition costs, p. 180 | Whose time and attention does collection consume? | Collection, processing, analysis, and work displaced by reporting; uncertainty about these costs. |
+| 7. Management's demand, pp. 180–181 | What unresolved question motivates the request for a metric? | A stated decision and evidence that the requested information addresses it, including local knowledge management lacks. |
+| 8. Development and participation, p. 181 | Who defines the standard and can revise its interpretation? | Practitioner knowledge, representative participation by affected people, and a continuing role in evaluation. |
+| 9. Goal diversion, p. 182 | Which responses could improve the score while damaging the underlying objective? | Selection, task substitution, coding changes, and feasible safeguards weighed against the measure's benefits. |
+| 10. Limits, pp. 182–183 | Which problems remain after measurement or disclosure? | Authority, resources, judgment, and a feasible remedy; the option to simplify, change the use, or stop a measure. |
+
+An additional variable earns its place through the decision it improves. The book suggests that measures may be more useful for identifying extreme cases than finely ranking similar performers (p. 178). Assess that claim against the instrument's uncertainty and intended comparison. A reliable ranking in one setting supplies no general warrant for finer rankings elsewhere. Likewise, the costs of collection include time diverted from serving customers, even when a precise monetary valuation of that time is unavailable.
+
+The demand for a dashboard can reflect a real accountability problem or a manager's lack of local knowledge (pp. 180–181). Identify the problem before choosing the display. Practitioner participation can reveal what a closure code conceals, while customer participation can reveal whether the underlying problem was resolved. Neither group's participation guarantees a sound standard. Their evidence, incentives, disagreements, and authority to seek correction belong in the design.
+
+## Learning, Incentives, and Changes in the Record
+
+Consider two hypothetical uses of the same weekly complaint-closure rate. In the first, a service team uses it to locate delays and select cases for review. In the second, management uses it to determine bonuses. The statistic has the same formula, but its use changes the incentives surrounding its production. Employees might resolve problems faster, select easier cases, alter closure codes, or neglect important work outside the measure. These are competing mechanisms to investigate. A rising score alone does not distinguish them.
+
+Preserve case-entry rules, unresolved cases, repeat contacts, the meaning and timing of closure, and independent evidence of the customer's outcome. Compare the periods and populations actually covered. A change after introducing bonuses is descriptive evidence; attributing it to the incentive requires a credible comparison and attention to other changes. Internal use can also carry high stakes, and external reporting can support legitimate accountability. Purpose, consequences, and access to correction determine the relevant comparison.
+
+Rewards aligned with a valued professional purpose can support improvement. Misaligned rewards can divert effort, and even a useful measure can have predictable drawbacks (Muller, 2018, pp. 179–182). The decision is whether its expected contribution, safeguards, and alternatives justify retaining it. A reasonable design might preserve the diagnostic series while removing a misleading performance target. Another might retain the target with independent outcome review. The choice needs evidence about the costs of each arrangement.
+
+The fixed-signal pooling illustration above holds the data-generating process constant and changes the estimation and reporting rule. It does not estimate behavioral responses to a new incentive. Keep two questions separate: how a rule treats given evidence, and how its institutional use changes the evidence subsequently produced. The first has a reproducible numerical answer in the course example; the second requires records about behavior, selection, and reporting. Neither supports attributing deceptive intent to a named researcher or firm without further evidence.
+
+## Judgment, Transparency, and the Scanlonian Comparison
+
+Publishing a score can make a burden visible while leaving the authority or resources to remedy it unchanged (Muller, 2018, pp. 182–183). A dashboard listing unresolved complaints therefore needs a specified route to investigation, correction, and review. The claim that transparency is useful requires a mechanism through which somebody can act on what becomes visible. Disclosure can still improve accountability even when it supplies only part of that mechanism.
+
+Compare a rule that rewards closure counts with one that retains the count for diagnosis, checks customer outcomes, and permits challenges to classification. A customer has reason to object if their unresolved concern disappears from the success measure. An employee has reason to object to penalties that depend on case difficulty outside their control or consume time needed for service. Managers and other customers have reasons to demand dependable evidence and timely resolution. Assess the strength of these complaints under feasible alternatives. Their number or a combined satisfaction score does not perform the contractualist comparison.
+
+The strongest reply is that discretion can conceal poor performance, impose inconsistent standards, or protect insiders. Measurement and external scrutiny can expose those failures. A defensible response therefore specifies how practitioners' judgment will be informed, challenged, and revised, together with how the metric will be used. The closing argument gives judgment a continuing responsibility for the weight assigned to numbers and the interests they leave unmeasured (p. 183). It supplies no exemption from giving reasons.
+
 ## A Defensible Reporting Rule
 
 Retain three distinct conclusions: a concern is flagged; evidence supports a burden below a specified material threshold; or the burden remains unresolved. State the relevant population, horizon, outcome, threshold, and uncertainty procedure. A nonsignificant coefficient generally belongs in the unresolved category unless additional evidence supports the bounded claim. A dashboard should retain unresolved and excluded cases instead of silently recoding them as successful protection.
@@ -34193,7 +34258,7 @@ Evaluate estimation error, group detection, actual false flags, exposure, and th
 
 ## Sources and Reading Scope
 
-- Jerry Z. Muller (2018), *The Tyranny of Metrics*, Princeton University Press. Reading scope: supplied chapter 2, pp. 23–25; the supplied consumer-choice excerpt, whose page number is not visible; supplied p. 47, “The Lure of IT”; and selected passages in the [publisher's introduction](https://assets.press.princeton.edu/chapters/i11218.pdf), printed pp. 1–9. The complete book and the pictured edition's new preface were not reviewed. Chapter 2 is the basis for the recurring-flaws table. Levy (1984) and Klarman (1991) appear as quotations on p. 47; their original works were not inspected for this extension.
+- Jerry Z. Muller (2018), *The Tyranny of Metrics*, Princeton University Press. Reading scope: supplied chapter 2, pp. 23–25; the supplied consumer-choice excerpt, whose page number is not visible; supplied p. 47, “The Lure of IT”; supplied chapter 16, pp. 177–183, including checklist items 1–10 and the conclusion; and selected passages in the [publisher's introduction](https://assets.press.princeton.edu/chapters/i11218.pdf), printed pp. 1–9. The complete book and the pictured edition's new preface were not reviewed. Chapter 2 is the basis for the recurring-flaws table. Chapter 16 is the basis for the measurement-use checklist, whose marketing questions and examples are course adaptations. Levy (1984) and Klarman (1991) appear as quotations on p. 47; their original works were not inspected for this extension.
 - David Simon, interview with Bill Moyers, *Bill Moyers Journal*, [hosted transcript](https://billmoyers.com/content/writerproducer-david-simon-on-true-crime/), n.d. The source contains *The Wire* dialogue and discussion of institutional incentives. Only the text transcript was consulted.
 - Peter E. Rossi (2025), `bayesm` 3.1-7, [`rhierLinearModel` documentation](https://github.com/cran/bayesm/blob/453ae30857cf09a0c537f4deab64ed193493c8c9/man/rhierLinearModel.Rd). See the local crosswalk for implementation attribution and the distinction between conditional and full hierarchical inference.
 - T. M. Scanlon (1998), *What We Owe to Each Other*, chapter 5, and Amie L. Thomasson (1999), *Fiction and Metaphysics*, chapter 3. Relevant records and reading scope are in [the course source collection](catalog.json) and [the data-and-truth collection](../45_Data_Truth_and_Norms/README.md).
@@ -34274,6 +34339,28 @@ Use this prompt:
 > Identify what each field records and the premises required to interpret it as informed endorsement. Assess whether additional computation on the same fields resolves the missing information. Propose a small, relevant extension to the evidence and explain how it could change the recommendation. Compare disclosure alone with intelligible terms, timely help, effective refusal, and voluntary delegation. Give the strongest defense of disclosure and the strongest objection to your alternative. Do not assume either universal customer incompetence or universal informed choice.
 
 Write two versions of the recommendation: one restricted to the available records, and one conditional on the additional evidence. Identify who bears the work and cost of using the information under each policy. Explain how a verified calculation could still support an unjustified conclusion if the represented object is too narrow. Link this explanation to the supplied p. 47 discussion of spreadsheets (Muller, 2018) and to M1 §1.24.1, M2 §2.33.6, and M9 §9.1.2. Attribute the Levy quotation to its appearance in the book unless you independently inspect the original source.
+
+## Choosing Whether and How to Measure
+
+For an optional 15–20-minute extension, compare two hypothetical uses of a weekly complaint-closure rate: a team diagnoses service delays, or management determines bonuses from the rate. No outcome data are supplied. Use the ten-item [measurement-use checklist](../../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md#decide-whether-and-how-to-measure), adapted from the supplied chapter 16 pages (Muller, 2018, pp. 177–183). Save the source version, model name, date, prompts, and corrections alongside your response.
+
+First ask your LLM:
+
+> Define the managerial decision, complaint population, time window, numerator, denominator, and meaning of closure. Compare diagnosis with bonus determination using the same measure. Apply each of the ten checklist items, identifying its source page and the course application separately. For each proposed mechanism, state the observation that would help distinguish it from improved service. Assess proxy usefulness, marginal information, collection and opportunity costs, alternatives to standardized measurement, management's purpose, practitioner and customer participation, goal diversion, and the limits of transparency. Label unknown quantities and hypothetical examples. Give concise reasons grounded in the supplied sources; invent no data, quotation, or finding of misconduct.
+
+Then give a fresh LLM session your draft and the same source guide:
+
+> Challenge this recommendation. Give the strongest case for standardized measurement and external accountability, including the risks of unreviewable discretion. Identify who benefits and who bears the burden under each feasible alternative. Ask whether the recommendation has mistaken fewer recorded complaints for fewer underlying problems. Check whether proposed safeguards create new burdens or incentives. Explain what additional evidence could reverse the recommendation. Do not treat disagreement, participation, or a numerical score as sufficient ethical justification.
+
+Prepare a short decision memo choosing to retain, simplify, change the use of, or discontinue the measure. Include:
+
+1. The decision the information supports and what would be lost without it.
+2. A record of expected benefits, burdens, and uncertainty, including work displaced by collection.
+3. One practitioner and one customer objection, the strongest competing reasons, and a feasible response to each.
+4. A named organizational role responsible for investigating discrepancies, correcting records, and reconsidering the measure.
+5. A review trigger and the evidence that would change the decision. Explain what publication alone leaves unresolved.
+
+Verify every source locator and challenge at least one suggestion from each LLM. State whether it changed your judgment and why. Treat the model's output as a proposal requiring assessment. The earlier fixed-signal pooling calculation concerns how a reporting rule treats given evidence; a new bonus policy could also change which evidence is produced. A causal claim about that response needs a suitable design and data. This extension supplies neither a field result nor a new graded requirement.
 
 ---
 
@@ -36733,11 +36820,11 @@ Modules: M1, M2, M4, M6, M8, M9
 
 Priority: Optional
 
-Focus: Metric incentives, statistical detection, usable information, consumer agency, and the selective representation supplied by analytical tools.
+Focus: Metric incentives, statistical detection, usable information, consumer agency, and the selective representation supplied by analytical tools. Measurement purpose, participation, acquisition costs, goal diversion, and the limits of transparency.
 
-Teaching Suggestion: Sessions 2, 4, 6, and 14; optional reproducible assessment.
+Teaching Suggestion: Sessions 1, 2, 4, 6, 13, and 14; optional reproducible assessment and a 15–20-minute measurement-use extension.
 
-Cautions: Source scope: supplied chapter 2 pp. 23–25, consumer-choice excerpt without a visible page number, p. 47 on information technology, selected introduction passages, and hosted creator-interview transcript. Statistical application is synthetic; actual false flags differ under the nominal rule and matching them restores equal detection. No finding of deliberate manipulation or empirical price gouging. Sources quoted or alluded to on the new pages were not independently reviewed.
+Cautions: Source scope: supplied chapter 2 pp. 23–25, consumer-choice excerpt without a visible page number, p. 47 on information technology, chapter 16 pp. 177–183 (ten-item checklist and conclusion), selected introduction passages, and hosted creator-interview transcript. Statistical application is synthetic; actual false flags differ under the nominal rule and matching them restores equal detection. No finding of deliberate manipulation or empirical price gouging. Sources quoted or alluded to on the new pages were not independently reviewed.
 
 Rights or Access: Original analysis and links; supplied photographs and copyrighted pages excluded.
 
@@ -49785,10 +49872,10 @@ Modules: M1, M2, M4, M6, M8, M9
 
 Priority: optional
 
-Focus: Metric incentives, statistical detection, usable information, consumer agency, and the selective representation supplied by analytical tools.
+Focus: Metric incentives, statistical detection, usable information, consumer agency, and the selective representation supplied by analytical tools. Measurement purpose, participation, acquisition costs, goal diversion, and the limits of transparency.
 
 Teaching Suggestion: Staged LLM assessment with the strongest methodological reply.
 
-Cautions: Source scope: supplied chapter 2 pp. 23–25, consumer-choice excerpt without a visible page number, p. 47 on information technology, selected introduction passages, and hosted creator-interview transcript. Statistical application is synthetic; actual false flags differ under the nominal rule and matching them restores equal detection. No finding of deliberate manipulation or empirical price gouging. Sources quoted or alluded to on the new pages were not independently reviewed.
+Cautions: Source scope: supplied chapter 2 pp. 23–25, consumer-choice excerpt without a visible page number, p. 47 on information technology, chapter 16 pp. 177–183 (ten-item checklist and conclusion), selected introduction passages, and hosted creator-interview transcript. Statistical application is synthetic; actual false flags differ under the nominal rule and matching them restores equal detection. No finding of deliberate manipulation or empirical price gouging. Sources quoted or alluded to on the new pages were not independently reviewed.
 
 Rights or Access: Public source links and original analysis

@@ -1465,6 +1465,16 @@ The HBS overstatement concerns a related transition from no detected effect to r
 
 Evaluate the model together with the action it triggers. Report subgroup detection and actual false flags alongside estimation accuracy, and compare the consequences of inquiry, temporary protection, and waiting. Calibration restores equal detection in the specific positive-rescaling example in §6.46; empirical applications need evidence about their own operating properties. The [metrics exercise](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) connects the reporting decision to individual objections and a feasible response.
 
+### 8.34.3 Choose the Purpose Before the Metric
+
+\noindent A manager deciding whether to retain a performance dashboard needs an account of the decisions it improves and the work it displaces. The closing measurement checklist asks about the object, usefulness, additional information, alternatives, audience, acquisition costs, management's purpose, participation, goal diversion, and practical limits (Muller, 2018, chapter 16, pp. 177–183). Its application begins with a choice among feasible ways of obtaining and using evidence.
+
+For a complaint-resolution dashboard, compare diagnosis, public accountability, and bonus determination. Specify which employee or customer actions each use could change, and how those changes affect the meaning of the reported rate. A useful diagnostic series may need a different standard before it determines a sanction. Internal reporting can also carry high stakes, while external scrutiny can reveal failures that insiders overlook. Evaluate the actual purpose, consequences, and opportunity to correct the record.
+
+Practitioners can identify case complexity that a standardized measure misses. Customers can identify unresolved burdens that an administrative closure omits. Include these perspectives in defining and reviewing the standard, while assessing their evidence and incentives. Compare the benefits of the next measure with collection time, analysis costs, and displaced work. Practitioner judgment and customer testimony are alternative sources with their own limitations; dispensing with a metric also has costs.
+
+Retain a measure when its contribution and feasible safeguards justify those costs. Revise its definition or use when it rewards task substitution, case selection, or misleading closure. Discontinue it when an alternative better serves the decision. Each choice should specify a responsible role, review trigger, and evidence that could change the recommendation. The [optional measurement exercise](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md#choosing-whether-and-how-to-measure) asks for this comparison and the strongest objection to the proposed rule.
+
 ## 8.35 Media Allocation and Protective Objectives
 
 A media allocation model selects recipients through its objective and constraints. In a [synthetic protective-outreach example](../cases/Tobacco_Advertising.md#choice-retention-and-the-objective-being-optimized), a requirement to reach underserved audiences changes the allocation even though another allocation has a higher expected comprehension total. The access requirement needs a substantive justification; an optimizer cannot choose the relevant duties on its own.
