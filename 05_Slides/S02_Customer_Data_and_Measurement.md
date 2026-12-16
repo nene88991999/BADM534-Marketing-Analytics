@@ -115,15 +115,16 @@ A missing record supports a zero only when the recording system covers the relev
 
 Source: Marketing Analytics Lecture Notes, corresponding module.
 
-## Slide 8: Chosen Terms and Justified Terms
+## Slide 8: Information, Choice, and Justified Terms
 
 - An available option, felt autonomy, and control over outcomes are different.
+- A displayed notice leaves actual understanding to be assessed.
 - Accepting tracking to retain access leaves the imposed menu open to challenge.
-- Compare feasible terms, effective refusal, and reasons for each rule.
+- Compare effective refusal, voluntary delegation, and reasons for the rule.
 
-The hypothetical customer chooses among available alternatives. The Greater Selection distinguishes choosing a lesser harm from treating that harm as a benefit (Mòzǐ, trans. Fraser, 2020, 44.3a, printed pp. 67–68). Scanlon (1998, pp. 192–195) also distinguishes strategic agreement from reasonable justification. Examine access costs, the feasibility of a less intrusive option, and the authority to impose the menu. These traditions have distinct ethical commitments. A choice under constraint does not establish informed endorsement of the rule. Choice freedom, felt autonomy, and perceived control over outcomes have distinct meanings (Botti et al., 2023). Actual and perceived autonomy can diverge (Wertenbroch et al., 2020). A customer can feel free while lacking effective exit, or knowingly delegate a decision while retaining an override. Ask which meaning the chosen variable supports.
+The hypothetical customer chooses among available alternatives. The Greater Selection distinguishes choosing a lesser harm from treating that harm as a benefit (Mòzǐ, trans. Fraser, 2020, 44.3a, printed pp. 67–68). Scanlon (1998, pp. 192–195) also distinguishes strategic agreement from reasonable justification. Examine access costs, the feasibility of a less intrusive option, and the authority to impose the menu. These traditions have distinct ethical commitments. A choice under constraint does not establish informed endorsement of the rule. Choice freedom, felt autonomy, and perceived control over outcomes have distinct meanings (Botti et al., 2023). Actual and perceived autonomy can diverge (Wertenbroch et al., 2020). A customer can feel free while lacking effective exit, or knowingly delegate a decision while retaining an override. Ask which meaning the chosen variable supports. The supplied consumer-choice excerpt questions whether information provision is sufficient under complex or demanding circumstances (Muller, 2018; page number not visible). Assess understanding, feasible action, and the work transferred to the customer. The strongest defense concerns useful information, accountability, and authority to choose. Deliberate delegation can exercise agency if its authority, conflicts, and revision arrangements are defensible. No general finding of ineffective patient empowerment is inferred from this excerpt. M9 §9.1.2; M2 §2.33.6.
 
-Source: M9 §9.93.2. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md ; ../01_Resources/59_Mohist_Dialectics/MARKETING_DIALECTICS.md; M9 §9.1.1; Botti et al. (2023), https://doi.org/10.1002/jcpy.1325 ; Wertenbroch et al. (2020), https://doi.org/10.1007/s11002-020-09521-z
+Source: M9 §9.93.2. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md ; ../01_Resources/59_Mohist_Dialectics/MARKETING_DIALECTICS.md; M9 §9.1.1; Botti et al. (2023), https://doi.org/10.1002/jcpy.1325 ; Wertenbroch et al. (2020), https://doi.org/10.1007/s11002-020-09521-z M9 §9.1.2. ../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md
 
 ## Slide 9: Evidence and Reasons for Action
 

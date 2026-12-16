@@ -1198,6 +1198,12 @@ The fallacy of misplaced concreteness concerns granting an abstraction the stand
 
 **AI-assisted argument check.** Give the assistant the exact claim, outcome definition, population, and proposed action. Ask it to identify the objects and relations required by the claim, the representation supplied by the data, and one consequential mismatch. Require evidence for the mismatch, the strongest reply, and a revised conclusion. Verify each premise against the source. A generated concern is a candidate for assessment, and a functioning program leaves the choice of a worthy objective open.
 
+### 1.24.1 The Tool Shapes What Becomes Visible
+
+\noindent A spreadsheet or AI-generated dashboard can compute the requested quantities correctly while leaving a consequential relationship outside its fields. A subscription record may represent active status accurately while omitting an unanswered request to leave. The ease of tabulating a quantity can encourage analysts to organize the decision around it. The discussion of information technology in *The Tyranny of Metrics* examines this attraction to numerical representations (Muller, 2018, p. 47, including a quotation attributed to Levy, 1984).
+
+Before expanding a model, state which missing observation, distinction, or relationship would change the recommendation. More variables are useful when they address that need. A polished output and additional computation leave the justification for the chosen objective to be supplied. Ask an AI assistant to identify both a useful decision supported by the representation and a consequential claim that needs further evidence. The [metrics guide](../../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md#analytical-tools-shape-the-questions-asked) connects this assessment to data as artifacts and the institutional use of performance scores.
+
 ## 1.25 Sources, Claims, and Decisions in an AI Workflow
 
 \noindent Before publishing an AI-assisted recommendation, identify the evidence for each consequential claim and the reasons for acting on it. A table records an estimate, a public statement interprets it, and a managerial instruction authorizes work. Keeping these roles separate allows an inference to be challenged without erasing its source.

@@ -728,12 +728,12 @@
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "metrics-rigor-and-consumer-harm",
+    "revision": "metrics-consumer-choice-and-selective-representation",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 210,
-    "pages": 898,
+    "pages": 900,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -947,7 +947,7 @@
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "metrics-rigor-and-consumer-harm",
+    "revision": "metrics-consumer-choice-and-selective-representation",
     "context_subtitles": 73,
     "artwork_review": "05_Slides/assets/aesthetic_review.json",
     "artwork_reviewed_on": "2026-12-03"
@@ -1101,7 +1101,7 @@
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
-    "revision": "metrics-rigor-and-consumer-harm"
+    "revision": "metrics-consumer-choice-and-selective-representation"
   },
   "ai_experimentation_pricing": {
     "resources": "01_Resources/16_AI_Experimentation_and_Pricing/README.md",
@@ -1610,7 +1610,7 @@
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "metrics-rigor-and-consumer-harm",
+  "revision": "metrics-consumer-choice-and-selective-representation",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2879,18 +2879,23 @@
     "practice": "07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md",
     "figure": "06_Lecture_Notes/figures/M09_metrics_and_missed_harm.tex",
     "sections": [
-      "M2 §2.33.5",
+      "M1 §1.24.1",
+      "M2 §§2.33.5–2.33.6",
       "M4 §4.31.5",
       "M6 §6.46.7",
       "M8 §8.34.2",
+      "M9 §9.1.2",
       "M9 §9.57.7"
     ],
     "sessions": [
+      1,
       2,
       4,
       6,
       14
     ],
-    "scope": "Measurement incentives and the institutional interpretation of a synthetic conditional pooling comparison. Actual false flags differ; matching them restores equal detection. No empirical price-gouging or deliberate-manipulation finding."
+    "scope": "Measurement incentives and the institutional interpretation of a synthetic conditional pooling comparison. Actual false flags differ; matching them restores equal detection. No empirical price-gouging or deliberate-manipulation finding.",
+    "additional_reading_scope": "Supplied consumer-choice excerpt with no visible page number and p. 47 on information technology; secondary quotations preserved as such.",
+    "choice_extension": "Information provision, comprehension, feasible action, voluntary delegation, and the selective representation supplied by analytical tools."
   }
 }

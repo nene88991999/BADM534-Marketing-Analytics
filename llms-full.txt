@@ -737,12 +737,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "metrics-rigor-and-consumer-harm",
+    "revision": "metrics-consumer-choice-and-selective-representation",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 210,
-    "pages": 898,
+    "pages": 900,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -956,7 +956,7 @@ Generated from course.json and the source files identified below. This file cont
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "metrics-rigor-and-consumer-harm",
+    "revision": "metrics-consumer-choice-and-selective-representation",
     "context_subtitles": 73,
     "artwork_review": "05_Slides/assets/aesthetic_review.json",
     "artwork_reviewed_on": "2026-12-03"
@@ -1110,7 +1110,7 @@ Generated from course.json and the source files identified below. This file cont
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
-    "revision": "metrics-rigor-and-consumer-harm"
+    "revision": "metrics-consumer-choice-and-selective-representation"
   },
   "ai_experimentation_pricing": {
     "resources": "01_Resources/16_AI_Experimentation_and_Pricing/README.md",
@@ -1619,7 +1619,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "metrics-rigor-and-consumer-harm",
+  "revision": "metrics-consumer-choice-and-selective-representation",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2888,19 +2888,24 @@ Generated from course.json and the source files identified below. This file cont
     "practice": "07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md",
     "figure": "06_Lecture_Notes/figures/M09_metrics_and_missed_harm.tex",
     "sections": [
-      "M2 \u00a72.33.5",
+      "M1 \u00a71.24.1",
+      "M2 \u00a7\u00a72.33.5\u20132.33.6",
       "M4 \u00a74.31.5",
       "M6 \u00a76.46.7",
       "M8 \u00a78.34.2",
+      "M9 \u00a79.1.2",
       "M9 \u00a79.57.7"
     ],
     "sessions": [
+      1,
       2,
       4,
       6,
       14
     ],
-    "scope": "Measurement incentives and the institutional interpretation of a synthetic conditional pooling comparison. Actual false flags differ; matching them restores equal detection. No empirical price-gouging or deliberate-manipulation finding."
+    "scope": "Measurement incentives and the institutional interpretation of a synthetic conditional pooling comparison. Actual false flags differ; matching them restores equal detection. No empirical price-gouging or deliberate-manipulation finding.",
+    "additional_reading_scope": "Supplied consumer-choice excerpt with no visible page number and p. 47 on information technology; secondary quotations preserved as such.",
+    "choice_extension": "Information provision, comprehension, feasible action, voluntary delegation, and the selective representation supplied by analytical tools."
   }
 }
 ```
@@ -3363,6 +3368,8 @@ Use the [existing earnings-call extension](03_Data_and_Code/Earnings_Calls/INTER
 ## Metrics and the Use of Statistical Rigor
 
 M2 §2.33.5, M4 §4.31.5, M6 §6.46.7, M8 §8.34.2, and M9 §9.57.7 connect metric incentives to the interpretation of customer records and statistical flags. Sessions 2, 4, 6, and 14 use the [source guide](01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md). The [optional LLM exercise](07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) evaluates the synthetic comparison, including the matched-calibration reply and a reporting rule that preserves unresolved exposure.
+
+The consumer-choice extension adds M1 §1.24.1, M2 §2.33.6, and M9 §9.1.2, with coverage in Sessions 1, 2, and 14. Students assess usable information, authority to delegate, and the limits of numerical representations before treating disclosure or model complexity as a justification for a practice.
 
 ---
 
@@ -4020,6 +4027,8 @@ M9 §9.14.2 preserves three welfare benchmarks; §9.92.6 develops the critical a
 The [pricing-account comparison](../01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md) connects M2 §2.33.4, M5 §§5.14.5–5.14.6, and M9 §9.61.3. The [conference-call exercise](../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) preserves competing audience hypotheses, source construction, and the distinction between statements and outcomes.
 
 The [metrics guide](../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) connects M2 §2.33.5, M4 §4.31.5, M6 §6.46.7, M8 §8.34.2, and M9 §9.57.7. The [optional LLM exercise](../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) requires the matched-calibration reply and distinguishes fewer flags from reduced exposure.
+
+M1 §1.24.1, M2 §2.33.6, and M9 §9.1.2 extend the metrics lesson to selective representation, usable information, and the conditions for exercising agency. The [optional extension](../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md#information-and-the-models-boundaries) compares a disclosure dashboard with the evidence needed to establish informed endorsement.
 
 ---
 
@@ -4913,6 +4922,8 @@ Sessions 2, 7, and 14 connect the existing conference-call example with Federal 
 
 Sessions 2, 4, 6, and 14 connect performance targets, the conditional hierarchical update, and unsupported reassurance. The [source guide](../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) and [optional LLM exercise](../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) preserve actual false flags and matched calibration. Session 14 uses an editable TikZ diagram. The midpoint activities, 45-slide counts, and 170-minute schedules are unchanged.
 
+The consumer-choice and information-technology passages extend this lesson in Sessions 1, 2, and 14. Students distinguish disclosure from understanding, examine voluntary delegation and effective refusal, and ask whether additional computation addresses a missing relationship. The early course sequence connects these questions to the institutional critique of metric-based reassurance.
+
 ---
 
 ## Source: 05_Slides/AGENTS.md
@@ -5647,6 +5658,8 @@ The [source assessment](../01_Resources/42_Qualitative_Evidence/PRICE_SETTING_IN
 ## Metrics, Rigor, and Consumer Protection
 
 The [source guide](../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) integrates supplied chapter 2 pages from *The Tyranny of Metrics* (Muller, 2018), selected passages from its publisher introduction, and a hosted interview transcript about *The Wire*. M2 §2.33.5 addresses record construction; M4 §4.31.5 and M6 §6.46.7 address the hierarchical update and calibration; M8 §8.34.2 addresses reporting; M9 §9.57.7 examines individual objections. The original TikZ diagram holds synthetic exposure fixed and separates changed flags from claims about conduct. No source pages or user photographs are republished.
+
+The supplied consumer-choice excerpt and p. 47 extend this source review to M1 §1.24.1, M2 §2.33.6, and M9 §9.1.2. The first excerpt has no visible page number. Quotations attributed to Levy (1984) and Klarman (1991) are treated as secondary citations through the book page. The lesson makes no independent empirical finding about the health-care literature alluded to in the excerpt.
 
 ---
 
@@ -7479,6 +7492,16 @@ Suppose a required offer sequence prevents accidental cancellation for some subs
 Competing explanations also guide further inquiry. Interviews may reveal why a subscriber continued, while a suitable experiment estimates how a specified interface changes an outcome. Abductive theory construction generates explanations from observations and revises them through further comparisons. Programmatic experimentation can contribute to the same process, as the accompanying methodological debate emphasizes. The appropriate method follows the unresolved inference. [(Janiszewski and van Osselaer, 2022)](https://doi.org/10.1002/jcpy.1280); [(Kardes et al., 2022, selected commentaries)](https://doi.org/10.1002/jcpy.1279)
 
 Philosophical interpretations require scrutiny too. A previous price does not by itself establish an entitlement to future purchases at that price. A transparent rule can leave someone subject to uncontrolled power if they cannot challenge it. Revising a belief about a fixed event differs from the event changing. Each distinction identifies a premise needing further support in the [critical source synthesis](../../01_Resources/61_Philosophy_and_Consumer_Research/PHILOSOPHY_AND_MARKETING_DIALECTICS.md). The consequence is a recommendation whose concepts, evidence, and principles can each be examined and revised.
+
+### 9.1.2 Information and the Conditions for Exercising Agency
+
+\noindent A firm proposing to justify a practice through customer choice must examine the circumstances under which that choice occurs. Information can support understanding and accountability, but a displayed notice alone leaves comprehension, practical alternatives, and effective refusal unresolved. The consumer-choice passage in *The Tyranny of Metrics* questions the assumption that information provision reliably equips people to choose well (Muller, 2018, supplied excerpt; page number not visible). Its application to marketing concerns these enabling conditions, without presuming that customers generally lack the capacity to decide.
+
+Consider a hypothetical renewal policy that supplies a complex price notice and treats continued payment as informed endorsement. A customer can object that the policy places the burden of interpreting and avoiding an unfavorable charge on them while giving the firm a ready defense against complaints. Compare a feasible policy with intelligible terms, timely assistance, prompt refusal, and a means of challenge. A provider's objection to costly assistance and another customer's objection to restrictive choice rules also require consideration. The normative question concerns which principle can be justified to people in these positions (Scanlon, 1998, chapter 5).
+
+Deliberate delegation can be an exercise of agency. A customer may prefer an accountable adviser or an assistant acting within a defined authority. Evaluate comprehension of that arrangement, conflicts of interest, effective oversight, and the ability to revise it. More compulsory decisions need not provide more meaningful control, and additional information can help when its presentation and timing address the actual obstacle. These possibilities call for evidence about the arrangement rather than a presumption for either unrestricted discretion or paternalistic control.
+
+The link to §9.57.7 is an inference that transfers responsibility through a metric. Fewer flags can be presented as evidence of harmless conduct; recorded disclosure can be presented as evidence that the customer knowingly accepted the burden. Each conclusion requires additional premises. M2 §2.33.6 distinguishes the records, and the [optional exercise](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md#information-and-the-models-boundaries) asks students to defend a feasible alternative and answer its strongest objection.
 
 ## 9.2 Transcendental Dialectic and the Limits of Reason
 
@@ -20988,6 +21011,8 @@ The [25-minute counterfactual exercise](COUNTERFACTUAL_HARM.md) compares two mod
 
 Use [Metrics, Missed Harm, and the Use of Rigor](METRICS_AND_MISSED_HARM.md) for a 25–35-minute optional exercise. Reproduce the existing pooling calculation, distinguish lower average MSE from safer pricing, require the strongest defense of conservative detection, and design a reporting rule that preserves unresolved cases. Staged LLM prompts include source verification, calibration, and a conference-call extension.
 
+The [information and model-boundaries extension](METRICS_AND_MISSED_HARM.md#information-and-the-models-boundaries) adds an optional ten-minute assessment of a hypothetical renewal dashboard. Its LLM prompt separates displayed information from comprehension and endorsement, then compares disclosure with assistance, effective refusal, and voluntary delegation.
+
 ---
 
 ## Source: 03_Data_and_Code/Data_Production/artifact_results/README.md
@@ -21360,7 +21385,9 @@ The 18 records in [catalog.json](catalog.json) use IDs V01–V18 local to this f
 
 [Metrics, Statistical Rigor, and Consumer Harm](METRICS_AND_CONSUMER_HARM.md) connects the supplied recurring-flaws chapter to the existing hierarchical example. Its table separates estimation accuracy, harmed-group detection, actual false flags, and missed-case exposure. The [student LLM workflow](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) requires the matched-calibration reply and a justified reporting rule.
 
-V17 records *The Tyranny of Metrics* (Muller, 2018): supplied chapter 2, pp. 23–25, and selected public introduction passages. V18 records the hosted creator-interview transcript about *The Wire* (Simon and Moyers, n.d.). These two records add no locally redistributed source copies. The book's complete text and new preface were not reviewed.
+V17 records *The Tyranny of Metrics* (Muller, 2018): supplied chapter 2, pp. 23–25; the supplied consumer-choice excerpt (page number not visible); supplied p. 47 on information technology; and selected public introduction passages. V18 records the hosted creator-interview transcript about *The Wire* (Simon and Moyers, n.d.). These two records add no locally redistributed source copies. The book's complete text and new preface were not reviewed.
+
+The additional passages support [information, consumer choice, and responsibility](METRICS_AND_CONSUMER_HARM.md#information-consumer-choice-and-responsibility) and [the questions made visible by analytical tools](METRICS_AND_CONSUMER_HARM.md#analytical-tools-shape-the-questions-asked). M1 §1.24.1, M2 §2.33.6, and M9 §9.1.2 connect these arguments to AI-assisted analysis, records of disclosure, and voluntary delegation. The original works quoted on p. 47 and the health-care studies alluded to in the cropped excerpt were not independently inspected for this extension.
 
 ---
 
@@ -34129,6 +34156,35 @@ An institutional rule also needs justification to people whose complaints it fil
 
 For the conference-call exercise, preserve the original utterance, audience, question, coding rule, and contrary passages. A favorable coded statement about pricing restraint is a record of a statement. Whether prices or burdens changed requires further evidence. Metric targets can influence what organizations say and what analysts count; this is a testable hypothesis about production of the record. The [interview and investor-call comparison](../42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md) states the available evidence and matching limitations.
 
+## Information, Consumer Choice, and Responsibility
+
+The supplied consumer-choice passage questions the inference from providing information to enabling a good decision. It identifies circumstances in which people face complex comparisons, anxiety, or little reason to investigate before a need becomes urgent (Muller, 2018, supplied excerpt; page number not visible). The practical implication is to examine the conditions under which information can be used. A disclosure count measures provision; evidence of understanding and a feasible opportunity to act concern different outcomes.
+
+For a hypothetical subscription renewal, compare a policy that displays a long pricing notice and treats continued payment as informed endorsement with a policy that makes the relevant charge intelligible, permits prompt exit, and allows the customer to request help. The first policy transfers the work of finding, interpreting, and acting on information to the customer. A firm can then invoke the existence of disclosure as an answer to a complaint even when those conditions remain unresolved. This use of information can protect a harmful practice by placing the burden of avoiding it on the person exposed.
+
+The strongest defense of disclosure concerns access to information, accountability, and a person's authority to decide. Those benefits remain important. The assessment asks whether the actual design supports their exercise. Customers may reasonably prefer independent advice or deliberate delegation, with an effective means of challenge or revision. Support and delegation also require scrutiny of conflicts, costs, and the authority granted. Doubts about comprehension do not automatically justify overriding an informed choice.
+
+The excerpt also connects demand for measurement to diminished trust in professional judgment. This motivates a further institutional question: who now makes the consequential judgments? Choosing an outcome, a comparison population, and an acceptable error burden still requires decisions. A metric can relocate those judgments into definitions and thresholds that appear impersonal. Oversight should make the choices and their justification inspectable, including whose evidence can challenge them. Evaluate professional discretion and metric-based oversight through their actual performance and the reasons for allocating authority.
+
+In the Scanlonian comparison, identify the person's situation and the feasible alternative. A customer can object to bearing serious avoidable costs because an organization regards a notice as sufficient protection. A provider can object to an impracticable assistance requirement, and another customer can object to burdensome restrictions on a choice they understand. Compare these reasons through the actual requirements of each policy. An aggregate disclosure rate settles none of them.
+
+## Analytical Tools Shape the Questions Asked
+
+The passage headed “The Lure of IT” identifies the attraction of easily tabulated quantities and portable performance measures (Muller, 2018, p. 47). Its discussion of spreadsheets presents a warning about selective representations through a quotation attributed to Levy (1984). The quotation is consulted through the supplied book page. A model can represent selected aspects of a business accurately while omitting relationships that matter to a decision. More columns and faster computation do not establish that the omitted relationships have been represented.
+
+This observation connects directly to data as artifacts. A dataset's fields, categories, and joins embody choices about what will be preserved and compared. A customer may appear as an account, a predicted response, or a revenue stream while their reasons for refusing a practice remain outside the representation. The artifact can be useful and accurate within its declared scope. Extending its conclusion requires evidence and concepts adequate to the wider claim.
+
+The same question applies to AI-assisted analysis. A generated dashboard can compute every requested metric correctly while inheriting a narrow brief. Ask which decision the analysis serves before asking for additional output. Preserve consequential circumstances outside the table, and identify which missing observations or relationships could reverse the recommendation. The supplied page also discusses career incentives for portable metrics; applying that mechanism to a particular manager requires evidence about their incentives and reporting choices.
+
+| Recorded Result | Proposed Interpretation | Conditions or Evidence Still Needed |
+|---|---|---|
+| A notice was displayed | The customer understood the charge | Relevant comprehension under the actual presentation and circumstances. |
+| A customer continued paying | The terms were informed and acceptable | Understanding, practical alternatives, ability to refuse, and reasons justifying the imposed terms. |
+| A dashboard gained variables | The business is represented more adequately | Consequential relationships, valid measurement, coverage, and the decision's requirements. |
+| A performance score improved | Customers experienced better outcomes | Comparable populations, stable definitions, and evidence about the outcomes themselves. |
+
+The connection to “juking the stats” is the unsupported conversion of a recorded achievement into a broader defense of conduct. Fewer flags can be converted into harmlessness; a displayed notice can be converted into informed endorsement; model complexity can be converted into adequate understanding. Each inference has premises that should remain open to challenge. The book's historical claim about the effectiveness of patient empowerment is not independently established by the supplied excerpt; this lesson adopts the question about usable information without asserting a general finding about health-care outcomes.
+
 ## A Defensible Reporting Rule
 
 Retain three distinct conclusions: a concern is flagged; evidence supports a burden below a specified material threshold; or the burden remains unresolved. State the relevant population, horizon, outcome, threshold, and uncertainty procedure. A nonsignificant coefficient generally belongs in the unresolved category unless additional evidence supports the bounded claim. A dashboard should retain unresolved and excluded cases instead of silently recoding them as successful protection.
@@ -34137,7 +34193,7 @@ Evaluate estimation error, group detection, actual false flags, exposure, and th
 
 ## Sources and Reading Scope
 
-- Jerry Z. Muller (2018), *The Tyranny of Metrics*, Princeton University Press. Supplied chapter 2, pp. 23–25, and selected passages in the [publisher's introduction](https://assets.press.princeton.edu/chapters/i11218.pdf), printed pp. 1–9, inform this guide. The complete book and the pictured edition's new preface were not reviewed. Chapter 2 is the basis for the recurring-flaws table.
+- Jerry Z. Muller (2018), *The Tyranny of Metrics*, Princeton University Press. Reading scope: supplied chapter 2, pp. 23–25; the supplied consumer-choice excerpt, whose page number is not visible; supplied p. 47, “The Lure of IT”; and selected passages in the [publisher's introduction](https://assets.press.princeton.edu/chapters/i11218.pdf), printed pp. 1–9. The complete book and the pictured edition's new preface were not reviewed. Chapter 2 is the basis for the recurring-flaws table. Levy (1984) and Klarman (1991) appear as quotations on p. 47; their original works were not inspected for this extension.
 - David Simon, interview with Bill Moyers, *Bill Moyers Journal*, [hosted transcript](https://billmoyers.com/content/writerproducer-david-simon-on-true-crime/), n.d. The source contains *The Wire* dialogue and discussion of institutional incentives. Only the text transcript was consulted.
 - Peter E. Rossi (2025), `bayesm` 3.1-7, [`rhierLinearModel` documentation](https://github.com/cran/bayesm/blob/453ae30857cf09a0c537f4deab64ed193493c8c9/man/rhierLinearModel.Rd). See the local crosswalk for implementation attribution and the distinction between conditional and full hierarchical inference.
 - T. M. Scanlon (1998), *What We Owe to Each Other*, chapter 5, and Amie L. Thomasson (1999), *Fiction and Metaphysics*, chapter 3. Relevant records and reading scope are in [the course source collection](catalog.json) and [the data-and-truth collection](../45_Data_Truth_and_Norms/README.md).
@@ -34208,6 +34264,16 @@ Produce a one-page decision memo and attach the numerical table, source ledger, 
 ## Connect the Exercise to the Conference-Call Analysis
 
 Choose one pricing statement from the existing call corpus. Preserve its original wording, speaker, audience, question, period, and contradictory passages. Compare coding it as “management describes restraint” with coding it as “customers experienced no harm.” Identify the evidence needed for the second code. Consult the [interview comparison](../../01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md) before proposing a cross-audience match. A change in a coded series can reflect the production of the record, even when the underlying pricing behavior has not changed.
+
+## Information and the Model's Boundaries
+
+For an optional ten-minute extension, consider a hypothetical renewal dashboard containing notice-display status, continued subscription, and revenue. Management treats the first two fields as evidence that customers understood and endorsed the terms. No comprehension measure, assistance request, or cancellation history is available.
+
+Use this prompt:
+
+> Identify what each field records and the premises required to interpret it as informed endorsement. Assess whether additional computation on the same fields resolves the missing information. Propose a small, relevant extension to the evidence and explain how it could change the recommendation. Compare disclosure alone with intelligible terms, timely help, effective refusal, and voluntary delegation. Give the strongest defense of disclosure and the strongest objection to your alternative. Do not assume either universal customer incompetence or universal informed choice.
+
+Write two versions of the recommendation: one restricted to the available records, and one conditional on the additional evidence. Identify who bears the work and cost of using the information under each policy. Explain how a verified calculation could still support an unjustified conclusion if the represented object is too narrow. Link this explanation to the supplied p. 47 discussion of spreadsheets (Muller, 2018) and to M1 §1.24.1, M2 §2.33.6, and M9 §9.1.2. Attribute the Levy quotation to its appearance in the book unless you independently inspect the original source.
 
 ---
 
@@ -36663,15 +36729,15 @@ Rights or Access: Original analysis and source links public; downloaded referenc
 
 Source URL: https://assets.press.princeton.edu/chapters/i11218.pdf
 
-Modules: M2, M4, M6, M8, M9
+Modules: M1, M2, M4, M6, M8, M9
 
 Priority: Optional
 
-Focus: Metric incentives, classification, heterogeneity, detection, and Scanlonian justification.
+Focus: Metric incentives, statistical detection, usable information, consumer agency, and the selective representation supplied by analytical tools.
 
 Teaching Suggestion: Sessions 2, 4, 6, and 14; optional reproducible assessment.
 
-Cautions: Source scope: supplied chapter 2 pp. 23–25, selected public introduction passages, and hosted creator-interview transcript. The method application is synthetic; actual false flags differ under the nominal rule and matching them restores equal detection. No finding of deliberate manipulation or empirical price gouging.
+Cautions: Source scope: supplied chapter 2 pp. 23–25, consumer-choice excerpt without a visible page number, p. 47 on information technology, selected introduction passages, and hosted creator-interview transcript. Statistical application is synthetic; actual false flags differ under the nominal rule and matching them restores equal detection. No finding of deliberate manipulation or empirical price gouging. Sources quoted or alluded to on the new pages were not independently reviewed.
 
 Rights or Access: Original analysis and links; supplied photographs and copyrighted pages excluded.
 
@@ -49715,14 +49781,14 @@ Rights or Access: Public sources; proprietary interview transcripts unavailable
 
 Source URL: https://assets.press.princeton.edu/chapters/i11218.pdf
 
-Modules: M2, M4, M6, M8, M9
+Modules: M1, M2, M4, M6, M8, M9
 
 Priority: optional
 
-Focus: Distinguish fewer flags from reduced consumer harm; assess classification, calibration, and reasons for action.
+Focus: Metric incentives, statistical detection, usable information, consumer agency, and the selective representation supplied by analytical tools.
 
 Teaching Suggestion: Staged LLM assessment with the strongest methodological reply.
 
-Cautions: Source scope: supplied chapter 2 pp. 23–25, selected public introduction passages, and hosted creator-interview transcript. The method application is synthetic; actual false flags differ under the nominal rule and matching them restores equal detection. No finding of deliberate manipulation or empirical price gouging.
+Cautions: Source scope: supplied chapter 2 pp. 23–25, consumer-choice excerpt without a visible page number, p. 47 on information technology, selected introduction passages, and hosted creator-interview transcript. Statistical application is synthetic; actual false flags differ under the nominal rule and matching them restores equal detection. No finding of deliberate manipulation or empirical price gouging. Sources quoted or alluded to on the new pages were not independently reviewed.
 
 Rights or Access: Public source links and original analysis

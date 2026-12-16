@@ -388,3 +388,5 @@ The [source assessment](../01_Resources/42_Qualitative_Evidence/PRICE_SETTING_IN
 ## Metrics, Rigor, and Consumer Protection
 
 The [source guide](../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) integrates supplied chapter 2 pages from *The Tyranny of Metrics* (Muller, 2018), selected passages from its publisher introduction, and a hosted interview transcript about *The Wire*. M2 §2.33.5 addresses record construction; M4 §4.31.5 and M6 §6.46.7 address the hierarchical update and calibration; M8 §8.34.2 addresses reporting; M9 §9.57.7 examines individual objections. The original TikZ diagram holds synthetic exposure fixed and separates changed flags from claims about conduct. No source pages or user photographs are republished.
+
+The supplied consumer-choice excerpt and p. 47 extend this source review to M1 §1.24.1, M2 §2.33.6, and M9 §9.1.2. The first excerpt has no visible page number. Quotations attributed to Levy (1984) and Klarman (1991) are treated as secondary citations through the book page. The lesson makes no independent empirical finding about the health-care literature alluded to in the excerpt.

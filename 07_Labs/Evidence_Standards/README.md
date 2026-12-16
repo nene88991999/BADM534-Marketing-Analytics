@@ -152,3 +152,5 @@ The [25-minute counterfactual exercise](COUNTERFACTUAL_HARM.md) compares two mod
 ## Metrics and Missed Harm
 
 Use [Metrics, Missed Harm, and the Use of Rigor](METRICS_AND_MISSED_HARM.md) for a 25–35-minute optional exercise. Reproduce the existing pooling calculation, distinguish lower average MSE from safer pricing, require the strongest defense of conservative detection, and design a reporting rule that preserves unresolved cases. Staged LLM prompts include source verification, calibration, and a conference-call extension.
+
+The [information and model-boundaries extension](METRICS_AND_MISSED_HARM.md#information-and-the-models-boundaries) adds an optional ten-minute assessment of a hypothetical renewal dashboard. Its LLM prompt separates displayed information from comprehension and endorsement, then compares disclosure with assistance, effective refusal, and voluntary delegation.

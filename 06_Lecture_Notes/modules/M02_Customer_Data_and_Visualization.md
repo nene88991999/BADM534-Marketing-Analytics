@@ -2384,6 +2384,12 @@ The recurring institutional failure described as “juking the stats” in *The 
 
 Section 2.34 holds the events fixed and exposes a related interpretive error: accurate retention can coexist with pending exit requests. M6 §6.46.7 holds synthetic exposure fixed while a detection rule changes, and M9 §9.57.7 examines the reasons owed to customers whose concerns disappear from the reported count. The [source guide](../../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) preserves the distinction between the book's argument and these marketing applications.
 
+### 2.33.6 Record Provision, Understanding, and the Ability to Act Separately
+
+\noindent A displayed notice records an organizational action. Understanding its consequences and being able to refuse the proposed terms concern the customer's circumstances. A dataset containing only the display event cannot support all three claims. The supplied consumer-choice passage identifies difficulty using complex information under circumstances such as anxiety or urgent need (Muller, 2018, supplied excerpt; page number not visible). Its application requires evidence about the particular decision and audience.
+
+For a renewal offer, distinguish the notice shown, the charge understood, the option selected, any request for assistance, and successful exit. Record timing and the relevant population for each measure. These proposed fields are original teaching examples; their definitions and collection methods need assessment. Supplementary accounts may reveal a burden that a standardized field misses. M9 §9.1.2 compares the reasons for disclosure, assistance, delegation, and effective refusal.
+
 ## 2.34 Worked Example: Retention and Pending Cancellation
 
 Suppose six synthetic accounts are subscribed at the start of January 2027. Four submit explicit cancellation requests during January. One request is completed before 00:00 UTC on February 1, while three remain pending at that cutoff. The other two accounts submit no request. No new subscription or other closure occurs. This constructed history holds events fixed and changes the fields made available for analysis.

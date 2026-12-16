@@ -582,10 +582,10 @@ Source: M9 §§9.63–9.65 and §9.84. ../06_Lecture_Notes/modules/M09_Marketing
 
 ## Slide 45: Who Has Authority Over Continued Use?
 
-- Compare a settled boundary, deliberate revision, and commercial pressure.
+- Assess understanding, feasible refusal, and authority to revise or delegate.
 - Include users who bear the social cost of leaving alone.
 - Defend a feasible rule and answer the strongest personal objection.
 
-A recommendation needs a justified principle connecting evidence to action. Compare the reasons of customers, workers, households, and others affected by the decision. Distinguish a feasible alternative from an imagined costless option. An effective argument can disagree with the instructor while supporting its premises and answering objections. The regret case distinguishes individual self-control from nonuser externalities. Neither a higher revenue total nor a larger count of regret reports performs a contractualist comparison. Explain why the chosen rule honors authority while accounting for people who value extended access and creators whose livelihoods depend on the service. M9 §§9.46.1–9.47; optional practice in Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md.
+A recommendation needs a justified principle connecting evidence to action. Compare the reasons of customers, workers, households, and others affected by the decision. Distinguish a feasible alternative from an imagined costless option. An effective argument can disagree with the instructor while supporting its premises and answering objections. The regret case distinguishes individual self-control from nonuser externalities. Neither a higher revenue total nor a larger count of regret reports performs a contractualist comparison. Explain why the chosen rule honors authority while accounting for people who value extended access and creators whose livelihoods depend on the service. M9 §§9.46.1–9.47; optional practice in Conflicts_of_Interest/REGRET_AND_COLLECTIVE_EXIT.md. The consumer-choice excerpt in Muller (2018) motivates scrutiny of the inference from disclosure to informed endorsement. Identify the burden of using information and whether assistance or delegation can preserve customer authority. A technically correct dashboard can omit those conditions, as the p. 47 discussion of selective representation suggests. Preserve the strongest defense of disclosure and evidence that the customer understands the arrangement. M9 §9.1.2 and M1 §1.24.1.
 
-Source: ../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md
+Source: ../01_Resources/49_Online_Engagement_and_Agency/REGRET_AND_COLLECTIVE_EXIT.md ../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md

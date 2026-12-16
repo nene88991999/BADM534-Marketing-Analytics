@@ -58,3 +58,13 @@ Produce a one-page decision memo and attach the numerical table, source ledger, 
 ## Connect the Exercise to the Conference-Call Analysis
 
 Choose one pricing statement from the existing call corpus. Preserve its original wording, speaker, audience, question, period, and contradictory passages. Compare coding it as “management describes restraint” with coding it as “customers experienced no harm.” Identify the evidence needed for the second code. Consult the [interview comparison](../../01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md) before proposing a cross-audience match. A change in a coded series can reflect the production of the record, even when the underlying pricing behavior has not changed.
+
+## Information and the Model's Boundaries
+
+For an optional ten-minute extension, consider a hypothetical renewal dashboard containing notice-display status, continued subscription, and revenue. Management treats the first two fields as evidence that customers understood and endorsed the terms. No comprehension measure, assistance request, or cancellation history is available.
+
+Use this prompt:
+
+> Identify what each field records and the premises required to interpret it as informed endorsement. Assess whether additional computation on the same fields resolves the missing information. Propose a small, relevant extension to the evidence and explain how it could change the recommendation. Compare disclosure alone with intelligible terms, timely help, effective refusal, and voluntary delegation. Give the strongest defense of disclosure and the strongest objection to your alternative. Do not assume either universal customer incompetence or universal informed choice.
+
+Write two versions of the recommendation: one restricted to the available records, and one conditional on the additional evidence. Identify who bears the work and cost of using the information under each policy. Explain how a verified calculation could still support an unjustified conclusion if the represented object is too narrow. Link this explanation to the supplied p. 47 discussion of spreadsheets (Muller, 2018) and to M1 §1.24.1, M2 §2.33.6, and M9 §9.1.2. Attribute the Levy quotation to its appearance in the book unless you independently inspect the original source.

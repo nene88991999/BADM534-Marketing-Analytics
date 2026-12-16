@@ -27,6 +27,7 @@ Session 01. M1, M9. 170 minutes.
 - [AI Decision Rights: Sources and Scope](../01_Resources/35_Agent_Workflow_Evaluation/DECISION_RIGHTS.md)
 - [Who May Act in a Retention Campaign?](../07_Labs/Agent_Workflows/DECISION_RIGHTS.md)
 - [Intelligence, System Control, and Justified Objectives](../01_Resources/35_Agent_Workflow_Evaluation/INTELLIGENCE_AS_A_RESOURCE.md)
+- [Metrics, Consumer Choice, and Analytical Tools](../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md)
 
 [Midpoint activity: A Revenue Total That Survives Review](activities/S01.md)
 
@@ -471,11 +472,11 @@ Source: ../01_Resources/46_Measurement_and_Disciplinary_History/README.md
 
 - Define the person, burden, or institution invoked by the conclusion.
 - Explain how the recorded variable represents that object.
-- Correct estimation leaves the choice of object open to criticism.
+- Check whether added computation addresses the missing relationship.
 
-A recorded subscription can be measured perfectly while voluntary continuation remains unresolved. The fallacy of misplaced concreteness identifies the substitution of an abstraction for the concrete reality it represents (Whitehead, 1925). A narrow forecasting result can be useful. Ontological laziness occurs when its technical success is used to avoid examining the additional relations required by a wider claim. Ask the AI assistant for a consequential mismatch, evidence for it, the strongest reply, and a revised conclusion; verify every premise. M1 §1.24 and M9 §§9.66–9.69. Identification can be correct for a recorded account while the interpretation as voluntary continuation remains mistaken. The selection of the outcome is a conceptual and institutional decision before it is an estimation problem. Distinguish an accurate narrow result from the broader authority claimed for it. M9 §9.90.1.
+A recorded subscription can be measured perfectly while voluntary continuation remains unresolved. The fallacy of misplaced concreteness identifies the substitution of an abstraction for the concrete reality it represents (Whitehead, 1925). A narrow forecasting result can be useful. Ontological laziness occurs when its technical success is used to avoid examining the additional relations required by a wider claim. Ask the AI assistant for a consequential mismatch, evidence for it, the strongest reply, and a revised conclusion; verify every premise. M1 §1.24 and M9 §§9.66–9.69. Identification can be correct for a recorded account while the interpretation as voluntary continuation remains mistaken. The selection of the outcome is a conceptual and institutional decision before it is an estimation problem. Distinguish an accurate narrow result from the broader authority claimed for it. M9 §9.90.1. The supplied discussion of spreadsheets emphasizes selective representation (Muller, 2018, p. 47, quoting Levy, 1984). A dashboard can accurately count active accounts while omitting requests to leave. Identify which missing relationship or observation could change the recommendation before asking an AI assistant for a more elaborate model. The quotation was inspected through the book page, without an independent review of the original essay. M1 §1.24.1.
 
-Source: ../01_Resources/48_Statistical_Virtues_and_Ontology/README.md
+Source: ../01_Resources/48_Statistical_Virtues_and_Ontology/README.md M1 §1.24.1. ../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md
 
 ## Slide 41: What Does This Table Establish?
 

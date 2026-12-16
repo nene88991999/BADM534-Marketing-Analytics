@@ -149,3 +149,5 @@ Sessions 2, 7, and 14 connect the existing conference-call example with Federal 
 ## Metrics and Missed Harm
 
 Sessions 2, 4, 6, and 14 connect performance targets, the conditional hierarchical update, and unsupported reassurance. The [source guide](../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) and [optional LLM exercise](../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) preserve actual false flags and matched calibration. Session 14 uses an editable TikZ diagram. The midpoint activities, 45-slide counts, and 170-minute schedules are unchanged.
+
+The consumer-choice and information-technology passages extend this lesson in Sessions 1, 2, and 14. Students distinguish disclosure from understanding, examine voluntary delegation and effective refusal, and ask whether additional computation addresses a missing relationship. The early course sequence connects these questions to the institutional critique of metric-based reassurance.

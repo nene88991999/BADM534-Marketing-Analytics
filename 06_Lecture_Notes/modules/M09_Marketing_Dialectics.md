@@ -26,6 +26,16 @@ Competing explanations also guide further inquiry. Interviews may reveal why a s
 
 Philosophical interpretations require scrutiny too. A previous price does not by itself establish an entitlement to future purchases at that price. A transparent rule can leave someone subject to uncontrolled power if they cannot challenge it. Revising a belief about a fixed event differs from the event changing. Each distinction identifies a premise needing further support in the [critical source synthesis](../../01_Resources/61_Philosophy_and_Consumer_Research/PHILOSOPHY_AND_MARKETING_DIALECTICS.md). The consequence is a recommendation whose concepts, evidence, and principles can each be examined and revised.
 
+### 9.1.2 Information and the Conditions for Exercising Agency
+
+\noindent A firm proposing to justify a practice through customer choice must examine the circumstances under which that choice occurs. Information can support understanding and accountability, but a displayed notice alone leaves comprehension, practical alternatives, and effective refusal unresolved. The consumer-choice passage in *The Tyranny of Metrics* questions the assumption that information provision reliably equips people to choose well (Muller, 2018, supplied excerpt; page number not visible). Its application to marketing concerns these enabling conditions, without presuming that customers generally lack the capacity to decide.
+
+Consider a hypothetical renewal policy that supplies a complex price notice and treats continued payment as informed endorsement. A customer can object that the policy places the burden of interpreting and avoiding an unfavorable charge on them while giving the firm a ready defense against complaints. Compare a feasible policy with intelligible terms, timely assistance, prompt refusal, and a means of challenge. A provider's objection to costly assistance and another customer's objection to restrictive choice rules also require consideration. The normative question concerns which principle can be justified to people in these positions (Scanlon, 1998, chapter 5).
+
+Deliberate delegation can be an exercise of agency. A customer may prefer an accountable adviser or an assistant acting within a defined authority. Evaluate comprehension of that arrangement, conflicts of interest, effective oversight, and the ability to revise it. More compulsory decisions need not provide more meaningful control, and additional information can help when its presentation and timing address the actual obstacle. These possibilities call for evidence about the arrangement rather than a presumption for either unrestricted discretion or paternalistic control.
+
+The link to §9.57.7 is an inference that transfers responsibility through a metric. Fewer flags can be presented as evidence of harmless conduct; recorded disclosure can be presented as evidence that the customer knowingly accepted the burden. Each conclusion requires additional premises. M2 §2.33.6 distinguishes the records, and the [optional exercise](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md#information-and-the-models-boundaries) asks students to defend a feasible alternative and answer its strongest objection.
+
 ## 9.2 Transcendental Dialectic and the Limits of Reason
 
 ### 9.2.1 The Search for an Unconditioned Explanation
