@@ -88,3 +88,7 @@ Deliver a source table, the two predictions, coded cases with contrary evidence,
 ## Discussion in the Existing Session
 
 Use the comparison as an extension of S07's source-and-claim discussion. Apply the same distinction between an announced recovery plan and a realized customer charge already used in the utility-call activity. In Session 2, identify how a transcript and a code become different research artifacts. In Session 14, defend the principle governing reliance on such evidence and the feasible terms of correction. These applications preserve the existing meeting and assessment structure.
+
+## Metric Incentives and the Coding Rule
+
+The [metrics and missed-harm exercise](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) examines whether a favorable coded statement is being treated as evidence of a favorable customer outcome. Preserve the original account, audience, coding definition, exclusions, and unresolved cases. The source guide connects this distinction to measurement incentives and reclassification (Muller, 2018, chapter 2, pp. 23–25). A change in the recorded series can reflect its production or classification; identifying an actual pricing change or deliberate misrepresentation requires further evidence.

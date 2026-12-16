@@ -12,7 +12,7 @@ Generated from course.json and the source files identified below. This file cont
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-12-15",
+  "updated_on": "2026-12-16",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -686,12 +686,14 @@ Generated from course.json and the source files identified below. This file cont
     "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md",
     "07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md",
     "01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md",
-    "03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md"
+    "03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md",
+    "01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md",
+    "07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-12-15",
+    "updated_on": "2026-12-16",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -735,12 +737,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "pricing-interviews-investor-calls-and-artifactual-data",
+    "revision": "metrics-rigor-and-consumer-harm",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
-    "figures_count": 209,
-    "pages": 895,
+    "figures_count": 210,
+    "pages": 898,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -906,7 +908,7 @@ Generated from course.json and the source files identified below. This file cont
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
   "lectures": {
     "status": "available",
-    "updated_on": "2026-12-07",
+    "updated_on": "2026-12-16",
     "index": "05_Slides/README.md",
     "combined_pdf": "05_Slides/Marketing_Analytics_Lectures.pdf",
     "session_plan": "05_Slides/SESSION_PLAN.md",
@@ -954,7 +956,7 @@ Generated from course.json and the source files identified below. This file cont
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "pricing-rules-and-public-justification",
+    "revision": "metrics-rigor-and-consumer-harm",
     "context_subtitles": 73,
     "artwork_review": "05_Slides/assets/aesthetic_review.json",
     "artwork_reviewed_on": "2026-12-03"
@@ -1102,13 +1104,13 @@ Generated from course.json and the source files identified below. This file cont
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 301,
-    "figures_count": 47,
-    "updated_on": "2026-12-07",
+    "pages": 303,
+    "figures_count": 48,
+    "updated_on": "2026-12-16",
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
-    "revision": "personalized-pricing-public-reassurance"
+    "revision": "metrics-rigor-and-consumer-harm"
   },
   "ai_experimentation_pricing": {
     "resources": "01_Resources/16_AI_Experimentation_and_Pricing/README.md",
@@ -1617,7 +1619,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "pricing-interviews-investor-calls-and-artifactual-data",
+  "revision": "metrics-rigor-and-consumer-harm",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2258,17 +2260,19 @@ Generated from course.json and the source files identified below. This file cont
     "worked_example_tikz_figures": 1
   },
   "heterogeneity_and_consumer_protection": {
-    "updated_on": "2026-11-27",
+    "updated_on": "2026-12-16",
     "data_and_code": "03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md",
     "method_crosswalk": "03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md",
     "verification": "03_Data_and_Code/Heterogeneity_and_Consumer_Protection/VERIFICATION.md",
     "sections": [
       "M4 \u00a74.31",
       "M6 \u00a76.46",
-      "M8 \u00a78.34.1",
-      "M9 \u00a7\u00a79.57.1\u20139.57.6"
+      "M8 \u00a7\u00a78.34.1\u20138.34.2",
+      "M9 \u00a7\u00a79.57.1\u20139.57.7"
     ],
     "sessions": [
+      2,
+      4,
       6,
       14
     ],
@@ -2276,13 +2280,14 @@ Generated from course.json and the source files identified below. This file cont
     "released_accounts": 88,
     "original_programs": 2,
     "new_tikz_figures": 3,
-    "scope": "Released-data reanalysis and exact conditional method correspondence; synthetic missed-harm comparison and precision elasticity. No empirical consumer injury or general enforcement direction from heterogeneity adjustment."
+    "scope": "Released-data reanalysis and exact conditional method correspondence; synthetic missed-harm comparison and precision elasticity. No empirical consumer injury or general enforcement direction from heterogeneity adjustment.",
+    "metrics_guide": "01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md"
   },
   "statistical_virtues_and_ontology": {
-    "updated_on": "2026-11-27",
+    "updated_on": "2026-12-16",
     "guide": "01_Resources/48_Statistical_Virtues_and_Ontology/README.md",
     "catalog": "01_Resources/48_Statistical_Virtues_and_Ontology/catalog.json",
-    "source_records": 16,
+    "source_records": 18,
     "new_local_source_copies": 5,
     "sections": [
       "M1 \u00a71.24",
@@ -2295,7 +2300,9 @@ Generated from course.json and the source files identified below. This file cont
     ],
     "practice": "07_Labs/Philosophical_Arguments/README.md",
     "figure": "06_Lecture_Notes/figures/M09_statistical_virtues_and_ontology.tex",
-    "scope": "Criticism of consequential substitutions between a representation and a broader claim; separate statistical, ontological, epistemic, and normative premises. Includes a serious empiricist reply."
+    "scope": "Criticism of consequential substitutions between a representation and a broader claim; separate statistical, ontological, epistemic, and normative premises. Includes a serious empiricist reply.",
+    "metrics_guide": "01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md",
+    "metrics_practice": "07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md"
   },
   "online_engagement_and_agency": {
     "updated_on": "2026-11-27",
@@ -2869,6 +2876,31 @@ Generated from course.json and the source files identified below. This file cont
     "status": "available as optional ungraded extension of the existing conference-call exercise",
     "graded": false,
     "scope": "Targeted source review; anonymous interviews cannot be linked to public issuers, and the fixed call corpus begins after the qualitative interviews. No audience effect, pricing effect, or deceptive intent is estimated."
+  },
+  "metrics_and_consumer_harm": {
+    "updated_on": "2026-12-16",
+    "guide": "01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md",
+    "source_catalog": "01_Resources/48_Statistical_Virtues_and_Ontology/catalog.json",
+    "source_ids": [
+      "V17",
+      "V18"
+    ],
+    "practice": "07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md",
+    "figure": "06_Lecture_Notes/figures/M09_metrics_and_missed_harm.tex",
+    "sections": [
+      "M2 \u00a72.33.5",
+      "M4 \u00a74.31.5",
+      "M6 \u00a76.46.7",
+      "M8 \u00a78.34.2",
+      "M9 \u00a79.57.7"
+    ],
+    "sessions": [
+      2,
+      4,
+      6,
+      14
+    ],
+    "scope": "Measurement incentives and the institutional interpretation of a synthetic conditional pooling comparison. Actual false flags differ; matching them restores equal detection. No empirical price-gouging or deliberate-manipulation finding."
   }
 }
 ```
@@ -3327,6 +3359,10 @@ The [critical assessment](01_Resources/50_Chicago_Price_Theory_and_Moral_Justifi
 ## Pricing Accounts and Data Artifacts
 
 Use the [existing earnings-call extension](03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) with the [pricing-interview assessment](01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md). M2 §2.33.4 traces data production, M5 §§5.14.5–5.14.6 compares audiences and evidence, and M9 §9.61.3 develops the artifactual and contractualist arguments. Sessions 2, 7, and 14 incorporate the comparison within existing time allocations.
+
+## Metrics and the Use of Statistical Rigor
+
+M2 §2.33.5, M4 §4.31.5, M6 §6.46.7, M8 §8.34.2, and M9 §9.57.7 connect metric incentives to the interpretation of customer records and statistical flags. Sessions 2, 4, 6, and 14 use the [source guide](01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md). The [optional LLM exercise](07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) evaluates the synthetic comparison, including the matched-calibration reply and a reporting rule that preserves unresolved exposure.
 
 ---
 
@@ -3982,6 +4018,8 @@ M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to 
 M9 §9.14.2 preserves three welfare benchmarks; §9.92.6 develops the critical argument about the authority of public reassurance. M4 §4.32.1, M6 §6.60.1, and M8 §8.37.1 connect household circumstances, validation, and pricing alternatives. The [source assessment](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md) and [student practice](../07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md) identify source-access limits and the strongest economic reply.
 
 The [pricing-account comparison](../01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md) connects M2 §2.33.4, M5 §§5.14.5–5.14.6, and M9 §9.61.3. The [conference-call exercise](../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) preserves competing audience hypotheses, source construction, and the distinction between statements and outcomes.
+
+The [metrics guide](../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) connects M2 §2.33.5, M4 §4.31.5, M6 §6.46.7, M8 §8.34.2, and M9 §9.57.7. The [optional LLM exercise](../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) requires the matched-calibration reply and distinguishes fewer flags from reduced exposure.
 
 ---
 
@@ -4871,6 +4909,10 @@ Sessions 5, 9, and 14 connect price sensitivity, experimental precision, and the
 
 Sessions 2, 7, and 14 connect the existing conference-call example with Federal Reserve pricing interviews and the ontology of data artifacts. The [student extension](../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) contains source locations, coding fields, competing predictions, and LLM instructions. The source JSON maintains the slide counts and activity timing.
 
+## Metrics and Missed Harm
+
+Sessions 2, 4, 6, and 14 connect performance targets, the conditional hierarchical update, and unsupported reassurance. The [source guide](../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) and [optional LLM exercise](../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) preserve actual false flags and matched calibration. Session 14 uses an editable TikZ diagram. The midpoint activities, 45-slide counts, and 170-minute schedules are unchanged.
+
 ---
 
 ## Source: 05_Slides/AGENTS.md
@@ -5601,6 +5643,10 @@ The [source guide](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justificati
 ## Pricing Interviews and Investor Communication
 
 The [source assessment](../01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md) and [student workflow](../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) extend the existing earnings-call example. M2 §2.33.4 addresses production of the record; M5 §§5.14.5–5.14.6 addresses audience, prompts, silence, and coding; M9 §9.61.3 connects artifactual dependence with justified reliance. Sessions 2, 7, and 14 retain their lengths and midpoint activities. Research-interview confidentiality and investor disclosure incentives generate competing hypotheses. The public sources do not identify a same-firm audience effect.
+
+## Metrics, Rigor, and Consumer Protection
+
+The [source guide](../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) integrates supplied chapter 2 pages from *The Tyranny of Metrics* (Muller, 2018), selected passages from its publisher introduction, and a hosted interview transcript about *The Wire*. M2 §2.33.5 addresses record construction; M4 §4.31.5 and M6 §6.46.7 address the hierarchical update and calibration; M8 §8.34.2 addresses reporting; M9 §9.57.7 examines individual objections. The original TikZ diagram holds synthetic exposure fixed and separates changed flags from claims about conduct. No source pages or user photographs are republished.
 
 ---
 
@@ -9853,6 +9899,22 @@ The constructed comparison changes that update and its implied evidence threshol
 
 A reasonable institutional standard must therefore evaluate who is harmed by treating the pooled posterior as the sole gatekeeper for protection. An exposed group can object to a standard that improves majority-weighted accuracy while making its own substantial burden less visible. The reply must explain the value of fewer false flags, the burden of a feasible safeguard, and why the group should bear the remaining risk. A claim of improved statistical performance leaves those reasons to be supplied [(Scanlon, 1998, pp. 195–196)](https://e-edu.nbu.bg/pluginfile.php/314831/mod_resource/content/0/scanlon_5.1-3.pdf).
 
+### 9.57.7 Juking the Stats Through the Use of Rigor
+
+\noindent A seller facing complaints about exploitative prices benefits if an evidentiary rule turns unresolved harm into public reassurance. That benefit can arise through the use of statistically sophisticated procedures: an estimator improves its preferred accuracy criterion, fewer customers clear the selected threshold, and the resulting count is presented as evidence that pricing is benign. The inference is unsound even when the computation is correct. It gives a choice about statistical performance the authority to dismiss a different question about people's burdens.
+
+The institutional analogy is “juking the stats,” a recurring theme in *The Wire* and the opening example in *The Tyranny of Metrics* (Muller, 2018, introduction, pp. 1–2). The supplied chapter distinguishes easy targets, loss of context, creaming, reclassification, omission, and outright cheating (chapter 2, pp. 23–25). The first questions for an assessment are what changed in the world, what changed in the record, and what changed in the rule. Evidence of a misleading inference supports criticism of that inference. Attributing intentional manipulation to a named researcher or firm requires further evidence.
+
+The documented hierarchical update (Rossi, 2025) provides a concrete statistical connection through §4.31.4. Under the fixed low-mean prior and nominal posterior rule in §6.46, pooling reduces average MSE while detecting fewer harmed groups. The full hierarchical procedure, the synthetic decision rule, and a subsequent reassurance claim are separate objects. The method documentation supplies no endorsement of treating non-detection as proof of harmless pricing. The critique applies when an institution uses the method in that way.
+
+![In the synthetic comparison, the same population supplies signals to two estimation and decision rules. Average MSE falls from 1 to 0.286, but detection among harmed groups falls from 63.88% to 14.07% and actual false flags fall from 5% to 0.1045%. Matching actual false flags restores equal detection. A separate institutional decision must determine whether a case is flagged, supported as small relative to a threshold, or unresolved.](../figures/M09_metrics_and_missed_harm.png)
+
+**Figure interpretation.** All quantities concern the stipulated population and the conditional update. The diagram changes the estimate and its nominal posterior rule while holding exposure fixed. Matching actual false flags restores the same detection rate because the positive rescaling preserves information. The figure therefore identifies an error in the institutional interpretation of the rule; it establishes no empirical price gouging or intentional manipulation.
+
+A strong defense of conservative detection emphasizes avoided false accusations, investigation costs, and better estimation for many customers. These are relevant reasons. The seriously exposed person's objection is that a majority-weighted improvement can leave their own substantial burden harder to detect and their opportunity for inquiry extinguished. A Scanlonian assessment requires comparing those personal objections under feasible alternatives, including a reversible investigation (Scanlon, 1998, chapter 5). Describing the procedure as rigorous leaves this justification unfinished.
+
+The record also has an institutional history. A case can become invisible through eligibility rules, missing testimony, coding choices, or closure definitions before any model is estimated. M2 §2.33.5 and §9.61.3 connect these choices to data as artifacts and audience-dependent accounts. The strongest criticism identifies exactly where a person's concern loses standing and what evidence or alternative procedure would restore a fair assessment. The [source guide](../../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) and [student LLM workflow](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) develop this argument and its strongest reply.
+
 ## 9.58 A Reasonable Principle for Acting Under Uncertainty
 
 A public authority must decide what to do while people remain exposed to a possible harm. The question has ontological, epistemic, and normative premises. Keeping these premises distinct prevents both an unsupported accusation and a policy that silently assigns all uncertainty to those least able to bear it.
@@ -12141,6 +12203,10 @@ The [replication and deliberation activity](Tobacco_Advertising/README.md) conne
 ## Exact Effects and Individual Harm
 
 [Counterfactual harm](Evidence_Standards/COUNTERFACTUAL_HARM.md) is optional, ungraded 25-minute practice for M6 §6.58 and M9 §9.91. Students compare exact intervention laws, examine monotonicity, and defend a rule for service-policy decisions. It can replace a scheduled discussion when selected by the instructor; it adds no course meeting or assessment requirement.
+
+## Metrics and Consumer Protection
+
+[Metrics, Missed Harm, and the Use of Rigor](Evidence_Standards/METRICS_AND_MISSED_HARM.md) is optional ungraded practice connecting Sessions 2, 6, and 14. It includes a reproducible comparison, staged LLM instructions, a strong defense of pooling, and a decision memo about the reasons owed to affected customers.
 
 ---
 
@@ -20918,6 +20984,10 @@ Read M9 §9.90.6 and use [Causal Methods and Intellectual Authority](../Philosop
 
 The [25-minute counterfactual exercise](COUNTERFACTUAL_HARM.md) compares two models with identical full hard-intervention distributions and different shares harmed. It separates sampling uncertainty from unresolved joint outcomes, assesses an additional monotonicity assumption, and asks for a policy justified to affected customers. The exercise is optional and ungraded.
 
+## Metrics and Missed Harm
+
+Use [Metrics, Missed Harm, and the Use of Rigor](METRICS_AND_MISSED_HARM.md) for a 25–35-minute optional exercise. Reproduce the existing pooling calculation, distinguish lower average MSE from safer pricing, require the strongest defense of conservative detection, and design a reporting rule that preserves unresolved cases. Staged LLM prompts include source verification, calibration, and a conference-call extension.
+
 ---
 
 ## Source: 03_Data_and_Code/Data_Production/artifact_results/README.md
@@ -21033,6 +21103,10 @@ The [method crosswalk](METHOD_CROSSWALK.md) traces the hierarchical loop to `run
 
 The [reading comparison](../../01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md#flexible-description-and-explanatory-discrimination) connects the unchanged likelihood across imposed mechanisms to the distinction between added detail and explanatory clarity (Healy, 2017, pp. 122–123). A documented mixture-of-normals choice model supplies a related methodological reference (Rossi, 2025). This example’s coefficient-mixture calculation isolates interpretive ambiguity; additional components leave the constructed taste–restriction decomposition unresolved. The institutional task is to obtain evidence that distinguishes those mechanisms before drawing a conclusion about consumer harm.
 
+## Metrics and the Interpretation of Fewer Flags
+
+The [source guide](../../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) connects measurement incentives and “juking the stats” to the use of this example. The [optional student LLM workflow](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) retains the matched-calibration result, tests a misleading reassurance claim, and compares individual objections to the proposed decision rule.
+
 ---
 
 ## Source: 03_Data_and_Code/Heterogeneity_and_Consumer_Protection/DATA_DICTIONARY.md
@@ -21083,6 +21157,12 @@ The source implementation supplies the pooling mechanism. The synthetic harmful 
 
 The mechanism matters when a low pooled mean, weak group-specific information, and a demanding posterior rule make a minority burden difficult to flag. More heterogeneous prior dispersion weakens the pooling; unrestricted claims that adding heterogeneity always suppresses harm are unsupported. The criticism instead identifies a particular operation in the method and the institutional use that makes its missed detections costly.
 
+## Calibration and Institutional Interpretation
+
+The nominal posterior rule changes the actual false-flag rate from 5% to approximately 0.1045%. Matching both rules to an actual 5% false-flag rate restores detection to 63.88%, because multiplication by the known positive weight preserves the signal. The comparison therefore establishes a consequence of the selected posterior rule, without establishing an inferior receiver-operating-characteristic curve or inherent information loss. The annual dollar quantity is expected exposure among missed cases. Calling its difference preventable loss additionally assumes effective protection for detected cases over the specified horizon.
+
+The [metrics guide](../../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) examines how fewer flags can become misleading reassurance. The connection to “juking the stats” concerns that institutional use. The documented update supplies no evidence that its author endorses such reassurance or deliberately manipulates results. The [student workflow](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) requires the calibration result and strongest defense of pooling alongside the critique.
+
 ## Sources
 
 - (Rossi, 2025), [hierarchical model documentation at the pinned version](https://github.com/cran/bayesm/blob/453ae30857cf09a0c537f4deab64ed193493c8c9/man/rhierLinearModel.Rd).
@@ -21106,7 +21186,7 @@ Begin with V01 on abstraction, V02 on ontology and knowledge, V04 on records and
 
 ## Catalog and Access
 
-The 16 records in [catalog.json](catalog.json) use IDs V01–V16 local to this folder and overlap with earlier course collections. Their counts are not unique additions to the full library. Each record states the inspected passage and the application. Five newly retrieved source copies remain in the ignored `readings/` directory in Dropbox. Public teaching files contain original analysis, citations, and links. The published V10 article carries CC BY-NC-ND 4.0; the saved copy is an author preprint and is kept local. The Gutenberg endpoint for V01 and the journal PDF endpoint for V10 were unavailable during retrieval.
+The 18 records in [catalog.json](catalog.json) use IDs V01–V18 local to this folder and overlap with earlier course collections. Their counts are not unique additions to the full library. Each record states the inspected passage and the application. Five newly retrieved source copies remain in the ignored `readings/` directory in Dropbox. Public teaching files contain original analysis, citations, and links. The published V10 article carries CC BY-NC-ND 4.0; the saved copy is an author preprint and is kept local. The Gutenberg endpoint for V01 and the journal PDF endpoint for V10 were unavailable during retrieval.
 
 [Source and course verification](VERIFICATION.md) records the checks on the catalog, generated documents, code listings, and lesson.
 
@@ -21275,6 +21355,12 @@ The 16 records in [catalog.json](catalog.json) use IDs V01–V16 local to this f
 ## Abstraction and Conceptual Specificity
 
 [The related reading collection](../58_Abstraction_Institutions_and_Explanation/README.md) examines whether a statistical representation preserves the concept and mechanism relevant to a decision. Its electricity and pricing comparison asks which observations could challenge an interpretation and which additional detail would clarify it. An empiricist reply is included in the [annotations](../58_Abstraction_Institutions_and_Explanation/READINGS.md).
+
+## Metrics and the Institutional Use of Rigor
+
+[Metrics, Statistical Rigor, and Consumer Harm](METRICS_AND_CONSUMER_HARM.md) connects the supplied recurring-flaws chapter to the existing hierarchical example. Its table separates estimation accuracy, harmed-group detection, actual false flags, and missed-case exposure. The [student LLM workflow](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) requires the matched-calibration reply and a justified reporting rule.
+
+V17 records *The Tyranny of Metrics* (Muller, 2018): supplied chapter 2, pp. 23–25, and selected public introduction passages. V18 records the hosted creator-interview transcript about *The Wire* (Simon and Moyers, n.d.). These two records add no locally redistributed source copies. The book's complete text and new preface were not reviewed.
 
 ---
 
@@ -33962,13 +34048,174 @@ Deliver a source table, the two predictions, coded cases with contrary evidence,
 
 Use the comparison as an extension of S07's source-and-claim discussion. Apply the same distinction between an announced recovery plan and a realized customer charge already used in the utility-call activity. In Session 2, identify how a transcript and a code become different research artifacts. In Session 14, defend the principle governing reliance on such evidence and the feasible terms of correction. These applications preserve the existing meeting and assessment structure.
 
+## Metric Incentives and the Coding Rule
+
+The [metrics and missed-harm exercise](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) examines whether a favorable coded statement is being treated as evidence of a favorable customer outcome. Preserve the original account, audience, coding definition, exclusions, and unresolved cases. The source guide connects this distinction to measurement incentives and reclassification (Muller, 2018, chapter 2, pp. 23–25). A change in the recorded series can reflect its production or classification; identifying an actual pricing change or deliberate misrepresentation requires further evidence.
+
+---
+
+## Source: 01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md
+
+# Metrics, Statistical Rigor, and Consumer Harm
+
+By Nathan Yang
+
+A retailer deciding whether to investigate an unusually high charge needs evidence about the charge, its explanation, and the customer's exposure. A dashboard showing fewer flagged cases can reflect better conduct, a different customer population, or a less sensitive detection rule. Treating every decline in flags as an improvement in customer welfare gives the reporting procedure authority that its calculations have not earned. The important managerial question is what changed for the customer.
+
+## Measurement, Incentives, and Institutional Purpose
+
+Performance measures influence which cases receive attention and which outcomes count as success. The opening of *The Tyranny of Metrics* uses *The Wire* and the phrase “juking the stats” to examine this displacement of institutional purpose. The later discussion distinguishes measurement difficulties, gaming, and outright cheating (Muller, 2018, introduction, pp. 1–4; chapter 2, pp. 23–25). The creator interview includes the school-testing scene and discussion of organizational incentives ([Simon, interview with Moyers, n.d.](https://billmoyers.com/content/writerproducer-david-simon-on-true-crime/)). These sources motivate an institutional question; a fictional scene supplies no evidence of misconduct in a particular marketing study.
+
+The chapter's recurring flaws translate into concrete questions for marketing analytics. The examples below are hypothetical applications of the supplied pages.
+
+| Recurring Flaw | Marketing Application | Evidence to Preserve |
+|---|---|---|
+| Measuring the easily measured | Clicks substitute for understanding; retained accounts substitute for voluntary loyalty. | Comprehension, submitted cancellation requests, and the process that produced the record. |
+| A simple metric for a complex objective | Average prediction error becomes the sole criterion for customer protection. | Group-specific errors, serious individual burdens, and the costs of false flags. |
+| Inputs and process substitute for outcomes | Completed model reviews or case closures count as successful protection. | Whether exposure ended, charges were corrected, or a customer's objection was answered. |
+| Standardization removes context | One complaint code combines confusion, coercion, ordinary dissatisfaction, and unresolved evidence. | Original accounts, coding definitions, disagreements, and consequential context. |
+| Creaming | Easy cases receive attention while customers with sparse histories are excluded. | Eligibility rules, excluded cases, case difficulty, and population denominators. |
+| Lowering standards | A firm calls a request resolved when an automated reply has been sent. | The original resolution criterion and the customer's actual outcome. |
+| Omission or reclassification | An unresolved pricing complaint becomes “no issue” after a statistical threshold is missed. | The estimate, uncertainty, rule version, unresolved status, and reasons for closure. |
+| Cheating | Records or outcomes are deliberately falsified. | Independent records supporting the allegation and an opportunity to examine contrary evidence. |
+
+These distinctions matter because a misleading metric can arise without fraudulent intent. The supplied chapter also recognizes that measurement can solve real problems. A criticism must identify the substitution and its consequence. Replacing a poor metric with unexamined discretion leaves the accountability problem unresolved.
+
+## How Rigor Can Be Used to Juke the Stats
+
+In a consumer-protection setting, rigorous computation can support a misleading institutional conclusion when an organization rewards fewer detected problems, selects a model or reporting rule that suppresses flags, and presents the resulting count as proof of benign conduct. Every reported calculation could be reproducible while the conclusion remains unsupported. Affected customers can disappear from the institution's account even though their exposure continues.
+
+This is the relevant sense in which rigor can be used to juke the stats in favor of sellers charging exploitative prices. The benefit comes from converting unresolved evidence into permission or reassurance. Establishing deliberate manipulation requires additional evidence about rule selection, incentives, concealed alternatives, or knowing misrepresentation. An observed statistical tradeoff alone establishes none of those intentions. A legal finding of price gouging also requires the applicable legal elements and transaction evidence.
+
+The inference deserves direct criticism: **a procedure's failure to flag a harmful case does not clear the practice that produced it.** A policy that repeatedly demands a signal the available data are unlikely to deliver can make serious complaints practically inadmissible. Its advocates owe affected people a justification for that burden, including an explanation of feasible investigation or provisional protection.
+
+## The Connection to Hierarchical Heterogeneity Methods
+
+The course's [method crosswalk](../../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md) identifies the conditional normal coefficient update documented for `bayesm::rhierLinearModel` (Rossi, 2025). The source version, implementation contributors, and matrix calculation are recorded there. The synthetic comparison holds the hyperparameters fixed. It does not reproduce the full hierarchical sampler or establish the power of every application of the method.
+
+Partial pooling can improve estimation when group histories are noisy. When the pooled mean is low, however, the same operation can move an unusually harmful group's estimate toward zero. A fixed posterior lower-bound rule may then require a larger raw signal before flagging that group. The relevant object for criticism is the estimator together with the detection rule and its subsequent institutional use.
+
+Three methodological changes require separate analysis. Adding uninformative controls can reduce precision under a given design. Conditioning on a consequence of treatment can change the estimand or introduce bias. Shrinkage toward a low mean can alter detection under a selected threshold even while reported conditional intervals narrow. Their mechanisms differ. Increasing the prior heterogeneity variance weakens pooling in the scalar example below, so the direction cannot be inferred from the word heterogeneity.
+
+### A Reproducible Comparison
+
+The synthetic population contains equally sized customer groups: 90% have effect zero and 10% have effect two. One effect unit is $10 per consumer per month, so members of the harmed groups face $20 monthly exposure. Each group supplies one noisy signal with normal error of standard deviation one. The working normal prior is centered at zero and is misspecified for this two-point population. The comparison changes its variance while holding signals, population composition, and exposure fixed.
+
+The unpooled estimate is the signal. The pooled estimate multiplies that signal by a positive weight of 2/7; its conditional posterior variance is also 2/7. The decision rule flags a group when its one-sided 95% posterior lower bound exceeds zero. All values below come from [the checked calculation](../../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md#precision-and-missed-harm).
+
+| Quantity and Denominator | Unpooled | Pooled, Weight 2/7 |
+|---|---:|---:|
+| Conditional posterior standard deviation, effect units | 1.0000 | 0.5345 |
+| MSE, averaged over all groups, squared effect units | 1.0000 | 0.2857 |
+| MSE, among harmed groups, squared effect units | 1.0000 | 2.1224 |
+| Detection probability, among harmed groups | 63.88% | 14.07% |
+| Actual false-flag probability, among unharmed groups | 5.00% | 0.1045% |
+| Annual exposure among missed harmed consumers, 10,000 consumers | $86,698 | $206,235 |
+| Detection after calibrating both rules to actual 5% false flags | 63.88% | 63.88% |
+
+The annual quantity is expected exposure among missed cases: 10,000 consumers times the 10% harmed share times $20 times 12 months times the miss probability. Interpreting its difference as realized preventable loss additionally requires effective protection for detected cases. It contains no estimate of actual retailer behavior, intervention effectiveness, administrative costs, or the burdens of false flags.
+
+Average MSE improves by 71.43%, but the nominal posterior rule detects 49.81 percentage points fewer harmed groups. This is a serious objection to evaluating protection solely through average estimation accuracy. The accompanying fall in actual false flags supplies a substantive defense of the more conservative rule. Both consequences must enter the decision.
+
+**Calibration is decisive in this construction.** Multiplication by a known positive weight is invertible and preserves signal rankings. Calibrating both rules to the same actual 5% false-flag rate yields the same 63.88% detection. The apparent sensitivity loss under the nominal posterior rule therefore does not demonstrate destruction of information or an inferior receiver-operating-characteristic curve. In an empirical application, the true states needed for this calibration may be unobserved. Validation data, sensitivity analysis, and explicit operating assumptions then matter.
+
+The strongest warranted criticism of the hierarchical approach is conditional: its use as the sole gatekeeper for protection can favor firms when minority harms are shrunk toward a benign pooled mean and missed flags are translated into reassurance. The source documentation establishes the update; the constructed example establishes this possible use. Neither establishes that Rossi advocates that interpretation or deliberately manipulates evidence. Assessing a named paper requires its actual priors, likelihood, hyperparameter uncertainty, outcome, decision rule, calibration, and stated conclusion.
+
+## Data as Artifacts and the Reasons Owed to Customers
+
+A complaint database is created through reporting, eligibility, coding, aggregation, and closure decisions. The distinction between an event and a created record makes these choices available for criticism. The philosophical account of dependent artifacts motivates attention to creation and identity (Thomasson, 1999, chapter 3; [course application](../../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md#233-a-dataset-is-a-created-object)). Applying that account to data leaves the truth of a particular pricing claim dependent on evidence. A closed case and an unharmed customer remain different objects.
+
+An institutional rule also needs justification to people whose complaints it filters out. Someone facing a substantial recurring charge can reasonably question why an improvement dominated by the unaffected majority should extinguish their opportunity for inquiry. A firm or employee can object to costly false accusations and poorly designed restrictions. A Scanlonian assessment compares these individual reasons under feasible principles, preserving their severity and circumstances (Scanlon, 1998, chapter 5). Lower average error supplies relevant information, but it does not settle this comparison.
+
+For the conference-call exercise, preserve the original utterance, audience, question, coding rule, and contrary passages. A favorable coded statement about pricing restraint is a record of a statement. Whether prices or burdens changed requires further evidence. Metric targets can influence what organizations say and what analysts count; this is a testable hypothesis about production of the record. The [interview and investor-call comparison](../42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md) states the available evidence and matching limitations.
+
+## A Defensible Reporting Rule
+
+Retain three distinct conclusions: a concern is flagged; evidence supports a burden below a specified material threshold; or the burden remains unresolved. State the relevant population, horizon, outcome, threshold, and uncertainty procedure. A nonsignificant coefficient generally belongs in the unresolved category unless additional evidence supports the bounded claim. A dashboard should retain unresolved and excluded cases instead of silently recoding them as successful protection.
+
+Evaluate estimation error, group detection, actual false flags, exposure, and the consequences of acting or waiting. Use predeclared materiality thresholds where feasible, preserve alternative specifications, and report which interpretation would change with better evidence. A rigorous method earns authority through the fit between its question, its operating properties, and the decision it supports.
+
+## Sources and Reading Scope
+
+- Jerry Z. Muller (2018), *The Tyranny of Metrics*, Princeton University Press. Supplied chapter 2, pp. 23–25, and selected passages in the [publisher's introduction](https://assets.press.princeton.edu/chapters/i11218.pdf), printed pp. 1–9, inform this guide. The complete book and the pictured edition's new preface were not reviewed. Chapter 2 is the basis for the recurring-flaws table.
+- David Simon, interview with Bill Moyers, *Bill Moyers Journal*, [hosted transcript](https://billmoyers.com/content/writerproducer-david-simon-on-true-crime/), n.d. The source contains *The Wire* dialogue and discussion of institutional incentives. Only the text transcript was consulted.
+- Peter E. Rossi (2025), `bayesm` 3.1-7, [`rhierLinearModel` documentation](https://github.com/cran/bayesm/blob/453ae30857cf09a0c537f4deab64ed193493c8c9/man/rhierLinearModel.Rd). See the local crosswalk for implementation attribution and the distinction between conditional and full hierarchical inference.
+- T. M. Scanlon (1998), *What We Owe to Each Other*, chapter 5, and Amie L. Thomasson (1999), *Fiction and Metaphysics*, chapter 3. Relevant records and reading scope are in [the course source collection](catalog.json) and [the data-and-truth collection](../45_Data_Truth_and_Norms/README.md).
+
+The marketing examples, statistical critique, reporting rule, and student tasks are original course applications. The user-supplied photographs and copyrighted source pages are not included in the public course repository.
+
+---
+
+## Source: 07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md
+
+# Metrics, Missed Harm, and the Use of Rigor
+
+By Nathan Yang
+
+This is optional ungraded practice. Allow 25–35 minutes after reading M6 §6.46 and M9 §9.57. A retailer proposes using fewer statistical flags as evidence that its pricing has become safer. Assess that claim and defend a rule for investigating customer complaints.
+
+## Prepare the Course Context
+
+Give your LLM the current `course.json`, `AGENTS.md`, this worksheet, [Metrics, Statistical Rigor, and Consumer Harm](../../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md), and the [method crosswalk](../../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md). Include the relevant notes and the executable `harm_elasticity.py` file. Use public course materials and synthetic outputs. Preserve the model name, date, prompts, sources inspected, and your corrections. Follow any subsequently released assessment-specific AI rules.
+
+Ask the LLM to list the supplied files and identify inaccessible sources. Its claim to have read a link is not verification. Open any source used for a substantive attribution and check the relevant passage yourself.
+
+## Reproduce the Comparison
+
+From the repository root, run:
+
+```sh
+python3 03_Data_and_Code/Heterogeneity_and_Consumer_Protection/harm_elasticity.py
+```
+
+The program requires NumPy, pandas, and SciPy and writes its results under the example's `results/` directory. Inspect its inputs and verification assertions before running it. The two endpoints are weights one and 2/7; retain the intermediate scenarios when examining the direction of change. If code execution is unavailable, label the numerical assessment as an inspection of saved output.
+
+Use this prompt:
+
+> Explain the manager's decision, observation unit, synthetic population weights, effect units, prior, and flagging rule before interpreting the output. Construct a table of average MSE, harmed-group MSE, detection among harmed groups, and false flags among unharmed groups. Reproduce the endpoint values from the supplied code. Distinguish a calculation you executed from one you inspected. Derive the raw-signal cutoff under the posterior rule and explain why its nominal 95% level does not fix actual false flags.
+
+Independently verify three claims: MSE falls from 1 to 2/7; detection falls from 63.88% to 14.07%; false flags fall from 5% to approximately 0.1045%. Explain why the last change is material to the evaluation. Check the 90%/10% population weights before interpreting average MSE. Write the multiplication that produces annual missed-case exposure and identify the additional premise needed to call it avoidable loss.
+
+## Compare the Claims
+
+Consider two hypothetical dashboard statements:
+
+1. “The revised estimator lowers population-average MSE in the specified synthetic population.”
+2. “The revised estimator produces fewer flags, demonstrating that the retailer's pricing is harmless.”
+
+Use this prompt:
+
+> Assess each claim sentence by sentence. Identify the supported calculation, any change in the object being measured, and the missing premises. Explain how the second statement could benefit a seller whose harmful pricing continues. Use “juking the stats” as an institutional analogy from The Wire. Identify the additional evidence needed to infer intentional manipulation by any particular person or organization. Preserve the distinction between a method's mathematical properties and the conclusions someone draws from it.
+
+Your assessment should identify where a detected-case count becomes a claim about underlying conduct. Give a hypothetical example of deliberate gaming and another of good-faith model use with an overstated conclusion. Explain what evidence would distinguish them.
+
+## Require the Strongest Reply
+
+Use a separate LLM pass:
+
+> Defend partial pooling and conservative detection as strongly as the supplied evidence permits. Explain the benefits of fewer false flags, prior information, and better average estimation. Then examine the matched-5%-false-flag calculation. Does positive shrinkage destroy information in this example? Explain what would be needed to evaluate an actual hierarchical model with estimated hyperparameters. Identify any claim in the critique that this reply defeats or narrows.
+
+Verify that detection becomes 63.88% for both endpoints after matching actual false flags. A response claiming inherent information loss from this known positive rescaling is incorrect. Report the narrowed criticism: the nominal posterior rule and its institutional interpretation create the demonstrated problem. Do not generalize the numerical result to every heterogeneity specification or to a named researcher's intentions.
+
+## Design a Rule That Can Be Justified
+
+Use this final prompt:
+
+> Propose a reporting rule with distinct categories for flagged concern, supported small burden relative to an explicit threshold, and unresolved burden. Preserve excluded cases and record the population and horizon. Compare the reasons of a seriously exposed customer, a falsely accused seller or employee, and an investigator with limited resources. Assess a feasible reversible inquiry against waiting. Explain why average MSE alone does not justify either policy. State which new evidence would change your recommendation.
+
+Produce a one-page decision memo and attach the numerical table, source ledger, and corrected LLM output. The memo should state the claim, the statistical result, the strongest reply, the affected persons' objections, and the proposed action. Retain uncertainty that changes the action. An accusation of cheating requires evidence beyond the numerical comparison.
+
+## Connect the Exercise to the Conference-Call Analysis
+
+Choose one pricing statement from the existing call corpus. Preserve its original wording, speaker, audience, question, period, and contradictory passages. Compare coding it as “management describes restraint” with coding it as “customers experienced no harm.” Identify the evidence needed for the second code. Consult the [interview comparison](../../01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md) before proposing a cross-audience match. A change in a coded series can reflect the production of the record, even when the underlying pricing behavior has not changed.
+
 ---
 
 ## Resource Metadata: curated
 
 Source: 01_Resources/RESOURCE_CATALOG.json
 
-139 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
+140 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
 
 ---
 
@@ -36412,11 +36659,29 @@ Rights or Access: Original analysis and source links public; downloaded referenc
 
 ---
 
+### curated:SV02 | Metrics, Statistical Rigor, and Consumer Harm
+
+Source URL: https://assets.press.princeton.edu/chapters/i11218.pdf
+
+Modules: M2, M4, M6, M8, M9
+
+Priority: Optional
+
+Focus: Metric incentives, classification, heterogeneity, detection, and Scanlonian justification.
+
+Teaching Suggestion: Sessions 2, 4, 6, and 14; optional reproducible assessment.
+
+Cautions: Source scope: supplied chapter 2 pp. 23–25, selected public introduction passages, and hosted creator-interview transcript. The method application is synthetic; actual false flags differ under the nominal rule and matching them restores equal detection. No finding of deliberate manipulation or empirical price gouging.
+
+Rights or Access: Original analysis and links; supplied photographs and copyrighted pages excluded.
+
+---
+
 ## Resource Metadata: additional
 
 Source: 01_Resources/00_Index/resource_catalog.json
 
-740 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
+741 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
 
 ---
 
@@ -49443,3 +49708,21 @@ Teaching Suggestion: Staged LLM source assessment, coding, counterevidence, arti
 Cautions: Targeted source review; anonymous interviews cannot be linked to public issuers, and the fixed call corpus begins after the qualitative interviews. No audience effect, pricing effect, or deceptive intent is estimated.
 
 Rights or Access: Public sources; proprietary interview transcripts unavailable
+
+---
+
+### additional:metrics-statistical-rigor-consumer-harm | Metrics, Statistical Rigor, and Consumer Harm
+
+Source URL: https://assets.press.princeton.edu/chapters/i11218.pdf
+
+Modules: M2, M4, M6, M8, M9
+
+Priority: optional
+
+Focus: Distinguish fewer flags from reduced consumer harm; assess classification, calibration, and reasons for action.
+
+Teaching Suggestion: Staged LLM assessment with the strongest methodological reply.
+
+Cautions: Source scope: supplied chapter 2 pp. 23–25, selected public introduction passages, and hosted creator-interview transcript. The method application is synthetic; actual false flags differ under the nominal rule and matching them restores equal detection. No finding of deliberate manipulation or empirical price gouging.
+
+Rights or Access: Public source links and original analysis

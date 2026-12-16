@@ -27,3 +27,15 @@ Twenty-eight changed and neighboring PDF pages were rendered and visually inspec
 All 36 distinct HTML link and asset targets resolve in the checkout, and all 27 HTML IDs are unique. The new section, expanded strongest reply, and full-size diagram link were inspected in the browser at its default desktop viewport. The Markdown companion preserves the argument and figure description.
 
 The LLM context was regenerated. The public change set passed whitespace and sensitive-marker checks. Private collaboration records, sample materials, templates, and the five retrieved source originals are excluded from the publication paths.
+
+## Metrics and Consumer Harm, December 16, 2026
+
+V17–V18 expand this collection to 18 source records. The additions use supplied chapter 2 pages, selected passages from the public publisher introduction, and relevant portions of the hosted creator-interview transcript. The complete book and new preface were not reviewed. No source pages, photographs, or video were added to the public repository.
+
+The existing `harm_elasticity.py` calculation was rerun with Python 3.12 and SciPy 1.15.3, alongside the available NumPy and pandas packages. Its numerical-integration, conditional-update, group-risk, finite-difference, and matched-calibration checks passed. Regenerated numerical outputs matched the tracked files. The code was unchanged. The source guide's table and Session 6's table were reconciled to those outputs. Expected exposure among missed cases is distinguished from preventable loss requiring effective protection.
+
+The complete notes compiled to 898 pages with 210 figures; the standalone Marketing Dialectics notes compiled to 303 pages with 48 figures. Sessions 2, 4, 6, and 14 were rebuilt, and the combined collection contains 675 slides. The session check confirmed fifteen 45-slide meetings, 170 minutes each, preserved midpoint activities, and 1,105 local links. The code-listing check confirmed 165 matching, syntactically valid Python blocks; this is distinct from execution of the affected calculation.
+
+Visual review covered the new notes sections and adjacent pages (complete-notes PDF pages 129–130, 232–233, 401–402, 599–600, and 725–726), the changed projected slides in Sessions 2, 6, and 14, and the new editable diagram. Session 4's change is in presenter notes and its Markdown companion. No overfull-box or missing-character warnings were reported by the affected builds. Existing underfull-box and TeX package UTF-8 warnings remain in the notes build; the reviewed pages rendered correctly.
+
+A local-link check across changed Markdown files found no missing targets, and catalog identifiers remained unique. Release pointers, source counts, and the shared LLM context were regenerated. The exercise is optional and ungraded; course grading, dates, and assessment-specific AI permissions were unchanged.

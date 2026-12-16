@@ -1,0 +1,60 @@
+# Metrics, Missed Harm, and the Use of Rigor
+
+By Nathan Yang
+
+This is optional ungraded practice. Allow 25–35 minutes after reading M6 §6.46 and M9 §9.57. A retailer proposes using fewer statistical flags as evidence that its pricing has become safer. Assess that claim and defend a rule for investigating customer complaints.
+
+## Prepare the Course Context
+
+Give your LLM the current `course.json`, `AGENTS.md`, this worksheet, [Metrics, Statistical Rigor, and Consumer Harm](../../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md), and the [method crosswalk](../../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md). Include the relevant notes and the executable `harm_elasticity.py` file. Use public course materials and synthetic outputs. Preserve the model name, date, prompts, sources inspected, and your corrections. Follow any subsequently released assessment-specific AI rules.
+
+Ask the LLM to list the supplied files and identify inaccessible sources. Its claim to have read a link is not verification. Open any source used for a substantive attribution and check the relevant passage yourself.
+
+## Reproduce the Comparison
+
+From the repository root, run:
+
+```sh
+python3 03_Data_and_Code/Heterogeneity_and_Consumer_Protection/harm_elasticity.py
+```
+
+The program requires NumPy, pandas, and SciPy and writes its results under the example's `results/` directory. Inspect its inputs and verification assertions before running it. The two endpoints are weights one and 2/7; retain the intermediate scenarios when examining the direction of change. If code execution is unavailable, label the numerical assessment as an inspection of saved output.
+
+Use this prompt:
+
+> Explain the manager's decision, observation unit, synthetic population weights, effect units, prior, and flagging rule before interpreting the output. Construct a table of average MSE, harmed-group MSE, detection among harmed groups, and false flags among unharmed groups. Reproduce the endpoint values from the supplied code. Distinguish a calculation you executed from one you inspected. Derive the raw-signal cutoff under the posterior rule and explain why its nominal 95% level does not fix actual false flags.
+
+Independently verify three claims: MSE falls from 1 to 2/7; detection falls from 63.88% to 14.07%; false flags fall from 5% to approximately 0.1045%. Explain why the last change is material to the evaluation. Check the 90%/10% population weights before interpreting average MSE. Write the multiplication that produces annual missed-case exposure and identify the additional premise needed to call it avoidable loss.
+
+## Compare the Claims
+
+Consider two hypothetical dashboard statements:
+
+1. “The revised estimator lowers population-average MSE in the specified synthetic population.”
+2. “The revised estimator produces fewer flags, demonstrating that the retailer's pricing is harmless.”
+
+Use this prompt:
+
+> Assess each claim sentence by sentence. Identify the supported calculation, any change in the object being measured, and the missing premises. Explain how the second statement could benefit a seller whose harmful pricing continues. Use “juking the stats” as an institutional analogy from The Wire. Identify the additional evidence needed to infer intentional manipulation by any particular person or organization. Preserve the distinction between a method's mathematical properties and the conclusions someone draws from it.
+
+Your assessment should identify where a detected-case count becomes a claim about underlying conduct. Give a hypothetical example of deliberate gaming and another of good-faith model use with an overstated conclusion. Explain what evidence would distinguish them.
+
+## Require the Strongest Reply
+
+Use a separate LLM pass:
+
+> Defend partial pooling and conservative detection as strongly as the supplied evidence permits. Explain the benefits of fewer false flags, prior information, and better average estimation. Then examine the matched-5%-false-flag calculation. Does positive shrinkage destroy information in this example? Explain what would be needed to evaluate an actual hierarchical model with estimated hyperparameters. Identify any claim in the critique that this reply defeats or narrows.
+
+Verify that detection becomes 63.88% for both endpoints after matching actual false flags. A response claiming inherent information loss from this known positive rescaling is incorrect. Report the narrowed criticism: the nominal posterior rule and its institutional interpretation create the demonstrated problem. Do not generalize the numerical result to every heterogeneity specification or to a named researcher's intentions.
+
+## Design a Rule That Can Be Justified
+
+Use this final prompt:
+
+> Propose a reporting rule with distinct categories for flagged concern, supported small burden relative to an explicit threshold, and unresolved burden. Preserve excluded cases and record the population and horizon. Compare the reasons of a seriously exposed customer, a falsely accused seller or employee, and an investigator with limited resources. Assess a feasible reversible inquiry against waiting. Explain why average MSE alone does not justify either policy. State which new evidence would change your recommendation.
+
+Produce a one-page decision memo and attach the numerical table, source ledger, and corrected LLM output. The memo should state the claim, the statistical result, the strongest reply, the affected persons' objections, and the proposed action. Retain uncertainty that changes the action. An accusation of cheating requires evidence beyond the numerical comparison.
+
+## Connect the Exercise to the Conference-Call Analysis
+
+Choose one pricing statement from the existing call corpus. Preserve its original wording, speaker, audience, question, period, and contradictory passages. Compare coding it as “management describes restraint” with coding it as “customers experienced no harm.” Identify the evidence needed for the second code. Consult the [interview comparison](../../01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md) before proposing a cross-audience match. A change in a coded series can reflect the production of the record, even when the underlying pricing behavior has not changed.

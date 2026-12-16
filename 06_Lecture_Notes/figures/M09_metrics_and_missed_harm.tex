@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[box,text width=3.1cm,minimum height=2cm] (population) at (0,0) {\textbf{Fixed Synthetic Population}\\90\% unharmed; 10\% harmed\\Same signals and exposure};
+\node[box,text width=3.4cm,minimum height=2cm] (rule) at (4.5,0) {\textbf{Pooling and a Posterior Rule}\\Lower average MSE\\Flag if lower bound exceeds zero};
+\node[orangebox,text width=3.4cm,minimum height=2cm] (flags) at (9.2,0) {\textbf{Fewer Flags}\\Detection: 63.88\% to 14.07\%\\False flags: 5\% to 0.1045\%};
+\draw[edge] (population) -- (rule);
+\draw[edge] (rule) -- (flags);
+\node[box,text width=12.4cm,minimum height=1.25cm] (calibration) at (4.6,-2.5) {\textbf{Check the Strongest Reply}\\Matching actual false flags restores equal detection: the positive rescaling preserves information.};
+\draw[edge] (rule.south) -- (calibration.north);
+\node[orangebox,text width=12.4cm,minimum height=1.25cm] (decision) at (4.6,-4.6) {\textbf{Justify the Institutional Conclusion}\\Preserve flagged concerns, supported small burdens, and unresolved cases.\\Fewer flags alone do not establish safer pricing.};
+\draw[edge] (calibration) -- (decision);
+\end{tikzpicture}

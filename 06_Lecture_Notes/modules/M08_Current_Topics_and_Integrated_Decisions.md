@@ -1459,6 +1459,12 @@ The action must remain proportionate to the concern and open to revision. Expect
 The HBS overstatement concerns a related transition from no detected effect to reassurance. Its interpretation needs support from the measured outcome, uncertainty bounds, household exposure, and study design. The partial-pooling mechanism remains a separate example; determining whether it explains an empirical result requires inspecting that result's estimator. M9 §9.57 connects the evidentiary question to the reasons owed to people left exposed.
 
 
+### 8.34.2 Evaluate the Reporting Rule Alongside the Model
+
+\noindent A decision dashboard should distinguish a flagged concern, evidence supporting a burden below a specified material threshold, and unresolved exposure. Fewer flags can result from altered classification or a more demanding threshold while the underlying burden stays fixed. A completion count can also reward processing a complaint without resolving the customer's problem (Muller, 2018, chapter 2, pp. 23–25). Preserve excluded and unresolved cases, the rule version, population denominators, and the grounds for each conclusion.
+
+Evaluate the model together with the action it triggers. Report subgroup detection and actual false flags alongside estimation accuracy, and compare the consequences of inquiry, temporary protection, and waiting. Calibration restores equal detection in the specific positive-rescaling example in §6.46; empirical applications need evidence about their own operating properties. The [metrics exercise](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) connects the reporting decision to individual objections and a feasible response.
+
 ## 8.35 Media Allocation and Protective Objectives
 
 A media allocation model selects recipients through its objective and constraints. In a [synthetic protective-outreach example](../cases/Tobacco_Advertising.md#choice-retention-and-the-objective-being-optimized), a requirement to reach underserved audiences changes the allocation even though another allocation has a higher expected comprehension total. The access requirement needs a substantive justification; an optimizer cannot choose the relevant duties on its own.

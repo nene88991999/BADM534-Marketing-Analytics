@@ -2132,6 +2132,12 @@ The connection to missed harm is methodological. A group-specific effect can be 
 
 The cost of rigor in §9.56.3 makes this institutional consequence an explicit object of evaluation. Its application compares a specified protection rule with a feasible alternative and identifies the people who bear the resulting burdens.
 
+### 4.31.5 Evaluate Detection and Its Institutional Use
+
+\noindent A narrower conditional interval does not establish that pricing has become safer. Under the synthetic population in §6.46, the fixed posterior rule detects fewer harmed groups while also reducing actual false flags. Calibrating both rules to the same actual false-flag rate restores equal detection: the known positive rescaling preserves the signal. These results concern a particular conditional update and rule. Increasing prior heterogeneity weakens pooling here; full hierarchical inference also incorporates uncertainty in the estimated population parameters.
+
+The institutional risk arises when a lower flag count is interpreted as successful consumer protection. Omission and reclassification can make performance measures improve while the relevant outcome remains unchanged (Muller, 2018, chapter 2, pp. 23–25). A pricing assessment should preserve unresolved cases and evaluate group detection, false flags, and customer burdens alongside average estimation accuracy. M9 §9.57.7 develops the analogy to “juking the stats” and the evidence needed to distinguish a misleading interpretation from deliberate manipulation.
+
 ## 4.32 Monetary Valuation and the Terms of Choice
 
 \noindent A product team can use willingness to pay to forecast demand while leaving the allocation of access open to ethical assessment. A reservation payment depends on resources and available alternatives. In the synthetic comparison in M9 §9.77, two people have the same specified service increment and different budgets; exchanging their budgets reverses their reservation-payment ranking. This calculation isolates a resource effect without measuring either person's moral claim.

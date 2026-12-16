@@ -190,3 +190,7 @@ The [critical assessment](01_Resources/50_Chicago_Price_Theory_and_Moral_Justifi
 ## Pricing Accounts and Data Artifacts
 
 Use the [existing earnings-call extension](03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) with the [pricing-interview assessment](01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md). M2 §2.33.4 traces data production, M5 §§5.14.5–5.14.6 compares audiences and evidence, and M9 §9.61.3 develops the artifactual and contractualist arguments. Sessions 2, 7, and 14 incorporate the comparison within existing time allocations.
+
+## Metrics and the Use of Statistical Rigor
+
+M2 §2.33.5, M4 §4.31.5, M6 §6.46.7, M8 §8.34.2, and M9 §9.57.7 connect metric incentives to the interpretation of customer records and statistical flags. Sessions 2, 4, 6, and 14 use the [source guide](01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md). The [optional LLM exercise](07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) evaluates the synthetic comparison, including the matched-calibration reply and a reporting rule that preserves unresolved exposure.

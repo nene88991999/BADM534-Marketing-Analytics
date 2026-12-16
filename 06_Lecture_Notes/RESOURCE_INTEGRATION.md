@@ -384,3 +384,7 @@ The [source guide](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justificati
 ## Pricing Interviews and Investor Communication
 
 The [source assessment](../01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md) and [student workflow](../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) extend the existing earnings-call example. M2 §2.33.4 addresses production of the record; M5 §§5.14.5–5.14.6 addresses audience, prompts, silence, and coding; M9 §9.61.3 connects artifactual dependence with justified reliance. Sessions 2, 7, and 14 retain their lengths and midpoint activities. Research-interview confidentiality and investor disclosure incentives generate competing hypotheses. The public sources do not identify a same-firm audience effect.
+
+## Metrics, Rigor, and Consumer Protection
+
+The [source guide](../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) integrates supplied chapter 2 pages from *The Tyranny of Metrics* (Muller, 2018), selected passages from its publisher introduction, and a hosted interview transcript about *The Wire*. M2 §2.33.5 addresses record construction; M4 §4.31.5 and M6 §6.46.7 address the hierarchical update and calibration; M8 §8.34.2 addresses reporting; M9 §9.57.7 examines individual objections. The original TikZ diagram holds synthetic exposure fixed and separates changed flags from claims about conduct. No source pages or user photographs are republished.

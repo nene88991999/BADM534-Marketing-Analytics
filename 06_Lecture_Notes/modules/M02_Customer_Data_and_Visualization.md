@@ -2376,6 +2376,14 @@ The distinction connects representation to the unity problem discussed in §9.60
 
 The account of fictional characters as dependent artifacts motivates questions about creation, identity, and preservation (Thomasson, 1999, chapter 3). Applying those questions to transcripts does not make the businesses or their transactions fictional. It directs attention to the connection between an account and the event it describes. M5 §§5.14.5–5.14.6 compares Federal Reserve research interviews with investor calls, and M9 §9.61.3 considers the reasons owed to people who may rely on their interpretation.
 
+### 2.33.5 Metric Targets and the Production of a Record
+
+\noindent A customer-service department rewarded for closing complaints can improve its reported performance by changing what closure means. Counting an automated reply as resolution leaves open whether a charge was corrected or the customer's concern was answered. Selecting easy cases, omitting difficult cases, and reclassifying unresolved cases also change the measured outcome (Muller, 2018, chapter 2, pp. 23–25). Each mechanism requires a different assessment of the records and incentives.
+
+The recurring institutional failure described as “juking the stats” in *The Wire* concerns the relation between a performance target and the activity it is supposed to represent. A statistical model can enter the same process when a missed flag is recoded as an unharmed customer. Preserve the original complaint, the decision rule, its version, the uncertainty, and the unresolved status. The artifact's classification history helps explain what the dataset measures. It supplies no automatic inference about the intention of its creator.
+
+Section 2.34 holds the events fixed and exposes a related interpretive error: accurate retention can coexist with pending exit requests. M6 §6.46.7 holds synthetic exposure fixed while a detection rule changes, and M9 §9.57.7 examines the reasons owed to customers whose concerns disappear from the reported count. The [source guide](../../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) preserves the distinction between the book's argument and these marketing applications.
+
 ## 2.34 Worked Example: Retention and Pending Cancellation
 
 Suppose six synthetic accounts are subscribed at the start of January 2027. Four submit explicit cancellation requests during January. One request is completed before 00:00 UTC on February 1, while three remain pending at that cutoff. The other two accounts submit no request. No new subscription or other closure occurs. This constructed history holds events fixed and changes the fields made available for analysis.

@@ -52,3 +52,7 @@ The [replication and deliberation activity](Tobacco_Advertising/README.md) conne
 ## Exact Effects and Individual Harm
 
 [Counterfactual harm](Evidence_Standards/COUNTERFACTUAL_HARM.md) is optional, ungraded 25-minute practice for M6 §6.58 and M9 §9.91. Students compare exact intervention laws, examine monotonicity, and defend a rule for service-policy decisions. It can replace a scheduled discussion when selected by the instructor; it adds no course meeting or assessment requirement.
+
+## Metrics and Consumer Protection
+
+[Metrics, Missed Harm, and the Use of Rigor](Evidence_Standards/METRICS_AND_MISSED_HARM.md) is optional ungraded practice connecting Sessions 2, 6, and 14. It includes a reproducible comparison, staged LLM instructions, a strong defense of pooling, and a decision memo about the reasons owed to affected customers.

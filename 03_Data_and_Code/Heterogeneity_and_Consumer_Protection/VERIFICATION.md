@@ -31,3 +31,7 @@ The [method crosswalk](METHOD_CROSSWALK.md) traces the hierarchical loop to `run
 ## Course Integration
 
 The complete notes, standalone Marketing Dialectics chapter, and Sessions 6 and 14 were rebuilt. Forty-five changed or adjacent PDF pages were rendered and visually inspected. Each page of the two revised decks matches its counterpart in the combined deck. The three new TikZ figures retain editable source; all 202 coordinates in the precision and detection plots match their saved result table. All 133 Python source blocks in the course notes match the corresponding scripts and pass syntax checks.
+
+## Interpretation Extension, December 16, 2026
+
+The unchanged `harm_elasticity.py` calculation was rerun for the [metrics lesson](../../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md). Quadrature, conditional moments, group risks, finite differences, and matched-calibration checks passed. Its saved outputs remained byte-for-byte unchanged. The lesson reports the actual false-flag reduction alongside reduced detection and retains equal detection after matched calibration. The dollar quantity measures exposure among missed cases; realized prevention additionally requires an effective response. The published upstream sampler and the empirical reanalysis were not rerun for this prose extension.

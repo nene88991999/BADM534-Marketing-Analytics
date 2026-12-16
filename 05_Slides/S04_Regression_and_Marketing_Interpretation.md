@@ -20,6 +20,7 @@ Session 04. M3. 170 minutes.
 - [Digital Usage and Customer Access](../03_Data_and_Code/Digital_Usage/README.md)
 - [Human and Synthetic Evidence for Product Design](../03_Data_and_Code/Auxiliary_Data/README.md)
 - [Human Calibration and Bias Restrictions](../01_Resources/31_Auxiliary_Data_and_Bias_Geometry/CALIBRATION_AND_ASSUMPTIONS.md)
+- [Metrics, Statistical Rigor, and Consumer Harm](../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md)
 
 [Midpoint activity: Which Variables Belong in the Comparison?](activities/S04.md)
 
@@ -513,7 +514,7 @@ Source: M9 §§9.25–9.26. ../06_Lecture_Notes/modules/M09_Marketing_Dialectics
 - Pricing: adjustment or pooling can weaken detection of a harmed group.
 - Assess specified harms before using nonrejection to reassure consumers.
 
-The common issue is whether the procedure could reliably detect a consequential burden. Inverse power expresses that question in economic units (Andrews, 1989). A pricing investigation must justify controls: redundant controls can reduce residual pricing variation, post-treatment controls can remove part of the total effect, and hierarchical pooling can shrink a subgroup signal. These are distinct mechanisms. The synthetic pooling example applies the conditional update documented in bayesm (Rossi, 2025) with a fixed posterior-credibility rule; actual false-flag rates differ. It is not a replication finding of consumer harm. Necessary confounders retain their role. If valid adjustment leaves the comparison weak, uncertainty remains a reason for proportionate inquiry, not a finding that consumers are unharmed. Residents and customers can reasonably challenge reassurance whose evidential premise fails (Scanlon, 1998, chapter 5). M6 §§6.34, 6.46.4 and M9 §9.83.
+The common issue is whether the procedure could reliably detect a consequential burden. Inverse power expresses that question in economic units (Andrews, 1989). A pricing investigation must justify controls: redundant controls can reduce residual pricing variation, post-treatment controls can remove part of the total effect, and hierarchical pooling can shrink a subgroup signal. These are distinct mechanisms. The synthetic pooling example applies the conditional update documented in bayesm (Rossi, 2025) with a fixed posterior-credibility rule; actual false-flag rates differ. It is not a replication finding of consumer harm. Necessary confounders retain their role. If valid adjustment leaves the comparison weak, uncertainty remains a reason for proportionate inquiry, not a finding that consumers are unharmed. Residents and customers can reasonably challenge reassurance whose evidential premise fails (Scanlon, 1998, chapter 5). M6 §§6.34, 6.46.4 and M9 §9.83. Calling fewer flags evidence of less harm can give a seller an unsupported defense. The institutional analogy is juking the stats (Muller, 2018); intentional gaming requires additional evidence. In the synthetic pooling case, matching actual false flags restores equal detection. M6 §6.46.7.
 
 Source: M6 §§6.34, 6.46.4; M9 §9.83. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md ; ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md
 

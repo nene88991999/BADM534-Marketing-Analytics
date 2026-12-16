@@ -3,7 +3,7 @@
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-12-15",
+  "updated_on": "2026-12-16",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -677,12 +677,14 @@
     "01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md",
     "07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md",
     "01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md",
-    "03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md"
+    "03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md",
+    "01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md",
+    "07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-12-15",
+    "updated_on": "2026-12-16",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -726,12 +728,12 @@
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "pricing-interviews-investor-calls-and-artifactual-data",
+    "revision": "metrics-rigor-and-consumer-harm",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
-    "figures_count": 209,
-    "pages": 895,
+    "figures_count": 210,
+    "pages": 898,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -897,7 +899,7 @@
   "teaching_plan": "02_Syllabus/TEACHING_PLAN.md",
   "lectures": {
     "status": "available",
-    "updated_on": "2026-12-07",
+    "updated_on": "2026-12-16",
     "index": "05_Slides/README.md",
     "combined_pdf": "05_Slides/Marketing_Analytics_Lectures.pdf",
     "session_plan": "05_Slides/SESSION_PLAN.md",
@@ -945,7 +947,7 @@
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "pricing-rules-and-public-justification",
+    "revision": "metrics-rigor-and-consumer-harm",
     "context_subtitles": 73,
     "artwork_review": "05_Slides/assets/aesthetic_review.json",
     "artwork_reviewed_on": "2026-12-03"
@@ -1093,13 +1095,13 @@
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 301,
-    "figures_count": 47,
-    "updated_on": "2026-12-07",
+    "pages": 303,
+    "figures_count": 48,
+    "updated_on": "2026-12-16",
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
-    "revision": "personalized-pricing-public-reassurance"
+    "revision": "metrics-rigor-and-consumer-harm"
   },
   "ai_experimentation_pricing": {
     "resources": "01_Resources/16_AI_Experimentation_and_Pricing/README.md",
@@ -1608,7 +1610,7 @@
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "pricing-interviews-investor-calls-and-artifactual-data",
+  "revision": "metrics-rigor-and-consumer-harm",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2249,17 +2251,19 @@
     "worked_example_tikz_figures": 1
   },
   "heterogeneity_and_consumer_protection": {
-    "updated_on": "2026-11-27",
+    "updated_on": "2026-12-16",
     "data_and_code": "03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md",
     "method_crosswalk": "03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md",
     "verification": "03_Data_and_Code/Heterogeneity_and_Consumer_Protection/VERIFICATION.md",
     "sections": [
       "M4 §4.31",
       "M6 §6.46",
-      "M8 §8.34.1",
-      "M9 §§9.57.1–9.57.6"
+      "M8 §§8.34.1–8.34.2",
+      "M9 §§9.57.1–9.57.7"
     ],
     "sessions": [
+      2,
+      4,
       6,
       14
     ],
@@ -2267,13 +2271,14 @@
     "released_accounts": 88,
     "original_programs": 2,
     "new_tikz_figures": 3,
-    "scope": "Released-data reanalysis and exact conditional method correspondence; synthetic missed-harm comparison and precision elasticity. No empirical consumer injury or general enforcement direction from heterogeneity adjustment."
+    "scope": "Released-data reanalysis and exact conditional method correspondence; synthetic missed-harm comparison and precision elasticity. No empirical consumer injury or general enforcement direction from heterogeneity adjustment.",
+    "metrics_guide": "01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md"
   },
   "statistical_virtues_and_ontology": {
-    "updated_on": "2026-11-27",
+    "updated_on": "2026-12-16",
     "guide": "01_Resources/48_Statistical_Virtues_and_Ontology/README.md",
     "catalog": "01_Resources/48_Statistical_Virtues_and_Ontology/catalog.json",
-    "source_records": 16,
+    "source_records": 18,
     "new_local_source_copies": 5,
     "sections": [
       "M1 §1.24",
@@ -2286,7 +2291,9 @@
     ],
     "practice": "07_Labs/Philosophical_Arguments/README.md",
     "figure": "06_Lecture_Notes/figures/M09_statistical_virtues_and_ontology.tex",
-    "scope": "Criticism of consequential substitutions between a representation and a broader claim; separate statistical, ontological, epistemic, and normative premises. Includes a serious empiricist reply."
+    "scope": "Criticism of consequential substitutions between a representation and a broader claim; separate statistical, ontological, epistemic, and normative premises. Includes a serious empiricist reply.",
+    "metrics_guide": "01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md",
+    "metrics_practice": "07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md"
   },
   "online_engagement_and_agency": {
     "updated_on": "2026-11-27",
@@ -2860,5 +2867,30 @@
     "status": "available as optional ungraded extension of the existing conference-call exercise",
     "graded": false,
     "scope": "Targeted source review; anonymous interviews cannot be linked to public issuers, and the fixed call corpus begins after the qualitative interviews. No audience effect, pricing effect, or deceptive intent is estimated."
+  },
+  "metrics_and_consumer_harm": {
+    "updated_on": "2026-12-16",
+    "guide": "01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md",
+    "source_catalog": "01_Resources/48_Statistical_Virtues_and_Ontology/catalog.json",
+    "source_ids": [
+      "V17",
+      "V18"
+    ],
+    "practice": "07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md",
+    "figure": "06_Lecture_Notes/figures/M09_metrics_and_missed_harm.tex",
+    "sections": [
+      "M2 §2.33.5",
+      "M4 §4.31.5",
+      "M6 §6.46.7",
+      "M8 §8.34.2",
+      "M9 §9.57.7"
+    ],
+    "sessions": [
+      2,
+      4,
+      6,
+      14
+    ],
+    "scope": "Measurement incentives and the institutional interpretation of a synthetic conditional pooling comparison. Actual false flags differ; matching them restores equal detection. No empirical price-gouging or deliberate-manipulation finding."
   }
 }

@@ -10,7 +10,7 @@ Begin with V01 on abstraction, V02 on ontology and knowledge, V04 on records and
 
 ## Catalog and Access
 
-The 16 records in [catalog.json](catalog.json) use IDs V01–V16 local to this folder and overlap with earlier course collections. Their counts are not unique additions to the full library. Each record states the inspected passage and the application. Five newly retrieved source copies remain in the ignored `readings/` directory in Dropbox. Public teaching files contain original analysis, citations, and links. The published V10 article carries CC BY-NC-ND 4.0; the saved copy is an author preprint and is kept local. The Gutenberg endpoint for V01 and the journal PDF endpoint for V10 were unavailable during retrieval.
+The 18 records in [catalog.json](catalog.json) use IDs V01–V18 local to this folder and overlap with earlier course collections. Their counts are not unique additions to the full library. Each record states the inspected passage and the application. Five newly retrieved source copies remain in the ignored `readings/` directory in Dropbox. Public teaching files contain original analysis, citations, and links. The published V10 article carries CC BY-NC-ND 4.0; the saved copy is an author preprint and is kept local. The Gutenberg endpoint for V01 and the journal PDF endpoint for V10 were unavailable during retrieval.
 
 [Source and course verification](VERIFICATION.md) records the checks on the catalog, generated documents, code listings, and lesson.
 
@@ -179,3 +179,9 @@ The 16 records in [catalog.json](catalog.json) use IDs V01–V16 local to this f
 ## Abstraction and Conceptual Specificity
 
 [The related reading collection](../58_Abstraction_Institutions_and_Explanation/README.md) examines whether a statistical representation preserves the concept and mechanism relevant to a decision. Its electricity and pricing comparison asks which observations could challenge an interpretation and which additional detail would clarify it. An empiricist reply is included in the [annotations](../58_Abstraction_Institutions_and_Explanation/READINGS.md).
+
+## Metrics and the Institutional Use of Rigor
+
+[Metrics, Statistical Rigor, and Consumer Harm](METRICS_AND_CONSUMER_HARM.md) connects the supplied recurring-flaws chapter to the existing hierarchical example. Its table separates estimation accuracy, harmed-group detection, actual false flags, and missed-case exposure. The [student LLM workflow](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) requires the matched-calibration reply and a justified reporting rule.
+
+V17 records *The Tyranny of Metrics* (Muller, 2018): supplied chapter 2, pp. 23–25, and selected public introduction passages. V18 records the hosted creator-interview transcript about *The Wire* (Simon and Moyers, n.d.). These two records add no locally redistributed source copies. The book's complete text and new preface were not reviewed.

@@ -19,6 +19,8 @@ Session 06. M4. 170 minutes.
 - [Heterogeneity and Consumer Protection](../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/README.md)
 - [Subscription Fees and the Next Purchase](../03_Data_and_Code/Sunk_Cost_Salience/README.md)
 - [Clustering Optimization and Customer Segments](../03_Data_and_Code/Clustering_Optimization/README.md)
+- [Metrics, Statistical Rigor, and Consumer Harm](../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md)
+- [Optional Metrics and Missed-Harm Exercise](../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md)
 
 [Midpoint activity: A Reminder About a Fee Already Paid](activities/S06.md)
 
@@ -469,19 +471,20 @@ This is the normal coefficient update in the hierarchical regression documented 
 
 Source: M4 §4.31.4. ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md
 
-## Slide 38: Pooling Connects Individual Estimates
+## Slide 38: Better Average Accuracy, Fewer Detected Harms
 
-Hierarchical demand estimation: individual price responses borrow information from a population model (Rossi et al., 2005).
+| Synthetic Quantity | Unpooled | Pooled |
+| --- | --- | --- |
+| Average MSE | 1.000 | 0.286 |
+| Harmed-group MSE | 1.000 | 2.122 |
+| Detection among harmed | 63.88% | 14.07% |
+| False flags among unharmed | 5.00% | 0.1045% |
 
-Limited individual data give the population distribution greater influence.
+Same exposure; nominal posterior rule. Matched false flags restore equal detection.
 
-**Figure description:** The population distribution and individual history both enter an individual response estimate, which informs a targeted action.
+The synthetic population has equally sized groups: 90% unharmed and 10% with effect two. One effect unit is $10 per consumer per month. Signals have normal error SD one. The working normal prior is centered at zero and misspecified for this population. The pooled weight is 2/7 with fixed hyperparameters; the flag requires a one-sided 95% posterior lower bound above zero. The conditional update corresponds to bayesm documentation (Rossi, 2025), as shown in the previous slide. Actual false flags differ. At matched actual 5% false flags, both rules detect 63.88%: positive rescaling preserves information. Treating fewer flags as proof of safer pricing would be an unsupported institutional use. Muller (2018, pp. 23–25) motivates the metric critique; no empirical retailer harm or intentional manipulation is established.
 
-[Editable TikZ](figures/S06_pooling.tex)
-
-Hierarchical demand methods borrow information through a population model (Rossi et al., 2005). Pooling can reduce sampling error while shrinking unusual individual responses. Consumer-harm detection depends on the relevant subgroup, loss, and decision threshold, so report those outcomes separately from average fit.
-
-Source: Marketing Analytics Lecture Notes, corresponding module.
+Source: M4 §4.31.5; M6 §6.46.7. ../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md
 
 ## Slide 39: Making a Prepaid Fee Salient
 

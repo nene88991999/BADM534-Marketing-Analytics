@@ -1,6 +1,6 @@
 {
   "collection": "Marketing Analytics course resources",
-  "date": "2026-12-07",
+  "date": "2026-12-16",
   "resources": [
     {
       "id": "T01",
@@ -4221,6 +4221,31 @@
         "42_Qualitative_Evidence/price_setting_sources.json"
       ],
       "reviewed_on": "2026-12-15"
+    },
+    {
+      "id": "SV02",
+      "title": "Metrics, Statistical Rigor, and Consumer Harm",
+      "url": "https://assets.press.princeton.edu/chapters/i11218.pdf",
+      "modules": [
+        "M2",
+        "M4",
+        "M6",
+        "M8",
+        "M9"
+      ],
+      "local_files": [
+        "48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md",
+        "48_Statistical_Virtues_and_Ontology/catalog.json"
+      ],
+      "category": "48_Statistical_Virtues_and_Ontology",
+      "owner": "Original course analysis; sources attributed individually",
+      "priority": "Optional",
+      "kind": "Source guide and student LLM workflow",
+      "focus": "Metric incentives, classification, heterogeneity, detection, and Scanlonian justification.",
+      "teaching_use": "Sessions 2, 4, 6, and 14; optional reproducible assessment.",
+      "cautions": "Source scope: supplied chapter 2 pp. 23–25, selected public introduction passages, and hosted creator-interview transcript. The method application is synthetic; actual false flags differ under the nominal rule and matching them restores equal detection. No finding of deliberate manipulation or empirical price gouging.",
+      "rights": "Original analysis and links; supplied photographs and copyrighted pages excluded.",
+      "reviewed_on": "2026-12-16"
     }
   ],
   "scope": "Curated resource library covering the sample syllabus and AI-assisted coding. Sources are material for later lesson design, not validated assignments."

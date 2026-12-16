@@ -21,6 +21,12 @@ The source implementation supplies the pooling mechanism. The synthetic harmful 
 
 The mechanism matters when a low pooled mean, weak group-specific information, and a demanding posterior rule make a minority burden difficult to flag. More heterogeneous prior dispersion weakens the pooling; unrestricted claims that adding heterogeneity always suppresses harm are unsupported. The criticism instead identifies a particular operation in the method and the institutional use that makes its missed detections costly.
 
+## Calibration and Institutional Interpretation
+
+The nominal posterior rule changes the actual false-flag rate from 5% to approximately 0.1045%. Matching both rules to an actual 5% false-flag rate restores detection to 63.88%, because multiplication by the known positive weight preserves the signal. The comparison therefore establishes a consequence of the selected posterior rule, without establishing an inferior receiver-operating-characteristic curve or inherent information loss. The annual dollar quantity is expected exposure among missed cases. Calling its difference preventable loss additionally assumes effective protection for detected cases over the specified horizon.
+
+The [metrics guide](../../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) examines how fewer flags can become misleading reassurance. The connection to “juking the stats” concerns that institutional use. The documented update supplies no evidence that its author endorses such reassurance or deliberately manipulates results. The [student workflow](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) requires the calibration result and strongest defense of pooling alongside the critique.
+
 ## Sources
 
 - (Rossi, 2025), [hierarchical model documentation at the pinned version](https://github.com/cran/bayesm/blob/453ae30857cf09a0c537f4deab64ed193493c8c9/man/rhierLinearModel.Rd).

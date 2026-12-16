@@ -148,3 +148,7 @@ Read M9 §9.90.6 and use [Causal Methods and Intellectual Authority](../Philosop
 ## Exact Effects and Individual Harm
 
 The [25-minute counterfactual exercise](COUNTERFACTUAL_HARM.md) compares two models with identical full hard-intervention distributions and different shares harmed. It separates sampling uncertainty from unresolved joint outcomes, assesses an additional monotonicity assumption, and asks for a policy justified to affected customers. The exercise is optional and ungraded.
+
+## Metrics and Missed Harm
+
+Use [Metrics, Missed Harm, and the Use of Rigor](METRICS_AND_MISSED_HARM.md) for a 25–35-minute optional exercise. Reproduce the existing pooling calculation, distinguish lower average MSE from safer pricing, require the strongest defense of conservative detection, and design a reporting rule that preserves unresolved cases. Staged LLM prompts include source verification, calibration, and a conference-call extension.

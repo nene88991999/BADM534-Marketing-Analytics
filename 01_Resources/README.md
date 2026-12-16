@@ -254,3 +254,7 @@ M9 §9.1.1 and Sessions 1–2 connect philosophy in and of consumer research to 
 ## Pricing Accounts Across Audiences
 
 The [pricing-interview guide](42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md) connects the NY Fed study, earnings-call research, and data as artifacts. Its [source register](42_Qualitative_Evidence/price_setting_sources.json) distinguishes acquired full texts, selected passages, abstracts, and access gaps. Downloaded reference copies are local only.
+
+## Metrics and Consumer Harm
+
+[The reading guide](48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) connects the recurring measurement failures in *The Tyranny of Metrics* (Muller, 2018, pp. 23–25) and “juking the stats” in *The Wire* to the institutional use of a hierarchical detection rule. It preserves the stronger defense of pooling, actual false flags, and matched calibration. Reading scope is limited to the supplied pages, selected publisher-introduction passages, and the hosted creator-interview transcript.

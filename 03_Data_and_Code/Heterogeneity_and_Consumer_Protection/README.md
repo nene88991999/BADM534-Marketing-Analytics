@@ -58,3 +58,7 @@ The [method crosswalk](METHOD_CROSSWALK.md) traces the hierarchical loop to `run
 ## Flexible Description and Explanatory Discrimination
 
 The [reading comparison](../../01_Resources/58_Abstraction_Institutions_and_Explanation/CASE_COMPARISON.md#flexible-description-and-explanatory-discrimination) connects the unchanged likelihood across imposed mechanisms to the distinction between added detail and explanatory clarity (Healy, 2017, pp. 122–123). A documented mixture-of-normals choice model supplies a related methodological reference (Rossi, 2025). This example’s coefficient-mixture calculation isolates interpretive ambiguity; additional components leave the constructed taste–restriction decomposition unresolved. The institutional task is to obtain evidence that distinguishes those mechanisms before drawing a conclusion about consumer harm.
+
+## Metrics and the Interpretation of Fewer Flags
+
+The [source guide](../../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) connects measurement incentives and “juking the stats” to the use of this example. The [optional student LLM workflow](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) retains the matched-calibration result, tests a misleading reassurance claim, and compares individual objections to the proposed decision rule.

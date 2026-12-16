@@ -40,6 +40,8 @@ Session 14. M8, M9. 170 minutes.
 - [Student LLM Audit Instructions](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md)
 - [Audit Report Template](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_TEMPLATE.md)
 - [Personalized pricing and public reassurance](../01_Resources/50_Chicago_Price_Theory_and_Moral_Justification/PERSONALIZED_PRICING_REASSURANCE.md)
+- [Metrics, Statistical Rigor, and Consumer Harm](../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md)
+- [Optional Metrics and Missed-Harm Exercise](../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md)
 
 [Midpoint activity: The Scanlonian Audit](activities/S14.md)
 
@@ -268,15 +270,19 @@ Reasonable rejection is a judgment about reasons under principles of general reg
 
 Source: M9 §§9.30–9.32; selected readings on reasons and stakeholder obligations. ../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md
 
-## Slide 19: Stakeholders Beyond the Firm
+## Slide 19: Juking the Stats Through the Use of Rigor
 
-- Identify people affected even when they are absent from the dataset.
-- Separate managerial attention from the justification of a duty.
-- State each person's interest, supported exposure, and reason for objection.
+Consumer protection: did harm decline, or did the rule flag fewer harmed groups?
 
-Descriptive, instrumental, and normative uses of stakeholder theory require different arguments (Donaldson and Preston, 1995). Managerial salience depends on power, legitimacy, and urgency (Mitchell et al., 1997). Fair cooperation can generate obligations (Phillips, 1997), while general duties still matter for involuntarily affected people. A resident’s moral standing does not depend on the cost they can impose on the firm. Identify the actual relationship and defend the proposed obligation.
+A lower flag count can conceal unresolved exposure when presented as reassurance.
 
-Source: M9 §§9.30–9.32; selected readings on reasons and stakeholder obligations. ../01_Resources/15_Marketing_Dialectics/07_Stakeholders_and_Reasons/README.md
+**Figure description:** Fixed synthetic exposure feeds a pooled estimate and posterior decision rule. Detection and actual false flags both fall. Matching actual false flags restores equal detection. A separate institutional decision must preserve unresolved cases and justify its response.
+
+[Editable TikZ](../06_Lecture_Notes/figures/M09_metrics_and_missed_harm.tex)
+
+The book opens with The Wire and juking the stats (Muller, 2018, introduction, pp. 1–2). Chapter 2, pp. 23–25 distinguishes metric substitution, selection, reclassification, and cheating. In the course construction, the conditional update documented in bayesm (Rossi, 2025) with fixed hyperparameters improves average MSE but reduces detection under the nominal posterior rule. False flags also fall. Matching actual false flags restores detection, so this construction supplies no intrinsic information-loss result. Criticize the institutional inference from fewer flags to safer conduct. Intentional manipulation and actual price gouging require further evidence. Descriptive, instrumental, and normative uses of stakeholder theory require different arguments (Donaldson and Preston, 1995). Managerial salience depends on power, legitimacy, and urgency (Mitchell et al., 1997). Fair cooperation can generate obligations (Phillips, 1997), while general duties still matter for involuntarily affected people. A resident’s moral standing does not depend on the cost they can impose on the firm. Identify the actual relationship and defend the proposed obligation.
+
+Source: M9 §9.57.7. ../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md
 
 ## Slide 20: Lower Profit After Workers and Vendors Are Paid
 

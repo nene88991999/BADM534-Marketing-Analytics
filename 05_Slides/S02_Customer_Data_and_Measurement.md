@@ -24,6 +24,7 @@ Session 02. M2, M9. 170 minutes.
 - [Final Project: Dialectical Investigations](../04_Assignments/Final_Project/README.md)
 - [Methodological Form and Documentary Evidence](../01_Resources/55_Identification_and_Consumer_Protection/METHODOLOGICAL_FORM_AND_EVIDENCE.md)
 - [Mohist Reasoning and Marketing Decisions](../01_Resources/59_Mohist_Dialectics/MARKETING_DIALECTICS.md)
+- [Metrics, Statistical Rigor, and Consumer Harm](../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md)
 
 [Midpoint activity: Cancellation, Evidence, and Reasons](activities/S02.md)
 
@@ -431,21 +432,21 @@ Source: M2 §§2.33–2.34. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Vi
 | Pending requests | 3 | 4 submitted requests |
 | Pending among retained | 3 | 5 retained accounts |
 
-Same events and cutoff; each denominator answers a different question.
+Accurate retention can conceal unresolved requests when used as a success metric.
 
-All six synthetic accounts are initially subscribed. Four submit requests; one completes before February 1, 2027 at 00:00 UTC; three remain pending. No other opening or closure occurs. Retention is 83.33%, pending among requests is 75%, and pending among retained is 60%. Administrative retention is compatible with unresolved requests. This does not identify the cause of delay or the causal effect of an interface. Compare the V1 and V2 files and explain why accurate status prediction cannot establish voluntary loyalty.
+All six synthetic accounts are initially subscribed. Four submit requests; one completes before February 1, 2027 at 00:00 UTC; three remain pending. No other opening or closure occurs. Retention is 83.33%, pending among requests is 75%, and pending among retained is 60%. Administrative retention is compatible with unresolved requests. This does not identify the cause of delay or the causal effect of an interface. Compare the V1 and V2 files and explain why accurate status prediction cannot establish voluntary loyalty. A closure or retention target can displace the customer outcome it is supposed to represent (Muller, 2018, pp. 23–25). Preserve the original requests and unresolved status. The same logic applies when a missing statistical flag is recoded as an unharmed customer; M2 §2.33.5.
 
 Source: M2 §§2.33–2.34. ../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md
 
-## Slide 36: A Definition of Harm Selects Evidence
+## Slide 36: What Does the Success Metric Leave Out?
 
-- Name the interest: expenditure, access, dependence, or authority.
-- Define the record and population that represent that interest.
-- Explain what the proposed decision requires beyond the recorded variable.
+- Name the customer interest and the population represented.
+- Preserve unresolved complaints and the rule used to classify them.
+- Check whether fewer flags reflect better outcomes or a changed threshold.
 
-If only average revenue per kWh qualifies as evidence of electricity harm, concerns about bills, consumption sacrifice, and future charges can lose standing before estimation. A missing record leaves an empirical gap; it does not remove the underlying interest. Bills and latent tastes remain empirical objects, distinct from the Kantian question of free moral agency. M2 §2.32 connects measurement choices to M9 §9.56.
+If only average revenue per kWh qualifies as evidence of electricity harm, concerns about bills, consumption sacrifice, and future charges can lose standing before estimation. A missing record leaves an empirical gap; it does not remove the underlying interest. Bills and latent tastes remain empirical objects, distinct from the Kantian question of free moral agency. M2 §2.32 connects measurement choices to M9 §9.56. The Wire illustrates institutional pressure to improve recorded performance. Its use here motivates an assessment of metric substitution; it supplies no finding of deceptive intent. Muller (2018, pp. 23–25) distinguishes easy measurement, standardization, selection, omission, and cheating. M2 §2.33.5 and M9 §9.57.7.
 
-Source: ../01_Resources/47_Evidence_Standards_and_Error_Costs/README.md
+Source: M2 §2.33.5; Muller (2018), pp. 23–25. ../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md
 
 ## Slide 37: A Reproducible Result Can Have Unreliable Inputs
 

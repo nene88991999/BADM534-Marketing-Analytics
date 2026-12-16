@@ -145,3 +145,7 @@ Sessions 5, 9, and 14 connect price sensitivity, experimental precision, and the
 ## Pricing Accounts Across Audiences
 
 Sessions 2, 7, and 14 connect the existing conference-call example with Federal Reserve pricing interviews and the ontology of data artifacts. The [student extension](../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) contains source locations, coding fields, competing predictions, and LLM instructions. The source JSON maintains the slide counts and activity timing.
+
+## Metrics and Missed Harm
+
+Sessions 2, 4, 6, and 14 connect performance targets, the conditional hierarchical update, and unsupported reassurance. The [source guide](../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) and [optional LLM exercise](../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) preserve actual false flags and matched calibration. Session 14 uses an editable TikZ diagram. The midpoint activities, 45-slide counts, and 170-minute schedules are unchanged.
