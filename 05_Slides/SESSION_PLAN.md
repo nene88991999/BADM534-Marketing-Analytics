@@ -130,7 +130,7 @@ Within the existing continuation discussion, compare the information supplied by
 
 ### Session 14: Generative AI, Consumer Choice, and Regulation
 
-Apply the dialectical foundations from Sessions 1–2 to public reassurance, pricing, research access, and regulation. Reconstruct difficult factual and normative premises, compare individual burdens, and assess reasonable rejection.
+Apply the dialectical foundations from Sessions 1–2 to public reassurance, pricing, research access, and regulation. Reconstruct difficult factual and normative premises, compare individual burdens, and assess reasonable rejection. The existing rigor discussion also examines the authority assigned to model constructs and the premises needed for a claim about customers (M9 §9.57.9).
 
 [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md) | [M8. Current Topics and Integrated Marketing Decisions](../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md)
 

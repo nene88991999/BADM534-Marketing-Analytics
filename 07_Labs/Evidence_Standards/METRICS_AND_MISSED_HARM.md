@@ -90,3 +90,17 @@ Prepare a short decision memo choosing to retain, simplify, change the use of, o
 5. A review trigger and the evidence that would change the decision. Explain what publication alone leaves unresolved.
 
 Verify every source locator and challenge at least one suggestion from each LLM. State whether it changed your judgment and why. Treat the model's output as a proposal requiring assessment. The earlier fixed-signal pooling calculation concerns how a reporting rule treats given evidence; a new bonus policy could also change which evidence is produced. A causal claim about that response needs a suitable design and data. This extension supplies neither a field result nor a new graded requirement.
+
+## Model Constructs and Institutional Authority
+
+For an optional ten-minute extension, use the [source discussion](../../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md#juking-the-rigor-model-constructs-and-institutional-authority) and M9 §9.57.9. Consider this hypothetical statement: “Our preferences are modeling approximations. The model predicts higher average consumer surplus, so complaints about personalized pricing require no further investigation.” No empirical estimates or customer records accompany it.
+
+If the book pages are inaccessible, identify the course guide as the source of the paraphrase and mark primary-page verification as pending. Check the linked public author-summary extract for the narrower claims it supports. Preserve these access limits in the LLM's response and your memo.
+
+Give your LLM this prompt:
+
+> Separate the statement's model definition, conditional result, empirical interpretation, and institutional decision. Identify the premise needed for each transition and whether it is supplied. Explain what the abstraction disclaimer limits and what authority the conclusion nevertheless assigns to the model. Distinguish the philosophical position examined on Azzouni's pp. 56–57 from his broader project and from this course application. Do not infer that model constructs or causal effects are fictitious merely because their representation is selective. Give the strongest defense of using the model, including its possible empirical validation and the costs of mistaken intervention. Identify what additional evidence or justification would change your assessment.
+
+Produce a four-row table, one row for each transition from estimated preferences to welfare, from modeled welfare to actual outcomes, from an average to individual burdens, and from outcomes to permission. State the relevant object, available support, missing premise, and consequence for the proposed decision. Then compare the evidential demands placed on the firm's claim and the customer's complaint. Explain any asymmetry through the available evidence, error costs, and feasible alternatives.
+
+Verify the LLM's source attributions and rewrite the hypothetical assurance with only the support actually supplied. Preserve the distinction between an unsupported conclusion and evidence of knowing misrepresentation. If you use the pooling example, include the actual false-flag change and the matched-calibration result. The philosophical analogy supplies no additional numerical finding.

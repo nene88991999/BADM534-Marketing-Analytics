@@ -728,12 +728,12 @@
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "measurement-purpose-participation-and-judgment",
+    "revision": "juking-the-rigor-model-constructs-and-authority",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 210,
-    "pages": 900,
+    "pages": 901,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -947,7 +947,7 @@
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "measurement-purpose-participation-and-judgment",
+    "revision": "juking-the-rigor-model-constructs-and-authority",
     "context_subtitles": 73,
     "artwork_review": "05_Slides/assets/aesthetic_review.json",
     "artwork_reviewed_on": "2026-12-03"
@@ -1095,13 +1095,13 @@
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 303,
+    "pages": 304,
     "figures_count": 48,
     "updated_on": "2026-12-16",
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
-    "revision": "measurement-purpose-participation-and-judgment"
+    "revision": "juking-the-rigor-model-constructs-and-authority"
   },
   "ai_experimentation_pricing": {
     "resources": "01_Resources/16_AI_Experimentation_and_Pricing/README.md",
@@ -1610,7 +1610,7 @@
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "measurement-purpose-participation-and-judgment",
+  "revision": "juking-the-rigor-model-constructs-and-authority",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2278,7 +2278,7 @@
     "updated_on": "2026-12-16",
     "guide": "01_Resources/48_Statistical_Virtues_and_Ontology/README.md",
     "catalog": "01_Resources/48_Statistical_Virtues_and_Ontology/catalog.json",
-    "source_records": 18,
+    "source_records": 19,
     "new_local_source_copies": 5,
     "sections": [
       "M1 §1.24",
@@ -2874,7 +2874,8 @@
     "source_catalog": "01_Resources/48_Statistical_Virtues_and_Ontology/catalog.json",
     "source_ids": [
       "V17",
-      "V18"
+      "V18",
+      "V19"
     ],
     "practice": "07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md",
     "figure": "06_Lecture_Notes/figures/M09_metrics_and_missed_harm.tex",
@@ -2885,7 +2886,7 @@
       "M6 §6.46.7",
       "M8 §§8.34.2–8.34.3",
       "M9 §9.1.2",
-      "M9 §§9.57.7–9.57.8"
+      "M9 §§9.57.7–9.57.9"
     ],
     "sessions": [
       1,
@@ -2896,8 +2897,9 @@
       14
     ],
     "scope": "Measurement incentives and the institutional interpretation of a synthetic conditional pooling comparison. Actual false flags differ; matching them restores equal detection. No empirical price-gouging or deliberate-manipulation finding.",
-    "additional_reading_scope": "Supplied consumer-choice excerpt with no visible page number; p. 47 on information technology; chapter 16 pp. 177–183, including checklist items 1–10 and conclusion. Secondary quotations preserved as such.",
+    "additional_reading_scope": "Supplied consumer-choice excerpt with no visible page number; p. 47 on information technology; chapter 16 pp. 177–183, including checklist items 1–10 and conclusion. Secondary quotations preserved as such. Azzouni (2010), supplied pp. 56–57, publisher introduction abstract, and public extract of author summary (2012).",
     "choice_extension": "Information provision, comprehension, feasible action, voluntary delegation, and the selective representation supplied by analytical tools.",
-    "measurement_use_extension": "Ten-item checklist on whether and how to measure; diagnostic and incentive uses, acquisition and opportunity costs, practitioner and customer participation, goal diversion, trade-offs, and limits of transparency. Optional 15–20-minute LLM exercise."
+    "measurement_use_extension": "Ten-item checklist on whether and how to measure; diagnostic and incentive uses, acquisition and opportunity costs, practitioner and customer participation, goal diversion, trade-offs, and limits of transparency. Optional 15–20-minute LLM exercise.",
+    "model_authority_extension": "Model definition, conditional result, empirical interpretation, and institutional decision. M6 §6.46.7, M9 §9.57.9, Session 14 slide 19, and optional ten-minute LLM exercise."
   }
 }

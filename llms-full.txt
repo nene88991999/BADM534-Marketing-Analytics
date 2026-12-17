@@ -737,12 +737,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "measurement-purpose-participation-and-judgment",
+    "revision": "juking-the-rigor-model-constructs-and-authority",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 210,
-    "pages": 900,
+    "pages": 901,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -956,7 +956,7 @@ Generated from course.json and the source files identified below. This file cont
     "case_artwork_count": 7,
     "artwork_captioned_slides": 37,
     "artwork_updated_on": "2026-11-30",
-    "revision": "measurement-purpose-participation-and-judgment",
+    "revision": "juking-the-rigor-model-constructs-and-authority",
     "context_subtitles": 73,
     "artwork_review": "05_Slides/assets/aesthetic_review.json",
     "artwork_reviewed_on": "2026-12-03"
@@ -1104,13 +1104,13 @@ Generated from course.json and the source files identified below. This file cont
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 303,
+    "pages": 304,
     "figures_count": 48,
     "updated_on": "2026-12-16",
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
-    "revision": "measurement-purpose-participation-and-judgment"
+    "revision": "juking-the-rigor-model-constructs-and-authority"
   },
   "ai_experimentation_pricing": {
     "resources": "01_Resources/16_AI_Experimentation_and_Pricing/README.md",
@@ -1619,7 +1619,7 @@ Generated from course.json and the source files identified below. This file cont
     "original_programs_executed": 2,
     "independent_course_tests_passed": 6
   },
-  "revision": "measurement-purpose-participation-and-judgment",
+  "revision": "juking-the-rigor-model-constructs-and-authority",
   "writing_guide": "WRITING_STYLE.md",
   "agent_workflow_evaluation": {
     "resources": "01_Resources/35_Agent_Workflow_Evaluation/README.md",
@@ -2287,7 +2287,7 @@ Generated from course.json and the source files identified below. This file cont
     "updated_on": "2026-12-16",
     "guide": "01_Resources/48_Statistical_Virtues_and_Ontology/README.md",
     "catalog": "01_Resources/48_Statistical_Virtues_and_Ontology/catalog.json",
-    "source_records": 18,
+    "source_records": 19,
     "new_local_source_copies": 5,
     "sections": [
       "M1 \u00a71.24",
@@ -2883,7 +2883,8 @@ Generated from course.json and the source files identified below. This file cont
     "source_catalog": "01_Resources/48_Statistical_Virtues_and_Ontology/catalog.json",
     "source_ids": [
       "V17",
-      "V18"
+      "V18",
+      "V19"
     ],
     "practice": "07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md",
     "figure": "06_Lecture_Notes/figures/M09_metrics_and_missed_harm.tex",
@@ -2894,7 +2895,7 @@ Generated from course.json and the source files identified below. This file cont
       "M6 \u00a76.46.7",
       "M8 \u00a7\u00a78.34.2\u20138.34.3",
       "M9 \u00a79.1.2",
-      "M9 \u00a7\u00a79.57.7\u20139.57.8"
+      "M9 \u00a7\u00a79.57.7\u20139.57.9"
     ],
     "sessions": [
       1,
@@ -2905,9 +2906,10 @@ Generated from course.json and the source files identified below. This file cont
       14
     ],
     "scope": "Measurement incentives and the institutional interpretation of a synthetic conditional pooling comparison. Actual false flags differ; matching them restores equal detection. No empirical price-gouging or deliberate-manipulation finding.",
-    "additional_reading_scope": "Supplied consumer-choice excerpt with no visible page number; p. 47 on information technology; chapter 16 pp. 177\u2013183, including checklist items 1\u201310 and conclusion. Secondary quotations preserved as such.",
+    "additional_reading_scope": "Supplied consumer-choice excerpt with no visible page number; p. 47 on information technology; chapter 16 pp. 177\u2013183, including checklist items 1\u201310 and conclusion. Secondary quotations preserved as such. Azzouni (2010), supplied pp. 56\u201357, publisher introduction abstract, and public extract of author summary (2012).",
     "choice_extension": "Information provision, comprehension, feasible action, voluntary delegation, and the selective representation supplied by analytical tools.",
-    "measurement_use_extension": "Ten-item checklist on whether and how to measure; diagnostic and incentive uses, acquisition and opportunity costs, practitioner and customer participation, goal diversion, trade-offs, and limits of transparency. Optional 15\u201320-minute LLM exercise."
+    "measurement_use_extension": "Ten-item checklist on whether and how to measure; diagnostic and incentive uses, acquisition and opportunity costs, practitioner and customer participation, goal diversion, trade-offs, and limits of transparency. Optional 15\u201320-minute LLM exercise.",
+    "model_authority_extension": "Model definition, conditional result, empirical interpretation, and institutional decision. M6 \u00a76.46.7, M9 \u00a79.57.9, Session 14 slide 19, and optional ten-minute LLM exercise."
   }
 }
 ```
@@ -3374,6 +3376,8 @@ M2 §2.33.5, M4 §4.31.5, M6 §6.46.7, M8 §8.34.2, and M9 §9.57.7 connect metr
 The consumer-choice extension adds M1 §1.24.1, M2 §2.33.6, and M9 §9.1.2, with coverage in Sessions 1, 2, and 14. Students assess usable information, authority to delegate, and the limits of numerical representations before treating disclosure or model complexity as a justification for a practice.
 
 M2 §2.33.7, M8 §8.34.3, and M9 §9.57.8 apply the closing ten-item checklist to measurement purpose, incentives, costs, participation, and correction. Sessions 2, 13, and 14 integrate these comparisons within existing discussion. The [measurement-use extension](07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md#choosing-whether-and-how-to-measure) asks students to defend retaining, revising, or discontinuing a measure and answer the strongest objection.
+
+M6 §6.46.7 and M9 §9.57.9 examine “juking the rigor” through model constructs, empirical interpretation, and institutional authority. Session 14 slide 19 and the [optional ten-minute extension](07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md#model-constructs-and-institutional-authority) require the missing premises and the strongest methodological defense.
 
 ---
 
@@ -4035,6 +4039,8 @@ The [metrics guide](../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_
 M1 §1.24.1, M2 §2.33.6, and M9 §9.1.2 extend the metrics lesson to selective representation, usable information, and the conditions for exercising agency. The [optional extension](../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md#information-and-the-models-boundaries) compares a disclosure dashboard with the evidence needed to establish informed endorsement.
 
 M2 §2.33.7, M8 §8.34.3, and M9 §9.57.8 apply the closing measurement checklist to behavioral responses, collection and opportunity costs, practitioner and customer participation, and the authority to correct a record. The [measurement-use exercise](../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md#choosing-whether-and-how-to-measure) compares feasible alternatives and requires a reasoned decision about continuing the measure.
+
+M6 §6.46.7 and M9 §9.57.9 connect the [juking-the-rigor argument](../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md#juking-the-rigor-model-constructs-and-institutional-authority) to the premises linking a model’s constructs to empirical claims and decisions about customers. The numerical example and its matched-calibration result are unchanged.
 
 ---
 
@@ -4932,6 +4938,8 @@ The consumer-choice and information-technology passages extend this lesson in Se
 
 The closing measurement checklist (Muller, 2018, pp. 177–183) informs Session 2 slide 43, Session 13 slide 44, and Session 14 presenter notes for slides 19 and 44. Students compare diagnostic and incentive uses, collection costs, participant knowledge, feasible alternatives, and the route from disclosure to remedy. The complete ten-item application is optional practice; existing timing and midpoint activities are preserved.
 
+Session 14 slide 19, “Juking the Rigor,” connects the existing numerical diagram to the gap between a model’s declared scope and the authority assigned to it. Presenter notes distinguish the philosophical passage (Azzouni, 2010, pp. 56–57) from the original course application and preserve the matched-calibration defense.
+
 ---
 
 ## Source: 05_Slides/AGENTS.md
@@ -5671,6 +5679,8 @@ The supplied consumer-choice excerpt and p. 47 extend this source review to M1 �
 
 Supplied chapter 16, pp. 177–183 supplies checklist items 1–10 and the concluding discussion. The original course adaptation appears in M2 §2.33.7, M8 §8.34.3, M9 §9.57.8, Sessions 2, 13, and 14, and an optional LLM exercise. It preserves the costs of foregoing measurement, beneficial incentive responses, and the possibility that a useful measure justifies its predictable drawbacks. The fixed-signal pooling calculation remains distinct from behavioral responses to measurement. Source photographs remain outside the public repository.
 
+Supplied pp. 56–57 of *Talking About Nothing* (Azzouni, 2010), the publisher introduction abstract, and the public author-summary extract (2012) support the model-authority comparison in M6 §6.46.7 and M9 §9.57.9. The excerpt characterizes a competing philosophical position. Its application to “juking the rigor” is original course analysis. Catalog record V19 documents the inspected scope; the full book and full symposium summary were not reviewed.
+
 ---
 
 ## Source: 03_Data_and_Code/mHealth/recurring_examples/results/VISUALIZATION.md
@@ -6146,7 +6156,7 @@ Within the existing continuation discussion, compare the information supplied by
 
 ### Session 14: Generative AI, Consumer Choice, and Regulation
 
-Apply the dialectical foundations from Sessions 1–2 to public reassurance, pricing, research access, and regulation. Reconstruct difficult factual and normative premises, compare individual burdens, and assess reasonable rejection.
+Apply the dialectical foundations from Sessions 1–2 to public reassurance, pricing, research access, and regulation. Reconstruct difficult factual and normative premises, compare individual burdens, and assess reasonable rejection. The existing rigor discussion also examines the authority assigned to model constructs and the premises needed for a claim about customers (M9 §9.57.9).
 
 [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md) | [M8. Current Topics and Integrated Marketing Decisions](../06_Lecture_Notes/modules/M08_Current_Topics_and_Integrated_Decisions.md)
 
@@ -9959,6 +9969,16 @@ The strongest criticism concerns a rule that lets an organization count an unres
 Participation gives people an opportunity to supply knowledge and contest a classification. Practitioner involvement can improve the standard, while affected customers may reveal interests absent from the professional definition (pp. 180–181). Participation is valuable when it changes access to evidence, criticism, or correction. Agreement alone does not establish that a rule is justifiable, and self-protective professional discretion also requires scrutiny. The authority to revise the measure should be accompanied by reasons for its continued use.
 
 The closing discussion treats foreseeable gaming as a cost to weigh alongside a measure's benefits (pp. 182–183). It also separates visibility from a solution. Publishing unresolved complaints can support accountability, but a remedy requires someone with authority, resources, and a duty to respond. Specify who investigates, how records can be corrected, and when the rule will be reconsidered. Metrics inform this judgment; the organization remains responsible for the consequences attached to them.
+
+### 9.57.9 Juking the Rigor: Model Constructs and Authority
+
+\noindent A firm may describe estimated preferences as approximations while allowing the resulting welfare calculation to determine whether a customer's complaint deserves attention. The disclaimer limits the model's asserted scope; the decision gives it authority over the person's interests. Rigor can be juked when precision within a model substitutes for defending that authority. The missing premise concerns why the represented object is adequate to the consequential claim.
+
+The philosophical analogy examines the work that objects continue to perform despite a disclaimer about their existence. The supplied passage characterizes Meinongian views that assign properties and truth-determining roles to objects described as nonexistent (Azzouni, 2010, pp. 56–57). The passage presents a competing position under examination. Its application to a pricing defense asks what a model's constructs are allowed to settle. Assess the representation, its empirical support, and the further principle connecting the result to an action. A model's usefulness can justify some uses while leaving a broader claim unsupported.
+
+Suppose a seller moves from estimated preferences to modeled surplus, then from a favorable average to reassurance about personalized pricing. Each transition requires support: the interpretation of behavior as welfare, the distribution of individual burdens, and reasons for imposing those burdens under feasible alternatives. Exact computation leaves these questions open. Calling a construct an abstraction also leaves its empirical adequacy open; it does not establish that the customer interest represented is fictitious. The artifact's existence and the truth of its claims remain distinct questions (§9.60).
+
+An unequal evidential burden can arise if modeled benefits receive immediate institutional standing while complaints require causal evidence that affected customers cannot obtain. Compare the reasons for that arrangement with feasible investigation, provisional protection, and correction. Dependable evidence can protect people from false accusations and costly restrictions. The justification must also address the person whose serious concern would otherwise disappear. In the synthetic pooling example, lower actual false flags and equal detection after matched calibration remain part of that comparison. Criticism of an unsupported assurance preserves those methodological results and requires separate evidence for any allegation of intentional manipulation.
 
 ## 9.58 A Reasonable Principle for Acting Under Uncertainty
 
@@ -21037,6 +21057,8 @@ The [information and model-boundaries extension](METRICS_AND_MISSED_HARM.md#info
 
 The [measurement-use extension](METRICS_AND_MISSED_HARM.md#choosing-whether-and-how-to-measure) adds optional 15–20-minute practice with the ten-item checklist from chapter 16. Compare diagnosis with bonus determination, assess costs and alternatives, and write a decision memo after a fresh LLM session challenges the recommendation. The exercise preserves practitioner and customer objections, useful measurement, and the need for a route from transparency to correction.
 
+The [model-constructs extension](METRICS_AND_MISSED_HARM.md#model-constructs-and-institutional-authority) adds optional ten-minute practice on “juking the rigor.” Students reconstruct the transitions from modeled preferences to welfare, individual burdens, and permission, then assess the evidential demands imposed on the firm and the customer.
+
 ---
 
 ## Source: 03_Data_and_Code/Data_Production/artifact_results/README.md
@@ -21235,7 +21257,7 @@ Begin with V01 on abstraction, V02 on ontology and knowledge, V04 on records and
 
 ## Catalog and Access
 
-The 18 records in [catalog.json](catalog.json) use IDs V01–V18 local to this folder and overlap with earlier course collections. Their counts are not unique additions to the full library. Each record states the inspected passage and the application. Five newly retrieved source copies remain in the ignored `readings/` directory in Dropbox. Public teaching files contain original analysis, citations, and links. The published V10 article carries CC BY-NC-ND 4.0; the saved copy is an author preprint and is kept local. The Gutenberg endpoint for V01 and the journal PDF endpoint for V10 were unavailable during retrieval.
+The 19 records in [catalog.json](catalog.json) use IDs V01–V19 local to this folder and overlap with earlier course collections. Their counts are not unique additions to the full library. Each record states the inspected passage and the application. Five newly retrieved source copies remain in the ignored `readings/` directory in Dropbox. Public teaching files contain original analysis, citations, and links. The published V10 article carries CC BY-NC-ND 4.0; the saved copy is an author preprint and is kept local. The Gutenberg endpoint for V01 and the journal PDF endpoint for V10 were unavailable during retrieval.
 
 [Source and course verification](VERIFICATION.md) records the checks on the catalog, generated documents, code listings, and lesson.
 
@@ -21414,6 +21436,8 @@ V17 records *The Tyranny of Metrics* (Muller, 2018): supplied chapter 2, pp. 23�
 The additional passages support [information, consumer choice, and responsibility](METRICS_AND_CONSUMER_HARM.md#information-consumer-choice-and-responsibility) and [the questions made visible by analytical tools](METRICS_AND_CONSUMER_HARM.md#analytical-tools-shape-the-questions-asked). M1 §1.24.1, M2 §2.33.6, and M9 §9.1.2 connect these arguments to AI-assisted analysis, records of disclosure, and voluntary delegation. The original works quoted on p. 47 and the health-care studies alluded to in the cropped excerpt were not independently inspected for this extension.
 
 The [ten-item measurement-use checklist](METRICS_AND_CONSUMER_HARM.md#decide-whether-and-how-to-measure) adapts chapter 16 to diagnostic and incentive uses, costs, alternatives, participation, goal diversion, and the limits of transparency. The [optional student task](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md#choosing-whether-and-how-to-measure) requires a decision memo and an independent LLM challenge. M2 §2.33.7, M8 §8.34.3, and M9 §9.57.8 develop the underlying comparisons.
+
+V19 adds supplied pp. 56–57 from *Talking About Nothing* (Azzouni, 2010), with the publisher introduction abstract and the public extract of the author’s 2012 symposium summary. The [juking-the-rigor discussion](METRICS_AND_CONSUMER_HARM.md#juking-the-rigor-model-constructs-and-institutional-authority) separates the philosophical position examined in the passage from the course application to model authority. M6 §6.46.7, M9 §9.57.9, Session 14 slide 19, and an optional LLM extension examine the additional premises needed to turn a conditional result into reassurance. Full source texts were not reviewed.
 
 ---
 
@@ -34142,6 +34166,27 @@ This is the relevant sense in which rigor can be used to juke the stats in favor
 
 The inference deserves direct criticism: **a procedure's failure to flag a harmful case does not clear the practice that produced it.** A policy that repeatedly demands a signal the available data are unlikely to deliver can make serious complaints practically inadmissible. Its advocates owe affected people a justification for that burden, including an explanation of feasible investigation or provisional protection.
 
+## Juking the Rigor: Model Constructs and Institutional Authority
+
+A firm defending personalized pricing may describe estimated preferences as convenient modeling assumptions, then use a consumer-surplus calculation to dismiss a customer's complaint. The first statement limits the representation's asserted scope; the second gives it authority over the person's interests. The connection between the two requires an argument. **Rigor can be juked when an institution uses precision within a model to avoid defending the model's authority over the decision.**
+
+The philosophical analogy concerns the work assigned to an object despite a disclaimer about its existence. The supplied passage characterizes Meinongian positions that allow objects described as nonexistent to possess properties and play a role in determining the truth of statements about them (Azzouni, 2010, pp. 56–57). This is a competing position under examination. The broader project questions an automatic connection between singular discourse and an existing referent; its public author summary introduces the problem through fictional names and apparently empty demonstratives (Azzouni, 2012, public extract). These arguments concern semantics and ontology. The following institutional comparison is an original course application.
+
+| Claim in a Hypothetical Pricing Defense | Premise That Requires Support |
+|---|---|
+| Estimated preferences represent the customer. | The representation captures the interests relevant to this decision. |
+| Modeled consumer surplus increases. | The assumptions connecting the modeled choices and welfare are defensible in this setting. |
+| The average outcome is favorable. | The distribution and significance of individual burdens have been considered. |
+| Continued pricing is acceptable. | The imposed burdens can be justified to affected people under feasible alternatives. |
+
+Correct calculation within a representation leaves these further premises to be defended. A modeled segment, average, or parameter may be useful and well supported. The question is which conclusions its properties warrant about actual people. Calling the representation an abstraction neither establishes its empirical adequacy nor proves that its referents are fictitious. A disclaimer has practical significance only if the conclusions and decisions respect its scope.
+
+The institutional asymmetry becomes visible when a modeled welfare improvement receives immediate standing while a customer's account of hardship must satisfy a demanding causal threshold. Identify which claims each party must support, what evidence is available to them, and what follows while the concern remains unresolved. A firm may have good reasons to require dependable evidence, including avoiding false accusations and costly mistakes. Those reasons must answer the affected person's objection to having a serious concern dismissed through an inadequately supported representation. Compare investigation, provisional protection, continued use, and correction under their actual costs and authority.
+
+The pooling example below makes this distinction concrete. The numerical calculation concerns how an estimation and reporting rule treats a fixed signal. The institutional inference occurs when fewer flags are treated as evidence of safer conduct. Actual false flags also decline, and matching them restores equal detection in this construction. Preserve that defense while challenging an unsupported assurance. The analogy supplies a question about methodological authority; findings of deliberate manipulation or actual price gouging require their own evidence.
+
+The connection to data as artifacts is similarly specific. A dataset or model output can exist as a created representation while its claims about customers require further support. An artifactual account of fictional characters and an account of discourse without corresponding existents offer different philosophical positions. Their use in the course preserves that disagreement and asks what warrants the move from a representation to a claim about the world. M9 §9.57.9 and the [student extension](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md#model-constructs-and-institutional-authority) apply this question to the use of rigor.
+
 ## The Connection to Hierarchical Heterogeneity Methods
 
 The course's [method crosswalk](../../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md) identifies the conditional normal coefficient update documented for `bayesm::rhierLinearModel` (Rossi, 2025). The source version, implementation contributors, and matrix calculation are recorded there. The synthetic comparison holds the hyperparameters fixed. It does not reproduce the full hierarchical sampler or establish the power of every application of the method.
@@ -34258,6 +34303,7 @@ Evaluate estimation error, group detection, actual false flags, exposure, and th
 
 ## Sources and Reading Scope
 
+- Jody Azzouni (2010), *Talking About Nothing: Numbers, Hallucinations and Fictions*, Oxford University Press. Reading scope: supplied cover and pp. 56–57, including the opening of §2.2, “The Meinongian Minority Tradition”; the [publisher's introduction abstract](https://academic.oup.com/book/34303/chapter-abstract/290903382); and the public extract of the author's [2012 symposium summary](https://doi.org/10.1093/analys/ans050), *Analysis* 72(2), 327–329. The complete book and full symposium summary were not reviewed. The passage characterizes a competing philosophical position; the marketing application is the course's argument. Catalog record V19 preserves this scope.
 - Jerry Z. Muller (2018), *The Tyranny of Metrics*, Princeton University Press. Reading scope: supplied chapter 2, pp. 23–25; the supplied consumer-choice excerpt, whose page number is not visible; supplied p. 47, “The Lure of IT”; supplied chapter 16, pp. 177–183, including checklist items 1–10 and the conclusion; and selected passages in the [publisher's introduction](https://assets.press.princeton.edu/chapters/i11218.pdf), printed pp. 1–9. The complete book and the pictured edition's new preface were not reviewed. Chapter 2 is the basis for the recurring-flaws table. Chapter 16 is the basis for the measurement-use checklist, whose marketing questions and examples are course adaptations. Levy (1984) and Klarman (1991) appear as quotations on p. 47; their original works were not inspected for this extension.
 - David Simon, interview with Bill Moyers, *Bill Moyers Journal*, [hosted transcript](https://billmoyers.com/content/writerproducer-david-simon-on-true-crime/), n.d. The source contains *The Wire* dialogue and discussion of institutional incentives. Only the text transcript was consulted.
 - Peter E. Rossi (2025), `bayesm` 3.1-7, [`rhierLinearModel` documentation](https://github.com/cran/bayesm/blob/453ae30857cf09a0c537f4deab64ed193493c8c9/man/rhierLinearModel.Rd). See the local crosswalk for implementation attribution and the distinction between conditional and full hierarchical inference.
@@ -34361,6 +34407,20 @@ Prepare a short decision memo choosing to retain, simplify, change the use of, o
 5. A review trigger and the evidence that would change the decision. Explain what publication alone leaves unresolved.
 
 Verify every source locator and challenge at least one suggestion from each LLM. State whether it changed your judgment and why. Treat the model's output as a proposal requiring assessment. The earlier fixed-signal pooling calculation concerns how a reporting rule treats given evidence; a new bonus policy could also change which evidence is produced. A causal claim about that response needs a suitable design and data. This extension supplies neither a field result nor a new graded requirement.
+
+## Model Constructs and Institutional Authority
+
+For an optional ten-minute extension, use the [source discussion](../../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md#juking-the-rigor-model-constructs-and-institutional-authority) and M9 §9.57.9. Consider this hypothetical statement: “Our preferences are modeling approximations. The model predicts higher average consumer surplus, so complaints about personalized pricing require no further investigation.” No empirical estimates or customer records accompany it.
+
+If the book pages are inaccessible, identify the course guide as the source of the paraphrase and mark primary-page verification as pending. Check the linked public author-summary extract for the narrower claims it supports. Preserve these access limits in the LLM's response and your memo.
+
+Give your LLM this prompt:
+
+> Separate the statement's model definition, conditional result, empirical interpretation, and institutional decision. Identify the premise needed for each transition and whether it is supplied. Explain what the abstraction disclaimer limits and what authority the conclusion nevertheless assigns to the model. Distinguish the philosophical position examined on Azzouni's pp. 56–57 from his broader project and from this course application. Do not infer that model constructs or causal effects are fictitious merely because their representation is selective. Give the strongest defense of using the model, including its possible empirical validation and the costs of mistaken intervention. Identify what additional evidence or justification would change your assessment.
+
+Produce a four-row table, one row for each transition from estimated preferences to welfare, from modeled welfare to actual outcomes, from an average to individual burdens, and from outcomes to permission. State the relevant object, available support, missing premise, and consequence for the proposed decision. Then compare the evidential demands placed on the firm's claim and the customer's complaint. Explain any asymmetry through the available evidence, error costs, and feasible alternatives.
+
+Verify the LLM's source attributions and rewrite the hypothetical assurance with only the support actually supplied. Preserve the distinction between an unsupported conclusion and evidence of knowing misrepresentation. If you use the pooling example, include the actual false-flag change and the matched-calibration result. The philosophical analogy supplies no additional numerical finding.
 
 ---
 
@@ -36820,11 +36880,11 @@ Modules: M1, M2, M4, M6, M8, M9
 
 Priority: Optional
 
-Focus: Metric incentives, statistical detection, usable information, consumer agency, and the selective representation supplied by analytical tools. Measurement purpose, participation, acquisition costs, goal diversion, and the limits of transparency.
+Focus: Metric incentives, statistical detection, usable information, consumer agency, and the selective representation supplied by analytical tools. Measurement purpose, participation, acquisition costs, goal diversion, and the limits of transparency. Juking the rigor: model constructs, declared scope, and institutional authority.
 
 Teaching Suggestion: Sessions 1, 2, 4, 6, 13, and 14; optional reproducible assessment and a 15–20-minute measurement-use extension.
 
-Cautions: Source scope: supplied chapter 2 pp. 23–25, consumer-choice excerpt without a visible page number, p. 47 on information technology, chapter 16 pp. 177–183 (ten-item checklist and conclusion), selected introduction passages, and hosted creator-interview transcript. Statistical application is synthetic; actual false flags differ under the nominal rule and matching them restores equal detection. No finding of deliberate manipulation or empirical price gouging. Sources quoted or alluded to on the new pages were not independently reviewed.
+Cautions: Source scope: supplied chapter 2 pp. 23–25, consumer-choice excerpt without a visible page number, p. 47 on information technology, chapter 16 pp. 177–183 (ten-item checklist and conclusion), selected introduction passages, and hosted creator-interview transcript. Statistical application is synthetic; actual false flags differ under the nominal rule and matching them restores equal detection. No finding of deliberate manipulation or empirical price gouging. Sources quoted or alluded to on the new pages were not independently reviewed. Azzouni (2010), supplied pp. 56–57, and public author-summary extract (2012): competing philosophical position distinguished from the original course application; full texts not reviewed.
 
 Rights or Access: Original analysis and links; supplied photographs and copyrighted pages excluded.
 
@@ -49872,10 +49932,10 @@ Modules: M1, M2, M4, M6, M8, M9
 
 Priority: optional
 
-Focus: Metric incentives, statistical detection, usable information, consumer agency, and the selective representation supplied by analytical tools. Measurement purpose, participation, acquisition costs, goal diversion, and the limits of transparency.
+Focus: Metric incentives, statistical detection, usable information, consumer agency, and the selective representation supplied by analytical tools. Measurement purpose, participation, acquisition costs, goal diversion, and the limits of transparency. Juking the rigor: model constructs, declared scope, and institutional authority.
 
 Teaching Suggestion: Staged LLM assessment with the strongest methodological reply.
 
-Cautions: Source scope: supplied chapter 2 pp. 23–25, consumer-choice excerpt without a visible page number, p. 47 on information technology, chapter 16 pp. 177–183 (ten-item checklist and conclusion), selected introduction passages, and hosted creator-interview transcript. Statistical application is synthetic; actual false flags differ under the nominal rule and matching them restores equal detection. No finding of deliberate manipulation or empirical price gouging. Sources quoted or alluded to on the new pages were not independently reviewed.
+Cautions: Source scope: supplied chapter 2 pp. 23–25, consumer-choice excerpt without a visible page number, p. 47 on information technology, chapter 16 pp. 177–183 (ten-item checklist and conclusion), selected introduction passages, and hosted creator-interview transcript. Statistical application is synthetic; actual false flags differ under the nominal rule and matching them restores equal detection. No finding of deliberate manipulation or empirical price gouging. Sources quoted or alluded to on the new pages were not independently reviewed. Azzouni (2010), supplied pp. 56–57, and public author-summary extract (2012): competing philosophical position distinguished from the original course application; full texts not reviewed.
 
 Rights or Access: Public source links and original analysis
