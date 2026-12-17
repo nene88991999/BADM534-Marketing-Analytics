@@ -10,7 +10,7 @@ Begin with V01 on abstraction, V02 on ontology and knowledge, V04 on records and
 
 ## Catalog and Access
 
-The 20 records in [catalog.json](catalog.json) use IDs V01–V20 local to this folder and overlap with earlier course collections. Their counts are not unique additions to the full library. Each record states the inspected passage and the application. Six newly retrieved source copies remain in the ignored `readings/` directory in Dropbox. Public teaching files contain original analysis, citations, and links. The published V10 article carries CC BY-NC-ND 4.0; the saved copy is an author preprint and is kept local. The Gutenberg endpoint for V01 and the journal PDF endpoint for V10 were unavailable during retrieval.
+The 25 records in [catalog.json](catalog.json) use IDs V01–V25 local to this folder and overlap with earlier course collections. Their counts are not unique additions to the full library. Each record states the inspected passage and the application. Eleven retrieved source copies remain in the ignored `readings/` directory in Dropbox. Public teaching files contain original analysis, citations, and links. The published V10 article carries CC BY-NC-ND 4.0; the saved copy is an author preprint and is kept local. The Gutenberg endpoint for V01 and the journal PDF endpoint for V10 were unavailable during retrieval.
 
 [Source and course verification](VERIFICATION.md) records the checks on the catalog, generated documents, code listings, and lesson.
 
@@ -195,3 +195,7 @@ V19 adds supplied pp. 56–57 from *Talking About Nothing* (Azzouni, 2010), with
 ## V20: Prediction, Evidence, and the Authority to Act
 
 The [source guide](PATTERNS_PREDICTIONS_AND_ACTIONS.md) connects selected passages from *Patterns, Predictions, and Actions* (Hardt and Recht, 2022) to M2 §2.33.8, M6 §6.59.1, M7 §7.1.4, and M9 §9.94.5. It preserves the public version, reading scope, conditional feedback example, and original marketing applications. The [optional exercise](../../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) traces claims from measurement to permission and requires the strongest defense. The unchanged public PDF is stored locally under the license recorded in V20.
+
+## V21–V25: Economic Models, Evidence, and Policy Authority
+
+The [paired source guide](ECONOMICS_AND_SCIENTIFIC_RIGOR.md) assesses a contemporary critique of economics teaching against public sources on money creation, minimum wages, and trade. It preserves the essay's recognition of empirical economics, the historical wage-setting exception, the later study's scope, and the distinction between possible and actual compensation. M1 §1.24.2, M6 §6.59.2, M9 §9.94.6, and Sessions 1, 10, and 14 connect these distinctions to the Scanlonian Audit. The [optional student exercise](../../07_Labs/Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md) asks students to assess both the argument and its criticism using their own LLMs. Five public source copies are retained locally; only original teaching material and links are published.

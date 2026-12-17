@@ -162,3 +162,7 @@ The [model-constructs extension](METRICS_AND_MISSED_HARM.md#model-constructs-and
 ## From Prediction to Permission
 
 Use [From Prediction to Permission](PREDICTION_TO_PERMISSION.md) for optional 25-minute practice or as a case choice within Session 14's existing activity. Staged LLM prompts assess a hypothetical pricing defense, match checks to premises, preserve the strongest reply, and record a revision condition. Extensions examine policy-dependent validation and the interpretation of interview and conference-call statements.
+
+## Economic Models and Policy Recommendations
+
+Use [Economic Models and Policy Recommendations](ECONOMIC_MODELS_AND_POLICY.md) for optional 25-minute practice after preparatory reading. Choose a money-creation, minimum-wage, or trade packet; separate the model result, applicability, and policy inference; assess the strongest criticism and reply; then apply the comparison to hypothetical personalized renewal prices. Portable LLM prompts and a run record preserve source versions, qualifications, and human judgment.

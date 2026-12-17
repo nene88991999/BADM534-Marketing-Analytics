@@ -65,6 +65,12 @@ Course context revision: [Commit or unknown]
 
 ## Disagreement Log
 
+| Initial Criticism | Strongest Qualifying Passage and Locator | Revised Criticism or Reason It Survives |
+| --- | --- | --- |
+| | | |
+
+[Identify whether the disputed inference belongs to the paper, a later interpretation, or your assessment. Apply the same evidentiary standards to each. Distinguish possible compensation from compensation actually received where relevant.]
+
 | Disputed Premise | Type of Disagreement | Source Check or Further Evidence | Resolution or Remaining Gap |
 | --- | --- | --- | --- |
 | | Source / factual / causal-model / normative / feasibility | | |

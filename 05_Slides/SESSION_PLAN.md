@@ -251,3 +251,7 @@ Within the existing coverage, Session 2 uses audience and elicitation to explain
 ## Prediction, Evidence, and Permission
 
 Session 2 slide 42 connects the recorded target to its customer construct (M2 §2.33.8). Session 10 slide 6 matches statistical checks to causal premises (M6 §6.59.1). Session 11 slide 18 examines the action rule and changes in the validation population (M7 §7.1.4). Session 14 slides 19 and 23 connect these premises to the Scanlonian Audit (M9 §9.94.5). [From Prediction to Permission](../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) supplies an optional case within the existing 25-minute activity. No scheduled time or assessment requirement changes.
+
+## Economic Models, Evidence, and Policy Authority
+
+M1 §1.24.2, M6 §6.59.2, and M9 §9.94.6 distinguish conditional results, empirical applicability, and reasons for a policy. The [paired source assessment](../01_Resources/48_Statistical_Virtues_and_Ontology/ECONOMICS_AND_SCIENTIFIC_RIGOR.md) compares the economics-teaching essay with public primary sources on money creation, minimum wages, and trade. Sessions 1, 10, and 14 use the comparison within existing discussion time. The [optional LLM exercise](../07_Labs/Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md) requires the strongest qualifying passage, a revised criticism, and a Scanlonian comparison of feasible rules. Its five phases fit Session 14's existing 25-minute activity after preparatory reading; grading and meeting allocations are unchanged.

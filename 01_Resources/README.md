@@ -258,3 +258,7 @@ The [pricing-interview guide](42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.m
 ## Metrics and Consumer Harm
 
 [The reading guide](48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md) connects the recurring measurement failures in *The Tyranny of Metrics* (Muller, 2018, pp. 23–25) and “juking the stats” in *The Wire* to the institutional use of a hierarchical detection rule. It preserves the stronger defense of pooling, actual false flags, and matched calibration. Reading scope is limited to the supplied pages, selected publisher-introduction passages, and the hosted creator-interview transcript.
+
+## Economic Models, Evidence, and Policy Authority
+
+M1 §1.24.2, M6 §6.59.2, and M9 §9.94.6 distinguish conditional results, empirical applicability, and reasons for a policy. The [paired source assessment](../01_Resources/48_Statistical_Virtues_and_Ontology/ECONOMICS_AND_SCIENTIFIC_RIGOR.md) compares the economics-teaching essay with public primary sources on money creation, minimum wages, and trade. Sessions 1, 10, and 14 use the comparison within existing discussion time. The [optional LLM exercise](../07_Labs/Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md) requires the strongest qualifying passage, a revised criticism, and a Scanlonian comparison of feasible rules. Its five phases fit Session 14's existing 25-minute activity after preparatory reading; grading and meeting allocations are unchanged.

@@ -1204,6 +1204,12 @@ The fallacy of misplaced concreteness concerns granting an abstraction the stand
 
 Before expanding a model, state which missing observation, distinction, or relationship would change the recommendation. More variables are useful when they address that need. A polished output and additional computation leave the justification for the chosen objective to be supplied. Ask an AI assistant to identify both a useful decision supported by the representation and a consequential claim that needs further evidence. The [metrics guide](../../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md#analytical-tools-shape-the-questions-asked) connects this assessment to data as artifacts and the institutional use of performance scores.
 
+### 1.24.2 Conditional Results and the Authority to Act
+
+\noindent A manager considering personalized renewal prices needs three kinds of support: a valid result within the model, evidence that the model represents the relevant customers and institution, and reasons for the rule governing its use. Suppose the model predicts an aggregate consumer-surplus gain. That conditional result leaves the distribution of burdens, the feasibility of an alternative, and the authority to impose the policy to be assessed. More precise computation can improve the first claim while leaving the other questions unresolved.
+
+Criticism requires the same discipline. A counterexample can defeat a universal claim while leaving a narrower result intact. The criticism of mathematical authority in economics explicitly recognizes strong empirical research, although its headline and comparisons across disciplines extend further than its selected examples establish (Hauge, 2026; [paired source assessment](../../01_Resources/48_Statistical_Virtues_and_Ontology/ECONOMICS_AND_SCIENTIFIC_RIGOR.md)). Ask an AI assistant to identify the strongest passage limiting both the recommendation and its criticism. A defensible judgment preserves that qualification and states the additional evidence or reason needed to act.
+
 ## 1.25 Sources, Claims, and Decisions in an AI Workflow
 
 \noindent Before publishing an AI-assisted recommendation, identify the evidence for each consequential claim and the reasons for acting on it. A table records an estimate, a public statement interprets it, and a managerial instruction authorizes work. Keeping these roles separate allows an inference to be challenged without erasing its source.

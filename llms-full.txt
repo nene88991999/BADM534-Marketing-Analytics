@@ -690,7 +690,9 @@ Generated from course.json and the source files identified below. This file cont
     "01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md",
     "07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md",
     "01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md",
-    "07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md"
+    "07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md",
+    "01_Resources/48_Statistical_Virtues_and_Ontology/ECONOMICS_AND_SCIENTIFIC_RIGOR.md",
+    "07_Labs/Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
@@ -739,12 +741,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "prediction-evidence-and-permission",
+    "revision": "economic-models-evidence-and-policy",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 210,
-    "pages": 902,
+    "pages": 903,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -1106,13 +1108,13 @@ Generated from course.json and the source files identified below. This file cont
     "downloaded_files": 35,
     "full_work_access_gaps": 9,
     "verified_on": "2026-11-06",
-    "pages": 304,
+    "pages": 305,
     "figures_count": 48,
     "updated_on": "2026-12-17",
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
-    "revision": "prediction-evidence-and-permission"
+    "revision": "economic-models-evidence-and-policy"
   },
   "ai_experimentation_pricing": {
     "resources": "01_Resources/16_AI_Experimentation_and_Pricing/README.md",
@@ -2289,8 +2291,8 @@ Generated from course.json and the source files identified below. This file cont
     "updated_on": "2026-12-17",
     "guide": "01_Resources/48_Statistical_Virtues_and_Ontology/README.md",
     "catalog": "01_Resources/48_Statistical_Virtues_and_Ontology/catalog.json",
-    "source_records": 20,
-    "new_local_source_copies": 6,
+    "source_records": 25,
+    "new_local_source_copies": 11,
     "sections": [
       "M1 \u00a71.24",
       "M6 \u00a76.46.6",
@@ -2306,7 +2308,9 @@ Generated from course.json and the source files identified below. This file cont
     "metrics_guide": "01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md",
     "metrics_practice": "07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md",
     "prediction_guide": "01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md",
-    "prediction_practice": "07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md"
+    "prediction_practice": "07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md",
+    "economic_models_guide": "01_Resources/48_Statistical_Virtues_and_Ontology/ECONOMICS_AND_SCIENTIFIC_RIGOR.md",
+    "economic_models_practice": "07_Labs/Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md"
   },
   "online_engagement_and_agency": {
     "updated_on": "2026-11-27",
@@ -2938,6 +2942,31 @@ Generated from course.json and the source files identified below. This file cont
     ],
     "graded": false,
     "scope": "Original hypothetical pricing and retention applications; extended Scanlonian Audit and interview/call prompts. No new empirical results, changed case inventory, or grading requirements."
+  },
+  "economic_models_and_policy": {
+    "updated_on": "2026-12-17",
+    "guide": "01_Resources/48_Statistical_Virtues_and_Ontology/ECONOMICS_AND_SCIENTIFIC_RIGOR.md",
+    "practice": "07_Labs/Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md",
+    "source_catalog": "01_Resources/48_Statistical_Virtues_and_Ontology/catalog.json",
+    "source_ids": [
+      "V21",
+      "V22",
+      "V23",
+      "V24",
+      "V25"
+    ],
+    "sections": [
+      "M1 \u00a71.24.2",
+      "M6 \u00a76.59.2",
+      "M9 \u00a79.94.6"
+    ],
+    "sessions": [
+      1,
+      10,
+      14
+    ],
+    "graded": false,
+    "scope": "Three paired source assessments and original hypothetical pricing application; symmetric evidence standards, possible versus actual compensation, strongest defense, and revision. No empirical replication or new assessment requirements."
   }
 }
 ```
@@ -3406,6 +3435,10 @@ The consumer-choice extension adds M1 §1.24.1, M2 §2.33.6, and M9 §9.1.2, wit
 M2 §2.33.7, M8 §8.34.3, and M9 §9.57.8 apply the closing ten-item checklist to measurement purpose, incentives, costs, participation, and correction. Sessions 2, 13, and 14 integrate these comparisons within existing discussion. The [measurement-use extension](07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md#choosing-whether-and-how-to-measure) asks students to defend retaining, revising, or discontinuing a measure and answer the strongest objection.
 
 M6 §6.46.7 and M9 §9.57.9 examine “juking the rigor” through model constructs, empirical interpretation, and institutional authority. Session 14 slide 19 and the [optional ten-minute extension](07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md#model-constructs-and-institutional-authority) require the missing premises and the strongest methodological defense.
+
+## Economic Models, Evidence, and Policy Authority
+
+M1 §1.24.2, M6 §6.59.2, and M9 §9.94.6 distinguish conditional results, empirical applicability, and reasons for a policy. The [paired source assessment](01_Resources/48_Statistical_Virtues_and_Ontology/ECONOMICS_AND_SCIENTIFIC_RIGOR.md) compares the economics-teaching essay with public primary sources on money creation, minimum wages, and trade. Sessions 1, 10, and 14 use the comparison within existing discussion time. The [optional LLM exercise](07_Labs/Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md) requires the strongest qualifying passage, a revised criticism, and a Scanlonian comparison of feasible rules. Its five phases fit Session 14's existing 25-minute activity after preparatory reading; grading and meeting allocations are unchanged.
 
 ---
 
@@ -4073,6 +4106,10 @@ M6 §6.46.7 and M9 §9.57.9 connect the [juking-the-rigor argument](../01_Resour
 ## Prediction, Evidence, and Permission
 
 M2 §2.33.8, M6 §6.59.1, M7 §7.1.4, and M9 §9.94.5 connect measured targets, causal premises, policy-dependent validation, and the principle of use. The [source guide](../01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md) records selected public passages from Hardt and Recht (2022). The [optional LLM exercise](../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) requires a claim-transition table, the strongest defense, personal objections, and a revision condition.
+
+## Economic Models, Evidence, and Policy Authority
+
+M1 §1.24.2, M6 §6.59.2, and M9 §9.94.6 distinguish conditional results, empirical applicability, and reasons for a policy. The [paired source assessment](../01_Resources/48_Statistical_Virtues_and_Ontology/ECONOMICS_AND_SCIENTIFIC_RIGOR.md) compares the economics-teaching essay with public primary sources on money creation, minimum wages, and trade. Sessions 1, 10, and 14 use the comparison within existing discussion time. The [optional LLM exercise](../07_Labs/Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md) requires the strongest qualifying passage, a revised criticism, and a Scanlonian comparison of feasible rules. Its five phases fit Session 14's existing 25-minute activity after preparatory reading; grading and meeting allocations are unchanged.
 
 ---
 
@@ -4976,6 +5013,10 @@ Session 14 slide 19, “Juking the Rigor,” connects the existing numerical dia
 
 Sessions 2, 10, 11, and 14 connect construct interpretation, causal checks, policy-dependent validation, and the Scanlonian principle of use. The [reading guide](../01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md) records source scope. The [optional pricing exercise](../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) is a case choice within the existing Session 14 midpoint period. All meetings retain 45 slides and 170 minutes.
 
+## Economic Models, Evidence, and Policy Authority
+
+M1 §1.24.2, M6 §6.59.2, and M9 §9.94.6 distinguish conditional results, empirical applicability, and reasons for a policy. The [paired source assessment](../01_Resources/48_Statistical_Virtues_and_Ontology/ECONOMICS_AND_SCIENTIFIC_RIGOR.md) compares the economics-teaching essay with public primary sources on money creation, minimum wages, and trade. Sessions 1, 10, and 14 use the comparison within existing discussion time. The [optional LLM exercise](../07_Labs/Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md) requires the strongest qualifying passage, a revised criticism, and a Scanlonian comparison of feasible rules. Its five phases fit Session 14's existing 25-minute activity after preparatory reading; grading and meeting allocations are unchanged.
+
 ---
 
 ## Source: 05_Slides/AGENTS.md
@@ -5721,6 +5762,10 @@ Supplied pp. 56–57 of *Talking About Nothing* (Azzouni, 2010), the publisher i
 
 Collection 48, V20 supplies selected passages from Hardt and Recht (2022), with public-version locators and source access recorded in the [guide](../01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md). M2 §2.33.8 treats recorded targets and customer constructs; M6 §6.59.1 matches checks to causal premises; M7 §7.1.4 evaluates a forecast after the offer policy changes; M9 §9.94.5 connects evidence to the Scanlonian principle of use. Sessions 2, 10, 11, and 14 retain their existing slide counts and timing. Pricing, retention, and interview examples are course applications. The feedback-control result remains conditional and has not been numerically reproduced.
 
+## Economic Models, Evidence, and Policy Authority
+
+M1 §1.24.2, M6 §6.59.2, and M9 §9.94.6 distinguish conditional results, empirical applicability, and reasons for a policy. The [paired source assessment](../01_Resources/48_Statistical_Virtues_and_Ontology/ECONOMICS_AND_SCIENTIFIC_RIGOR.md) compares the economics-teaching essay with public primary sources on money creation, minimum wages, and trade. Sessions 1, 10, and 14 use the comparison within existing discussion time. The [optional LLM exercise](../07_Labs/Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md) requires the strongest qualifying passage, a revised criticism, and a Scanlonian comparison of feasible rules. Its five phases fit Session 14's existing 25-minute activity after preparatory reading; grading and meeting allocations are unchanged.
+
 ---
 
 ## Source: 03_Data_and_Code/mHealth/recurring_examples/results/VISUALIZATION.md
@@ -6317,6 +6362,10 @@ Within the existing coverage, Session 2 uses audience and elicitation to explain
 ## Prediction, Evidence, and Permission
 
 Session 2 slide 42 connects the recorded target to its customer construct (M2 §2.33.8). Session 10 slide 6 matches statistical checks to causal premises (M6 §6.59.1). Session 11 slide 18 examines the action rule and changes in the validation population (M7 §7.1.4). Session 14 slides 19 and 23 connect these premises to the Scanlonian Audit (M9 §9.94.5). [From Prediction to Permission](../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) supplies an optional case within the existing 25-minute activity. No scheduled time or assessment requirement changes.
+
+## Economic Models, Evidence, and Policy Authority
+
+M1 §1.24.2, M6 §6.59.2, and M9 §9.94.6 distinguish conditional results, empirical applicability, and reasons for a policy. The [paired source assessment](../01_Resources/48_Statistical_Virtues_and_Ontology/ECONOMICS_AND_SCIENTIFIC_RIGOR.md) compares the economics-teaching essay with public primary sources on money creation, minimum wages, and trade. Sessions 1, 10, and 14 use the comparison within existing discussion time. The [optional LLM exercise](../07_Labs/Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md) requires the strongest qualifying passage, a revised criticism, and a Scanlonian comparison of feasible rules. Its five phases fit Session 14's existing 25-minute activity after preparatory reading; grading and meeting allocations are unchanged.
 
 ---
 
@@ -11595,6 +11644,14 @@ Match each supporting check to the claim it addresses. A held-out prediction res
 
 Rigor is juked when a valid answer to a narrow technical question acquires authority over a broader decision without the additional evidence and reasons that decision requires. This criticism specifies the unsupported transition. It preserves valid estimation, justified causal inference, and a defensible policy when their premises hold. The [optional exercise](../../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) requires students to retain the strongest favorable evidence, compare principles, and specify what would change their conclusion. Its feedback extension asks whether the policy changes who enters later validation records.
 
+### 9.94.6 Assess the Economic Argument and Its Criticism
+
+\noindent An argument can acknowledge a theoretical exception and still need further evidence for a broad policy recommendation. The historical minimum-wage discussion recognizes conditions under which a wage floor increases employment, then emphasizes practical difficulties in choosing a national minimum (Stigler, 1946, pp. 360–361). Assess both the relevance of those difficulties and the evidence supporting the ensuing adverse judgment. The strongest criticism preserves the exception and identifies the contested transition. The [paired reading](../../01_Resources/48_Statistical_Virtues_and_Ontology/ECONOMICS_AND_SCIENTIFIC_RIGOR.md) examines three examples in a contemporary critique of economics teaching (Hauge, 2026), including qualifications that limit the critique itself.
+
+A conditional aggregate gain also leaves the governing principle open to assessment. The trade argument explicitly recognizes a factor's loss under specified conditions and invokes the possibility of redistribution in its conclusion (Stolper and Samuelson, 1941, pp. 69–73). Possible compensation, compensation received, and reasons for accepting a rule are distinct. In the monetary example in §9.79, actual transfers change the distribution of the gains. A customer's remaining objection may concern control, privacy, or access beyond the financial payment. Compare that person's reason with the strongest individual reason against a feasible alternative, including the loss of valuable service.
+
+The same evidentiary standards apply to the recommendation and its criticism. Record the initial claim, the passage that most strongly qualifies it, and the revised conclusion. Specify whether the unsupported inference belongs to the original study, a subsequent interpretation, or the assessment itself. A failure at one transition leaves valid achievements at other stages intact. The [optional LLM exercise](../../07_Labs/Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md) requires this source check before a provisional Scanlonian judgment.
+
 ---
 
 ## Source: 01_Resources/16_AI_Experimentation_and_Pricing/README.md
@@ -12330,6 +12387,10 @@ The [replication and deliberation activity](Tobacco_Advertising/README.md) conne
 ## Metrics and Consumer Protection
 
 [Metrics, Missed Harm, and the Use of Rigor](Evidence_Standards/METRICS_AND_MISSED_HARM.md) is optional ungraded practice connecting Sessions 2, 6, and 14. It includes a reproducible comparison, staged LLM instructions, a strong defense of pooling, and a decision memo about the reasons owed to affected customers.
+
+## Economic Models and Policy Recommendations
+
+The [paired-reading extension](Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md) adds optional, ungraded practice assessing an economic argument and its criticism, followed by a Scanlonian comparison of hypothetical renewal-pricing rules. It uses the existing 25-minute Session 14 activity after preparation.
 
 ---
 
@@ -21121,6 +21182,10 @@ The [model-constructs extension](METRICS_AND_MISSED_HARM.md#model-constructs-and
 
 Use [From Prediction to Permission](PREDICTION_TO_PERMISSION.md) for optional 25-minute practice or as a case choice within Session 14's existing activity. Staged LLM prompts assess a hypothetical pricing defense, match checks to premises, preserve the strongest reply, and record a revision condition. Extensions examine policy-dependent validation and the interpretation of interview and conference-call statements.
 
+## Economic Models and Policy Recommendations
+
+Use [Economic Models and Policy Recommendations](ECONOMIC_MODELS_AND_POLICY.md) for optional 25-minute practice after preparatory reading. Choose a money-creation, minimum-wage, or trade packet; separate the model result, applicability, and policy inference; assess the strongest criticism and reply; then apply the comparison to hypothetical personalized renewal prices. Portable LLM prompts and a run record preserve source versions, qualifications, and human judgment.
+
 ---
 
 ## Source: 03_Data_and_Code/Data_Production/artifact_results/README.md
@@ -21319,7 +21384,7 @@ Begin with V01 on abstraction, V02 on ontology and knowledge, V04 on records and
 
 ## Catalog and Access
 
-The 20 records in [catalog.json](catalog.json) use IDs V01–V20 local to this folder and overlap with earlier course collections. Their counts are not unique additions to the full library. Each record states the inspected passage and the application. Six newly retrieved source copies remain in the ignored `readings/` directory in Dropbox. Public teaching files contain original analysis, citations, and links. The published V10 article carries CC BY-NC-ND 4.0; the saved copy is an author preprint and is kept local. The Gutenberg endpoint for V01 and the journal PDF endpoint for V10 were unavailable during retrieval.
+The 25 records in [catalog.json](catalog.json) use IDs V01–V25 local to this folder and overlap with earlier course collections. Their counts are not unique additions to the full library. Each record states the inspected passage and the application. Eleven retrieved source copies remain in the ignored `readings/` directory in Dropbox. Public teaching files contain original analysis, citations, and links. The published V10 article carries CC BY-NC-ND 4.0; the saved copy is an author preprint and is kept local. The Gutenberg endpoint for V01 and the journal PDF endpoint for V10 were unavailable during retrieval.
 
 [Source and course verification](VERIFICATION.md) records the checks on the catalog, generated documents, code listings, and lesson.
 
@@ -21504,6 +21569,10 @@ V19 adds supplied pp. 56–57 from *Talking About Nothing* (Azzouni, 2010), with
 ## V20: Prediction, Evidence, and the Authority to Act
 
 The [source guide](PATTERNS_PREDICTIONS_AND_ACTIONS.md) connects selected passages from *Patterns, Predictions, and Actions* (Hardt and Recht, 2022) to M2 §2.33.8, M6 §6.59.1, M7 §7.1.4, and M9 §9.94.5. It preserves the public version, reading scope, conditional feedback example, and original marketing applications. The [optional exercise](../../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) traces claims from measurement to permission and requires the strongest defense. The unchanged public PDF is stored locally under the license recorded in V20.
+
+## V21–V25: Economic Models, Evidence, and Policy Authority
+
+The [paired source guide](ECONOMICS_AND_SCIENTIFIC_RIGOR.md) assesses a contemporary critique of economics teaching against public sources on money creation, minimum wages, and trade. It preserves the essay's recognition of empirical economics, the historical wage-setting exception, the later study's scope, and the distinction between possible and actual compensation. M1 §1.24.2, M6 §6.59.2, M9 §9.94.6, and Sessions 1, 10, and 14 connect these distinctions to the Scanlonian Audit. The [optional student exercise](../../07_Labs/Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md) asks students to assess both the argument and its criticism using their own LLMs. Five public source copies are retained locally; only original teaching material and links are published.
 
 ---
 
@@ -23305,7 +23374,7 @@ Which proposed principle could an affected person reasonably reject?
 
 ## Challenge
 
-- Whose voice or evidence is missing?
+- Which qualification does the argument or its criticism omit? Whose voice or evidence is missing?
 - Does the corporate loss translate into a specific human burden?
 - What observation or argument would make you revise the conclusion?
 
@@ -23371,6 +23440,10 @@ Use [Assessing Public Reassurance About Personalized Pricing](../../07_Labs/Scan
 ## Prediction and Permission Option
 
 Use [From Prediction to Permission](../../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) within the same 3, 5, 7, 6, and 4-minute phases. Grant the hypothetical seller's historical predictive achievement, then assess the transitions to causal effects, welfare, individual burdens, and permission. Complete the evidence table, state competing principles, preserve the strongest defense, and identify a revision condition. The optional feedback question examines changes in the later validation population. The hypothetical claim supplies no new empirical finding.
+
+## Economic Models and Policy Option
+
+Use [Economic Models and Policy Recommendations](../../07_Labs/Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md) within the same 3, 5, 7, 6, and 4-minute phases after preparatory reading. Choose one paired source packet, preserve the strongest qualification on each side, and identify the additional premise needed for a recommendation. Transfer the comparison to the hypothetical renewal-price decision. Distinguish possible compensation, payments received, and reasons for the governing principle. Record the initial criticism, the strongest counterpassage, and a revised conclusion.
 
 ---
 
@@ -31848,6 +31921,8 @@ model answers or counting how many models agree.
 
 Keep a short disagreement log. If one model claims that a policy was deployed and another calls it a counterfactual, return to the source. If they agree on the source but disagree about the weight of privacy and access, state that normative disagreement explicitly. Model consensus is not independent corroboration.
 
+Record your initial criticism, the source passage that most strongly qualifies it, and the revised criticism. Distinguish a claim made by the paper from a broader use made by a commentator or by you. A model may already acknowledge an exception while its policy recommendation still requires further support. Apply the same evidentiary standards to each side. The [economic-models exercise](../../07_Labs/Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md) supplies a paired reading and prompts for this comparison; it leaves the 50-paper selection unchanged.
+
 ## 7. Reach a Provisional Judgment and a Revision Condition
 
 Use one of the collection's conclusion categories, or write a more precise qualified conclusion. State the particular principle being judged and the premises on which the judgment depends. Give the strongest remaining objection to your position. Identify evidence that would change your view and an institutional revision that addresses the central burden.
@@ -31978,6 +32053,12 @@ Course context revision: [Commit or unknown]
 [Reconstruct the best defense of P. State the strongest challenge to your criticism. Give a counterexample or a factual condition that exposes a weakness in each argument. Preserve material findings that constrain the critique.]
 
 ## Disagreement Log
+
+| Initial Criticism | Strongest Qualifying Passage and Locator | Revised Criticism or Reason It Survives |
+| --- | --- | --- |
+| | | |
+
+[Identify whether the disputed inference belongs to the paper, a later interpretation, or your assessment. Apply the same evidentiary standards to each. Distinguish possible compensation from compensation actually received where relevant.]
 
 | Disputed Premise | Type of Disagreement | Source Check or Further Evidence | Resolution or Remaining Gap |
 | --- | --- | --- | --- |
@@ -34693,11 +34774,162 @@ Use the [existing exercise](../../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND
 
 ---
 
+## Source: 01_Resources/48_Statistical_Virtues_and_Ontology/ECONOMICS_AND_SCIENTIFIC_RIGOR.md
+
+# Economic Models, Evidence, and Policy Authority
+
+By Nathan Yang
+
+## The Decision and the Supporting Argument
+
+A manager considering personalized renewal prices needs to know how customers will respond, whose circumstances make a price increase burdensome, and which rule should govern its use. A model can establish a conditional result about purchases or surplus. Applying that result requires evidence about the institution, population, and available alternatives. Authorizing the policy additionally requires reasons that address affected people. Each transition creates a question that a technically correct calculation can leave unresolved.
+
+The essay *Economics is not a real science* criticizes the authority attached to mathematical models in undergraduate teaching. Its closing qualification recognizes strong empirical economics ([Hauge, 2026](https://www.theglobalcurrents.com/p/economics-is-not-a-real-science)). The title and comparative claims about entire disciplines exceed the evidence supplied by the selected examples and classroom recollections. The useful question is whether a particular argument gives its conditional result more authority than its supporting evidence warrants.
+
+## Three Paired Source Assessments
+
+| Example | Supported Lesson | Qualification That Changes the Criticism |
+| --- | --- | --- |
+| Money creation | The Bank of England's account describes lending as creating a matching deposit. A mechanical reserve-multiplier story misdescribes that operational sequence. | Lending remains constrained by profitability, regulation, and monetary policy. Rejecting the multiplier account does not imply unlimited lending or irrelevant funding conditions. |
+| Minimum wages | The effect of a wage floor depends on labor-market conditions. Empirical evidence is needed to assess its direction and size in a population. | The 1946 argument explicitly includes employer wage-setting power and possible employment gains. The later empirical study's aggregate finding has a specified sample, horizon, design, and sector qualification. |
+| Trade | A static comparison with given productive capabilities leaves their development over time to a further argument. | Distributional losses within a country already appear in the classic theory. National gains, factor losses, and changes in countries' productive capabilities are distinct claims. |
+
+The monetary account directly challenges an institutional mechanism, even when the textbook arithmetic is internally consistent (McLeay, Radia, and Thomas, 2014, pp. 14–15; [public article](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-creation-in-the-modern-economy.pdf)). This is a strong example of matching evidence to the claim. Whether a theory began with deduction or observation does not by itself establish its present empirical adequacy.
+
+The minimum-wage comparison requires two separate assessments. Under employer wage-setting power, a suitably chosen minimum can raise employment; the historical argument acknowledges this possibility and then emphasizes difficulties of selecting a national minimum across firms, occupations, and time (Stigler, 1946, pp. 360–361; [public copy](https://cooperative-individualism.org/stigler-george_the-economics-of-minimum-wage-legislation-1946-jun.pdf)). Its strong adverse policy conclusion requires assessment of those applicability judgments. The presence of a theoretical exception does not settle that assessment, and the article also contains descriptive evidence. A criticism that portrays it as an unconditional competitive-market deduction loses a consequential part of the argument.
+
+For 138 prominent US state-level increases during 1979–2016, the later study estimates approximately unchanged aggregate low-wage employment over the following five years, using a difference-in-differences event-study approach to wage-bin employment. It also reports imprecise evidence of employment reductions in tradable sectors (Cengiz et al., 2019, abstract and introduction; [April manuscript](https://discovery.ucl.ac.uk/id/eprint/10072209/1/CDLZ_qje.pdf)). This challenges an automatic inference of aggregate job loss for the studied changes. It supplies neither a universal zero-effect finding nor an estimate for every conceivable wage floor. The counterfactual design and uncertainty remain part of the empirical claim.
+
+The trade criticism emphasizes long-run capabilities and unequal development across countries. A separate theoretical result shows that trade can lower a factor's real return under specified two-factor conditions (Stolper and Samuelson, 1941, pp. 69–73; [public copy](https://international-economics.com/wp-content/uploads/2021/05/stolper-samuelson-res-1941.pdf)). Recognizing this result prevents a false attribution of universal individual gains. It leaves the dynamic-capabilities criticism available for investigation.
+
+## Possible Compensation and Reasons for a Rule
+
+The trade article's conclusion invokes the possibility of redistribution to offset factor losses. That possibility leaves implementation, recipients, timing, and remaining burdens unresolved. Distinguish possible compensation, compensation actually received, and a principle that affected people could reasonably reject. The [existing monetary example in M9 §9.79](../../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md#979-wealth-maximization-and-hypothetical-consent) makes the first two comparisons explicitly. A feasible payment may address a financial loss while leaving a question about privacy, authority, or access.
+
+For personalized pricing, evidence of an aggregate gain can support investigation of a policy and its alternatives. The governing principle still needs a defense to a customer who bears a serious burden. An alternative that removes valuable discounts or access also needs a defense. The comparison concerns the strongest personal reasons against each feasible rule, as developed in the [Scanlonian Audit](../60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md).
+
+## Assess the Argument and Its Criticism
+
+“Juking the rigor” identifies an unsupported transition from a valid technical achievement to a broader claim or permission. Specify the achievement, the missing premise, the evidence needed, and the consequence for the decision. The criticism concerns the use of an argument; intentional manipulation requires separate evidence. A critique can make the same error by turning a narrow counterexample or an uncertain estimate into a universal conclusion.
+
+Ask four questions: What follows within the model? What supports applying it to this institution and population? Which additional premise supports the recommendation? Which qualification does the argument or its criticism omit? The [optional student exercise](../../07_Labs/Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md) requires a revision after the strongest opposing passage has been checked.
+
+## Source Versions and Reading Scope
+
+Records V21–V25 in [catalog.json](catalog.json) preserve URLs, versions, hashes, and inspection scope. The public essay body was read; its comments are excluded. The primary-source assessment covers the money-creation mechanism and limits, the historical minimum-wage argument, the later study's abstract, introduction, and selected employment results, and the trade article's distribution and compensation passages. This is a bounded comparison of the essay's three examples, with no empirical replication. The historical claims about Smith, Marx, marginalism, Mirowski, and textbook prevalence were not independently established. Their inclusion in the essay supplies questions for further research. Original source copies remain in the ignored local library; public materials contain commentary and source links.
+
+---
+
+## Source: 07_Labs/Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md
+
+# Economic Models and Policy Recommendations
+
+By Nathan Yang
+
+## Decision and Preparation
+
+A manager proposes personalized renewal prices and cites a model of higher aggregate consumer surplus. Decide what evidence and reasons would justify using the model in that decision. Prepare by assessing a published economic argument and its criticism, then transfer the assessment to this hypothetical marketing decision.
+
+This is optional, ungraded practice. Its five phases fit the existing 25-minute Session 14 activity after preparatory reading. It introduces no assignment deadline or assessment-specific AI permission. Any text-chat LLM can assist; an API, paid account, second model, or automated agent system is unnecessary. Use public sources and keep unavailable passages marked unavailable.
+
+Read the [paired source guide](../../01_Resources/48_Statistical_Virtues_and_Ontology/ECONOMICS_AND_SCIENTIFIC_RIGOR.md) and select one packet:
+
+- **Money creation:** the essay's multiplier paragraph and the Bank of England article, printed pp. 14–15 and its discussion of constraints on lending.
+- **Minimum wages:** the essay's minimum-wage paragraph, Stigler pp. 360–361, and the abstract and introduction of the April 2019 Cengiz et al. manuscript. Keep the employment qualifications beside the aggregate result.
+- **Trade and compensation:** the essay's trade paragraph and Stolper and Samuelson pp. 69–73. Distinguish within-country distribution, across-country development, and potential compensation.
+
+Download or open the linked versions yourself. Retain the title, authors, date, URL, printed page, PDF page where different, and exact paragraphs used. The manuscript and journal version may have different pagination. Supply your LLM only the passages you have checked, with enough adjacent text to preserve conditions. If a PDF is scanned, inspect the page image after extraction. OCR errors must remain unresolved until checked against the page.
+
+## 1. Identify the Claim: Three Minutes
+
+Write one sentence stating the economic decision and one sentence stating the criticism. Identify whether each assertion concerns a theorem, an institutional description, an estimated effect, a historical claim, or a normative judgment. Separate the original source's conclusion from a classroom simplification or later interpretation.
+
+~~~text
+Use only this source packet. Identify one consequential claim in the economic
+argument and the essay's criticism of it. Give each claim's author, locator,
+and scope. Separate deductions, institutional descriptions, estimated effects,
+and policy recommendations. Preserve qualifications. Supply brief explanations
+and source references, not a hidden reasoning transcript. Mark missing evidence
+as unresolved. Do not invent passages, data, citations, or author motives.
+~~~
+
+## 2. Assess Each Transition: Five Minutes
+
+Complete the table before asking for a judgment. A model's conditional validity, its applicability, and the reasons for acting are separate entries.
+
+| Assertion | Source and Locator | Conditions, Population, or Horizon | Existing Support | Extra Premise Needed | Status |
+| --- | --- | --- | --- | --- | --- |
+| Conditional model result or institutional mechanism | | | | | |
+| Application to the stated setting | | | | | |
+| Policy recommendation | | | | | |
+| Criticism of that recommendation | | | | | |
+
+~~~text
+Assess the table against the packet. For every transition, state what follows
+from the source and what needs additional support. Match each proposed check
+to the premise it addresses. Identify a valid result that criticism should
+preserve. If an estimate is near zero, retain its uncertainty and scope; do not
+convert nonrejection into universal absence. If a claim concerns possible
+compensation, do not rewrite it as compensation received.
+~~~
+
+For the minimum-wage packet, identify the theoretical exception already recognized in 1946 and assess the subsequent adverse national-policy conclusion. For the trade packet, preserve the distinction between dynamic capabilities and within-country factor losses. For money creation, include the constraints on banks alongside the deposit-creation mechanism.
+
+## 3. Transfer to the Marketing Decision: Seven Minutes
+
+Suppose a seller's model predicts higher aggregate consumer surplus under personalized renewal prices. This result is granted only within the model; customer burdens, deployment, actual payments, and external validity remain unspecified. Name the evidence needed to connect the modeled result to these customers. Then state principle P permitting a specified use and a feasible alternative Q. Include the costs of restricting beneficial discounts or access as well as the reasons of a customer facing higher prices.
+
+~~~text
+Apply the distinction between model result, applicability, and policy authority
+to the hypothetical renewal decision. Preserve the granted model result.
+Formulate a charitable principle P and a feasible alternative Q, identifying
+who may act, affected people, limits, and review rights. Give the strongest
+individual reason against each. Mark factual premises as supported, granted,
+or hypothetical. Do not infer customer consent from a surplus total or invent
+customer testimony. State whether any compensation is merely possible,
+committed, or actually received.
+~~~
+
+## 4. Challenge the Criticism: Six Minutes
+
+Use a fresh chat if convenient, with the same packet and table. Withhold your preferred verdict initially. Ask for the strongest defense and inspect the supporting passage yourself. A second model's agreement supplies no independent evidence.
+
+~~~text
+Find the passage that most strongly limits our criticism. Explain what it
+changes and what remains open. Assess the essay's broader inference by the
+same standards applied to the economic argument. Then defend P against Q as
+strongly as the packet permits, preserving the strongest objection to P.
+Specify what further evidence or reason would alter each position. A valid
+conditional model and a valid criticism can coexist. Do not infer deception
+or misconduct from an unsupported transition alone.
+~~~
+
+Record the initial criticism, the counterpassage, and the revised criticism. If the original survives, explain why the counterpassage leaves its pivotal premise unchanged. Preserve a successful correction even when it weakens the conclusion you preferred.
+
+## 5. Record a Judgment: Four Minutes
+
+Write a short memo stating the supported economic claim, the strongest remaining criticism, the personal reasons bearing on P and Q, and one concrete revision condition. Distinguish grounds for further investigation, provisional safeguards, and the proposed deployment. An unresolved premise can warrant a conditional judgment.
+
+Save `REPORT.md` with the table and memo, and `RUN_RECORD.md` with the following fields:
+
+| Field | What to Record |
+| --- | --- |
+| Source packet | Titles, authors, dates, URLs, versions, locators, and inaccessible passages |
+| Model and run | Provider/model as displayed, date, observable settings; unknown where unavailable |
+| Prompts | Exact prompts, supplied context, and changes between runs |
+| Human assessment | Passages checked, OCR corrections, omitted qualifications restored, and unresolved disagreements |
+| AI contribution | Extraction, drafting, comparison, or criticism supplied by the model; judgment supplied by you |
+| Revision condition | Evidence or institutional change that would alter the conclusion |
+
+Keep complete chats and downloaded texts locally. Share only material you are authorized to share. This exercise assesses arguments; it does not replicate the empirical studies or establish an LLM's accuracy. The [full Scanlonian Audit workflow](../../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md) and [report template](../../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_TEMPLATE.md) support a longer assessment of a paper from the existing 50-paper collection.
+
+---
+
 ## Resource Metadata: curated
 
 Source: 01_Resources/RESOURCE_CATALOG.json
 
-141 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
+142 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
 
 ---
 
@@ -37177,11 +37409,29 @@ Rights or Access: Source CC BY-NC-ND 4.0; original commentary and links publishe
 
 ---
 
+### curated:SV04 | Economic Models, Evidence, and Policy Authority
+
+Source URL: https://www.theglobalcurrents.com/p/economics-is-not-a-real-science
+
+Modules: M1, M6, M9
+
+Priority: Optional
+
+Focus: Paired assessment of economic models and criticism: institutional mechanisms, empirical scope, compensation, and reasons for policy authority.
+
+Teaching Suggestion: Sessions 1, 10, and 14; optional 25-minute source comparison and hypothetical renewal-price application.
+
+Cautions: Bounded comparison of three examples; no discipline-wide verdict, empirical replication, or finding of intentional misconduct.
+
+Rights or Access: Source redistribution permission not established; original commentary and links published, source copies kept local.
+
+---
+
 ## Resource Metadata: additional
 
 Source: 01_Resources/00_Index/resource_catalog.json
 
-742 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
+743 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
 
 ---
 
@@ -50244,3 +50494,21 @@ Teaching Suggestion: Sessions 2, 10, 11, and 14; optional 25-minute hypothetical
 Cautions: Named public-version sections only; no full-book review, numerical control replication, empirical pricing result, or intent finding.
 
 Rights or Access: Source CC BY-NC-ND 4.0; original commentary and links published, unchanged PDF kept local.; Public full text; selected sections inspected
+
+---
+
+### additional:economic-models-evidence-and-policy | Economic Models, Evidence, and Policy Authority
+
+Source URL: https://www.theglobalcurrents.com/p/economics-is-not-a-real-science
+
+Modules: M1, M6, M9
+
+Priority: optional
+
+Focus: Paired assessment of economic models and criticism: institutional mechanisms, empirical scope, compensation, and reasons for policy authority.
+
+Teaching Suggestion: Sessions 1, 10, and 14; optional 25-minute source comparison and hypothetical renewal-price application.
+
+Cautions: Bounded comparison of three examples; no discipline-wide verdict, empirical replication, or finding of intentional misconduct.
+
+Rights or Access: Source redistribution permission not established; original commentary and links published, source copies kept local.; Public essay and selected primary-source passages inspected

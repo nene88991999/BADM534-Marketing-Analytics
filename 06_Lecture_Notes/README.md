@@ -167,3 +167,7 @@ M6 §6.46.7 and M9 §9.57.9 connect the [juking-the-rigor argument](../01_Resour
 ## Prediction, Evidence, and Permission
 
 M2 §2.33.8, M6 §6.59.1, M7 §7.1.4, and M9 §9.94.5 connect measured targets, causal premises, policy-dependent validation, and the principle of use. The [source guide](../01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md) records selected public passages from Hardt and Recht (2022). The [optional LLM exercise](../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) requires a claim-transition table, the strongest defense, personal objections, and a revision condition.
+
+## Economic Models, Evidence, and Policy Authority
+
+M1 §1.24.2, M6 §6.59.2, and M9 §9.94.6 distinguish conditional results, empirical applicability, and reasons for a policy. The [paired source assessment](../01_Resources/48_Statistical_Virtues_and_Ontology/ECONOMICS_AND_SCIENTIFIC_RIGOR.md) compares the economics-teaching essay with public primary sources on money creation, minimum wages, and trade. Sessions 1, 10, and 14 use the comparison within existing discussion time. The [optional LLM exercise](../07_Labs/Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md) requires the strongest qualifying passage, a revised criticism, and a Scanlonian comparison of feasible rules. Its five phases fit Session 14's existing 25-minute activity after preparatory reading; grading and meeting allocations are unchanged.

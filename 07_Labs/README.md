@@ -56,3 +56,7 @@ The [replication and deliberation activity](Tobacco_Advertising/README.md) conne
 ## Metrics and Consumer Protection
 
 [Metrics, Missed Harm, and the Use of Rigor](Evidence_Standards/METRICS_AND_MISSED_HARM.md) is optional ungraded practice connecting Sessions 2, 6, and 14. It includes a reproducible comparison, staged LLM instructions, a strong defense of pooling, and a decision memo about the reasons owed to affected customers.
+
+## Economic Models and Policy Recommendations
+
+The [paired-reading extension](Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md) adds optional, ungraded practice assessing an economic argument and its criticism, followed by a Scanlonian comparison of hypothetical renewal-pricing rules. It uses the existing 25-minute Session 14 activity after preparation.

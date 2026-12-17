@@ -162,6 +162,8 @@ model answers or counting how many models agree.
 
 Keep a short disagreement log. If one model claims that a policy was deployed and another calls it a counterfactual, return to the source. If they agree on the source but disagree about the weight of privacy and access, state that normative disagreement explicitly. Model consensus is not independent corroboration.
 
+Record your initial criticism, the source passage that most strongly qualifies it, and the revised criticism. Distinguish a claim made by the paper from a broader use made by a commentator or by you. A model may already acknowledge an exception while its policy recommendation still requires further support. Apply the same evidentiary standards to each side. The [economic-models exercise](../../07_Labs/Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md) supplies a paired reading and prompts for this comparison; it leaves the 50-paper selection unchanged.
+
 ## 7. Reach a Provisional Judgment and a Revision Condition
 
 Use one of the collection's conclusion categories, or write a more precise qualified conclusion. State the particular principle being judged and the premises on which the judgment depends. Give the strongest remaining objection to your position. Identify evidence that would change your view and an institutional revision that addresses the central burden.

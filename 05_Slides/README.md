@@ -159,3 +159,7 @@ Session 14 slide 19, “Juking the Rigor,” connects the existing numerical dia
 ## Prediction and the Authority to Act
 
 Sessions 2, 10, 11, and 14 connect construct interpretation, causal checks, policy-dependent validation, and the Scanlonian principle of use. The [reading guide](../01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md) records source scope. The [optional pricing exercise](../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) is a case choice within the existing Session 14 midpoint period. All meetings retain 45 slides and 170 minutes.
+
+## Economic Models, Evidence, and Policy Authority
+
+M1 §1.24.2, M6 §6.59.2, and M9 §9.94.6 distinguish conditional results, empirical applicability, and reasons for a policy. The [paired source assessment](../01_Resources/48_Statistical_Virtues_and_Ontology/ECONOMICS_AND_SCIENTIFIC_RIGOR.md) compares the economics-teaching essay with public primary sources on money creation, minimum wages, and trade. Sessions 1, 10, and 14 use the comparison within existing discussion time. The [optional LLM exercise](../07_Labs/Evidence_Standards/ECONOMIC_MODELS_AND_POLICY.md) requires the strongest qualifying passage, a revised criticism, and a Scanlonian comparison of feasible rules. Its five phases fit Session 14's existing 25-minute activity after preparatory reading; grading and meeting allocations are unchanged.
