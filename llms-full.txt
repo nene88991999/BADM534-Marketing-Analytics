@@ -12,7 +12,7 @@ Generated from course.json and the source files identified below. This file cont
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-12-16",
+  "updated_on": "2026-12-17",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -688,12 +688,14 @@ Generated from course.json and the source files identified below. This file cont
     "01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md",
     "03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md",
     "01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md",
-    "07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md"
+    "07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md",
+    "01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md",
+    "07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-12-16",
+    "updated_on": "2026-12-17",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -737,12 +739,12 @@ Generated from course.json and the source files identified below. This file cont
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "juking-the-rigor-model-constructs-and-authority",
+    "revision": "prediction-evidence-and-permission",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 210,
-    "pages": 901,
+    "pages": 902,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -1106,11 +1108,11 @@ Generated from course.json and the source files identified below. This file cont
     "verified_on": "2026-11-06",
     "pages": 304,
     "figures_count": 48,
-    "updated_on": "2026-12-16",
+    "updated_on": "2026-12-17",
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
-    "revision": "juking-the-rigor-model-constructs-and-authority"
+    "revision": "prediction-evidence-and-permission"
   },
   "ai_experimentation_pricing": {
     "resources": "01_Resources/16_AI_Experimentation_and_Pricing/README.md",
@@ -2284,11 +2286,11 @@ Generated from course.json and the source files identified below. This file cont
     "metrics_guide": "01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md"
   },
   "statistical_virtues_and_ontology": {
-    "updated_on": "2026-12-16",
+    "updated_on": "2026-12-17",
     "guide": "01_Resources/48_Statistical_Virtues_and_Ontology/README.md",
     "catalog": "01_Resources/48_Statistical_Virtues_and_Ontology/catalog.json",
-    "source_records": 19,
-    "new_local_source_copies": 5,
+    "source_records": 20,
+    "new_local_source_copies": 6,
     "sections": [
       "M1 \u00a71.24",
       "M6 \u00a76.46.6",
@@ -2302,7 +2304,9 @@ Generated from course.json and the source files identified below. This file cont
     "figure": "06_Lecture_Notes/figures/M09_statistical_virtues_and_ontology.tex",
     "scope": "Criticism of consequential substitutions between a representation and a broader claim; separate statistical, ontological, epistemic, and normative premises. Includes a serious empiricist reply.",
     "metrics_guide": "01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md",
-    "metrics_practice": "07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md"
+    "metrics_practice": "07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md",
+    "prediction_guide": "01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md",
+    "prediction_practice": "07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md"
   },
   "online_engagement_and_agency": {
     "updated_on": "2026-11-27",
@@ -2910,6 +2914,30 @@ Generated from course.json and the source files identified below. This file cont
     "choice_extension": "Information provision, comprehension, feasible action, voluntary delegation, and the selective representation supplied by analytical tools.",
     "measurement_use_extension": "Ten-item checklist on whether and how to measure; diagnostic and incentive uses, acquisition and opportunity costs, practitioner and customer participation, goal diversion, trade-offs, and limits of transparency. Optional 15\u201320-minute LLM exercise.",
     "model_authority_extension": "Model definition, conditional result, empirical interpretation, and institutional decision. M6 \u00a76.46.7, M9 \u00a79.57.9, Session 14 slide 19, and optional ten-minute LLM exercise."
+  },
+  "prediction_evidence_and_permission": {
+    "updated_on": "2026-12-17",
+    "guide": "01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md",
+    "practice": "07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md",
+    "source_catalog": "01_Resources/48_Statistical_Virtues_and_Ontology/catalog.json",
+    "source_id": "V20",
+    "source": "https://mlstory.org/pdf/patterns.pdf",
+    "source_version": "Compiled June 8, 2026; cite Hardt and Recht (2022)",
+    "reading_scope": "Selected sections: public printed pp. 50\u201351, 173\u2013175, 215\u2013217, 261\u2013266, and 268\u2013271. No full-book review or control-example replication.",
+    "sections": [
+      "M2 \u00a72.33.8",
+      "M6 \u00a76.59.1",
+      "M7 \u00a77.1.4",
+      "M9 \u00a79.94.5"
+    ],
+    "sessions": [
+      2,
+      10,
+      11,
+      14
+    ],
+    "graded": false,
+    "scope": "Original hypothetical pricing and retention applications; extended Scanlonian Audit and interview/call prompts. No new empirical results, changed case inventory, or grading requirements."
   }
 }
 ```
@@ -4042,6 +4070,10 @@ M2 §2.33.7, M8 §8.34.3, and M9 §9.57.8 apply the closing measurement checklis
 
 M6 §6.46.7 and M9 §9.57.9 connect the [juking-the-rigor argument](../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md#juking-the-rigor-model-constructs-and-institutional-authority) to the premises linking a model’s constructs to empirical claims and decisions about customers. The numerical example and its matched-calibration result are unchanged.
 
+## Prediction, Evidence, and Permission
+
+M2 §2.33.8, M6 §6.59.1, M7 §7.1.4, and M9 §9.94.5 connect measured targets, causal premises, policy-dependent validation, and the principle of use. The [source guide](../01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md) records selected public passages from Hardt and Recht (2022). The [optional LLM exercise](../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) requires a claim-transition table, the strongest defense, personal objections, and a revision condition.
+
 ---
 
 ## Source: 06_Lecture_Notes/Preface.md
@@ -4940,6 +4972,10 @@ The closing measurement checklist (Muller, 2018, pp. 177–183) informs Session 
 
 Session 14 slide 19, “Juking the Rigor,” connects the existing numerical diagram to the gap between a model’s declared scope and the authority assigned to it. Presenter notes distinguish the philosophical passage (Azzouni, 2010, pp. 56–57) from the original course application and preserve the matched-calibration defense.
 
+## Prediction and the Authority to Act
+
+Sessions 2, 10, 11, and 14 connect construct interpretation, causal checks, policy-dependent validation, and the Scanlonian principle of use. The [reading guide](../01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md) records source scope. The [optional pricing exercise](../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) is a case choice within the existing Session 14 midpoint period. All meetings retain 45 slides and 170 minutes.
+
 ---
 
 ## Source: 05_Slides/AGENTS.md
@@ -5681,6 +5717,10 @@ Supplied chapter 16, pp. 177–183 supplies checklist items 1–10 and the concl
 
 Supplied pp. 56–57 of *Talking About Nothing* (Azzouni, 2010), the publisher introduction abstract, and the public author-summary extract (2012) support the model-authority comparison in M6 §6.46.7 and M9 §9.57.9. The excerpt characterizes a competing philosophical position. Its application to “juking the rigor” is original course analysis. Catalog record V19 documents the inspected scope; the full book and full symposium summary were not reviewed.
 
+## Prediction, Evidence, and Permission
+
+Collection 48, V20 supplies selected passages from Hardt and Recht (2022), with public-version locators and source access recorded in the [guide](../01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md). M2 §2.33.8 treats recorded targets and customer constructs; M6 §6.59.1 matches checks to causal premises; M7 §7.1.4 evaluates a forecast after the offer policy changes; M9 §9.94.5 connects evidence to the Scanlonian principle of use. Sessions 2, 10, 11, and 14 retain their existing slide counts and timing. Pricing, retention, and interview examples are course applications. The feedback-control result remains conditional and has not been numerically reproduced.
+
 ---
 
 ## Source: 03_Data_and_Code/mHealth/recurring_examples/results/VISUALIZATION.md
@@ -6274,6 +6314,10 @@ Session 5, slide 43, distinguishes price sensitivity from household disadvantage
 
 Within the existing coverage, Session 2 uses audience and elicitation to explain data production; Session 7 compares pricing accounts and their coding; Session 14 examines justified reliance and correction. The [conference-call extension](../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) is optional practice. No meeting, grade weight, or midpoint allocation changes.
 
+## Prediction, Evidence, and Permission
+
+Session 2 slide 42 connects the recorded target to its customer construct (M2 §2.33.8). Session 10 slide 6 matches statistical checks to causal premises (M6 §6.59.1). Session 11 slide 18 examines the action rule and changes in the validation population (M7 §7.1.4). Session 14 slides 19 and 23 connect these premises to the Scanlonian Audit (M9 §9.94.5). [From Prediction to Permission](../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) supplies an optional case within the existing 25-minute activity. No scheduled time or assessment requirement changes.
+
 ---
 
 ## Source: 02_Syllabus/TEACHING_PLAN.md
@@ -6647,6 +6691,10 @@ Both sources were checked on November 2, 2026. Other dates and legal claims in t
 ## Research Interviews and Investor Calls
 
 [Pricing Accounts Across Research Interviews and Investor Calls](INTERVIEWS_AND_INVESTOR_CALLS.md) extends this exercise with the NY Fed pricing interviews and a contemporaneous public call. It compares elicitation, disclosure incentives, actual pricing evidence, and data as artifacts. The fixed numerical corpus and existing analyses remain the starting point; no paired interview-call data or estimated audience effect is supplied.
+
+## Statements and Intended Constructs
+
+The [interview and investor-call exercise](INTERVIEWS_AND_INVESTOR_CALLS.md#the-statement-and-its-intended-construct) distinguishes a coded utterance, inferred practice, audience explanation, and consumer consequence. Its added prompt preserves unmatched firms and periods and requires additional evidence before attributing sanitization or candor. No source records, classification results, or numerical calculations change.
 
 ---
 
@@ -9980,6 +10028,8 @@ Suppose a seller moves from estimated preferences to modeled surplus, then from 
 
 An unequal evidential burden can arise if modeled benefits receive immediate institutional standing while complaints require causal evidence that affected customers cannot obtain. Compare the reasons for that arrangement with feasible investigation, provisional protection, and correction. Dependable evidence can protect people from false accusations and costly restrictions. The justification must also address the person whose serious concern would otherwise disappear. In the synthetic pooling example, lower actual false flags and equal detection after matched calibration remain part of that comparison. Criticism of an unsupported assurance preserves those methodological results and requires separate evidence for any allegation of intentional manipulation.
 
+The [prediction and action assessment](../../01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md) follows these transitions through a hypothetical pricing defense. M9 §9.94.5 connects the evidence ledger to the principle of use; M6 §6.59.1 specifies the distinct premises addressed by statistical and causal checks.
+
 ## 9.58 A Reasonable Principle for Acting Under Uncertainty
 
 A public authority must decide what to do while people remain exposed to a possible harm. The question has ontological, epistemic, and normative premises. Keeping these premises distinct prevents both an unsupported accusation and a policy that silently assigns all uncertainty to those least able to bear it.
@@ -11536,6 +11586,14 @@ For each case, compare the reasons for the proposed principle with the reasons f
 The solid paths require both an objection and its strongest defense before a provisional judgment. The dashed paths return unresolved factual premises to evidence collection and successful challenges to revision of the principles. A conclusion can defend the proposed rule, support an objection, or remain unresolved. Its revision condition identifies the evidence or institutional change that would alter the judgment.
 
 An LLM can organize an evidence ledger, suggest a counterexample, and reconstruct a defense. Its simulated response supplies no testimony from affected people, and agreement across models supplies no independent verification. A study of intertemporal choices finds material differences between LLM responses and human benchmarks, with sensitivity to model, language, and prompting (Goli and Singh, 2024, [public manuscript](https://arxiv.org/pdf/2305.02531), discussion). Read and verify the passages supporting consequential claims, distinguish hypotheses from observed burdens, and supply the final judgment personally. The [student workflow](../../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md) and [report template](../../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_TEMPLATE.md) provide prompts, a source record, and a disagreement log.
+
+### 9.94.5 From Predictive Performance to Permission
+
+\noindent Suppose a seller defends personalized renewal prices by claiming accurate purchase prediction, successful robustness checks, and higher estimated consumer surplus. This hypothetical defense combines a predictive result, an account of causation, a welfare interpretation, and a principle governing customer treatment. Granting the predictive achievement makes the remaining premises easier to locate. Identify what the recorded purchase represents, how a changed price affects behavior, which interests enter surplus, and how burdens are distributed among persons.
+
+Match each supporting check to the claim it addresses. A held-out prediction result, a sampling assessment, and evidence about assignment answer different questions (Hardt and Recht, 2022, chapters 8 and 10; [reading guide](../../01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md)). The principle of use additionally requires reasons that address a person facing higher prices or reduced access, alongside reasons from those who benefit. A complaint deserves examination without automatically defeating the policy. A feasible alternative has its own costs and burdens.
+
+Rigor is juked when a valid answer to a narrow technical question acquires authority over a broader decision without the additional evidence and reasons that decision requires. This criticism specifies the unsupported transition. It preserves valid estimation, justified causal inference, and a defensible policy when their premises hold. The [optional exercise](../../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) requires students to retain the strongest favorable evidence, compare principles, and specify what would change their conclusion. Its feedback extension asks whether the policy changes who enters later validation records.
 
 ---
 
@@ -21059,6 +21117,10 @@ The [measurement-use extension](METRICS_AND_MISSED_HARM.md#choosing-whether-and-
 
 The [model-constructs extension](METRICS_AND_MISSED_HARM.md#model-constructs-and-institutional-authority) adds optional ten-minute practice on “juking the rigor.” Students reconstruct the transitions from modeled preferences to welfare, individual burdens, and permission, then assess the evidential demands imposed on the firm and the customer.
 
+## From Prediction to Permission
+
+Use [From Prediction to Permission](PREDICTION_TO_PERMISSION.md) for optional 25-minute practice or as a case choice within Session 14's existing activity. Staged LLM prompts assess a hypothetical pricing defense, match checks to premises, preserve the strongest reply, and record a revision condition. Extensions examine policy-dependent validation and the interpretation of interview and conference-call statements.
+
 ---
 
 ## Source: 03_Data_and_Code/Data_Production/artifact_results/README.md
@@ -21257,7 +21319,7 @@ Begin with V01 on abstraction, V02 on ontology and knowledge, V04 on records and
 
 ## Catalog and Access
 
-The 19 records in [catalog.json](catalog.json) use IDs V01–V19 local to this folder and overlap with earlier course collections. Their counts are not unique additions to the full library. Each record states the inspected passage and the application. Five newly retrieved source copies remain in the ignored `readings/` directory in Dropbox. Public teaching files contain original analysis, citations, and links. The published V10 article carries CC BY-NC-ND 4.0; the saved copy is an author preprint and is kept local. The Gutenberg endpoint for V01 and the journal PDF endpoint for V10 were unavailable during retrieval.
+The 20 records in [catalog.json](catalog.json) use IDs V01–V20 local to this folder and overlap with earlier course collections. Their counts are not unique additions to the full library. Each record states the inspected passage and the application. Six newly retrieved source copies remain in the ignored `readings/` directory in Dropbox. Public teaching files contain original analysis, citations, and links. The published V10 article carries CC BY-NC-ND 4.0; the saved copy is an author preprint and is kept local. The Gutenberg endpoint for V01 and the journal PDF endpoint for V10 were unavailable during retrieval.
 
 [Source and course verification](VERIFICATION.md) records the checks on the catalog, generated documents, code listings, and lesson.
 
@@ -21438,6 +21500,10 @@ The additional passages support [information, consumer choice, and responsibilit
 The [ten-item measurement-use checklist](METRICS_AND_CONSUMER_HARM.md#decide-whether-and-how-to-measure) adapts chapter 16 to diagnostic and incentive uses, costs, alternatives, participation, goal diversion, and the limits of transparency. The [optional student task](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md#choosing-whether-and-how-to-measure) requires a decision memo and an independent LLM challenge. M2 §2.33.7, M8 §8.34.3, and M9 §9.57.8 develop the underlying comparisons.
 
 V19 adds supplied pp. 56–57 from *Talking About Nothing* (Azzouni, 2010), with the publisher introduction abstract and the public extract of the author’s 2012 symposium summary. The [juking-the-rigor discussion](METRICS_AND_CONSUMER_HARM.md#juking-the-rigor-model-constructs-and-institutional-authority) separates the philosophical position examined in the passage from the course application to model authority. M6 §6.46.7, M9 §9.57.9, Session 14 slide 19, and an optional LLM extension examine the additional premises needed to turn a conditional result into reassurance. Full source texts were not reviewed.
+
+## V20: Prediction, Evidence, and the Authority to Act
+
+The [source guide](PATTERNS_PREDICTIONS_AND_ACTIONS.md) connects selected passages from *Patterns, Predictions, and Actions* (Hardt and Recht, 2022) to M2 §2.33.8, M6 §6.59.1, M7 §7.1.4, and M9 §9.94.5. It preserves the public version, reading scope, conditional feedback example, and original marketing applications. The [optional exercise](../../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) traces claims from measurement to permission and requires the strongest defense. The unchanged public PDF is stored locally under the license recorded in V20.
 
 ---
 
@@ -23301,6 +23367,10 @@ For preparation or a later independent assessment, use the [student LLM workflow
 ## Personalized-Pricing Option
 
 Use [Assessing Public Reassurance About Personalized Pricing](../../07_Labs/Scanlon_Pricing/PUBLIC_REASSURANCE.md) as a source choice within the five existing phases. Compare the majority-benefit claim with the distribution of burdens, conditional competition findings, and actual policy exceptions. Grant exact knowledge of the commercial result and identify the justification still owed to an affected person. Preserve the distinction between the commentary's verified wording and an analytical reconstruction.
+
+## Prediction and Permission Option
+
+Use [From Prediction to Permission](../../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) within the same 3, 5, 7, 6, and 4-minute phases. Grant the hypothetical seller's historical predictive achievement, then assess the transitions to causal effects, welfare, individual burdens, and permission. Complete the evidence table, state competing principles, preserve the strongest defense, and identify a revision condition. The optional feedback question examines changes in the later validation population. The hypothetical claim supplies no new empirical finding.
 
 ---
 
@@ -31404,6 +31474,10 @@ The [verification record](VERIFICATION.md) identifies the checks completed for t
 
 M9 §9.94 develops the distinction between commercial effectiveness and justified use. Session 14 offers the cases within its existing 25-minute discussion. The collection also supports consumer choice in M4, social advertising in M5, interpretation of experiments in M6, and objective selection in M7. Activities remain optional teaching resources and establish no new assessment requirements.
 
+## Claim Transitions and the Principle of Use
+
+The [student workflow](AUDIT_WITH_LLM.md#31-trace-the-transitions-between-claims) and [report template](AUDIT_TEMPLATE.md#transitions-from-evidence-to-action) now include a table connecting the measured target, prediction, causal interpretation, welfare, individual burdens, and permission. Use [From Prediction to Permission](../../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) for a hypothetical practice case. The 50 selected papers and their completed case assessments remain the same; the addition strengthens the procedure for independent reading.
+
 ---
 
 ## Source: 01_Resources/60_Marketing_Science_Scanlon_2020_2025/SCANLONIAN_AUDIT.md
@@ -31695,6 +31769,25 @@ direct human checking. Do not claim replication from reading a PDF.
 
 For statistical claims, check the unit of assignment and analysis, dependence or clustering, attrition, missingness, multiple comparisons where relevant, precision, and the match between the estimated comparison and the proposed use. Ask whether the paper gives enough information to assess the issue. These checks do not constitute a new statistical result. A power calculation, replication, or sensitivity analysis requires appropriate data or reported quantities, explicit assumptions, and verified computation.
 
+### 3.1 Trace the Transitions Between Claims
+
+Before formulating the principle, identify every step from the measured target to the proposed action. Use the [claim-transition guide](../48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md) and the corresponding table in the report template. A paper may establish some steps while leaving others outside its purpose. Preserve that scope and assess the actual use being proposed.
+
+~~~text
+For each transition in our argument, record the starting claim, proposed
+conclusion, additional premise, existing evidence, relevant check, and
+remaining gap. Distinguish the recorded target, prediction, causal effect,
+modeled welfare, individual burdens, and permission. Include changes in
+the validation population caused by the policy when relevant.
+
+Match each robustness check to the premise it assesses. Preserve genuine
+achievements and the strongest defense. Do not infer that model dependence
+invalidates a result or that an unsupported transition proves misconduct.
+Mark a transition not applicable when our proposed use does not require it.
+~~~
+
+For a short practice run, use [From Prediction to Permission](../../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md). Its personalized-pricing claim is explicitly hypothetical. When assessing a real paper, replace that claim with a verified passage and distinguish the paper's conclusion from any broader interpretation proposed by you or another audience.
+
 ## 4. State Competing Principles
 
 A principle specifies who may do what, to whom, for what purpose, under which conditions. Avoid a principle that builds the conclusion into its language, such as “firms may exploit people.” State the strongest plausible rule a defender could endorse, then a feasible alternative. The alternative might change disclosure, consent, the objective, exposure limits, review rights, or the availability of a service.
@@ -31850,6 +31943,19 @@ Course context revision: [Commit or unknown]
 | E1 | | Descriptive / predictive / causal / theoretical / counterfactual / source recommendation | | Brief passage or table/figure reference | | | Checked / unresolved |
 
 [State the strongest favorable finding and the strongest limitation. Include uncertainty and the actual deployment status. No entry should imply that reading a paper replicates its results.]
+
+## Transitions from Evidence to Action
+
+| Starting Claim | Proposed Conclusion | Additional Premise | Existing Support and Locator | Relevant Check | Remaining Gap or Not Applicable |
+| --- | --- | --- | --- | --- | --- |
+| Recorded target | Customer construct | | | | |
+| Prediction | Effect of changing the policy | | | | |
+| Estimated response | Welfare interpretation | | | | |
+| Average result | Individual burdens | | | | |
+| Historical validation | Continued use under the new policy | | | | |
+| Outcome evidence | Permission under a principle | | | | |
+
+[Use only the transitions required by your argument. Preserve a valid result at each stage. Match robustness checks to their actual purpose. Identify which broader claims come from the paper, another audience, or your own proposed application.]
 
 ## Competing Principles
 
@@ -34125,6 +34231,20 @@ Deliver a source table, the two predictions, coded cases with contrary evidence,
 
 Use the comparison as an extension of S07's source-and-claim discussion. Apply the same distinction between an announced recovery plan and a realized customer charge already used in the utility-call activity. In Session 2, identify how a transcript and a code become different research artifacts. In Session 14, defend the principle governing reliance on such evidence and the feasible terms of correction. These applications preserve the existing meeting and assessment structure.
 
+## The Statement and Its Intended Construct
+
+For each coded passage, distinguish the utterance, the inferred pricing practice, the audience explanation, and the consequence for consumers. A cost-pressure account and a pricing-power account could both be true or refer to different products and periods. Identify transaction records, internal decision dates, or matched questioning that could distinguish these explanations. Preserve anonymous interview identities, unmatched samples, and the fixed call corpus's later period. No difference in wording alone identifies sanitization or investor candor.
+
+Use the [prediction and action guide](../../01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md) to assess what each check supports. Coder agreement concerns the classification procedure; it supplies no independent verification of implemented conduct.
+
+~~~text
+Trace this passage from statement to conduct, audience explanation, and
+consumer consequence. For each transition, identify the additional premise
+and evidence needed. Preserve the possibility that both accounts are true.
+Do not invent matched firms, interviews, transaction data, or intent.
+State what the coding procedure establishes and what remains unresolved.
+~~~
+
 ## Metric Incentives and the Coding Rule
 
 The [metrics and missed-harm exercise](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) examines whether a favorable coded statement is being treated as evidence of a favorable customer outcome. Preserve the original account, audience, coding definition, exclusions, and unresolved cases. The source guide connects this distinction to measurement incentives and reclassification (Muller, 2018, chapter 2, pp. 23–25). A change in the recorded series can reflect its production or classification; identifying an actual pricing change or deliberate misrepresentation requires further evidence.
@@ -34311,6 +34431,10 @@ Evaluate estimation error, group detection, actual false flags, exposure, and th
 
 The marketing examples, statistical critique, reporting rule, and student tasks are original course applications. The user-supplied photographs and copyrighted source pages are not included in the public course repository.
 
+## Prediction, Causal Premises, and Permission
+
+The [prediction and action guide](PATTERNS_PREDICTIONS_AND_ACTIONS.md) extends the institutional-authority argument to a hypothetical personalized-pricing defense. Its table identifies the premises needed to connect a recorded target, prediction, causal effect, welfare calculation, individual burdens, and permission. The [student exercise](../../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) preserves genuine predictive performance and requires a serious defense of the proposed policy before judgment.
+
 ---
 
 ## Source: 07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md
@@ -34424,11 +34548,156 @@ Verify the LLM's source attributions and rewrite the hypothetical assurance with
 
 ---
 
+## Source: 01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md
+
+# Prediction, Evidence, and the Authority to Act
+
+By Nathan Yang
+
+A seller considering personalized prices needs a prediction of purchases, an account of how prices change those purchases, and reasons for imposing the resulting terms. A successful calculation can contribute to this decision while leaving another premise unresolved. The relevant assessment follows each transition from a recorded outcome to a claim about customers and then to a principle of use.
+
+## Selected Reading
+
+Features and targets encode measurement choices. Additional observations can improve prediction of an inadequate target. Statistical stability under resampling does not establish causal assumptions. In a constructed feedback-control example, more accurate state measurement increases sensitivity to model mismatch. Actions can also change the population and relationships supporting a forecast (Hardt and Recht, 2022, public version compiled June 8, 2026).
+
+| Reading | Public-Version Pages | Question for Discussion |
+| --- | --- | --- |
+| [Measurement](https://mlstory.org/features.html) | 50–51 | What procedure connects a record to its intended construct? |
+| [Lessons from Measurement](https://mlstory.org/data.html) | 173–175 | What would validate the interpretation of the target? |
+| [Limitations of Causal Inference in Practice](https://mlstory.org/causal-practice.html) | 215–217 | Which assumptions need substantive evidence beyond statistical stability? |
+| [The Limits of Learning in Feedback Loops](https://mlstory.org/rl.html) | 261–266 | Which modeled relationships must remain reliable after action? |
+| [Epilogue](https://mlstory.org/epilogue.html) | 268–271 | How might the decision alter the evidence supporting it? |
+
+The feedback example establishes a possibility under specified linear-system assumptions. Its marketing use below is an analogy; no pricing instability is estimated. The causal discussion also considers successful observational work. Source criticism therefore preserves the conditions under which a method provides dependable evidence.
+
+## Trace the Claim to the Decision
+
+Consider the hypothetical statement: “Our personalized-pricing model predicts purchases accurately, passes robustness checks, and increases estimated consumer surplus; therefore the policy benefits customers.” These are invented claims for assessment, with no underlying firm or dataset. The statement combines several comparisons whose evidential requirements differ.
+
+| Transition | Evidence or Reason Needed in This Hypothetical Case |
+| --- | --- |
+| Recorded purchase to willing continuation | Timing of offers, cancellation requests, available alternatives, and the meaning of the recorded choice |
+| Accurate purchase prediction to the effect of a price change | The assignment process, support for relevant prices, competing causes, and the intended intervention |
+| Estimated responses to consumer surplus | A defended welfare interpretation, outside options, constraints, and relevant unpriced consequences |
+| Average surplus to the position of an affected person | Distribution of burdens and benefits, including excluded customers and unresolved individual effects |
+| Favorable modeled outcome to permission | Competing principles, feasible alternatives, personal objections, and a route to review |
+| Historical validation to continued use | Evidence about behavioral adaptation, selection into later records, and changes in the policy or environment |
+
+Each successful check should retain its force. Verified arithmetic supports the computed result. A well-designed experiment can support its causal contrast. Neither fact makes an unsupported transition disappear. **Rigor is juked when a valid answer to a narrow technical question acquires authority over a broader decision without the additional evidence and reasons that decision requires.** An allegation of deliberate manipulation requires separate evidence about conduct and intent.
+
+The existing [conditional-pooling comparison](../../03_Data_and_Code/Heterogeneity_and_Consumer_Protection/METHOD_CROSSWALK.md) makes the distinction concrete. Its average estimation error improves, while detection changes under the chosen posterior rule. Actual false flags also change, and matching their rate restores equal detection. The institutional question concerns how the result is used to decide whether a possible burden receives investigation. A criticism that suppresses the calibration result would itself misrepresent the evidence.
+
+## Statements, Conduct, and Audience
+
+In the [interview and investor-call comparison](../../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md), a coded passage first measures a statement made in a particular setting. Interpreting it as a pricing practice requires evidence about timing, implementation, and the speaker's access to the decision. Interpreting it as an audience response additionally requires a comparison that addresses differences in firms, periods, prompts, and disclosure conditions.
+
+Suppose an executive describes cost pressure in an interview and pricing power in an investor call. Both statements could be accurate, refer to different products, or reflect different emphasis. Students should preserve these explanations and identify records that discriminate among them. Label agreement among coders concerns the classification procedure; it does not independently corroborate the practice. The current anonymous interview evidence cannot be paired with identified issuers, and the fixed call corpus begins later. These restrictions remain part of the interpretation.
+
+## Policy Changes and Later Validation
+
+Suppose a subscription service gives retention discounts to customers with high predicted cancellation risk. Next month's retained customers are partly selected by that intervention. Comparing forecast error only among retained accounts can conceal performance for people who left. A useful evaluation fixes the eligible population at the decision date, retains outcomes for all eligible groups where observable, records the offer policy, and distinguishes the prediction target from the intervention's effect.
+
+The optional advanced question is whether a more accurate risk score would improve this policy if the assumed response to a discount were wrong. Specify which component improves and which remains misspecified. A strong answer can defend the improved predictor while recommending a different action rule, a prospective comparison, or limits on exposure. No general claim that accuracy causes harm follows from this hypothetical case.
+
+## Course Placement and Practice
+
+Use M2 §2.33.8 for records and constructs, M6 §6.59.1 for checks and causal premises, M7 §7.1.4 for policy-dependent validation, and M9 §9.94.5 for the Scanlonian comparison. The [25-minute optional exercise](../../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) includes staged LLM prompts, a claim-transition table, the strongest defense, and a revision condition. The [Scanlonian Audit instructions](../60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md) apply the same table to an individually verified paper.
+
+## Source, Version, and Access
+
+Hardt, Moritz, and Benjamin Recht (2022). *Patterns, Predictions, and Actions: Foundations of Machine Learning*. Princeton University Press. The [authors' website](https://mlstory.org/) requests citation of this print edition. The downloaded [public PDF](https://mlstory.org/pdf/patterns.pdf) uses the subtitle *A Story About Machine Learning* and reports a June 8, 2026 compilation date. Its printed pages are ten below the one-based PDF page numbers. The print edition's pagination was not checked.
+
+The inspected scope is the named sections and their qualifications, not a complete reading or replication of the book. Catalog V20 records the local copy, hash, access date, and license. The unchanged source remains in the ignored local reading library. Public course files contain original commentary and links. The license is CC BY-NC-ND 4.0; no modified source edition is distributed. The pricing and interview applications are original course analysis.
+
+---
+
+## Source: 07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md
+
+# From Prediction to Permission
+
+By Nathan Yang
+
+## Decision and Course Status
+
+A seller must decide whether to introduce personalized renewal prices. Assess the argument offered for the policy, then compare it with a feasible alternative. This is optional, ungraded practice. It can replace a case within Session 14's existing 25-minute activity. Assessment-specific AI permissions remain governed by released course requirements.
+
+Read the [source guide](../../01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md), M9 §9.94.5, and the [Scanlonian Audit workflow](../../01_Resources/60_Marketing_Science_Scanlon_2020_2025/AUDIT_WITH_LLM.md). Use the public passages you can actually access. Record the model name, date, supplied files, and source version. This exercise requires no API, paid model, confidential data, or automated agent system.
+
+## Hypothetical Claim
+
+“Our personalized-pricing model predicts purchases accurately, passes robustness checks, and increases estimated consumer surplus; therefore the policy benefits customers.”
+
+The claim is invented. No sample, error rate, causal design, surplus estimate, or deployment is supplied. Keep those quantities unresolved. For the discussion, grant that the purchase predictions are accurately evaluated on a held-out sample from the historical policy. This grant gives the defense a meaningful achievement while leaving the other transitions available for assessment.
+
+## 1. Separate the Claims: Three Minutes
+
+Write the firm's decision, eligible customers, renewal horizon, intended outcome, and proposed alternative. Mark unspecified facts as unresolved. The alternative might retain uniform renewal prices, allow bounded personalization with review, or gather further evidence. State its likely costs without inventing magnitudes.
+
+~~~text
+Assess the supplied hypothetical pricing argument. Separate measurement,
+held-out prediction, causal interpretation, modeled welfare, individual
+burdens, and permission. Preserve the granted predictive achievement.
+For each transition, name the additional premise and a feasible source of
+support. Give concise explanations, not a hidden reasoning transcript.
+Do not invent data, citations, customer testimony, or author intent.
+~~~
+
+## 2. Complete the Evidence Table: Five Minutes
+
+| Claim or Transition | Existing Support | Additional Premise | Relevant Check | Status |
+| --- | --- | --- | --- | --- |
+| Historical purchase prediction | Granted for this exercise | Applicability to the proposed use | Define target, population, horizon, and policy | Granted / unresolved |
+| Price change to purchase response | | | | |
+| Purchase response to consumer surplus | | | | |
+| Average result to individual burdens | | | | |
+| Proposed policy to later validation | | | | |
+| Outcome evidence to permission | | | | |
+
+Match the check to the premise. Recomputing a table checks arithmetic. Resampling examines a specified sampling procedure. An alternative identification argument addresses a competing cause. A welfare or authority claim requires its own substantive defense. Record the useful information provided by each check even when a broader claim remains unresolved.
+
+## 3. Compare Principles: Seven Minutes
+
+State a charitable principle P permitting the proposed use and an implementable alternative Q. Identify the strongest individual reason against each. Consider a customer receiving a discount as well as a customer facing a burden. Preserve costs of mistaken restriction, loss of access, and investigation. A modeled aggregate gain supplies information without ranking all these reasons by itself.
+
+~~~text
+Using only the completed evidence table, formulate P and Q. Specify who may
+act, the affected customers, limits on the action, and review rights.
+Give the strongest personal reason against each principle. Distinguish
+supported premises from hypothetical concerns. Explain what would make
+the proposed alternative feasible and what remains unknown.
+~~~
+
+## 4. Challenge the Criticism: Six Minutes
+
+In a fresh chat if convenient, supply the same packet and table. Ask for the strongest defense of P. A second model is optional; its agreement supplies no independent evidence. Preserve any valid correction to your critique.
+
+~~~text
+Defend P as strongly as the packet permits. Identify a transition that our
+criticism has treated unfairly, and a condition under which deployment
+would be justified. Then test your defense against the strongest objection
+to P. Preserve unresolved premises and the costs of Q. Do not infer that
+model dependence alone invalidates evidence or proves intentional gaming.
+~~~
+
+For an advanced extension within this phase, suppose the policy affects who remains subscribed and appears in later validation records. Specify whose outcomes must be retained and how the comparison changes. Explain why more accurate cancellation prediction can leave the response to a discount uncertain. Treat the feedback-control reading as a conditional analogy; no instability result for this seller has been established.
+
+## 5. State a Judgment and Revision Condition: Four Minutes
+
+Write a short decision memo identifying the principle, the strongest supported reason, the strongest remaining objection, the unresolved premise, and the evidence that would change your decision. Distinguish a basis for investigation, a basis for provisional safeguards, and a basis for the proposed deployment. Different conclusions can be well supported.
+
+Save REPORT.md, the completed table, and RUN_RECORD.md locally. Record prompts, source locators, material AI assistance, corrections, and human checks. The book passages support methodological premises; the pricing example and normative judgment are course applications. Verify cited passages yourself. This conceptual exercise performs no empirical replication or LLM accuracy study.
+
+## Interview and Conference-Call Variant
+
+Use the [existing exercise](../../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md). Replace the purchase target with a coded pricing statement. Separate the utterance, inferred conduct, audience explanation, and consumer consequence. Preserve the anonymous interviews, unmatched firms, different periods, and possible truth of both accounts. Specify the additional record needed before claiming sanitized reporting or unusual candor.
+
+---
+
 ## Resource Metadata: curated
 
 Source: 01_Resources/RESOURCE_CATALOG.json
 
-140 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
+141 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
 
 ---
 
@@ -36890,11 +37159,29 @@ Rights or Access: Original analysis and links; supplied photographs and copyrigh
 
 ---
 
+### curated:SV03 | Prediction, Evidence, and the Authority to Act
+
+Source URL: https://mlstory.org/
+
+Modules: M2, M6, M7, M9
+
+Priority: Optional
+
+Focus: Measurement, causal premises, feedback, policy-dependent validation, and the transition from outcome evidence to permission.
+
+Teaching Suggestion: Sessions 2, 10, 11, and 14; optional 25-minute hypothetical pricing assessment.
+
+Cautions: Named public-version sections only; no full-book review, numerical control replication, empirical pricing result, or intent finding.
+
+Rights or Access: Source CC BY-NC-ND 4.0; original commentary and links published, unchanged PDF kept local.
+
+---
+
 ## Resource Metadata: additional
 
 Source: 01_Resources/00_Index/resource_catalog.json
 
-741 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
+742 entries. Overlap with other catalogs is possible. Recommendations are not assigned readings. Consult each source for full details.
 
 ---
 
@@ -49939,3 +50226,21 @@ Teaching Suggestion: Staged LLM assessment with the strongest methodological rep
 Cautions: Source scope: supplied chapter 2 pp. 23–25, consumer-choice excerpt without a visible page number, p. 47 on information technology, chapter 16 pp. 177–183 (ten-item checklist and conclusion), selected introduction passages, and hosted creator-interview transcript. Statistical application is synthetic; actual false flags differ under the nominal rule and matching them restores equal detection. No finding of deliberate manipulation or empirical price gouging. Sources quoted or alluded to on the new pages were not independently reviewed. Azzouni (2010), supplied pp. 56–57, and public author-summary extract (2012): competing philosophical position distinguished from the original course application; full texts not reviewed.
 
 Rights or Access: Public source links and original analysis
+
+---
+
+### additional:prediction-evidence-and-permission | Prediction, Evidence, and the Authority to Act
+
+Source URL: https://mlstory.org/
+
+Modules: M2, M6, M7, M9
+
+Priority: optional
+
+Focus: Measurement, causal premises, feedback, policy-dependent validation, and the transition from outcome evidence to permission.
+
+Teaching Suggestion: Sessions 2, 10, 11, and 14; optional 25-minute hypothetical pricing assessment.
+
+Cautions: Named public-version sections only; no full-book review, numerical control replication, empirical pricing result, or intent finding.
+
+Rights or Access: Source CC BY-NC-ND 4.0; original commentary and links published, unchanged PDF kept local.; Public full text; selected sections inspected

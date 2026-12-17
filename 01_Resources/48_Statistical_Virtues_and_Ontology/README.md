@@ -10,7 +10,7 @@ Begin with V01 on abstraction, V02 on ontology and knowledge, V04 on records and
 
 ## Catalog and Access
 
-The 19 records in [catalog.json](catalog.json) use IDs V01–V19 local to this folder and overlap with earlier course collections. Their counts are not unique additions to the full library. Each record states the inspected passage and the application. Five newly retrieved source copies remain in the ignored `readings/` directory in Dropbox. Public teaching files contain original analysis, citations, and links. The published V10 article carries CC BY-NC-ND 4.0; the saved copy is an author preprint and is kept local. The Gutenberg endpoint for V01 and the journal PDF endpoint for V10 were unavailable during retrieval.
+The 20 records in [catalog.json](catalog.json) use IDs V01–V20 local to this folder and overlap with earlier course collections. Their counts are not unique additions to the full library. Each record states the inspected passage and the application. Six newly retrieved source copies remain in the ignored `readings/` directory in Dropbox. Public teaching files contain original analysis, citations, and links. The published V10 article carries CC BY-NC-ND 4.0; the saved copy is an author preprint and is kept local. The Gutenberg endpoint for V01 and the journal PDF endpoint for V10 were unavailable during retrieval.
 
 [Source and course verification](VERIFICATION.md) records the checks on the catalog, generated documents, code listings, and lesson.
 
@@ -191,3 +191,7 @@ The additional passages support [information, consumer choice, and responsibilit
 The [ten-item measurement-use checklist](METRICS_AND_CONSUMER_HARM.md#decide-whether-and-how-to-measure) adapts chapter 16 to diagnostic and incentive uses, costs, alternatives, participation, goal diversion, and the limits of transparency. The [optional student task](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md#choosing-whether-and-how-to-measure) requires a decision memo and an independent LLM challenge. M2 §2.33.7, M8 §8.34.3, and M9 §9.57.8 develop the underlying comparisons.
 
 V19 adds supplied pp. 56–57 from *Talking About Nothing* (Azzouni, 2010), with the publisher introduction abstract and the public extract of the author’s 2012 symposium summary. The [juking-the-rigor discussion](METRICS_AND_CONSUMER_HARM.md#juking-the-rigor-model-constructs-and-institutional-authority) separates the philosophical position examined in the passage from the course application to model authority. M6 §6.46.7, M9 §9.57.9, Session 14 slide 19, and an optional LLM extension examine the additional premises needed to turn a conditional result into reassurance. Full source texts were not reviewed.
+
+## V20: Prediction, Evidence, and the Authority to Act
+
+The [source guide](PATTERNS_PREDICTIONS_AND_ACTIONS.md) connects selected passages from *Patterns, Predictions, and Actions* (Hardt and Recht, 2022) to M2 §2.33.8, M6 §6.59.1, M7 §7.1.4, and M9 §9.94.5. It preserves the public version, reading scope, conditional feedback example, and original marketing applications. The [optional exercise](../../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) traces claims from measurement to permission and requires the strongest defense. The unchanged public PDF is stored locally under the license recorded in V20.

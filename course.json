@@ -3,7 +3,7 @@
   "title": "Marketing Analytics",
   "instructor": "Nathan Yang",
   "status": "preparation",
-  "updated_on": "2026-12-16",
+  "updated_on": "2026-12-17",
   "planning_assumptions": {
     "guest_speakers": false,
     "meeting_count": 15,
@@ -679,12 +679,14 @@
     "01_Resources/42_Qualitative_Evidence/PRICE_SETTING_INTERVIEWS.md",
     "03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md",
     "01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md",
-    "07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md"
+    "07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md",
+    "01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md",
+    "07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md"
   ],
   "publication_note": "Course preparation repository. Scanlonian Scrutiny is published on GitHub Pages; the broader course wiki remains pending. Historic sample syllabus and templates are local only.",
   "lecture_notes": {
     "status": "available",
-    "updated_on": "2026-12-16",
+    "updated_on": "2026-12-17",
     "index": "06_Lecture_Notes/README.md",
     "pdf": "06_Lecture_Notes/Marketing_Analytics_Lecture_Notes.pdf",
     "module_sources": [
@@ -728,12 +730,12 @@
     "figures": "06_Lecture_Notes/figures/",
     "examples": "03_Data_and_Code/Lecture_Examples/README.md",
     "author": "Nathan Yang",
-    "revision": "juking-the-rigor-model-constructs-and-authority",
+    "revision": "prediction-evidence-and-permission",
     "recurring_examples": "03_Data_and_Code/mHealth/recurring_examples/README.md",
     "nutrition_resources": "01_Resources/12_Nutrition_and_Dietary_Data_Quality/README.md",
     "resource_integration": "06_Lecture_Notes/RESOURCE_INTEGRATION.md",
     "figures_count": 210,
-    "pages": 901,
+    "pages": 902,
     "mcbroken_examples": "03_Data_and_Code/McBroken/README.md",
     "genai_demand_examples": "03_Data_and_Code/GenAI_Demand/README.md",
     "ethics_and_regulation": "06_Lecture_Notes/ETHICS_AND_REGULATION.md",
@@ -1097,11 +1099,11 @@
     "verified_on": "2026-11-06",
     "pages": 304,
     "figures_count": 48,
-    "updated_on": "2026-12-16",
+    "updated_on": "2026-12-17",
     "glossary": "06_Lecture_Notes/Glossary.md",
     "glossary_terms": 303,
     "table_of_contents": "Linked table immediately after the title page; chapters, sections, and glossary letters.",
-    "revision": "juking-the-rigor-model-constructs-and-authority"
+    "revision": "prediction-evidence-and-permission"
   },
   "ai_experimentation_pricing": {
     "resources": "01_Resources/16_AI_Experimentation_and_Pricing/README.md",
@@ -2275,11 +2277,11 @@
     "metrics_guide": "01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md"
   },
   "statistical_virtues_and_ontology": {
-    "updated_on": "2026-12-16",
+    "updated_on": "2026-12-17",
     "guide": "01_Resources/48_Statistical_Virtues_and_Ontology/README.md",
     "catalog": "01_Resources/48_Statistical_Virtues_and_Ontology/catalog.json",
-    "source_records": 19,
-    "new_local_source_copies": 5,
+    "source_records": 20,
+    "new_local_source_copies": 6,
     "sections": [
       "M1 §1.24",
       "M6 §6.46.6",
@@ -2293,7 +2295,9 @@
     "figure": "06_Lecture_Notes/figures/M09_statistical_virtues_and_ontology.tex",
     "scope": "Criticism of consequential substitutions between a representation and a broader claim; separate statistical, ontological, epistemic, and normative premises. Includes a serious empiricist reply.",
     "metrics_guide": "01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md",
-    "metrics_practice": "07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md"
+    "metrics_practice": "07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md",
+    "prediction_guide": "01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md",
+    "prediction_practice": "07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md"
   },
   "online_engagement_and_agency": {
     "updated_on": "2026-11-27",
@@ -2901,5 +2905,29 @@
     "choice_extension": "Information provision, comprehension, feasible action, voluntary delegation, and the selective representation supplied by analytical tools.",
     "measurement_use_extension": "Ten-item checklist on whether and how to measure; diagnostic and incentive uses, acquisition and opportunity costs, practitioner and customer participation, goal diversion, trade-offs, and limits of transparency. Optional 15–20-minute LLM exercise.",
     "model_authority_extension": "Model definition, conditional result, empirical interpretation, and institutional decision. M6 §6.46.7, M9 §9.57.9, Session 14 slide 19, and optional ten-minute LLM exercise."
+  },
+  "prediction_evidence_and_permission": {
+    "updated_on": "2026-12-17",
+    "guide": "01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md",
+    "practice": "07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md",
+    "source_catalog": "01_Resources/48_Statistical_Virtues_and_Ontology/catalog.json",
+    "source_id": "V20",
+    "source": "https://mlstory.org/pdf/patterns.pdf",
+    "source_version": "Compiled June 8, 2026; cite Hardt and Recht (2022)",
+    "reading_scope": "Selected sections: public printed pp. 50–51, 173–175, 215–217, 261–266, and 268–271. No full-book review or control-example replication.",
+    "sections": [
+      "M2 §2.33.8",
+      "M6 §6.59.1",
+      "M7 §7.1.4",
+      "M9 §9.94.5"
+    ],
+    "sessions": [
+      2,
+      10,
+      11,
+      14
+    ],
+    "graded": false,
+    "scope": "Original hypothetical pricing and retention applications; extended Scanlonian Audit and interview/call prompts. No new empirical results, changed case inventory, or grading requirements."
   }
 }

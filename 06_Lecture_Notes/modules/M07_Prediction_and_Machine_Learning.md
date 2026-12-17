@@ -40,6 +40,12 @@ A disciplined review asks which purchases depend on the existing marketplace, wh
 
 Before using a prediction to recommend a channel change, ask which observations distinguish incremental demand from purchases redirected from existing channels. Define success before looking at the result, retain unsuccessful deployments, and examine whether the strategy changes the conditions represented by the training data. A sophisticated method leaves this comparison necessary. Public confidence that exceeds the available comparison creates a reason to investigate the recommendation and its consequences for customers. The philosophical assessment in M9 §§9.67.8–9.67.9 separates statistical performance, strategic evidence, and moral justification.
 
+### 7.1.4 Validation After the Policy Changes
+
+\noindent A retention team uses a cancellation forecast to select customers for a discount. Suppose the offer changes who stays subscribed. Evaluating the next forecast only on retained accounts would change the population as a consequence of the earlier decision. Fix the eligible population at the decision date, record offer assignment, retain observed outcomes for customers who leave, and identify any unavailable outcomes. Prediction under the historical offer policy and the effect of replacing that policy require different comparisons.
+
+Evaluate the forecast and the action rule separately. An accurate cancellation score can coexist with an incorrect estimate of how a discount changes cancellation. The decision can also change the behavior used to fit the next score. These possibilities motivate prospective evaluation with a specified assignment process and explicit monitoring of changes in the eligible population (Hardt and Recht, 2022, epilogue; [source guide](../../01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md)). The optional feedback-control reading supplies a conditional example of sensitivity to model mismatch. Its extension to this marketing case is a question to investigate, with no instability result assumed.
+
 ## 7.2 Baselines, Loss Functions, and Regularization
 
 A baseline should be operationally meaningful. For sales forecasting, compare with the previous period, the same period last year, or a simple customer-history average when those quantities are available. For classification, compare with a constant probability and a transparent logistic regression. A complex model's incremental value is easier to assess when these comparisons are reported on the same test observations.

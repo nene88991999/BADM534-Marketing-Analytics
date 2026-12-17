@@ -247,3 +247,7 @@ Session 5, slide 43, distinguishes price sensitivity from household disadvantage
 ## Research Interviews and Investor Communication
 
 Within the existing coverage, Session 2 uses audience and elicitation to explain data production; Session 7 compares pricing accounts and their coding; Session 14 examines justified reliance and correction. The [conference-call extension](../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) is optional practice. No meeting, grade weight, or midpoint allocation changes.
+
+## Prediction, Evidence, and Permission
+
+Session 2 slide 42 connects the recorded target to its customer construct (M2 §2.33.8). Session 10 slide 6 matches statistical checks to causal premises (M6 §6.59.1). Session 11 slide 18 examines the action rule and changes in the validation population (M7 §7.1.4). Session 14 slides 19 and 23 connect these premises to the Scanlonian Audit (M9 §9.94.5). [From Prediction to Permission](../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) supplies an optional case within the existing 25-minute activity. No scheduled time or assessment requirement changes.

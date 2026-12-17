@@ -1135,12 +1135,12 @@
         "kind": "bullets",
         "title": "A Valid Field Can Represent the Wrong Object",
         "bullets": [
-          "A complete value can still represent the wrong outcome.",
-          "One treatment label can merge different service policies.",
-          "Specify the versions and the intervention the field represents."
+          "A complete field can still represent the wrong customer outcome.",
+          "Accurate renewal prediction leaves voluntary continuation unresolved.",
+          "Specify the recorded target, treatment versions, and intended construct."
         ],
-        "notes": "Schema validity confirms a data format. Construct validity concerns whether the measured object supports the substantive claim. An average price across a utility’s customers does not, by itself, bound a household’s total obligation or its distribution. Similarly, the effect on an active-account field can leave voluntary continuation unresolved when cancellation requests remain pending. The criticism concerns the substantive interpretation of a valid estimate. Examine the institutional procedure producing each field and the persons excluded from it. M2 §2.1 and M9 §9.90.1. A recommendation field may merge sponsored placement and a customer-requested reminder. A coarse treatment needs either outcome equivalence across versions or a specified rule assigning them. A new version mix changes the policy target. M2 §2.1.1 applies the abstraction discussion in Ibeling and Icard (2023, §1.3).",
-        "source": "Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md) [Treatment abstractions](https://proceedings.neurips.cc/paper_files/paper/2023/file/fd83f4e0dcaf1c64ea15bbb1695bb40f-Paper-Conference.pdf)."
+        "notes": "Schema validity confirms a data format. Construct validity concerns whether the measured object supports the substantive claim. An average price across a utility’s customers does not, by itself, bound a household’s total obligation or its distribution. Similarly, the effect on an active-account field can leave voluntary continuation unresolved when cancellation requests remain pending. The criticism concerns the substantive interpretation of a valid estimate. Examine the institutional procedure producing each field and the persons excluded from it. M2 §2.1 and M9 §9.90.1. A recommendation field may merge sponsored placement and a customer-requested reminder. A coarse treatment needs either outcome equivalence across versions or a specified rule assigning them. A new version mix changes the policy target. M2 §2.1.1 applies the abstraction discussion in Ibeling and Icard (2023, §1.3). M2 §2.33.8 applies the measurement distinction to paid renewal and pricing statements. Verify cancellation requests and product timing before interpreting either field as the intended customer construct (Hardt and Recht, 2022, chapters 4 and 8).",
+        "source": "Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md) [Treatment abstractions](https://proceedings.neurips.cc/paper_files/paper/2023/file/fd83f4e0dcaf1c64ea15bbb1695bb40f-Paper-Conference.pdf). [Prediction and action guide](../01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md)."
       },
       {
         "kind": "bullets",
@@ -5652,14 +5652,14 @@
       },
       {
         "kind": "bullets",
-        "title": "Design Checks",
+        "title": "Match the Check to the Causal Premise",
         "bullets": [
-          "Examine pre-treatment outcomes and institutional timing.",
-          "Consider anticipation, spillovers, and changing composition.",
-          "Match the comparison group to the policy's untreated counterfactual."
+          "Examine assignment, pre-treatment outcomes, and institutional timing.",
+          "Resampling assesses variation under its scheme; confounding needs its own evidence.",
+          "Consider anticipation, spillovers, and changing composition."
         ],
-        "notes": "A nonsignificant pre-trend test does not establish parallel trends. With staggered adoption and heterogeneous effects, the choice of comparison groups and aggregation becomes especially important.",
-        "source": "M6, Section 6.8, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md"
+        "notes": "A nonsignificant pre-trend test does not establish parallel trends. With staggered adoption and heterogeneous effects, the choice of comparison groups and aggregation becomes especially important. Stable estimates can preserve a common omitted cause. Require a stated premise for each check: recomputation, sampling variation, sensitivity to an observation, or a rival causal account. A passed diagnostic can constrain a concern without verifying every restriction. Domain knowledge and qualitative records can support a defended assignment argument. M6 §6.59.1; Hardt and Recht (2022), chapter 10, pp. 215–217 in the public version.",
+        "source": "M6, Section 6.8, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md [Causal inference in practice](https://mlstory.org/causal-practice.html)."
       },
       {
         "kind": "figure",
@@ -6473,10 +6473,10 @@
         "kind": "figure",
         "title": "The Same Prediction Can Support Different Actions",
         "figure": "figures/S11_decisions.tex",
-        "caption": "A decision threshold encodes consequences beyond predictive fit.",
+        "caption": "Evaluate the action rule and the population it changes.",
         "description": "Three actions use different consequences even when a model supplies the same probability.",
-        "notes": "A calibrated probability is information for a decision. Review capacity, false alarms, missed harm, and authority determine how it is used. A threshold selected only for classification accuracy can misallocate burdens when errors have unequal consequences.",
-        "source": "Marketing Analytics Lecture Notes, corresponding module.",
+        "notes": "A calibrated probability is information for a decision. Review capacity, false alarms, missed harm, and authority determine how it is used. A threshold selected only for classification accuracy can misallocate burdens when errors have unequal consequences. A retention offer can affect who remains subscribed and appears in later validation. Preserve eligibility at the decision date, offer assignment, and observed outcomes for customers who leave. An accurate cancellation forecast can coexist with an incorrect discount-response model. M7 §7.1.4 gives the hypothetical application. The optional feedback-control example is conditional; it supplies no general claim that better prediction harms customers (Hardt and Recht, 2022, chapter 12 and epilogue).",
+        "source": "M7 §7.1.4. [Prediction and action guide](../01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md).",
         "figure_height": 0.68
       },
       {
@@ -8354,7 +8354,7 @@
         "caption": "A lower flag count can conceal unresolved exposure when presented as reassurance.",
         "description": "Fixed synthetic exposure feeds a pooled estimate and posterior decision rule. Detection and actual false flags both fall. Matching actual false flags restores equal detection. A separate institutional decision must preserve unresolved cases and justify its response.",
         "context": "Consumer protection: did harm decline, or did the rule flag fewer harmed groups?",
-        "notes": "The book opens with The Wire and juking the stats (Muller, 2018, introduction, pp. 1–2). Chapter 2, pp. 23–25 distinguishes metric substitution, selection, reclassification, and cheating. In the course construction, the conditional update documented in bayesm (Rossi, 2025) with fixed hyperparameters improves average MSE but reduces detection under the nominal posterior rule. False flags also fall. Matching actual false flags restores detection, so this construction supplies no intrinsic information-loss result. Criticize the institutional inference from fewer flags to safer conduct. Intentional manipulation and actual price gouging require further evidence. Descriptive, instrumental, and normative uses of stakeholder theory require different arguments (Donaldson and Preston, 1995). Managerial salience depends on power, legitimacy, and urgency (Mitchell et al., 1997). Fair cooperation can generate obligations (Phillips, 1997), while general duties still matter for involuntarily affected people. A resident’s moral standing does not depend on the cost they can impose on the firm. Identify the actual relationship and defend the proposed obligation. The fixed-signal comparison changes how given evidence is treated. A new incentive can additionally change service, case selection, or reporting; those mechanisms need their own evidence. Chapter 16, pp. 177–183 makes metric purpose, consequences, and revisability part of the decision. M9 §9.57.8. A disclaimer about a model’s constructs can coexist with an expansive claim to authority. The passage in Azzouni (2010, pp. 56–57) characterizes a competing Meinongian position that assigns properties and truth-determining roles to objects described as nonexistent. The course analogy asks what a representation is allowed to settle despite its stated limits. Separate the model definition, conditional result, empirical interpretation, and institutional decision. In this figure, fewer flags supply no independent warrant for reassurance. Preserve the false-flag trade-off and matched-calibration result. A justified empirical use remains possible, and intentional manipulation requires separate evidence. M9 §9.57.9.",
+        "notes": "The book opens with The Wire and juking the stats (Muller, 2018, introduction, pp. 1–2). Chapter 2, pp. 23–25 distinguishes metric substitution, selection, reclassification, and cheating. In the course construction, the conditional update documented in bayesm (Rossi, 2025) with fixed hyperparameters improves average MSE but reduces detection under the nominal posterior rule. False flags also fall. Matching actual false flags restores detection, so this construction supplies no intrinsic information-loss result. Criticize the institutional inference from fewer flags to safer conduct. Intentional manipulation and actual price gouging require further evidence. Descriptive, instrumental, and normative uses of stakeholder theory require different arguments (Donaldson and Preston, 1995). Managerial salience depends on power, legitimacy, and urgency (Mitchell et al., 1997). Fair cooperation can generate obligations (Phillips, 1997), while general duties still matter for involuntarily affected people. A resident’s moral standing does not depend on the cost they can impose on the firm. Identify the actual relationship and defend the proposed obligation. The fixed-signal comparison changes how given evidence is treated. A new incentive can additionally change service, case selection, or reporting; those mechanisms need their own evidence. Chapter 16, pp. 177–183 makes metric purpose, consequences, and revisability part of the decision. M9 §9.57.8. A disclaimer about a model’s constructs can coexist with an expansive claim to authority. The passage in Azzouni (2010, pp. 56–57) characterizes a competing Meinongian position that assigns properties and truth-determining roles to objects described as nonexistent. The course analogy asks what a representation is allowed to settle despite its stated limits. Separate the model definition, conditional result, empirical interpretation, and institutional decision. In this figure, fewer flags supply no independent warrant for reassurance. Preserve the false-flag trade-off and matched-calibration result. A justified empirical use remains possible, and intentional manipulation requires separate evidence. M9 §9.57.9. The pricing claim-transition exercise distinguishes what the recorded target measures, prediction, the effect of changing prices, modeled welfare, individual burdens, and permission. A valid answer to one question requires additional evidence before acquiring authority over another. Preserve the strongest defense at each transition. M9 §9.94.5.",
         "source": "M9 §§9.57.7–9.57.9; Azzouni (2010), pp. 56–57. ../01_Resources/48_Statistical_Virtues_and_Ontology/METRICS_AND_CONSUMER_HARM.md"
       },
       {
@@ -8393,12 +8393,12 @@
         "kind": "bullets",
         "title": "Evidence for the Comparison",
         "bullets": [
-          "Identify the proposed practice, affected person, and feasible alternative.",
-          "Keep experiments, model results, and proposed deployments distinct.",
-          "Preserve the strongest welfare finding and qualification."
+          "Identify the practice, affected person, and feasible alternative.",
+          "Trace measurement, prediction, causal effects, welfare, and permission.",
+          "Match each check to its premise and retain the strongest defense."
         ],
-        "notes": "Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct. For the publicity option, use the source register to separate a headline, an academic answer, and an interested testimonial; preserve the source’s strongest qualification. In the ad-load case, the July 2024 public manuscript reports an average modeled consumer-welfare loss and says the personalization algorithm had not been adopted. In the rankings case, the model finds consumer gains. Neither an allegation of actual deployment nor a blanket assertion of harmful personalization follows.",
-        "source": "[Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32. [Source and reading records](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/READING_RECORD.md).",
+        "notes": "Identify what each statement supports before using it as a premise. Keep an observed fact, an illustrative condition, and a proposed interpretation distinct. For the publicity option, use the source register to separate a headline, an academic answer, and an interested testimonial; preserve the source’s strongest qualification. In the ad-load case, the July 2024 public manuscript reports an average modeled consumer-welfare loss and says the personalization algorithm had not been adopted. In the rankings case, the model finds consumer gains. Neither an allegation of actual deployment nor a blanket assertion of harmful personalization follows. In the hypothetical pricing option, grant historical predictive accuracy and leave the unspecified causal and welfare claims unresolved. Students complete a transition table, identify additional premises, and compare the strongest individual reasons against P and Q. Use the existing five-minute evidence phase; full independent verification remains preparation or later practice.",
+        "source": "[Midpoint activity](activities/S14.md). [Marketing Dialectics](../06_Lecture_Notes/modules/M09_Marketing_Dialectics.md), §§9.30–9.32. [Source and reading records](../01_Resources/60_Marketing_Science_Scanlon_2020_2025/READING_RECORD.md). [Prediction-to-permission exercise](../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md).",
         "activity_phase": 2,
         "activity_minutes": 5
       },

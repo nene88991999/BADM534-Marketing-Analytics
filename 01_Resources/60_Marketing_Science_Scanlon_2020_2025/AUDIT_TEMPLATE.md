@@ -30,6 +30,19 @@ Course context revision: [Commit or unknown]
 
 [State the strongest favorable finding and the strongest limitation. Include uncertainty and the actual deployment status. No entry should imply that reading a paper replicates its results.]
 
+## Transitions from Evidence to Action
+
+| Starting Claim | Proposed Conclusion | Additional Premise | Existing Support and Locator | Relevant Check | Remaining Gap or Not Applicable |
+| --- | --- | --- | --- | --- | --- |
+| Recorded target | Customer construct | | | | |
+| Prediction | Effect of changing the policy | | | | |
+| Estimated response | Welfare interpretation | | | | |
+| Average result | Individual burdens | | | | |
+| Historical validation | Continued use under the new policy | | | | |
+| Outcome evidence | Permission under a principle | | | | |
+
+[Use only the transitions required by your argument. Preserve a valid result at each stage. Match robustness checks to their actual purpose. Identify which broader claims come from the paper, another audience, or your own proposed application.]
+
 ## Competing Principles
 
 **P:** [Actor, action, affected persons, purpose, limits, and authority to review.]

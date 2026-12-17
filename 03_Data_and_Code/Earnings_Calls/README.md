@@ -50,3 +50,7 @@ Both sources were checked on November 2, 2026. Other dates and legal claims in t
 ## Research Interviews and Investor Calls
 
 [Pricing Accounts Across Research Interviews and Investor Calls](INTERVIEWS_AND_INVESTOR_CALLS.md) extends this exercise with the NY Fed pricing interviews and a contemporaneous public call. It compares elicitation, disclosure incentives, actual pricing evidence, and data as artifacts. The fixed numerical corpus and existing analyses remain the starting point; no paired interview-call data or estimated audience effect is supplied.
+
+## Statements and Intended Constructs
+
+The [interview and investor-call exercise](INTERVIEWS_AND_INVESTOR_CALLS.md#the-statement-and-its-intended-construct) distinguishes a coded utterance, inferred practice, audience explanation, and consumer consequence. Its added prompt preserves unmatched firms and periods and requires additional evidence before attributing sanitization or candor. No source records, classification results, or numerical calculations change.

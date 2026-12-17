@@ -89,15 +89,15 @@ The dashed path is an implied counterfactual. A treatment-specific demand shock 
 
 Source: M6, Section 6.8, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
 
-## Slide 6: Design Checks
+## Slide 6: Match the Check to the Causal Premise
 
-- Examine pre-treatment outcomes and institutional timing.
+- Examine assignment, pre-treatment outcomes, and institutional timing.
+- Resampling assesses variation under its scheme; confounding needs its own evidence.
 - Consider anticipation, spillovers, and changing composition.
-- Match the comparison group to the policy's untreated counterfactual.
 
-A nonsignificant pre-trend test does not establish parallel trends. With staggered adoption and heterogeneous effects, the choice of comparison groups and aggregation becomes especially important.
+A nonsignificant pre-trend test does not establish parallel trends. With staggered adoption and heterogeneous effects, the choice of comparison groups and aggregation becomes especially important. Stable estimates can preserve a common omitted cause. Require a stated premise for each check: recomputation, sampling variation, sensitivity to an observation, or a rival causal account. A passed diagnostic can constrain a concern without verifying every restriction. Domain knowledge and qualitative records can support a defended assignment argument. M6 §6.59.1; Hardt and Recht (2022), chapter 10, pp. 215–217 in the public version.
 
-Source: M6, Section 6.8, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md
+Source: M6, Section 6.8, Marketing Analytics Lecture Notes. ../06_Lecture_Notes/modules/M06_Causal_Inference_and_Experiments.md [Causal inference in practice](https://mlstory.org/causal-practice.html).
 
 ## Slide 7: McBroken and the Comparison Group
 

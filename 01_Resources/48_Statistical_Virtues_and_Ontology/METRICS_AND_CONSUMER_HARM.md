@@ -175,3 +175,7 @@ Evaluate estimation error, group detection, actual false flags, exposure, and th
 - T. M. Scanlon (1998), *What We Owe to Each Other*, chapter 5, and Amie L. Thomasson (1999), *Fiction and Metaphysics*, chapter 3. Relevant records and reading scope are in [the course source collection](catalog.json) and [the data-and-truth collection](../45_Data_Truth_and_Norms/README.md).
 
 The marketing examples, statistical critique, reporting rule, and student tasks are original course applications. The user-supplied photographs and copyrighted source pages are not included in the public course repository.
+
+## Prediction, Causal Premises, and Permission
+
+The [prediction and action guide](PATTERNS_PREDICTIONS_AND_ACTIONS.md) extends the institutional-authority argument to a hypothetical personalized-pricing defense. Its table identifies the premises needed to connect a recorded target, prediction, causal effect, welfare calculation, individual burdens, and permission. The [student exercise](../../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) preserves genuine predictive performance and requires a serious defense of the proposed policy before judgment.

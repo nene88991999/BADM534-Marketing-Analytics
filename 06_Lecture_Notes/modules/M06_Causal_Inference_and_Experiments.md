@@ -3839,6 +3839,12 @@ Write a rival account before interpreting favorable results. Identify an observa
 The [methodological authority exercise](../../07_Labs/Philosophical_Arguments/CAUSAL_AUTHORITY.md) compares the source's strongest defense with objections to its broader intellectual authority. Students should separate a valid technical result, the substantive worth of its target, the adequacy of the explanation, and the reasons for action. An explicit condition for revision makes each judgment answerable to evidence or argument.
 
 
+### 6.59.1 Match the Check to the Causal Premise
+
+\noindent A seller evaluating a renewal-price change needs a comparison that separates the price response from the reasons different customers received different offers. Recomputing the estimate verifies the calculation. A bootstrap can assess sampling variation under its resampling scheme. A similar result after removing one customer can show limited sensitivity to that observation. These checks leave a common omitted cause possible. The causal interpretation requires evidence about assignment and the institutional process producing offers (Hardt and Recht, 2022, chapter 10, pp. 215–217 in the [public version](https://mlstory.org/pdf/patterns.pdf)).
+
+Write the causal premise beside the check used to assess it. For example, a record of randomized assignment bears directly on the offer process, while a placebo outcome may reveal a particular competing explanation. A passed diagnostic can narrow a concern without verifying every identifying restriction. Domain knowledge, qualitative records, and sensitivity analysis have complementary roles. A strong defense explains which rival account the evidence makes less credible and why the remaining assumptions are reasonable. The [claim-transition exercise](../../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) preserves useful statistical checks while requiring a separate argument for welfare and permission.
+
 ## 6.60 Price Experiments and the Alternatives to Learning
 
 \noindent A retailer considering a price experiment should specify the policy decision that the experiment will inform. Define eligible customers, assignment probabilities, exposure history, price duration, and the outcome horizon. Random assignment can support a causal comparison among eligible customers while leaving the permissibility of the offers and the learning objective unresolved.

@@ -43,3 +43,7 @@ The [verification record](VERIFICATION.md) identifies the checks completed for t
 ## Course Placement
 
 M9 §9.94 develops the distinction between commercial effectiveness and justified use. Session 14 offers the cases within its existing 25-minute discussion. The collection also supports consumer choice in M4, social advertising in M5, interpretation of experiments in M6, and objective selection in M7. Activities remain optional teaching resources and establish no new assessment requirements.
+
+## Claim Transitions and the Principle of Use
+
+The [student workflow](AUDIT_WITH_LLM.md#31-trace-the-transitions-between-claims) and [report template](AUDIT_TEMPLATE.md#transitions-from-evidence-to-action) now include a table connecting the measured target, prediction, causal interpretation, welfare, individual burdens, and permission. Use [From Prediction to Permission](../../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) for a hypothetical practice case. The 50 selected papers and their completed case assessments remain the same; the addition strengthens the procedure for independent reading.

@@ -158,3 +158,7 @@ The [information and model-boundaries extension](METRICS_AND_MISSED_HARM.md#info
 The [measurement-use extension](METRICS_AND_MISSED_HARM.md#choosing-whether-and-how-to-measure) adds optional 15–20-minute practice with the ten-item checklist from chapter 16. Compare diagnosis with bonus determination, assess costs and alternatives, and write a decision memo after a fresh LLM session challenges the recommendation. The exercise preserves practitioner and customer objections, useful measurement, and the need for a route from transparency to correction.
 
 The [model-constructs extension](METRICS_AND_MISSED_HARM.md#model-constructs-and-institutional-authority) adds optional ten-minute practice on “juking the rigor.” Students reconstruct the transitions from modeled preferences to welfare, individual burdens, and permission, then assess the evidential demands imposed on the firm and the customer.
+
+## From Prediction to Permission
+
+Use [From Prediction to Permission](PREDICTION_TO_PERMISSION.md) for optional 25-minute practice or as a case choice within Session 14's existing activity. Staged LLM prompts assess a hypothetical pricing defense, match checks to premises, preserve the strongest reply, and record a revision condition. Extensions examine policy-dependent validation and the interpretation of interview and conference-call statements.

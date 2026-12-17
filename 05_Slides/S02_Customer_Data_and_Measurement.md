@@ -505,13 +505,13 @@ Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Note
 
 ## Slide 42: A Valid Field Can Represent the Wrong Object
 
-- A complete value can still represent the wrong outcome.
-- One treatment label can merge different service policies.
-- Specify the versions and the intervention the field represents.
+- A complete field can still represent the wrong customer outcome.
+- Accurate renewal prediction leaves voluntary continuation unresolved.
+- Specify the recorded target, treatment versions, and intended construct.
 
-Schema validity confirms a data format. Construct validity concerns whether the measured object supports the substantive claim. An average price across a utility’s customers does not, by itself, bound a household’s total obligation or its distribution. Similarly, the effect on an active-account field can leave voluntary continuation unresolved when cancellation requests remain pending. The criticism concerns the substantive interpretation of a valid estimate. Examine the institutional procedure producing each field and the persons excluded from it. M2 §2.1 and M9 §9.90.1. A recommendation field may merge sponsored placement and a customer-requested reminder. A coarse treatment needs either outcome equivalence across versions or a specified rule assigning them. A new version mix changes the policy target. M2 §2.1.1 applies the abstraction discussion in Ibeling and Icard (2023, §1.3).
+Schema validity confirms a data format. Construct validity concerns whether the measured object supports the substantive claim. An average price across a utility’s customers does not, by itself, bound a household’s total obligation or its distribution. Similarly, the effect on an active-account field can leave voluntary continuation unresolved when cancellation requests remain pending. The criticism concerns the substantive interpretation of a valid estimate. Examine the institutional procedure producing each field and the persons excluded from it. M2 §2.1 and M9 §9.90.1. A recommendation field may merge sponsored placement and a customer-requested reminder. A coarse treatment needs either outcome equivalence across versions or a specified rule assigning them. A new version mix changes the policy target. M2 §2.1.1 applies the abstraction discussion in Ibeling and Icard (2023, §1.3). M2 §2.33.8 applies the measurement distinction to paid renewal and pricing statements. Verify cancellation requests and product timing before interpreting either field as the intended customer construct (Hardt and Recht, 2022, chapters 4 and 8).
 
-Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md) [Treatment abstractions](https://proceedings.neurips.cc/paper_files/paper/2023/file/fd83f4e0dcaf1c64ea15bbb1695bb40f-Paper-Conference.pdf).
+Source: Marketing Analytics Lecture Notes. [M2 lecture notes](../06_Lecture_Notes/modules/M02_Customer_Data_and_Visualization.md) [Treatment abstractions](https://proceedings.neurips.cc/paper_files/paper/2023/file/fd83f4e0dcaf1c64ea15bbb1695bb40f-Paper-Conference.pdf). [Prediction and action guide](../01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md).
 
 ## Slide 43: Who Defines and Uses the Measure?
 

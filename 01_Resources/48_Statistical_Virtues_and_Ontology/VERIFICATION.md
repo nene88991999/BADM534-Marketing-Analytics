@@ -1,5 +1,19 @@
 # Source and Course Verification
 
+## Prediction, Evidence, and Permission, December 17, 2026
+
+V20 expands this collection to 20 records. The public Hardt and Recht PDF contains 309 pages and reports a June 8, 2026 compilation date. The inspected scope comprises the measurement discussion (printed pp. 50–51 and 173–175), practical causal-inference limitations (pp. 215–217), feedback-loop limits (pp. 261–266), and epilogue (pp. 268–271). The complete book and its examples were not replicated. The unchanged source remains in the ignored reading library; its SHA-256 hash and CC BY-NC-ND 4.0 license are recorded in the catalog. Public additions contain original commentary and source links.
+
+M2 §2.33.8, M6 §6.59.1, M7 §7.1.4, and M9 §9.94.5 distinguish measurement, prediction, causal interpretation, welfare, individual burdens, and permission. The Scanlonian Audit workflow and template require students to trace the additional premises connecting these claims. The optional 25-minute exercise preserves the granted predictive achievement and asks for the strongest defense, a feasible alternative, and a revision condition. The conference-call application preserves the anonymous interviews, unmatched firms, different periods, and the possible truth of both accounts. The feedback example is a conditional analogy; no empirical pricing-instability result is claimed.
+
+The complete notes rebuilt to 902 pages with 210 figures; Marketing Dialectics rebuilt to 304 pages with 48 figures. Sessions 2, 10, 11, and 14 rebuilt, and the combined collection contains 675 slides. The session check confirmed fifteen 45-slide meetings, 170 minutes each, fifteen midpoint activities, and 1,111 local links. The code-listing check confirmed 165 matching, syntactically valid Python blocks. Numerical code and inputs were unchanged, so earlier execution checks were not repeated.
+
+Visual review covered complete-notes PDF pages 130–132, 423–425, 428–430, 729–731, and 813–815; standalone Marketing Dialectics PDF pages 131–133 and 215–217; and Session 2 slide 42, Session 10 slide 6, Session 11 slide 18, and Session 14 slides 19 and 23. The reviewed pages rendered legibly without clipping. The five changed slides match the corresponding text in the combined lecture PDF. No overfull-box warnings or compilation errors occurred in the affected builds; existing notes font and underfull-box warnings remain.
+
+The local Markdown check found no missing targets among 1,110 links in the changed teaching files. All three affected catalogs have unique identifiers. Release metadata and the shared LLM context were updated. The extension adds no graded requirement or meeting time.
+
+## Initial Verification
+
 Checked November 27, 2026.
 
 ## Sources and Scope

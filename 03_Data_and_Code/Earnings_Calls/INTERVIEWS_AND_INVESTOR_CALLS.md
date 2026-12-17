@@ -89,6 +89,20 @@ Deliver a source table, the two predictions, coded cases with contrary evidence,
 
 Use the comparison as an extension of S07's source-and-claim discussion. Apply the same distinction between an announced recovery plan and a realized customer charge already used in the utility-call activity. In Session 2, identify how a transcript and a code become different research artifacts. In Session 14, defend the principle governing reliance on such evidence and the feasible terms of correction. These applications preserve the existing meeting and assessment structure.
 
+## The Statement and Its Intended Construct
+
+For each coded passage, distinguish the utterance, the inferred pricing practice, the audience explanation, and the consequence for consumers. A cost-pressure account and a pricing-power account could both be true or refer to different products and periods. Identify transaction records, internal decision dates, or matched questioning that could distinguish these explanations. Preserve anonymous interview identities, unmatched samples, and the fixed call corpus's later period. No difference in wording alone identifies sanitization or investor candor.
+
+Use the [prediction and action guide](../../01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md) to assess what each check supports. Coder agreement concerns the classification procedure; it supplies no independent verification of implemented conduct.
+
+~~~text
+Trace this passage from statement to conduct, audience explanation, and
+consumer consequence. For each transition, identify the additional premise
+and evidence needed. Preserve the possibility that both accounts are true.
+Do not invent matched firms, interviews, transaction data, or intent.
+State what the coding procedure establishes and what remains unresolved.
+~~~
+
 ## Metric Incentives and the Coding Rule
 
 The [metrics and missed-harm exercise](../../07_Labs/Evidence_Standards/METRICS_AND_MISSED_HARM.md) examines whether a favorable coded statement is being treated as evidence of a favorable customer outcome. Preserve the original account, audience, coding definition, exclusions, and unresolved cases. The source guide connects this distinction to measurement incentives and reclassification (Muller, 2018, chapter 2, pp. 23–25). A change in the recorded series can reflect its production or classification; identifying an actual pricing change or deliberate misrepresentation requires further evidence.

@@ -83,6 +83,25 @@ direct human checking. Do not claim replication from reading a PDF.
 
 For statistical claims, check the unit of assignment and analysis, dependence or clustering, attrition, missingness, multiple comparisons where relevant, precision, and the match between the estimated comparison and the proposed use. Ask whether the paper gives enough information to assess the issue. These checks do not constitute a new statistical result. A power calculation, replication, or sensitivity analysis requires appropriate data or reported quantities, explicit assumptions, and verified computation.
 
+### 3.1 Trace the Transitions Between Claims
+
+Before formulating the principle, identify every step from the measured target to the proposed action. Use the [claim-transition guide](../48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md) and the corresponding table in the report template. A paper may establish some steps while leaving others outside its purpose. Preserve that scope and assess the actual use being proposed.
+
+~~~text
+For each transition in our argument, record the starting claim, proposed
+conclusion, additional premise, existing evidence, relevant check, and
+remaining gap. Distinguish the recorded target, prediction, causal effect,
+modeled welfare, individual burdens, and permission. Include changes in
+the validation population caused by the policy when relevant.
+
+Match each robustness check to the premise it assesses. Preserve genuine
+achievements and the strongest defense. Do not infer that model dependence
+invalidates a result or that an unsupported transition proves misconduct.
+Mark a transition not applicable when our proposed use does not require it.
+~~~
+
+For a short practice run, use [From Prediction to Permission](../../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md). Its personalized-pricing claim is explicitly hypothetical. When assessing a real paper, replace that claim with a verified passage and distinguish the paper's conclusion from any broader interpretation proposed by you or another audience.
+
 ## 4. State Competing Principles
 
 A principle specifies who may do what, to whom, for what purpose, under which conditions. Avoid a principle that builds the conclusion into its language, such as “firms may exploit people.” State the strongest plausible rule a defender could endorse, then a feasible alternative. The alternative might change disclosure, consent, the objective, exposure limits, review rights, or the availability of a service.

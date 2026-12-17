@@ -155,3 +155,7 @@ The consumer-choice and information-technology passages extend this lesson in Se
 The closing measurement checklist (Muller, 2018, pp. 177–183) informs Session 2 slide 43, Session 13 slide 44, and Session 14 presenter notes for slides 19 and 44. Students compare diagnostic and incentive uses, collection costs, participant knowledge, feasible alternatives, and the route from disclosure to remedy. The complete ten-item application is optional practice; existing timing and midpoint activities are preserved.
 
 Session 14 slide 19, “Juking the Rigor,” connects the existing numerical diagram to the gap between a model’s declared scope and the authority assigned to it. Presenter notes distinguish the philosophical passage (Azzouni, 2010, pp. 56–57) from the original course application and preserve the matched-calibration defense.
+
+## Prediction and the Authority to Act
+
+Sessions 2, 10, 11, and 14 connect construct interpretation, causal checks, policy-dependent validation, and the Scanlonian principle of use. The [reading guide](../01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md) records source scope. The [optional pricing exercise](../07_Labs/Evidence_Standards/PREDICTION_TO_PERMISSION.md) is a case choice within the existing Session 14 midpoint period. All meetings retain 45 slides and 170 minutes.

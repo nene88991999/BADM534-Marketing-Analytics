@@ -234,15 +234,15 @@ Source: ../03_Data_and_Code/Statistical_Graphics/README.md https://warint.github
 
 ## Slide 18: The Same Prediction Can Support Different Actions
 
-A decision threshold encodes consequences beyond predictive fit.
+Evaluate the action rule and the population it changes.
 
 **Figure description:** Three actions use different consequences even when a model supplies the same probability.
 
 [Editable TikZ](figures/S11_decisions.tex)
 
-A calibrated probability is information for a decision. Review capacity, false alarms, missed harm, and authority determine how it is used. A threshold selected only for classification accuracy can misallocate burdens when errors have unequal consequences.
+A calibrated probability is information for a decision. Review capacity, false alarms, missed harm, and authority determine how it is used. A threshold selected only for classification accuracy can misallocate burdens when errors have unequal consequences. A retention offer can affect who remains subscribed and appears in later validation. Preserve eligibility at the decision date, offer assignment, and observed outcomes for customers who leave. An accurate cancellation forecast can coexist with an incorrect discount-response model. M7 §7.1.4 gives the hypothetical application. The optional feedback-control example is conditional; it supplies no general claim that better prediction harms customers (Hardt and Recht, 2022, chapter 12 and epilogue).
 
-Source: Marketing Analytics Lecture Notes, corresponding module.
+Source: M7 §7.1.4. [Prediction and action guide](../01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md).
 
 ## Slide 19: A Cost-Based Threshold
 

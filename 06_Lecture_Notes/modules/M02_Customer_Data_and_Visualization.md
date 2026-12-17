@@ -2398,6 +2398,12 @@ Preserve the complaint population, entry rule, closure definition, unresolved ca
 
 Collection also consumes time that could be spent on service. Before adding another field, identify which decision it could change, who must produce it, and what information would be available without it (pp. 178–180). Record these costs even when they cannot be valued precisely. A well-defined measure can still be a poor use of attention. M8 §8.34.3 develops the choice to retain, revise, or discontinue it.
 
+### 2.33.8 The Target and the Claim About the Customer
+
+\noindent A renewal team may predict next month's paid subscription accurately while leaving voluntary continuation unresolved. Suppose the account remains active while a cancellation request awaits completion. A correct prediction of the active-account field would preserve that administrative definition. Interpreting it as customer satisfaction requires evidence about the customer's request, service experience, and available choices. Define the construct and the recording procedure separately (Hardt and Recht, 2022, chapters 4 and 8; [selected reading](../../01_Resources/48_Statistical_Virtues_and_Ontology/PATTERNS_PREDICTIONS_AND_ACTIONS.md)).
+
+The same distinction applies to pricing statements. A coded mention of cost pressure is evidence of an utterance in a particular interview or call. Its interpretation as implemented pass-through requires product, timing, and transaction evidence. Agreement between coders improves confidence in the stated classification without independently confirming the conduct. Preserve differences in the source populations and disclosure settings before explaining a contrast through the audience. The [conference-call extension](../../03_Data_and_Code/Earnings_Calls/INTERVIEWS_AND_INVESTOR_CALLS.md) asks which additional record would change the interpretation.
+
 ## 2.34 Worked Example: Retention and Pending Cancellation
 
 Suppose six synthetic accounts are subscribed at the start of January 2027. Four submit explicit cancellation requests during January. One request is completed before 00:00 UTC on February 1, while three remain pending at that cutoff. The other two accounts submit no request. No new subscription or other closure occurs. This constructed history holds events fixed and changes the fields made available for analysis.
